@@ -24,6 +24,20 @@ export async function apiFetch(path: string, init?: RequestInit) {
   return res.json();
 }
 
+type Params = Record<string, string | number | boolean | undefined | null>;
+
+/** Build a query string, dropping empty values so the API's validators don't see "" for numbers. */
+export function toQuery(params?: Params): string {
+  if (!params) return "";
+  const qs = new URLSearchParams();
+  for (const [k, v] of Object.entries(params)) {
+    if (v === undefined || v === null || v === "" || v === false) continue;
+    qs.set(k, v === true ? "1" : String(v));
+  }
+  const s = qs.toString();
+  return s ? `?${s}` : "";
+}
+
 export const api = {
   globalStats: () => apiFetch("/api/stats/global"),
   dashboard: () => apiFetch("/api/dashboard"),
@@ -35,6 +49,14 @@ export const api = {
   topic: (slug: string) => apiFetch(`/api/topics/${slug}`),
   institutions: () => apiFetch("/api/institutions"),
   institution: (slug: string) => apiFetch(`/api/institutions/${slug}`),
+  institutionPapers: (slug: string, params?: Params) => apiFetch(`/api/institutions/${slug}/papers${toQuery(params)}`),
+  // ── AgroTech / AgroMecha / Robotics ──
+  agrotechTaxonomy: () => apiFetch("/api/agrotech/taxonomy"),
+  agrotechOverview: () => apiFetch("/api/agrotech/overview"),
+  agrotechIdeas: (params?: Params) => apiFetch(`/api/agrotech/ideas${toQuery(params)}`),
+  agrotechIdea: (id: number | string) => apiFetch(`/api/agrotech/ideas/${encodeURIComponent(String(id))}`),
+  agrotechSuites: () => apiFetch("/api/agrotech/suites"),
+  agrotechExportUrl: (params?: Params) => `${API_BASE}/api/agrotech/export${toQuery(params)}`,
   scholars: (params?: Record<string, string | number>) => {
     const qs = params ? new URLSearchParams(Object.entries(params).map(([k, v]) => [k, String(v)])).toString() : "";
     return apiFetch(`/api/scholars?${qs}`);
@@ -155,6 +177,7 @@ export const api = {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ paper_id: paperId })
   }),
+  getMatrix: (matrixId: string) => apiFetch(`/api/matrices/${encodeURIComponent(matrixId)}`),
   getProjectNotes: (projectId: string) => apiFetch(`/api/projects/${projectId}/notes`),
   addProjectNote: (projectId: string, content: string) => apiFetch(`/api/projects/${projectId}/notes`, {
     method: "POST",

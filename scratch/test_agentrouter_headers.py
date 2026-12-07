@@ -1,6 +1,7 @@
+import os
 import requests
 
-key = "sk-mqmSMWimXbS3oyaVBqws6kM69lEsUR298A2ZvgqjGDuLsFpe"
+key = os.environ.get("AGENTROUTER_API_KEY", "")
 
 headers = {
     "Authorization": f"Bearer {key}",

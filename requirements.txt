@@ -1,4 +1,6 @@
-requests
-python-dotenv
-fastapi
-uvicorn
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+python-dotenv>=1.0
+requests>=2.31
+google-genai>=1.0

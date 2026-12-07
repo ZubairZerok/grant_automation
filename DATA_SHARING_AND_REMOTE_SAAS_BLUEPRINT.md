@@ -14,14 +14,16 @@
 
 All 898 files (~2.3 GB) of intelligence JSONs, raw crawls, processed datasets, and SQLite database snapshots are now hosted on **Cloudflare R2** with **$0.00 egress bandwidth costs**.
 
-### Live Credentials & Configuration
+### Credentials & Configuration
+
+> Secrets are **never** committed. Put real values in `.env` (git-ignored); see `.env.example`.
 ```env
 # Cloudflare R2 Bucket: grant-automation
-CLOUDFLARE_ACCOUNT_EMAIL=Z65gt9@gmail.com
-CLOUDFLARE_ACCOUNT_ID=a5ae6f5a79af606928f2a5160fd606d7
-R2_ACCESS_KEY_ID=bb6fe28f3ca6a5a684db2f4dfde5f540
-R2_SECRET_ACCESS_KEY=5985671ac3bffa2c0562e5694c17ab49b20ce68d7fcc3ff223ad5b62d665bbe4
-R2_ENDPOINT_URL=https://a5ae6f5a79af606928f2a5160fd606d7.r2.cloudflarestorage.com
+CLOUDFLARE_ACCOUNT_EMAIL=<your-cloudflare-email>
+CLOUDFLARE_ACCOUNT_ID=<your-account-id>
+R2_ACCESS_KEY_ID=<set-in-.env>
+R2_SECRET_ACCESS_KEY=<set-in-.env>
+R2_ENDPOINT_URL=https://<your-account-id>.r2.cloudflarestorage.com
 R2_BUCKET_NAME=grant-automation
 ```
 

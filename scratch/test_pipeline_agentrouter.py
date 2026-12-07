@@ -1,3 +1,4 @@
+import os
 import json
 import requests
 import sys
@@ -29,7 +30,7 @@ print("Testing with paper:", paper["title"])
 
 system_prompt, user_prompt = build_prompt(paper)
 
-key = "sk-mqmSMWimXbS3oyaVBqws6kM69lEsUR298A2ZvgqjGDuLsFpe"
+key = os.environ.get("AGENTROUTER_API_KEY", "")
 headers = {
     "Authorization": f"Bearer {key}",
     "Originator": "codex_cli_rs",

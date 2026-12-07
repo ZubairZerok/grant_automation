@@ -1,25 +1,37 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
-import { useRouter, usePathname } from "next/navigation";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   LayoutDashboard, Search, BookOpen, Users, TrendingUp,
   Lightbulb, DollarSign, AlertCircle, Activity, HeartPulse,
-  ChevronRight, ChevronLeft, Menu, X, Globe, FileText, Share2, Printer, Library, Settings,
-  Table, FolderKanban, Compass, Brain
+  ChevronRight, ChevronLeft, Menu, X, Globe, FileText, Share2, Printer, Library,
+  Table, FolderKanban, Compass, Brain, Bot, type LucideIcon
 } from "lucide-react";
 
-const navSections = [
+type NavItem = { icon: LucideIcon; label: string; path: string; badge?: string };
+
+const navSections: { label: string; items: NavItem[] }[] = [
   {
     label: "National Brain & OS",
     items: [
-      { icon: Brain, label: "Brain Terminal", path: "/brain" },
       { icon: LayoutDashboard, label: "Dashboard", path: "/" },
+      { icon: Brain, label: "Brain Terminal", path: "/brain" },
       { icon: Compass, label: "Discover Engine", path: "/discover" },
       { icon: FolderKanban, label: "Projects", path: "/projects" },
       { icon: Table, label: "Evidence Matrix", path: "/matrix" },
       { icon: Library, label: "Lit Review", path: "/lit-review" },
       { icon: FileText, label: "Paper Intel", path: "/papers" },
+    ],
+  },
+  {
+    label: "Innovation & Ventures",
+    items: [
+      { icon: Bot, label: "AgroTech Lab", path: "/agrotech", badge: "New" },
+      { icon: Lightbulb, label: "Business Intel", path: "/business" },
+      { icon: DollarSign, label: "Funding", path: "/funding" },
+      { icon: Printer, label: "Reports", path: "/reports" },
     ],
   },
   {
@@ -32,9 +44,21 @@ const navSections = [
       { icon: TrendingUp, label: "Trends", path: "/trends" },
       { icon: Activity, label: "Methods & Tools", path: "/methods" },
       { icon: AlertCircle, label: "Research Gaps", path: "/gaps" },
+      { icon: Share2, label: "Knowledge Graph", path: "/graph" },
     ],
   },
+  {
+    label: "System",
+    items: [{ icon: HeartPulse, label: "System Health", path: "/health" }],
+  },
 ];
+
+// Primary destinations for the 4-slot mobile tab bar.
+const MOBILE_TABS = ["/", "/search", "/agrotech", "/brain"];
+
+function isActive(pathname: string, path: string) {
+  return pathname === path || (path !== "/" && pathname.startsWith(path + "/"));
+}
 
 // SVG Text-Based Vector Logo
 function ScholarInsytLogo({ collapsed }: { collapsed: boolean }) {
@@ -111,14 +135,19 @@ function ScholarInsytLogo({ collapsed }: { collapsed: boolean }) {
 }
 
 export default function Sidebar() {
-  const router = useRouter();
-  const pathname = usePathname();
+  const pathname = usePathname() || "/";
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isCollapsed, setIsCollapsed] = useState(false);
   const sidebarContentRef = useRef<HTMLDivElement>(null);
 
+  // Restore the user's collapse preference after hydration (localStorage is client-only).
+  useEffect(() => {
+    if (window.localStorage.getItem("sidebar-collapsed") === "1") setIsCollapsed(true);
+  }, []);
+
   useEffect(() => {
     document.documentElement.style.setProperty('--sidebar-width', isCollapsed ? '76px' : '240px');
+    window.localStorage.setItem("sidebar-collapsed", isCollapsed ? "1" : "0");
   }, [isCollapsed]);
 
   const handleSidebarWheel = (e: React.WheelEvent<HTMLDivElement>) => {
@@ -133,6 +162,7 @@ export default function Sidebar() {
   const filteredNavSections = navSections;
 
   const allNavItems = filteredNavSections.flatMap((s) => s.items);
+  const mobileTabs = MOBILE_TABS.map((p) => allNavItems.find((i) => i.path === p)!).filter(Boolean);
 
   return (
     <>
@@ -157,27 +187,34 @@ export default function Sidebar() {
             <div key={section.label}>
               {!isCollapsed && <div className="sidebar-section-label">{section.label}</div>}
               {section.items.map((item) => {
-                const active = pathname === item.path || (item.path !== "/" && pathname.startsWith(item.path));
+                const active = isActive(pathname, item.path);
                 return (
-                  <button
+                  <Link
                     key={item.path}
+                    href={item.path}
                     className={`sidebar-link ${active ? "active" : ""}`}
-                    onClick={() => router.push(item.path)}
+                    aria-current={active ? "page" : undefined}
+                    title={isCollapsed ? item.label : undefined}
+                    style={isCollapsed ? { justifyContent: "center", padding: "0.6rem 0" } : undefined}
                   >
-                    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 20, height: 20, flexShrink: 0 }}>
+                    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 20, height: 20, flexShrink: 0, position: "relative" }}>
                       <item.icon size={isCollapsed ? 18 : 15} strokeWidth={active ? 2.5 : 1.8} />
+                      {isCollapsed && item.badge && (
+                        <span style={{ position: "absolute", top: -3, right: -4, width: 7, height: 7, borderRadius: "50%", background: "#7c3aed", boxShadow: "0 0 0 2px #fff" }} />
+                      )}
                     </div>
                     {!isCollapsed && (
                       <>
-                        {item.label}
+                        <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{item.label}</span>
+                        {item.badge && !active && <span className="nav-badge">{item.badge}</span>}
                         {active && (
-                          <motion.span layoutId="sidebar-active" style={{ marginLeft: "auto" }} initial={false}>
+                          <motion.span layoutId="sidebar-active" style={{ marginLeft: "auto", display: "flex" }} initial={false}>
                             <ChevronRight size={13} />
                           </motion.span>
                         )}
                       </>
                     )}
-                  </button>
+                  </Link>
                 );
               })}
             </div>
@@ -198,12 +235,14 @@ export default function Sidebar() {
 
       {/* Mobile bottom nav */}
       <nav className="mobile-nav" aria-label="Mobile Navigation">
-        {allNavItems.slice(0, 4).map((item) => {
-          const active = pathname === item.path || (item.path !== "/" && pathname.startsWith(item.path));
+        {mobileTabs.map((item) => {
+          const active = isActive(pathname, item.path);
           return (
-            <button
+            <Link
               key={item.path}
-              onClick={() => { router.push(item.path); setMobileMenuOpen(false); }}
+              href={item.path}
+              onClick={() => setMobileMenuOpen(false)}
+              aria-current={active ? "page" : undefined}
               style={{
                 display: "flex", flexDirection: "column",
                 alignItems: "center", gap: 3,
@@ -211,11 +250,12 @@ export default function Sidebar() {
                 padding: "4px 8px", cursor: "pointer",
                 color: active ? "var(--green-mid)" : "var(--slate)",
                 fontSize: "0.6rem", fontWeight: active ? 700 : 500,
+                textDecoration: "none",
               }}
             >
               <item.icon size={20} strokeWidth={active ? 2.5 : 1.8} />
               {item.label}
-            </button>
+            </Link>
           );
         })}
         <button
@@ -267,11 +307,12 @@ export default function Sidebar() {
             >
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(130px, 1fr))", gap: "0.75rem" }}>
                 {allNavItems.map((item) => {
-                  const active = pathname === item.path || (item.path !== "/" && pathname.startsWith(item.path));
+                  const active = isActive(pathname, item.path);
                   return (
-                    <button
+                    <Link
                       key={`menu-${item.path}`}
-                      onClick={() => { router.push(item.path); setMobileMenuOpen(false); }}
+                      href={item.path}
+                      onClick={() => setMobileMenuOpen(false)}
                       style={{
                         display: "flex", alignItems: "center", gap: 10,
                         padding: "1rem", borderRadius: 12,
@@ -280,11 +321,11 @@ export default function Sidebar() {
                         border: "1px solid",
                         borderColor: active ? "var(--green-glow)" : "transparent",
                         fontSize: "0.875rem", fontWeight: active ? 700 : 500,
-                        textAlign: "left", cursor: "pointer",
+                        textAlign: "left", cursor: "pointer", textDecoration: "none",
                       }}
                     >
                       <item.icon size={18} /> {item.label}
-                    </button>
+                    </Link>
                   );
                 })}
               </div>

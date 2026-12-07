@@ -36,7 +36,7 @@ GEMINI_MODEL: str = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 GEMINI_TEMPERATURE: float = 0.1
 
 # AgentRouter configurations
-AGENTROUTER_API_KEY: str = os.environ.get("AGENTROUTER_API_KEY") or os.environ.get("AGENTROUTER_API_KEY ") or "sk-mqmSMWimXbS3oyaVBqws6kM69lEsUR298A2ZvgqjGDuLsFpe"
+AGENTROUTER_API_KEY: str = os.environ.get("AGENTROUTER_API_KEY") or os.environ.get("AGENTROUTER_API_KEY ") or ""
 AGENTROUTER_BASE_URL: str = os.environ.get("AGENTROUTER_BASE_URL", "https://agentrouter.org/v1")
 AGENTROUTER_MODEL: str = os.environ.get("AGENTROUTER_MODEL", "deepseek-v4-flash")
 

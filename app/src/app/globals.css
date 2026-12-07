@@ -12,7 +12,7 @@
 
 /* ─── Design tokens ──────────────────────────────────────────────────── */
 :root {
-  --sidebar-width: 280px;
+  --sidebar-width: 240px;
 
   /* Brand palette: Premium Emerald Green on Light */
   --green:       #10B981;
@@ -251,6 +251,18 @@ p { color: var(--slate); line-height: 1.625; }
   color: var(--green-mid);
   transform: translateX(2px);
 }
+.nav-badge {
+  margin-left: auto;
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 99px;
+  color: #6d28d9;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+}
 .sidebar-link.active {
   background: var(--green-light);
   color: var(--green-dark);
@@ -261,9 +273,10 @@ p { color: var(--slate); line-height: 1.625; }
 /* ─── Main content ───────────────────────────────────────────────────── */
 .main-content {
   transition: margin-left 0.3s var(--ease);
-  padding: 3rem 4rem;
+  padding: 2.5rem clamp(1.5rem, 3.5vw, 3.5rem) 4rem;
   min-height: 100vh;
-  max-width: 1280px;
+  max-width: 1360px;
+  margin-inline: auto;
 }
 
 /* ─── Topbar ─────────────────────────────────────────────────────────── */

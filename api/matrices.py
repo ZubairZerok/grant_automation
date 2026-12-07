@@ -1,20 +1,20 @@
 import json
+import sqlite3
 import uuid
-from typing import List
+from typing import List, Literal
 from fastapi import APIRouter, HTTPException, Depends, Request
 from fastapi.responses import StreamingResponse
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
-# In a real app we'd import get_db from main, but since it's in the same module structure:
-from .main import get_db, rows_to_list, row_to_dict
+from .db import get_db, rows_to_list, row_to_dict, DEFAULT_PROJECT_ID
 from .auth import require_api_key
 from .rate_limiter import limiter
 
 router = APIRouter(prefix="/api", tags=["matrices_and_projects"])
 
 class CreateProjectRequest(BaseModel):
-    title: str
-    research_topic: str = "Agriculture"
+    title: str = Field(..., min_length=1, max_length=200)
+    research_topic: str = Field("Agriculture", max_length=200)
 
 @router.get("/projects")
 def get_projects():
@@ -24,11 +24,15 @@ def get_projects():
 
 @router.post("/projects", dependencies=[Depends(require_api_key)])
 def create_project(req: CreateProjectRequest):
+    title = req.title.strip()
+    if not title:
+        raise HTTPException(422, "Project title cannot be blank")
     p_id = str(uuid.uuid4())
+    topic = req.research_topic.strip() or "General"
     with get_db() as db:
-        db.execute("INSERT INTO projects (id, title, research_topic) VALUES (?, ?, ?)", (p_id, req.title, req.research_topic))
+        db.execute("INSERT INTO projects (id, title, research_topic) VALUES (?, ?, ?)", (p_id, title, topic))
         db.commit()
-    return {"id": p_id, "title": req.title, "research_topic": req.research_topic}
+    return {"id": p_id, "title": title, "research_topic": topic}
 
 @router.get("/projects/{project_id}")
 def get_project_detail(project_id: str):
@@ -49,7 +53,7 @@ def get_project_detail(project_id: str):
         return d
 
 class AddNoteRequest(BaseModel):
-    content: str
+    content: str = Field(..., min_length=1, max_length=20000)
 
 @router.get("/projects/{project_id}/notes")
 def get_project_notes(project_id: str):
@@ -59,11 +63,18 @@ def get_project_notes(project_id: str):
 
 @router.post("/projects/{project_id}/notes", dependencies=[Depends(require_api_key)])
 def add_project_note(project_id: str, req: AddNoteRequest):
+    content = req.content.strip()
+    if not content:
+        raise HTTPException(422, "Note cannot be blank")
     note_id = str(uuid.uuid4())
     with get_db() as db:
-        db.execute("INSERT INTO project_notes (id, project_id, content) VALUES (?, ?, ?)", (note_id, project_id, req.content.strip()))
+        if not db.execute("SELECT 1 FROM projects WHERE id=?", (project_id,)).fetchone():
+            raise HTTPException(404, "Project not found")
+        db.execute("INSERT INTO project_notes (id, project_id, content) VALUES (?, ?, ?)", (note_id, project_id, content))
+        db.execute("UPDATE projects SET updated_at = CURRENT_TIMESTAMP WHERE id = ?", (project_id,))
         db.commit()
-    return {"id": note_id, "project_id": project_id, "content": req.content.strip()}
+        row = db.execute("SELECT * FROM project_notes WHERE id=?", (note_id,)).fetchone()
+    return row_to_dict(row)
 
 class AddPaperRequest(BaseModel):
     paper_id: str
@@ -80,36 +91,80 @@ def add_paper_to_project(project_id: str, req: AddPaperRequest):
         if not paper:
             raise HTTPException(404, "Paper not found")
             
-        import sqlite3
         try:
             db.execute("INSERT INTO library_papers (project_id, paper_id) VALUES (?, ?)", (project_id, req.paper_id))
+            db.execute("UPDATE projects SET updated_at = CURRENT_TIMESTAMP WHERE id = ?", (project_id,))
             db.commit()
+            already = False
         except sqlite3.IntegrityError:
-            pass # Already linked to this project
-    return {"status": "success", "project_id": project_id, "paper_id": req.paper_id}
+            already = True  # Already linked to this project
+    return {"status": "success", "project_id": project_id, "paper_id": req.paper_id, "already_saved": already}
 
 class CreateMatrixRequest(BaseModel):
-    title: str
-    project_id: str = "default_project"
+    title: str = Field(..., min_length=1, max_length=200)
+    project_id: str = DEFAULT_PROJECT_ID
 
 @router.post("/matrices", dependencies=[Depends(require_api_key)])
 def create_matrix(req: CreateMatrixRequest):
     matrix_id = str(uuid.uuid4())
+    project_id = (req.project_id or "").strip() or DEFAULT_PROJECT_ID
     with get_db() as db:
-        # Ensure default project exists
-        db.execute("INSERT OR IGNORE INTO projects (id, title, research_topic) VALUES (?, ?, ?)", (req.project_id, "Default Project", "General"))
-        db.execute("INSERT INTO matrices (id, project_id, title) VALUES (?, ?, ?)", (matrix_id, req.project_id, req.title))
+        if project_id == DEFAULT_PROJECT_ID:
+            db.execute("INSERT OR IGNORE INTO projects (id, title, research_topic) VALUES (?, ?, ?)", (DEFAULT_PROJECT_ID, "Default Project", "General"))
+        elif not db.execute("SELECT 1 FROM projects WHERE id=?", (project_id,)).fetchone():
+            raise HTTPException(404, "Project not found")
+        db.execute("INSERT INTO matrices (id, project_id, title) VALUES (?, ?, ?)", (matrix_id, project_id, req.title.strip()))
         db.commit()
     return {"matrix_id": matrix_id, "title": req.title}
 
+@router.get("/matrices/{matrix_id}")
+def get_matrix(matrix_id: str):
+    """Load a saved evidence matrix: its columns, papers and extracted cells."""
+    with get_db() as db:
+        m = db.execute("SELECT * FROM matrices WHERE id=?", (matrix_id,)).fetchone()
+        if not m:
+            raise HTTPException(404, "Matrix not found")
+        d = row_to_dict(m)
+        d["columns"] = rows_to_list(db.execute(
+            "SELECT id, column_name, column_order FROM matrix_columns WHERE matrix_id=? "
+            "ORDER BY COALESCE(column_order, 999), rowid", (matrix_id,)
+        ).fetchall())
+        # Latest extraction per (paper, column) wins if a paper was re-extracted.
+        d["cells"] = rows_to_list(db.execute("""
+            SELECT mc.paper_id, col.column_name, mc.extracted_value, mc.supporting_evidence, mc.confidence, mc.is_verified
+            FROM matrix_cells mc
+            JOIN matrix_columns col ON col.id = mc.column_id
+            WHERE mc.matrix_id = ?
+              AND mc.rowid = (SELECT MAX(m2.rowid) FROM matrix_cells m2
+                              WHERE m2.matrix_id = mc.matrix_id AND m2.paper_id = mc.paper_id AND m2.column_id = mc.column_id)
+        """, (matrix_id,)).fetchall())
+        paper_ids = sorted({c["paper_id"] for c in d["cells"]})
+        if paper_ids:
+            ph = ",".join("?" * len(paper_ids))
+            d["papers"] = rows_to_list(db.execute(
+                f"SELECT id, title, year, journal, citations FROM papers WHERE id IN ({ph})", paper_ids
+            ).fetchall())
+        else:
+            d["papers"] = []
+        return d
+
+
 class ExtractMatrixRequest(BaseModel):
-    matrix_id: str
-    paper_ids: List[str]
-    columns: List[str]
+    matrix_id: str = Field(..., min_length=1)
+    paper_ids: List[str] = Field(..., min_length=1, max_length=25)
+    columns: List[str] = Field(..., min_length=1, max_length=12)
 
 @router.post("/extract", dependencies=[Depends(require_api_key)])
 def extract_matrix(req: ExtractMatrixRequest, request: Request):
     limiter.check(request, "extract", max_requests=10, window_seconds=60)
+    columns = [c.strip() for c in req.columns if c and c.strip()][:12]
+    if not columns:
+        raise HTTPException(422, "At least one non-blank column is required")
+    req.columns = columns
+    with get_db() as db:
+        if not db.execute("SELECT 1 FROM matrices WHERE id=?", (req.matrix_id,)).fetchone():
+            raise HTTPException(404, "Matrix not found — create it first via POST /api/matrices")
+
     def generate():
         try:
             with get_db() as db:
@@ -198,9 +253,9 @@ def extract_matrix(req: ExtractMatrixRequest, request: Request):
     return StreamingResponse(generate(), media_type="text/event-stream")
 
 class AskPaperRequest(BaseModel):
-    paper_id: str
-    question: str
-    language: str = "en"
+    paper_id: str = Field(..., min_length=1)
+    question: str = Field(..., min_length=1, max_length=2000)
+    language: Literal["en", "bn"] = "en"
 
 @router.post("/papers/ask", dependencies=[Depends(require_api_key)])
 def ask_paper(req: AskPaperRequest, request: Request):

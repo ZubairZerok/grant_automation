@@ -9,25 +9,29 @@ import json
 import sqlite3
 import csv
 import io
+import re
 from pathlib import Path
 from datetime import date
-from contextlib import contextmanager
+from contextlib import asynccontextmanager
 import logging
 
-from fastapi import FastAPI, Query, HTTPException, Request, Depends
+from fastapi import FastAPI, Query, HTTPException, Request, Depends, Header
 from fastapi.responses import StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel
+from fastapi.middleware.gzip import GZipMiddleware
+from pydantic import BaseModel, Field
 from typing import Optional, List
 import sys
 import os
 
-from api.rate_limiter import limiter
-from api.auth import require_api_key
-
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-DB_PATH = Path(os.environ.get("DB_PATH", str(ROOT / "database" / "bau_research.db")))
+
+from api.rate_limiter import limiter
+from api.auth import require_api_key
+from api.cache import get_or_compute
+from api.db import DB_PATH, get_db, row_to_dict, rows_to_list, ensure_schema, table_exists, DEFAULT_PROJECT_ID  # noqa: F401 (re-exported)
+
 API_SECRET_KEY = os.environ.get("API_SECRET_KEY")
 CORS_ORIGINS_ENV = os.environ.get("CORS_ORIGINS")
 
@@ -35,7 +39,51 @@ CORS_ORIGINS_ENV = os.environ.get("CORS_ORIGINS")
 # upcoming year (common for early-access / in-press articles) aren't dropped.
 YEAR_CEILING = date.today().year + 1
 
-app = FastAPI(title="BAU Research Intelligence API", version="1.0.0")
+# Aggregate endpoints are cached for this long (seconds).  The corpus only
+# changes when offline pipelines run, so a few minutes of staleness is fine.
+AGG_TTL = float(os.environ.get("AGG_CACHE_TTL", "600"))
+
+# Portable "first N authors in byline order" — an ordered group_concat aggregate
+# needs SQLite >= 3.44, but the python:3.11 Docker/Render images ship 3.40,
+# where it is a hard syntax error.
+AUTHORS_SUBQUERY = (
+    "(SELECT GROUP_CONCAT(name, ', ') FROM ("
+    "SELECT a2.name FROM paper_authors pa2 JOIN authors a2 ON pa2.author_id = a2.id "
+    "WHERE pa2.paper_id = p.id ORDER BY pa2.position LIMIT {n}))"
+)
+
+
+def authors_sql(n: int = 5) -> str:
+    return AUTHORS_SUBQUERY.format(n=int(n))
+
+
+def fts_query(raw: str) -> str:
+    """Turn free text into a safe FTS5 query.
+
+    Each word is quoted, so FTS operators typed by users (``OR``, ``NOT``,
+    ``NEAR``, ``*``, quotes, parentheses) are matched literally instead of
+    raising syntax errors or silently changing the query.  The final word gets
+    a prefix wildcard so partially typed words still match.
+    """
+    words = re.findall(r"\w+", raw or "")[:12]
+    if not words:
+        return ""
+    quoted = [f'"{w}"' for w in words]
+    if len(words[-1]) >= 3:
+        quoted[-1] = quoted[-1] + "*"
+    return " AND ".join(quoted)
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    ensure_schema()
+    from api.agrotech import start_loading
+    start_loading()
+    yield
+
+
+app = FastAPI(title="ScholarInsyt Research Intelligence API", version="1.1.0", lifespan=lifespan)
+app.add_middleware(GZipMiddleware, minimum_size=2048)
 
 allowed_origins = [
     "http://localhost:3000",
@@ -64,113 +112,90 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-_wal_initialized = False
 
-@contextmanager
-def get_db():
-    global _wal_initialized
-    conn = sqlite3.connect(DB_PATH, timeout=30)
-    conn.row_factory = sqlite3.Row
-    if not _wal_initialized:
-        conn.execute("PRAGMA journal_mode=WAL")
-        _wal_initialized = True
-    conn.execute("PRAGMA foreign_keys=ON")       # Referential integrity enforced
-    conn.execute("PRAGMA busy_timeout=10000")   # wait up to 10s if DB is locked
-    conn.execute("PRAGMA cache_size=-32768")     # 32MB page cache for CTE performance
-    conn.execute("PRAGMA temp_store=MEMORY")     # keep temp tables in RAM
-    conn.execute("PRAGMA synchronous=NORMAL")    # safe but faster than FULL
-    try:
-        yield conn
-    finally:
-        conn.close()
-
-
-
-def row_to_dict(row) -> dict:
-    return dict(row) if row else {}
-
-
-def rows_to_list(rows) -> list:
-    return [dict(r) for r in rows]
-
-
-import re as _re
 def method_slug(name: str) -> str:
     """Convert a method/tool name to a URL-safe slug."""
-    s = name.lower().strip()
-    s = _re.sub(r'[^a-z0-9]+', '-', s)
+    s = (name or "").lower().strip()
+    s = re.sub(r'[^a-z0-9]+', '-', s)
     s = s.strip('-')
     return s
 
 
-from api.matrices import router as matrices_router
+def _method_slug_index() -> dict:
+    """slug -> (canonical method name, category); cached (was a full scan per request)."""
+    def compute():
+        with get_db() as db:
+            index = {}
+            for name, category, _cnt in db.execute(
+                "SELECT method_name, category, COUNT(*) AS c FROM statistical_methods "
+                "WHERE method_name IS NOT NULL AND method_name != '' "
+                "GROUP BY method_name, category ORDER BY c DESC"
+            ):
+                index.setdefault(method_slug(name), (name, category))
+            return index
+    return get_or_compute(("method_slug_index",), AGG_TTL, compute)
+
+
+from api.matrices import router as matrices_router  # noqa: E402
+from api.agrotech import router as agrotech_router  # noqa: E402
 app.include_router(matrices_router)
+app.include_router(agrotech_router)
 
 # ─── Dashboard ────────────────────────────────────────────────────────
 
 
+def _core_stats(db) -> dict:
+    total_papers = db.execute("SELECT COUNT(*) FROM papers").fetchone()[0]
+    total_citations = db.execute("SELECT SUM(citations) FROM papers").fetchone()[0] or 0
+    # Only count institution-linked scholars and BAU faculty (exclude foreign co-authors)
+    total_authors = db.execute("""
+        SELECT COUNT(*) FROM (
+            SELECT CAST(id AS TEXT) FROM authors WHERE is_bau_faculty = 1
+            UNION
+            SELECT author_id FROM author_institutions ai
+            JOIN institutions i ON i.slug = ai.institution_slug
+        )
+    """).fetchone()[0]
+    total_topics = db.execute("SELECT COUNT(*) FROM topics").fetchone()[0]
+    total_biz_ideas = db.execute("SELECT COUNT(*) FROM commercialization_opps").fetchone()[0]
+    total_saas = db.execute("SELECT COUNT(*) FROM commercialization_opps WHERE type = 'SaaS platform'").fetchone()[0]
+    # Count gaps directly from all papers (topic_stats only covers topic-pipeline papers)
+    total_gaps = db.execute("""
+        SELECT SUM(json_array_length(research_gaps))
+        FROM papers
+        WHERE research_gaps IS NOT NULL AND research_gaps != '[]' AND research_gaps != 'null'
+          AND json_valid(research_gaps)
+    """).fetchone()[0] or 0
+    total_institutions = db.execute("SELECT COUNT(*) FROM institutions").fetchone()[0]
+    return {
+        "total_papers": total_papers,
+        "total_citations": total_citations,
+        "total_authors": total_authors,
+        "total_topics": total_topics,
+        "total_biz_ideas": total_biz_ideas,
+        "total_saas_ideas": total_saas,
+        "total_gaps": total_gaps,
+        "total_institutions": total_institutions,
+        "avg_citations": round(total_citations / total_papers, 1) if total_papers else 0,
+    }
+
 
 @app.get("/api/stats/global")
 def global_stats():
-    with get_db() as db:
-        total_papers = db.execute("SELECT COUNT(*) FROM papers").fetchone()[0]
-        total_citations = db.execute("SELECT SUM(citations) FROM papers").fetchone()[0] or 0
-        # Only count institution-linked scholars and BAU faculty (exclude foreign co-authors)
-        total_authors = db.execute("""
-            SELECT COUNT(*) FROM (
-                SELECT CAST(id AS TEXT) FROM authors WHERE is_bau_faculty = 1
-                UNION
-                SELECT author_id FROM author_institutions ai
-                JOIN institutions i ON i.slug = ai.institution_slug
-            )
-        """).fetchone()[0]
-        total_topics = db.execute("SELECT COUNT(*) FROM topics").fetchone()[0]
-        total_biz_ideas = db.execute("SELECT COUNT(*) FROM commercialization_opps").fetchone()[0]
-        total_saas = db.execute("SELECT COUNT(*) FROM commercialization_opps WHERE type = 'SaaS platform'").fetchone()[0]
-        # Count gaps directly from all papers (topic_stats only covers topic-pipeline papers, misses institute papers)
-        total_gaps = db.execute("""
-            SELECT SUM(json_array_length(research_gaps))
-            FROM papers
-            WHERE research_gaps IS NOT NULL AND research_gaps != '[]' AND research_gaps != 'null'
-        """).fetchone()[0] or 0
-        total_institutions = db.execute("SELECT COUNT(*) FROM institutions").fetchone()[0]
-        
-        return {
-            "total_papers": total_papers,
-            "total_citations": total_citations,
-            "total_authors": total_authors,
-            "total_topics": total_topics,
-            "total_biz_ideas": total_biz_ideas,
-            "total_saas_ideas": total_saas,
-            "total_gaps": total_gaps,
-            "total_institutions": total_institutions
-        }
+    def compute():
+        with get_db() as db:
+            return _core_stats(db)
+    return get_or_compute(("global_stats",), AGG_TTL, compute)
+
 
 @app.get("/api/dashboard")
 def dashboard():
+    return get_or_compute(("dashboard",), AGG_TTL, _compute_dashboard)
+
+
+def _compute_dashboard():
     with get_db() as db:
-        # Use same exact logic for backward compatibility in dashboard payload
-        total_papers = db.execute("SELECT COUNT(*) FROM papers").fetchone()[0]
-        total_citations = db.execute("SELECT SUM(citations) FROM papers").fetchone()[0] or 0
-        # Only count institution-linked scholars and BAU faculty (exclude foreign co-authors)
-        total_authors = db.execute("""
-            SELECT COUNT(*) FROM (
-                SELECT CAST(id AS TEXT) FROM authors WHERE is_bau_faculty = 1
-                UNION
-                SELECT author_id FROM author_institutions ai
-                JOIN institutions i ON i.slug = ai.institution_slug
-            )
-        """).fetchone()[0]
-        total_topics = db.execute("SELECT COUNT(*) FROM topics").fetchone()[0]
-        total_biz_ideas = db.execute("SELECT COUNT(*) FROM commercialization_opps").fetchone()[0]
-        total_saas = db.execute("SELECT COUNT(*) FROM commercialization_opps WHERE type = 'SaaS platform'").fetchone()[0]
-        # Count gaps directly from all papers (topic_stats only covers topic-pipeline papers, misses institute papers)
-        total_gaps = db.execute("""
-            SELECT SUM(json_array_length(research_gaps))
-            FROM papers
-            WHERE research_gaps IS NOT NULL AND research_gaps != '[]' AND research_gaps != 'null'
-        """).fetchone()[0] or 0
-        total_institutions = db.execute("SELECT COUNT(*) FROM institutions").fetchone()[0]
+        stats = _core_stats(db)
 
         # Publications per year
         yearly = db.execute("""
@@ -182,22 +207,22 @@ def dashboard():
         # Top cited papers
         top_papers = db.execute("""
             SELECT p.id, p.title, p.year, p.journal, p.citations, p.topic_slug,
-                   GROUP_CONCAT(a.name, ', ' ORDER BY pa.position) as authors
+                   """ + authors_sql(5) + """ as authors
             FROM papers p
-            LEFT JOIN paper_authors pa ON p.id = pa.paper_id AND pa.position < 5
-            LEFT JOIN authors a ON pa.author_id = a.id
             WHERE p.citations IS NOT NULL
-            GROUP BY p.id
             ORDER BY p.citations DESC LIMIT 6
         """).fetchall()
 
         # Top topics by papers
         top_topics = db.execute("""
             SELECT t.slug, t.name, t.group_code,
-                   ts.total_papers, ts.total_citations, ts.avg_citations
+                   COUNT(p.id) AS total_papers,
+                   COALESCE(SUM(p.citations), 0) AS total_citations,
+                   ROUND(COALESCE(CAST(SUM(p.citations) AS REAL) / NULLIF(COUNT(p.id), 0), 0), 2) AS avg_citations
             FROM topics t
-            JOIN topic_stats ts ON t.slug = ts.topic_slug
-            ORDER BY ts.total_papers DESC LIMIT 8
+            JOIN papers p ON p.topic_slug = t.slug
+            GROUP BY t.slug
+            ORDER BY total_papers DESC LIMIT 8
         """).fetchall()
 
         # Opp types breakdown
@@ -226,16 +251,7 @@ def dashboard():
         """).fetchall()
 
         return {
-            "stats": {
-                "total_papers": total_papers,
-                "total_citations": total_citations,
-                "total_authors": total_authors,
-                "total_topics": total_topics,
-                "total_biz_ideas": total_biz_ideas,
-                "total_saas_ideas": total_saas,
-                "total_gaps": total_gaps,
-                "total_institutions": total_institutions,
-            },
+            "stats": stats,
             "yearly_publications": rows_to_list(yearly),
             "top_papers": rows_to_list(top_papers),
             "top_topics": rows_to_list(top_topics),
@@ -247,141 +263,126 @@ def dashboard():
 
 
 
+def _paper_filters(topic: str, institution: str, funder: str, author: str, year_from: int, year_to: int,
+                   min_citations: int, work_type: str, is_peer_reviewed: str, q: str = "",
+                   use_fts: bool = True):
+    """Shared WHERE clause for search + CSV export. Returns (sql, params)."""
+    clauses, params = [], []
+    if topic:
+        clauses.append("p.topic_slug = ?"); params.append(topic)
+    if institution:
+        clauses.append("p.id IN (SELECT paper_id FROM paper_institutions WHERE institution_slug = ?)"); params.append(institution)
+    if funder:
+        clauses.append("p.id IN (SELECT paper_id FROM funding_opportunities WHERE funder_name = ?)"); params.append(funder)
+    author = (author or "").strip()
+    if author:
+        clauses.append("p.id IN (SELECT pa3.paper_id FROM paper_authors pa3 JOIN authors a3 ON pa3.author_id = a3.id WHERE a3.name LIKE ?)")
+        params.append(f"%{author}%")
+    clauses.append("(p.year IS NULL OR (p.year >= ? AND p.year <= ?))"); params.extend([year_from, year_to])
+    if min_citations:
+        clauses.append("COALESCE(p.citations, 0) >= ?"); params.append(min_citations)
+    if work_type:
+        clauses.append("p.work_type = ?"); params.append(work_type)
+    if is_peer_reviewed != "":
+        clauses.append("p.is_peer_reviewed = ?"); params.append(is_peer_reviewed)
+    raw_q = (q or "").strip()
+    if raw_q:
+        match = fts_query(raw_q)
+        if use_fts and match:
+            clauses.append("(p.id IN (SELECT id FROM papers_fts WHERE papers_fts MATCH ?) OR p.title LIKE ?)")
+            params.extend([match, f"%{raw_q}%"])
+        else:
+            clauses.append("p.title LIKE ?"); params.append(f"%{raw_q}%")
+    return " WHERE " + " AND ".join(clauses), params
+
+
+SEARCH_SORTS = {
+    "citations": "COALESCE(p.citations, 0) DESC, p.year DESC",
+    "newest": "COALESCE(p.year, 0) DESC, COALESCE(p.citations, 0) DESC",
+    "oldest": "COALESCE(p.year, 9999) ASC, COALESCE(p.citations, 0) DESC",
+    "title": "p.title COLLATE NOCASE ASC",
+}
+
+
 @app.get("/api/search")
 def search(
-    q: str = Query("", min_length=0),
+    q: str = Query("", max_length=300),
     topic: str = Query(""),
     institution: str = Query(""),
     funder: str = Query(""),
     author: str = Query(""),
-    year_from: int = Query(1990),
-    year_to: int = Query(YEAR_CEILING),
-    min_citations: int = Query(0),
+    year_from: int = Query(1990, ge=1800, le=2100),
+    year_to: int = Query(YEAR_CEILING, ge=1800, le=2100),
+    min_citations: int = Query(0, ge=0),
     work_type: str = Query(""),
     is_peer_reviewed: str = Query(""),
-    limit: int = Query(20, le=100),
-    offset: int = Query(0),
+    sort: str = Query("citations"),
+    limit: int = Query(20, ge=1, le=100),
+    offset: int = Query(0, ge=0),
 ):
+    order_by = SEARCH_SORTS.get(sort, SEARCH_SORTS["citations"])
+    select = f"""
+        SELECT p.id, p.title, p.year, p.journal, p.doi, p.citations,
+               p.topic_slug, p.summary, p.bangladesh_context,
+               p.work_type, p.is_peer_reviewed, p.open_access_status,
+               {authors_sql(5)} as authors
+        FROM papers p
+    """
+    args = (topic, institution, funder, author, year_from, year_to, min_citations, work_type, is_peer_reviewed, q)
     with get_db() as db:
-        author_clean = author.strip()
-        author_like = f"%{author_clean}%" if author_clean else ""
-
-        base_select = """
-            SELECT p.id, p.title, p.year, p.journal, p.doi, p.citations,
-                   p.topic_slug, p.summary, p.bangladesh_context,
-                   p.work_type, p.is_peer_reviewed, p.open_access_status,
-                   (SELECT GROUP_CONCAT(name, ', ') FROM (SELECT a2.name FROM paper_authors pa2 JOIN authors a2 ON pa2.author_id = a2.id WHERE pa2.paper_id = p.id ORDER BY pa2.position LIMIT 5)) as authors
-            FROM papers p
-        """
-        
-        base_count = "SELECT COUNT(p.id) FROM papers p"
-
-        where_clauses = """
-            WHERE (? = '' OR p.topic_slug = ?)
-              AND (? = '' OR p.id IN (SELECT paper_id FROM paper_institutions WHERE institution_slug = ?))
-              AND (? = '' OR p.id IN (SELECT paper_id FROM funding_opportunities WHERE funder_name = ?))
-              AND (? = '' OR p.id IN (SELECT pa3.paper_id FROM paper_authors pa3 JOIN authors a3 ON pa3.author_id = a3.id WHERE a3.name LIKE ?))
-              AND (p.year IS NULL OR (p.year >= ? AND p.year <= ?))
-              AND (p.citations >= ?)
-              AND (? = '' OR p.work_type = ?)
-              AND (? = '' OR p.is_peer_reviewed = ?)
-        """
-        base_params = [topic, topic, institution, institution, funder, funder, author_clean, author_like, year_from, year_to, min_citations, work_type, work_type, is_peer_reviewed, is_peer_reviewed]
-
-        if q.strip():
-            import re
-            raw_q = q.strip()
-            # Clean string for FTS5 syntax safety
-            safe_words = re.findall(r'\w+', raw_q)
-            q_fts = " AND ".join(safe_words) if safe_words else raw_q
-            q_like = f"%{raw_q}%"
-            
-            q_where = " WHERE (p.id IN (SELECT id FROM papers_fts WHERE papers_fts MATCH ?) OR p.title LIKE ?) AND " + where_clauses.replace("WHERE ", "", 1)
-            params = [q_fts, q_like] + base_params
-            
+        for use_fts in (True, False):
+            where, params = _paper_filters(*args, use_fts=use_fts)
             try:
-                rows = db.execute(base_select + q_where + " ORDER BY p.citations DESC LIMIT ? OFFSET ?", params + [limit, offset]).fetchall()
-                total = db.execute(base_count + q_where, params).fetchone()[0]
-            except Exception:
-                # Fallback to standard LIKE search if FTS syntax fails
-                q_where_fallback = " WHERE p.title LIKE ? AND " + where_clauses.replace("WHERE ", "", 1)
-                params_fallback = [q_like] + base_params
-                rows = db.execute(base_select + q_where_fallback + " ORDER BY p.citations DESC LIMIT ? OFFSET ?", params_fallback + [limit, offset]).fetchall()
-                total = db.execute(base_count + q_where_fallback, params_fallback).fetchone()[0]
-        else:
-            rows = db.execute(base_select + where_clauses + " ORDER BY p.citations DESC LIMIT ? OFFSET ?", base_params + [limit, offset]).fetchall()
-            total = db.execute(base_count + where_clauses, base_params).fetchone()[0]
-
-        return {"total": total, "results": rows_to_list(rows)}
+                rows = db.execute(select + where + f" ORDER BY {order_by} LIMIT ? OFFSET ?", params + [limit, offset]).fetchall()
+                total = db.execute("SELECT COUNT(*) FROM papers p" + where, params).fetchone()[0]
+                break
+            except sqlite3.OperationalError:
+                if not use_fts:
+                    raise
+        return {"total": total, "results": rows_to_list(rows), "limit": limit, "offset": offset}
 
 
 @app.get("/api/export/papers")
 def export_papers(
     request: Request,
-    q: str = Query("", min_length=0),
+    q: str = Query("", max_length=300),
     topic: str = Query(""),
     institution: str = Query(""),
     funder: str = Query(""),
     author: str = Query(""),
-    year_from: int = Query(1990),
-    year_to: int = Query(YEAR_CEILING),
-    min_citations: int = Query(0),
+    year_from: int = Query(1990, ge=1800, le=2100),
+    year_to: int = Query(YEAR_CEILING, ge=1800, le=2100),
+    min_citations: int = Query(0, ge=0),
     work_type: str = Query(""),
-    is_peer_reviewed: str = Query("")
+    is_peer_reviewed: str = Query(""),
+    sort: str = Query("citations"),
 ):
     """Exports papers matching search criteria as a streaming CSV file with chunked generation."""
     limiter.check(request, "export_papers", max_requests=30, window_seconds=60)
-    
-    author_clean = author.strip()
-    author_like = f"%{author_clean}%" if author_clean else ""
-
-    base_select = """
+    order_by = SEARCH_SORTS.get(sort, SEARCH_SORTS["citations"])
+    select = f"""
         SELECT p.id, p.title, p.year, p.journal, p.doi, p.citations,
                p.topic_slug, p.work_type, p.is_peer_reviewed, p.open_access_status,
-               (SELECT GROUP_CONCAT(name, ', ') FROM (SELECT a2.name FROM paper_authors pa2 JOIN authors a2 ON pa2.author_id = a2.id WHERE pa2.paper_id = p.id ORDER BY pa2.position LIMIT 5)) as authors
+               {authors_sql(5)} as authors
         FROM papers p
     """
-
-    where_clauses = """
-        WHERE (? = '' OR p.topic_slug = ?)
-          AND (? = '' OR p.id IN (SELECT paper_id FROM paper_institutions WHERE institution_slug = ?))
-          AND (? = '' OR p.id IN (SELECT paper_id FROM funding_opportunities WHERE funder_name = ?))
-          AND (? = '' OR p.id IN (SELECT pa3.paper_id FROM paper_authors pa3 JOIN authors a3 ON pa3.author_id = a3.id WHERE a3.name LIKE ?))
-          AND (p.year IS NULL OR (p.year >= ? AND p.year <= ?))
-          AND (p.citations >= ?)
-          AND (? = '' OR p.work_type = ?)
-          AND (? = '' OR p.is_peer_reviewed = ?)
-    """
-    base_params = [topic, topic, institution, institution, funder, funder, author_clean, author_like, year_from, year_to, min_citations, work_type, work_type, is_peer_reviewed, is_peer_reviewed]
-
-    import re
-    raw_q = q.strip()
-    safe_words = re.findall(r'\w+', raw_q)
-    q_fts = " AND ".join(safe_words) if safe_words else raw_q
-    q_like = f"%{raw_q}%"
+    args = (topic, institution, funder, author, year_from, year_to, min_citations, work_type, is_peer_reviewed, q)
 
     def csv_generator():
         header_buf = io.StringIO()
-        writer = csv.writer(header_buf)
-        writer.writerow(["ID", "Title", "Year", "Journal", "DOI", "Citations", "Topic", "Work Type", "Peer Reviewed", "Open Access", "Authors"])
-        yield header_buf.getvalue()
+        csv.writer(header_buf).writerow(["ID", "Title", "Year", "Journal", "DOI", "Citations", "Topic", "Work Type", "Peer Reviewed", "Open Access", "Authors"])
+        yield "\ufeff" + header_buf.getvalue()
 
         with get_db() as db:
-            if raw_q:
-                q_where = " WHERE (p.id IN (SELECT id FROM papers_fts WHERE papers_fts MATCH ?) OR p.title LIKE ?) AND " + where_clauses.replace("WHERE ", "", 1)
-                params = [q_fts, q_like] + base_params
-                sql = base_select + q_where + " ORDER BY p.citations DESC"
+            cursor = None
+            for use_fts in (True, False):
+                where, params = _paper_filters(*args, use_fts=use_fts)
                 try:
-                    cursor = db.execute(sql, params)
-                except Exception:
-                    q_where_fallback = " WHERE p.title LIKE ? AND " + where_clauses.replace("WHERE ", "", 1)
-                    params_fallback = [q_like] + base_params
-                    cursor = db.execute(base_select + q_where_fallback + " ORDER BY p.citations DESC", params_fallback)
-            else:
-                params = base_params
-                sql = base_select + where_clauses + " ORDER BY p.citations DESC"
-                cursor = db.execute(sql, params)
-
+                    cursor = db.execute(select + where + f" ORDER BY {order_by}", params)
+                    break
+                except sqlite3.OperationalError:
+                    if not use_fts:
+                        raise
             while True:
                 rows = cursor.fetchmany(500)
                 if not rows:
@@ -398,9 +399,22 @@ def export_papers(
 
     return StreamingResponse(
         csv_generator(),
-        media_type="text/csv",
-        headers={"Content-Disposition": "attachment; filename=bau_papers_export.csv"}
+        media_type="text/csv; charset=utf-8",
+        headers={"Content-Disposition": "attachment; filename=scholarinsyt_papers_export.csv"}
     )
+
+
+def _json_list(raw) -> list:
+    """Parse a JSON array column defensively (malformed rows must not 500)."""
+    if not raw:
+        return []
+    try:
+        val = json.loads(raw)
+    except (TypeError, ValueError):
+        return [raw] if isinstance(raw, str) and raw.strip() not in ("", "null", "[]") else []
+    if isinstance(val, list):
+        return [v for v in val if v not in (None, "")]
+    return [val] if val else []
 
 
 # ─── Paper detail ─────────────────────────────────────────────────────
@@ -412,13 +426,21 @@ def paper_detail(paper_id: str):
         if not paper:
             raise HTTPException(404, "Paper not found")
         d = row_to_dict(paper)
-        d["findings"] = json.loads(d.get("findings") or "[]")
-        d["research_gaps"] = json.loads(d.get("research_gaps") or "[]")
+        d["findings"] = _json_list(d.get("findings"))
+        d["research_gaps"] = _json_list(d.get("research_gaps"))
 
         d["authors"] = rows_to_list(db.execute("""
-            SELECT a.name FROM paper_authors pa JOIN authors a ON pa.author_id = a.id
+            SELECT a.id, a.name FROM paper_authors pa JOIN authors a ON pa.author_id = a.id
             WHERE pa.paper_id = ? ORDER BY pa.position
         """, (paper_id,)).fetchall())
+
+        d["institutions"] = rows_to_list(db.execute("""
+            SELECT i.slug, i.name FROM paper_institutions pi JOIN institutions i ON i.slug = pi.institution_slug
+            WHERE pi.paper_id = ?
+        """, (paper_id,)).fetchall())
+
+        topic = db.execute("SELECT name FROM topics WHERE slug = ?", (d.get("topic_slug"),)).fetchone()
+        d["topic_name"] = topic[0] if topic else None
 
         d["commercialization_opportunities"] = rows_to_list(db.execute(
             "SELECT co.* FROM commercialization_opps co JOIN commercialization_opp_papers cop ON co.id = cop.opp_id WHERE cop.paper_id=?", (paper_id,)
@@ -439,6 +461,10 @@ def paper_detail(paper_id: str):
 
 @app.get("/api/institutions")
 def institutions():
+    return get_or_compute(("institutions",), AGG_TTL, _compute_institutions)
+
+
+def _compute_institutions():
     with get_db() as db:
         query = """
         WITH inst_papers AS (
@@ -490,54 +516,56 @@ def institutions():
 @app.get("/api/institutions/{slug}")
 def institution_detail(slug: str):
     with get_db() as db:
-        inst = db.execute("SELECT * FROM institutions WHERE slug=?", (slug,)).fetchone()
-        if not inst:
+        if not db.execute("SELECT 1 FROM institutions WHERE slug=?", (slug,)).fetchone():
             raise HTTPException(404, "Institution not found")
-        
-        d = row_to_dict(inst)
-        
-        # General stats
+    return get_or_compute(("institution_detail", slug), AGG_TTL, lambda: _compute_institution_detail(slug))
+
+
+def _compute_institution_detail(slug: str):
+    with get_db() as db:
+        d = row_to_dict(db.execute("SELECT * FROM institutions WHERE slug=?", (slug,)).fetchone())
+
         stats = db.execute("""
-            SELECT 
-                COUNT(DISTINCT p.id) as total_papers,
-                SUM(p.citations) as total_citations,
-                (SELECT COUNT(DISTINCT co.id) 
-                 FROM commercialization_opps co 
-                 JOIN commercialization_opp_papers cop ON co.id = cop.opp_id 
-                 JOIN paper_institutions pi2 ON cop.paper_id = pi2.paper_id 
-                 WHERE pi2.institution_slug = ?) as total_opportunities
+            SELECT COUNT(DISTINCT p.id) as total_papers,
+                   COALESCE(SUM(p.citations), 0) as total_citations,
+                   COUNT(DISTINCT p.topic_slug) as topic_count
             FROM paper_institutions pi
             JOIN papers p ON pi.paper_id = p.id
             WHERE pi.institution_slug = ?
-        """, (slug, slug)).fetchone()
-        
+        """, (slug,)).fetchone()
         d.update(row_to_dict(stats))
-        
-        # Yearly publications
-        yearly = db.execute("""
+        d["total_opportunities"] = db.execute("""
+            SELECT COUNT(DISTINCT cop.opp_id)
+            FROM paper_institutions pi
+            JOIN commercialization_opp_papers cop ON cop.paper_id = pi.paper_id
+            WHERE pi.institution_slug = ?
+        """, (slug,)).fetchone()[0]
+        d["researcher_count"] = db.execute("""
+            SELECT COUNT(DISTINCT pa.author_id)
+            FROM paper_institutions pi JOIN paper_authors pa ON pa.paper_id = pi.paper_id
+            WHERE pi.institution_slug = ?
+        """, (slug,)).fetchone()[0]
+
+        d["yearly"] = rows_to_list(db.execute("""
             SELECT p.year, COUNT(*) as count
             FROM paper_institutions pi
             JOIN papers p ON pi.paper_id = p.id
-            WHERE pi.institution_slug = ? AND p.year IS NOT NULL
+            WHERE pi.institution_slug = ? AND p.year IS NOT NULL AND p.year >= 1990 AND p.year <= ?
             GROUP BY p.year ORDER BY p.year
-        """, (slug,)).fetchall()
-        d["yearly"] = rows_to_list(yearly)
-        
-        # Top topics
-        topics_dist = db.execute("""
-            SELECT p.topic_slug as slug, t.name, COUNT(*) as total_papers, SUM(p.citations) as total_citations
+        """, (slug, YEAR_CEILING)).fetchall())
+
+        d["topics"] = rows_to_list(db.execute("""
+            SELECT p.topic_slug as slug, t.name, COUNT(*) as total_papers, COALESCE(SUM(p.citations), 0) as total_citations
             FROM paper_institutions pi
             JOIN papers p ON pi.paper_id = p.id
             LEFT JOIN topics t ON p.topic_slug = t.slug
             WHERE pi.institution_slug = ? AND p.topic_slug IS NOT NULL
             GROUP BY p.topic_slug
-            ORDER BY total_papers DESC LIMIT 10
-        """, (slug,)).fetchall()
-        d["topics"] = rows_to_list(topics_dist)
-        
-        # Top scholars
-        scholars_list = db.execute("""
-            SELECT a.id, a.name, COUNT(DISTINCT pi.paper_id) as inst_papers, SUM(p.citations) as inst_citations,
+            ORDER BY total_papers DESC LIMIT 12
+        """, (slug,)).fetchall())
+
+        d["top_scholars"] = rows_to_list(db.execute("""
+            SELECT a.id, a.name, COUNT(DISTINCT pi.paper_id) as inst_papers, COALESCE(SUM(p.citations), 0) as inst_citations,
                    ss.total_papers, ss.total_citations, ss.h_index
             FROM paper_institutions pi
             JOIN papers p ON pi.paper_id = p.id
@@ -546,74 +574,106 @@ def institution_detail(slug: str):
             LEFT JOIN scholar_stats ss ON a.id = ss.author_id
             WHERE pi.institution_slug = ?
             GROUP BY a.id
-            ORDER BY inst_citations DESC LIMIT 10
-        """, (slug,)).fetchall()
-        d["top_scholars"] = rows_to_list(scholars_list)
-        
-        # Commercialization opportunities
-        business_opps = db.execute("""
-            SELECT co.type, co.idea, co.feasibility, co.impact, p.title as paper_title, p.id as paper_id
+            ORDER BY inst_citations DESC LIMIT 12
+        """, (slug,)).fetchall())
+
+        d["business_opps"] = rows_to_list(db.execute("""
+            SELECT co.id, co.type, co.idea, co.feasibility, co.impact, p.title as paper_title, p.id as paper_id
             FROM paper_institutions pi
             JOIN papers p ON pi.paper_id = p.id
             JOIN commercialization_opp_papers cop ON p.id = cop.paper_id
             JOIN commercialization_opps co ON cop.opp_id = co.id
             WHERE pi.institution_slug = ?
-            ORDER BY co.feasibility = 'High' DESC, co.impact = 'High' DESC
-        """, (slug,)).fetchall()
-        d["business_opps"] = rows_to_list(business_opps)
-        
-        # Top papers
-        papers_list = db.execute("""
-            SELECT p.id, p.title, p.year, p.citations, p.journal, p.summary,
-                   GROUP_CONCAT(a.name, ', ' ORDER BY pa.position) as authors
+            ORDER BY co.feasibility = 'High' DESC, co.impact = 'High' DESC, p.citations DESC
+            LIMIT 24
+        """, (slug,)).fetchall())
+
+        d["papers"] = rows_to_list(db.execute(f"""
+            SELECT p.id, p.title, p.year, p.citations, p.journal, p.summary, {authors_sql(5)} as authors
             FROM paper_institutions pi
             JOIN papers p ON pi.paper_id = p.id
-            LEFT JOIN paper_authors pa ON p.id = pa.paper_id AND pa.position < 5
-            LEFT JOIN authors a ON pa.author_id = a.id
             WHERE pi.institution_slug = ?
-            GROUP BY p.id ORDER BY p.citations DESC
-        """, (slug,)).fetchall()
-        d["papers"] = rows_to_list(papers_list)
-        
+            ORDER BY p.citations DESC LIMIT 25
+        """, (slug,)).fetchall())
+        d["papers_total"] = d.get("total_papers") or 0
         return d
+
+
+@app.get("/api/institutions/{slug}/papers")
+def institution_papers(
+    slug: str,
+    q: str = Query("", max_length=200),
+    sort: str = Query("citations"),
+    limit: int = Query(25, ge=1, le=100),
+    offset: int = Query(0, ge=0),
+):
+    """Paginated research corpus of one institution (the detail payload only carries the top 25)."""
+    order_by = SEARCH_SORTS.get(sort, SEARCH_SORTS["citations"])
+    with get_db() as db:
+        if not db.execute("SELECT 1 FROM institutions WHERE slug=?", (slug,)).fetchone():
+            raise HTTPException(404, "Institution not found")
+        where = "WHERE pi.institution_slug = ?"
+        params: list = [slug]
+        if q.strip():
+            where += " AND p.title LIKE ?"
+            params.append(f"%{q.strip()}%")
+        total = db.execute(f"SELECT COUNT(*) FROM paper_institutions pi JOIN papers p ON p.id = pi.paper_id {where}", params).fetchone()[0]
+        rows = db.execute(f"""
+            SELECT p.id, p.title, p.year, p.citations, p.journal, p.summary, {authors_sql(5)} as authors
+            FROM paper_institutions pi JOIN papers p ON p.id = pi.paper_id
+            {where}
+            ORDER BY {order_by} LIMIT ? OFFSET ?
+        """, params + [limit, offset]).fetchall()
+        return {"total": total, "results": rows_to_list(rows), "limit": limit, "offset": offset}
 
 
 # ─── Topics ───────────────────────────────────────────────────────────
 
 @app.get("/api/topics")
 def topics():
+    return get_or_compute(("topics",), AGG_TTL, _compute_topics)
+
+
+def _compute_topics():
     with get_db() as db:
-        # Compute all stats LIVE from the actual papers table.
-        # topic_stats is a stale cache built only from the topic-pipeline and misses
-        # institute-pipeline papers that also carry a topic_slug — causing ~50% undercount.
+        # Compute all stats LIVE from the papers table (topic_stats is a stale
+        # cache that misses institute-pipeline papers).  Aggregates are built
+        # once in CTEs: per-topic correlated subqueries took ~10s in total.
         rows = db.execute("""
-            SELECT
-                t.slug, t.name, t.group_code,
-                COUNT(p.id) AS total_papers,
-                COALESCE(SUM(p.citations), 0) AS total_citations,
-                ROUND(COALESCE(CAST(SUM(p.citations) AS REAL) / NULLIF(COUNT(p.id), 0), 0), 2) AS avg_citations,
-                MIN(p.year) AS year_min,
-                MAX(p.year) AS year_max,
-                COALESCE(SUM(
-                    CASE WHEN p.research_gaps IS NOT NULL
-                              AND p.research_gaps != '[]'
-                              AND p.research_gaps != 'null'
-                         THEN json_array_length(p.research_gaps)
-                         ELSE 0 END
-                ), 0) AS gap_count,
-                (
-                    SELECT COUNT(*) FROM commercialization_opps co
-                    JOIN commercialization_opp_papers cop ON co.id = cop.opp_id JOIN papers cp ON cop.paper_id = cp.id
-                    WHERE cp.topic_slug = t.slug
-                ) AS biz_idea_count,
-                (
-                    SELECT COUNT(*) FROM commercialization_opps co
-                    JOIN commercialization_opp_papers cop ON co.id = cop.opp_id JOIN papers cp ON cop.paper_id = cp.id
-                    WHERE cp.topic_slug = t.slug AND co.type = 'SaaS platform'
-                ) AS saas_idea_count
+            WITH paper_agg AS (
+                SELECT topic_slug,
+                       COUNT(*) AS total_papers,
+                       COALESCE(SUM(citations), 0) AS total_citations,
+                       MIN(year) AS year_min,
+                       MAX(year) AS year_max,
+                       COALESCE(SUM(CASE WHEN research_gaps IS NOT NULL
+                                          AND research_gaps NOT IN ('[]', 'null', '')
+                                          AND json_valid(research_gaps)
+                                     THEN json_array_length(research_gaps) ELSE 0 END), 0) AS gap_count
+                FROM papers WHERE topic_slug IS NOT NULL
+                GROUP BY topic_slug
+            ),
+            biz AS (
+                SELECT p.topic_slug,
+                       COUNT(*) AS biz_idea_count,
+                       SUM(CASE WHEN co.type = 'SaaS platform' THEN 1 ELSE 0 END) AS saas_idea_count
+                FROM commercialization_opp_papers cop
+                JOIN papers p ON p.id = cop.paper_id
+                JOIN commercialization_opps co ON co.id = cop.opp_id
+                WHERE p.topic_slug IS NOT NULL
+                GROUP BY p.topic_slug
+            )
+            SELECT t.slug, t.name, t.group_code,
+                   COALESCE(pa.total_papers, 0) AS total_papers,
+                   COALESCE(pa.total_citations, 0) AS total_citations,
+                   ROUND(COALESCE(CAST(pa.total_citations AS REAL) / NULLIF(pa.total_papers, 0), 0), 2) AS avg_citations,
+                   pa.year_min, pa.year_max,
+                   COALESCE(pa.gap_count, 0) AS gap_count,
+                   COALESCE(b.biz_idea_count, 0) AS biz_idea_count,
+                   COALESCE(b.saas_idea_count, 0) AS saas_idea_count
             FROM topics t
-            LEFT JOIN papers p ON p.topic_slug = t.slug
-            GROUP BY t.slug
+            LEFT JOIN paper_agg pa ON pa.topic_slug = t.slug
+            LEFT JOIN biz b ON b.topic_slug = t.slug
             ORDER BY total_papers DESC
         """).fetchall()
 
@@ -650,9 +710,17 @@ def topics():
 @app.get("/api/topics/{slug}")
 def topic_detail(slug: str):
     with get_db() as db:
-        topic = db.execute("SELECT * FROM topics WHERE slug = ?", (slug,)).fetchone()
-        if not topic:
+        if not db.execute("SELECT 1 FROM topics WHERE slug = ?", (slug,)).fetchone():
             raise HTTPException(404, "Topic not found")
+    return get_or_compute(("topic_detail", slug), AGG_TTL, lambda: _compute_topic_detail(slug))
+
+
+TOPIC_GAP_LIMIT = 120
+
+
+def _compute_topic_detail(slug: str):
+    with get_db() as db:
+        topic = db.execute("SELECT * FROM topics WHERE slug = ?", (slug,)).fetchone()
         d = row_to_dict(topic)
 
         # Compute live stats from actual papers table (topic_stats is a stale cache)
@@ -665,13 +733,13 @@ def topic_detail(slug: str):
                 MAX(p.year) AS year_max,
                 COALESCE(SUM(
                     CASE WHEN p.research_gaps IS NOT NULL
-                              AND p.research_gaps != '[]'
-                              AND p.research_gaps != 'null'
+                              AND p.research_gaps NOT IN ('[]', 'null', '')
+                              AND json_valid(p.research_gaps)
                          THEN json_array_length(p.research_gaps) ELSE 0 END
                 ), 0) AS gap_count,
-                (SELECT COUNT(*) FROM commercialization_opps co2
-                 JOIN commercialization_opp_papers cop ON co2.id = cop.opp_id JOIN papers cp ON cop.paper_id = cp.id
-                 WHERE cp.topic_slug = p.topic_slug AND p.topic_slug = ?) AS biz_idea_count
+                (SELECT COUNT(*) FROM commercialization_opp_papers cop
+                 JOIN papers cp ON cop.paper_id = cp.id
+                 WHERE cp.topic_slug = ?) AS biz_idea_count
             FROM papers p
             WHERE p.topic_slug = ?
         """, (slug, slug)).fetchone()
@@ -684,16 +752,17 @@ def topic_detail(slug: str):
             d["gap_count"] = live_stats["gap_count"]
             d["biz_idea_count"] = live_stats["biz_idea_count"]
 
-        d["papers"] = rows_to_list(db.execute("""
-            SELECT p.id, p.title, p.year, p.citations, p.journal, p.summary,
+        # Summaries are trimmed: the table only shows a 2-line preview, and full
+        # summaries made the payload ~1.7MB for the largest topics.
+        d["papers"] = rows_to_list(db.execute(f"""
+            SELECT p.id, p.title, p.year, p.citations, p.journal,
+                   CASE WHEN LENGTH(p.summary) > 280 THEN SUBSTR(p.summary, 1, 277) || '...' ELSE p.summary END AS summary,
                    p.work_type, p.is_peer_reviewed, p.open_access_status,
-                   GROUP_CONCAT(a.name, ', ' ORDER BY pa.position) as authors,
+                   {authors_sql(5)} as authors,
                    (SELECT GROUP_CONCAT(sm.method_name, '||') FROM statistical_methods sm WHERE sm.paper_id = p.id) as methods
             FROM papers p
-            LEFT JOIN paper_authors pa ON p.id = pa.paper_id AND pa.position < 5
-            LEFT JOIN authors a ON pa.author_id = a.id
             WHERE p.topic_slug = ?
-            GROUP BY p.id ORDER BY p.citations DESC
+            ORDER BY p.citations DESC
         """, (slug,)).fetchall())
 
         d["top_authors"] = rows_to_list(db.execute("""
@@ -783,26 +852,28 @@ def topic_detail(slug: str):
         d["business_opps"] = []
 
         top_gaps_raw = db.execute("""
-            SELECT p.title as paper_title, p.research_gaps
+            SELECT p.id as paper_id, p.title as paper_title, p.research_gaps, p.citations
             FROM papers p
             WHERE p.topic_slug = ? AND p.research_gaps IS NOT NULL AND p.research_gaps != '[]'
+            ORDER BY COALESCE(p.citations, 0) DESC
         """, (slug,)).fetchall()
 
         top_gaps = []
+        total_gaps = 0
         for row in top_gaps_raw:
-            try:
-                import json
-                gaps = json.loads(row["research_gaps"] or "[]")
-                for g in gaps:
-                    if g.strip():
-                        top_gaps.append({
-                            "gap_description": g.strip(),
-                            "paper_title": row["paper_title"]
-                        })
-            except Exception:
-                pass
+            for g in _json_list(row["research_gaps"]):
+                if not isinstance(g, str) or not g.strip():
+                    continue
+                total_gaps += 1
+                if len(top_gaps) < TOPIC_GAP_LIMIT:
+                    top_gaps.append({
+                        "gap_description": g.strip(),
+                        "paper_title": row["paper_title"],
+                        "paper_id": row["paper_id"],
+                    })
 
         d["top_gaps"] = top_gaps
+        d["gaps_total"] = total_gaps
 
         return d
 
@@ -813,10 +884,10 @@ def topic_detail(slug: str):
 def scholars(
     sort: str = Query("total_citations"),
     dir: str = Query("desc"),
-    limit: int = Query(200, le=2000),
-    offset: int = Query(0),
-    search: str = Query(""),
-    bau_only: int = Query(0),  # 1 = show only BAU faculty
+    limit: int = Query(200, ge=1, le=2000),
+    offset: int = Query(0, ge=0),
+    search: str = Query("", max_length=200),
+    bau_only: int = Query(0, ge=0, le=1),  # 1 = show only BAU faculty
     institution: str = Query(None), # filter by specific institution slug
     topic: str = Query(""), # filter by specific topic slug
 ):
@@ -1054,9 +1125,10 @@ def scholar_detail(author_id: int):
 
 @app.get("/api/trends")
 def trends(institution: str = Query("")):
-    # Resolve FastAPI's Query wrapper when calling programmatically
-    inst_val = institution.default if hasattr(institution, "default") else institution
+    return get_or_compute(("trends", institution), AGG_TTL, lambda: _compute_trends(institution))
 
+
+def _compute_trends(inst_val: str):
     with get_db() as db:
         if inst_val:
             join_clause = "JOIN paper_institutions pi ON p.id = pi.paper_id"
@@ -1147,7 +1219,7 @@ def trends(institution: str = Query("")):
 
 @app.get("/api/business")
 def business(
-    q: str = Query(""),
+    q: str = Query("", max_length=200),
     feasibility: str = Query(""),
     opp_type: str = Query(""),
     impact: str = Query(""),
@@ -1157,14 +1229,21 @@ def business(
     min_papers: int = Query(0),
     sort: str = Query("relevance"),
     dir: str = Query("desc"),
-    page: int = Query(None),
-    limit: int = Query(50, le=200),
-    offset: int = Query(None)
+    page: Optional[int] = Query(None, ge=1, le=100000),
+    limit: int = Query(50, ge=1, le=200),
+    offset: Optional[int] = Query(None, ge=0)
 ):
     if offset is not None and (page is None or page == 1):
-        page = (offset // limit) + 1 if limit > 0 else 1
+        page = (offset // limit) + 1
     elif page is None:
         page = 1
+    key = ("business", q.strip(), feasibility, opp_type, impact, topic, year_min, year_max, min_papers,
+           sort.lower(), dir.lower(), page, limit)
+    return get_or_compute(key, AGG_TTL, lambda: _compute_business(
+        q, feasibility, opp_type, impact, topic, year_min, year_max, min_papers, sort, dir, page, limit))
+
+
+def _compute_business(q, feasibility, opp_type, impact, topic, year_min, year_max, min_papers, sort, dir, page, limit):
     offset = (page - 1) * limit
     with get_db() as db:
         where_clauses = [
@@ -1196,7 +1275,16 @@ def business(
             ''')
             params.extend(paper_params)
 
-        if q.strip():
+        match = fts_query(q)
+        if match and table_exists("opps_fts"):
+            # Idea text / customers / revenue / tech via FTS, plus origin-paper titles.
+            where_clauses.append(
+                "(co.id IN (SELECT rowid FROM opps_fts WHERE opps_fts MATCH ?)"
+                " OR co.id IN (SELECT cop2.opp_id FROM commercialization_opp_papers cop2"
+                "  WHERE cop2.paper_id IN (SELECT id FROM papers_fts WHERE papers_fts MATCH ?)))"
+            )
+            params.extend([match, f"title : ({match})"])
+        elif match:  # read-only DB without opps_fts: slower LIKE fallback
             where_clauses.append("(co.idea LIKE ? OR co.revenue_model LIKE ? OR EXISTS (SELECT 1 FROM commercialization_opp_papers cop2 JOIN papers p2 ON cop2.paper_id = p2.id WHERE cop2.opp_id = co.id AND p2.title LIKE ?))")
             q_like = f"%{q.strip()}%"
             params.extend([q_like, q_like, q_like])
@@ -1228,32 +1316,24 @@ def business(
                    (SELECT COUNT(*) FROM commercialization_opp_papers cop3 WHERE cop3.opp_id = co.id) as paper_count
             FROM commercialization_opps co
             WHERE {where_sql}
-            ORDER BY {order_by}
+            ORDER BY {order_by}, co.id DESC
             LIMIT ? OFFSET ?
         ''', (*params, limit, offset)).fetchall()
 
-        total = db.execute(f'''
-            SELECT COUNT(*) FROM commercialization_opps co
-            WHERE {where_sql}
-        ''', params).fetchone()[0]
+        def facet_counts():
+            # Facets + total only depend on the filters, not the page: cache them.
+            total = db.execute(f"SELECT COUNT(*) FROM commercialization_opps co WHERE {where_sql}", params).fetchone()[0]
+            facets = {}
+            for col in ("type", "impact", "feasibility"):
+                facets[col] = rows_to_list(db.execute(f'''
+                    SELECT co.{col} AS {col}, COUNT(*) as count FROM commercialization_opps co
+                    WHERE {where_sql} AND co.{col} != \'\'
+                    GROUP BY co.{col} ORDER BY count DESC
+                ''', params).fetchall())
+            return total, facets
 
-        type_counts = db.execute(f'''
-            SELECT co.type, COUNT(*) as count FROM commercialization_opps co
-            WHERE {where_sql} AND co.type != '' 
-            GROUP BY co.type ORDER BY count DESC
-        ''', params).fetchall()
-
-        impact_counts = db.execute(f'''
-            SELECT co.impact, COUNT(*) as count FROM commercialization_opps co
-            WHERE {where_sql} AND co.impact != '' 
-            GROUP BY co.impact ORDER BY count DESC
-        ''', params).fetchall()
-
-        feasibility_counts = db.execute(f'''
-            SELECT co.feasibility, COUNT(*) as count FROM commercialization_opps co
-            WHERE {where_sql} AND co.feasibility != '' 
-            GROUP BY co.feasibility ORDER BY count DESC
-        ''', params).fetchall()
+        total, facets = get_or_compute(("business_facets", where_sql, tuple(params)), AGG_TTL, facet_counts)
+        type_counts, impact_counts, feasibility_counts = facets["type"], facets["impact"], facets["feasibility"]
 
         # Transform rows to list of dicts to manipulate
         results_list = [dict(r) for r in rows]
@@ -1289,31 +1369,27 @@ def business(
             ''', opp_ids).fetchall()
             mappings_by_opp = {row['opp_id']: dict(row) for row in mapping_query}
 
-            # 3. Fetch closely relevant ideas for all opps
-            opp_types = list(set([r['type'] for r in results_list if r['type']]))
-            relevant_ideas_by_type = {}
-            if opp_types:
-                type_placeholders = ",".join("?" for _ in opp_types)
-                rel_ideas = db.execute(f'''
-                    SELECT id, type, idea
-                    FROM commercialization_opps
-                    WHERE type IN ({type_placeholders})
-                ''', opp_types).fetchall()
-                
-                for row in rel_ideas:
-                    t = row['type']
-                    if t not in relevant_ideas_by_type:
-                        relevant_ideas_by_type[t] = []
-                    relevant_ideas_by_type[t].append({"id": row['id'], "idea": row['idea']})
-                    
+            # 3. Closely related ideas = other ideas extracted from the SAME origin
+            #    papers (previously: the first 3 ideas of the same *type*, which
+            #    loaded every idea of that type — up to ~30k rows — per request).
+            related_rows = db.execute(f'''
+                SELECT cop.opp_id AS src, co2.id, co2.type, co2.idea
+                FROM commercialization_opp_papers cop
+                JOIN commercialization_opp_papers cop2 ON cop2.paper_id = cop.paper_id AND cop2.opp_id != cop.opp_id
+                JOIN commercialization_opps co2 ON co2.id = cop2.opp_id
+                WHERE cop.opp_id IN ({placeholders})
+            ''', opp_ids).fetchall()
+            related_by_opp = {}
+            for row in related_rows:
+                bucket = related_by_opp.setdefault(row['src'], [])
+                if len(bucket) < 3 and all(b['id'] != row['id'] for b in bucket):
+                    bucket.append({"id": row['id'], "type": row['type'], "idea": row['idea']})
+
             # 4. Attach back to results
             for r in results_list:
                 r['papers'] = papers_by_opp.get(r['id'], [])
                 r['product_mapping'] = mappings_by_opp.get(r['id'])
-                r['relevant_ideas'] = []
-                if r['type'] in relevant_ideas_by_type:
-                    candidates = [i for i in relevant_ideas_by_type[r['type']] if i['id'] != r['id']]
-                    r['relevant_ideas'] = candidates[:3]
+                r['relevant_ideas'] = related_by_opp.get(r['id'], [])
 
         return {
             "total": total,
@@ -1332,8 +1408,13 @@ def business(
 def research_tools_ecosystem(
     domain: str = Query(""),
     tier: str = Query(""),
-    q: str = Query("")
+    q: str = Query("", max_length=200)
 ):
+    return get_or_compute(("rt_ecosystem", domain, tier, q.strip()), AGG_TTL,
+                          lambda: _compute_research_tools_ecosystem(domain, tier, q))
+
+
+def _compute_research_tools_ecosystem(domain: str, tier: str, q: str):
     with get_db() as db:
         # Get domains with summary metrics
         domains_rows = db.execute('''
@@ -1445,8 +1526,8 @@ def research_tools_product_detail(
     slug_or_id: str,
     q: str = Query(""),
     status: str = Query(""),
-    page: int = Query(1),
-    limit: int = Query(20, le=100)
+    page: int = Query(1, ge=1, le=100000),
+    limit: int = Query(20, ge=1, le=100)
 ):
     with get_db() as db:
         prod = db.execute('''
@@ -1583,8 +1664,8 @@ def research_tools_traceability(
     domain_id: str = Query(""),
     product_id: str = Query(""),
     tier: str = Query(""),
-    page: int = Query(1),
-    limit: int = Query(50, le=200)
+    page: int = Query(1, ge=1, le=100000),
+    limit: int = Query(50, ge=1, le=200)
 ):
     with get_db() as db:
         where_clauses = ["1=1"]
@@ -1675,15 +1756,41 @@ def research_tools_traceability(
         }
 
 class MergeRequest(BaseModel):
-    opp_ids: List[int]
+    opp_ids: List[int] = Field(..., max_length=10)
+
+
+def _parse_llm_json(text: str) -> dict:
+    """Parse JSON from an LLM reply, tolerating ```json fences and leading prose."""
+    raw = (text or "").strip()
+    fenced = re.search(r"```(?:json)?\s*(\{.*\})\s*```", raw, re.S)
+    if fenced:
+        raw = fenced.group(1)
+    elif not raw.startswith("{"):
+        brace = re.search(r"\{.*\}", raw, re.S)
+        if brace:
+            raw = brace.group(0)
+    data = json.loads(raw)
+    if not isinstance(data, dict):
+        raise ValueError("LLM did not return a JSON object")
+    return data
+
+
+def _as_text(value) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, (list, tuple)):
+        return "; ".join(str(v) for v in value)
+    return str(value)
+
 
 @app.post("/api/business/merge", dependencies=[Depends(require_api_key)])
 def merge_business_ideas(req: MergeRequest, request: Request):
+    req.opp_ids = list(dict.fromkeys(req.opp_ids))  # de-duplicate, keep order
     if len(req.opp_ids) < 2:
-        raise HTTPException(400, "Need at least 2 ideas to merge.")
-    
+        raise HTTPException(400, "Need at least 2 distinct ideas to merge.")
+
     limiter.check(request, "business_merge", max_requests=10, window_seconds=60)
-        
+
     placeholders = ",".join("?" for _ in req.opp_ids)
     
     # Phase 1: Read source ideas (released immediately, no lock contention during LLM call)
@@ -1694,8 +1801,8 @@ def merge_business_ideas(req: MergeRequest, request: Request):
             WHERE id IN ({placeholders})
         ''', req.opp_ids).fetchall()
         
-        if not ideas:
-            raise HTTPException(404, "No ideas found for the given IDs.")
+        if len(ideas) < 2:
+            raise HTTPException(404, "At least two of the given idea IDs must exist.")
             
         ideas_text = []
         types = set()
@@ -1727,11 +1834,12 @@ def merge_business_ideas(req: MergeRequest, request: Request):
             user_prompt=prompt,
             response_format="application/json"
         )
-        merged = json.loads(response_text)
+        merged = _parse_llm_json(response_text)
     except Exception as e:
-        raise HTTPException(500, f"Error calling LLM provider: {str(e)}")
-        
-    primary_type = list(types)[0] if types else "Technology"
+        raise HTTPException(502, f"Error calling LLM provider: {str(e)}")
+
+    primary_type = sorted(types)[0] if types else "Technology"
+    valid_ratings = {"High", "Medium", "Low"}
     
     # Phase 3: Atomic write transaction
     with get_db() as db:
@@ -1742,12 +1850,12 @@ def merge_business_ideas(req: MergeRequest, request: Request):
                 VALUES (?, ?, ?, ?, ?, ?, ?)
             ''', (
                 primary_type,
-                merged.get("idea", ""),
-                merged.get("target_customers", ""),
-                merged.get("revenue_model", ""),
-                merged.get("tech_stack", ""),
-                merged.get("feasibility", "Medium"),
-                merged.get("impact", "Medium")
+                _as_text(merged.get("idea")),
+                _as_text(merged.get("target_customers")),
+                _as_text(merged.get("revenue_model")),
+                _as_text(merged.get("tech_stack")),
+                merged.get("feasibility") if merged.get("feasibility") in valid_ratings else "Medium",
+                merged.get("impact") if merged.get("impact") in valid_ratings else "Medium",
             ))
             new_id = cursor.lastrowid
             
@@ -1761,6 +1869,8 @@ def merge_business_ideas(req: MergeRequest, request: Request):
             db.execute(f"DELETE FROM commercialization_opps WHERE id IN ({placeholders})", req.opp_ids)
             
             db.commit()
+            from api.cache import clear as clear_cache
+            clear_cache()
             return {"status": "success", "new_id": new_id, "merged_idea": merged}
         except Exception as exc:
             db.rollback()
@@ -1850,9 +1960,14 @@ def gaps(
     group: str = Query(""),
     sort: str = Query("citations"),
     dir: str = Query("desc"),
-    limit: int = Query(24, le=100),
-    offset: int = Query(0),
+    limit: int = Query(24, ge=1, le=100),
+    offset: int = Query(0, ge=0),
 ):
+    return get_or_compute(("gaps", topic, group, sort, dir.lower(), limit, offset), AGG_TTL,
+                          lambda: _compute_gaps(topic, group, sort, dir, limit, offset))
+
+
+def _compute_gaps(topic: str, group: str, sort: str, dir: str, limit: int, offset: int):
     with get_db() as db:
         sort_map = {
             "year": "COALESCE(p.year, 0)",
@@ -1863,7 +1978,7 @@ def gaps(
         where_sql = """
             FROM papers p
             JOIN topics t ON p.topic_slug = t.slug
-            WHERE p.research_gaps IS NOT NULL AND p.research_gaps != '[]'
+            WHERE p.research_gaps IS NOT NULL AND p.research_gaps NOT IN ('[]', 'null', '')
               AND (? = '' OR t.group_code = ?)
               AND (? = '' OR p.topic_slug = ?)
         """
@@ -1888,14 +2003,14 @@ def gaps(
         group_rows = db.execute("""
             SELECT t.group_code, COUNT(p.id) AS paper_count
             FROM papers p JOIN topics t ON p.topic_slug = t.slug
-            WHERE p.research_gaps IS NOT NULL AND p.research_gaps != '[]'
+            WHERE p.research_gaps IS NOT NULL AND p.research_gaps NOT IN ('[]', 'null', '')
             GROUP BY t.group_code
             ORDER BY paper_count DESC
         """).fetchall()
         topic_rows = db.execute("""
             SELECT t.slug, t.name, t.group_code, COUNT(p.id) AS paper_count
             FROM papers p JOIN topics t ON p.topic_slug = t.slug
-            WHERE p.research_gaps IS NOT NULL AND p.research_gaps != '[]'
+            WHERE p.research_gaps IS NOT NULL AND p.research_gaps NOT IN ('[]', 'null', '')
               AND (? = '' OR t.group_code = ?)
             GROUP BY t.slug, t.name, t.group_code
             ORDER BY t.name ASC
@@ -1904,11 +2019,7 @@ def gaps(
         papers = []
         total_gaps = 0
         for row in rows:
-            try:
-                parsed = json.loads(row["research_gaps"] or "[]")
-            except (json.JSONDecodeError, TypeError):
-                parsed = []
-            gaps_list = [g.strip() for g in parsed if isinstance(g, str) and g.strip()]
+            gaps_list = [g.strip() for g in _json_list(row["research_gaps"]) if isinstance(g, str) and g.strip()]
             if not gaps_list:
                 continue
             total_gaps += len(gaps_list)
@@ -1943,7 +2054,11 @@ def gaps(
 # ─── Funding ──────────────────────────────────────────────────────────
 
 @app.get("/api/funding")
-def funding(limit: int = Query(50, le=200), offset: int = Query(0), search: str = Query("")):
+def funding(limit: int = Query(50, ge=1, le=200), offset: int = Query(0, ge=0), search: str = Query("", max_length=200)):
+    return get_or_compute(("funding", limit, offset, search.strip()), AGG_TTL, lambda: _compute_funding(limit, offset, search))
+
+
+def _compute_funding(limit: int, offset: int, search: str):
     with get_db() as db:
         if search.strip():
             where = "WHERE funder_name LIKE ? AND funder_name != ''"
@@ -1993,7 +2108,11 @@ def funding(limit: int = Query(50, le=200), offset: int = Query(0), search: str 
         }
 
 @app.get("/api/strategic-roi")
-def strategic_roi(limit: int = Query(50, le=200)):
+def strategic_roi(limit: int = Query(50, ge=1, le=200)):
+    return get_or_compute(("strategic_roi", limit), AGG_TTL, lambda: _compute_strategic_roi(limit))
+
+
+def _compute_strategic_roi(limit: int):
     with get_db() as db:
         # Cross-Dimensional ROI: Citations per Funder
         roi_stats = db.execute("""
@@ -2029,12 +2148,17 @@ def strategic_roi(limit: int = Query(50, le=200)):
 @app.get("/api/methods")
 def methods(
     group: str = Query("libraries"),
-    limit: int = Query(50, le=200),
-    offset: int = Query(0),
-    search: str = Query(""),
+    limit: int = Query(50, ge=1, le=200),
+    offset: int = Query(0, ge=0),
+    search: str = Query("", max_length=200),
     sort: str = Query("count"),
     dir: str = Query("desc")
 ):
+    return get_or_compute(("methods", group.lower(), limit, offset, search.strip(), sort.lower(), dir.lower()), AGG_TTL,
+                          lambda: _compute_methods(group, limit, offset, search, sort, dir))
+
+
+def _compute_methods(group: str, limit: int, offset: int, search: str, sort: str, dir: str):
     with get_db() as db:
         # Map group to categories
         categories_map = {
@@ -2131,33 +2255,21 @@ def methods(
 @app.get("/api/methods/{slug}")
 def method_detail(slug: str):
     """Full profile for a single method, library, or software tool."""
+    match = _method_slug_index().get(slug)
+    if not match:
+        raise HTTPException(status_code=404, detail=f"Method '{slug}' not found")
+    return get_or_compute(("method_detail", slug), AGG_TTL, lambda: _compute_method_detail(slug, *match))
+
+
+METHOD_LIST_LIMIT = 60
+
+
+def _compute_method_detail(slug: str, canonical_name: str, category: str):
     with get_db() as db:
-        # Find the canonical name from slug
-        # Build a slug-like filter: try matching by lowercased/simplified name
-        # We store the slug in-query via the same transformation
-        all_names = db.execute(
-            "SELECT DISTINCT method_name, category FROM statistical_methods"
-        ).fetchall()
-
-        # Find the best match
-        canonical_name = None
-        category = None
-        for row in all_names:
-            if method_slug(row[0]) == slug:
-                canonical_name = row[0]
-                category = row[1]
-                break
-
-        if not canonical_name:
-            raise HTTPException(status_code=404, detail=f"Method '{slug}' not found")
-
-        # Usage count
         usage_count = db.execute(
-            "SELECT COUNT(*) FROM statistical_methods WHERE method_name=?",
-            (canonical_name,)
+            "SELECT COUNT(*) FROM statistical_methods WHERE method_name=?", (canonical_name,)
         ).fetchone()[0]
 
-        # Usage over years
         yearly = db.execute("""
             SELECT p.year, COUNT(*) as count
             FROM statistical_methods sm
@@ -2167,26 +2279,27 @@ def method_detail(slug: str):
             ORDER BY p.year
         """, (canonical_name, YEAR_CEILING)).fetchall()
 
-        # Top topics where this method is used
         top_topics = db.execute("""
-            SELECT p.topic_slug, COUNT(*) as count
+            SELECT p.topic_slug, t.name AS topic_name, COUNT(*) as count
             FROM statistical_methods sm
             JOIN papers p ON sm.paper_id = p.id
+            LEFT JOIN topics t ON t.slug = p.topic_slug
             WHERE sm.method_name=? AND p.topic_slug IS NOT NULL
             GROUP BY p.topic_slug
             ORDER BY count DESC
-        """, (canonical_name,)).fetchall()
+            LIMIT ?
+        """, (canonical_name, METHOD_LIST_LIMIT)).fetchall()
 
-        # Top papers (most cited) that use this method
+        # DISTINCT: a paper can mention the same tool more than once.
         top_papers = db.execute("""
-            SELECT p.id, p.title, p.year, p.citations, p.doi, p.journal, p.topic_slug
+            SELECT DISTINCT p.id, p.title, p.year, p.citations, p.doi, p.journal, p.topic_slug
             FROM statistical_methods sm
             JOIN papers p ON sm.paper_id = p.id
             WHERE sm.method_name=?
             ORDER BY p.citations DESC
-        """, (canonical_name,)).fetchall()
+            LIMIT ?
+        """, (canonical_name, METHOD_LIST_LIMIT)).fetchall()
 
-        # Co-used methods (other methods used in same papers)
         co_used = db.execute("""
             SELECT sm2.method_name as name, sm2.category, COUNT(*) as count
             FROM statistical_methods sm
@@ -2196,9 +2309,9 @@ def method_detail(slug: str):
             WHERE sm.method_name=?
             GROUP BY sm2.method_name, sm2.category
             ORDER BY count DESC
-        """, (canonical_name,)).fetchall()
+            LIMIT ?
+        """, (canonical_name, METHOD_LIST_LIMIT)).fetchall()
 
-        # Co-used tools across all categories
         co_tools = db.execute("""
             SELECT sm2.method_name as name, sm2.category, COUNT(*) as count
             FROM statistical_methods sm
@@ -2208,29 +2321,27 @@ def method_detail(slug: str):
             WHERE sm.method_name=?
             GROUP BY sm2.method_name, sm2.category
             ORDER BY count DESC
-        """, (canonical_name,)).fetchall()
+            LIMIT ?
+        """, (canonical_name, METHOD_LIST_LIMIT)).fetchall()
 
-        # Institutions that use this method most
         top_institutions = db.execute("""
-            SELECT i.name as inst_name, i.slug, COUNT(*) as count
+            SELECT i.name as inst_name, i.slug, COUNT(DISTINCT p.id) as count
             FROM statistical_methods sm
             JOIN papers p ON sm.paper_id = p.id
             JOIN paper_institutions pi ON pi.paper_id = p.id
             JOIN institutions i ON i.slug = pi.institution_slug
-            WHERE sm.method_name=? AND i.slug != 'bau'
+            WHERE sm.method_name=?
             GROUP BY i.slug
             ORDER BY count DESC
         """, (canonical_name,)).fetchall()
 
-        # First and last year of use
         year_range = db.execute("""
             SELECT MIN(p.year), MAX(p.year)
             FROM statistical_methods sm
             JOIN papers p ON sm.paper_id = p.id
-            WHERE sm.method_name=? AND p.year > 1990
-        """, (canonical_name,)).fetchone()
+            WHERE sm.method_name=? AND p.year > 1990 AND p.year <= ?
+        """, (canonical_name, YEAR_CEILING)).fetchone()
 
-        # Recent growth (last 3 years vs prior 3 years)
         recent_count = db.execute("""
             SELECT COUNT(*) FROM statistical_methods sm
             JOIN papers p ON sm.paper_id = p.id
@@ -2262,52 +2373,40 @@ def method_detail(slug: str):
             "yearly_usage": rows_to_list(yearly),
             "top_topics": rows_to_list(top_topics),
             "top_papers": rows_to_list(top_papers),
-            "co_used": [
-                {**dict(r), "slug": method_slug(r["name"])} for r in co_used
-            ],
-            "co_tools": [
-                {**dict(r), "slug": method_slug(r["name"])} for r in co_tools
-            ],
+            "co_used": [{**dict(r), "slug": method_slug(r["name"])} for r in co_used],
+            "co_tools": [{**dict(r), "slug": method_slug(r["name"])} for r in co_tools],
             "top_institutions": rows_to_list(top_institutions),
         }
 
+
 @app.get("/api/methods/{slug}/institutions/{inst_slug}")
-def method_institution_papers(slug: str, inst_slug: str):
-    """Fetch all papers for a specific institution using a specific method."""
+def method_institution_papers(slug: str, inst_slug: str, limit: int = Query(100, ge=1, le=500)):
+    """Papers from one institution that use a specific method (most cited first)."""
+    match = _method_slug_index().get(slug)
+    if not match:
+        raise HTTPException(status_code=404, detail=f"Method '{slug}' not found")
     with get_db() as db:
-        # Resolve canonical name
-        all_names = db.execute(
-            "SELECT DISTINCT method_name FROM statistical_methods"
-        ).fetchall()
-        
-        canonical_name = None
-        for row in all_names:
-            if method_slug(row[0]) == slug:
-                canonical_name = row[0]
-                break
-                
-        if not canonical_name:
-            raise HTTPException(status_code=404, detail=f"Method '{slug}' not found")
-            
-        papers = db.execute("""
-            SELECT p.id, p.title, p.summary, p.year, p.citations, p.topic_slug, 
-                   GROUP_CONCAT(a.name, ', ' ORDER BY pa.position) as authors
+        papers = db.execute(f"""
+            SELECT DISTINCT p.id, p.title, p.summary, p.year, p.citations, p.topic_slug,
+                   {authors_sql(3)} as authors
             FROM statistical_methods sm
             JOIN papers p ON sm.paper_id = p.id
             JOIN paper_institutions pi ON pi.paper_id = p.id
-            LEFT JOIN paper_authors pa ON p.id = pa.paper_id AND pa.position <= 3
-            LEFT JOIN authors a ON pa.author_id = a.id
             WHERE sm.method_name=? AND pi.institution_slug=?
-            GROUP BY p.id
             ORDER BY p.citations DESC
-        """, (canonical_name, inst_slug)).fetchall()
-        
+            LIMIT ?
+        """, (match[0], inst_slug, limit)).fetchall()
         return rows_to_list(papers)
+
 
 # ─── Health ───────────────────────────────────────────────────────────
 
 @app.get("/api/health")
 def health():
+    return get_or_compute(("health",), 15, _compute_health)
+
+
+def _compute_health():
     with get_db() as db:
         expected_count = db.execute("SELECT SUM(expected_count) FROM topics").fetchone()[0] or 9173
         total_in_db = db.execute("SELECT COUNT(*) FROM papers").fetchone()[0]
@@ -2368,7 +2467,7 @@ def health():
         return {
             "status": "ok" if (write_healthy and fts5_healthy) else "degraded",
             "system_status": "Operational" if (write_healthy and fts5_healthy) else "Degraded",
-            "db_path": str(DB_PATH),
+            "db_path": DB_PATH.name,
             "db_size_mb": db_size_mb,
             "write_healthy": write_healthy,
             "fts5_healthy": fts5_healthy,
@@ -2383,8 +2482,12 @@ def health():
         }
 
 @app.get("/api/graph")
-def graph_data(min_papers: int = Query(5, description="Minimum paper count threshold")):
+def graph_data(min_papers: int = Query(5, ge=0, le=5000, description="Minimum paper count threshold")):
     """Returns network graph data connecting topics and institutions based on paper co-occurrences."""
+    return get_or_compute(("graph", min_papers), AGG_TTL, lambda: _compute_graph(min_papers))
+
+
+def _compute_graph(min_papers: int):
     with get_db() as db:
         # Get institutions with count >= min_papers
         institutions = db.execute("""
@@ -2455,21 +2558,20 @@ def graph_data(min_papers: int = Query(5, description="Minimum paper count thres
         return {"nodes": nodes, "links": links}
 
 class LitReviewRequest(BaseModel):
-    query: str
-    topics: List[str] = []
-    year_from: int = 1990
-    year_to: int = date.today().year + 1
-    limit: int = 10
+    query: str = Field("", max_length=500)
+    topics: List[str] = Field(default_factory=list, max_length=50)
+    year_from: int = Field(1990, ge=1800, le=2100)
+    year_to: int = Field(default_factory=lambda: date.today().year + 1, ge=1800, le=2100)
+    limit: int = Field(10, ge=1, le=500)
 
 @app.post("/api/lit-review/generate", dependencies=[Depends(require_api_key)])
 def generate_lit_review(request: LitReviewRequest, req: Request):
     limiter.check(req, "lit_review", max_requests=10, window_seconds=60)
     
     with get_db() as db:
-        # Sanitize FTS search to prevent sqlite3.OperationalError for malformed MATCH queries
-        import re
+        # Quote every token so FTS operators in user text can't break MATCH
         raw_query = request.query.strip()
-        safe_fts_query = re.sub(r'[^\w\s\-\:]', '', raw_query).strip()
+        safe_fts_query = fts_query(raw_query)
         
         # Max limit bounding (capped at 500 to prevent context bombs and memory exhaustion)
         limit = max(1, min(500, request.limit))
@@ -2573,48 +2675,82 @@ def generate_lit_review(request: LitReviewRequest, req: Request):
 
 # ─── Brain Intelligence Endpoints (DeepSeek v4 Flash) ────────────────
 
+def _require_key_for_force(force: bool, x_api_key: Optional[str]) -> None:
+    """Regenerating AI syntheses costs money: gate ``force=true`` behind the API key."""
+    if force:
+        require_api_key(x_api_key)
+
+
 @app.get("/api/topics/{slug}/synthesis")
-def get_topic_synthesis(slug: str, force: bool = False):
+def get_topic_synthesis(slug: str, force: bool = False, x_api_key: Optional[str] = Header(None, alias="X-API-Key")):
+    _require_key_for_force(force, x_api_key)
     from engine.brain_engine import synthesize_topic
     try:
         return synthesize_topic(slug, force=force)
+    except HTTPException:
+        raise
+    except ValueError as e:
+        if "not found" in str(e).lower():
+            raise HTTPException(404, str(e))
+        raise HTTPException(500, f"Error generating topic synthesis: {str(e)}")
     except Exception as e:
         raise HTTPException(500, f"Error generating topic synthesis: {str(e)}")
 
 
 @app.get("/api/institutions/{slug}/intelligence")
-def get_institution_intelligence(slug: str, force: bool = False):
+def get_institution_intelligence(slug: str, force: bool = False, x_api_key: Optional[str] = Header(None, alias="X-API-Key")):
+    _require_key_for_force(force, x_api_key)
     from engine.brain_engine import audit_institution
     try:
         return audit_institution(slug, force=force)
+    except HTTPException:
+        raise
+    except ValueError as e:
+        if "not found" in str(e).lower():
+            raise HTTPException(404, str(e))
+        raise HTTPException(500, f"Error generating institution intelligence: {str(e)}")
     except Exception as e:
         raise HTTPException(500, f"Error generating institution intelligence: {str(e)}")
 
 
 @app.get("/api/scholars/{author_id}/intelligence")
-def get_scholar_intelligence(author_id: int, force: bool = False):
+def get_scholar_intelligence(author_id: int, force: bool = False, x_api_key: Optional[str] = Header(None, alias="X-API-Key")):
+    _require_key_for_force(force, x_api_key)
     from engine.brain_engine import audit_scholar
     try:
         return audit_scholar(author_id, force=force)
+    except HTTPException:
+        raise
+    except ValueError as e:
+        if "not found" in str(e).lower():
+            raise HTTPException(404, str(e))
+        raise HTTPException(500, f"Error generating scholar intelligence: {str(e)}")
     except Exception as e:
         raise HTTPException(500, f"Error generating scholar intelligence: {str(e)}")
 
 
 @app.get("/api/brain/national-audit")
-def get_national_brain_audit(force: bool = False):
+def get_national_brain_audit(force: bool = False, x_api_key: Optional[str] = Header(None, alias="X-API-Key")):
+    _require_key_for_force(force, x_api_key)
     from engine.brain_engine import get_national_audit
     try:
         return get_national_audit(force=force)
+    except HTTPException:
+        raise
+    except ValueError as e:
+        if "not found" in str(e).lower():
+            raise HTTPException(404, str(e))
+        raise HTTPException(500, f"Error fetching national audit: {str(e)}")
     except Exception as e:
         raise HTTPException(500, f"Error fetching national audit: {str(e)}")
 
 
 class BrainChatRequest(BaseModel):
-    message: str
-    history: Optional[List[dict]] = []
+    message: str = Field(..., min_length=1, max_length=4000)
+    history: Optional[List[dict]] = Field(default_factory=list, max_length=40)
 
 
-@app.post("/api/brain/chat")
+@app.post("/api/brain/chat", dependencies=[Depends(require_api_key)])
 def brain_chat_endpoint(request: BrainChatRequest, req: Request):
     limiter.check(req, "brain_chat", max_requests=30, window_seconds=60)
     from engine.brain_engine import stream_brain_chat
