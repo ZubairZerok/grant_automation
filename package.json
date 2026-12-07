@@ -1,0 +1,13 @@
+{
+  "name": "bau-research-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BAU Research Intelligence Engine & SaaS Platform",
+  "scripts": {
+    "dev": "npx --yes concurrently -k -n \"BACKEND,FRONTEND\" -c \"cyan,magenta\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": ".venv\\Scripts\\python.exe -m uvicorn api.main:app --reload --port 8000",
+    "dev:frontend": "npm run dev --prefix app",
+    "build:frontend": "npm run build --prefix app",
+    "start:frontend": "npm run start --prefix app"
+  }
+}

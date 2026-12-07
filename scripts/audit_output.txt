@@ -1,0 +1,371 @@
+﻿======================================================================
+STATISTICAL METHODS DATA AUDIT
+======================================================================
+
+Total method entries: 179,417
+Distinct method names: 76,212
+  [method]: 32582 distinct, 44,943 entries
+  [software]: 1961 distinct, 20,051 entries
+  [r_package]: 466 distinct, 28,135 entries
+  [python_lib]: 133 distinct, 29,060 entries
+  [ai_ml]: 11747 distinct, 15,297 entries
+  [gis]: 4715 distinct, 7,524 entries
+  [other]: 25249 distinct, 34,407 entries
+
+
+[python_lib] ALL Python libraries (top 60 by count):
+   4595x  matplotlib
+   4594x  pandas
+   4592x  numpy
+   4562x  seaborn
+   4404x  scipy
+   3651x  statsmodels
+    768x  scikit-learn
+    530x  biopython
+    210x  geopandas
+    107x  opencv-python
+     89x  scikit-bio
+     89x  networkx
+     68x  scikit-image
+     66x  rasterio
+     55x  plotly
+     50x  scikit-allel
+     48x  xarray
+     43x  linearmodels
+     40x  tensorflow
+     40x  ete3
+     33x  keras
+     30x  xgboost
+     28x  shapely
+     20x  nltk
+     15x  torch
+     14x  torchvision
+     14x  spectral
+     12x  pysam
+     12x  pymc
+     11x  folium
+     11x  Pillow
+     10x  lifelines
+      9x  pyDEA
+      8x  pytorch
+      7x  semopy
+      7x  pingouin
+      6x  rdkit
+      6x  openpyxl
+      6x  lightgbm
+      6x  Biopython
+      5x  sympy
+      5x  requests
+      5x  netCDF4
+      5x  gensim
+      5x  arviz
+      5x  albumentations
+      5x  No Python libraries reported
+      4x  spaCy
+      4x  shap
+      4x  py3Dmol
+      4x  mdtraj
+      4x  lmfit
+      4x  joblib
+      4x  earthpy
+      4x  earthengine-api
+      4x  beautifulsoup4
+      4x  SALib
+      4x  GDAL
+      3x  simpy
+      3x  scikit-fuzzy
+
+
+[r_package] ALL R packages (top 60 by count):
+   4581x  ggplot2
+   4510x  dplyr
+   2211x  stats
+   1670x  tidyr
+   1192x  emmeans
+   1034x  agricolae
+   1020x  readr
+    869x  lme4
+    831x  car
+    732x  nlme
+    599x  epiR
+    423x  tidyverse
+    307x  ape
+    297x  janitor
+    273x  readxl
+    230x  lmtest
+    225x  survival
+    217x  psych
+    213x  seqinr
+    204x  sf
+    197x  multcomp
+    179x  epitools
+    178x  sandwich
+    176x  Biostrings
+    169x  binom
+    161x  MASS
+    151x  phangorn
+    149x  vegan
+    148x  broom
+    138x  caret
+    127x  adegenet
+    126x  forecast
+    117x  pegas
+    117x  FSA
+    113x  bibliometrix
+     99x  survey
+     99x  raster
+     99x  metafor
+     96x  poppr
+     87x  stringr
+     85x  sp
+     84x  DescTools
+     82x  plm
+     82x  meta
+     76x  hierfstat
+     66x  Hmisc
+     64x  tseries
+     64x  scales
+     64x  data.table
+     63x  pheatmap
+     63x  AER
+     62x  rstatix
+     62x  corrplot
+     57x  tmap
+     54x  fishmethods
+     54x  e1071
+     53x  zoo
+     52x  terra
+     52x  randomForest
+     51x  minpack.lm
+
+
+[software] ALL Software (top 60 by count):
+   3660x  SPSS
+   2953x  Microsoft Excel
+   2476x  R
+   1427x  Excel
+    908x  SAS
+    695x  GraphPad Prism
+    548x  Minitab
+    436x  MSTAT-C
+    365x  Stata
+    349x  Python
+    239x  STATA
+    236x  SigmaPlot
+    233x  MEGA
+    180x  MATLAB
+    142x  BioEdit
+    132x  GenStat
+    128x  QGIS
+    125x  ArcGIS
+     74x  Geneious
+     72x  ClustalW
+     69x  BLAST
+     66x  ImageJ
+     58x  Origin
+     54x  EViews
+     49x  Arlequin
+     47x  GenAlEx
+     46x  PLINK
+     45x  OriginPro
+     44x  POPGENE
+     40x  NCBI BLAST
+     37x  IQ-TREE
+     35x  NTSYSpc
+     34x  NVivo
+     33x  PHYLIP
+     33x  PAST
+     32x  Jupyter Notebook
+     32x  FastQC
+     32x  BEAST
+     31x  STRUCTURE
+     31x  PhyML
+     30x  Mendeley
+     30x  EndNote
+     28x  Microsoft Word
+     28x  Chromas
+     27x  Zotero
+     27x  FishBase
+     26x  MAFFT
+     25x  MUSCLE
+     24x  SPAdes
+     24x  DnaSP
+     24x  Design-Expert
+     23x  Unscrambler
+     23x  QUAST
+     23x  OpenCV
+     23x  DNASTAR
+     22x  PowerMarker
+     22x  Manual tabulation
+     22x  GENEPOP
+     21x  qPCR instrument software
+     21x  ImageJ/Fiji
+
+
+[gis] ALL GIS tools (top 40 by count):
+    348x  Not applicable
+    261x  None reported
+    224x  QGIS
+    223x  ArcGIS
+    210x  No GIS or remote sensing reported
+    188x  None
+    131x  Not used in this study
+    103x  None used
+     59x  Not used
+     58x  No GIS or remote sensing used
+     57x  No GIS or remote sensing explicitly reported
+     42x  Not applicable in this study
+     40x  Not applicable; no GIS or remote sensing component
+     36x  Not applicable to this study
+     26x  Not used in the reported study
+     25x  No GIS or remote sensing methods were reported
+     23x  None used in this study
+     21x  No GIS or remote sensing explicitly used
+     20x  No GIS or remote sensing component
+     19x  Not central to this study
+     18x  None used in the study
+     18x  Habitat suitability mapping
+     17x  None reported in the abstract
+     17x  No GIS or remote sensing methods reported
+     16x  Not used in the study
+     16x  No explicit GIS or remote sensing reported
+     16x  No GIS or remote sensing reported in the study
+     16x  Landsat
+     16x  Google Earth Engine
+     15x  Not applicable to the core study
+     14x  No GIS or remote sensing reported in the abstract
+     13x  No explicit GIS or remote sensing reported in the abstract
+     13x  No GIS or remote sensing methods were used
+     12x  No GIS/remote sensing explicitly reported
+     12x  Hyperspectral imaging
+     12x  GIS
+     11x  No GIS or remote sensing component reported
+     10x  NDVI
+      9x  No explicit GIS/remote sensing reported
+      9x  No GIS or remote sensing used in the study
+
+
+[method] TOP 80 Methods by count:
+    903x  Descriptive statistics
+    195x  Randomized complete block design
+    137x  correlation
+    123x  Randomized Complete Block Design (RCBD)
+    122x  Descriptive prevalence estimation
+    120x  Descriptive epidemiology
+     99x  Frequency distribution
+     96x  Completely randomized design (CRD)
+     90x  randomized complete block design
+     88x  Correlation analysis
+     87x  Prevalence estimation
+     77x  Completely randomized design
+     75x  Percentage analysis
+     72x  Gross margin analysis
+     71x  cluster analysis
+     70x  Randomized complete block design (RCBD)
+     67x  Feed conversion ratio calculation
+     65x  Randomized Complete Block Design
+     64x  Principal component analysis (PCA)
+     64x  Narrative evidence synthesis
+     60x  correlation analysis
+     60x  Descriptive statistics (mean ▒ standard deviation)
+     59x  Percentage/proportion analysis
+     58x  Principal component analysis
+     57x  Frequency counts
+     56x  descriptive statistics
+     52x  Specific growth rate (SGR) calculation
+     51x  heritability
+     51x  Cluster analysis
+     50x  Survival rate calculation
+     50x  One-way ANOVA
+     46x  Cross-tabulation
+     45x  split-plot design
+     44x  Significance testing at p<0.05
+     42x  Tabular analysis
+     41x  Benefit-cost ratio (BCR) analysis
+     40x  Frequency distribution analysis
+     38x  principal component analysis
+     38x  genetic advance
+     38x  Significance testing using p-values
+     38x  Narrative literature synthesis
+     37x  Randomized block design
+     37x  Multiple linear regression
+     37x  Completely Randomized Design (CRD)
+     36x  Phylogenetic tree reconstruction
+     36x  Descriptive statistics (mean ▒ standard deviation or standard error)
+     36x  Correlation
+     36x  Analysis of variance
+     36x  ANOVA
+     34x  Odds ratio estimation
+     34x  Descriptive statistics (mean ▒ standard error)
+     34x  Cost-benefit analysis
+     34x  Chi-square test of association
+     32x  Simple random sampling
+     32x  Feed conversion ratio (FCR) calculation
+     32x  Cross-sectional prevalence estimation
+     31x  Allele frequency estimation
+     30x  path coefficient analysis
+     30x  Significance testing at P<0.05
+     30x  Cost-return analysis
+     30x  Binary logistic regression
+     29x  Gross return calculation
+     29x  Descriptive statistics (mean, standard deviation, standard error)
+     28x  Treatment mean comparison
+     28x  Regression analysis
+     28x  Proportion/percentage calculation
+     27x  principal component analysis (PCA)
+     27x  RCBD
+     26x  Net return calculation
+     26x  Logistic regression
+     25x  split plot design
+     25x  Multiple sequence alignment
+     25x  Analysis of variance (ANOVA)
+     24x  Path coefficient analysis
+     24x  Frequency and percentage analysis
+     24x  Descriptive statistics (mean, standard deviation)
+     24x  Descriptive statistics (mean ▒ standard error or standard deviation)
+     23x  Technical efficiency estimation
+     23x  Cross-sectional survey analysis
+     23x  Completely randomized feeding trial design
+
+
+[ai_ml] AI/ML techniques (top 40):
+    329x  None reported
+    215x  No AI/ML reported
+    145x  None used in the reported study
+    102x  No AI/ML used in the study
+     83x  No AI/ML technique reported
+     75x  No AI/ML reported in the study
+     74x  No AI/ML explicitly used
+     72x  None used in the study
+     64x  No AI/ML techniques were reported
+     57x  No AI/ML techniques reported
+     56x  No AI/ML used in the reported study
+     53x  None used in the paper
+     48x  No explicit AI/ML reported
+     39x  Phylogenetic clustering
+     39x  No AI/ML used in the paper
+     37x  Hierarchical clustering
+     36x  machine learning
+     30x  No AI/ML technique was reported
+     29x  None explicitly used
+     29x  No explicit AI/ML used in the study
+     29x  No explicit AI/ML used
+     29x  No AI/ML technique reported in the study
+     29x  Machine learning
+     27x  deep learning
+     26x  No explicit AI/ML used in the paper
+     23x  No AI/ML methods reported
+     22x  Unsupervised clustering
+     22x  No AI/ML techniques were used in the study
+     20x  Random forest
+     20x  No explicit AI/ML reported in the abstract
+     20x  Artificial intelligence
+     19x  No AI/ML likely used in the original study
+     18x  Deep learning
+     17x  random forest
+     17x  None reported in the study
+     17x  No AI/ML reported in the paper
+     16x  artificial intelligence
+     16x  No AI/ML explicitly used in the study
+     16x  Bibliometric clustering
+     16x  Applicable: predictive shelf-life modeling

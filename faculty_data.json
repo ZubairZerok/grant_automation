@@ -1,0 +1,314 @@
+[
+  {
+    "id": "1",
+    "facultyName": "Faculty of Veterinary Science",
+    "facultyCardSideImage": "https://bau.edu.bd/public/images/bau_new_home/veterinary.svg",
+    "status": "1",
+    "shortCode": "FVS",
+    "departments": [
+      {
+        "departmentId": "33",
+        "departmentCode": "VAH",
+        "departmentSerial": "1",
+        "departmentName": "Anatomy and Histology"
+      },
+      {
+        "departmentId": "34",
+        "departmentCode": "VMH",
+        "departmentSerial": "2",
+        "departmentName": "Microbiology and Hygiene"
+      },
+      {
+        "departmentId": "38",
+        "departmentCode": "VPHY",
+        "departmentSerial": "3",
+        "departmentName": "Physiology"
+      },
+      {
+        "departmentId": "37",
+        "departmentCode": "VPHA",
+        "departmentSerial": "4",
+        "departmentName": "Pharmacology"
+      },
+      {
+        "departmentId": "36",
+        "departmentCode": "VPAR",
+        "departmentSerial": "5",
+        "departmentName": "Parasitology"
+      },
+      {
+        "departmentId": "35",
+        "departmentCode": "VPATH",
+        "departmentSerial": "6",
+        "departmentName": "Pathology"
+      },
+      {
+        "departmentId": "39",
+        "departmentCode": "VM",
+        "departmentSerial": "7",
+        "departmentName": "Medicine"
+      },
+      {
+        "departmentId": "40",
+        "departmentCode": "VSO",
+        "departmentSerial": "8",
+        "departmentName": "Surgery and Obstetrics"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "facultyName": "Faculty of Agriculture",
+    "facultyCardSideImage": "https://bau.edu.bd/public/images/bau_new_home/agriculture.svg",
+    "status": "1",
+    "shortCode": "AG",
+    "departments": [
+      {
+        "departmentId": "6",
+        "departmentCode": "AGRON",
+        "departmentSerial": "1",
+        "departmentName": "Agronomy"
+      },
+      {
+        "departmentId": "23",
+        "departmentCode": "SS",
+        "departmentSerial": "2",
+        "departmentName": "Soil Science"
+      },
+      {
+        "departmentId": "43",
+        "departmentCode": "ENTOM",
+        "departmentSerial": "3",
+        "departmentName": "Entomology"
+      },
+      {
+        "departmentId": "18",
+        "departmentCode": "HORT",
+        "departmentSerial": "4",
+        "departmentName": "Horticulture"
+      },
+      {
+        "departmentId": "44",
+        "departmentCode": "PPATH",
+        "departmentSerial": "5",
+        "departmentName": "Plant Pathology"
+      },
+      {
+        "departmentId": "9",
+        "departmentCode": "CBOT",
+        "departmentSerial": "6",
+        "departmentName": "Crop Botany"
+      },
+      {
+        "departmentId": "46",
+        "departmentCode": "GPB",
+        "departmentSerial": "7",
+        "departmentName": "Genetics and Plant Breeding"
+      },
+      {
+        "departmentId": "47",
+        "departmentCode": "AGEXT",
+        "departmentSerial": "8",
+        "departmentName": "Agricultural Extension Education"
+      },
+      {
+        "departmentId": "48",
+        "departmentCode": "ACHEM",
+        "departmentSerial": "9",
+        "departmentName": "Agricultural Chemistry"
+      },
+      {
+        "departmentId": "49",
+        "departmentCode": "BMB",
+        "departmentSerial": "10",
+        "departmentName": "Biochemistry and Molecular Biology"
+      },
+      {
+        "departmentId": "50",
+        "departmentCode": "LAN",
+        "departmentSerial": "12",
+        "departmentName": "Languages"
+      },
+      {
+        "departmentId": "51",
+        "departmentCode": "AGROF",
+        "departmentSerial": "13",
+        "departmentName": "Agroforestry"
+      },
+      {
+        "departmentId": "54",
+        "departmentCode": "SST",
+        "departmentSerial": "16",
+        "departmentName": "Seed Science and Technology"
+      },
+      {
+        "departmentId": "67",
+        "departmentCode": "AGROMET",
+        "departmentSerial": "17",
+        "departmentName": "Agrometeorology"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "facultyName": "Faculty of Animal Husbandry",
+    "facultyCardSideImage": "https://bau.edu.bd/public/images/bau_new_home/animalhusbandry.svg",
+    "status": "1",
+    "shortCode": "AH",
+    "departments": [
+      {
+        "departmentId": "55",
+        "departmentCode": "ABG",
+        "departmentSerial": "1",
+        "departmentName": "Animal Breeding and Genetics"
+      },
+      {
+        "departmentId": "7",
+        "departmentCode": "AS",
+        "departmentSerial": "2",
+        "departmentName": "Animal Science"
+      },
+      {
+        "departmentId": "56",
+        "departmentCode": "AN",
+        "departmentSerial": "3",
+        "departmentName": "Animal Nutrition"
+      },
+      {
+        "departmentId": "13",
+        "departmentCode": "DS",
+        "departmentSerial": "4",
+        "departmentName": "Dairy Science"
+      },
+      {
+        "departmentId": "57",
+        "departmentCode": "PS",
+        "departmentSerial": "5",
+        "departmentName": "Poultry Science"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "facultyName": "Faculty of Agricultural Economics & Rural Sociology",
+    "facultyCardSideImage": "https://bau.edu.bd/public/images/bau_new_home/agecon.svg",
+    "status": "1",
+    "shortCode": "AERS",
+    "departments": [
+      {
+        "departmentId": "1",
+        "departmentCode": "AE",
+        "departmentSerial": "1",
+        "departmentName": "Agricultural Economics"
+      },
+      {
+        "departmentId": "58",
+        "departmentCode": "AF",
+        "departmentSerial": "2",
+        "departmentName": "Agricultural Finance and Banking"
+      },
+      {
+        "departmentId": "59",
+        "departmentCode": "STAT",
+        "departmentSerial": "3",
+        "departmentName": "Agricultural and Applied Statistics"
+      },
+      {
+        "departmentId": "60",
+        "departmentCode": "AM",
+        "departmentSerial": "4",
+        "departmentName": "Agribusiness and Marketing"
+      },
+      {
+        "departmentId": "61",
+        "departmentCode": "RS",
+        "departmentSerial": "5",
+        "departmentName": "Rural Sociology"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "facultyName": "Faculty of Agricultural Engineering & Technology",
+    "facultyCardSideImage": "https://bau.edu.bd/public/images/bau_new_home/ageng.svg",
+    "status": "1",
+    "shortCode": "AET",
+    "departments": [
+      {
+        "departmentId": "28",
+        "departmentCode": "FSEE",
+        "departmentSerial": "1",
+        "departmentName": "Farm Structure and Environmental Engineering"
+      },
+      {
+        "departmentId": "14",
+        "departmentCode": "FPM",
+        "departmentSerial": "2",
+        "departmentName": "Farm Power and Machinery"
+      },
+      {
+        "departmentId": "19",
+        "departmentCode": "IWM",
+        "departmentSerial": "3",
+        "departmentName": "Irrigation and Water Management"
+      },
+      {
+        "departmentId": "68",
+        "departmentCode": "FET",
+        "departmentSerial": "4",
+        "departmentName": "Food Engineering and Technology"
+      },
+      {
+        "departmentId": "12",
+        "departmentCode": "CSM",
+        "departmentSerial": "5",
+        "departmentName": "Computer Science and Mathematics"
+      },
+      {
+        "departmentId": "21",
+        "departmentCode": "PHY",
+        "departmentSerial": "6",
+        "departmentName": "Physics"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "facultyName": "Faculty of Fisheries",
+    "facultyCardSideImage": "https://bau.edu.bd/public/images/bau_new_home/fish.svg",
+    "status": "1",
+    "shortCode": "FS",
+    "departments": [
+      {
+        "departmentId": "29",
+        "departmentCode": "FBG",
+        "departmentSerial": "1",
+        "departmentName": "Fisheries Biology and Genetics"
+      },
+      {
+        "departmentId": "30",
+        "departmentCode": "AQ",
+        "departmentSerial": "2",
+        "departmentName": "Aquaculture"
+      },
+      {
+        "departmentId": "31",
+        "departmentCode": "FM",
+        "departmentSerial": "3",
+        "departmentName": "Fisheries Management"
+      },
+      {
+        "departmentId": "32",
+        "departmentCode": "FT",
+        "departmentSerial": "4",
+        "departmentName": "Fisheries Technology"
+      },
+      {
+        "departmentId": "66",
+        "departmentCode": "MFS",
+        "departmentSerial": null,
+        "departmentName": "Marine Fisheries Science"
+      }
+    ]
+  }
+]

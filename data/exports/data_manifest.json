@@ -1,0 +1,5408 @@
+{
+  "dataset_name": "ScholarInsyt & GrantAutomation Data Corpus",
+  "bucket_name": "grant-automation",
+  "endpoint_url": "https://a5ae6f5a79af606928f2a5160fd606d7.r2.cloudflarestorage.com",
+  "total_files": 898,
+  "total_size_bytes": 2417907040,
+  "total_size_mb": 2305.9,
+  "categories": {
+    "exports": [
+      {
+        "path": "data/exports/business_core.db",
+        "filename": "business_core.db",
+        "size_bytes": 39444480,
+        "size_mb": 37.617
+      },
+      {
+        "path": "data/exports/business_ecosystem.json",
+        "filename": "business_ecosystem.json",
+        "size_bytes": 10649521,
+        "size_mb": 10.156
+      },
+      {
+        "path": "data/exports/business_ecosystem.json.gz",
+        "filename": "business_ecosystem.json.gz",
+        "size_bytes": 1659270,
+        "size_mb": 1.582
+      },
+      {
+        "path": "data/exports/data_manifest.json",
+        "filename": "data_manifest.json",
+        "size_bytes": 190536,
+        "size_mb": 0.182
+      }
+    ],
+    "database": [
+      {
+        "path": "database/bau_research.db",
+        "filename": "bau_research.db",
+        "size_bytes": 432324608,
+        "size_mb": 412.297
+      }
+    ],
+    "intelligence": [
+      {
+        "path": "data/intelligence/advances_in_cucurbitaceae_rese_intelligence.json",
+        "filename": "advances_in_cucurbitaceae_rese_intelligence.json",
+        "size_bytes": 162904,
+        "size_mb": 0.155
+      },
+      {
+        "path": "data/intelligence/advances_in_cucurbitaceae_rese_intelligence_log.json",
+        "filename": "advances_in_cucurbitaceae_rese_intelligence_log.json",
+        "size_bytes": 930,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/agricultural_innovations_and_p_intelligence.json",
+        "filename": "agricultural_innovations_and_p_intelligence.json",
+        "size_bytes": 676329,
+        "size_mb": 0.645
+      },
+      {
+        "path": "data/intelligence/agricultural_innovations_and_p_intelligence_log.json",
+        "filename": "agricultural_innovations_and_p_intelligence_log.json",
+        "size_bytes": 3269,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/agricultural_pest_management_s_intelligence.json",
+        "filename": "agricultural_pest_management_s_intelligence.json",
+        "size_bytes": 571754,
+        "size_mb": 0.545
+      },
+      {
+        "path": "data/intelligence/agricultural_pest_management_s_intelligence_log.json",
+        "filename": "agricultural_pest_management_s_intelligence_log.json",
+        "size_bytes": 3105,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/agricultural_practices_and_pla_intelligence.json",
+        "filename": "agricultural_practices_and_pla_intelligence.json",
+        "size_bytes": 825314,
+        "size_mb": 0.787
+      },
+      {
+        "path": "data/intelligence/agricultural_practices_and_pla_intelligence_log.json",
+        "filename": "agricultural_practices_and_pla_intelligence_log.json",
+        "size_bytes": 4416,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/agriculture_plant_science_crop_intelligence.json",
+        "filename": "agriculture_plant_science_crop_intelligence.json",
+        "size_bytes": 169788,
+        "size_mb": 0.162
+      },
+      {
+        "path": "data/intelligence/agriculture_plant_science_crop_intelligence_log.json",
+        "filename": "agriculture_plant_science_crop_intelligence_log.json",
+        "size_bytes": 972,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/agriculture_soil_plant_science_intelligence.json",
+        "filename": "agriculture_soil_plant_science_intelligence.json",
+        "size_bytes": 134823,
+        "size_mb": 0.129
+      },
+      {
+        "path": "data/intelligence/agriculture_soil_plant_science_intelligence_log.json",
+        "filename": "agriculture_soil_plant_science_intelligence_log.json",
+        "size_bytes": 768,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/agriculture_sustainability_and_intelligence.json",
+        "filename": "agriculture_sustainability_and_intelligence.json",
+        "size_bytes": 176237,
+        "size_mb": 0.168
+      },
+      {
+        "path": "data/intelligence/agriculture_sustainability_and_intelligence_log.json",
+        "filename": "agriculture_sustainability_and_intelligence_log.json",
+        "size_bytes": 973,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/agri_economics_intelligence.json",
+        "filename": "agri_economics_intelligence.json",
+        "size_bytes": 3739684,
+        "size_mb": 3.566
+      },
+      {
+        "path": "data/intelligence/agri_economics_intelligence_log.json",
+        "filename": "agri_economics_intelligence_log.json",
+        "size_bytes": 12737,
+        "size_mb": 0.012
+      },
+      {
+        "path": "data/intelligence/agri_engineering_intelligence.json",
+        "filename": "agri_engineering_intelligence.json",
+        "size_bytes": 193643,
+        "size_mb": 0.185
+      },
+      {
+        "path": "data/intelligence/agri_engineering_intelligence_log.json",
+        "filename": "agri_engineering_intelligence_log.json",
+        "size_bytes": 727,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/agri_food_econ_intelligence.json",
+        "filename": "agri_food_econ_intelligence.json",
+        "size_bytes": 224211,
+        "size_mb": 0.214
+      },
+      {
+        "path": "data/intelligence/agri_food_econ_intelligence_log.json",
+        "filename": "agri_food_econ_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/agri_risk_intelligence.json",
+        "filename": "agri_risk_intelligence.json",
+        "size_bytes": 690844,
+        "size_mb": 0.659
+      },
+      {
+        "path": "data/intelligence/agri_risk_intelligence_log.json",
+        "filename": "agri_risk_intelligence_log.json",
+        "size_bytes": 2326,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/agri_science_fert_intelligence.json",
+        "filename": "agri_science_fert_intelligence.json",
+        "size_bytes": 1874849,
+        "size_mb": 1.788
+      },
+      {
+        "path": "data/intelligence/agri_science_fert_intelligence_log.json",
+        "filename": "agri_science_fert_intelligence_log.json",
+        "size_bytes": 9788,
+        "size_mb": 0.009
+      },
+      {
+        "path": "data/intelligence/agri_systems_intelligence.json",
+        "filename": "agri_systems_intelligence.json",
+        "size_bytes": 1770428,
+        "size_mb": 1.688
+      },
+      {
+        "path": "data/intelligence/agri_systems_intelligence_log.json",
+        "filename": "agri_systems_intelligence_log.json",
+        "size_bytes": 8638,
+        "size_mb": 0.008
+      },
+      {
+        "path": "data/intelligence/agroforestry_and_silvopastoral_intelligence.json",
+        "filename": "agroforestry_and_silvopastoral_intelligence.json",
+        "size_bytes": 144414,
+        "size_mb": 0.138
+      },
+      {
+        "path": "data/intelligence/agroforestry_and_silvopastoral_intelligence_log.json",
+        "filename": "agroforestry_and_silvopastoral_intelligence_log.json",
+        "size_bytes": 767,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/agronomic_practices_and_interc_intelligence.json",
+        "filename": "agronomic_practices_and_interc_intelligence.json",
+        "size_bytes": 644883,
+        "size_mb": 0.615
+      },
+      {
+        "path": "data/intelligence/agronomic_practices_and_interc_intelligence_log.json",
+        "filename": "agronomic_practices_and_interc_intelligence_log.json",
+        "size_bytes": 3433,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/algal_biology_and_biofuel_prod_intelligence.json",
+        "filename": "algal_biology_and_biofuel_prod_intelligence.json",
+        "size_bytes": 262399,
+        "size_mb": 0.25
+      },
+      {
+        "path": "data/intelligence/algal_biology_and_biofuel_prod_intelligence_log.json",
+        "filename": "algal_biology_and_biofuel_prod_intelligence_log.json",
+        "size_bytes": 1465,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/allelopathy_and_phytotoxic_int_intelligence.json",
+        "filename": "allelopathy_and_phytotoxic_int_intelligence.json",
+        "size_bytes": 433639,
+        "size_mb": 0.414
+      },
+      {
+        "path": "data/intelligence/allelopathy_and_phytotoxic_int_intelligence_log.json",
+        "filename": "allelopathy_and_phytotoxic_int_intelligence_log.json",
+        "size_bytes": 2367,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/animal_disease_management_and_intelligence.json",
+        "filename": "animal_disease_management_and_intelligence.json",
+        "size_bytes": 670989,
+        "size_mb": 0.64
+      },
+      {
+        "path": "data/intelligence/animal_disease_management_and_intelligence_log.json",
+        "filename": "animal_disease_management_and_intelligence_log.json",
+        "size_bytes": 2366,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/animal_health_and_immunology_intelligence.json",
+        "filename": "animal_health_and_immunology_intelligence.json",
+        "size_bytes": 205271,
+        "size_mb": 0.196
+      },
+      {
+        "path": "data/intelligence/animal_health_and_immunology_intelligence_log.json",
+        "filename": "animal_health_and_immunology_intelligence_log.json",
+        "size_bytes": 768,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/animal_nutrition_intelligence.json",
+        "filename": "animal_nutrition_intelligence.json",
+        "size_bytes": 2772593,
+        "size_mb": 2.644
+      },
+      {
+        "path": "data/intelligence/animal_nutrition_intelligence_log.json",
+        "filename": "animal_nutrition_intelligence_log.json",
+        "size_bytes": 10280,
+        "size_mb": 0.01
+      },
+      {
+        "path": "data/intelligence/animal_virus_infections_studie_intelligence.json",
+        "filename": "animal_virus_infections_studie_intelligence.json",
+        "size_bytes": 592575,
+        "size_mb": 0.565
+      },
+      {
+        "path": "data/intelligence/animal_virus_infections_studie_intelligence_log.json",
+        "filename": "animal_virus_infections_studie_intelligence_log.json",
+        "size_bytes": 2121,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/animal_welfare_intelligence.json",
+        "filename": "animal_welfare_intelligence.json",
+        "size_bytes": 142200,
+        "size_mb": 0.136
+      },
+      {
+        "path": "data/intelligence/animal_welfare_intelligence_log.json",
+        "filename": "animal_welfare_intelligence_log.json",
+        "size_bytes": 522,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/antibiotic_resistance_intelligence.json",
+        "filename": "antibiotic_resistance_intelligence.json",
+        "size_bytes": 749321,
+        "size_mb": 0.715
+      },
+      {
+        "path": "data/intelligence/antibiotic_resistance_intelligence_log.json",
+        "filename": "antibiotic_resistance_intelligence_log.json",
+        "size_bytes": 2490,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/antibiotic_use_intelligence.json",
+        "filename": "antibiotic_use_intelligence.json",
+        "size_bytes": 183409,
+        "size_mb": 0.175
+      },
+      {
+        "path": "data/intelligence/antibiotic_use_intelligence_log.json",
+        "filename": "antibiotic_use_intelligence_log.json",
+        "size_bytes": 604,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/antidiabetic_agents_intelligence.json",
+        "filename": "antidiabetic_agents_intelligence.json",
+        "size_bytes": 180545,
+        "size_mb": 0.172
+      },
+      {
+        "path": "data/intelligence/antidiabetic_agents_intelligence_log.json",
+        "filename": "antidiabetic_agents_intelligence_log.json",
+        "size_bytes": 727,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/antimicrobial_resistance_in_st_intelligence.json",
+        "filename": "antimicrobial_resistance_in_st_intelligence.json",
+        "size_bytes": 486450,
+        "size_mb": 0.464
+      },
+      {
+        "path": "data/intelligence/antimicrobial_resistance_in_st_intelligence_log.json",
+        "filename": "antimicrobial_resistance_in_st_intelligence_log.json",
+        "size_bytes": 1670,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/aquaponics_intelligence.json",
+        "filename": "aquaponics_intelligence.json",
+        "size_bytes": 342548,
+        "size_mb": 0.327
+      },
+      {
+        "path": "data/intelligence/aquaponics_intelligence_log.json",
+        "filename": "aquaponics_intelligence_log.json",
+        "size_bytes": 1219,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/aquatic_ecosystems_intelligence.json",
+        "filename": "aquatic_ecosystems_intelligence.json",
+        "size_bytes": 331836,
+        "size_mb": 0.316
+      },
+      {
+        "path": "data/intelligence/aquatic_ecosystems_intelligence_log.json",
+        "filename": "aquatic_ecosystems_intelligence_log.json",
+        "size_bytes": 1177,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/aqua_disease_intelligence.json",
+        "filename": "aqua_disease_intelligence.json",
+        "size_bytes": 1417259,
+        "size_mb": 1.352
+      },
+      {
+        "path": "data/intelligence/aqua_disease_intelligence_log.json",
+        "filename": "aqua_disease_intelligence_log.json",
+        "size_bytes": 4827,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/aqua_nutrition_intelligence.json",
+        "filename": "aqua_nutrition_intelligence.json",
+        "size_bytes": 3233348,
+        "size_mb": 3.084
+      },
+      {
+        "path": "data/intelligence/aqua_nutrition_intelligence_log.json",
+        "filename": "aqua_nutrition_intelligence_log.json",
+        "size_bytes": 11262,
+        "size_mb": 0.011
+      },
+      {
+        "path": "data/intelligence/arsenic_contamination_and_miti_intelligence.json",
+        "filename": "arsenic_contamination_and_miti_intelligence.json",
+        "size_bytes": 670693,
+        "size_mb": 0.64
+      },
+      {
+        "path": "data/intelligence/arsenic_contamination_and_miti_intelligence_log.json",
+        "filename": "arsenic_contamination_and_miti_intelligence_log.json",
+        "size_bytes": 3555,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/bacillus_and_francisella_bacte_intelligence.json",
+        "filename": "bacillus_and_francisella_bacte_intelligence.json",
+        "size_bytes": 271875,
+        "size_mb": 0.259
+      },
+      {
+        "path": "data/intelligence/bacillus_and_francisella_bacte_intelligence_log.json",
+        "filename": "bacillus_and_francisella_bacte_intelligence_log.json",
+        "size_bytes": 932,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/banana_cultivation_and_researc_intelligence.json",
+        "filename": "banana_cultivation_and_researc_intelligence.json",
+        "size_bytes": 209928,
+        "size_mb": 0.2
+      },
+      {
+        "path": "data/intelligence/banana_cultivation_and_researc_intelligence_log.json",
+        "filename": "banana_cultivation_and_researc_intelligence_log.json",
+        "size_bytes": 1178,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/biochem_sensing_intelligence.json",
+        "filename": "biochem_sensing_intelligence.json",
+        "size_bytes": 164899,
+        "size_mb": 0.157
+      },
+      {
+        "path": "data/intelligence/biochem_sensing_intelligence_log.json",
+        "filename": "biochem_sensing_intelligence_log.json",
+        "size_bytes": 645,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/biogas_intelligence.json",
+        "filename": "biogas_intelligence.json",
+        "size_bytes": 364367,
+        "size_mb": 0.347
+      },
+      {
+        "path": "data/intelligence/biogas_intelligence_log.json",
+        "filename": "biogas_intelligence_log.json",
+        "size_bytes": 1260,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/botanical_research_and_applica_intelligence.json",
+        "filename": "botanical_research_and_applica_intelligence.json",
+        "size_bytes": 168655,
+        "size_mb": 0.161
+      },
+      {
+        "path": "data/intelligence/botanical_research_and_applica_intelligence_log.json",
+        "filename": "botanical_research_and_applica_intelligence_log.json",
+        "size_bytes": 932,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/brucella_diagnosis_epidemiolog_intelligence.json",
+        "filename": "brucella_diagnosis_epidemiolog_intelligence.json",
+        "size_bytes": 827592,
+        "size_mb": 0.789
+      },
+      {
+        "path": "data/intelligence/brucella_diagnosis_epidemiolog_intelligence_log.json",
+        "filename": "brucella_diagnosis_epidemiolog_intelligence_log.json",
+        "size_bytes": 2980,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/child_nutrition_intelligence.json",
+        "filename": "child_nutrition_intelligence.json",
+        "size_bytes": 865421,
+        "size_mb": 0.825
+      },
+      {
+        "path": "data/intelligence/child_nutrition_intelligence_log.json",
+        "filename": "child_nutrition_intelligence_log.json",
+        "size_bytes": 2941,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/climate_change_impacts_on_agri_intelligence.json",
+        "filename": "climate_change_impacts_on_agri_intelligence.json",
+        "size_bytes": 881450,
+        "size_mb": 0.841
+      },
+      {
+        "path": "data/intelligence/climate_change_impacts_on_agri_intelligence_log.json",
+        "filename": "climate_change_impacts_on_agri_intelligence_log.json",
+        "size_bytes": 4209,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/climate_variability_and_models_intelligence.json",
+        "filename": "climate_variability_and_models_intelligence.json",
+        "size_bytes": 112561,
+        "size_mb": 0.107
+      },
+      {
+        "path": "data/intelligence/climate_variability_and_models_intelligence_log.json",
+        "filename": "climate_variability_and_models_intelligence_log.json",
+        "size_bytes": 604,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/coastal_wetland_intelligence.json",
+        "filename": "coastal_wetland_intelligence.json",
+        "size_bytes": 166879,
+        "size_mb": 0.159
+      },
+      {
+        "path": "data/intelligence/coastal_wetland_intelligence_log.json",
+        "filename": "coastal_wetland_intelligence_log.json",
+        "size_bytes": 563,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/coccidia_and_coccidiosis_resea_intelligence.json",
+        "filename": "coccidia_and_coccidiosis_resea_intelligence.json",
+        "size_bytes": 153398,
+        "size_mb": 0.146
+      },
+      {
+        "path": "data/intelligence/coccidia_and_coccidiosis_resea_intelligence_log.json",
+        "filename": "coccidia_and_coccidiosis_resea_intelligence_log.json",
+        "size_bytes": 604,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/comparative_animal_anatomy_stu_intelligence.json",
+        "filename": "comparative_animal_anatomy_stu_intelligence.json",
+        "size_bytes": 81010,
+        "size_mb": 0.077
+      },
+      {
+        "path": "data/intelligence/comparative_animal_anatomy_stu_intelligence_log.json",
+        "filename": "comparative_animal_anatomy_stu_intelligence_log.json",
+        "size_bytes": 522,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/composting_and_vermicomposting_intelligence.json",
+        "filename": "composting_and_vermicomposting_intelligence.json",
+        "size_bytes": 276384,
+        "size_mb": 0.264
+      },
+      {
+        "path": "data/intelligence/composting_and_vermicomposting_intelligence_log.json",
+        "filename": "composting_and_vermicomposting_intelligence_log.json",
+        "size_bytes": 1547,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/conservation_biodiversity_and_intelligence.json",
+        "filename": "conservation_biodiversity_and_intelligence.json",
+        "size_bytes": 287728,
+        "size_mb": 0.274
+      },
+      {
+        "path": "data/intelligence/conservation_biodiversity_and_intelligence_log.json",
+        "filename": "conservation_biodiversity_and_intelligence_log.json",
+        "size_bytes": 1506,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/covid_impacts_intelligence.json",
+        "filename": "covid_impacts_intelligence.json",
+        "size_bytes": 586230,
+        "size_mb": 0.559
+      },
+      {
+        "path": "data/intelligence/covid_impacts_intelligence_log.json",
+        "filename": "covid_impacts_intelligence_log.json",
+        "size_bytes": 2039,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/crispr_genetic_intelligence.json",
+        "filename": "crispr_genetic_intelligence.json",
+        "size_bytes": 231589,
+        "size_mb": 0.221
+      },
+      {
+        "path": "data/intelligence/crispr_genetic_intelligence_log.json",
+        "filename": "crispr_genetic_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/crop_yield_and_soil_fertility_intelligence.json",
+        "filename": "crop_yield_and_soil_fertility_intelligence.json",
+        "size_bytes": 751848,
+        "size_mb": 0.717
+      },
+      {
+        "path": "data/intelligence/crop_yield_and_soil_fertility_intelligence_log.json",
+        "filename": "crop_yield_and_soil_fertility_intelligence_log.json",
+        "size_bytes": 4006,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/crustacean_intelligence.json",
+        "filename": "crustacean_intelligence.json",
+        "size_bytes": 152407,
+        "size_mb": 0.145
+      },
+      {
+        "path": "data/intelligence/crustacean_intelligence_log.json",
+        "filename": "crustacean_intelligence_log.json",
+        "size_bytes": 563,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/curcumin_biomedical_intelligence.json",
+        "filename": "curcumin_biomedical_intelligence.json",
+        "size_bytes": 131865,
+        "size_mb": 0.126
+      },
+      {
+        "path": "data/intelligence/curcumin_biomedical_intelligence_log.json",
+        "filename": "curcumin_biomedical_intelligence_log.json",
+        "size_bytes": 522,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/dea_efficiency_intelligence.json",
+        "filename": "dea_efficiency_intelligence.json",
+        "size_bytes": 346072,
+        "size_mb": 0.33
+      },
+      {
+        "path": "data/intelligence/dea_efficiency_intelligence_log.json",
+        "filename": "dea_efficiency_intelligence_log.json",
+        "size_bytes": 1176,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/energy_and_environment_impacts_intelligence.json",
+        "filename": "energy_and_environment_impacts_intelligence.json",
+        "size_bytes": 192208,
+        "size_mb": 0.183
+      },
+      {
+        "path": "data/intelligence/energy_and_environment_impacts_intelligence_log.json",
+        "filename": "energy_and_environment_impacts_intelligence_log.json",
+        "size_bytes": 1014,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/energy_econ_intelligence.json",
+        "filename": "energy_econ_intelligence.json",
+        "size_bytes": 463817,
+        "size_mb": 0.442
+      },
+      {
+        "path": "data/intelligence/energy_econ_intelligence_log.json",
+        "filename": "energy_econ_intelligence_log.json",
+        "size_bytes": 1629,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/environmental_toxicology_and_e_intelligence.json",
+        "filename": "environmental_toxicology_and_e_intelligence.json",
+        "size_bytes": 425078,
+        "size_mb": 0.405
+      },
+      {
+        "path": "data/intelligence/environmental_toxicology_and_e_intelligence_log.json",
+        "filename": "environmental_toxicology_and_e_intelligence_log.json",
+        "size_bytes": 2244,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/essential_oils_intelligence.json",
+        "filename": "essential_oils_intelligence.json",
+        "size_bytes": 202907,
+        "size_mb": 0.194
+      },
+      {
+        "path": "data/intelligence/essential_oils_intelligence_log.json",
+        "filename": "essential_oils_intelligence_log.json",
+        "size_bytes": 768,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/e_coli_studies_intelligence.json",
+        "filename": "e_coli_studies_intelligence.json",
+        "size_bytes": 318512,
+        "size_mb": 0.304
+      },
+      {
+        "path": "data/intelligence/e_coli_studies_intelligence_log.json",
+        "filename": "e_coli_studies_intelligence_log.json",
+        "size_bytes": 1137,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/fatty_acids_intelligence.json",
+        "filename": "fatty_acids_intelligence.json",
+        "size_bytes": 208075,
+        "size_mb": 0.198
+      },
+      {
+        "path": "data/intelligence/fatty_acids_intelligence_log.json",
+        "filename": "fatty_acids_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/fisheries_aquaculture_intelligence.json",
+        "filename": "fisheries_aquaculture_intelligence.json",
+        "size_bytes": 1449221,
+        "size_mb": 1.382
+      },
+      {
+        "path": "data/intelligence/fisheries_aquaculture_intelligence_log.json",
+        "filename": "fisheries_aquaculture_intelligence_log.json",
+        "size_bytes": 4867,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/fish_ecology_intelligence.json",
+        "filename": "fish_ecology_intelligence.json",
+        "size_bytes": 506403,
+        "size_mb": 0.483
+      },
+      {
+        "path": "data/intelligence/fish_ecology_intelligence_log.json",
+        "filename": "fish_ecology_intelligence_log.json",
+        "size_bytes": 1793,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/fish_intelligence.json",
+        "filename": "fish_intelligence.json",
+        "size_bytes": 4698135,
+        "size_mb": 4.48
+      },
+      {
+        "path": "data/intelligence/fish_intelligence_log.json",
+        "filename": "fish_intelligence_log.json",
+        "size_bytes": 17905,
+        "size_mb": 0.017
+      },
+      {
+        "path": "data/intelligence/flood_risk_intelligence.json",
+        "filename": "flood_risk_intelligence.json",
+        "size_bytes": 342911,
+        "size_mb": 0.327
+      },
+      {
+        "path": "data/intelligence/flood_risk_intelligence_log.json",
+        "filename": "flood_risk_intelligence_log.json",
+        "size_bytes": 1137,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/flowering_plant_growth_and_cul_intelligence.json",
+        "filename": "flowering_plant_growth_and_cul_intelligence.json",
+        "size_bytes": 179596,
+        "size_mb": 0.171
+      },
+      {
+        "path": "data/intelligence/flowering_plant_growth_and_cul_intelligence_log.json",
+        "filename": "flowering_plant_growth_and_cul_intelligence_log.json",
+        "size_bytes": 1014,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/food_and_agricultural_sciences_intelligence.json",
+        "filename": "food_and_agricultural_sciences_intelligence.json",
+        "size_bytes": 128312,
+        "size_mb": 0.122
+      },
+      {
+        "path": "data/intelligence/food_and_agricultural_sciences_intelligence_log.json",
+        "filename": "food_and_agricultural_sciences_intelligence_log.json",
+        "size_bytes": 727,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/food_composition_intelligence.json",
+        "filename": "food_composition_intelligence.json",
+        "size_bytes": 436378,
+        "size_mb": 0.416
+      },
+      {
+        "path": "data/intelligence/food_composition_intelligence_log.json",
+        "filename": "food_composition_intelligence_log.json",
+        "size_bytes": 1629,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/food_drying_intelligence.json",
+        "filename": "food_drying_intelligence.json",
+        "size_bytes": 908682,
+        "size_mb": 0.867
+      },
+      {
+        "path": "data/intelligence/food_drying_intelligence_log.json",
+        "filename": "food_drying_intelligence_log.json",
+        "size_bytes": 3350,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/food_quantification_intelligence.json",
+        "filename": "food_quantification_intelligence.json",
+        "size_bytes": 558330,
+        "size_mb": 0.532
+      },
+      {
+        "path": "data/intelligence/food_quantification_intelligence_log.json",
+        "filename": "food_quantification_intelligence_log.json",
+        "size_bytes": 1957,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/food_safety_hygiene_intelligence.json",
+        "filename": "food_safety_hygiene_intelligence.json",
+        "size_bytes": 565474,
+        "size_mb": 0.539
+      },
+      {
+        "path": "data/intelligence/food_safety_hygiene_intelligence_log.json",
+        "filename": "food_safety_hygiene_intelligence_log.json",
+        "size_bytes": 1916,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/food_science_intelligence.json",
+        "filename": "food_science_intelligence.json",
+        "size_bytes": 500930,
+        "size_mb": 0.478
+      },
+      {
+        "path": "data/intelligence/food_science_intelligence_log.json",
+        "filename": "food_science_intelligence_log.json",
+        "size_bytes": 1913,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/food_security_intelligence.json",
+        "filename": "food_security_intelligence.json",
+        "size_bytes": 335565,
+        "size_mb": 0.32
+      },
+      {
+        "path": "data/intelligence/food_security_intelligence_log.json",
+        "filename": "food_security_intelligence_log.json",
+        "size_bytes": 1176,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/food_waste_intelligence.json",
+        "filename": "food_waste_intelligence.json",
+        "size_bytes": 251933,
+        "size_mb": 0.24
+      },
+      {
+        "path": "data/intelligence/food_waste_intelligence_log.json",
+        "filename": "food_waste_intelligence_log.json",
+        "size_bytes": 891,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/fungal_biology_and_application_intelligence.json",
+        "filename": "fungal_biology_and_application_intelligence.json",
+        "size_bytes": 2,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/fungal_biology_and_application_intelligence_log.json",
+        "filename": "fungal_biology_and_application_intelligence_log.json",
+        "size_bytes": 27,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/fungal_plant_pathogen_control_intelligence.json",
+        "filename": "fungal_plant_pathogen_control_intelligence.json",
+        "size_bytes": 2,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/fungal_plant_pathogen_control_intelligence_log.json",
+        "filename": "fungal_plant_pathogen_control_intelligence_log.json",
+        "size_bytes": 27,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/fungal_yeast_genetics_intelligence.json",
+        "filename": "fungal_yeast_genetics_intelligence.json",
+        "size_bytes": 94944,
+        "size_mb": 0.091
+      },
+      {
+        "path": "data/intelligence/fungal_yeast_genetics_intelligence_log.json",
+        "filename": "fungal_yeast_genetics_intelligence_log.json",
+        "size_bytes": 358,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/gaba_and_rice_research_intelligence.json",
+        "filename": "gaba_and_rice_research_intelligence.json",
+        "size_bytes": 670621,
+        "size_mb": 0.64
+      },
+      {
+        "path": "data/intelligence/gaba_and_rice_research_intelligence_log.json",
+        "filename": "gaba_and_rice_research_intelligence_log.json",
+        "size_bytes": 3556,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/garlic_and_onion_studies_intelligence.json",
+        "filename": "garlic_and_onion_studies_intelligence.json",
+        "size_bytes": 364210,
+        "size_mb": 0.347
+      },
+      {
+        "path": "data/intelligence/garlic_and_onion_studies_intelligence_log.json",
+        "filename": "garlic_and_onion_studies_intelligence_log.json",
+        "size_bytes": 2038,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/genetics_and_plant_breeding_intelligence.json",
+        "filename": "genetics_and_plant_breeding_intelligence.json",
+        "size_bytes": 443359,
+        "size_mb": 0.423
+      },
+      {
+        "path": "data/intelligence/genetics_and_plant_breeding_intelligence_log.json",
+        "filename": "genetics_and_plant_breeding_intelligence_log.json",
+        "size_bytes": 2367,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/genetic_and_clinical_aspects_o_intelligence.json",
+        "filename": "genetic_and_clinical_aspects_o_intelligence.json",
+        "size_bytes": 159117,
+        "size_mb": 0.152
+      },
+      {
+        "path": "data/intelligence/genetic_and_clinical_aspects_o_intelligence_log.json",
+        "filename": "genetic_and_clinical_aspects_o_intelligence_log.json",
+        "size_bytes": 563,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/genetic_and_environmental_crop_intelligence.json",
+        "filename": "genetic_and_environmental_crop_intelligence.json",
+        "size_bytes": 355847,
+        "size_mb": 0.339
+      },
+      {
+        "path": "data/intelligence/genetic_and_environmental_crop_intelligence_log.json",
+        "filename": "genetic_and_environmental_crop_intelligence_log.json",
+        "size_bytes": 1956,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/genetic_diversity_intelligence.json",
+        "filename": "genetic_diversity_intelligence.json",
+        "size_bytes": 313315,
+        "size_mb": 0.299
+      },
+      {
+        "path": "data/intelligence/genetic_diversity_intelligence_log.json",
+        "filename": "genetic_diversity_intelligence_log.json",
+        "size_bytes": 1137,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/genetic_mapping_intelligence.json",
+        "filename": "genetic_mapping_intelligence.json",
+        "size_bytes": 416549,
+        "size_mb": 0.397
+      },
+      {
+        "path": "data/intelligence/genetic_mapping_intelligence_log.json",
+        "filename": "genetic_mapping_intelligence_log.json",
+        "size_bytes": 1504,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/genomics_phylogenetics_intelligence.json",
+        "filename": "genomics_phylogenetics_intelligence.json",
+        "size_bytes": 151317,
+        "size_mb": 0.144
+      },
+      {
+        "path": "data/intelligence/genomics_phylogenetics_intelligence_log.json",
+        "filename": "genomics_phylogenetics_intelligence_log.json",
+        "size_bytes": 563,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/genomics_phytochemicals_intelligence.json",
+        "filename": "genomics_phytochemicals_intelligence.json",
+        "size_bytes": 184794,
+        "size_mb": 0.176
+      },
+      {
+        "path": "data/intelligence/genomics_phytochemicals_intelligence_log.json",
+        "filename": "genomics_phytochemicals_intelligence_log.json",
+        "size_bytes": 686,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/greenhouse_intelligence.json",
+        "filename": "greenhouse_intelligence.json",
+        "size_bytes": 258782,
+        "size_mb": 0.247
+      },
+      {
+        "path": "data/intelligence/greenhouse_intelligence_log.json",
+        "filename": "greenhouse_intelligence_log.json",
+        "size_bytes": 932,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/growth_and_nutrition_in_plants_intelligence.json",
+        "filename": "growth_and_nutrition_in_plants_intelligence.json",
+        "size_bytes": 149909,
+        "size_mb": 0.143
+      },
+      {
+        "path": "data/intelligence/growth_and_nutrition_in_plants_intelligence_log.json",
+        "filename": "growth_and_nutrition_in_plants_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/heavy_metals_in_environment_intelligence.json",
+        "filename": "heavy_metals_in_environment_intelligence.json",
+        "size_bytes": 980197,
+        "size_mb": 0.935
+      },
+      {
+        "path": "data/intelligence/heavy_metals_in_environment_intelligence_log.json",
+        "filename": "heavy_metals_in_environment_intelligence_log.json",
+        "size_bytes": 4786,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/helminth_infection_and_control_intelligence.json",
+        "filename": "helminth_infection_and_control_intelligence.json",
+        "size_bytes": 1321144,
+        "size_mb": 1.26
+      },
+      {
+        "path": "data/intelligence/helminth_infection_and_control_intelligence_log.json",
+        "filename": "helminth_infection_and_control_intelligence_log.json",
+        "size_bytes": 4580,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/hepatitis_b_virus_studies_intelligence.json",
+        "filename": "hepatitis_b_virus_studies_intelligence.json",
+        "size_bytes": 229497,
+        "size_mb": 0.219
+      },
+      {
+        "path": "data/intelligence/hepatitis_b_virus_studies_intelligence_log.json",
+        "filename": "hepatitis_b_virus_studies_intelligence_log.json",
+        "size_bytes": 850,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/herpesvirus_infections_and_tre_intelligence.json",
+        "filename": "herpesvirus_infections_and_tre_intelligence.json",
+        "size_bytes": 273342,
+        "size_mb": 0.261
+      },
+      {
+        "path": "data/intelligence/herpesvirus_infections_and_tre_intelligence_log.json",
+        "filename": "herpesvirus_infections_and_tre_intelligence_log.json",
+        "size_bytes": 1014,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/hydrology_intelligence.json",
+        "filename": "hydrology_intelligence.json",
+        "size_bytes": 152831,
+        "size_mb": 0.146
+      },
+      {
+        "path": "data/intelligence/hydrology_intelligence_log.json",
+        "filename": "hydrology_intelligence_log.json",
+        "size_bytes": 522,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/immune_response_and_inflammati_intelligence.json",
+        "filename": "immune_response_and_inflammati_intelligence.json",
+        "size_bytes": 113854,
+        "size_mb": 0.109
+      },
+      {
+        "path": "data/intelligence/immune_response_and_inflammati_intelligence_log.json",
+        "filename": "immune_response_and_inflammati_intelligence_log.json",
+        "size_bytes": 645,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/influenza_virus_research_studi_intelligence.json",
+        "filename": "influenza_virus_research_studi_intelligence.json",
+        "size_bytes": 567461,
+        "size_mb": 0.541
+      },
+      {
+        "path": "data/intelligence/influenza_virus_research_studi_intelligence_log.json",
+        "filename": "influenza_virus_research_studi_intelligence_log.json",
+        "size_bytes": 1916,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/innovation_socio_intelligence.json",
+        "filename": "innovation_socio_intelligence.json",
+        "size_bytes": 304555,
+        "size_mb": 0.29
+      },
+      {
+        "path": "data/intelligence/innovation_socio_intelligence_log.json",
+        "filename": "innovation_socio_intelligence_log.json",
+        "size_bytes": 1054,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/insect_and_pesticide_research_intelligence.json",
+        "filename": "insect_and_pesticide_research_intelligence.json",
+        "size_bytes": 2,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/insect_and_pesticide_research_intelligence_log.json",
+        "filename": "insect_and_pesticide_research_intelligence_log.json",
+        "size_bytes": 27,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/insect_behavior_and_control_te_intelligence.json",
+        "filename": "insect_behavior_and_control_te_intelligence.json",
+        "size_bytes": 168561,
+        "size_mb": 0.161
+      },
+      {
+        "path": "data/intelligence/insect_behavior_and_control_te_intelligence_log.json",
+        "filename": "insect_behavior_and_control_te_intelligence_log.json",
+        "size_bytes": 931,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/insect_pest_control_strategies_intelligence.json",
+        "filename": "insect_pest_control_strategies_intelligence.json",
+        "size_bytes": 367042,
+        "size_mb": 0.35
+      },
+      {
+        "path": "data/intelligence/insect_pest_control_strategies_intelligence_log.json",
+        "filename": "insect_pest_control_strategies_intelligence_log.json",
+        "size_bytes": 2039,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/insect_plant_interactions_and_intelligence.json",
+        "filename": "insect_plant_interactions_and_intelligence.json",
+        "size_bytes": 429756,
+        "size_mb": 0.41
+      },
+      {
+        "path": "data/intelligence/insect_plant_interactions_and_intelligence_log.json",
+        "filename": "insect_plant_interactions_and_intelligence_log.json",
+        "size_bytes": 2326,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/insect_resistance_and_genetics_intelligence.json",
+        "filename": "insect_resistance_and_genetics_intelligence.json",
+        "size_bytes": 2,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/insect_resistance_and_genetics_intelligence_log.json",
+        "filename": "insect_resistance_and_genetics_intelligence_log.json",
+        "size_bytes": 27,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/insect_utilization_and_effects_intelligence.json",
+        "filename": "insect_utilization_and_effects_intelligence.json",
+        "size_bytes": 2,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/insect_utilization_and_effects_intelligence_log.json",
+        "filename": "insect_utilization_and_effects_intelligence_log.json",
+        "size_bytes": 27,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/irrigation_water_intelligence.json",
+        "filename": "irrigation_water_intelligence.json",
+        "size_bytes": 871455,
+        "size_mb": 0.831
+      },
+      {
+        "path": "data/intelligence/irrigation_water_intelligence_log.json",
+        "filename": "irrigation_water_intelligence_log.json",
+        "size_bytes": 3056,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/legume_nitrogen_fixing_symbios_intelligence.json",
+        "filename": "legume_nitrogen_fixing_symbios_intelligence.json",
+        "size_bytes": 337372,
+        "size_mb": 0.322
+      },
+      {
+        "path": "data/intelligence/legume_nitrogen_fixing_symbios_intelligence_log.json",
+        "filename": "legume_nitrogen_fixing_symbios_intelligence_log.json",
+        "size_bytes": 1911,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/listeria_studies_intelligence.json",
+        "filename": "listeria_studies_intelligence.json",
+        "size_bytes": 162923,
+        "size_mb": 0.155
+      },
+      {
+        "path": "data/intelligence/listeria_studies_intelligence_log.json",
+        "filename": "listeria_studies_intelligence_log.json",
+        "size_bytes": 604,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/livestock_farming_intelligence.json",
+        "filename": "livestock_farming_intelligence.json",
+        "size_bytes": 334813,
+        "size_mb": 0.319
+      },
+      {
+        "path": "data/intelligence/livestock_farming_intelligence_log.json",
+        "filename": "livestock_farming_intelligence_log.json",
+        "size_bytes": 1218,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/livestock_genetics_intelligence.json",
+        "filename": "livestock_genetics_intelligence.json",
+        "size_bytes": 1998230,
+        "size_mb": 1.906
+      },
+      {
+        "path": "data/intelligence/livestock_genetics_intelligence_log.json",
+        "filename": "livestock_genetics_intelligence_log.json",
+        "size_bytes": 6875,
+        "size_mb": 0.007
+      },
+      {
+        "path": "data/intelligence/livestock_mgmt_intelligence.json",
+        "filename": "livestock_mgmt_intelligence.json",
+        "size_bytes": 2040545,
+        "size_mb": 1.946
+      },
+      {
+        "path": "data/intelligence/livestock_mgmt_intelligence_log.json",
+        "filename": "livestock_mgmt_intelligence_log.json",
+        "size_bytes": 7041,
+        "size_mb": 0.007
+      },
+      {
+        "path": "data/intelligence/livestock_poultry_intelligence.json",
+        "filename": "livestock_poultry_intelligence.json",
+        "size_bytes": 1926846,
+        "size_mb": 1.838
+      },
+      {
+        "path": "data/intelligence/livestock_poultry_intelligence_log.json",
+        "filename": "livestock_poultry_intelligence_log.json",
+        "size_bytes": 6836,
+        "size_mb": 0.007
+      },
+      {
+        "path": "data/intelligence/livestock_stress_intelligence.json",
+        "filename": "livestock_stress_intelligence.json",
+        "size_bytes": 361003,
+        "size_mb": 0.344
+      },
+      {
+        "path": "data/intelligence/livestock_stress_intelligence_log.json",
+        "filename": "livestock_stress_intelligence_log.json",
+        "size_bytes": 1301,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/marine_bivalve_intelligence.json",
+        "filename": "marine_bivalve_intelligence.json",
+        "size_bytes": 259344,
+        "size_mb": 0.247
+      },
+      {
+        "path": "data/intelligence/marine_bivalve_intelligence_log.json",
+        "filename": "marine_bivalve_intelligence_log.json",
+        "size_bytes": 891,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/marine_fisheries_intelligence.json",
+        "filename": "marine_fisheries_intelligence.json",
+        "size_bytes": 323201,
+        "size_mb": 0.308
+      },
+      {
+        "path": "data/intelligence/marine_fisheries_intelligence_log.json",
+        "filename": "marine_fisheries_intelligence_log.json",
+        "size_bytes": 1096,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/meat_quality_intelligence.json",
+        "filename": "meat_quality_intelligence.json",
+        "size_bytes": 1639752,
+        "size_mb": 1.564
+      },
+      {
+        "path": "data/intelligence/meat_quality_intelligence_log.json",
+        "filename": "meat_quality_intelligence_log.json",
+        "size_bytes": 6015,
+        "size_mb": 0.006
+      },
+      {
+        "path": "data/intelligence/microbial_community_ecology_an_intelligence.json",
+        "filename": "microbial_community_ecology_an_intelligence.json",
+        "size_bytes": 2,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/microbial_community_ecology_an_intelligence_log.json",
+        "filename": "microbial_community_ecology_an_intelligence_log.json",
+        "size_bytes": 27,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/microbial_infections_and_disea_intelligence.json",
+        "filename": "microbial_infections_and_disea_intelligence.json",
+        "size_bytes": 741774,
+        "size_mb": 0.707
+      },
+      {
+        "path": "data/intelligence/microbial_infections_and_disea_intelligence_log.json",
+        "filename": "microbial_infections_and_disea_intelligence_log.json",
+        "size_bytes": 2695,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/microencapsulation_intelligence.json",
+        "filename": "microencapsulation_intelligence.json",
+        "size_bytes": 221413,
+        "size_mb": 0.211
+      },
+      {
+        "path": "data/intelligence/microencapsulation_intelligence_log.json",
+        "filename": "microencapsulation_intelligence_log.json",
+        "size_bytes": 850,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/microfinance_intelligence.json",
+        "filename": "microfinance_intelligence.json",
+        "size_bytes": 716805,
+        "size_mb": 0.684
+      },
+      {
+        "path": "data/intelligence/microfinance_intelligence_log.json",
+        "filename": "microfinance_intelligence_log.json",
+        "size_bytes": 2486,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/microplastics_and_plastic_poll_intelligence.json",
+        "filename": "microplastics_and_plastic_poll_intelligence.json",
+        "size_bytes": 620530,
+        "size_mb": 0.592
+      },
+      {
+        "path": "data/intelligence/microplastics_and_plastic_poll_intelligence_log.json",
+        "filename": "microplastics_and_plastic_poll_intelligence_log.json",
+        "size_bytes": 3105,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/milk_quality_and_mastitis_in_d_intelligence.json",
+        "filename": "milk_quality_and_mastitis_in_d_intelligence.json",
+        "size_bytes": 926844,
+        "size_mb": 0.884
+      },
+      {
+        "path": "data/intelligence/milk_quality_and_mastitis_in_d_intelligence_log.json",
+        "filename": "milk_quality_and_mastitis_in_d_intelligence_log.json",
+        "size_bytes": 3269,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/moringa_oleifera_research_and_intelligence.json",
+        "filename": "moringa_oleifera_research_and_intelligence.json",
+        "size_bytes": 308869,
+        "size_mb": 0.295
+      },
+      {
+        "path": "data/intelligence/moringa_oleifera_research_and_intelligence_log.json",
+        "filename": "moringa_oleifera_research_and_intelligence_log.json",
+        "size_bytes": 1752,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/mosquito_borne_diseases_and_co_intelligence.json",
+        "filename": "mosquito_borne_diseases_and_co_intelligence.json",
+        "size_bytes": 313690,
+        "size_mb": 0.299
+      },
+      {
+        "path": "data/intelligence/mosquito_borne_diseases_and_co_intelligence_log.json",
+        "filename": "mosquito_borne_diseases_and_co_intelligence_log.json",
+        "size_bytes": 1096,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/nanocomposite_packaging_intelligence.json",
+        "filename": "nanocomposite_packaging_intelligence.json",
+        "size_bytes": 236248,
+        "size_mb": 0.225
+      },
+      {
+        "path": "data/intelligence/nanocomposite_packaging_intelligence_log.json",
+        "filename": "nanocomposite_packaging_intelligence_log.json",
+        "size_bytes": 850,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/nanoparticles_intelligence.json",
+        "filename": "nanoparticles_intelligence.json",
+        "size_bytes": 260980,
+        "size_mb": 0.249
+      },
+      {
+        "path": "data/intelligence/nanoparticles_intelligence_log.json",
+        "filename": "nanoparticles_intelligence_log.json",
+        "size_bytes": 891,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/nematode_management_and_charac_intelligence.json",
+        "filename": "nematode_management_and_charac_intelligence.json",
+        "size_bytes": 117506,
+        "size_mb": 0.112
+      },
+      {
+        "path": "data/intelligence/nematode_management_and_charac_intelligence_log.json",
+        "filename": "nematode_management_and_charac_intelligence_log.json",
+        "size_bytes": 686,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/nigella_sativa_pharmacological_intelligence.json",
+        "filename": "nigella_sativa_pharmacological_intelligence.json",
+        "size_bytes": 123005,
+        "size_mb": 0.117
+      },
+      {
+        "path": "data/intelligence/nigella_sativa_pharmacological_intelligence_log.json",
+        "filename": "nigella_sativa_pharmacological_intelligence_log.json",
+        "size_bytes": 686,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/nitrogen_and_sulfur_effects_on_intelligence.json",
+        "filename": "nitrogen_and_sulfur_effects_on_intelligence.json",
+        "size_bytes": 285241,
+        "size_mb": 0.272
+      },
+      {
+        "path": "data/intelligence/nitrogen_and_sulfur_effects_on_intelligence_log.json",
+        "filename": "nitrogen_and_sulfur_effects_on_intelligence_log.json",
+        "size_bytes": 1629,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/parasites_and_host_interaction_intelligence.json",
+        "filename": "parasites_and_host_interaction_intelligence.json",
+        "size_bytes": 236185,
+        "size_mb": 0.225
+      },
+      {
+        "path": "data/intelligence/parasites_and_host_interaction_intelligence_log.json",
+        "filename": "parasites_and_host_interaction_intelligence_log.json",
+        "size_bytes": 850,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/parasite_biology_and_host_inte_intelligence.json",
+        "filename": "parasite_biology_and_host_inte_intelligence.json",
+        "size_bytes": 501697,
+        "size_mb": 0.478
+      },
+      {
+        "path": "data/intelligence/parasite_biology_and_host_inte_intelligence_log.json",
+        "filename": "parasite_biology_and_host_inte_intelligence_log.json",
+        "size_bytes": 1793,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/parasitic_infections_and_diagn_intelligence.json",
+        "filename": "parasitic_infections_and_diagn_intelligence.json",
+        "size_bytes": 270317,
+        "size_mb": 0.258
+      },
+      {
+        "path": "data/intelligence/parasitic_infections_and_diagn_intelligence_log.json",
+        "filename": "parasitic_infections_and_diagn_intelligence_log.json",
+        "size_bytes": 1055,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/peanut_plant_research_studies_intelligence.json",
+        "filename": "peanut_plant_research_studies_intelligence.json",
+        "size_bytes": 171070,
+        "size_mb": 0.163
+      },
+      {
+        "path": "data/intelligence/peanut_plant_research_studies_intelligence_log.json",
+        "filename": "peanut_plant_research_studies_intelligence_log.json",
+        "size_bytes": 973,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/pesticide_residues_intelligence.json",
+        "filename": "pesticide_residues_intelligence.json",
+        "size_bytes": 200683,
+        "size_mb": 0.191
+      },
+      {
+        "path": "data/intelligence/pesticide_residues_intelligence_log.json",
+        "filename": "pesticide_residues_intelligence_log.json",
+        "size_bytes": 727,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/pesticide_toxicity_intelligence.json",
+        "filename": "pesticide_toxicity_intelligence.json",
+        "size_bytes": 165350,
+        "size_mb": 0.158
+      },
+      {
+        "path": "data/intelligence/pesticide_toxicity_intelligence_log.json",
+        "filename": "pesticide_toxicity_intelligence_log.json",
+        "size_bytes": 604,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/pharmaceutical_and_antibiotic_intelligence.json",
+        "filename": "pharmaceutical_and_antibiotic_intelligence.json",
+        "size_bytes": 373092,
+        "size_mb": 0.356
+      },
+      {
+        "path": "data/intelligence/pharmaceutical_and_antibiotic_intelligence_log.json",
+        "filename": "pharmaceutical_and_antibiotic_intelligence_log.json",
+        "size_bytes": 1834,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/phosphorus_and_nutrient_manage_intelligence.json",
+        "filename": "phosphorus_and_nutrient_manage_intelligence.json",
+        "size_bytes": 103194,
+        "size_mb": 0.098
+      },
+      {
+        "path": "data/intelligence/phosphorus_and_nutrient_manage_intelligence_log.json",
+        "filename": "phosphorus_and_nutrient_manage_intelligence_log.json",
+        "size_bytes": 604,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/physiological_and_biochemical_intelligence.json",
+        "filename": "physiological_and_biochemical_intelligence.json",
+        "size_bytes": 148140,
+        "size_mb": 0.141
+      },
+      {
+        "path": "data/intelligence/physiological_and_biochemical_intelligence_log.json",
+        "filename": "physiological_and_biochemical_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/phytochemicals_intelligence.json",
+        "filename": "phytochemicals_intelligence.json",
+        "size_bytes": 261040,
+        "size_mb": 0.249
+      },
+      {
+        "path": "data/intelligence/phytochemicals_intelligence_log.json",
+        "filename": "phytochemicals_intelligence_log.json",
+        "size_bytes": 972,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/phytochemistry_and_biological_intelligence.json",
+        "filename": "phytochemistry_and_biological_intelligence.json",
+        "size_bytes": 2,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/phytochemistry_and_biological_intelligence_log.json",
+        "filename": "phytochemistry_and_biological_intelligence_log.json",
+        "size_bytes": 27,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/pineapple_and_bromelain_studie_intelligence.json",
+        "filename": "pineapple_and_bromelain_studie_intelligence.json",
+        "size_bytes": 185834,
+        "size_mb": 0.177
+      },
+      {
+        "path": "data/intelligence/pineapple_and_bromelain_studie_intelligence_log.json",
+        "filename": "pineapple_and_bromelain_studie_intelligence_log.json",
+        "size_bytes": 1014,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/plant_disease_resistance_and_g_intelligence.json",
+        "filename": "plant_disease_resistance_and_g_intelligence.json",
+        "size_bytes": 353169,
+        "size_mb": 0.337
+      },
+      {
+        "path": "data/intelligence/plant_disease_resistance_and_g_intelligence_log.json",
+        "filename": "plant_disease_resistance_and_g_intelligence_log.json",
+        "size_bytes": 1998,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/plant_genetic_and_mutation_stu_intelligence.json",
+        "filename": "plant_genetic_and_mutation_stu_intelligence.json",
+        "size_bytes": 209124,
+        "size_mb": 0.199
+      },
+      {
+        "path": "data/intelligence/plant_genetic_and_mutation_stu_intelligence_log.json",
+        "filename": "plant_genetic_and_mutation_stu_intelligence_log.json",
+        "size_bytes": 1178,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/plant_growth_enhancement_techn_intelligence.json",
+        "filename": "plant_growth_enhancement_techn_intelligence.json",
+        "size_bytes": 165056,
+        "size_mb": 0.157
+      },
+      {
+        "path": "data/intelligence/plant_growth_enhancement_techn_intelligence_log.json",
+        "filename": "plant_growth_enhancement_techn_intelligence_log.json",
+        "size_bytes": 932,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/plant_microbe_interactions_and_intelligence.json",
+        "filename": "plant_microbe_interactions_and_intelligence.json",
+        "size_bytes": 523491,
+        "size_mb": 0.499
+      },
+      {
+        "path": "data/intelligence/plant_microbe_interactions_and_intelligence_log.json",
+        "filename": "plant_microbe_interactions_and_intelligence_log.json",
+        "size_bytes": 2817,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/plant_micronutrient_interactio_intelligence.json",
+        "filename": "plant_micronutrient_interactio_intelligence.json",
+        "size_bytes": 733354,
+        "size_mb": 0.699
+      },
+      {
+        "path": "data/intelligence/plant_micronutrient_interactio_intelligence_log.json",
+        "filename": "plant_micronutrient_interactio_intelligence_log.json",
+        "size_bytes": 3964,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/plant_molecular_biology_resear_intelligence.json",
+        "filename": "plant_molecular_biology_resear_intelligence.json",
+        "size_bytes": 240802,
+        "size_mb": 0.23
+      },
+      {
+        "path": "data/intelligence/plant_molecular_biology_resear_intelligence_log.json",
+        "filename": "plant_molecular_biology_resear_intelligence_log.json",
+        "size_bytes": 1383,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/plant_nutrient_uptake_and_meta_intelligence.json",
+        "filename": "plant_nutrient_uptake_and_meta_intelligence.json",
+        "size_bytes": 151527,
+        "size_mb": 0.145
+      },
+      {
+        "path": "data/intelligence/plant_nutrient_uptake_and_meta_intelligence_log.json",
+        "filename": "plant_nutrient_uptake_and_meta_intelligence_log.json",
+        "size_bytes": 850,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/plant_pathogenic_bacteria_stud_intelligence.json",
+        "filename": "plant_pathogenic_bacteria_stud_intelligence.json",
+        "size_bytes": 344735,
+        "size_mb": 0.329
+      },
+      {
+        "path": "data/intelligence/plant_pathogenic_bacteria_stud_intelligence_log.json",
+        "filename": "plant_pathogenic_bacteria_stud_intelligence_log.json",
+        "size_bytes": 1832,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/plant_pathogens_and_fungal_dis_intelligence.json",
+        "filename": "plant_pathogens_and_fungal_dis_intelligence.json",
+        "size_bytes": 507432,
+        "size_mb": 0.484
+      },
+      {
+        "path": "data/intelligence/plant_pathogens_and_fungal_dis_intelligence_log.json",
+        "filename": "plant_pathogens_and_fungal_dis_intelligence_log.json",
+        "size_bytes": 2777,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/plant_pathogens_and_resistance_intelligence.json",
+        "filename": "plant_pathogens_and_resistance_intelligence.json",
+        "size_bytes": 120814,
+        "size_mb": 0.115
+      },
+      {
+        "path": "data/intelligence/plant_pathogens_and_resistance_intelligence_log.json",
+        "filename": "plant_pathogens_and_resistance_intelligence_log.json",
+        "size_bytes": 686,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/plant_physiology_and_cultivati_intelligence.json",
+        "filename": "plant_physiology_and_cultivati_intelligence.json",
+        "size_bytes": 488588,
+        "size_mb": 0.466
+      },
+      {
+        "path": "data/intelligence/plant_physiology_and_cultivati_intelligence_log.json",
+        "filename": "plant_physiology_and_cultivati_intelligence_log.json",
+        "size_bytes": 2652,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/plant_responses_to_elevated_co_intelligence.json",
+        "filename": "plant_responses_to_elevated_co_intelligence.json",
+        "size_bytes": 225635,
+        "size_mb": 0.215
+      },
+      {
+        "path": "data/intelligence/plant_responses_to_elevated_co_intelligence_log.json",
+        "filename": "plant_responses_to_elevated_co_intelligence_log.json",
+        "size_bytes": 1301,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/plant_responses_to_water_stres_intelligence.json",
+        "filename": "plant_responses_to_water_stres_intelligence.json",
+        "size_bytes": 408475,
+        "size_mb": 0.39
+      },
+      {
+        "path": "data/intelligence/plant_responses_to_water_stres_intelligence_log.json",
+        "filename": "plant_responses_to_water_stres_intelligence_log.json",
+        "size_bytes": 2162,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/plant_stress_responses_and_tol_intelligence.json",
+        "filename": "plant_stress_responses_and_tol_intelligence.json",
+        "size_bytes": 1023363,
+        "size_mb": 0.976
+      },
+      {
+        "path": "data/intelligence/plant_stress_responses_and_tol_intelligence_log.json",
+        "filename": "plant_stress_responses_and_tol_intelligence_log.json",
+        "size_bytes": 5440,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/plant_tissue_culture_and_regen_intelligence.json",
+        "filename": "plant_tissue_culture_and_regen_intelligence.json",
+        "size_bytes": 771998,
+        "size_mb": 0.736
+      },
+      {
+        "path": "data/intelligence/plant_tissue_culture_and_regen_intelligence_log.json",
+        "filename": "plant_tissue_culture_and_regen_intelligence_log.json",
+        "size_bytes": 4128,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/plant_virus_research_studies_intelligence.json",
+        "filename": "plant_virus_research_studies_intelligence.json",
+        "size_bytes": 226269,
+        "size_mb": 0.216
+      },
+      {
+        "path": "data/intelligence/plant_virus_research_studies_intelligence_log.json",
+        "filename": "plant_virus_research_studies_intelligence_log.json",
+        "size_bytes": 1301,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/plant_water_relations_and_carb_intelligence.json",
+        "filename": "plant_water_relations_and_carb_intelligence.json",
+        "size_bytes": 145536,
+        "size_mb": 0.139
+      },
+      {
+        "path": "data/intelligence/plant_water_relations_and_carb_intelligence_log.json",
+        "filename": "plant_water_relations_and_carb_intelligence_log.json",
+        "size_bytes": 805,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/polysaccharides_intelligence.json",
+        "filename": "polysaccharides_intelligence.json",
+        "size_bytes": 214784,
+        "size_mb": 0.205
+      },
+      {
+        "path": "data/intelligence/polysaccharides_intelligence_log.json",
+        "filename": "polysaccharides_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/postharvest_quality_intelligence.json",
+        "filename": "postharvest_quality_intelligence.json",
+        "size_bytes": 528522,
+        "size_mb": 0.504
+      },
+      {
+        "path": "data/intelligence/postharvest_quality_intelligence_log.json",
+        "filename": "postharvest_quality_intelligence_log.json",
+        "size_bytes": 1916,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/potato_plant_research_intelligence.json",
+        "filename": "potato_plant_research_intelligence.json",
+        "size_bytes": 400045,
+        "size_mb": 0.382
+      },
+      {
+        "path": "data/intelligence/potato_plant_research_intelligence_log.json",
+        "filename": "potato_plant_research_intelligence_log.json",
+        "size_bytes": 2203,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/poxvirus_research_and_outbreak_intelligence.json",
+        "filename": "poxvirus_research_and_outbreak_intelligence.json",
+        "size_bytes": 362983,
+        "size_mb": 0.346
+      },
+      {
+        "path": "data/intelligence/poxvirus_research_and_outbreak_intelligence_log.json",
+        "filename": "poxvirus_research_and_outbreak_intelligence_log.json",
+        "size_bytes": 1219,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/probiotics_intelligence.json",
+        "filename": "probiotics_intelligence.json",
+        "size_bytes": 474922,
+        "size_mb": 0.453
+      },
+      {
+        "path": "data/intelligence/probiotics_intelligence_log.json",
+        "filename": "probiotics_intelligence_log.json",
+        "size_bytes": 1752,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/protein_hydrolysis_intelligence.json",
+        "filename": "protein_hydrolysis_intelligence.json",
+        "size_bytes": 221536,
+        "size_mb": 0.211
+      },
+      {
+        "path": "data/intelligence/protein_hydrolysis_intelligence_log.json",
+        "filename": "protein_hydrolysis_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/rabbit_research_intelligence.json",
+        "filename": "rabbit_research_intelligence.json",
+        "size_bytes": 170804,
+        "size_mb": 0.163
+      },
+      {
+        "path": "data/intelligence/rabbit_research_intelligence_log.json",
+        "filename": "rabbit_research_intelligence_log.json",
+        "size_bytes": 686,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/repro_biology_intelligence.json",
+        "filename": "repro_biology_intelligence.json",
+        "size_bytes": 586252,
+        "size_mb": 0.559
+      },
+      {
+        "path": "data/intelligence/repro_biology_intelligence_log.json",
+        "filename": "repro_biology_intelligence_log.json",
+        "size_bytes": 2038,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/repro_fertility_intelligence.json",
+        "filename": "repro_fertility_intelligence.json",
+        "size_bytes": 625828,
+        "size_mb": 0.597
+      },
+      {
+        "path": "data/intelligence/repro_fertility_intelligence_log.json",
+        "filename": "repro_fertility_intelligence_log.json",
+        "size_bytes": 2285,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/repro_physiology_intelligence.json",
+        "filename": "repro_physiology_intelligence.json",
+        "size_bytes": 947996,
+        "size_mb": 0.904
+      },
+      {
+        "path": "data/intelligence/repro_physiology_intelligence_log.json",
+        "filename": "repro_physiology_intelligence_log.json",
+        "size_bytes": 3392,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/research_on_leishmaniasis_stud_intelligence.json",
+        "filename": "research_on_leishmaniasis_stud_intelligence.json",
+        "size_bytes": 255006,
+        "size_mb": 0.243
+      },
+      {
+        "path": "data/intelligence/research_on_leishmaniasis_stud_intelligence_log.json",
+        "filename": "research_on_leishmaniasis_stud_intelligence_log.json",
+        "size_bytes": 932,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/rice_cultivation_intelligence.json",
+        "filename": "rice_cultivation_intelligence.json",
+        "size_bytes": 5235136,
+        "size_mb": 4.993
+      },
+      {
+        "path": "data/intelligence/rice_cultivation_intelligence_log.json",
+        "filename": "rice_cultivation_intelligence_log.json",
+        "size_bytes": 26757,
+        "size_mb": 0.026
+      },
+      {
+        "path": "data/intelligence/ruminant_nutrition_intelligence.json",
+        "filename": "ruminant_nutrition_intelligence.json",
+        "size_bytes": 820350,
+        "size_mb": 0.782
+      },
+      {
+        "path": "data/intelligence/ruminant_nutrition_intelligence_log.json",
+        "filename": "ruminant_nutrition_intelligence_log.json",
+        "size_bytes": 3023,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/salmonella_campy_intelligence.json",
+        "filename": "salmonella_campy_intelligence.json",
+        "size_bytes": 1301453,
+        "size_mb": 1.241
+      },
+      {
+        "path": "data/intelligence/salmonella_campy_intelligence_log.json",
+        "filename": "salmonella_campy_intelligence_log.json",
+        "size_bytes": 4540,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/sars_cov_2_and_covid_19_resear_intelligence.json",
+        "filename": "sars_cov_2_and_covid_19_resear_intelligence.json",
+        "size_bytes": 264682,
+        "size_mb": 0.252
+      },
+      {
+        "path": "data/intelligence/sars_cov_2_and_covid_19_resear_intelligence_log.json",
+        "filename": "sars_cov_2_and_covid_19_resear_intelligence_log.json",
+        "size_bytes": 932,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/seaweed_bioactive_intelligence.json",
+        "filename": "seaweed_bioactive_intelligence.json",
+        "size_bytes": 268621,
+        "size_mb": 0.256
+      },
+      {
+        "path": "data/intelligence/seaweed_bioactive_intelligence_log.json",
+        "filename": "seaweed_bioactive_intelligence_log.json",
+        "size_bytes": 973,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/seed_and_plant_biochemistry_intelligence.json",
+        "filename": "seed_and_plant_biochemistry_intelligence.json",
+        "size_bytes": 421392,
+        "size_mb": 0.402
+      },
+      {
+        "path": "data/intelligence/seed_and_plant_biochemistry_intelligence_log.json",
+        "filename": "seed_and_plant_biochemistry_intelligence_log.json",
+        "size_bytes": 2285,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/seed_germination_and_physiolog_intelligence.json",
+        "filename": "seed_germination_and_physiolog_intelligence.json",
+        "size_bytes": 367402,
+        "size_mb": 0.35
+      },
+      {
+        "path": "data/intelligence/seed_germination_and_physiolog_intelligence_log.json",
+        "filename": "seed_germination_and_physiolog_intelligence_log.json",
+        "size_bytes": 2121,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/selenium_in_biological_systems_intelligence.json",
+        "filename": "selenium_in_biological_systems_intelligence.json",
+        "size_bytes": 145309,
+        "size_mb": 0.139
+      },
+      {
+        "path": "data/intelligence/selenium_in_biological_systems_intelligence_log.json",
+        "filename": "selenium_in_biological_systems_intelligence_log.json",
+        "size_bytes": 768,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/sesame_and_sesamin_research_intelligence.json",
+        "filename": "sesame_and_sesamin_research_intelligence.json",
+        "size_bytes": 127704,
+        "size_mb": 0.122
+      },
+      {
+        "path": "data/intelligence/sesame_and_sesamin_research_intelligence_log.json",
+        "filename": "sesame_and_sesamin_research_intelligence_log.json",
+        "size_bytes": 727,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/silicon_effects_in_agriculture_intelligence.json",
+        "filename": "silicon_effects_in_agriculture_intelligence.json",
+        "size_bytes": 294106,
+        "size_mb": 0.28
+      },
+      {
+        "path": "data/intelligence/silicon_effects_in_agriculture_intelligence_log.json",
+        "filename": "silicon_effects_in_agriculture_intelligence_log.json",
+        "size_bytes": 1670,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/smart_agri_intelligence.json",
+        "filename": "smart_agri_intelligence.json",
+        "size_bytes": 538072,
+        "size_mb": 0.513
+      },
+      {
+        "path": "data/intelligence/smart_agri_intelligence_log.json",
+        "filename": "smart_agri_intelligence_log.json",
+        "size_bytes": 1834,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/soil_carbon_and_nitrogen_dynam_intelligence.json",
+        "filename": "soil_carbon_and_nitrogen_dynam_intelligence.json",
+        "size_bytes": 944697,
+        "size_mb": 0.901
+      },
+      {
+        "path": "data/intelligence/soil_carbon_and_nitrogen_dynam_intelligence_log.json",
+        "filename": "soil_carbon_and_nitrogen_dynam_intelligence_log.json",
+        "size_bytes": 4744,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/soil_flow_intelligence.json",
+        "filename": "soil_flow_intelligence.json",
+        "size_bytes": 227964,
+        "size_mb": 0.217
+      },
+      {
+        "path": "data/intelligence/soil_flow_intelligence_log.json",
+        "filename": "soil_flow_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/soil_mechanics_intelligence.json",
+        "filename": "soil_mechanics_intelligence.json",
+        "size_bytes": 202501,
+        "size_mb": 0.193
+      },
+      {
+        "path": "data/intelligence/soil_mechanics_intelligence_log.json",
+        "filename": "soil_mechanics_intelligence_log.json",
+        "size_bytes": 768,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/solid_waste_intelligence.json",
+        "filename": "solid_waste_intelligence.json",
+        "size_bytes": 156641,
+        "size_mb": 0.149
+      },
+      {
+        "path": "data/intelligence/solid_waste_intelligence_log.json",
+        "filename": "solid_waste_intelligence_log.json",
+        "size_bytes": 562,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/soybean_genetics_and_cultivati_intelligence.json",
+        "filename": "soybean_genetics_and_cultivati_intelligence.json",
+        "size_bytes": 495427,
+        "size_mb": 0.472
+      },
+      {
+        "path": "data/intelligence/soybean_genetics_and_cultivati_intelligence_log.json",
+        "filename": "soybean_genetics_and_cultivati_intelligence_log.json",
+        "size_bytes": 2736,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/spectroscopy_intelligence.json",
+        "filename": "spectroscopy_intelligence.json",
+        "size_bytes": 493568,
+        "size_mb": 0.471
+      },
+      {
+        "path": "data/intelligence/spectroscopy_intelligence_log.json",
+        "filename": "spectroscopy_intelligence_log.json",
+        "size_bytes": 1711,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/sperm_testicular_intelligence.json",
+        "filename": "sperm_testicular_intelligence.json",
+        "size_bytes": 503200,
+        "size_mb": 0.48
+      },
+      {
+        "path": "data/intelligence/sperm_testicular_intelligence_log.json",
+        "filename": "sperm_testicular_intelligence_log.json",
+        "size_bytes": 1875,
+        "size_mb": 0.002
+      },
+      {
+        "path": "data/intelligence/sugarcane_cultivation_and_proc_intelligence.json",
+        "filename": "sugarcane_cultivation_and_proc_intelligence.json",
+        "size_bytes": 175748,
+        "size_mb": 0.168
+      },
+      {
+        "path": "data/intelligence/sugarcane_cultivation_and_proc_intelligence_log.json",
+        "filename": "sugarcane_cultivation_and_proc_intelligence_log.json",
+        "size_bytes": 1055,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/toxoplasma_gondii_research_stu_intelligence.json",
+        "filename": "toxoplasma_gondii_research_stu_intelligence.json",
+        "size_bytes": 196406,
+        "size_mb": 0.187
+      },
+      {
+        "path": "data/intelligence/toxoplasma_gondii_research_stu_intelligence_log.json",
+        "filename": "toxoplasma_gondii_research_stu_intelligence_log.json",
+        "size_bytes": 766,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/tuberculosis_research_and_epid_intelligence.json",
+        "filename": "tuberculosis_research_and_epid_intelligence.json",
+        "size_bytes": 242494,
+        "size_mb": 0.231
+      },
+      {
+        "path": "data/intelligence/tuberculosis_research_and_epid_intelligence_log.json",
+        "filename": "tuberculosis_research_and_epid_intelligence_log.json",
+        "size_bytes": 850,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/urban_agriculture_and_sustaina_intelligence.json",
+        "filename": "urban_agriculture_and_sustaina_intelligence.json",
+        "size_bytes": 116760,
+        "size_mb": 0.111
+      },
+      {
+        "path": "data/intelligence/urban_agriculture_and_sustaina_intelligence_log.json",
+        "filename": "urban_agriculture_and_sustaina_intelligence_log.json",
+        "size_bytes": 604,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/vector_borne_infectious_diseas_intelligence.json",
+        "filename": "vector_borne_infectious_diseas_intelligence.json",
+        "size_bytes": 381599,
+        "size_mb": 0.364
+      },
+      {
+        "path": "data/intelligence/vector_borne_infectious_diseas_intelligence_log.json",
+        "filename": "vector_borne_infectious_diseas_intelligence_log.json",
+        "size_bytes": 1342,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/veterinary_medicine_and_surger_intelligence.json",
+        "filename": "veterinary_medicine_and_surger_intelligence.json",
+        "size_bytes": 77086,
+        "size_mb": 0.074
+      },
+      {
+        "path": "data/intelligence/veterinary_medicine_and_surger_intelligence_log.json",
+        "filename": "veterinary_medicine_and_surger_intelligence_log.json",
+        "size_bytes": 440,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/veterinary_pharmacology_and_an_intelligence.json",
+        "filename": "veterinary_pharmacology_and_an_intelligence.json",
+        "size_bytes": 169591,
+        "size_mb": 0.162
+      },
+      {
+        "path": "data/intelligence/veterinary_pharmacology_and_an_intelligence_log.json",
+        "filename": "veterinary_pharmacology_and_an_intelligence_log.json",
+        "size_bytes": 645,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/vibrio_intelligence.json",
+        "filename": "vibrio_intelligence.json",
+        "size_bytes": 250364,
+        "size_mb": 0.239
+      },
+      {
+        "path": "data/intelligence/vibrio_intelligence_log.json",
+        "filename": "vibrio_intelligence_log.json",
+        "size_bytes": 891,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/viral_gastroenteritis_research_intelligence.json",
+        "filename": "viral_gastroenteritis_research_intelligence.json",
+        "size_bytes": 357417,
+        "size_mb": 0.341
+      },
+      {
+        "path": "data/intelligence/viral_gastroenteritis_research_intelligence_log.json",
+        "filename": "viral_gastroenteritis_research_intelligence_log.json",
+        "size_bytes": 1383,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/viral_infections_and_vectors_intelligence.json",
+        "filename": "viral_infections_and_vectors_intelligence.json",
+        "size_bytes": 231658,
+        "size_mb": 0.221
+      },
+      {
+        "path": "data/intelligence/viral_infections_and_vectors_intelligence_log.json",
+        "filename": "viral_infections_and_vectors_intelligence_log.json",
+        "size_bytes": 809,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/virology_and_viral_diseases_intelligence.json",
+        "filename": "virology_and_viral_diseases_intelligence.json",
+        "size_bytes": 1217814,
+        "size_mb": 1.161
+      },
+      {
+        "path": "data/intelligence/virology_and_viral_diseases_intelligence_log.json",
+        "filename": "virology_and_viral_diseases_intelligence_log.json",
+        "size_bytes": 4293,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/wastewater_intelligence.json",
+        "filename": "wastewater_intelligence.json",
+        "size_bytes": 374313,
+        "size_mb": 0.357
+      },
+      {
+        "path": "data/intelligence/wastewater_intelligence_log.json",
+        "filename": "wastewater_intelligence_log.json",
+        "size_bytes": 1301,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/water_quality_and_pollution_as_intelligence.json",
+        "filename": "water_quality_and_pollution_as_intelligence.json",
+        "size_bytes": 671614,
+        "size_mb": 0.641
+      },
+      {
+        "path": "data/intelligence/water_quality_and_pollution_as_intelligence_log.json",
+        "filename": "water_quality_and_pollution_as_intelligence_log.json",
+        "size_bytes": 3268,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/water_quality_intelligence.json",
+        "filename": "water_quality_intelligence.json",
+        "size_bytes": 185022,
+        "size_mb": 0.176
+      },
+      {
+        "path": "data/intelligence/water_quality_intelligence_log.json",
+        "filename": "water_quality_intelligence_log.json",
+        "size_bytes": 643,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/water_resources_intelligence.json",
+        "filename": "water_resources_intelligence.json",
+        "size_bytes": 363361,
+        "size_mb": 0.347
+      },
+      {
+        "path": "data/intelligence/water_resources_intelligence_log.json",
+        "filename": "water_resources_intelligence_log.json",
+        "size_bytes": 1216,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/weed_control_and_herbicide_app_intelligence.json",
+        "filename": "weed_control_and_herbicide_app_intelligence.json",
+        "size_bytes": 511331,
+        "size_mb": 0.488
+      },
+      {
+        "path": "data/intelligence/weed_control_and_herbicide_app_intelligence_log.json",
+        "filename": "weed_control_and_herbicide_app_intelligence_log.json",
+        "size_bytes": 2654,
+        "size_mb": 0.003
+      },
+      {
+        "path": "data/intelligence/wef_nexus_intelligence.json",
+        "filename": "wef_nexus_intelligence.json",
+        "size_bytes": 269194,
+        "size_mb": 0.257
+      },
+      {
+        "path": "data/intelligence/wef_nexus_intelligence_log.json",
+        "filename": "wef_nexus_intelligence_log.json",
+        "size_bytes": 890,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/wheat_and_barley_genetics_and_intelligence.json",
+        "filename": "wheat_and_barley_genetics_and_intelligence.json",
+        "size_bytes": 177718,
+        "size_mb": 0.169
+      },
+      {
+        "path": "data/intelligence/wheat_and_barley_genetics_and_intelligence_log.json",
+        "filename": "wheat_and_barley_genetics_and_intelligence_log.json",
+        "size_bytes": 1014,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/zoonotic_diseases_and_public_h_intelligence.json",
+        "filename": "zoonotic_diseases_and_public_h_intelligence.json",
+        "size_bytes": 321178,
+        "size_mb": 0.306
+      },
+      {
+        "path": "data/intelligence/zoonotic_diseases_and_public_h_intelligence_log.json",
+        "filename": "zoonotic_diseases_and_public_h_intelligence_log.json",
+        "size_bytes": 1096,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/institutes/barc_intelligence.json",
+        "filename": "barc_intelligence.json",
+        "size_bytes": 2241860,
+        "size_mb": 2.138
+      },
+      {
+        "path": "data/intelligence/institutes/barc_intelligence_log.json",
+        "filename": "barc_intelligence_log.json",
+        "size_bytes": 21956,
+        "size_mb": 0.021
+      },
+      {
+        "path": "data/intelligence/institutes/bari_intelligence.json",
+        "filename": "bari_intelligence.json",
+        "size_bytes": 6104153,
+        "size_mb": 5.821
+      },
+      {
+        "path": "data/intelligence/institutes/bari_intelligence_log.json",
+        "filename": "bari_intelligence_log.json",
+        "size_bytes": 35694,
+        "size_mb": 0.034
+      },
+      {
+        "path": "data/intelligence/institutes/bfri_fish_intelligence.json",
+        "filename": "bfri_fish_intelligence.json",
+        "size_bytes": 1254946,
+        "size_mb": 1.197
+      },
+      {
+        "path": "data/intelligence/institutes/bfri_fish_intelligence_log.json",
+        "filename": "bfri_fish_intelligence_log.json",
+        "size_bytes": 6179,
+        "size_mb": 0.006
+      },
+      {
+        "path": "data/intelligence/institutes/bfri_forest_intelligence.json",
+        "filename": "bfri_forest_intelligence.json",
+        "size_bytes": 977475,
+        "size_mb": 0.932
+      },
+      {
+        "path": "data/intelligence/institutes/bfri_forest_intelligence_log.json",
+        "filename": "bfri_forest_intelligence_log.json",
+        "size_bytes": 4946,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/institutes/bina_intelligence.json",
+        "filename": "bina_intelligence.json",
+        "size_bytes": 694228,
+        "size_mb": 0.662
+      },
+      {
+        "path": "data/intelligence/institutes/bina_intelligence_log.json",
+        "filename": "bina_intelligence_log.json",
+        "size_bytes": 3712,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/institutes/bjri_intelligence.json",
+        "filename": "bjri_intelligence.json",
+        "size_bytes": 805664,
+        "size_mb": 0.768
+      },
+      {
+        "path": "data/intelligence/institutes/bjri_intelligence_log.json",
+        "filename": "bjri_intelligence_log.json",
+        "size_bytes": 4130,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/institutes/blri_intelligence.json",
+        "filename": "blri_intelligence.json",
+        "size_bytes": 909657,
+        "size_mb": 0.868
+      },
+      {
+        "path": "data/intelligence/institutes/blri_intelligence_log.json",
+        "filename": "blri_intelligence_log.json",
+        "size_bytes": 4540,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/institutes/brri_intelligence.json",
+        "filename": "brri_intelligence.json",
+        "size_bytes": 1649036,
+        "size_mb": 1.573
+      },
+      {
+        "path": "data/intelligence/institutes/brri_intelligence_log.json",
+        "filename": "brri_intelligence_log.json",
+        "size_bytes": 9336,
+        "size_mb": 0.009
+      },
+      {
+        "path": "data/intelligence/institutes/bsri_intelligence.json",
+        "filename": "bsri_intelligence.json",
+        "size_bytes": 1015607,
+        "size_mb": 0.969
+      },
+      {
+        "path": "data/intelligence/institutes/bsri_intelligence_log.json",
+        "filename": "bsri_intelligence_log.json",
+        "size_bytes": 5317,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/institutes/btri_intelligence.json",
+        "filename": "btri_intelligence.json",
+        "size_bytes": 879494,
+        "size_mb": 0.839
+      },
+      {
+        "path": "data/intelligence/institutes/btri_intelligence_log.json",
+        "filename": "btri_intelligence_log.json",
+        "size_bytes": 4661,
+        "size_mb": 0.004
+      },
+      {
+        "path": "data/intelligence/institutes/bwmri_intelligence.json",
+        "filename": "bwmri_intelligence.json",
+        "size_bytes": 997593,
+        "size_mb": 0.951
+      },
+      {
+        "path": "data/intelligence/institutes/bwmri_intelligence_log.json",
+        "filename": "bwmri_intelligence_log.json",
+        "size_bytes": 4949,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/institutes/cvasu_intelligence.json",
+        "filename": "cvasu_intelligence.json",
+        "size_bytes": 3454165,
+        "size_mb": 3.294
+      },
+      {
+        "path": "data/intelligence/institutes/cvasu_intelligence_log.json",
+        "filename": "cvasu_intelligence_log.json",
+        "size_bytes": 88500,
+        "size_mb": 0.084
+      },
+      {
+        "path": "data/intelligence/institutes/exim_bank_agri_intelligence.json",
+        "filename": "exim_bank_agri_intelligence.json",
+        "size_bytes": 1402604,
+        "size_mb": 1.338
+      },
+      {
+        "path": "data/intelligence/institutes/exim_bank_agri_intelligence_log.json",
+        "filename": "exim_bank_agri_intelligence_log.json",
+        "size_bytes": 7164,
+        "size_mb": 0.007
+      },
+      {
+        "path": "data/intelligence/institutes/gau_intelligence.json",
+        "filename": "gau_intelligence.json",
+        "size_bytes": 22873018,
+        "size_mb": 21.813
+      },
+      {
+        "path": "data/intelligence/institutes/gau_intelligence_log.json",
+        "filename": "gau_intelligence_log.json",
+        "size_bytes": 154113,
+        "size_mb": 0.147
+      },
+      {
+        "path": "data/intelligence/institutes/habiganj_agri_intelligence.json",
+        "filename": "habiganj_agri_intelligence.json",
+        "size_bytes": 46568,
+        "size_mb": 0.044
+      },
+      {
+        "path": "data/intelligence/institutes/habiganj_agri_intelligence_log.json",
+        "filename": "habiganj_agri_intelligence_log.json",
+        "size_bytes": 1219,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/institutes/iubat_intelligence.json",
+        "filename": "iubat_intelligence.json",
+        "size_bytes": 1185510,
+        "size_mb": 1.131
+      },
+      {
+        "path": "data/intelligence/institutes/iubat_intelligence_log.json",
+        "filename": "iubat_intelligence_log.json",
+        "size_bytes": 16348,
+        "size_mb": 0.016
+      },
+      {
+        "path": "data/intelligence/institutes/khulna_agri_intelligence.json",
+        "filename": "khulna_agri_intelligence.json",
+        "size_bytes": 745699,
+        "size_mb": 0.711
+      },
+      {
+        "path": "data/intelligence/institutes/khulna_agri_intelligence_log.json",
+        "filename": "khulna_agri_intelligence_log.json",
+        "size_bytes": 18603,
+        "size_mb": 0.018
+      },
+      {
+        "path": "data/intelligence/institutes/kurigram_agri_intelligence.json",
+        "filename": "kurigram_agri_intelligence.json",
+        "size_bytes": 171490,
+        "size_mb": 0.164
+      },
+      {
+        "path": "data/intelligence/institutes/kurigram_agri_intelligence_log.json",
+        "filename": "kurigram_agri_intelligence_log.json",
+        "size_bytes": 891,
+        "size_mb": 0.001
+      },
+      {
+        "path": "data/intelligence/institutes/pstu_intelligence.json",
+        "filename": "pstu_intelligence.json",
+        "size_bytes": 6295265,
+        "size_mb": 6.004
+      },
+      {
+        "path": "data/intelligence/institutes/pstu_intelligence_log.json",
+        "filename": "pstu_intelligence_log.json",
+        "size_bytes": 67427,
+        "size_mb": 0.064
+      },
+      {
+        "path": "data/intelligence/institutes/shariatpur_agri_intelligence_log.json",
+        "filename": "shariatpur_agri_intelligence_log.json",
+        "size_bytes": 112,
+        "size_mb": 0.0
+      },
+      {
+        "path": "data/intelligence/institutes/sher_e_bangla_intelligence.json",
+        "filename": "sher_e_bangla_intelligence.json",
+        "size_bytes": 12218366,
+        "size_mb": 11.652
+      },
+      {
+        "path": "data/intelligence/institutes/sher_e_bangla_intelligence_log.json",
+        "filename": "sher_e_bangla_intelligence_log.json",
+        "size_bytes": 152410,
+        "size_mb": 0.145
+      },
+      {
+        "path": "data/intelligence/institutes/srdi_intelligence.json",
+        "filename": "srdi_intelligence.json",
+        "size_bytes": 960681,
+        "size_mb": 0.916
+      },
+      {
+        "path": "data/intelligence/institutes/srdi_intelligence_log.json",
+        "filename": "srdi_intelligence_log.json",
+        "size_bytes": 4946,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/intelligence/institutes/sylhet_agri_intelligence.json",
+        "filename": "sylhet_agri_intelligence.json",
+        "size_bytes": 4792235,
+        "size_mb": 4.57
+      },
+      {
+        "path": "data/intelligence/institutes/sylhet_agri_intelligence_log.json",
+        "filename": "sylhet_agri_intelligence_log.json",
+        "size_bytes": 121710,
+        "size_mb": 0.116
+      },
+      {
+        "path": "data/intelligence/institutes/wazed_mia_agri_intelligence_log.json",
+        "filename": "wazed_mia_agri_intelligence_log.json",
+        "size_bytes": 71,
+        "size_mb": 0.0
+      }
+    ],
+    "processed": [
+      {
+        "path": "data/processed/advances_in_cucurbitaceae_rese_processed.json",
+        "filename": "advances_in_cucurbitaceae_rese_processed.json",
+        "size_bytes": 49829,
+        "size_mb": 0.048
+      },
+      {
+        "path": "data/processed/agricultural_innovations_and_p_processed.json",
+        "filename": "agricultural_innovations_and_p_processed.json",
+        "size_bytes": 188698,
+        "size_mb": 0.18
+      },
+      {
+        "path": "data/processed/agricultural_pest_management_s_processed.json",
+        "filename": "agricultural_pest_management_s_processed.json",
+        "size_bytes": 177637,
+        "size_mb": 0.169
+      },
+      {
+        "path": "data/processed/agricultural_practices_and_pla_processed.json",
+        "filename": "agricultural_practices_and_pla_processed.json",
+        "size_bytes": 266208,
+        "size_mb": 0.254
+      },
+      {
+        "path": "data/processed/agriculture_plant_science_crop_processed.json",
+        "filename": "agriculture_plant_science_crop_processed.json",
+        "size_bytes": 45435,
+        "size_mb": 0.043
+      },
+      {
+        "path": "data/processed/agriculture_soil_plant_science_processed.json",
+        "filename": "agriculture_soil_plant_science_processed.json",
+        "size_bytes": 40603,
+        "size_mb": 0.039
+      },
+      {
+        "path": "data/processed/agriculture_sustainability_and_processed.json",
+        "filename": "agriculture_sustainability_and_processed.json",
+        "size_bytes": 49720,
+        "size_mb": 0.047
+      },
+      {
+        "path": "data/processed/agri_economics_processed.json",
+        "filename": "agri_economics_processed.json",
+        "size_bytes": 731652,
+        "size_mb": 0.698
+      },
+      {
+        "path": "data/processed/agri_engineering_processed.json",
+        "filename": "agri_engineering_processed.json",
+        "size_bytes": 33110,
+        "size_mb": 0.032
+      },
+      {
+        "path": "data/processed/agri_food_econ_processed.json",
+        "filename": "agri_food_econ_processed.json",
+        "size_bytes": 39649,
+        "size_mb": 0.038
+      },
+      {
+        "path": "data/processed/agri_risk_processed.json",
+        "filename": "agri_risk_processed.json",
+        "size_bytes": 129413,
+        "size_mb": 0.123
+      },
+      {
+        "path": "data/processed/agri_science_fert_processed.json",
+        "filename": "agri_science_fert_processed.json",
+        "size_bytes": 580026,
+        "size_mb": 0.553
+      },
+      {
+        "path": "data/processed/agri_systems_processed.json",
+        "filename": "agri_systems_processed.json",
+        "size_bytes": 500646,
+        "size_mb": 0.477
+      },
+      {
+        "path": "data/processed/agroforestry_and_silvopastoral_processed.json",
+        "filename": "agroforestry_and_silvopastoral_processed.json",
+        "size_bytes": 40017,
+        "size_mb": 0.038
+      },
+      {
+        "path": "data/processed/agronomic_practices_and_interc_processed.json",
+        "filename": "agronomic_practices_and_interc_processed.json",
+        "size_bytes": 196940,
+        "size_mb": 0.188
+      },
+      {
+        "path": "data/processed/algal_biology_and_biofuel_prod_processed.json",
+        "filename": "algal_biology_and_biofuel_prod_processed.json",
+        "size_bytes": 82583,
+        "size_mb": 0.079
+      },
+      {
+        "path": "data/processed/allelopathy_and_phytotoxic_int_processed.json",
+        "filename": "allelopathy_and_phytotoxic_int_processed.json",
+        "size_bytes": 143144,
+        "size_mb": 0.137
+      },
+      {
+        "path": "data/processed/animal_disease_management_and_processed.json",
+        "filename": "animal_disease_management_and_processed.json",
+        "size_bytes": 133396,
+        "size_mb": 0.127
+      },
+      {
+        "path": "data/processed/animal_health_and_immunology_processed.json",
+        "filename": "animal_health_and_immunology_processed.json",
+        "size_bytes": 40696,
+        "size_mb": 0.039
+      },
+      {
+        "path": "data/processed/animal_nutrition_processed.json",
+        "filename": "animal_nutrition_processed.json",
+        "size_bytes": 611494,
+        "size_mb": 0.583
+      },
+      {
+        "path": "data/processed/animal_virus_infections_studie_processed.json",
+        "filename": "animal_virus_infections_studie_processed.json",
+        "size_bytes": 130908,
+        "size_mb": 0.125
+      },
+      {
+        "path": "data/processed/animal_welfare_processed.json",
+        "filename": "animal_welfare_processed.json",
+        "size_bytes": 29771,
+        "size_mb": 0.028
+      },
+      {
+        "path": "data/processed/antibiotic_resistance_processed.json",
+        "filename": "antibiotic_resistance_processed.json",
+        "size_bytes": 166376,
+        "size_mb": 0.159
+      },
+      {
+        "path": "data/processed/antibiotic_use_processed.json",
+        "filename": "antibiotic_use_processed.json",
+        "size_bytes": 38345,
+        "size_mb": 0.037
+      },
+      {
+        "path": "data/processed/antidiabetic_agents_processed.json",
+        "filename": "antidiabetic_agents_processed.json",
+        "size_bytes": 44770,
+        "size_mb": 0.043
+      },
+      {
+        "path": "data/processed/antimicrobial_resistance_in_st_processed.json",
+        "filename": "antimicrobial_resistance_in_st_processed.json",
+        "size_bytes": 112955,
+        "size_mb": 0.108
+      },
+      {
+        "path": "data/processed/aquaponics_processed.json",
+        "filename": "aquaponics_processed.json",
+        "size_bytes": 75341,
+        "size_mb": 0.072
+      },
+      {
+        "path": "data/processed/aquatic_ecosystems_processed.json",
+        "filename": "aquatic_ecosystems_processed.json",
+        "size_bytes": 66722,
+        "size_mb": 0.064
+      },
+      {
+        "path": "data/processed/aqua_disease_processed.json",
+        "filename": "aqua_disease_processed.json",
+        "size_bytes": 286730,
+        "size_mb": 0.273
+      },
+      {
+        "path": "data/processed/aqua_nutrition_processed.json",
+        "filename": "aqua_nutrition_processed.json",
+        "size_bytes": 624537,
+        "size_mb": 0.596
+      },
+      {
+        "path": "data/processed/arsenic_contamination_and_miti_processed.json",
+        "filename": "arsenic_contamination_and_miti_processed.json",
+        "size_bytes": 169685,
+        "size_mb": 0.162
+      },
+      {
+        "path": "data/processed/bacillus_and_francisella_bacte_processed.json",
+        "filename": "bacillus_and_francisella_bacte_processed.json",
+        "size_bytes": 60545,
+        "size_mb": 0.058
+      },
+      {
+        "path": "data/processed/banana_cultivation_and_researc_processed.json",
+        "filename": "banana_cultivation_and_researc_processed.json",
+        "size_bytes": 63241,
+        "size_mb": 0.06
+      },
+      {
+        "path": "data/processed/biochem_sensing_processed.json",
+        "filename": "biochem_sensing_processed.json",
+        "size_bytes": 35577,
+        "size_mb": 0.034
+      },
+      {
+        "path": "data/processed/biogas_processed.json",
+        "filename": "biogas_processed.json",
+        "size_bytes": 63995,
+        "size_mb": 0.061
+      },
+      {
+        "path": "data/processed/botanical_research_and_applica_processed.json",
+        "filename": "botanical_research_and_applica_processed.json",
+        "size_bytes": 53107,
+        "size_mb": 0.051
+      },
+      {
+        "path": "data/processed/brucella_diagnosis_epidemiolog_processed.json",
+        "filename": "brucella_diagnosis_epidemiolog_processed.json",
+        "size_bytes": 191902,
+        "size_mb": 0.183
+      },
+      {
+        "path": "data/processed/child_nutrition_processed.json",
+        "filename": "child_nutrition_processed.json",
+        "size_bytes": 165770,
+        "size_mb": 0.158
+      },
+      {
+        "path": "data/processed/climate_change_impacts_on_agri_processed.json",
+        "filename": "climate_change_impacts_on_agri_processed.json",
+        "size_bytes": 212869,
+        "size_mb": 0.203
+      },
+      {
+        "path": "data/processed/climate_variability_and_models_processed.json",
+        "filename": "climate_variability_and_models_processed.json",
+        "size_bytes": 28939,
+        "size_mb": 0.028
+      },
+      {
+        "path": "data/processed/coastal_wetland_processed.json",
+        "filename": "coastal_wetland_processed.json",
+        "size_bytes": 24417,
+        "size_mb": 0.023
+      },
+      {
+        "path": "data/processed/coccidia_and_coccidiosis_resea_processed.json",
+        "filename": "coccidia_and_coccidiosis_resea_processed.json",
+        "size_bytes": 35467,
+        "size_mb": 0.034
+      },
+      {
+        "path": "data/processed/comparative_animal_anatomy_stu_processed.json",
+        "filename": "comparative_animal_anatomy_stu_processed.json",
+        "size_bytes": 29607,
+        "size_mb": 0.028
+      },
+      {
+        "path": "data/processed/composting_and_vermicomposting_processed.json",
+        "filename": "composting_and_vermicomposting_processed.json",
+        "size_bytes": 88903,
+        "size_mb": 0.085
+      },
+      {
+        "path": "data/processed/conservation_biodiversity_and_processed.json",
+        "filename": "conservation_biodiversity_and_processed.json",
+        "size_bytes": 79343,
+        "size_mb": 0.076
+      },
+      {
+        "path": "data/processed/covid_impacts_processed.json",
+        "filename": "covid_impacts_processed.json",
+        "size_bytes": 118607,
+        "size_mb": 0.113
+      },
+      {
+        "path": "data/processed/crispr_genetic_processed.json",
+        "filename": "crispr_genetic_processed.json",
+        "size_bytes": 35637,
+        "size_mb": 0.034
+      },
+      {
+        "path": "data/processed/crop_yield_and_soil_fertility_processed.json",
+        "filename": "crop_yield_and_soil_fertility_processed.json",
+        "size_bytes": 228809,
+        "size_mb": 0.218
+      },
+      {
+        "path": "data/processed/crustacean_processed.json",
+        "filename": "crustacean_processed.json",
+        "size_bytes": 29285,
+        "size_mb": 0.028
+      },
+      {
+        "path": "data/processed/curcumin_biomedical_processed.json",
+        "filename": "curcumin_biomedical_processed.json",
+        "size_bytes": 27342,
+        "size_mb": 0.026
+      },
+      {
+        "path": "data/processed/dea_efficiency_processed.json",
+        "filename": "dea_efficiency_processed.json",
+        "size_bytes": 64150,
+        "size_mb": 0.061
+      },
+      {
+        "path": "data/processed/energy_and_environment_impacts_processed.json",
+        "filename": "energy_and_environment_impacts_processed.json",
+        "size_bytes": 47647,
+        "size_mb": 0.045
+      },
+      {
+        "path": "data/processed/energy_econ_processed.json",
+        "filename": "energy_econ_processed.json",
+        "size_bytes": 72585,
+        "size_mb": 0.069
+      },
+      {
+        "path": "data/processed/environmental_toxicology_and_e_processed.json",
+        "filename": "environmental_toxicology_and_e_processed.json",
+        "size_bytes": 114001,
+        "size_mb": 0.109
+      },
+      {
+        "path": "data/processed/essential_oils_processed.json",
+        "filename": "essential_oils_processed.json",
+        "size_bytes": 40629,
+        "size_mb": 0.039
+      },
+      {
+        "path": "data/processed/e_coli_studies_processed.json",
+        "filename": "e_coli_studies_processed.json",
+        "size_bytes": 72174,
+        "size_mb": 0.069
+      },
+      {
+        "path": "data/processed/fatty_acids_processed.json",
+        "filename": "fatty_acids_processed.json",
+        "size_bytes": 44067,
+        "size_mb": 0.042
+      },
+      {
+        "path": "data/processed/fisheries_aquaculture_processed.json",
+        "filename": "fisheries_aquaculture_processed.json",
+        "size_bytes": 281470,
+        "size_mb": 0.268
+      },
+      {
+        "path": "data/processed/fish_ecology_processed.json",
+        "filename": "fish_ecology_processed.json",
+        "size_bytes": 84091,
+        "size_mb": 0.08
+      },
+      {
+        "path": "data/processed/fish_processed.json",
+        "filename": "fish_processed.json",
+        "size_bytes": 1030165,
+        "size_mb": 0.982
+      },
+      {
+        "path": "data/processed/flood_risk_processed.json",
+        "filename": "flood_risk_processed.json",
+        "size_bytes": 56637,
+        "size_mb": 0.054
+      },
+      {
+        "path": "data/processed/flowering_plant_growth_and_cul_processed.json",
+        "filename": "flowering_plant_growth_and_cul_processed.json",
+        "size_bytes": 54894,
+        "size_mb": 0.052
+      },
+      {
+        "path": "data/processed/food_and_agricultural_sciences_processed.json",
+        "filename": "food_and_agricultural_sciences_processed.json",
+        "size_bytes": 39482,
+        "size_mb": 0.038
+      },
+      {
+        "path": "data/processed/food_composition_processed.json",
+        "filename": "food_composition_processed.json",
+        "size_bytes": 82544,
+        "size_mb": 0.079
+      },
+      {
+        "path": "data/processed/food_drying_processed.json",
+        "filename": "food_drying_processed.json",
+        "size_bytes": 157605,
+        "size_mb": 0.15
+      },
+      {
+        "path": "data/processed/food_quantification_processed.json",
+        "filename": "food_quantification_processed.json",
+        "size_bytes": 104044,
+        "size_mb": 0.099
+      },
+      {
+        "path": "data/processed/food_safety_hygiene_processed.json",
+        "filename": "food_safety_hygiene_processed.json",
+        "size_bytes": 111768,
+        "size_mb": 0.107
+      },
+      {
+        "path": "data/processed/food_science_processed.json",
+        "filename": "food_science_processed.json",
+        "size_bytes": 106299,
+        "size_mb": 0.101
+      },
+      {
+        "path": "data/processed/food_security_processed.json",
+        "filename": "food_security_processed.json",
+        "size_bytes": 62660,
+        "size_mb": 0.06
+      },
+      {
+        "path": "data/processed/food_waste_processed.json",
+        "filename": "food_waste_processed.json",
+        "size_bytes": 42004,
+        "size_mb": 0.04
+      },
+      {
+        "path": "data/processed/fungal_biology_and_application_processed.json",
+        "filename": "fungal_biology_and_application_processed.json",
+        "size_bytes": 27262,
+        "size_mb": 0.026
+      },
+      {
+        "path": "data/processed/fungal_plant_pathogen_control_processed.json",
+        "filename": "fungal_plant_pathogen_control_processed.json",
+        "size_bytes": 25201,
+        "size_mb": 0.024
+      },
+      {
+        "path": "data/processed/fungal_yeast_genetics_processed.json",
+        "filename": "fungal_yeast_genetics_processed.json",
+        "size_bytes": 19842,
+        "size_mb": 0.019
+      },
+      {
+        "path": "data/processed/gaba_and_rice_research_processed.json",
+        "filename": "gaba_and_rice_research_processed.json",
+        "size_bytes": 203022,
+        "size_mb": 0.194
+      },
+      {
+        "path": "data/processed/garlic_and_onion_studies_processed.json",
+        "filename": "garlic_and_onion_studies_processed.json",
+        "size_bytes": 115496,
+        "size_mb": 0.11
+      },
+      {
+        "path": "data/processed/genetics_and_plant_breeding_processed.json",
+        "filename": "genetics_and_plant_breeding_processed.json",
+        "size_bytes": 142725,
+        "size_mb": 0.136
+      },
+      {
+        "path": "data/processed/genetic_and_clinical_aspects_o_processed.json",
+        "filename": "genetic_and_clinical_aspects_o_processed.json",
+        "size_bytes": 30159,
+        "size_mb": 0.029
+      },
+      {
+        "path": "data/processed/genetic_and_environmental_crop_processed.json",
+        "filename": "genetic_and_environmental_crop_processed.json",
+        "size_bytes": 111075,
+        "size_mb": 0.106
+      },
+      {
+        "path": "data/processed/genetic_diversity_processed.json",
+        "filename": "genetic_diversity_processed.json",
+        "size_bytes": 58070,
+        "size_mb": 0.055
+      },
+      {
+        "path": "data/processed/genetic_mapping_processed.json",
+        "filename": "genetic_mapping_processed.json",
+        "size_bytes": 83649,
+        "size_mb": 0.08
+      },
+      {
+        "path": "data/processed/genomics_phylogenetics_processed.json",
+        "filename": "genomics_phylogenetics_processed.json",
+        "size_bytes": 26237,
+        "size_mb": 0.025
+      },
+      {
+        "path": "data/processed/genomics_phytochemicals_processed.json",
+        "filename": "genomics_phytochemicals_processed.json",
+        "size_bytes": 46040,
+        "size_mb": 0.044
+      },
+      {
+        "path": "data/processed/greenhouse_processed.json",
+        "filename": "greenhouse_processed.json",
+        "size_bytes": 42553,
+        "size_mb": 0.041
+      },
+      {
+        "path": "data/processed/growth_and_nutrition_in_plants_processed.json",
+        "filename": "growth_and_nutrition_in_plants_processed.json",
+        "size_bytes": 48087,
+        "size_mb": 0.046
+      },
+      {
+        "path": "data/processed/heavy_metals_in_environment_processed.json",
+        "filename": "heavy_metals_in_environment_processed.json",
+        "size_bytes": 253136,
+        "size_mb": 0.241
+      },
+      {
+        "path": "data/processed/helminth_infection_and_control_processed.json",
+        "filename": "helminth_infection_and_control_processed.json",
+        "size_bytes": 268032,
+        "size_mb": 0.256
+      },
+      {
+        "path": "data/processed/hepatitis_b_virus_studies_processed.json",
+        "filename": "hepatitis_b_virus_studies_processed.json",
+        "size_bytes": 44759,
+        "size_mb": 0.043
+      },
+      {
+        "path": "data/processed/herpesvirus_infections_and_tre_processed.json",
+        "filename": "herpesvirus_infections_and_tre_processed.json",
+        "size_bytes": 61840,
+        "size_mb": 0.059
+      },
+      {
+        "path": "data/processed/hydrology_processed.json",
+        "filename": "hydrology_processed.json",
+        "size_bytes": 27402,
+        "size_mb": 0.026
+      },
+      {
+        "path": "data/processed/immune_response_and_inflammati_processed.json",
+        "filename": "immune_response_and_inflammati_processed.json",
+        "size_bytes": 30418,
+        "size_mb": 0.029
+      },
+      {
+        "path": "data/processed/influenza_virus_research_studi_processed.json",
+        "filename": "influenza_virus_research_studi_processed.json",
+        "size_bytes": 118576,
+        "size_mb": 0.113
+      },
+      {
+        "path": "data/processed/innovation_socio_processed.json",
+        "filename": "innovation_socio_processed.json",
+        "size_bytes": 49443,
+        "size_mb": 0.047
+      },
+      {
+        "path": "data/processed/insect_and_pesticide_research_processed.json",
+        "filename": "insect_and_pesticide_research_processed.json",
+        "size_bytes": 37750,
+        "size_mb": 0.036
+      },
+      {
+        "path": "data/processed/insect_behavior_and_control_te_processed.json",
+        "filename": "insect_behavior_and_control_te_processed.json",
+        "size_bytes": 50111,
+        "size_mb": 0.048
+      },
+      {
+        "path": "data/processed/insect_pest_control_strategies_processed.json",
+        "filename": "insect_pest_control_strategies_processed.json",
+        "size_bytes": 118079,
+        "size_mb": 0.113
+      },
+      {
+        "path": "data/processed/insect_plant_interactions_and_processed.json",
+        "filename": "insect_plant_interactions_and_processed.json",
+        "size_bytes": 124161,
+        "size_mb": 0.118
+      },
+      {
+        "path": "data/processed/insect_resistance_and_genetics_processed.json",
+        "filename": "insect_resistance_and_genetics_processed.json",
+        "size_bytes": 32574,
+        "size_mb": 0.031
+      },
+      {
+        "path": "data/processed/insect_utilization_and_effects_processed.json",
+        "filename": "insect_utilization_and_effects_processed.json",
+        "size_bytes": 40030,
+        "size_mb": 0.038
+      },
+      {
+        "path": "data/processed/irrigation_water_processed.json",
+        "filename": "irrigation_water_processed.json",
+        "size_bytes": 155686,
+        "size_mb": 0.148
+      },
+      {
+        "path": "data/processed/legume_nitrogen_fixing_symbios_processed.json",
+        "filename": "legume_nitrogen_fixing_symbios_processed.json",
+        "size_bytes": 95739,
+        "size_mb": 0.091
+      },
+      {
+        "path": "data/processed/listeria_studies_processed.json",
+        "filename": "listeria_studies_processed.json",
+        "size_bytes": 25697,
+        "size_mb": 0.025
+      },
+      {
+        "path": "data/processed/livestock_farming_processed.json",
+        "filename": "livestock_farming_processed.json",
+        "size_bytes": 68424,
+        "size_mb": 0.065
+      },
+      {
+        "path": "data/processed/livestock_genetics_processed.json",
+        "filename": "livestock_genetics_processed.json",
+        "size_bytes": 422453,
+        "size_mb": 0.403
+      },
+      {
+        "path": "data/processed/livestock_mgmt_processed.json",
+        "filename": "livestock_mgmt_processed.json",
+        "size_bytes": 419846,
+        "size_mb": 0.4
+      },
+      {
+        "path": "data/processed/livestock_poultry_processed.json",
+        "filename": "livestock_poultry_processed.json",
+        "size_bytes": 411520,
+        "size_mb": 0.392
+      },
+      {
+        "path": "data/processed/livestock_stress_processed.json",
+        "filename": "livestock_stress_processed.json",
+        "size_bytes": 73976,
+        "size_mb": 0.071
+      },
+      {
+        "path": "data/processed/marine_bivalve_processed.json",
+        "filename": "marine_bivalve_processed.json",
+        "size_bytes": 40974,
+        "size_mb": 0.039
+      },
+      {
+        "path": "data/processed/marine_fisheries_processed.json",
+        "filename": "marine_fisheries_processed.json",
+        "size_bytes": 48124,
+        "size_mb": 0.046
+      },
+      {
+        "path": "data/processed/meat_quality_processed.json",
+        "filename": "meat_quality_processed.json",
+        "size_bytes": 340297,
+        "size_mb": 0.325
+      },
+      {
+        "path": "data/processed/microbial_community_ecology_an_processed.json",
+        "filename": "microbial_community_ecology_an_processed.json",
+        "size_bytes": 31623,
+        "size_mb": 0.03
+      },
+      {
+        "path": "data/processed/microbial_infections_and_disea_processed.json",
+        "filename": "microbial_infections_and_disea_processed.json",
+        "size_bytes": 166783,
+        "size_mb": 0.159
+      },
+      {
+        "path": "data/processed/microencapsulation_processed.json",
+        "filename": "microencapsulation_processed.json",
+        "size_bytes": 29293,
+        "size_mb": 0.028
+      },
+      {
+        "path": "data/processed/microfinance_processed.json",
+        "filename": "microfinance_processed.json",
+        "size_bytes": 128038,
+        "size_mb": 0.122
+      },
+      {
+        "path": "data/processed/microplastics_and_plastic_poll_processed.json",
+        "filename": "microplastics_and_plastic_poll_processed.json",
+        "size_bytes": 152207,
+        "size_mb": 0.145
+      },
+      {
+        "path": "data/processed/milk_quality_and_mastitis_in_d_processed.json",
+        "filename": "milk_quality_and_mastitis_in_d_processed.json",
+        "size_bytes": 207579,
+        "size_mb": 0.198
+      },
+      {
+        "path": "data/processed/moringa_oleifera_research_and_processed.json",
+        "filename": "moringa_oleifera_research_and_processed.json",
+        "size_bytes": 100519,
+        "size_mb": 0.096
+      },
+      {
+        "path": "data/processed/mosquito_borne_diseases_and_co_processed.json",
+        "filename": "mosquito_borne_diseases_and_co_processed.json",
+        "size_bytes": 72948,
+        "size_mb": 0.07
+      },
+      {
+        "path": "data/processed/mycorrhizal_fungi_and_plant_in_processed.json",
+        "filename": "mycorrhizal_fungi_and_plant_in_processed.json",
+        "size_bytes": 45961,
+        "size_mb": 0.044
+      },
+      {
+        "path": "data/processed/nanocomposite_packaging_processed.json",
+        "filename": "nanocomposite_packaging_processed.json",
+        "size_bytes": 46957,
+        "size_mb": 0.045
+      },
+      {
+        "path": "data/processed/nanoparticles_processed.json",
+        "filename": "nanoparticles_processed.json",
+        "size_bytes": 40232,
+        "size_mb": 0.038
+      },
+      {
+        "path": "data/processed/nematode_management_and_charac_processed.json",
+        "filename": "nematode_management_and_charac_processed.json",
+        "size_bytes": 37115,
+        "size_mb": 0.035
+      },
+      {
+        "path": "data/processed/nigella_sativa_pharmacological_processed.json",
+        "filename": "nigella_sativa_pharmacological_processed.json",
+        "size_bytes": 41155,
+        "size_mb": 0.039
+      },
+      {
+        "path": "data/processed/nitrogen_and_sulfur_effects_on_processed.json",
+        "filename": "nitrogen_and_sulfur_effects_on_processed.json",
+        "size_bytes": 94062,
+        "size_mb": 0.09
+      },
+      {
+        "path": "data/processed/parasites_and_host_interaction_processed.json",
+        "filename": "parasites_and_host_interaction_processed.json",
+        "size_bytes": 43999,
+        "size_mb": 0.042
+      },
+      {
+        "path": "data/processed/parasite_biology_and_host_inte_processed.json",
+        "filename": "parasite_biology_and_host_inte_processed.json",
+        "size_bytes": 93884,
+        "size_mb": 0.09
+      },
+      {
+        "path": "data/processed/parasitic_infections_and_diagn_processed.json",
+        "filename": "parasitic_infections_and_diagn_processed.json",
+        "size_bytes": 52044,
+        "size_mb": 0.05
+      },
+      {
+        "path": "data/processed/peanut_plant_research_studies_processed.json",
+        "filename": "peanut_plant_research_studies_processed.json",
+        "size_bytes": 55977,
+        "size_mb": 0.053
+      },
+      {
+        "path": "data/processed/pesticide_residues_processed.json",
+        "filename": "pesticide_residues_processed.json",
+        "size_bytes": 40910,
+        "size_mb": 0.039
+      },
+      {
+        "path": "data/processed/pesticide_toxicity_processed.json",
+        "filename": "pesticide_toxicity_processed.json",
+        "size_bytes": 28201,
+        "size_mb": 0.027
+      },
+      {
+        "path": "data/processed/pharmaceutical_and_antibiotic_processed.json",
+        "filename": "pharmaceutical_and_antibiotic_processed.json",
+        "size_bytes": 119254,
+        "size_mb": 0.114
+      },
+      {
+        "path": "data/processed/phosphorus_and_nutrient_manage_processed.json",
+        "filename": "phosphorus_and_nutrient_manage_processed.json",
+        "size_bytes": 30289,
+        "size_mb": 0.029
+      },
+      {
+        "path": "data/processed/physiological_and_biochemical_processed.json",
+        "filename": "physiological_and_biochemical_processed.json",
+        "size_bytes": 39387,
+        "size_mb": 0.038
+      },
+      {
+        "path": "data/processed/phytochemicals_processed.json",
+        "filename": "phytochemicals_processed.json",
+        "size_bytes": 47180,
+        "size_mb": 0.045
+      },
+      {
+        "path": "data/processed/phytochemistry_and_biological_processed.json",
+        "filename": "phytochemistry_and_biological_processed.json",
+        "size_bytes": 35949,
+        "size_mb": 0.034
+      },
+      {
+        "path": "data/processed/pineapple_and_bromelain_studie_processed.json",
+        "filename": "pineapple_and_bromelain_studie_processed.json",
+        "size_bytes": 55374,
+        "size_mb": 0.053
+      },
+      {
+        "path": "data/processed/plant_disease_resistance_and_g_processed.json",
+        "filename": "plant_disease_resistance_and_g_processed.json",
+        "size_bytes": 109088,
+        "size_mb": 0.104
+      },
+      {
+        "path": "data/processed/plant_genetic_and_mutation_stu_processed.json",
+        "filename": "plant_genetic_and_mutation_stu_processed.json",
+        "size_bytes": 66391,
+        "size_mb": 0.063
+      },
+      {
+        "path": "data/processed/plant_growth_enhancement_techn_processed.json",
+        "filename": "plant_growth_enhancement_techn_processed.json",
+        "size_bytes": 49142,
+        "size_mb": 0.047
+      },
+      {
+        "path": "data/processed/plant_microbe_interactions_and_processed.json",
+        "filename": "plant_microbe_interactions_and_processed.json",
+        "size_bytes": 152381,
+        "size_mb": 0.145
+      },
+      {
+        "path": "data/processed/plant_micronutrient_interactio_processed.json",
+        "filename": "plant_micronutrient_interactio_processed.json",
+        "size_bytes": 223518,
+        "size_mb": 0.213
+      },
+      {
+        "path": "data/processed/plant_molecular_biology_resear_processed.json",
+        "filename": "plant_molecular_biology_resear_processed.json",
+        "size_bytes": 74830,
+        "size_mb": 0.071
+      },
+      {
+        "path": "data/processed/plant_nutrient_uptake_and_meta_processed.json",
+        "filename": "plant_nutrient_uptake_and_meta_processed.json",
+        "size_bytes": 39433,
+        "size_mb": 0.038
+      },
+      {
+        "path": "data/processed/plant_pathogenic_bacteria_stud_processed.json",
+        "filename": "plant_pathogenic_bacteria_stud_processed.json",
+        "size_bytes": 102873,
+        "size_mb": 0.098
+      },
+      {
+        "path": "data/processed/plant_pathogens_and_fungal_dis_processed.json",
+        "filename": "plant_pathogens_and_fungal_dis_processed.json",
+        "size_bytes": 150307,
+        "size_mb": 0.143
+      },
+      {
+        "path": "data/processed/plant_pathogens_and_resistance_processed.json",
+        "filename": "plant_pathogens_and_resistance_processed.json",
+        "size_bytes": 37042,
+        "size_mb": 0.035
+      },
+      {
+        "path": "data/processed/plant_physiology_and_cultivati_processed.json",
+        "filename": "plant_physiology_and_cultivati_processed.json",
+        "size_bytes": 154838,
+        "size_mb": 0.148
+      },
+      {
+        "path": "data/processed/plant_responses_to_elevated_co_processed.json",
+        "filename": "plant_responses_to_elevated_co_processed.json",
+        "size_bytes": 68060,
+        "size_mb": 0.065
+      },
+      {
+        "path": "data/processed/plant_responses_to_water_stres_processed.json",
+        "filename": "plant_responses_to_water_stres_processed.json",
+        "size_bytes": 124281,
+        "size_mb": 0.119
+      },
+      {
+        "path": "data/processed/plant_stress_responses_and_tol_processed.json",
+        "filename": "plant_stress_responses_and_tol_processed.json",
+        "size_bytes": 291458,
+        "size_mb": 0.278
+      },
+      {
+        "path": "data/processed/plant_tissue_culture_and_regen_processed.json",
+        "filename": "plant_tissue_culture_and_regen_processed.json",
+        "size_bytes": 215976,
+        "size_mb": 0.206
+      },
+      {
+        "path": "data/processed/plant_virus_research_studies_processed.json",
+        "filename": "plant_virus_research_studies_processed.json",
+        "size_bytes": 72150,
+        "size_mb": 0.069
+      },
+      {
+        "path": "data/processed/plant_water_relations_and_carb_processed.json",
+        "filename": "plant_water_relations_and_carb_processed.json",
+        "size_bytes": 44176,
+        "size_mb": 0.042
+      },
+      {
+        "path": "data/processed/polysaccharides_processed.json",
+        "filename": "polysaccharides_processed.json",
+        "size_bytes": 42007,
+        "size_mb": 0.04
+      },
+      {
+        "path": "data/processed/postharvest_quality_processed.json",
+        "filename": "postharvest_quality_processed.json",
+        "size_bytes": 103994,
+        "size_mb": 0.099
+      },
+      {
+        "path": "data/processed/potato_plant_research_processed.json",
+        "filename": "potato_plant_research_processed.json",
+        "size_bytes": 111860,
+        "size_mb": 0.107
+      },
+      {
+        "path": "data/processed/poxvirus_research_and_outbreak_processed.json",
+        "filename": "poxvirus_research_and_outbreak_processed.json",
+        "size_bytes": 70660,
+        "size_mb": 0.067
+      },
+      {
+        "path": "data/processed/probiotics_processed.json",
+        "filename": "probiotics_processed.json",
+        "size_bytes": 90073,
+        "size_mb": 0.086
+      },
+      {
+        "path": "data/processed/protein_hydrolysis_processed.json",
+        "filename": "protein_hydrolysis_processed.json",
+        "size_bytes": 42856,
+        "size_mb": 0.041
+      },
+      {
+        "path": "data/processed/rabbit_research_processed.json",
+        "filename": "rabbit_research_processed.json",
+        "size_bytes": 33832,
+        "size_mb": 0.032
+      },
+      {
+        "path": "data/processed/repro_biology_processed.json",
+        "filename": "repro_biology_processed.json",
+        "size_bytes": 114513,
+        "size_mb": 0.109
+      },
+      {
+        "path": "data/processed/repro_fertility_processed.json",
+        "filename": "repro_fertility_processed.json",
+        "size_bytes": 137494,
+        "size_mb": 0.131
+      },
+      {
+        "path": "data/processed/repro_physiology_processed.json",
+        "filename": "repro_physiology_processed.json",
+        "size_bytes": 195068,
+        "size_mb": 0.186
+      },
+      {
+        "path": "data/processed/research_on_leishmaniasis_stud_processed.json",
+        "filename": "research_on_leishmaniasis_stud_processed.json",
+        "size_bytes": 50754,
+        "size_mb": 0.048
+      },
+      {
+        "path": "data/processed/rice_cultivation_processed.json",
+        "filename": "rice_cultivation_processed.json",
+        "size_bytes": 1573948,
+        "size_mb": 1.501
+      },
+      {
+        "path": "data/processed/ruminant_nutrition_processed.json",
+        "filename": "ruminant_nutrition_processed.json",
+        "size_bytes": 178620,
+        "size_mb": 0.17
+      },
+      {
+        "path": "data/processed/salmonella_campy_processed.json",
+        "filename": "salmonella_campy_processed.json",
+        "size_bytes": 296289,
+        "size_mb": 0.283
+      },
+      {
+        "path": "data/processed/sars_cov_2_and_covid_19_resear_processed.json",
+        "filename": "sars_cov_2_and_covid_19_resear_processed.json",
+        "size_bytes": 50554,
+        "size_mb": 0.048
+      },
+      {
+        "path": "data/processed/seaweed_bioactive_processed.json",
+        "filename": "seaweed_bioactive_processed.json",
+        "size_bytes": 49582,
+        "size_mb": 0.047
+      },
+      {
+        "path": "data/processed/seed_and_plant_biochemistry_processed.json",
+        "filename": "seed_and_plant_biochemistry_processed.json",
+        "size_bytes": 127475,
+        "size_mb": 0.122
+      },
+      {
+        "path": "data/processed/seed_germination_and_physiolog_processed.json",
+        "filename": "seed_germination_and_physiolog_processed.json",
+        "size_bytes": 122121,
+        "size_mb": 0.116
+      },
+      {
+        "path": "data/processed/selenium_in_biological_systems_processed.json",
+        "filename": "selenium_in_biological_systems_processed.json",
+        "size_bytes": 35639,
+        "size_mb": 0.034
+      },
+      {
+        "path": "data/processed/sesame_and_sesamin_research_processed.json",
+        "filename": "sesame_and_sesamin_research_processed.json",
+        "size_bytes": 41114,
+        "size_mb": 0.039
+      },
+      {
+        "path": "data/processed/silicon_effects_in_agriculture_processed.json",
+        "filename": "silicon_effects_in_agriculture_processed.json",
+        "size_bytes": 95083,
+        "size_mb": 0.091
+      },
+      {
+        "path": "data/processed/smart_agri_processed.json",
+        "filename": "smart_agri_processed.json",
+        "size_bytes": 84435,
+        "size_mb": 0.081
+      },
+      {
+        "path": "data/processed/soil_carbon_and_nitrogen_dynam_processed.json",
+        "filename": "soil_carbon_and_nitrogen_dynam_processed.json",
+        "size_bytes": 271340,
+        "size_mb": 0.259
+      },
+      {
+        "path": "data/processed/soil_flow_processed.json",
+        "filename": "soil_flow_processed.json",
+        "size_bytes": 45836,
+        "size_mb": 0.044
+      },
+      {
+        "path": "data/processed/soil_mechanics_processed.json",
+        "filename": "soil_mechanics_processed.json",
+        "size_bytes": 38801,
+        "size_mb": 0.037
+      },
+      {
+        "path": "data/processed/solid_waste_processed.json",
+        "filename": "solid_waste_processed.json",
+        "size_bytes": 26005,
+        "size_mb": 0.025
+      },
+      {
+        "path": "data/processed/soybean_genetics_and_cultivati_processed.json",
+        "filename": "soybean_genetics_and_cultivati_processed.json",
+        "size_bytes": 154652,
+        "size_mb": 0.147
+      },
+      {
+        "path": "data/processed/spectroscopy_processed.json",
+        "filename": "spectroscopy_processed.json",
+        "size_bytes": 77088,
+        "size_mb": 0.074
+      },
+      {
+        "path": "data/processed/sperm_testicular_processed.json",
+        "filename": "sperm_testicular_processed.json",
+        "size_bytes": 106348,
+        "size_mb": 0.101
+      },
+      {
+        "path": "data/processed/sugarcane_cultivation_and_proc_processed.json",
+        "filename": "sugarcane_cultivation_and_proc_processed.json",
+        "size_bytes": 56550,
+        "size_mb": 0.054
+      },
+      {
+        "path": "data/processed/toxoplasma_gondii_research_stu_processed.json",
+        "filename": "toxoplasma_gondii_research_stu_processed.json",
+        "size_bytes": 34923,
+        "size_mb": 0.033
+      },
+      {
+        "path": "data/processed/tuberculosis_research_and_epid_processed.json",
+        "filename": "tuberculosis_research_and_epid_processed.json",
+        "size_bytes": 54673,
+        "size_mb": 0.052
+      },
+      {
+        "path": "data/processed/urban_agriculture_and_sustaina_processed.json",
+        "filename": "urban_agriculture_and_sustaina_processed.json",
+        "size_bytes": 31250,
+        "size_mb": 0.03
+      },
+      {
+        "path": "data/processed/vector_borne_infectious_diseas_processed.json",
+        "filename": "vector_borne_infectious_diseas_processed.json",
+        "size_bytes": 73072,
+        "size_mb": 0.07
+      },
+      {
+        "path": "data/processed/veterinary_medicine_and_surger_processed.json",
+        "filename": "veterinary_medicine_and_surger_processed.json",
+        "size_bytes": 19871,
+        "size_mb": 0.019
+      },
+      {
+        "path": "data/processed/veterinary_pharmacology_and_an_processed.json",
+        "filename": "veterinary_pharmacology_and_an_processed.json",
+        "size_bytes": 39110,
+        "size_mb": 0.037
+      },
+      {
+        "path": "data/processed/vibrio_processed.json",
+        "filename": "vibrio_processed.json",
+        "size_bytes": 57241,
+        "size_mb": 0.055
+      },
+      {
+        "path": "data/processed/viral_gastroenteritis_research_processed.json",
+        "filename": "viral_gastroenteritis_research_processed.json",
+        "size_bytes": 66023,
+        "size_mb": 0.063
+      },
+      {
+        "path": "data/processed/viral_infections_and_vectors_processed.json",
+        "filename": "viral_infections_and_vectors_processed.json",
+        "size_bytes": 49873,
+        "size_mb": 0.048
+      },
+      {
+        "path": "data/processed/virology_and_viral_diseases_processed.json",
+        "filename": "virology_and_viral_diseases_processed.json",
+        "size_bytes": 268475,
+        "size_mb": 0.256
+      },
+      {
+        "path": "data/processed/wastewater_processed.json",
+        "filename": "wastewater_processed.json",
+        "size_bytes": 69861,
+        "size_mb": 0.067
+      },
+      {
+        "path": "data/processed/water_quality_and_pollution_as_processed.json",
+        "filename": "water_quality_and_pollution_as_processed.json",
+        "size_bytes": 193405,
+        "size_mb": 0.184
+      },
+      {
+        "path": "data/processed/water_quality_processed.json",
+        "filename": "water_quality_processed.json",
+        "size_bytes": 31571,
+        "size_mb": 0.03
+      },
+      {
+        "path": "data/processed/water_resources_processed.json",
+        "filename": "water_resources_processed.json",
+        "size_bytes": 54609,
+        "size_mb": 0.052
+      },
+      {
+        "path": "data/processed/weed_control_and_herbicide_app_processed.json",
+        "filename": "weed_control_and_herbicide_app_processed.json",
+        "size_bytes": 164910,
+        "size_mb": 0.157
+      },
+      {
+        "path": "data/processed/wef_nexus_processed.json",
+        "filename": "wef_nexus_processed.json",
+        "size_bytes": 51682,
+        "size_mb": 0.049
+      },
+      {
+        "path": "data/processed/wheat_and_barley_genetics_and_processed.json",
+        "filename": "wheat_and_barley_genetics_and_processed.json",
+        "size_bytes": 55059,
+        "size_mb": 0.053
+      },
+      {
+        "path": "data/processed/zoonotic_diseases_and_public_h_processed.json",
+        "filename": "zoonotic_diseases_and_public_h_processed.json",
+        "size_bytes": 57874,
+        "size_mb": 0.055
+      },
+      {
+        "path": "data/processed/institutes/barc_processed.json",
+        "filename": "barc_processed.json",
+        "size_bytes": 1843052,
+        "size_mb": 1.758
+      },
+      {
+        "path": "data/processed/institutes/bari_processed.json",
+        "filename": "bari_processed.json",
+        "size_bytes": 9103242,
+        "size_mb": 8.682
+      },
+      {
+        "path": "data/processed/institutes/bfri_fish_processed.json",
+        "filename": "bfri_fish_processed.json",
+        "size_bytes": 3155766,
+        "size_mb": 3.01
+      },
+      {
+        "path": "data/processed/institutes/bfri_forest_processed.json",
+        "filename": "bfri_forest_processed.json",
+        "size_bytes": 1440723,
+        "size_mb": 1.374
+      },
+      {
+        "path": "data/processed/institutes/bina_processed.json",
+        "filename": "bina_processed.json",
+        "size_bytes": 2374642,
+        "size_mb": 2.265
+      },
+      {
+        "path": "data/processed/institutes/bjri_processed.json",
+        "filename": "bjri_processed.json",
+        "size_bytes": 1770750,
+        "size_mb": 1.689
+      },
+      {
+        "path": "data/processed/institutes/blri_processed.json",
+        "filename": "blri_processed.json",
+        "size_bytes": 3984347,
+        "size_mb": 3.8
+      },
+      {
+        "path": "data/processed/institutes/brri_processed.json",
+        "filename": "brri_processed.json",
+        "size_bytes": 4637613,
+        "size_mb": 4.423
+      },
+      {
+        "path": "data/processed/institutes/bsri_processed.json",
+        "filename": "bsri_processed.json",
+        "size_bytes": 344583,
+        "size_mb": 0.329
+      },
+      {
+        "path": "data/processed/institutes/btri_processed.json",
+        "filename": "btri_processed.json",
+        "size_bytes": 329701,
+        "size_mb": 0.314
+      },
+      {
+        "path": "data/processed/institutes/bwmri_processed.json",
+        "filename": "bwmri_processed.json",
+        "size_bytes": 1560827,
+        "size_mb": 1.489
+      },
+      {
+        "path": "data/processed/institutes/cvasu_processed.json",
+        "filename": "cvasu_processed.json",
+        "size_bytes": 4906486,
+        "size_mb": 4.679
+      },
+      {
+        "path": "data/processed/institutes/exim_bank_agri_processed.json",
+        "filename": "exim_bank_agri_processed.json",
+        "size_bytes": 386626,
+        "size_mb": 0.369
+      },
+      {
+        "path": "data/processed/institutes/gau_processed.json",
+        "filename": "gau_processed.json",
+        "size_bytes": 8432684,
+        "size_mb": 8.042
+      },
+      {
+        "path": "data/processed/institutes/habiganj_agri_processed.json",
+        "filename": "habiganj_agri_processed.json",
+        "size_bytes": 58708,
+        "size_mb": 0.056
+      },
+      {
+        "path": "data/processed/institutes/iubat_processed.json",
+        "filename": "iubat_processed.json",
+        "size_bytes": 854946,
+        "size_mb": 0.815
+      },
+      {
+        "path": "data/processed/institutes/khulna_agri_processed.json",
+        "filename": "khulna_agri_processed.json",
+        "size_bytes": 1071956,
+        "size_mb": 1.022
+      },
+      {
+        "path": "data/processed/institutes/kurigram_agri_processed.json",
+        "filename": "kurigram_agri_processed.json",
+        "size_bytes": 46371,
+        "size_mb": 0.044
+      },
+      {
+        "path": "data/processed/institutes/pstu_processed.json",
+        "filename": "pstu_processed.json",
+        "size_bytes": 3693502,
+        "size_mb": 3.522
+      },
+      {
+        "path": "data/processed/institutes/sher_e_bangla_processed.json",
+        "filename": "sher_e_bangla_processed.json",
+        "size_bytes": 8160123,
+        "size_mb": 7.782
+      },
+      {
+        "path": "data/processed/institutes/srdi_processed.json",
+        "filename": "srdi_processed.json",
+        "size_bytes": 3193154,
+        "size_mb": 3.045
+      },
+      {
+        "path": "data/processed/institutes/sylhet_agri_processed.json",
+        "filename": "sylhet_agri_processed.json",
+        "size_bytes": 6822566,
+        "size_mb": 6.507
+      }
+    ],
+    "raw": [
+      {
+        "path": "data/raw/advances_in_cucurbitaceae_rese_raw.json",
+        "filename": "advances_in_cucurbitaceae_rese_raw.json",
+        "size_bytes": 784740,
+        "size_mb": 0.748
+      },
+      {
+        "path": "data/raw/agricultural_innovations_and_p_raw.json",
+        "filename": "agricultural_innovations_and_p_raw.json",
+        "size_bytes": 3063246,
+        "size_mb": 2.921
+      },
+      {
+        "path": "data/raw/agricultural_pest_management_s_raw.json",
+        "filename": "agricultural_pest_management_s_raw.json",
+        "size_bytes": 2669008,
+        "size_mb": 2.545
+      },
+      {
+        "path": "data/raw/agricultural_practices_and_pla_raw.json",
+        "filename": "agricultural_practices_and_pla_raw.json",
+        "size_bytes": 3791883,
+        "size_mb": 3.616
+      },
+      {
+        "path": "data/raw/agriculture_plant_science_crop_raw.json",
+        "filename": "agriculture_plant_science_crop_raw.json",
+        "size_bytes": 689775,
+        "size_mb": 0.658
+      },
+      {
+        "path": "data/raw/agriculture_soil_plant_science_raw.json",
+        "filename": "agriculture_soil_plant_science_raw.json",
+        "size_bytes": 606394,
+        "size_mb": 0.578
+      },
+      {
+        "path": "data/raw/agriculture_sustainability_and_raw.json",
+        "filename": "agriculture_sustainability_and_raw.json",
+        "size_bytes": 855606,
+        "size_mb": 0.816
+      },
+      {
+        "path": "data/raw/agri_economics_raw.json",
+        "filename": "agri_economics_raw.json",
+        "size_bytes": 10542747,
+        "size_mb": 10.054
+      },
+      {
+        "path": "data/raw/agri_engineering_raw.json",
+        "filename": "agri_engineering_raw.json",
+        "size_bytes": 541139,
+        "size_mb": 0.516
+      },
+      {
+        "path": "data/raw/agri_food_econ_raw.json",
+        "filename": "agri_food_econ_raw.json",
+        "size_bytes": 723583,
+        "size_mb": 0.69
+      },
+      {
+        "path": "data/raw/agri_risk_raw.json",
+        "filename": "agri_risk_raw.json",
+        "size_bytes": 2082864,
+        "size_mb": 1.986
+      },
+      {
+        "path": "data/raw/agri_science_fert_raw.json",
+        "filename": "agri_science_fert_raw.json",
+        "size_bytes": 8564041,
+        "size_mb": 8.167
+      },
+      {
+        "path": "data/raw/agri_systems_raw.json",
+        "filename": "agri_systems_raw.json",
+        "size_bytes": 7783736,
+        "size_mb": 7.423
+      },
+      {
+        "path": "data/raw/agroforestry_and_silvopastoral_raw.json",
+        "filename": "agroforestry_and_silvopastoral_raw.json",
+        "size_bytes": 606518,
+        "size_mb": 0.578
+      },
+      {
+        "path": "data/raw/agronomic_practices_and_interc_raw.json",
+        "filename": "agronomic_practices_and_interc_raw.json",
+        "size_bytes": 2946547,
+        "size_mb": 2.81
+      },
+      {
+        "path": "data/raw/algal_biology_and_biofuel_prod_raw.json",
+        "filename": "algal_biology_and_biofuel_prod_raw.json",
+        "size_bytes": 1359304,
+        "size_mb": 1.296
+      },
+      {
+        "path": "data/raw/allelopathy_and_phytotoxic_int_raw.json",
+        "filename": "allelopathy_and_phytotoxic_int_raw.json",
+        "size_bytes": 2383695,
+        "size_mb": 2.273
+      },
+      {
+        "path": "data/raw/animal_disease_management_and_raw.json",
+        "filename": "animal_disease_management_and_raw.json",
+        "size_bytes": 2292294,
+        "size_mb": 2.186
+      },
+      {
+        "path": "data/raw/animal_health_and_immunology_raw.json",
+        "filename": "animal_health_and_immunology_raw.json",
+        "size_bytes": 659660,
+        "size_mb": 0.629
+      },
+      {
+        "path": "data/raw/animal_nutrition_raw.json",
+        "filename": "animal_nutrition_raw.json",
+        "size_bytes": 9536723,
+        "size_mb": 9.095
+      },
+      {
+        "path": "data/raw/animal_virus_infections_studie_raw.json",
+        "filename": "animal_virus_infections_studie_raw.json",
+        "size_bytes": 2260120,
+        "size_mb": 2.155
+      },
+      {
+        "path": "data/raw/animal_welfare_raw.json",
+        "filename": "animal_welfare_raw.json",
+        "size_bytes": 458955,
+        "size_mb": 0.438
+      },
+      {
+        "path": "data/raw/antibiotic_resistance_raw.json",
+        "filename": "antibiotic_resistance_raw.json",
+        "size_bytes": 3035339,
+        "size_mb": 2.895
+      },
+      {
+        "path": "data/raw/antibiotic_use_raw.json",
+        "filename": "antibiotic_use_raw.json",
+        "size_bytes": 762981,
+        "size_mb": 0.728
+      },
+      {
+        "path": "data/raw/antidiabetic_agents_raw.json",
+        "filename": "antidiabetic_agents_raw.json",
+        "size_bytes": 671819,
+        "size_mb": 0.641
+      },
+      {
+        "path": "data/raw/antimicrobial_resistance_in_st_raw.json",
+        "filename": "antimicrobial_resistance_in_st_raw.json",
+        "size_bytes": 2075250,
+        "size_mb": 1.979
+      },
+      {
+        "path": "data/raw/aquaponics_raw.json",
+        "filename": "aquaponics_raw.json",
+        "size_bytes": 1100718,
+        "size_mb": 1.05
+      },
+      {
+        "path": "data/raw/aquatic_ecosystems_raw.json",
+        "filename": "aquatic_ecosystems_raw.json",
+        "size_bytes": 1108959,
+        "size_mb": 1.058
+      },
+      {
+        "path": "data/raw/aqua_disease_raw.json",
+        "filename": "aqua_disease_raw.json",
+        "size_bytes": 5018831,
+        "size_mb": 4.786
+      },
+      {
+        "path": "data/raw/aqua_nutrition_raw.json",
+        "filename": "aqua_nutrition_raw.json",
+        "size_bytes": 10442181,
+        "size_mb": 9.958
+      },
+      {
+        "path": "data/raw/arsenic_contamination_and_miti_raw.json",
+        "filename": "arsenic_contamination_and_miti_raw.json",
+        "size_bytes": 3840957,
+        "size_mb": 3.663
+      },
+      {
+        "path": "data/raw/bacillus_and_francisella_bacte_raw.json",
+        "filename": "bacillus_and_francisella_bacte_raw.json",
+        "size_bytes": 1010513,
+        "size_mb": 0.964
+      },
+      {
+        "path": "data/raw/banana_cultivation_and_researc_raw.json",
+        "filename": "banana_cultivation_and_researc_raw.json",
+        "size_bytes": 925551,
+        "size_mb": 0.883
+      },
+      {
+        "path": "data/raw/biochem_sensing_raw.json",
+        "filename": "biochem_sensing_raw.json",
+        "size_bytes": 581503,
+        "size_mb": 0.555
+      },
+      {
+        "path": "data/raw/biogas_raw.json",
+        "filename": "biogas_raw.json",
+        "size_bytes": 1233844,
+        "size_mb": 1.177
+      },
+      {
+        "path": "data/raw/botanical_research_and_applica_raw.json",
+        "filename": "botanical_research_and_applica_raw.json",
+        "size_bytes": 876091,
+        "size_mb": 0.836
+      },
+      {
+        "path": "data/raw/brucella_diagnosis_epidemiolog_raw.json",
+        "filename": "brucella_diagnosis_epidemiolog_raw.json",
+        "size_bytes": 3329863,
+        "size_mb": 3.176
+      },
+      {
+        "path": "data/raw/child_nutrition_raw.json",
+        "filename": "child_nutrition_raw.json",
+        "size_bytes": 2780098,
+        "size_mb": 2.651
+      },
+      {
+        "path": "data/raw/climate_change_impacts_on_agri_raw.json",
+        "filename": "climate_change_impacts_on_agri_raw.json",
+        "size_bytes": 3880875,
+        "size_mb": 3.701
+      },
+      {
+        "path": "data/raw/climate_variability_and_models_raw.json",
+        "filename": "climate_variability_and_models_raw.json",
+        "size_bytes": 532612,
+        "size_mb": 0.508
+      },
+      {
+        "path": "data/raw/coastal_wetland_raw.json",
+        "filename": "coastal_wetland_raw.json",
+        "size_bytes": 467594,
+        "size_mb": 0.446
+      },
+      {
+        "path": "data/raw/coccidia_and_coccidiosis_resea_raw.json",
+        "filename": "coccidia_and_coccidiosis_resea_raw.json",
+        "size_bytes": 620332,
+        "size_mb": 0.592
+      },
+      {
+        "path": "data/raw/comparative_animal_anatomy_stu_raw.json",
+        "filename": "comparative_animal_anatomy_stu_raw.json",
+        "size_bytes": 436668,
+        "size_mb": 0.416
+      },
+      {
+        "path": "data/raw/composting_and_vermicomposting_raw.json",
+        "filename": "composting_and_vermicomposting_raw.json",
+        "size_bytes": 1424861,
+        "size_mb": 1.359
+      },
+      {
+        "path": "data/raw/conservation_biodiversity_and_raw.json",
+        "filename": "conservation_biodiversity_and_raw.json",
+        "size_bytes": 1311858,
+        "size_mb": 1.251
+      },
+      {
+        "path": "data/raw/covid_impacts_raw.json",
+        "filename": "covid_impacts_raw.json",
+        "size_bytes": 2001152,
+        "size_mb": 1.908
+      },
+      {
+        "path": "data/raw/crispr_genetic_raw.json",
+        "filename": "crispr_genetic_raw.json",
+        "size_bytes": 863096,
+        "size_mb": 0.823
+      },
+      {
+        "path": "data/raw/crop_yield_and_soil_fertility_raw.json",
+        "filename": "crop_yield_and_soil_fertility_raw.json",
+        "size_bytes": 3492032,
+        "size_mb": 3.33
+      },
+      {
+        "path": "data/raw/crustacean_raw.json",
+        "filename": "crustacean_raw.json",
+        "size_bytes": 432897,
+        "size_mb": 0.413
+      },
+      {
+        "path": "data/raw/curcumin_biomedical_raw.json",
+        "filename": "curcumin_biomedical_raw.json",
+        "size_bytes": 556740,
+        "size_mb": 0.531
+      },
+      {
+        "path": "data/raw/dea_efficiency_raw.json",
+        "filename": "dea_efficiency_raw.json",
+        "size_bytes": 1051887,
+        "size_mb": 1.003
+      },
+      {
+        "path": "data/raw/energy_and_environment_impacts_raw.json",
+        "filename": "energy_and_environment_impacts_raw.json",
+        "size_bytes": 777686,
+        "size_mb": 0.742
+      },
+      {
+        "path": "data/raw/energy_econ_raw.json",
+        "filename": "energy_econ_raw.json",
+        "size_bytes": 1552734,
+        "size_mb": 1.481
+      },
+      {
+        "path": "data/raw/environmental_toxicology_and_e_raw.json",
+        "filename": "environmental_toxicology_and_e_raw.json",
+        "size_bytes": 2299673,
+        "size_mb": 2.193
+      },
+      {
+        "path": "data/raw/essential_oils_raw.json",
+        "filename": "essential_oils_raw.json",
+        "size_bytes": 659715,
+        "size_mb": 0.629
+      },
+      {
+        "path": "data/raw/e_coli_studies_raw.json",
+        "filename": "e_coli_studies_raw.json",
+        "size_bytes": 1313189,
+        "size_mb": 1.252
+      },
+      {
+        "path": "data/raw/fatty_acids_raw.json",
+        "filename": "fatty_acids_raw.json",
+        "size_bytes": 698493,
+        "size_mb": 0.666
+      },
+      {
+        "path": "data/raw/fisheries_aquaculture_raw.json",
+        "filename": "fisheries_aquaculture_raw.json",
+        "size_bytes": 4142531,
+        "size_mb": 3.951
+      },
+      {
+        "path": "data/raw/fish_bau_436.json",
+        "filename": "fish_bau_436.json",
+        "size_bytes": 15938120,
+        "size_mb": 15.2
+      },
+      {
+        "path": "data/raw/fish_ecology_raw.json",
+        "filename": "fish_ecology_raw.json",
+        "size_bytes": 1648539,
+        "size_mb": 1.572
+      },
+      {
+        "path": "data/raw/flood_risk_raw.json",
+        "filename": "flood_risk_raw.json",
+        "size_bytes": 958331,
+        "size_mb": 0.914
+      },
+      {
+        "path": "data/raw/flowering_plant_growth_and_cul_raw.json",
+        "filename": "flowering_plant_growth_and_cul_raw.json",
+        "size_bytes": 742471,
+        "size_mb": 0.708
+      },
+      {
+        "path": "data/raw/food_and_agricultural_sciences_raw.json",
+        "filename": "food_and_agricultural_sciences_raw.json",
+        "size_bytes": 568389,
+        "size_mb": 0.542
+      },
+      {
+        "path": "data/raw/food_composition_raw.json",
+        "filename": "food_composition_raw.json",
+        "size_bytes": 1313839,
+        "size_mb": 1.253
+      },
+      {
+        "path": "data/raw/food_drying_raw.json",
+        "filename": "food_drying_raw.json",
+        "size_bytes": 2659501,
+        "size_mb": 2.536
+      },
+      {
+        "path": "data/raw/food_quantification_raw.json",
+        "filename": "food_quantification_raw.json",
+        "size_bytes": 1625395,
+        "size_mb": 1.55
+      },
+      {
+        "path": "data/raw/food_safety_hygiene_raw.json",
+        "filename": "food_safety_hygiene_raw.json",
+        "size_bytes": 1880404,
+        "size_mb": 1.793
+      },
+      {
+        "path": "data/raw/food_science_raw.json",
+        "filename": "food_science_raw.json",
+        "size_bytes": 1567765,
+        "size_mb": 1.495
+      },
+      {
+        "path": "data/raw/food_security_raw.json",
+        "filename": "food_security_raw.json",
+        "size_bytes": 995865,
+        "size_mb": 0.95
+      },
+      {
+        "path": "data/raw/food_waste_raw.json",
+        "filename": "food_waste_raw.json",
+        "size_bytes": 713269,
+        "size_mb": 0.68
+      },
+      {
+        "path": "data/raw/fungal_biology_and_application_raw.json",
+        "filename": "fungal_biology_and_application_raw.json",
+        "size_bytes": 409269,
+        "size_mb": 0.39
+      },
+      {
+        "path": "data/raw/fungal_plant_pathogen_control_raw.json",
+        "filename": "fungal_plant_pathogen_control_raw.json",
+        "size_bytes": 413759,
+        "size_mb": 0.395
+      },
+      {
+        "path": "data/raw/fungal_yeast_genetics_raw.json",
+        "filename": "fungal_yeast_genetics_raw.json",
+        "size_bytes": 457366,
+        "size_mb": 0.436
+      },
+      {
+        "path": "data/raw/gaba_and_rice_research_raw.json",
+        "filename": "gaba_and_rice_research_raw.json",
+        "size_bytes": 3237119,
+        "size_mb": 3.087
+      },
+      {
+        "path": "data/raw/garlic_and_onion_studies_raw.json",
+        "filename": "garlic_and_onion_studies_raw.json",
+        "size_bytes": 1889297,
+        "size_mb": 1.802
+      },
+      {
+        "path": "data/raw/genetics_and_plant_breeding_raw.json",
+        "filename": "genetics_and_plant_breeding_raw.json",
+        "size_bytes": 2293785,
+        "size_mb": 2.188
+      },
+      {
+        "path": "data/raw/genetic_and_clinical_aspects_o_raw.json",
+        "filename": "genetic_and_clinical_aspects_o_raw.json",
+        "size_bytes": 622601,
+        "size_mb": 0.594
+      },
+      {
+        "path": "data/raw/genetic_and_environmental_crop_raw.json",
+        "filename": "genetic_and_environmental_crop_raw.json",
+        "size_bytes": 1772626,
+        "size_mb": 1.691
+      },
+      {
+        "path": "data/raw/genetic_diversity_raw.json",
+        "filename": "genetic_diversity_raw.json",
+        "size_bytes": 1310897,
+        "size_mb": 1.25
+      },
+      {
+        "path": "data/raw/genetic_mapping_raw.json",
+        "filename": "genetic_mapping_raw.json",
+        "size_bytes": 1520069,
+        "size_mb": 1.45
+      },
+      {
+        "path": "data/raw/genomics_phylogenetics_raw.json",
+        "filename": "genomics_phylogenetics_raw.json",
+        "size_bytes": 548338,
+        "size_mb": 0.523
+      },
+      {
+        "path": "data/raw/genomics_phytochemicals_raw.json",
+        "filename": "genomics_phytochemicals_raw.json",
+        "size_bytes": 858480,
+        "size_mb": 0.819
+      },
+      {
+        "path": "data/raw/greenhouse_raw.json",
+        "filename": "greenhouse_raw.json",
+        "size_bytes": 727474,
+        "size_mb": 0.694
+      },
+      {
+        "path": "data/raw/growth_and_nutrition_in_plants_raw.json",
+        "filename": "growth_and_nutrition_in_plants_raw.json",
+        "size_bytes": 711273,
+        "size_mb": 0.678
+      },
+      {
+        "path": "data/raw/heavy_metals_in_environment_raw.json",
+        "filename": "heavy_metals_in_environment_raw.json",
+        "size_bytes": 4997610,
+        "size_mb": 4.766
+      },
+      {
+        "path": "data/raw/helminth_infection_and_control_raw.json",
+        "filename": "helminth_infection_and_control_raw.json",
+        "size_bytes": 4735570,
+        "size_mb": 4.516
+      },
+      {
+        "path": "data/raw/hepatitis_b_virus_studies_raw.json",
+        "filename": "hepatitis_b_virus_studies_raw.json",
+        "size_bytes": 958489,
+        "size_mb": 0.914
+      },
+      {
+        "path": "data/raw/herpesvirus_infections_and_tre_raw.json",
+        "filename": "herpesvirus_infections_and_tre_raw.json",
+        "size_bytes": 1015239,
+        "size_mb": 0.968
+      },
+      {
+        "path": "data/raw/hydrology_raw.json",
+        "filename": "hydrology_raw.json",
+        "size_bytes": 493493,
+        "size_mb": 0.471
+      },
+      {
+        "path": "data/raw/immune_response_and_inflammati_raw.json",
+        "filename": "immune_response_and_inflammati_raw.json",
+        "size_bytes": 812659,
+        "size_mb": 0.775
+      },
+      {
+        "path": "data/raw/influenza_virus_research_studi_raw.json",
+        "filename": "influenza_virus_research_studi_raw.json",
+        "size_bytes": 2378456,
+        "size_mb": 2.268
+      },
+      {
+        "path": "data/raw/innovation_socio_raw.json",
+        "filename": "innovation_socio_raw.json",
+        "size_bytes": 880866,
+        "size_mb": 0.84
+      },
+      {
+        "path": "data/raw/insect_and_pesticide_research_raw.json",
+        "filename": "insect_and_pesticide_research_raw.json",
+        "size_bytes": 682188,
+        "size_mb": 0.651
+      },
+      {
+        "path": "data/raw/insect_behavior_and_control_te_raw.json",
+        "filename": "insect_behavior_and_control_te_raw.json",
+        "size_bytes": 846537,
+        "size_mb": 0.807
+      },
+      {
+        "path": "data/raw/insect_pest_control_strategies_raw.json",
+        "filename": "insect_pest_control_strategies_raw.json",
+        "size_bytes": 1778615,
+        "size_mb": 1.696
+      },
+      {
+        "path": "data/raw/insect_plant_interactions_and_raw.json",
+        "filename": "insect_plant_interactions_and_raw.json",
+        "size_bytes": 2079348,
+        "size_mb": 1.983
+      },
+      {
+        "path": "data/raw/insect_resistance_and_genetics_raw.json",
+        "filename": "insect_resistance_and_genetics_raw.json",
+        "size_bytes": 570648,
+        "size_mb": 0.544
+      },
+      {
+        "path": "data/raw/insect_utilization_and_effects_raw.json",
+        "filename": "insect_utilization_and_effects_raw.json",
+        "size_bytes": 678809,
+        "size_mb": 0.647
+      },
+      {
+        "path": "data/raw/irrigation_water_raw.json",
+        "filename": "irrigation_water_raw.json",
+        "size_bytes": 2483119,
+        "size_mb": 2.368
+      },
+      {
+        "path": "data/raw/legume_nitrogen_fixing_symbios_raw.json",
+        "filename": "legume_nitrogen_fixing_symbios_raw.json",
+        "size_bytes": 1703971,
+        "size_mb": 1.625
+      },
+      {
+        "path": "data/raw/listeria_studies_raw.json",
+        "filename": "listeria_studies_raw.json",
+        "size_bytes": 510504,
+        "size_mb": 0.487
+      },
+      {
+        "path": "data/raw/livestock_farming_raw.json",
+        "filename": "livestock_farming_raw.json",
+        "size_bytes": 1006979,
+        "size_mb": 0.96
+      },
+      {
+        "path": "data/raw/livestock_genetics_raw.json",
+        "filename": "livestock_genetics_raw.json",
+        "size_bytes": 7360587,
+        "size_mb": 7.02
+      },
+      {
+        "path": "data/raw/livestock_mgmt_raw.json",
+        "filename": "livestock_mgmt_raw.json",
+        "size_bytes": 6007534,
+        "size_mb": 5.729
+      },
+      {
+        "path": "data/raw/livestock_poultry_raw.json",
+        "filename": "livestock_poultry_raw.json",
+        "size_bytes": 6591454,
+        "size_mb": 6.286
+      },
+      {
+        "path": "data/raw/livestock_stress_raw.json",
+        "filename": "livestock_stress_raw.json",
+        "size_bytes": 1185328,
+        "size_mb": 1.13
+      },
+      {
+        "path": "data/raw/marine_bivalve_raw.json",
+        "filename": "marine_bivalve_raw.json",
+        "size_bytes": 867685,
+        "size_mb": 0.827
+      },
+      {
+        "path": "data/raw/marine_fisheries_raw.json",
+        "filename": "marine_fisheries_raw.json",
+        "size_bytes": 919657,
+        "size_mb": 0.877
+      },
+      {
+        "path": "data/raw/meat_quality_raw.json",
+        "filename": "meat_quality_raw.json",
+        "size_bytes": 5291862,
+        "size_mb": 5.047
+      },
+      {
+        "path": "data/raw/microbial_community_ecology_an_raw.json",
+        "filename": "microbial_community_ecology_an_raw.json",
+        "size_bytes": 720470,
+        "size_mb": 0.687
+      },
+      {
+        "path": "data/raw/microbial_infections_and_disea_raw.json",
+        "filename": "microbial_infections_and_disea_raw.json",
+        "size_bytes": 2529139,
+        "size_mb": 2.412
+      },
+      {
+        "path": "data/raw/microencapsulation_raw.json",
+        "filename": "microencapsulation_raw.json",
+        "size_bytes": 686976,
+        "size_mb": 0.655
+      },
+      {
+        "path": "data/raw/microfinance_raw.json",
+        "filename": "microfinance_raw.json",
+        "size_bytes": 2088443,
+        "size_mb": 1.992
+      },
+      {
+        "path": "data/raw/microplastics_and_plastic_poll_raw.json",
+        "filename": "microplastics_and_plastic_poll_raw.json",
+        "size_bytes": 3426969,
+        "size_mb": 3.268
+      },
+      {
+        "path": "data/raw/milk_quality_and_mastitis_in_d_raw.json",
+        "filename": "milk_quality_and_mastitis_in_d_raw.json",
+        "size_bytes": 3445545,
+        "size_mb": 3.286
+      },
+      {
+        "path": "data/raw/moringa_oleifera_research_and_raw.json",
+        "filename": "moringa_oleifera_research_and_raw.json",
+        "size_bytes": 1638792,
+        "size_mb": 1.563
+      },
+      {
+        "path": "data/raw/mosquito_borne_diseases_and_co_raw.json",
+        "filename": "mosquito_borne_diseases_and_co_raw.json",
+        "size_bytes": 1295457,
+        "size_mb": 1.235
+      },
+      {
+        "path": "data/raw/mycorrhizal_fungi_and_plant_in_raw.json",
+        "filename": "mycorrhizal_fungi_and_plant_in_raw.json",
+        "size_bytes": 782195,
+        "size_mb": 0.746
+      },
+      {
+        "path": "data/raw/nanocomposite_packaging_raw.json",
+        "filename": "nanocomposite_packaging_raw.json",
+        "size_bytes": 846837,
+        "size_mb": 0.808
+      },
+      {
+        "path": "data/raw/nanoparticles_raw.json",
+        "filename": "nanoparticles_raw.json",
+        "size_bytes": 925382,
+        "size_mb": 0.883
+      },
+      {
+        "path": "data/raw/nematode_management_and_charac_raw.json",
+        "filename": "nematode_management_and_charac_raw.json",
+        "size_bytes": 601866,
+        "size_mb": 0.574
+      },
+      {
+        "path": "data/raw/nigella_sativa_pharmacological_raw.json",
+        "filename": "nigella_sativa_pharmacological_raw.json",
+        "size_bytes": 747287,
+        "size_mb": 0.713
+      },
+      {
+        "path": "data/raw/nitrogen_and_sulfur_effects_on_raw.json",
+        "filename": "nitrogen_and_sulfur_effects_on_raw.json",
+        "size_bytes": 1408047,
+        "size_mb": 1.343
+      },
+      {
+        "path": "data/raw/parasites_and_host_interaction_raw.json",
+        "filename": "parasites_and_host_interaction_raw.json",
+        "size_bytes": 1035290,
+        "size_mb": 0.987
+      },
+      {
+        "path": "data/raw/parasite_biology_and_host_inte_raw.json",
+        "filename": "parasite_biology_and_host_inte_raw.json",
+        "size_bytes": 1716349,
+        "size_mb": 1.637
+      },
+      {
+        "path": "data/raw/parasitic_infections_and_diagn_raw.json",
+        "filename": "parasitic_infections_and_diagn_raw.json",
+        "size_bytes": 976849,
+        "size_mb": 0.932
+      },
+      {
+        "path": "data/raw/peanut_plant_research_studies_raw.json",
+        "filename": "peanut_plant_research_studies_raw.json",
+        "size_bytes": 818024,
+        "size_mb": 0.78
+      },
+      {
+        "path": "data/raw/pesticide_residues_raw.json",
+        "filename": "pesticide_residues_raw.json",
+        "size_bytes": 621716,
+        "size_mb": 0.593
+      },
+      {
+        "path": "data/raw/pesticide_toxicity_raw.json",
+        "filename": "pesticide_toxicity_raw.json",
+        "size_bytes": 511216,
+        "size_mb": 0.488
+      },
+      {
+        "path": "data/raw/pharmaceutical_and_antibiotic_raw.json",
+        "filename": "pharmaceutical_and_antibiotic_raw.json",
+        "size_bytes": 2075805,
+        "size_mb": 1.98
+      },
+      {
+        "path": "data/raw/phosphorus_and_nutrient_manage_raw.json",
+        "filename": "phosphorus_and_nutrient_manage_raw.json",
+        "size_bytes": 537532,
+        "size_mb": 0.513
+      },
+      {
+        "path": "data/raw/physiological_and_biochemical_raw.json",
+        "filename": "physiological_and_biochemical_raw.json",
+        "size_bytes": 817503,
+        "size_mb": 0.78
+      },
+      {
+        "path": "data/raw/phytochemicals_raw.json",
+        "filename": "phytochemicals_raw.json",
+        "size_bytes": 845909,
+        "size_mb": 0.807
+      },
+      {
+        "path": "data/raw/phytochemistry_and_biological_raw.json",
+        "filename": "phytochemistry_and_biological_raw.json",
+        "size_bytes": 587461,
+        "size_mb": 0.56
+      },
+      {
+        "path": "data/raw/pineapple_and_bromelain_studie_raw.json",
+        "filename": "pineapple_and_bromelain_studie_raw.json",
+        "size_bytes": 813108,
+        "size_mb": 0.775
+      },
+      {
+        "path": "data/raw/plant_disease_resistance_and_g_raw.json",
+        "filename": "plant_disease_resistance_and_g_raw.json",
+        "size_bytes": 2136645,
+        "size_mb": 2.038
+      },
+      {
+        "path": "data/raw/plant_genetic_and_mutation_stu_raw.json",
+        "filename": "plant_genetic_and_mutation_stu_raw.json",
+        "size_bytes": 1021560,
+        "size_mb": 0.974
+      },
+      {
+        "path": "data/raw/plant_growth_enhancement_techn_raw.json",
+        "filename": "plant_growth_enhancement_techn_raw.json",
+        "size_bytes": 837498,
+        "size_mb": 0.799
+      },
+      {
+        "path": "data/raw/plant_microbe_interactions_and_raw.json",
+        "filename": "plant_microbe_interactions_and_raw.json",
+        "size_bytes": 2884245,
+        "size_mb": 2.751
+      },
+      {
+        "path": "data/raw/plant_micronutrient_interactio_raw.json",
+        "filename": "plant_micronutrient_interactio_raw.json",
+        "size_bytes": 3631217,
+        "size_mb": 3.463
+      },
+      {
+        "path": "data/raw/plant_molecular_biology_resear_raw.json",
+        "filename": "plant_molecular_biology_resear_raw.json",
+        "size_bytes": 1615459,
+        "size_mb": 1.541
+      },
+      {
+        "path": "data/raw/plant_nutrient_uptake_and_meta_raw.json",
+        "filename": "plant_nutrient_uptake_and_meta_raw.json",
+        "size_bytes": 868632,
+        "size_mb": 0.828
+      },
+      {
+        "path": "data/raw/plant_pathogenic_bacteria_stud_raw.json",
+        "filename": "plant_pathogenic_bacteria_stud_raw.json",
+        "size_bytes": 1796646,
+        "size_mb": 1.713
+      },
+      {
+        "path": "data/raw/plant_pathogens_and_fungal_dis_raw.json",
+        "filename": "plant_pathogens_and_fungal_dis_raw.json",
+        "size_bytes": 2453906,
+        "size_mb": 2.34
+      },
+      {
+        "path": "data/raw/plant_pathogens_and_resistance_raw.json",
+        "filename": "plant_pathogens_and_resistance_raw.json",
+        "size_bytes": 731419,
+        "size_mb": 0.698
+      },
+      {
+        "path": "data/raw/plant_physiology_and_cultivati_raw.json",
+        "filename": "plant_physiology_and_cultivati_raw.json",
+        "size_bytes": 2235604,
+        "size_mb": 2.132
+      },
+      {
+        "path": "data/raw/plant_responses_to_elevated_co_raw.json",
+        "filename": "plant_responses_to_elevated_co_raw.json",
+        "size_bytes": 1511703,
+        "size_mb": 1.442
+      },
+      {
+        "path": "data/raw/plant_responses_to_water_stres_raw.json",
+        "filename": "plant_responses_to_water_stres_raw.json",
+        "size_bytes": 2350656,
+        "size_mb": 2.242
+      },
+      {
+        "path": "data/raw/plant_stress_responses_and_tol_raw.json",
+        "filename": "plant_stress_responses_and_tol_raw.json",
+        "size_bytes": 6068949,
+        "size_mb": 5.788
+      },
+      {
+        "path": "data/raw/plant_tissue_culture_and_regen_raw.json",
+        "filename": "plant_tissue_culture_and_regen_raw.json",
+        "size_bytes": 3403335,
+        "size_mb": 3.246
+      },
+      {
+        "path": "data/raw/plant_virus_research_studies_raw.json",
+        "filename": "plant_virus_research_studies_raw.json",
+        "size_bytes": 1274689,
+        "size_mb": 1.216
+      },
+      {
+        "path": "data/raw/plant_water_relations_and_carb_raw.json",
+        "filename": "plant_water_relations_and_carb_raw.json",
+        "size_bytes": 847587,
+        "size_mb": 0.808
+      },
+      {
+        "path": "data/raw/polysaccharides_raw.json",
+        "filename": "polysaccharides_raw.json",
+        "size_bytes": 648022,
+        "size_mb": 0.618
+      },
+      {
+        "path": "data/raw/postharvest_quality_raw.json",
+        "filename": "postharvest_quality_raw.json",
+        "size_bytes": 1647868,
+        "size_mb": 1.572
+      },
+      {
+        "path": "data/raw/potato_plant_research_raw.json",
+        "filename": "potato_plant_research_raw.json",
+        "size_bytes": 1765585,
+        "size_mb": 1.684
+      },
+      {
+        "path": "data/raw/poxvirus_research_and_outbreak_raw.json",
+        "filename": "poxvirus_research_and_outbreak_raw.json",
+        "size_bytes": 1391253,
+        "size_mb": 1.327
+      },
+      {
+        "path": "data/raw/probiotics_raw.json",
+        "filename": "probiotics_raw.json",
+        "size_bytes": 1702740,
+        "size_mb": 1.624
+      },
+      {
+        "path": "data/raw/protein_hydrolysis_raw.json",
+        "filename": "protein_hydrolysis_raw.json",
+        "size_bytes": 686992,
+        "size_mb": 0.655
+      },
+      {
+        "path": "data/raw/rabbit_research_raw.json",
+        "filename": "rabbit_research_raw.json",
+        "size_bytes": 519833,
+        "size_mb": 0.496
+      },
+      {
+        "path": "data/raw/repro_biology_raw.json",
+        "filename": "repro_biology_raw.json",
+        "size_bytes": 1940737,
+        "size_mb": 1.851
+      },
+      {
+        "path": "data/raw/repro_fertility_raw.json",
+        "filename": "repro_fertility_raw.json",
+        "size_bytes": 2463681,
+        "size_mb": 2.35
+      },
+      {
+        "path": "data/raw/repro_physiology_raw.json",
+        "filename": "repro_physiology_raw.json",
+        "size_bytes": 3281244,
+        "size_mb": 3.129
+      },
+      {
+        "path": "data/raw/research_on_leishmaniasis_stud_raw.json",
+        "filename": "research_on_leishmaniasis_stud_raw.json",
+        "size_bytes": 1207933,
+        "size_mb": 1.152
+      },
+      {
+        "path": "data/raw/rice_cultivation_raw.json",
+        "filename": "rice_cultivation_raw.json",
+        "size_bytes": 24312761,
+        "size_mb": 23.186
+      },
+      {
+        "path": "data/raw/ruminant_nutrition_raw.json",
+        "filename": "ruminant_nutrition_raw.json",
+        "size_bytes": 2927390,
+        "size_mb": 2.792
+      },
+      {
+        "path": "data/raw/salmonella_campy_raw.json",
+        "filename": "salmonella_campy_raw.json",
+        "size_bytes": 4930143,
+        "size_mb": 4.702
+      },
+      {
+        "path": "data/raw/sars_cov_2_and_covid_19_resear_raw.json",
+        "filename": "sars_cov_2_and_covid_19_resear_raw.json",
+        "size_bytes": 1187060,
+        "size_mb": 1.132
+      },
+      {
+        "path": "data/raw/seaweed_bioactive_raw.json",
+        "filename": "seaweed_bioactive_raw.json",
+        "size_bytes": 1204569,
+        "size_mb": 1.149
+      },
+      {
+        "path": "data/raw/seed_and_plant_biochemistry_raw.json",
+        "filename": "seed_and_plant_biochemistry_raw.json",
+        "size_bytes": 2015015,
+        "size_mb": 1.922
+      },
+      {
+        "path": "data/raw/seed_germination_and_physiolog_raw.json",
+        "filename": "seed_germination_and_physiolog_raw.json",
+        "size_bytes": 1852850,
+        "size_mb": 1.767
+      },
+      {
+        "path": "data/raw/selenium_in_biological_systems_raw.json",
+        "filename": "selenium_in_biological_systems_raw.json",
+        "size_bytes": 721403,
+        "size_mb": 0.688
+      },
+      {
+        "path": "data/raw/sesame_and_sesamin_research_raw.json",
+        "filename": "sesame_and_sesamin_research_raw.json",
+        "size_bytes": 587464,
+        "size_mb": 0.56
+      },
+      {
+        "path": "data/raw/silicon_effects_in_agriculture_raw.json",
+        "filename": "silicon_effects_in_agriculture_raw.json",
+        "size_bytes": 1652920,
+        "size_mb": 1.576
+      },
+      {
+        "path": "data/raw/smart_agri_raw.json",
+        "filename": "smart_agri_raw.json",
+        "size_bytes": 1536938,
+        "size_mb": 1.466
+      },
+      {
+        "path": "data/raw/soil_carbon_and_nitrogen_dynam_raw.json",
+        "filename": "soil_carbon_and_nitrogen_dynam_raw.json",
+        "size_bytes": 5233248,
+        "size_mb": 4.991
+      },
+      {
+        "path": "data/raw/soil_flow_raw.json",
+        "filename": "soil_flow_raw.json",
+        "size_bytes": 713126,
+        "size_mb": 0.68
+      },
+      {
+        "path": "data/raw/soil_mechanics_raw.json",
+        "filename": "soil_mechanics_raw.json",
+        "size_bytes": 596429,
+        "size_mb": 0.569
+      },
+      {
+        "path": "data/raw/solid_waste_raw.json",
+        "filename": "solid_waste_raw.json",
+        "size_bytes": 455631,
+        "size_mb": 0.435
+      },
+      {
+        "path": "data/raw/soybean_genetics_and_cultivati_raw.json",
+        "filename": "soybean_genetics_and_cultivati_raw.json",
+        "size_bytes": 2393555,
+        "size_mb": 2.283
+      },
+      {
+        "path": "data/raw/spectroscopy_raw.json",
+        "filename": "spectroscopy_raw.json",
+        "size_bytes": 1421224,
+        "size_mb": 1.355
+      },
+      {
+        "path": "data/raw/sperm_testicular_raw.json",
+        "filename": "sperm_testicular_raw.json",
+        "size_bytes": 1832702,
+        "size_mb": 1.748
+      },
+      {
+        "path": "data/raw/sugarcane_cultivation_and_proc_raw.json",
+        "filename": "sugarcane_cultivation_and_proc_raw.json",
+        "size_bytes": 819202,
+        "size_mb": 0.781
+      },
+      {
+        "path": "data/raw/toxoplasma_gondii_research_stu_raw.json",
+        "filename": "toxoplasma_gondii_research_stu_raw.json",
+        "size_bytes": 677813,
+        "size_mb": 0.646
+      },
+      {
+        "path": "data/raw/tuberculosis_research_and_epid_raw.json",
+        "filename": "tuberculosis_research_and_epid_raw.json",
+        "size_bytes": 991005,
+        "size_mb": 0.945
+      },
+      {
+        "path": "data/raw/urban_agriculture_and_sustaina_raw.json",
+        "filename": "urban_agriculture_and_sustaina_raw.json",
+        "size_bytes": 498261,
+        "size_mb": 0.475
+      },
+      {
+        "path": "data/raw/vector_borne_infectious_diseas_raw.json",
+        "filename": "vector_borne_infectious_diseas_raw.json",
+        "size_bytes": 1735199,
+        "size_mb": 1.655
+      },
+      {
+        "path": "data/raw/veterinary_medicine_and_surger_raw.json",
+        "filename": "veterinary_medicine_and_surger_raw.json",
+        "size_bytes": 351149,
+        "size_mb": 0.335
+      },
+      {
+        "path": "data/raw/veterinary_pharmacology_and_an_raw.json",
+        "filename": "veterinary_pharmacology_and_an_raw.json",
+        "size_bytes": 517215,
+        "size_mb": 0.493
+      },
+      {
+        "path": "data/raw/vibrio_raw.json",
+        "filename": "vibrio_raw.json",
+        "size_bytes": 1013183,
+        "size_mb": 0.966
+      },
+      {
+        "path": "data/raw/viral_gastroenteritis_research_raw.json",
+        "filename": "viral_gastroenteritis_research_raw.json",
+        "size_bytes": 1574273,
+        "size_mb": 1.501
+      },
+      {
+        "path": "data/raw/viral_infections_and_vectors_raw.json",
+        "filename": "viral_infections_and_vectors_raw.json",
+        "size_bytes": 846910,
+        "size_mb": 0.808
+      },
+      {
+        "path": "data/raw/virology_and_viral_diseases_raw.json",
+        "filename": "virology_and_viral_diseases_raw.json",
+        "size_bytes": 4798984,
+        "size_mb": 4.577
+      },
+      {
+        "path": "data/raw/wastewater_raw.json",
+        "filename": "wastewater_raw.json",
+        "size_bytes": 1234120,
+        "size_mb": 1.177
+      },
+      {
+        "path": "data/raw/water_quality_and_pollution_as_raw.json",
+        "filename": "water_quality_and_pollution_as_raw.json",
+        "size_bytes": 2864274,
+        "size_mb": 2.732
+      },
+      {
+        "path": "data/raw/water_quality_raw.json",
+        "filename": "water_quality_raw.json",
+        "size_bytes": 482964,
+        "size_mb": 0.461
+      },
+      {
+        "path": "data/raw/water_resources_raw.json",
+        "filename": "water_resources_raw.json",
+        "size_bytes": 943556,
+        "size_mb": 0.9
+      },
+      {
+        "path": "data/raw/weed_control_and_herbicide_app_raw.json",
+        "filename": "weed_control_and_herbicide_app_raw.json",
+        "size_bytes": 2504096,
+        "size_mb": 2.388
+      },
+      {
+        "path": "data/raw/wef_nexus_raw.json",
+        "filename": "wef_nexus_raw.json",
+        "size_bytes": 829813,
+        "size_mb": 0.791
+      },
+      {
+        "path": "data/raw/wheat_and_barley_genetics_and_raw.json",
+        "filename": "wheat_and_barley_genetics_and_raw.json",
+        "size_bytes": 916596,
+        "size_mb": 0.874
+      },
+      {
+        "path": "data/raw/zoonotic_diseases_and_public_h_raw.json",
+        "filename": "zoonotic_diseases_and_public_h_raw.json",
+        "size_bytes": 1230741,
+        "size_mb": 1.174
+      },
+      {
+        "path": "data/raw/institutes/barc_raw.json",
+        "filename": "barc_raw.json",
+        "size_bytes": 38963554,
+        "size_mb": 37.159
+      },
+      {
+        "path": "data/raw/institutes/bari_raw.json",
+        "filename": "bari_raw.json",
+        "size_bytes": 153549318,
+        "size_mb": 146.436
+      },
+      {
+        "path": "data/raw/institutes/bfri_fish_raw.json",
+        "filename": "bfri_fish_raw.json",
+        "size_bytes": 54325799,
+        "size_mb": 51.809
+      },
+      {
+        "path": "data/raw/institutes/bfri_forest_raw.json",
+        "filename": "bfri_forest_raw.json",
+        "size_bytes": 37963061,
+        "size_mb": 36.204
+      },
+      {
+        "path": "data/raw/institutes/bina_raw.json",
+        "filename": "bina_raw.json",
+        "size_bytes": 41472028,
+        "size_mb": 39.551
+      },
+      {
+        "path": "data/raw/institutes/bjri_raw.json",
+        "filename": "bjri_raw.json",
+        "size_bytes": 30584382,
+        "size_mb": 29.168
+      },
+      {
+        "path": "data/raw/institutes/blri_raw.json",
+        "filename": "blri_raw.json",
+        "size_bytes": 68377159,
+        "size_mb": 65.21
+      },
+      {
+        "path": "data/raw/institutes/brri_raw.json",
+        "filename": "brri_raw.json",
+        "size_bytes": 82551405,
+        "size_mb": 78.727
+      },
+      {
+        "path": "data/raw/institutes/bsmrau_raw.json",
+        "filename": "bsmrau_raw.json",
+        "size_bytes": 151604188,
+        "size_mb": 144.581
+      },
+      {
+        "path": "data/raw/institutes/bsri_raw.json",
+        "filename": "bsri_raw.json",
+        "size_bytes": 6239183,
+        "size_mb": 5.95
+      },
+      {
+        "path": "data/raw/institutes/btri_raw.json",
+        "filename": "btri_raw.json",
+        "size_bytes": 5383415,
+        "size_mb": 5.134
+      },
+      {
+        "path": "data/raw/institutes/bwmri_raw.json",
+        "filename": "bwmri_raw.json",
+        "size_bytes": 32272838,
+        "size_mb": 30.778
+      },
+      {
+        "path": "data/raw/institutes/cvasu_raw.json",
+        "filename": "cvasu_raw.json",
+        "size_bytes": 93377709,
+        "size_mb": 89.052
+      },
+      {
+        "path": "data/raw/institutes/exim_bank_agri_raw.json",
+        "filename": "exim_bank_agri_raw.json",
+        "size_bytes": 6393818,
+        "size_mb": 6.098
+      },
+      {
+        "path": "data/raw/institutes/habiganj_agri_raw.json",
+        "filename": "habiganj_agri_raw.json",
+        "size_bytes": 1207198,
+        "size_mb": 1.151
+      },
+      {
+        "path": "data/raw/institutes/iubat_raw.json",
+        "filename": "iubat_raw.json",
+        "size_bytes": 15335757,
+        "size_mb": 14.625
+      },
+      {
+        "path": "data/raw/institutes/khulna_agri_raw.json",
+        "filename": "khulna_agri_raw.json",
+        "size_bytes": 19296941,
+        "size_mb": 18.403
+      },
+      {
+        "path": "data/raw/institutes/kurigram_agri_raw.json",
+        "filename": "kurigram_agri_raw.json",
+        "size_bytes": 867727,
+        "size_mb": 0.828
+      },
+      {
+        "path": "data/raw/institutes/pstu_raw.json",
+        "filename": "pstu_raw.json",
+        "size_bytes": 67376826,
+        "size_mb": 64.256
+      },
+      {
+        "path": "data/raw/institutes/shariatpur_agri_raw.json",
+        "filename": "shariatpur_agri_raw.json",
+        "size_bytes": 69126,
+        "size_mb": 0.066
+      },
+      {
+        "path": "data/raw/institutes/sher_e_bangla_raw.json",
+        "filename": "sher_e_bangla_raw.json",
+        "size_bytes": 145849951,
+        "size_mb": 139.093
+      },
+      {
+        "path": "data/raw/institutes/srdi_raw.json",
+        "filename": "srdi_raw.json",
+        "size_bytes": 87600792,
+        "size_mb": 83.543
+      },
+      {
+        "path": "data/raw/institutes/sylhet_agri_raw.json",
+        "filename": "sylhet_agri_raw.json",
+        "size_bytes": 123787948,
+        "size_mb": 118.053
+      },
+      {
+        "path": "data/raw/institutes/wazed_mia_agri_raw.json",
+        "filename": "wazed_mia_agri_raw.json",
+        "size_bytes": 47279,
+        "size_mb": 0.045
+      },
+      {
+        "path": "data/discovered_efg.json",
+        "filename": "discovered_efg.json",
+        "size_bytes": 5728,
+        "size_mb": 0.005
+      },
+      {
+        "path": "data/discovered_ids.json",
+        "filename": "discovered_ids.json",
+        "size_bytes": 11809,
+        "size_mb": 0.011
+      },
+      {
+        "path": "data/FT_700articles.docx",
+        "filename": "FT_700articles.docx",
+        "size_bytes": 408736,
+        "size_mb": 0.39
+      }
+    ]
+  }
+}

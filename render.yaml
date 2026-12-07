@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: scholarinsyt-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    disk:
+      name: sqlite-data
+      mountPath: /data
+      sizeGB: 5
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: CORS_ORIGINS
+        value: "https://scholarinsyt.vercel.app,http://localhost:3000,http://127.0.0.1:3000"
+      - key: DB_PATH
+        value: /data/bau_research.db
+      - key: AGENTROUTER_API_KEY
+        sync: false
+      - key: API_SECRET_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_BASE_URL
+        value: https://api.freemodel.dev/v1
+      - key: LLM_MODEL
+        value: gpt-5.4

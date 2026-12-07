@@ -1,0 +1,802 @@
+[
+  {
+    "id": 50651,
+    "idea": "A poultry farm management and market-linkage platform for Bangladeshi broiler and layer farmers that tracks flock performance, feed conversion, mortality, vaccination schedules, and daily egg/meat pricing while connecting farms to buyers and input suppliers.",
+    "target_customers": "Small and medium poultry farmers, and NGO-backed rural livestock programs in Bangladesh, contract growers, poultry integrators",
+    "revenue_model": "Monthly subscription from farms and integrators, commission on input sales and poultry transactions, premium analytics for larger commercial farms",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Status of Poultry Industry in Bangladesh and the Role of Private Sector for its Development",
+        "year": 2016,
+        "citations": 141,
+        "topic": "livestock_poultry",
+        "bangladesh_context": ""
+      }
+    ],
+    "total_cites": 141,
+    "max_cites": 141
+  },
+  {
+    "id": 50661,
+    "idea": "Digital flock health and antibiotic-use tracking platform that helps broiler farms document medicine use, monitor mortality and feed conversion, schedule vaccination and hygiene tasks, and support antibiotic-free compliance claims.",
+    "target_customers": "Broiler integrators, and poultry extension services, medium-to-large poultry farms, processors, retailers sourcing premium chicken",
+    "revenue_model": "Monthly subscription per farm or per flock, enterprise dashboard licenses, and premium analytics modules",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Sustainable Antibiotic-Free Broiler Meat Production: Current Trends, Challenges, and Possibilities in a Developing Country Perspective",
+        "year": 2020,
+        "citations": 140,
+        "topic": "animal_nutrition",
+        "bangladesh_context": ""
+      }
+    ],
+    "total_cites": 140,
+    "max_cites": 140
+  },
+  {
+    "id": 24125,
+    "idea": "A poultry supply-chain resilience platform that forecasts feed, vaccine, and medicine shortages, tracks market prices, and helps farms plan procurement and sales during disruptions.",
+    "target_customers": "Commercial poultry farms, India, and agri-NGOs in Bangladesh, and other import-dependent developing markets., feed mills, hatcheries, integrators, poultry cooperatives",
+    "revenue_model": "Tiered subscription by farm size or enterprise type, with premium modules for demand forecasting, procurement planning, and lender-facing risk reports.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Poultry Production and Sustainability in Developing Countries under the COVID-19 Crisis: Lessons Learned",
+        "year": 2022,
+        "citations": 108,
+        "topic": "livestock_poultry",
+        "bangladesh_context": ""
+      }
+    ],
+    "total_cites": 108,
+    "max_cites": 108
+  },
+  {
+    "id": 60069,
+    "idea": "A transition-cow risk management platform that combines biomarker results with feed intake, calving dates, mastitis records, and milk yield to forecast postpartum disease and production loss.",
+    "target_customers": "Mid-size to large dairy farms, and milk processors with supplier development programs, dairy integrators, veterinary consultants",
+    "revenue_model": "Monthly subscription per farm or per cow, with premium analytics and veterinarian dashboard add-ons",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Pro-Inflammatory Cytokine Profile in Dairy Cows: Consequences for New Lactation",
+        "year": 2015,
+        "citations": 106,
+        "topic": "repro_physiology",
+        "bangladesh_context": "Although this paper is about dairy cattle rather than fisheries, the commercialization model is relevant to Bangladesh's broader livestock and aquaculture health sectors because biomarker-based early-warning diagnostics can reduce production losses in smallholder and commercial animal systems. In Bangladesh, veterinary diagnostics, cooperative extension, and farm advisory services are growing markets, and similar risk-screening platforms could later be adapted for fish and shrimp health monitoring under increasing biosecurity and food-safety pressure."
+      }
+    ],
+    "total_cites": 106,
+    "max_cites": 106
+  },
+  {
+    "id": 47207,
+    "idea": "A climate-livestock risk intelligence platform for Bangladesh that combines weather forecasts, heat stress indices, and disease-risk alerts to help dairy and cattle operators prevent production losses and outbreaks.",
+    "target_customers": "Commercial dairy farms, and agribusinesses serving farmers in Bangladesh, cattle cooperatives, livestock NGOs, veterinary service providers",
+    "revenue_model": "Subscription fees from farms and cooperatives, enterprise licensing for NGOs and veterinary chains, and premium analytics services",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Impact of global climate change on livestock health: Bangladesh perspective",
+        "year": 2020,
+        "citations": 73,
+        "topic": "livestock_stress",
+        "bangladesh_context": "Although the paper focuses on livestock rather than fisheries, its relevance to Bangladesh is strong because climate vulnerability, food security dependence, and disease risk dynamics are similarly acute in rural production systems. The immediate market opportunity is in cattle and dairy, especially crossbred animals that may be less heat-tolerant, with potential buyers including farms, NGOs, and public livestock health programs."
+      }
+    ],
+    "total_cites": 73,
+    "max_cites": 73
+  },
+  {
+    "id": 26838,
+    "idea": "A mastitis early-warning analytics platform that plugs into AMS data streams and delivers quarter-level risk scores, prioritized treatment alerts, and farm-specific threshold tuning for dairy operations using robotic milking.",
+    "target_customers": "Medium-to-large dairy farms using automatic milking systems, and veterinary service groups supporting robotic milking herds., dairy herd management companies",
+    "revenue_model": "Per-farm monthly subscription plus setup/integration fees and premium benchmarking analytics.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Development of a new clinical mastitis detection method for automatic milking systems",
+        "year": 2018,
+        "citations": 69,
+        "topic": "milk_quality_and_mastitis_in_d",
+        "bangladesh_context": "Although this paper is about dairy rather than fisheries, the underlying opportunity is relevant to Bangladesh’s broader livestock digitization agenda, where dairy farms are increasingly adopting sensor-based herd management and need low-cost disease alerts to reduce production losses. A localized version could support commercial dairy clusters near Dhaka and Chattogram, especially if bundled with veterinary advisory services and adapted for lower-infrastructure farm environments."
+      }
+    ],
+    "total_cites": 69,
+    "max_cites": 69
+  },
+  {
+    "id": 24881,
+    "idea": "A farm emissions intelligence platform that predicts NH3 and CH4 emissions in real time from barn temperature, humidity, and ventilation conditions, helping dairy operators reduce emissions penalties, improve worker conditions, and document sustainability performance.",
+    "target_customers": "Large dairy farms, and agricultural sustainability managers in Europe and Asia, dairy cooperatives, livestock integrators",
+    "revenue_model": "Annual subscription priced per barn or per herd size, with premium analytics and compliance reporting tiers",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Non-linear temperature dependency of ammonia and methane emissions from a naturally ventilated dairy barn",
+        "year": 2016,
+        "citations": 67,
+        "topic": "livestock_stress",
+        "bangladesh_context": "Although the paper is about dairy barns rather than fisheries, the modeling approach is relevant to Bangladesh's broader livestock and agri-environment sectors, where heat stress, ventilation challenges, and waste-related emissions are major issues in peri-urban dairy operations. A low-cost monitoring and advisory product based on these findings could fit Bangladesh's climate-smart agriculture agenda, support Department of Livestock Services modernization efforts, and create adjacent opportunities for integrated manure, biogas, and environmental compliance services."
+      }
+    ],
+    "total_cites": 67,
+    "max_cites": 67
+  },
+  {
+    "id": 24130,
+    "idea": "A poultry breeding decision-support platform that estimates genomic load, inbreeding risk, heterozygous deleterious variant burden, and mate-pair compatibility to help hatcheries and breeding companies reduce hidden harmful alleles without sacrificing productivity.",
+    "target_customers": "Europe, Poultry breeding companies, and Africa, and national livestock breeding programs in Asia, hatcheries, integrators",
+    "revenue_model": "Annual subscription plus per-sample genomic analysis fees and enterprise licensing",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Large-scale genomic analysis reveals the genetic cost of chicken domestication",
+        "year": 2021,
+        "citations": 62,
+        "topic": "livestock_poultry",
+        "bangladesh_context": "Although the paper is about chickens rather than fish, the commercialization logic is highly relevant to Bangladesh’s broader livestock and aquaculture genetics sectors, where hidden inbreeding load and poorly managed broodstock reduce resilience and productivity. In Bangladesh, similar genomics-based screening services could be adapted first for poultry breeding enterprises and later for hatchery-based fish and shrimp broodstock programs under growing interest in traceable, science-based breeding."
+      }
+    ],
+    "total_cites": 62,
+    "max_cites": 62
+  },
+  {
+    "id": 22533,
+    "idea": "A genomic breeding decision-support platform for beef cattle that converts SNP genotypes into estimated breeding values for carcass weight, marbling, backfat, and muscle area, with trait-partition insights and mating recommendations.",
+    "target_customers": "AI centers, Beef breeding companies, Hanwoo breeders, and cattle genetic improvement programs in Asia, premium beef cooperatives",
+    "revenue_model": "Annual subscription plus per-animal genotyping analytics fee",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Functional Partitioning of Genomic Variance and Genome-Wide Association Study for Carcass Traits in Korean Hanwoo Cattle Using Imputed Sequence Level SNP Data",
+        "year": 2018,
+        "citations": 61,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although this paper is on cattle rather than fisheries, the underlying genomics-to-selection model is highly relevant to Bangladesh's broader animal protein sector, especially for improving beef productivity, meat quality, and breeding efficiency in local and crossbred cattle. Bangladesh could adapt this approach through BLRI and livestock extension systems to develop affordable genomic testing services, using lessons that may later inform genomic improvement frameworks in aquaculture species as well."
+      }
+    ],
+    "total_cites": 61,
+    "max_cites": 61
+  },
+  {
+    "id": 63119,
+    "idea": "A herd health decision-support platform that records CMT/SCC results, culture outcomes, and antibiotic susceptibility data to guide mastitis treatment, track resistance trends, and support milk quality compliance.",
+    "target_customers": "Mid-sized and large dairy farms, and dairy cooperatives, milk processors with supplier networks, veterinary service companies",
+    "revenue_model": "Monthly subscription per farm or per animal, enterprise contracts with processors/cooperatives, and add-on analytics modules",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Subclinical Mastitis in Selected Bovine Dairy Herds in North Upper Egypt: Assessment of Prevalence, Causative Bacterial Pathogens, Antimicrobial Resistance and Virulence-Associated Genes",
+        "year": 2021,
+        "citations": 60,
+        "topic": "milk_quality_and_mastitis_in_d",
+        "bangladesh_context": "Although this paper is on cattle rather than fisheries, its diagnostic and antimicrobial stewardship approach is highly relevant to Bangladesh’s livestock and aquaculture biosecurity environment, where antimicrobial misuse and food-safety concerns are growing. The strongest Bangladesh opportunity is adapting low-cost pathogen/AMR surveillance tools and training models for dairy value chains and, by extension, for aquaculture health monitoring under increasingly strict residue and export-quality expectations."
+      }
+    ],
+    "total_cites": 60,
+    "max_cites": 60
+  },
+  {
+    "id": 22542,
+    "idea": "A goat breeding decision-support platform for Black Bengal herds that records pedigree, litter size, kid growth, age at puberty, milk yield, and kidding interval, then ranks breeding bucks and does for smallholder and commercial farms.",
+    "target_customers": "BLRI-linked nucleus farms, Commercial goat farms, and NGO livestock projects in Bangladesh, breeder cooperatives, livestock extension agencies",
+    "revenue_model": "Tiered subscription per farm or per animal record, plus enterprise licensing to government and NGOs",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Performance and genetic parameters of economically important traits of Black Bengal goat",
+        "year": 1970,
+        "citations": 57,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although this paper is about livestock rather than fisheries, it is highly relevant to Bangladesh's rural agribusiness economy because Black Bengal goats are a nationally important smallholder asset. The strongest market opportunity is in scalable breeding, extension, and input services that improve productivity of indigenous goats under Bangladesh's mixed intensive and semi-intensive farming systems."
+      }
+    ],
+    "total_cites": 57,
+    "max_cites": 57
+  },
+  {
+    "id": 47434,
+    "idea": "A goat breeding decision-support platform for Black Bengal herds that tracks parity, litter size, age at first kidding, growth, and milk yield to rank replacement does and bucks for smallholder and commercial breeding programs.",
+    "target_customers": "Government livestock farms, NGOs running small-ruminant livelihood programs, and progressive goat cooperatives in Bangladesh, private goat breeding enterprises",
+    "revenue_model": "Annual subscription per farm or cooperative, with premium analytics and breeding-plan modules",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Performance and genetic parameters of economically important traits of Black Bengal goat",
+        "year": 1970,
+        "citations": 57,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although this paper is about livestock rather than fisheries, it is highly relevant to Bangladesh's rural agribusiness economy because Black Bengal goats are a nationally important smallholder asset. The strongest market opportunity is in scalable breeding, extension, and input services that improve productivity of indigenous goats under Bangladesh's mixed intensive and semi-intensive farming systems."
+      }
+    ],
+    "total_cites": 57,
+    "max_cites": 57
+  },
+  {
+    "id": 22547,
+    "idea": "A bull selection decision-support platform for AI centers that predicts early puberty and semen donor potential from body weight, scrotal circumference, body condition score, and early semen records, helping centers cull low-potential bulls earlier and reduce rearing costs.",
+    "target_customers": "Government and private cattle artificial insemination centers, dairy breeding companies, large commercial dairy farms, livestock development projects in Bangladesh and South Asia",
+    "revenue_model": "Annual subscription per AI center plus setup and training fees",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Crossbred Bull Selection for Bigger Scrotum and Shorter Age at Puberty with Potentials for Better Quality Semen",
+        "year": 2007,
+        "citations": 55,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "This research is directly relevant to Bangladesh because it was conducted at the Central Artificial Insemination Laboratory in Saver and addresses the practical need to shorten time to productive semen collection in crossbred bulls under local tropical management conditions. Although the paper is about cattle rather than fisheries, it fits Bangladesh's broader livestock productivity agenda and offers market opportunities for AI services, breeding inputs, and reproductive management tools."
+      }
+    ],
+    "total_cites": 55,
+    "max_cites": 55
+  },
+  {
+    "id": 22551,
+    "idea": "A dairy breeding decision platform that predicts lifetime milk yield, productive life, and culling risk from first-lactation records and pedigree/genomic inputs, helping farms select replacement heifers and semen more profitably.",
+    "target_customers": "Commercial dairy farms, and herd improvement associations, artificial insemination companies, dairy cooperatives",
+    "revenue_model": "Annual subscription per farm or per cow, plus premium analytics modules and enterprise contracts with breeding organizations",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Genetic and Phenotypic Parameters of Lifetime Production Traits in Holstein Cows",
+        "year": 1980,
+        "citations": 53,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although the paper is on Holstein cows rather than fisheries, the commercialization logic is relevant to Bangladesh's livestock sector, especially for crossbred dairy improvement programs that need data-driven selection tools to raise lifetime productivity under resource-constrained conditions. In Bangladesh, cooperatives, private dairies, and government livestock services could use such analytics to improve breeding efficiency, reduce culling losses, and support national milk production goals."
+      }
+    ],
+    "total_cites": 53,
+    "max_cites": 53
+  },
+  {
+    "id": 33388,
+    "idea": "Reproductive endocrinology decision-support platform that uses serial progesterone, insemination records, and animal activity data to optimize estrus synchronization and fixed-time AI schedules based on inferred luteal dynamics.",
+    "target_customers": "Large dairy integrators, and farm management companies., breeding cooperatives, veterinary consultants",
+    "revenue_model": "Monthly subscription per farm or per animal under management, with premium analytics for consultants.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Diurnal variation in LH and temporal relationships between oscillations in LH and progesterone during the luteal phase in heifers",
+        "year": 2010,
+        "citations": 51,
+        "topic": "repro_physiology",
+        "bangladesh_context": "This research is relevant to Bangladesh because poor heat detection and suboptimal breeding timing reduce dairy productivity, especially in smallholder and peri-urban cattle systems. Commercial opportunity exists for low-cost progesterone testing, AI timing support, and veterinary advisory tools adapted to local dairy cooperatives and the country’s growing interest in livestock productivity improvement."
+      }
+    ],
+    "total_cites": 51,
+    "max_cites": 51
+  },
+  {
+    "id": 22559,
+    "idea": "A livestock breeding analytics platform that calculates residual feed intake, estimates breeding values, and ranks cattle and pigs for feed efficiency using farm intake, growth, and pedigree/genomic data.",
+    "target_customers": "Commercial cattle feedlots, and integrated livestock producers in Asia, artificial insemination centers, pig breeding companies",
+    "revenue_model": "Annual subscription per farm or breeding nucleus plus premium fees for genomic evaluation modules",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Genetics of Residual Feed Intake in Cattle and Pigs: A Review",
+        "year": 2009,
+        "citations": 50,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although this paper focuses on cattle and pigs rather than fisheries, the core value proposition is highly relevant to Bangladesh's livestock sector, where feed is a major production cost for dairy, beef, and emerging commercial pig systems. A localized RFI-based breeding and intake-monitoring service could help reduce imported feed dependence and improve farm margins; the fisheries-specific relevance is indirect, mainly through transferable feed-efficiency analytics and breeding program design methods."
+      }
+    ],
+    "total_cites": 50,
+    "max_cites": 50
+  },
+  {
+    "id": 22563,
+    "idea": "A pig breeding decision-support platform that integrates feed intake, growth, carcass traits, and blood biomarker data to rank animals for feed efficiency while flagging meat-quality trade-offs.",
+    "target_customers": "Pig breeding companies, and genetic improvement firms in Asia and Europe, integrated pork producers, nucleus herds",
+    "revenue_model": "Annual subscription per farm or breeding program, with premium analytics and benchmarking modules",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Genetic associations of residual feed intake with serum insulin-like growth factor-I and leptin concentrations, meat quality, and carcass cross sectional fat area ratios in Duroc pigs",
+        "year": 2009,
+        "citations": 46,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although the paper is on pigs rather than fisheries, the underlying commercialization logic is relevant to Bangladesh's livestock modernization agenda: low-cost biomarker-assisted selection tools could help emerging commercial pig and small-livestock systems improve feed efficiency where feed prices are volatile. The analytics and diagnostic model could also be adapted for aquaculture breeding programs in Bangladesh, where feed cost and body composition are similarly critical economic traits."
+      }
+    ],
+    "total_cites": 46,
+    "max_cites": 46
+  },
+  {
+    "id": 47265,
+    "idea": "A poultry supply-chain risk intelligence platform for Bangladesh that maps farms, traders, live bird markets, and transport links to identify disease-risk hotspots and vulnerable transaction nodes for integrators, NGOs, and regulators.",
+    "target_customers": "Large poultry integrators, and donor-funded animal health programs in Bangladesh, feed and chick companies, livestock directorates, veterinary NGOs",
+    "revenue_model": "Annual subscription by enterprise tier plus enterprise setup fees and premium analytics modules",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Intensification of fragility: Poultry production and distribution in Bangladesh and its implications for disease risk",
+        "year": 2021,
+        "citations": 45,
+        "topic": "livestock_poultry",
+        "bangladesh_context": ""
+      }
+    ],
+    "total_cites": 45,
+    "max_cites": 45
+  },
+  {
+    "id": 25262,
+    "idea": "Cloud-based meat quality prediction and traceability platform that ingests image data from plant cameras or smartphones and generates standardized quality reports, batch comparisons, and alerts for out-of-spec products.",
+    "target_customers": "Meat processors, and third-party QA service providers., cold-chain distributors, export-oriented meat suppliers, retail chains",
+    "revenue_model": "Monthly subscription by facility, per-batch analytics fee, and enterprise API integration charges.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Quality Assessment of Beef Using Computer Vision Technology",
+        "year": 2020,
+        "citations": 43,
+        "topic": "meat_quality",
+        "bangladesh_context": "Although this study is on beef, the underlying computer vision approach is highly relevant to Bangladesh's broader animal-protein value chain, including fish and meat markets that often lack rapid non-destructive quality assessment tools. A low-cost imaging QA platform could support safer wet-market and processing-center screening, improve trust in domestic supply chains, and align with growing regulatory attention to food safety and cold-chain modernization."
+      }
+    ],
+    "total_cites": 43,
+    "max_cites": 43
+  },
+  {
+    "id": 33415,
+    "idea": "A transition-cow decision-support platform that integrates body condition score, milk yield, ration composition, metabolic biomarkers, and inflammation proxies to predict adipose stress and optimize feeding during early lactation.",
+    "target_customers": "Commercial dairies, and cooperative extension systems., dairy consultants, feed companies",
+    "revenue_model": "Annual SaaS subscription per herd or per cow, with enterprise licensing to feed and veterinary service networks.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Immunohistochemical characterization of phagocytic immune cell infiltration into different adipose tissue depots of dairy cows during early lactation",
+        "year": 2012,
+        "citations": 39,
+        "topic": "repro_physiology",
+        "bangladesh_context": "Although the paper is on dairy cattle rather than fisheries, the commercialization logic is relevant to Bangladesh’s livestock sector, where small and commercial dairy farms need better transition-cow nutrition and health monitoring. Bangladesh could adopt low-cost veterinary diagnostics and advisory platforms through dairy cooperatives and feed distributors, but fisheries-specific relevance is minimal."
+      }
+    ],
+    "total_cites": 39,
+    "max_cites": 39
+  },
+  {
+    "id": 24135,
+    "idea": "A multi-country consumer intelligence platform for egg producers, retailers, and NGOs that tracks consumer sentiment, willingness to pay, labeling comprehension, and cage-free demand by region and demographic segment.",
+    "target_customers": "Egg producers transitioning from cage systems, Latin America, and Africa., and animal welfare NGOs operating in Asia, certification bodies, foodservice brands, supermarket chains",
+    "revenue_model": "Annual subscription tiered by number of countries, dashboards, custom surveys, and premium benchmarking reports.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Consumer attitudes towards egg production systems and hen welfare across the world",
+        "year": 2022,
+        "citations": 37,
+        "topic": "livestock_poultry",
+        "bangladesh_context": "For Bangladesh, the study is relevant because it includes Bangladeshi consumers and suggests there may be latent demand for higher-welfare eggs even where production-system knowledge is limited. Although this is a poultry rather than fisheries paper, the commercialization logic is transferable to Bangladesh’s broader animal-protein sector: trusted labeling, welfare-linked branding, and consumer education can create premium market segments as modern retail and middle-class food purchasing expand."
+      }
+    ],
+    "total_cites": 37,
+    "max_cites": 37
+  },
+  {
+    "id": 22567,
+    "idea": "A breeding decision-support platform that combines pedigree, feed intake, growth, and carcass records to rank bulls using RFI-centered multi-trait selection indices for beef breeding programs.",
+    "target_customers": "AI centers, Wagyu/Japanese Black breeders, and seedstock enterprises in Japan and other premium beef markets, beef cattle breeding cooperatives",
+    "revenue_model": "Annual subscription per breeding organization plus setup/integration fees and premium analytics modules",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Genetic parameters for measures of energetic efficiency of bulls and their relationships with carcass traits of field progeny in Japanese Black cattle1",
+        "year": 2008,
+        "citations": 36,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although the paper is on beef cattle rather than fisheries, the core commercialization logic is relevant to Bangladesh’s livestock modernization agenda: data-driven genetic selection can reduce feed costs, which are a major constraint in local cattle fattening systems. A similar analytics approach could be adapted for Bangladesh’s emerging beef genetics services and for aquaculture breeding programs where feed efficiency and carcass/yield traits are also commercially critical."
+      }
+    ],
+    "total_cites": 36,
+    "max_cites": 36
+  },
+  {
+    "id": 26868,
+    "idea": "Mastitis decision-support platform that fuses foremilk EC, LDH, SCC history, milk yield, and bacteriology records to prioritize cows and quarters for intervention and reduce unnecessary antibiotic treatment.",
+    "target_customers": "Mid-to-large dairy operations, and milk cooperatives., herd health consultants, veterinary groups managing multiple farms",
+    "revenue_model": "Per-farm or per-cow monthly subscription with enterprise licensing for cooperatives and veterinary networks.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Suitability of somatic cell count, electrical conductivity, and lactate dehydrogenase activity in foremilk before versus after alveolar milk ejection for mastitis detection",
+        "year": 2019,
+        "citations": 36,
+        "topic": "milk_quality_and_mastitis_in_d",
+        "bangladesh_context": "Although the paper is about dairy rather than fisheries, the strongest Bangladesh relevance is in the country's growing smallholder and peri-urban dairy sector, where low-cost early mastitis screening could improve milk quality, reduce antibiotic misuse, and support compliance with BSTI and Department of Livestock Services quality expectations. A simplified foremilk-based diagnostic kit or cooperative-level testing service would likely be more viable in Bangladesh than high-end robotic inline systems."
+      }
+    ],
+    "total_cites": 36,
+    "max_cites": 36
+  },
+  {
+    "id": 47526,
+    "idea": "A poultry outbreak decision-support platform that simulates H5N1 spread and recommends district-specific ring culling, vaccination, and surveillance strategies under real-time resource constraints for Bangladesh livestock authorities and integrators.",
+    "target_customers": "Bangladesh Department of Livestock Services, commercial hatchery groups, large poultry integrators, veterinary epidemic response teams",
+    "revenue_model": "Annual enterprise subscription plus setup and scenario-customization fees",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "The impact of surveillance and control on highly pathogenic avian influenza outbreaks in poultry in Dhaka division, Bangladesh",
+        "year": 2018,
+        "citations": 33,
+        "topic": "animal_disease_management_and",
+        "bangladesh_context": "Although this paper focuses on poultry rather than fisheries, it is highly relevant to Bangladesh's Ministry of Fisheries and Livestock because poultry disease control sits within the same policy and regulatory ecosystem. Bangladesh's dense farm networks, constrained response resources, and high economic reliance on livestock create a strong market need for decision tools that optimize surveillance and outbreak containment."
+      }
+    ],
+    "total_cites": 33,
+    "max_cites": 33
+  },
+  {
+    "id": 5681,
+    "idea": "A livestock disease intelligence dashboard for Bangladesh that integrates district surveillance, rainfall forecasts, historical outbreak clusters, and vaccination planning to prioritize FMD response in high-risk eastern and post-monsoon zones.",
+    "target_customers": "Department of Livestock Services, and development partners working in Bangladesh livestock health, large dairy integrators, livestock NGOs, vaccine distributors",
+    "revenue_model": "Annual enterprise subscription, government contract, and premium analytics modules for outbreak forecasting and vaccine allocation",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Foot-and-Mouth Disease Space-Time Clusters and Risk Factors in Cattle and Buffalo in Bangladesh",
+        "year": 2020,
+        "citations": 32,
+        "topic": "animal_disease_management_and",
+        "bangladesh_context": "Although this paper focuses on cattle and buffalo rather than fisheries, it is highly relevant to Bangladesh's broader Ministry of Fisheries and Livestock ecosystem because livestock disease control is managed within the same policy structure and faces similar resource constraints. The strongest near-term market opportunity is in district-level disease intelligence tools for eastern Bangladesh, where outbreak concentration and monsoon-linked seasonality make targeted vaccination and surveillance economically valuable."
+      }
+    ],
+    "total_cites": 32,
+    "max_cites": 32
+  },
+  {
+    "id": 47551,
+    "idea": "A district-level FMD risk forecasting and vaccination-planning platform for Bangladesh that integrates seasonal rainfall, historical outbreak clusters, livestock population density, and administrative boundaries to prioritize vaccine deployment before post-monsoon peaks.",
+    "target_customers": "Department of Livestock Services, NGO animal health programs, and commercial cattle integrators in Bangladesh, large dairy cooperatives, livestock vaccine distributors",
+    "revenue_model": "Annual subscription for dashboards and forecasting modules, enterprise licensing to government and NGOs, and paid implementation/custom analytics services",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Foot-and-Mouth Disease Space-Time Clusters and Risk Factors in Cattle and Buffalo in Bangladesh",
+        "year": 2020,
+        "citations": 32,
+        "topic": "animal_disease_management_and",
+        "bangladesh_context": "Although this paper focuses on cattle and buffalo rather than fisheries, it is highly relevant to Bangladesh's broader Ministry of Fisheries and Livestock ecosystem because livestock disease control is managed within the same policy structure and faces similar resource constraints. The strongest near-term market opportunity is in district-level disease intelligence tools for eastern Bangladesh, where outbreak concentration and monsoon-linked seasonality make targeted vaccination and surveillance economically valuable."
+      }
+    ],
+    "total_cites": 32,
+    "max_cites": 32
+  },
+  {
+    "id": 22572,
+    "idea": "A breeding-decision SaaS platform that calculates standardized RFI, heritability-informed selection indexes, and expected correlated responses for nucleus and multiplier pig herds, helping breeders choose boars and gilts that reduce feed cost without sacrificing growth.",
+    "target_customers": "AI boar studs, Pig breeding companies, and progressive swine genetics farms in Asia and global pork-producing regions., commercial integrators",
+    "revenue_model": "Annual subscription per breeding site or per animal record volume, plus premium modules for benchmarking and breeding-index customization.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Genetic parameters for production traits and measures of residual feed intake in Duroc and Landrace pigs",
+        "year": 2008,
+        "citations": 32,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although Bangladesh is more fish-centric than pig-centric in livestock policy, the study is relevant to emerging commercial pig production and to broader feed-efficiency analytics that could transfer to livestock enterprises where feed cost is a dominant constraint. In Bangladesh, the nearer-term opportunity is as a livestock breeding and precision-feeding analytics service for research institutes, NGOs, and niche producers rather than a mass-market swine product."
+      }
+    ],
+    "total_cites": 32,
+    "max_cites": 32
+  },
+  {
+    "id": 6051,
+    "idea": "A veterinary antimicrobial stewardship and prescription-tracking platform for poultry and livestock farms that digitizes treatment logs, withdrawal periods, farm medicine inventories, and resistance-risk alerts to reduce misuse and support compliance.",
+    "target_customers": "Commercial poultry integrators, and livestock regulators in Bangladesh and South Asia., corporate veterinary service providers, dairy farms, feedlot operators, veterinary pharmacies",
+    "revenue_model": "Tiered subscription per farm or per integrator, enterprise dashboard licensing, and compliance reporting fees for audits and certification.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "A review of antimicrobial usage practice in livestock and poultry production and its consequences on human and animal health",
+        "year": 2024,
+        "citations": 31,
+        "topic": "animal_nutrition",
+        "bangladesh_context": "Although the paper is focused on livestock and poultry rather than fisheries, its One Health implications are highly relevant to Bangladesh, where dense animal production, informal drug sales, and weak enforcement can also affect aquaculture-adjacent environments through waste and antimicrobial residue pathways. Bangladesh has a strong market opportunity for low-cost stewardship tools, farmer training, and diagnostic services aligned with national AMR action planning and food safety regulation."
+      }
+    ],
+    "total_cites": 31,
+    "max_cites": 31
+  },
+  {
+    "id": 7253,
+    "idea": "Create a precision incubation analytics platform that aggregates optical transmission data, predicts embryo development trajectories, flags delayed eggs, and optimizes incubator settings by flock, breeder age, and batch.",
+    "target_customers": "Large poultry hatcheries, contract hatchery managers, incubation consultants, poultry genetics companies",
+    "revenue_model": "Per-incubator or per-egg subscription, enterprise SaaS contracts, data analytics upsell",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Nondestructive sex-specific monitoring of early embryonic development rate in white layer chicken eggs using visible light transmission",
+        "year": 2020,
+        "citations": 29,
+        "topic": "animal_welfare",
+        "bangladesh_context": ""
+      }
+    ],
+    "total_cites": 29,
+    "max_cites": 29
+  },
+  {
+    "id": 33429,
+    "idea": "A dairy fertility decision-support platform for Bangladesh that predicts first-service conception probability using cow BCS, parity, calving history, month/season, technician, and observed estrus signs, then recommends optimal AI timing and management actions.",
+    "target_customers": "AI service providers, and medium-to-large smallholder dairy networks in Bangladesh, commercial semen distributors, dairy cooperatives, livestock development NGOs",
+    "revenue_model": "Per-cow or per-farm subscription, enterprise licenses for cooperatives and NGOs, and premium analytics dashboards for semen companies and breeding programs",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Factors Affecting the First Service Conception Rate of Cows in Smallholder Dairy Farms in Bangladesh",
+        "year": 2012,
+        "citations": 29,
+        "topic": "repro_physiology",
+        "bangladesh_context": "Although this paper is on dairy rather than fisheries, it is highly relevant to Bangladesh's broader livestock market, where smallholder productivity, extension quality, and digital advisory tools are major commercialization opportunities. Bangladesh's cooperative dairy networks, NGO-led rural service delivery, and public livestock programs provide practical channels for scaling fertility management products and technician training services."
+      }
+    ],
+    "total_cites": 29,
+    "max_cites": 29
+  },
+  {
+    "id": 6115,
+    "idea": "Poultry feed and drug compliance platform that tracks feed formulations, veterinary inputs, batch-level withdrawal periods, and residue-risk alerts to help farms and processors avoid illegal steroid use and failed inspections.",
+    "target_customers": "Commercial broiler farms, export-oriented meat processors, feed manufacturers, hatchery-linked grow-out networks, poultry integrators",
+    "revenue_model": "Subscription by farm or processing plant, enterprise licensing, onboarding and audit-support fees",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Role of steroid growth promoter on growth performance and meat quality traits in broiler",
+        "year": 2022,
+        "citations": 28,
+        "topic": "animal_nutrition",
+        "bangladesh_context": "Although the paper is on broilers rather than fisheries, it is highly relevant to Bangladesh's broader animal-protein and feed-regulation ecosystem, where informal use of growth promoters and weak traceability can undermine food safety and consumer trust. The strongest market opportunity is in Bangladesh's rapidly expanding poultry sector through residue-testing, compliance software, and safer growth-promotion alternatives aligned with livestock regulatory enforcement and modern retail procurement standards."
+      }
+    ],
+    "total_cites": 28,
+    "max_cites": 28
+  },
+  {
+    "id": 22582,
+    "idea": "A goat herd decision-support platform for Black Bengal producers that predicts kid growth, buck semen performance, and doe milk yield based on season, parity, litter size, age, and body condition, then recommends optimal breeding and culling schedules.",
+    "target_customers": "AI service providers, Commercial goat farms, and progressive smallholder cooperatives in Bangladesh, livestock development projects, nucleus breeding centers",
+    "revenue_model": "Monthly subscription per farm or per animal record volume, with premium analytics and benchmarking reports for breeding centers",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Effect of non genetic factors on productive traits of Black Bengal goats",
+        "year": 2014,
+        "citations": 28,
+        "topic": "livestock_genetics",
+        "bangladesh_context": ""
+      }
+    ],
+    "total_cites": 28,
+    "max_cites": 28
+  },
+  {
+    "id": 22629,
+    "idea": "A digital indigenous cattle breeding decision-support platform for Bangladesh that records calf weights, predicts breeding values for growth traits, and ranks replacement bulls and heifers for RCC-focused farms and breeding centers.",
+    "target_customers": "Government livestock farms, NGO livestock development projects, RCC breeding cooperatives, and private breeding service providers in Bangladesh, dairy-beef smallholders",
+    "revenue_model": "Annual subscription per farm/cooperative, premium analytics modules, and enterprise contracts with government or NGO programs",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Phenotypic and genetic parameters for growth traits in Red Chittagong Cattle of Bangladesh",
+        "year": 1970,
+        "citations": 27,
+        "topic": "livestock_genetics",
+        "bangladesh_context": "Although this paper is on cattle rather than fisheries, it is highly relevant to Bangladesh's broader livestock commercialization agenda because RCC is an indigenous breed with local adaptation and potential value in low-input systems. Bangladesh has strong public-sector involvement in breed development, so tools that improve indigenous cattle selection can fit well within government extension, rural development, and agri-tech market opportunities."
+      }
+    ],
+    "total_cites": 27,
+    "max_cites": 27
+  },
+  {
+    "id": 23335,
+    "idea": "A buffalo herd improvement decision-support platform for South Asian dairy cooperatives and commercial farms that combines milk recording, reproductive tracking, breed grading plans, and advisory on low-input versus medium-input production pathways.",
+    "target_customers": "Bangladesh, Dairy cooperatives, Pakistan, and NGO dairy development programs in India, and Nepal., breeding service providers, commercial buffalo farms, livestock departments",
+    "revenue_model": "Per-farm or per-animal subscription; enterprise licensing to cooperatives/government programs; premium analytics and benchmarking fees.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Buffaloes for dairying in South Asia: potential, challenges and way forward",
+        "year": 2018,
+        "citations": 27,
+        "topic": "livestock_mgmt",
+        "bangladesh_context": "For Bangladesh, the paper is highly relevant because national buffalo productivity is reported as especially low, indicating strong opportunity for breed upgrading, better reproductive management, and organized milk collection in coastal and char-area buffalo systems. Although the prompt mentions fisheries, the clearer Bangladesh opportunity here is in the livestock sector through Department of Livestock Services programs, cooperative dairy expansion, and private breeding/advisory services for buffalo farmers."
+      }
+    ],
+    "total_cites": 27,
+    "max_cites": 27
+  },
+  {
+    "id": 53289,
+    "idea": "A broiler farm economics and input optimization platform for Bangladesh that helps farmers and integrators forecast production cost, optimize feed procurement, benchmark regional profitability, and simulate price changes in feed, chicks, and labor.",
+    "target_customers": "Medium and large broiler farms, and agri-finance providers in Bangladesh, contract farming integrators, poultry consultants, poultry feed companies",
+    "revenue_model": "Monthly subscription for farms and integrators, enterprise dashboard licensing, and premium advisory analytics packages",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Financial and factor demand analysis of broiler production in Bangladesh",
+        "year": 2021,
+        "citations": 27,
+        "topic": "livestock_poultry",
+        "bangladesh_context": ""
+      }
+    ],
+    "total_cites": 27,
+    "max_cites": 27
+  },
+  {
+    "id": 5716,
+    "idea": "A dairy herd health surveillance and decision-support platform for Bangladesh that digitizes veterinary case records, tracks mastitis/reproductive disorders by season, and issues farm-level prevention alerts and treatment workflow recommendations.",
+    "target_customers": "Commercial dairy farms, Pabna, and corporate dairy integrators in Sirajganj, and other intensive milk belts of Bangladesh., livestock extension offices, milk cooperatives, veterinary hospitals",
+    "revenue_model": "Monthly subscription per farm or clinic, enterprise dashboard licensing for cooperatives, and premium analytics modules for disease forecasting.",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Retrospective study of clinical diseases and disorders of cattle in Sirajganj district in Bangladesh",
+        "year": 2014,
+        "citations": 26,
+        "topic": "animal_disease_management_and",
+        "bangladesh_context": "Although this paper is on cattle rather than fisheries, it is highly relevant to Bangladesh's livestock commercialization agenda because Sirajganj is a major dairy production hub where preventable health disorders directly reduce milk supply, fertility, and farm income. The strongest market opportunity lies in low-cost veterinary digitization, reproductive management services, and mastitis control tools that fit smallholder-intensive dairy systems under the Department of Livestock Services and cooperative-led extension environment."
+      }
+    ],
+    "total_cites": 26,
+    "max_cites": 26
+  },
+  {
+    "id": 23404,
+    "idea": "A district-level livestock disease surveillance and decision-support platform that digitizes veterinary case records, tracks seasonal disease patterns, and generates deworming and treatment alerts for ruminant health management in Bangladesh.",
+    "target_customers": "Department of Livestock Services field offices, and commercial dairy and beef operations in Bangladesh, livestock NGOs, upazila veterinary hospitals",
+    "revenue_model": "Annual institutional subscription plus onboarding and analytics service fees",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "RETROSPECTIVE EPIDEMIOLOGIC STUDY OF DISEASES IN RUMINANTS IN KHAGRACHARI HILL TRACT DISTRICT OF BANGLADESH",
+        "year": 2013,
+        "citations": 25,
+        "topic": "livestock_mgmt",
+        "bangladesh_context": "Although this paper is on ruminants rather than fisheries, it is highly relevant to Bangladesh's broader livestock economy, especially in underserved hill tracts where veterinary access and disease surveillance are weak. The strongest market opportunity is in low-cost digital animal health services aligned with government livestock extension, rural input dealers, and NGO-led smallholder productivity programs."
+      }
+    ],
+    "total_cites": 25,
+    "max_cites": 25
+  },
+  {
+    "id": 24228,
+    "idea": "A poultry farm financial intelligence platform for integrators, feed companies, and microfinance institutions to benchmark farm profitability, monitor input-cost sensitivity, and underwrite loans using flock-level production economics.",
+    "target_customers": "MFIs, Poultry integrators, and agricultural lenders in Bangladesh, feed manufacturers, hatcheries, rural banks",
+    "revenue_model": "B2B subscription, dashboard licensing, per-farm onboarding fees, and analytics contracts",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Profitability of Small Scale Broiler Production in Some Selected Areas of Mymensingh",
+        "year": 2013,
+        "citations": 25,
+        "topic": "livestock_poultry",
+        "bangladesh_context": "Although the paper is about poultry rather than fisheries, it is highly relevant to Bangladesh’s broader livestock and agribusiness sector, where smallholders face volatile input prices, disease risk, and weak recordkeeping. Bangladesh has a large domestic poultry market and active government and NGO extension ecosystems, creating strong opportunity for low-cost digital advisory, farm management, and agri-finance products tailored to small commercial producers."
+      }
+    ],
+    "total_cites": 25,
+    "max_cites": 25
+  },
+  {
+    "id": 48966,
+    "idea": "A cloud-based quality assurance and traceability platform for soy yogurt and dairy-alternative manufacturers that uses discriminant models to verify declared sweetener type and flag likely artificial sweetener substitution.",
+    "target_customers": "Soy yogurt manufacturers, and contract manufacturers in South Asia, dairy-alternative brands, food testing laboratories",
+    "revenue_model": "Annual subscription plus per-sample analysis fees and enterprise quality-assurance licenses",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "Traceability of sweeteners in soy yogurt using linear discriminant analysis of physicochemical and sensory parameters",
+        "year": 2021,
+        "citations": 25,
+        "topic": "meat_quality",
+        "bangladesh_context": "In Bangladesh, where soy-based value-added foods can expand affordable protein options and food-processing SMEs are growing, a low-cost sweetener traceability tool could support safer labeling and stronger consumer trust. While the study is not fisheries-focused, the same commercialization logic is relevant to Bangladesh’s broader agro-food quality assurance ecosystem, especially for export compliance and formalizing processed food standards."
+      }
+    ],
+    "total_cites": 25,
+    "max_cites": 25
+  },
+  {
+    "id": 24242,
+    "idea": "A poultry disease decision-support platform that combines flock history, clinical signs, necropsy findings, and lab test results to improve diagnosis accuracy and standardize treatment recommendations across farms.",
+    "target_customers": "Integrated poultry companies, and medium-to-large farms in Bangladesh, private poultry consultants, veterinary hospitals",
+    "revenue_model": "Subscription by farm or veterinarian seat, enterprise licenses for poultry integrators, and premium analytics modules",
+    "feasibility": "High",
+    "impact": "High",
+    "tech_stack": "",
+    "papers": [
+      {
+        "title": "CLINICAL AND LABORATORY DIAGNOSES OF COMMON BACTERIAL DISEASES OF BROILER AND LAYER CHICKENS",
+        "year": 2012,
+        "citations": 24,
+        "topic": "livestock_poultry",
+        "bangladesh_context": "Although this paper is on poultry rather than fisheries, it is highly relevant to Bangladesh's broader animal protein sector because misdiagnosis drives preventable losses, irrational antibiotic use, and food safety risks across intensive farming systems. Bangladesh's dense poultry production clusters and growing attention to veterinary diagnostics and antimicrobial resistance create a strong local market for affordable farm-level diagnostic tools and decision-support services."
+      }
+    ],
+    "total_cites": 24,
+    "max_cites": 24
+  }
+]
