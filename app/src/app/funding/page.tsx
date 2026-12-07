@@ -117,7 +117,7 @@ export default function FundingPage() {
           <div style={{ flex: 1, display: "flex", justifyContent: "center", alignItems: "center" }}><Activity className="animate-spin" color="var(--green-mid)" size={32} /></div>
         ) : (
           <div style={{ flex: 1, width: "100%" }}>
-            <ResponsiveContainer width="100%" height="100%" minHeight={300}>
+            <ResponsiveContainer width="100%" height="100%" minHeight={300} initialDimension={{ width: 600, height: 260 }}>
               <BarChart layout="vertical" data={data?.top_funders_chart || []} margin={{ top: 5, right: 30, left: 20, bottom: 5 }}>
                 <defs>
                   <linearGradient id="colorFunding" x1="0" y1="0" x2="1" y2="0">

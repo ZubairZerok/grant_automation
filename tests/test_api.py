@@ -208,3 +208,14 @@ def test_saved_matrix_can_be_reopened(client):
         pytest.skip("no saved matrices")
     m = client.get(f"/api/matrices/{row[0]}").json()
     assert {"columns", "cells", "papers"} <= set(m)
+
+
+@requires_db
+def test_relevance_sort_is_fast_and_ranked(client):
+    import time
+    t = time.time()
+    r = client.get("/api/search", params={"q": "NOT rice", "sort": "relevance"})
+    assert r.status_code == 200 and time.time() - t < 2.0, "FTS subquery must be materialised"
+    top = client.get("/api/search", params={"q": "drone", "sort": "relevance", "limit": 3}).json()["results"]
+    assert "drone" in top[0]["title"].lower()
+    assert client.get("/api/search", params={"sort": "bogus"}).status_code == 422

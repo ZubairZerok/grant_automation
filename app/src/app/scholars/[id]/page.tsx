@@ -1,5 +1,6 @@
-/* eslint-disable @next/next/no-img-element */
 "use client";
+/* eslint-disable @next/next/no-img-element */
+import SafeImg from "@/components/SafeImg";
 import { useState, useEffect, useMemo } from "react";
 import { motion } from "framer-motion";
 import { ArrowLeft, FileText, Star, TrendingUp, Zap, CheckCircle, ChevronLeft, ChevronRight, AlertTriangle, Brain, Sparkles, RefreshCw, Compass, Lightbulb, Target, Activity, Award } from "lucide-react";
@@ -35,7 +36,7 @@ function ScholarAvatar({ scholar, profile, size = 110 }: { scholar: any; profile
   if (profile?.photo_url) {
     return (
       <div style={containerStyle} className="hover-scale">
-        <img src={profile.photo_url} alt={scholar.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        <SafeImg src={profile.photo_url} alt={scholar.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
       </div>
     );
   }
@@ -473,7 +474,7 @@ export default function ScholarDetail() {
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 }}>
           <h3 style={{ marginBottom: "1rem" }}>Publication Timeline</h3>
           {yearlyData.length > 0 ? (
-            <ResponsiveContainer width="100%" height={220}>
+            <ResponsiveContainer width="100%" height={220} initialDimension={{ width: 600, height: 260 }}>
               <BarChart data={yearlyData}>
                 <XAxis dataKey="year" tick={{ fontSize: 11 }} tickLine={false} axisLine={false} />
                 <YAxis tick={{ fontSize: 11 }} allowDecimals={false} tickLine={false} axisLine={false} />

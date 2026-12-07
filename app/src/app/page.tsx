@@ -230,7 +230,7 @@ export default function Dashboard() {
                 FastAPI Backend Server is Not Running
               </h3>
               <p style={{ fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.5, margin: 0 }}>
-                The research brain API (Port 8000) is stopped. Click the button to launch the Python engine and load live data for 31,726 papers, 76,626 scholars, commercialization opportunities, and research tools.
+                The research brain API (Port 8000) is stopped. Click the button to launch the Python engine and load live data for the full paper corpus, scholar profiles, commercialization opportunities, and research tools.
               </p>
               {startError && (
                 <div style={{ marginTop: "6px", fontSize: "0.82rem", color: "#b91c1c", fontWeight: 600 }}>
@@ -341,7 +341,7 @@ export default function Dashboard() {
           ) : (data?.yearly_publications || []).length === 0 ? (
             <div className="empty-state" style={{ height: 200 }}><p>No publication data yet</p></div>
           ) : (
-            <ResponsiveContainer width="100%" height={200}>
+            <ResponsiveContainer width="100%" height={200} initialDimension={{ width: 600, height: 260 }}>
               <AreaChart data={data?.yearly_publications || []} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
                 <defs>
                   <linearGradient id="colorCount" x1="0" y1="0" x2="0" y2="1">
@@ -377,7 +377,7 @@ export default function Dashboard() {
           ) : (data?.top_institutions || []).length === 0 ? (
             <div className="empty-state" style={{ height: 200 }}><p>No institution data yet</p></div>
           ) : (
-            <ResponsiveContainer width="100%" height={200}>
+            <ResponsiveContainer width="100%" height={200} initialDimension={{ width: 600, height: 260 }}>
               <BarChart layout="vertical" data={data?.top_institutions || []} margin={{ top: 0, right: 10, left: 0, bottom: 0 }}>
                 <XAxis type="number" hide />
                 <YAxis dataKey="name" type="category" axisLine={false} tickLine={false} tick={{ fontSize: 10, fill: "var(--gray)" }} width={120} tickFormatter={(val: any) => val.length > 18 ? val.substring(0, 18) + "..." : val} />

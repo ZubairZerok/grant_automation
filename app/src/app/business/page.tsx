@@ -38,7 +38,7 @@ function BusinessContent() {
   const [debouncedQuery, setDebouncedQuery] = useState(searchParams.get("q") || "");
   const [page, setPage] = useState(1);
   const [globalStats, setGlobalStats] = useState<any>({});
-  const pageSize = 50;
+  const pageSize = 20;
 
   const [minPapers, setMinPapers] = useState(searchParams.get("min_papers") || "");
   const [isFiltersExpanded, setIsFiltersExpanded] = useState(!!(feasibility || impact || oppType || topic || yearMin || minPapers));
@@ -441,7 +441,7 @@ function BusinessContent() {
                     <div className="empty-state" style={{ height: 120 }}><p>No opportunity data yet</p></div>
                   ) : (
                     <div style={{ height: Math.max(120, (data?.type_counts?.length || 0) * 25), width: "100%" }}>
-                      <ResponsiveContainer width="100%" height="100%">
+                      <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 600, height: 260 }}>
                         <BarChart layout="vertical" data={data?.type_counts || []} margin={{ top: 0, right: 10, left: -20, bottom: 0 }}>
                           <XAxis type="number" hide />
                           <YAxis dataKey="type" type="category" axisLine={false} tickLine={false} tick={{ fontSize: 10, fill: "var(--gray)" }} width={140} tickFormatter={(val: any) => val.length > 25 ? val.substring(0, 25) + "..." : val} />
@@ -484,7 +484,7 @@ function BusinessContent() {
           </div>
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
+        <div id="business-results" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 460px), 1fr))", gap: "1.25rem", alignItems: "start", scrollMarginTop: 16 }}>
           {loading && !data ? (
             Array.from({ length: 5 }).map((_, i) => (
               <div key={i} className="glass" style={{ padding: "1.5rem" }}>
@@ -495,10 +495,10 @@ function BusinessContent() {
               </div>
             ))
           ) : (data?.results || []).length === 0 ? (
-            <div className="glass" style={{ textAlign: "center", padding: "4rem 0", color: "var(--slate)" }}>
+            <div className="glass" style={{ textAlign: "center", padding: "4rem 0", gridColumn: "1 / -1", color: "var(--slate)" }}>
               <Lightbulb size={48} style={{ margin: "0 auto 1rem", opacity: 0.2 }} />
               <h3 style={{ marginBottom: "0.5rem" }}>No exact matches found</h3>
-              <p>Try loosening your GOATED filters.</p>
+              <p>Try loosening your filters or searching a broader keyword.</p>
             </div>
           ) : (
             <AnimatePresence mode="popLayout">
@@ -702,7 +702,7 @@ function BusinessContent() {
             <Pagination 
               currentPage={page}
               totalPages={Math.ceil((data?.total ?? 0) / pageSize)}
-              onPageChange={setPage}
+              onPageChange={(p) => { setPage(p); document.getElementById("business-results")?.scrollIntoView({ behavior: "smooth", block: "start" }); }}
               disabled={loading}
             />
           </div>

@@ -22,9 +22,6 @@ export default function ProjectsPage() {
   const [notes, setNotes] = useState<any[]>([]);
   const [newNote, setNewNote] = useState("");
 
-  useEffect(() => {
-    loadProjects();
-  }, []);
 
   const loadProjects = async () => {
     try {
@@ -58,6 +55,10 @@ export default function ProjectsPage() {
       console.error(e);
     }
   };
+
+  useEffect(() => {
+    loadProjects();
+  }, []);
 
   const handleCreateProject = async () => {
     if (!newTitle.trim()) return;
@@ -276,7 +277,7 @@ export default function ProjectsPage() {
                         <h4 style={{ fontSize: "1rem", fontWeight: 700, color: "var(--ink)" }}>{m.title}</h4>
                         <p style={{ fontSize: "0.85rem", color: "var(--slate)", marginTop: 4 }}>Data Matrix</p>
                       </div>
-                      <button onClick={() => router.push(`/matrix?projectId=${activeProject.id}`)} className="btn btn-ghost" style={{ fontSize: "0.85rem" }}>Open Matrix &rarr;</button>
+                      <button onClick={() => router.push(`/matrix?projectId=${encodeURIComponent(activeProject.id)}&matrixId=${encodeURIComponent(m.id)}`)} className="btn btn-ghost" style={{ fontSize: "0.85rem" }}>Open Matrix &rarr;</button>
                     </div>
                   ))
                 ) : (

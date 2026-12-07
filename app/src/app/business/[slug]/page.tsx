@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowLeft, Lightbulb, CheckCircle2, Activity, Target, Cpu, BookOpen, FileText, Globe, ChevronDown } from "lucide-react";
+import { ArrowLeft, Lightbulb, Activity, Target, Cpu, BookOpen, FileText, Globe, ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { api } from "@/lib/api";
 
@@ -15,6 +15,20 @@ const OPP_COLORS: Record<string, string> = {
   "Hardware device": "#b2dfdb",
   "Aquaculture/Agriculture product": "#c8e6c9",
 };
+
+function RatingMeter({ label, value }: { label: string; value: string }) {
+  const tone = value === "High" ? "16, 185, 129" : value === "Medium" ? "245, 158, 11" : "239, 68, 68";
+  const color = value === "High" ? "var(--green-mid)" : value === "Medium" ? "#b45309" : "#dc2626";
+  return (
+    <div style={{ padding: "1.25rem", borderRadius: "12px", background: `rgba(${tone}, 0.08)`, border: `1px solid rgba(${tone}, 0.25)`, display: "flex", alignItems: "center", gap: "12px", flex: 1 }}>
+      <div style={{ width: "14px", height: "14px", borderRadius: "50%", background: `rgb(${tone})`, boxShadow: `0 0 10px rgb(${tone})` }} />
+      <div>
+        <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--slate)", textTransform: "uppercase", letterSpacing: "0.05em" }}>{label}</div>
+        <div style={{ fontSize: "1.25rem", fontWeight: 800, color }}>{value || "—"}</div>
+      </div>
+    </div>
+  );
+}
 
 export default function BusinessDetailPage() {
   const { slug } = useParams();
@@ -52,36 +66,6 @@ export default function BusinessDetailPage() {
       </div>
     );
   }
-
-  const FeasibilityMeter = ({ value }: { value: string }) => {
-    const color = value === "High" ? "var(--green-mid)" : value === "Medium" ? "#f59e0b" : "#ef4444";
-    const bg = value === "High" ? "rgba(16, 185, 129, 0.08)" : value === "Medium" ? "rgba(245, 158, 11, 0.08)" : "rgba(239, 68, 68, 0.08)";
-    const border = value === "High" ? "rgba(16, 185, 129, 0.25)" : value === "Medium" ? "rgba(245, 158, 11, 0.25)" : "rgba(239, 68, 68, 0.25)";
-    return (
-      <div style={{ padding: "1.25rem", borderRadius: "12px", background: bg, border: `1px solid ${border}`, display: "flex", alignItems: "center", gap: "12px", flex: 1 }}>
-        <div style={{ width: "14px", height: "14px", borderRadius: "50%", background: color, boxShadow: `0 0 10px ${color}` }} />
-        <div>
-          <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--slate)", textTransform: "uppercase", letterSpacing: "0.05em" }}>Market Feasibility</div>
-          <div style={{ fontSize: "1.25rem", fontWeight: 800, color: color }}>{value}</div>
-        </div>
-      </div>
-    );
-  };
-
-  const ImpactMeter = ({ value }: { value: string }) => {
-    const color = value === "High" ? "var(--green-mid)" : value === "Medium" ? "#f59e0b" : "#ef4444";
-    const bg = value === "High" ? "rgba(16, 185, 129, 0.08)" : value === "Medium" ? "rgba(245, 158, 11, 0.08)" : "rgba(239, 68, 68, 0.08)";
-    const border = value === "High" ? "rgba(16, 185, 129, 0.25)" : value === "Medium" ? "rgba(245, 158, 11, 0.25)" : "rgba(239, 68, 68, 0.25)";
-    return (
-      <div style={{ padding: "1.25rem", borderRadius: "12px", background: bg, border: `1px solid ${border}`, display: "flex", alignItems: "center", gap: "12px", flex: 1 }}>
-        <div style={{ width: "14px", height: "14px", borderRadius: "50%", background: color, boxShadow: `0 0 10px ${color}` }} />
-        <div>
-          <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--slate)", textTransform: "uppercase", letterSpacing: "0.05em" }}>Commercial Impact</div>
-          <div style={{ fontSize: "1.25rem", fontWeight: 800, color: color }}>{value}</div>
-        </div>
-      </div>
-    );
-  };
 
   const renderRoadmapSteps = (text: string) => {
     if (!text) return null;
@@ -164,8 +148,8 @@ export default function BusinessDetailPage() {
         </h1>
 
         <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", width: "100%", marginTop: "0.5rem" }}>
-          <FeasibilityMeter value={data.feasibility} />
-          <ImpactMeter value={data.impact} />
+          <RatingMeter label="Market Feasibility" value={data.feasibility} />
+          <RatingMeter label="Commercial Impact" value={data.impact} />
         </div>
       </div>
 

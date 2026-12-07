@@ -3,6 +3,7 @@
 import { useEffect, useState, useRef, useMemo, Suspense, useCallback } from "react";
 import { Activity, Share2, Search, SlidersHorizontal, X, ArrowRight, BookOpen } from "lucide-react";
 import dynamic from 'next/dynamic';
+import { forceCollide } from 'd3-force-3d';
 import { apiFetch } from "../../lib/api";
 import { motion, AnimatePresence } from "framer-motion";
 import { useRouter } from "next/navigation";
@@ -81,15 +82,47 @@ function GraphPageContent() {
     return { nodes: Array.from(finalNodes), links: finalLinks };
   }, [data, searchQuery]);
 
-  // Node Styling
-  const colorScale = (group: number) => group === 1 ? "#10b981" : "#3b82f6";
+  // Precomputed neighbour sets + size scale: the old per-node `links.some()`
+  // ran 123 × 1,339 checks on every animation frame.
+  const { neighbours, maxValue, labelIds } = useMemo(() => {
+    const nb = new Map<string, Set<string>>();
+    const idOf = (e: any) => (typeof e === "object" ? e.id : e);
+    for (const l of displayData.links) {
+      const a = idOf(l.source), b = idOf(l.target);
+      if (!nb.has(a)) nb.set(a, new Set());
+      if (!nb.has(b)) nb.set(b, new Set());
+      nb.get(a)!.add(b); nb.get(b)!.add(a);
+    }
+    const max = Math.max(1, ...displayData.nodes.map((n: any) => n.value || 0));
+    // Always label the 8 largest institutions and 12 largest topics.
+    const top = (g: number, k: number) => displayData.nodes.filter((n: any) => n.group === g)
+      .sort((a: any, b: any) => b.value - a.value).slice(0, k).map((n: any) => n.id);
+    return { neighbours: nb, maxValue: max, labelIds: new Set([...top(2, 8), ...top(1, 12)]) };
+  }, [displayData]);
+  const radius = useCallback((n: any) => 4 + 16 * Math.sqrt((n.value || 0) / maxValue), [maxValue]);
+
+  // Spread the layout out and fit it to the viewport once it settles.  The
+  // graph component is loaded lazily, so its ref is often still null when an
+  // effect runs: configure the forces from the first engine tick instead.
+  const fitted = useRef(false);
+  const forcesFor = useRef<unknown>(null);
+  useEffect(() => { fitted.current = false; }, [displayData]);
+  const configureForces = useCallback(() => {
+    const fg = fgRef.current;
+    if (!fg || forcesFor.current === displayData) return;
+    forcesFor.current = displayData;
+    fg.d3Force("charge")?.strength(-260).distanceMax(700);
+    fg.d3Force("link")?.distance((l: any) => 60 + 80 / Math.sqrt(l.value || 1)).strength(0.25);
+    fg.d3Force("collide", forceCollide((n: any) => radius(n) + 6).iterations(2));
+    fg.d3ReheatSimulation?.();
+  }, [displayData, radius]);
 
   const handleNodeClick = useCallback((node: any) => {
     setSelectedNode(node);
     // Center camera on node
     if (fgRef.current) {
       fgRef.current.centerAt(node.x, node.y, 1000);
-      fgRef.current.zoom(8, 2000);
+      fgRef.current.zoom(3, 1200);
     }
   }, []);
 
@@ -98,17 +131,11 @@ function GraphPageContent() {
     const isSelected = selectedNode?.id === node.id;
     const isHovered = hoverNode?.id === node.id;
     
-    // Dim non-hovered/non-selected nodes
-    const isActive = !hoverNode && !selectedNode ? true : 
-                     (isHovered || isSelected || 
-                      data?.links.some((l: any) => 
-                        (l.source.id === node.id && (l.target.id === hoverNode?.id || l.target.id === selectedNode?.id)) ||
-                        (l.target.id === node.id && (l.source.id === hoverNode?.id || l.source.id === selectedNode?.id))
-                      ));
+    const focus = hoverNode || selectedNode;
+    const isActive = !focus || node.id === focus.id || neighbours.get(focus.id)?.has(node.id);
 
     const color = isTopic ? "rgba(16, 185, 129, 1)" : "rgba(59, 130, 246, 1)";
-    const size = Math.max(3, Math.sqrt(node.value) * 1.5);
-    
+    const size = radius(node);
     ctx.beginPath();
     ctx.arc(node.x, node.y, size, 0, 2 * Math.PI, false);
     ctx.fillStyle = isActive ? color : "rgba(100, 116, 139, 0.2)";
@@ -125,16 +152,20 @@ function GraphPageContent() {
     }
 
     // Text Label
-    const showLabel = isActive && (globalScale > 2 || isSelected || isHovered || node.value > 50);
+    const showLabel = isActive && (isSelected || isHovered || globalScale > 2.2 || (focus ? true : labelIds.has(node.id)));
     if (showLabel) {
-      const fontSize = Math.max(3, 12 / globalScale);
+      const fontSize = (isHovered || isSelected ? 13 : 11) / globalScale;
       ctx.font = `${fontSize}px Inter, sans-serif`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillStyle = isActive ? (document.documentElement.classList.contains('dark') ? '#e2e8f0' : '#1e293b') : 'rgba(100, 116, 139, 0.3)';
-      ctx.fillText(node.name, node.x, node.y + size + fontSize);
+      const label = node.name.length > 34 && !isHovered && !isSelected ? node.name.slice(0, 32) + "…" : node.name;
+      const w = ctx.measureText(label).width;
+      ctx.fillStyle = "rgba(255,255,255,0.85)";
+      ctx.fillRect(node.x - w / 2 - 2 / globalScale, node.y + size + fontSize * 0.35, w + 4 / globalScale, fontSize * 1.3);
+      ctx.fillStyle = "#1e293b";
+      ctx.fillText(label, node.x, node.y + size + fontSize);
     }
-  }, [hoverNode, selectedNode, data]);
+  }, [hoverNode, selectedNode, neighbours, radius, labelIds]);
 
   return (
     <div style={{ display: "flex", flexDirection: "column", height: "calc(100vh - 2rem)", gap: "1rem", position: "relative" }}>
@@ -174,7 +205,7 @@ function GraphPageContent() {
             <input 
               type="number" 
               value={minPapers}
-              onChange={(e) => setMinPapers(Number(e.target.value))}
+              onChange={(e) => setMinPapers(Math.max(1, Math.min(500, Number(e.target.value) || 1)))}
               min={1}
               style={{ width: "50px", border: "none", background: "transparent", color: "var(--ink)", fontWeight: 700, outline: "none" }}
             />
@@ -190,7 +221,7 @@ function GraphPageContent() {
           borderRadius: "16px",
           overflow: "hidden",
           border: "1px solid var(--glass-border)",
-          background: "var(--bg-gradient)",
+          background: "radial-gradient(circle at 50% 40%, #ffffff 0%, #f8fafc 70%)",
           boxShadow: "var(--shadow-sm)"
         }}
       >
@@ -208,26 +239,27 @@ function GraphPageContent() {
             nodeCanvasObject={drawNode}
             nodePointerAreaPaint={(node, color, ctx) => {
               ctx.fillStyle = color;
-              const size = Math.max(3, Math.sqrt(node.value as number) * 1.5) + 4;
+              const size = radius(node) + 4;
               ctx.beginPath();
               ctx.arc(node.x as number, node.y as number, size, 0, 2 * Math.PI, false);
               ctx.fill();
             }}
             linkColor={(link: any) => {
-              const isActive = hoverNode ? (link.source.id === hoverNode.id || link.target.id === hoverNode.id) : true;
-              return isActive ? "rgba(100, 116, 139, 0.25)" : "rgba(100, 116, 139, 0.05)";
+              const focus = hoverNode || selectedNode;
+              if (!focus) return "rgba(100, 116, 139, 0.12)";
+              const on = link.source.id === focus.id || link.target.id === focus.id;
+              return on ? "rgba(16, 185, 129, 0.55)" : "rgba(100, 116, 139, 0.04)";
             }}
-            linkWidth={(link: any) => Math.max(0.5, Math.sqrt(link.value) / 2)}
-            linkDirectionalParticles={(link: any) => Math.min(5, Math.max(1, link.value / 10))}
-            linkDirectionalParticleSpeed={0.005}
-            linkDirectionalParticleWidth={2}
-            linkDirectionalParticleColor={() => "rgba(16, 185, 129, 0.8)"}
+            linkWidth={(link: any) => Math.min(4, Math.max(0.4, Math.sqrt(link.value) / 4))}
+            cooldownTicks={220}
+            onEngineTick={configureForces}
+            onEngineStop={() => { if (!fitted.current) { fitted.current = true; fgRef.current?.zoomToFit(500, 60); } }}
             onNodeClick={handleNodeClick}
             onNodeHover={setHoverNode}
             onBackgroundClick={() => setSelectedNode(null)}
             backgroundColor="transparent"
-            d3AlphaDecay={0.05}
-            d3VelocityDecay={0.2}
+            d3AlphaDecay={0.03}
+            d3VelocityDecay={0.35}
           />
         ) : (
           <div style={{ height: "100%", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--slate)" }}>
@@ -301,12 +333,12 @@ function GraphPageContent() {
               </div>
 
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem", marginBottom: "2rem" }}>
-                <div style={{ background: "var(--bg-main)", padding: "1rem", borderRadius: "8px", border: "1px solid var(--glass-border)", textAlign: "center" }}>
+                <div style={{ background: "#f8fafc", padding: "1rem", borderRadius: "8px", border: "1px solid var(--glass-border)", textAlign: "center" }}>
                   <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--ink)" }}>{selectedNode.value?.toLocaleString()}</div>
                   <div style={{ fontSize: "0.75rem", color: "var(--slate)", fontWeight: 600, textTransform: "uppercase" }}>Total Papers</div>
                 </div>
                 {selectedNode.group === 1 && (
-                  <div style={{ background: "var(--bg-main)", padding: "1rem", borderRadius: "8px", border: "1px solid var(--glass-border)", textAlign: "center" }}>
+                  <div style={{ background: "#f8fafc", padding: "1rem", borderRadius: "8px", border: "1px solid var(--glass-border)", textAlign: "center" }}>
                     <div style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--ink)" }}>{selectedNode.avg_citations?.toFixed(1) || "0"}</div>
                     <div style={{ fontSize: "0.75rem", color: "var(--slate)", fontWeight: 600, textTransform: "uppercase" }}>Avg. Citations</div>
                   </div>
@@ -331,7 +363,7 @@ function GraphPageContent() {
                         onClick={() => handleNodeClick(connectedNode)}
                         style={{
                           display: "flex", justifyContent: "space-between", alignItems: "center",
-                          padding: "10px 12px", background: "var(--bg-main)", border: "1px solid var(--glass-border)",
+                          padding: "10px 12px", background: "#f8fafc", border: "1px solid var(--glass-border)",
                           borderRadius: "8px", cursor: "pointer", textAlign: "left"
                         }}
                       >

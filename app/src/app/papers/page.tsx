@@ -21,9 +21,6 @@ function PapersContent() {
   const [questionLang, setQuestionLang] = useState<'en' | 'bn'>('en');
   const [isAnswering, setIsAnswering] = useState(false);
 
-  useEffect(() => {
-    loadPaperList();
-  }, []);
 
   const loadPaperList = async () => {
     try {
@@ -53,6 +50,10 @@ function PapersContent() {
       setIsLoading(false);
     }
   };
+
+  useEffect(() => {
+    loadPaperList();
+  }, []);
 
   const handleAskPaper = async () => {
     if (!userQuestion.trim() || !selectedPaper) return;

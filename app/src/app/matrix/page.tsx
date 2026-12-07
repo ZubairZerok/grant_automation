@@ -30,20 +30,6 @@ function MatrixContent() {
   const [projects, setProjects] = useState<any[]>([]);
   const [selectedProjectId, setSelectedProjectId] = useState<string>(initProjectId || "");
 
-  useEffect(() => {
-    // Load top papers initially
-    handleSearch("");
-    // Load projects to attach matrix to
-    api.getProjects().then(res => {
-      if (res) {
-        setProjects(res);
-        if (!selectedProjectId && res.length > 0) {
-          setSelectedProjectId(res[0].id);
-        }
-      }
-    }).catch(console.error);
-  }, []);
-
   const handleSearch = async (searchTerm?: string) => {
     const q = searchTerm !== undefined ? searchTerm : query;
     setIsSearching(true);
@@ -56,6 +42,40 @@ function MatrixContent() {
       setIsSearching(false);
     }
   };
+
+  const initMatrixId = searchParams.get('matrixId');
+
+  useEffect(() => {
+    let alive = true;
+    // Load projects to attach matrix to
+    api.getProjects().then(res => {
+      if (alive && res) {
+        setProjects(res);
+        setSelectedProjectId(prev => prev || (res.length > 0 ? res[0].id : ""));
+      }
+    }).catch(console.error);
+
+    if (initMatrixId) {
+      // Re-open a saved matrix: restore its columns, papers and extracted cells.
+      api.getMatrix(initMatrixId).then((m: any) => {
+        if (!alive) return;
+        setMatrixId(m.id || initMatrixId);
+        if (m.project_id) setSelectedProjectId(m.project_id);
+        const cols: string[] = (m.columns || []).map((c: any) => (typeof c === "string" ? c : c.column_name || c.name)).filter(Boolean);
+        if (cols.length) setColumns(cols);
+        const restored: Record<string, any> = {};
+        for (const cell of m.cells || []) {
+          (restored[cell.paper_id] ||= {})[cell.column_name] = { ...cell, is_verified: Boolean(cell.is_verified) };
+        }
+        setMatrixData(restored);
+        setPapers(m.papers || []);
+        setSelectedPaperIds((m.papers || []).map((p: any) => p.id));
+      }).catch(() => alive && setError("Could not load the saved matrix."));
+    } else {
+      api.search({ q: "", limit: 15 }).then(res => alive && setPapers(res.results || [])).catch(console.error);
+    }
+    return () => { alive = false; };
+  }, [initMatrixId]);
 
   const togglePaperSelect = (id: string) => {
     setSelectedPaperIds(prev => prev.includes(id) ? prev.filter(p => p !== id) : [...prev, id]);
@@ -108,7 +128,7 @@ function MatrixContent() {
         (statusMsg) => setStatus(statusMsg),
         (data) => {
           setMatrixData(prev => {
-            const paperData = prev[data.paper_id] || {};
+            const paperData = { ...(prev[data.paper_id] || {}) };
             data.cells.forEach(cell => {
               paperData[cell.column_name] = {
                 ...cell,
@@ -141,12 +161,11 @@ function MatrixContent() {
   };
 
   const markVerified = (paperId: string, colName: string) => {
+    // Copy each level instead of mutating the previous state object.
     setMatrixData(prev => {
-      const newData = { ...prev };
-      if (newData[paperId] && newData[paperId][colName]) {
-        newData[paperId][colName].is_verified = true;
-      }
-      return newData;
+      const cell = prev[paperId]?.[colName];
+      if (!cell) return prev;
+      return { ...prev, [paperId]: { ...prev[paperId], [colName]: { ...cell, is_verified: true } } };
     });
     setInspectorCell(null);
   };
@@ -156,7 +175,7 @@ function MatrixContent() {
     selectedPaperIds.forEach(pId => {
       const pData = papers.find(x => x.id === pId);
       const title = pData ? `"${pData.title.replace(/"/g, '""')}"` : '"Unknown Paper"';
-      let row = [title];
+      const row = [title];
       
       columns.forEach(col => {
         const cell = matrixData[pId]?.[col];
@@ -455,7 +474,7 @@ function MatrixContent() {
                       <div>
                         <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--slate)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: 6 }}>Supporting Evidence (Provenance)</div>
                         <div style={{ padding: "12px", background: "var(--slate-light)", borderRadius: "var(--radius)", fontSize: "0.9rem", color: "var(--slate-dark)", borderLeft: "4px solid var(--slate)", fontStyle: "italic", lineHeight: 1.6 }}>
-                          "{matrixData[inspectorCell.paperId][inspectorCell.colName].supporting_evidence}"
+                          &ldquo;{matrixData[inspectorCell.paperId][inspectorCell.colName].supporting_evidence}&rdquo;
                         </div>
                       </div>
                       

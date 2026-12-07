@@ -63,10 +63,10 @@ export default function MethodsPage() {
             <h3>Most Used Technologies</h3>
           </div>
           {loading && !data?.top_methods ? <div className="skeleton" style={{ height: 300 }} /> : (
-            <ResponsiveContainer width="100%" height={200}>
+            <ResponsiveContainer width="100%" height={200} initialDimension={{ width: 600, height: 260 }}>
               <BarChart layout="vertical" data={categoryData || []} margin={{ top: 0, right: 20, left: 0, bottom: 0 }}>
                 <XAxis type="number" hide />
-                <YAxis dataKey="name" type="category" axisLine={false} tickLine={false} tick={{ fontSize: 11, fill: "var(--gray)" }} width={130} tickFormatter={(val: any) => val.length > 20 ? val.substring(0, 20) + "..." : val} />
+                <YAxis dataKey="name" type="category" interval={0} axisLine={false} tickLine={false} tick={{ fontSize: 11, fill: "var(--gray)" }} width={130} tickFormatter={(val: any) => val.length > 20 ? val.substring(0, 20) + "..." : val} />
                 <Tooltip cursor={{ fill: "rgba(0,0,0,0.02)" }} contentStyle={{ borderRadius: 8, border: "none", boxShadow: "var(--shadow-sm)" }} />
                 <Bar dataKey="value" fill="var(--green-mid)" radius={[0, 4, 4, 0]} barSize={20} />
               </BarChart>
@@ -79,7 +79,7 @@ export default function MethodsPage() {
           initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}>
           <h3 style={{ marginBottom: "1rem" }}>Usage Trends (Top 5)</h3>
           {loading && yearlyChartData.length === 0 ? <div className="skeleton" style={{ height: 250 }} /> : yearlyChartData.length > 0 ? (
-            <ResponsiveContainer width="100%" height={250}>
+            <ResponsiveContainer width="100%" height={250} initialDimension={{ width: 600, height: 260 }}>
               <LineChart data={yearlyChartData}>
                 <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(0,0,0,0.05)" />
                 <XAxis dataKey="year" tick={{ fontSize: 10, fill: "var(--gray)" }} axisLine={false} tickLine={false} />

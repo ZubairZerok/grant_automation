@@ -1,4 +1,5 @@
 "use client";
+import SafeImg from "@/components/SafeImg";
 import { useEffect, useState, useRef, useCallback } from "react";
 import { api, apiFetch } from "../../../lib/api";
 import { useParams, useRouter } from "next/navigation";
@@ -35,6 +36,7 @@ export default function TopicDetailPage() {
   const router = useRouter();
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
+  const [gapsShown, setGapsShown] = useState(9);
 
   // Brain Evolutionary Dossier State
   const [synthesis, setSynthesis] = useState<any>(null);
@@ -467,7 +469,7 @@ export default function TopicDetailPage() {
                   style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0.6rem 0.75rem", borderRadius: "10px", backgroundColor: "var(--bg)", border: "1px solid rgba(0,0,0,0.05)" }}
                 >
                   <div style={{ display: "flex", alignItems: "center", gap: "10px", overflow: "hidden" }}>
-                    <img src={logo} alt={inst.name} style={{ width: 28, height: 28, borderRadius: "50%", objectFit: "cover", border: "1px solid rgba(0,0,0,0.1)", flexShrink: 0 }} />
+                    <SafeImg src={logo} alt={inst.name} style={{ width: 28, height: 28, borderRadius: "50%", objectFit: "cover", border: "1px solid rgba(0,0,0,0.1)", flexShrink: 0 }} />
                     <span style={{ fontWeight: 600, color: "var(--ink)", fontSize: "0.8rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{inst.name}</span>
                   </div>
                   <div style={{ fontSize: "0.75rem", color: "var(--gray)", textAlign: "right", flexShrink: 0, paddingLeft: 8 }}>
@@ -512,7 +514,7 @@ export default function TopicDetailPage() {
               Click a bar to instantly filter the papers table below by year.
             </div>
             <div style={{ width: "100%", height: "150px" }}>
-              <ResponsiveContainer width="100%" height="100%">
+              <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 600, height: 260 }}>
                 <BarChart data={data.yearly}>
                   <XAxis dataKey="year" tick={{ fontSize: 10, fill: "var(--slate)" }} tickLine={false} axisLine={false} />
                   <Tooltip content={<CustomTooltip />} cursor={{ fill: "rgba(0,0,0,0.04)" }} />
@@ -767,12 +769,12 @@ export default function TopicDetailPage() {
             <h3 style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--ink)", marginBottom: "2rem", display: "flex", alignItems: "center", gap: 10 }}>
               <AlertTriangle size={26} color="#f43f5e" /> Identified Research Gaps & Critical Challenges
               <span style={{ fontSize: "0.9rem", fontWeight: 500, color: "var(--slate)", marginLeft: "auto", background: "rgba(244, 63, 94, 0.1)", padding: "4px 12px", borderRadius: 20 }}>
-                {data.top_gaps.length.toLocaleString()} total gaps identified
+                {(data.gaps_total ?? data.top_gaps.length).toLocaleString()} gaps identified
               </span>
             </h3>
             
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))", gap: "1.25rem" }}>
-              {data.top_gaps.map((gap: any, idx: number) => (
+              {data.top_gaps.slice(0, gapsShown).map((gap: any, idx: number) => (
                 <div key={idx} style={{ padding: "1.25rem", borderRadius: "12px", backgroundColor: "rgba(244, 63, 94, 0.03)", border: "1px solid rgba(244, 63, 94, 0.14)", borderTop: "4px solid #f43f5e", display: "flex", flexDirection: "column", gap: 10, transition: "all 0.2s", cursor: "default" }} onMouseEnter={(e) => e.currentTarget.style.transform = "translateY(-2px)"} onMouseLeave={(e) => e.currentTarget.style.transform = "translateY(0)"}>
                   <p style={{ fontSize: "0.95rem", color: "var(--ink)", lineHeight: 1.6, fontWeight: 500 }}>{gap.gap_description}</p>
                   <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.78rem", color: "var(--slate)", marginTop: "auto", paddingTop: 8, borderTop: "1px solid rgba(0,0,0,0.05)" }}>
@@ -782,6 +784,18 @@ export default function TopicDetailPage() {
                 </div>
               ))}
             </div>
+            {data.top_gaps.length > gapsShown && (
+              <div style={{ display: "flex", justifyContent: "center", marginTop: "1.5rem" }}>
+                <button className="btn btn-ghost" onClick={() => setGapsShown((n) => n + 9)}>
+                  Show more gaps ({data.top_gaps.length - gapsShown} remaining)
+                </button>
+              </div>
+            )}
+            {(data.gaps_total ?? 0) > data.top_gaps.length && gapsShown >= data.top_gaps.length && (
+              <p style={{ textAlign: "center", marginTop: "1rem", fontSize: "0.82rem", color: "var(--slate)" }}>
+                Showing the {data.top_gaps.length} most-cited gaps of {data.gaps_total.toLocaleString()}.
+              </p>
+            )}
           </div>
         )}
 

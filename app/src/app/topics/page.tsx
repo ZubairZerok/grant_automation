@@ -1,4 +1,5 @@
 "use client";
+import SafeImg from "@/components/SafeImg";
 import { useEffect, useState, useMemo } from "react";
 import { apiFetch } from "../../lib/api";
 import { useRouter } from "next/navigation";
@@ -131,7 +132,7 @@ export default function TopicsPage() {
               INSTITUTE_LOGOS[inst.slug] ||
               `https://ui-avatars.com/api/?name=${encodeURIComponent(inst.name)}&background=0D8B66&color=fff`;
             return (
-              <img
+              <SafeImg
                 key={inst.slug}
                 src={logo}
                 alt={inst.name}

@@ -316,24 +316,37 @@ def search(
     min_citations: int = Query(0, ge=0),
     work_type: str = Query(""),
     is_peer_reviewed: str = Query(""),
-    sort: str = Query("citations"),
+    sort: str = Query("citations", pattern="^(relevance|citations|newest|oldest|title)$"),
     limit: int = Query(20, ge=1, le=100),
-    offset: int = Query(0, ge=0),
+    offset: int = Query(0, ge=0, le=100000),
 ):
-    order_by = SEARCH_SORTS.get(sort, SEARCH_SORTS["citations"])
-    select = f"""
+    columns = f"""
         SELECT p.id, p.title, p.year, p.journal, p.doi, p.citations,
                p.topic_slug, p.summary, p.bangladesh_context,
                p.work_type, p.is_peer_reviewed, p.open_access_status,
                {authors_sql(5)} as authors
-        FROM papers p
     """
+    match = fts_query(q) if q.strip() else ""
     args = (topic, institution, funder, author, year_from, year_to, min_citations, work_type, is_peer_reviewed, q)
     with get_db() as db:
         for use_fts in (True, False):
             where, params = _paper_filters(*args, use_fts=use_fts)
+            if sort == "relevance" and match and use_fts:
+                # BM25 (title weighted 10x) for full-text hits; title-LIKE-only
+                # hits rank after them, citations break ties.
+                # MATERIALIZED stops SQLite re-running the FTS query per row
+                # (4.8 s -> 0.06 s for broad terms); needs SQLite >= 3.35.
+                cte = ("WITH r AS MATERIALIZED (SELECT rowid AS fts_rowid, "
+                       "bm25(papers_fts, 0, 10.0, 2.0, 1.0, 1.0, 1.0, 1.0) AS fts_rank "
+                       "FROM papers_fts WHERE papers_fts MATCH ?) ")
+                order_by = "COALESCE(r.fts_rank, 0) ASC, COALESCE(p.citations, 0) DESC"
+                sql = cte + columns + " FROM papers p LEFT JOIN r ON r.fts_rowid = p.rowid" + where
+                sql_params = [match] + params
+            else:
+                order_by = SEARCH_SORTS.get(sort, SEARCH_SORTS["citations"])
+                sql, sql_params = columns + " FROM papers p" + where, params
             try:
-                rows = db.execute(select + where + f" ORDER BY {order_by} LIMIT ? OFFSET ?", params + [limit, offset]).fetchall()
+                rows = db.execute(sql + f" ORDER BY {order_by} LIMIT ? OFFSET ?", sql_params + [limit, offset]).fetchall()
                 total = db.execute("SELECT COUNT(*) FROM papers p" + where, params).fetchone()[0]
                 break
             except sqlite3.OperationalError:

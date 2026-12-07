@@ -1,4 +1,5 @@
 "use client";
+import SafeImg from "@/components/SafeImg";
 
 import { useEffect, useState, useMemo } from "react";
 import { apiFetch } from "../../lib/api";
@@ -97,7 +98,7 @@ export default function InstitutionsPage() {
         return (
           <div style={{ display: "flex", alignItems: "center", gap: "16px", padding: "8px 0" }}>
             <div style={{ position: "relative", width: 52, height: 52, flexShrink: 0 }}>
-              <img
+              <SafeImg
                 src={logo}
                 alt={row.name}
                 style={{
@@ -313,7 +314,7 @@ export default function InstitutionsPage() {
 
                   <div style={{ display: "flex", alignItems: "flex-start", gap: "1.2rem", paddingRight: "3rem", position: "relative", zIndex: 2 }}>
                     <div style={{ position: "relative", width: 64, height: 64, flexShrink: 0 }}>
-                      <img src={logo} alt={item.name} style={{ width: "100%", height: "100%", borderRadius: "14px", objectFit: "cover", border: "3px solid white", backgroundColor: "#fff", boxShadow: "0 8px 16px rgba(0,0,0,0.08)", position: "relative", zIndex: 2 }} />
+                      <SafeImg src={logo} alt={item.name} style={{ width: "100%", height: "100%", borderRadius: "14px", objectFit: "cover", border: "3px solid white", backgroundColor: "#fff", boxShadow: "0 8px 16px rgba(0,0,0,0.08)", position: "relative", zIndex: 2 }} />
                       <div style={{ position: "absolute", inset: 0, borderRadius: "14px", background: "inherit", filter: "blur(8px)", opacity: 0.5, zIndex: 1 }} />
                     </div>
                     <div style={{ flex: 1, minWidth: 0, paddingTop: "2px" }}>

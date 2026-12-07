@@ -1,18 +1,21 @@
 "use client";
 import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { Compass, Search, Filter, BookOpen, Layers, CheckCircle2, Bookmark, Table, Quote, Sparkles, ExternalLink, ArrowUpDown } from "lucide-react";
+import { motion } from "framer-motion";
+import { Compass, Search, Filter, CheckCircle2, Bookmark, Table, Quote, Sparkles, ArrowUpDown } from "lucide-react";
 import { api } from "@/lib/api";
 import { useRouter } from "next/navigation";
 import Modal from "@/components/Modal";
 
+const DEFAULT_QUERY = "Climate-Smart Agriculture";
+
 export default function DiscoverPage() {
   const router = useRouter();
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(DEFAULT_QUERY);
+  const [submitted, setSubmitted] = useState(DEFAULT_QUERY);
   const [results, setResults] = useState<any[]>([]);
   const [total, setTotal] = useState(0);
-  const [isLoading, setIsLoading] = useState(false);
-  const [sortBy, setSortBy] = useState<"relevance" | "citations" | "year">("relevance");
+  const [isLoading, setIsLoading] = useState(true);
+  const [sortBy, setSortBy] = useState<"relevance" | "citations" | "newest">("relevance");
   const [selectedTopics, setSelectedTopics] = useState<string[]>([]);
   const [topics, setTopics] = useState<any[]>([]);
   const [concepts, setConcepts] = useState<string[]>([]);
@@ -30,45 +33,46 @@ export default function DiscoverPage() {
       setProjects(res || []);
       if (res && res.length > 0) setSelectedProjectId(res[0].id);
     }).catch(console.error);
-    // Initial search
-    handleSearch("Climate-Smart Agriculture");
   }, []);
 
-  const handleSearch = async (searchQuery?: string) => {
+  // Re-query whenever the submitted query, topic or sort changes — the server
+  // sorts the whole result set (BM25 relevance, citations or recency), not
+  // just the 20 rows on screen.
+  const topicFilter = selectedTopics[0] || "";
+  useEffect(() => {
+    let alive = true;
+    const q = submitted.trim();
+    api.search({ q, topic: topicFilter, sort: q ? sortBy : (sortBy === "relevance" ? "citations" : sortBy), limit: 20 })
+      .then(res => {
+        if (!alive) return;
+        setResults(res.results || []);
+        setTotal(res.total || 0);
+        setConcepts(q.split(/\s+/).filter(w => w.length > 3).slice(0, 4));
+      })
+      .catch(console.error)
+      .finally(() => alive && setIsLoading(false));
+    return () => { alive = false; };
+  }, [submitted, topicFilter, sortBy]);
+
+  const handleSearch = (searchQuery?: string) => {
     const q = searchQuery !== undefined ? searchQuery : query;
-    if (!q.trim()) return;
-
+    if (q === submitted) return; // effect would not re-run; avoid a stuck spinner
     setIsLoading(true);
-    try {
-      // Extract pseudo agricultural concepts from query
-      const words = q.split(" ").filter(w => w.length > 3);
-      setConcepts(words.slice(0, 4));
-
-      const res = await api.search({
-        q: q.trim(),
-        topic: selectedTopics[0] || "",
-        limit: 20
-      });
-
-      let sorted = [...(res.results || [])];
-      if (sortBy === "citations") {
-        sorted.sort((a, b) => (b.citations || 0) - (a.citations || 0));
-      } else if (sortBy === "year") {
-        sorted.sort((a, b) => (b.year || 0) - (a.year || 0));
-      }
-
-      setResults(sorted);
-      setTotal(res.total || sorted.length);
-    } catch (e) {
-      console.error(e);
-    } finally {
-      setIsLoading(false);
-    }
+    setSubmitted(q);
   };
 
   const handleCite = (paper: any) => {
-    const bib = `@article{${paper.id.replace(/[^a-z0-9]/gi, '')},\n  title={${paper.title}},\n  author={${paper.authors || 'Unknown'}},\n  journal={${paper.journal || 'Agricultural Research'}},\n  year={${paper.year || 2024}}\n}`;
-    navigator.clipboard.writeText(bib);
+    // Only emit fields we actually have — never invent a year or journal.
+    const authors = (paper.authors || "").split(/,\s*/).filter(Boolean).join(" and ");
+    const fields = [
+      `  title={${paper.title}}`,
+      authors && `  author={${authors}}`,
+      paper.journal && `  journal={${paper.journal}}`,
+      paper.year && `  year={${paper.year}}`,
+      paper.doi && `  doi={${String(paper.doi).replace(/^https?:\/\/doi\.org\//, "")}}`,
+    ].filter(Boolean);
+    const bib = `@article{${String(paper.id).replace(/[^a-z0-9]/gi, "")},\n${fields.join(",\n")}\n}`;
+    navigator.clipboard?.writeText(bib).catch(() => {});
     setCopiedId(paper.id);
     setTimeout(() => setCopiedId(null), 2000);
   };
@@ -144,6 +148,7 @@ export default function DiscoverPage() {
                   <div 
                     key={t.slug}
                     onClick={() => {
+                      setIsLoading(true);
                       setSelectedTopics(isSel ? [] : [t.slug]);
                     }}
                     style={{
@@ -188,14 +193,14 @@ export default function DiscoverPage() {
               <select 
                 value={sortBy} 
                 onChange={e => {
-                  setSortBy(e.target.value as any);
-                  handleSearch();
+                  setIsLoading(true);
+                  setSortBy(e.target.value as "relevance" | "citations" | "newest");
                 }}
                 style={{ padding: "6px 12px", borderRadius: "var(--radius-sm)", border: "1px solid var(--glass-border)", background: "var(--surface)", color: "var(--ink)", fontSize: "0.85rem", fontWeight: 600 }}
               >
                 <option value="relevance">Sort by Relevance</option>
                 <option value="citations">Sort by Citations</option>
-                <option value="year">Sort by Year</option>
+                <option value="newest">Sort by Newest</option>
               </select>
             </div>
           </div>

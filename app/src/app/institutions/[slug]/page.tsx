@@ -1,11 +1,12 @@
 "use client";
+import SafeImg from "@/components/SafeImg";
 import { useEffect, useState } from "react";
 import { api, apiFetch } from "../../../lib/api";
 import { useParams, useRouter } from "next/navigation";
 import { motion } from "framer-motion";
-import { ArrowLeft, BookOpen, Quote, FileText, Users, Beaker, Activity } from "lucide-react";
-import DataTable, { Column } from "../../../components/DataTable";
+import { ArrowLeft, Quote, FileText, Users, Beaker, Activity } from "lucide-react";
 import { INSTITUTE_LOGOS } from "../../../lib/logos";
+import InstitutionCorpus from "../../../components/InstitutionCorpus";
 
 export default function InstitutionDetailPage() {
   const { slug } = useParams();
@@ -44,35 +45,6 @@ export default function InstitutionDetailPage() {
 
   if (!data) return <div style={{ padding: "4rem", textAlign: "center", color: "var(--gray)" }}>Institution Not Found</div>;
 
-  const paperColumns: Column<any>[] = [
-    {
-      key: "title",
-      label: "Paper",
-      render: (row) => (
-        <div>
-          <h4 style={{ fontSize: "0.95rem", fontWeight: 700, color: "var(--green-dark)", marginBottom: 4 }}>{row.title}</h4>
-          <p style={{ fontSize: "0.8rem", color: "var(--gray)", display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{row.summary || row.authors}</p>
-        </div>
-      )
-    },
-    { key: "year", label: "Year", width: "80px" },
-    { key: "citations", label: "Citations", width: "100px" },
-    {
-      key: "actions",
-      label: "Action",
-      sortable: false,
-      width: "100px",
-      render: (row) => (
-        <button
-          className="btn btn-green"
-          style={{ width: "100%", padding: "6px 0", display: "flex", justifyContent: "center", fontSize: "0.8rem" }}
-          onClick={(e) => { e.stopPropagation(); router.push(`/papers/${encodeURIComponent(row.id)}`); }}
-        >
-          View
-        </button>
-      )
-    }
-  ];
 
   const logo = INSTITUTE_LOGOS[data.slug] || `https://ui-avatars.com/api/?name=${encodeURIComponent(data.name)}&background=0D8B66&color=fff`;
 
@@ -89,7 +61,7 @@ export default function InstitutionDetailPage() {
       <header style={{ marginBottom: "2rem" }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 20, marginBottom: "1.5rem" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
-            <img
+            <SafeImg
               src={logo}
               alt={data.name}
               style={{
@@ -256,16 +228,9 @@ export default function InstitutionDetailPage() {
       {/* Full Research Corpus */}
       <div className="glass" style={{ padding: "2rem" }}>
         <h3 style={{ fontSize: "1.4rem", fontWeight: 800, color: "var(--ink)", marginBottom: "1.5rem" }}>
-          Research Corpus <span style={{ fontSize: "1rem", color: "var(--gray)", fontWeight: 500, marginLeft: 8 }}>({(data.papers?.length || 0).toLocaleString()} papers)</span>
+          Research Corpus <span style={{ fontSize: "1rem", color: "var(--gray)", fontWeight: 500, marginLeft: 8 }}>({(data.papers_total ?? data.papers?.length ?? 0).toLocaleString()} papers)</span>
         </h3>
-        <DataTable
-          data={data.papers || []}
-          columns={paperColumns}
-          pageSize={data.papers?.length || 1000}
-          defaultSortKey="citations"
-          defaultSortDir="desc"
-          onRowClick={(row) => router.push(`/papers/${encodeURIComponent(row.id)}`)}
-        />
+        <InstitutionCorpus slug={String(slug)} total={data.papers_total ?? data.papers?.length ?? 0} />
       </div>
 
     </motion.div>

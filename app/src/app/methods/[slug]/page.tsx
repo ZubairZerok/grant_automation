@@ -234,7 +234,7 @@ export default function MethodProfilePage() {
             <span className="badge badge-gray">{data.first_year}–{data.last_year}</span>
           </div>
           {data.yearly_usage?.length > 0 ? (
-            <ResponsiveContainer width="100%" height={220}>
+            <ResponsiveContainer width="100%" height={220} initialDimension={{ width: 600, height: 260 }}>
               <AreaChart data={data.yearly_usage} margin={{ top: 5, right: 10, left: -20, bottom: 0 }}>
                 <defs>
                   <linearGradient id="methodGrad" x1="0" y1="0" x2="0" y2="1">
@@ -508,7 +508,7 @@ export default function MethodProfilePage() {
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", marginTop: "1.5rem" }}>
                   {instPapers.map((paper: any) => (
                     <div key={paper.id} style={{ display: "flex", flexDirection: "column", gap: "8px", paddingBottom: "1.5rem", borderBottom: "1px solid var(--glass-border)" }}>
-                      <h4 style={{ fontSize: "0.95rem", fontWeight: 700, color: "var(--green-dark)", lineHeight: 1.4, cursor: "pointer" }} onClick={() => router.push(`/papers/${paper.id}`)}>
+                      <h4 style={{ fontSize: "0.95rem", fontWeight: 700, color: "var(--green-dark)", lineHeight: 1.4, cursor: "pointer" }} onClick={() => router.push(`/papers/${encodeURIComponent(paper.id)}`)}>
                         {paper.title}
                       </h4>
                       <div style={{ display: "flex", alignItems: "center", gap: "12px", fontSize: "0.75rem", color: "var(--slate)" }}>

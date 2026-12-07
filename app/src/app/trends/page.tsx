@@ -16,6 +16,8 @@ import {
   Tooltip, 
   Legend 
 } from "recharts";
+
+const compactNum = (v: number) => new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(v);
 import { motion, AnimatePresence } from "framer-motion";
 import { Activity, TrendingUp, BookOpen, Award, Hash, Globe } from "lucide-react";
 
@@ -303,11 +305,11 @@ export default function TrendsPage() {
                   <p style={{ fontSize: "0.85rem", color: "var(--slate)" }}>Yearly counts grouped by major agricultural disciplines.</p>
                 </div>
                 <div style={{ flex: 1, width: "100%" }}>
-                  <ResponsiveContainer width="100%" height="100%" minHeight={300}>
-                    <LineChart data={pivotedYearlyByGroup} margin={{ top: 5, right: 10, left: -20, bottom: 5 }}>
+                  <ResponsiveContainer width="100%" height="100%" minHeight={300} initialDimension={{ width: 600, height: 260 }}>
+                    <LineChart data={pivotedYearlyByGroup} margin={{ top: 5, right: 10, left: 0, bottom: 5 }}>
                       <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="var(--gray-light)" />
                       <XAxis dataKey="year" stroke="var(--gray)" tick={{ fill: "var(--gray)", fontSize: 11 }} axisLine={false} tickLine={false} />
-                      <YAxis stroke="var(--gray)" tick={{ fill: "var(--gray)", fontSize: 11 }} axisLine={false} tickLine={false} />
+                      <YAxis stroke="var(--gray)" tick={{ fill: "var(--gray)", fontSize: 11 }} axisLine={false} tickLine={false} width={44} tickFormatter={compactNum} />
                       <Tooltip content={<CustomTooltip />} />
                       <Legend 
                         iconType="circle"
@@ -336,8 +338,8 @@ export default function TrendsPage() {
                   <p style={{ fontSize: "0.85rem", color: "var(--slate)" }}>Evolution of research citation impact metrics.</p>
                 </div>
                 <div style={{ flex: 1, width: "100%" }}>
-                  <ResponsiveContainer width="100%" height="100%" minHeight={300}>
-                    <AreaChart data={data?.citations_over_time || []} margin={{ top: 5, right: 10, left: -20, bottom: 5 }}>
+                  <ResponsiveContainer width="100%" height="100%" minHeight={300} initialDimension={{ width: 600, height: 260 }}>
+                    <AreaChart data={data?.citations_over_time || []} margin={{ top: 5, right: 10, left: 0, bottom: 5 }}>
                       <defs>
                         <linearGradient id="colorCitations" x1="0" y1="0" x2="0" y2="1">
                           <stop offset="5%" stopColor="var(--green-mid)" stopOpacity={0.3}/>
@@ -346,7 +348,7 @@ export default function TrendsPage() {
                       </defs>
                       <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="var(--gray-light)" />
                       <XAxis dataKey="year" stroke="var(--gray)" tick={{ fill: "var(--gray)", fontSize: 11 }} axisLine={false} tickLine={false} />
-                      <YAxis stroke="var(--gray)" tick={{ fill: "var(--gray)", fontSize: 11 }} axisLine={false} tickLine={false} />
+                      <YAxis stroke="var(--gray)" tick={{ fill: "var(--gray)", fontSize: 11 }} axisLine={false} tickLine={false} width={44} tickFormatter={compactNum} />
                       <Tooltip content={<CustomTooltip />} />
                       <Legend wrapperStyle={{ paddingTop: "15px", fontSize: "0.8rem", fontWeight: 500 }} />
                       <Area 
@@ -373,7 +375,7 @@ export default function TrendsPage() {
                   <p style={{ fontSize: "0.85rem", color: "var(--slate)" }}>Top 10 topics with high paper counts in recent years (since 2020).</p>
                 </div>
                 <div style={{ flex: 1, width: "100%" }}>
-                  <ResponsiveContainer width="100%" height="100%" minHeight={300}>
+                  <ResponsiveContainer width="100%" height="100%" minHeight={300} initialDimension={{ width: 600, height: 260 }}>
                     <BarChart 
                       layout="vertical" 
                       data={data?.hot_topics?.slice(0, 10) || []} 

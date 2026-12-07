@@ -53,7 +53,7 @@ export default function BrainTerminalPage() {
     {
       id: "welcome",
       role: "assistant",
-      content: "### Welcome to the ScholarInsyt National Intelligence Brain\n\nI am the autonomous macro-synthesis brain trained on Bangladesh's entire agricultural research corpus of **31,726 papers** across **23 national universities and research institutes**.\n\nI do not simply list papers or count citations. I analyze **scientific trajectories, decadal paradigm shifts, institutional blindspots, and sovereign commercial frontiers**.\n\nAsk me anything about any institution, research domain, national vulnerability, or commercialization opportunity.",
+      content: "### Welcome to the ScholarInsyt National Intelligence Brain\n\nI am the autonomous macro-synthesis brain trained on Bangladesh's entire agricultural research corpus across **23 national universities and research institutes**.\n\nI do not simply list papers or count citations. I analyze **scientific trajectories, decadal paradigm shifts, institutional blindspots, and sovereign commercial frontiers**.\n\nAsk me anything about any institution, research domain, national vulnerability, or commercialization opportunity.",
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
     }
   ]);
@@ -67,6 +67,7 @@ export default function BrainTerminalPage() {
 
   // Health / Scanner State
   const [systemHealth, setSystemHealth] = useState<any>(null);
+  const paperLabel: string = systemHealth?.total_papers?.toLocaleString() ?? "the full corpus of";
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
@@ -185,7 +186,7 @@ export default function BrainTerminalPage() {
             Sovereign Research Intelligence Terminal
           </h1>
           <p style={{ color: "var(--slate)", fontSize: "0.95rem", marginTop: 4 }}>
-            Autonomous macroscopic synthesis across 31,726 papers, 23 national universities & institutes, and 199 specialized domains.
+            Autonomous macroscopic synthesis across {paperLabel} papers, 23 national universities & institutes, and 199 specialized domains.
           </p>
         </div>
 
@@ -520,7 +521,7 @@ export default function BrainTerminalPage() {
                 Bangladesh Sovereign Agro-Research Posture
               </h2>
               <p style={{ fontSize: "0.88rem", color: "var(--slate)" }}>
-                Macroeconomic synthesis across 31,726 peer-reviewed outputs, national delta priorities, and food sovereignty.
+                Macroeconomic synthesis across {paperLabel} peer-reviewed outputs, national delta priorities, and food sovereignty.
               </p>
             </div>
             <button
@@ -662,25 +663,25 @@ export default function BrainTerminalPage() {
             <div style={{ background: "#fff", padding: "1.25rem", borderRadius: 14, border: "1px solid var(--glass-border)", boxShadow: "var(--shadow-xs)" }}>
               <span style={{ fontSize: "0.8rem", color: "var(--slate)", fontWeight: 600 }}>Total Corpus Papers</span>
               <p style={{ fontSize: "1.75rem", fontWeight: 800, color: "var(--ink)", margin: "4px 0 0" }}>
-                {systemHealth?.total_papers?.toLocaleString() || "31,726"}
+                {systemHealth?.total_papers?.toLocaleString() || "—"}
               </p>
             </div>
             <div style={{ background: "#fff", padding: "1.25rem", borderRadius: 14, border: "1px solid var(--glass-border)", boxShadow: "var(--shadow-xs)" }}>
               <span style={{ fontSize: "0.8rem", color: "var(--slate)", fontWeight: 600 }}>Analyzed & Synthesized</span>
               <p style={{ fontSize: "1.75rem", fontWeight: 800, color: "var(--green-dark)", margin: "4px 0 0" }}>
-                {systemHealth?.analyzed_papers?.toLocaleString() || "14,300+"}
+                {systemHealth?.analyzed_papers?.toLocaleString() || "—"}
               </p>
             </div>
             <div style={{ background: "#fff", padding: "1.25rem", borderRadius: 14, border: "1px solid var(--glass-border)", boxShadow: "var(--shadow-xs)" }}>
               <span style={{ fontSize: "0.8rem", color: "var(--slate)", fontWeight: 600 }}>Commercial Opportunities</span>
               <p style={{ fontSize: "1.75rem", fontWeight: 800, color: "#7c3aed", margin: "4px 0 0" }}>
-                {systemHealth?.table_stats?.find((t: any) => t.name === "commercialization_opps")?.count?.toLocaleString() || "135,000+"}
+                {systemHealth?.table_stats?.find((t: any) => t.name === "commercialization_opps")?.count?.toLocaleString() || "—"}
               </p>
             </div>
             <div style={{ background: "#fff", padding: "1.25rem", borderRadius: 14, border: "1px solid var(--glass-border)", boxShadow: "var(--shadow-xs)" }}>
               <span style={{ fontSize: "0.8rem", color: "var(--slate)", fontWeight: 600 }}>Methodological Extracts</span>
               <p style={{ fontSize: "1.75rem", fontWeight: 800, color: "#0284c7", margin: "4px 0 0" }}>
-                {systemHealth?.table_stats?.find((t: any) => t.name === "statistical_methods")?.count?.toLocaleString() || "180,000+"}
+                {systemHealth?.table_stats?.find((t: any) => t.name === "statistical_methods")?.count?.toLocaleString() || "—"}
               </p>
             </div>
           </div>

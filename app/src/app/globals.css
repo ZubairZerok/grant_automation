@@ -652,3 +652,8 @@ p { color: var(--slate); line-height: 1.625; }
 .hover-scale:hover { transform: scale(1.05); }
 .btn-link-hover:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.05); filter: brightness(0.95); }
 
+
+/* Aliases used by detail pages */
+:root { --bg: var(--surface); }
+.btn-slate { background: var(--surface); color: var(--slate-dark); border: 1px solid var(--glass-border); }
+.btn-slate:hover:not(:disabled) { border-color: var(--green-mid); color: var(--green-mid); background: var(--green-light); }

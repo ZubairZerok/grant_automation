@@ -1,4 +1,5 @@
 "use client";
+import SafeImg from "@/components/SafeImg";
 
 import { useEffect, useState, useMemo } from "react";
 import { apiFetch } from "../../lib/api";
@@ -157,7 +158,7 @@ export default function ScholarsPage() {
               boxShadow: "0 4px 10px rgba(0,0,0,0.06)", flexShrink: 0,
             }}>
               {row.photo_url ? (
-                <img src={row.photo_url} alt={row.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                <SafeImg src={row.photo_url} alt={row.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
               ) : (
                 row.name.charAt(0).toUpperCase()
               )}
@@ -166,7 +167,7 @@ export default function ScholarsPage() {
               <span style={{ fontWeight: 800, color: "var(--ink)", fontSize: "1.05rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", letterSpacing: "-0.01em" }}>{row.name}</span>
               {logoUrl ? (
                 <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "0.75rem", color: "var(--slate-dark)", fontWeight: 700, background: "rgba(241,245,249,0.8)", padding: "3px 10px 3px 6px", borderRadius: "20px", width: "fit-content", border: "1px solid rgba(226,232,240,0.8)", backdropFilter: "blur(4px)" }}>
-                  <img src={logoUrl} alt={instName} style={{ width: 14, height: 14, objectFit: "contain", mixBlendMode: "multiply" }} />
+                  <SafeImg src={logoUrl} alt={instName} style={{ width: 14, height: 14, objectFit: "contain", mixBlendMode: "multiply" }} />
                   <span style={{ whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", maxWidth: "220px" }}>{instName}</span>
                 </div>
               ) : (
