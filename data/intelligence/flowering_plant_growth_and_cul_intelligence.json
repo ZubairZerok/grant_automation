@@ -1,0 +1,2285 @@
+[
+  {
+    "id": "https://openalex.org/W3043883996",
+    "title": "Genetic Dissection in Morphological Traits of Sesbania Genotypes",
+    "year": 2020,
+    "journal": "Proceedings of the National Academy of Sciences India Section B Biological Sciences",
+    "doi": "https://doi.org/10.1007/s40011-020-01185-z",
+    "citations": 1,
+    "authors": [
+      "S. Chanda",
+      "Md. Sabibul Haque",
+      "A.K.M. Golam Sarwar",
+      "M. Nuruzzaman",
+      "Md. Amir Hossain"
+    ],
+    "keywords": [
+      "Heritability",
+      "Biology",
+      "Principal component analysis",
+      "Genetic variability",
+      "Genetic variation",
+      "Point of delivery",
+      "Horticulture",
+      "Crop",
+      "Agronomy",
+      "Genotype",
+      "Botany",
+      "Genetics",
+      "Gene",
+      "Statistics",
+      "Mathematics"
+    ],
+    "summary": "This study likely evaluated morphological variation among Sesbania genotypes to understand the genetic basis of agronomically important plant traits. Based on the title and keywords, the work appears to identify traits with substantial genetic variability and heritability, helping breeders select promising genotypes and trait combinations for crop improvement.",
+    "methodology": "The research was likely a genotype evaluation and biometrical analysis study in which multiple Sesbania genotypes were compared using observed morphological/agronomic traits. Based on the title and keywords, the study probably involved field or experimental plot measurement of plant morphological characters followed by quantitative genetic analysis to estimate variability, heritability, and trait structure, including principal component analysis.",
+    "statistical_analysis": {
+      "methods": [
+        "Principal component analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Sesbania genotypes showed measurable morphological diversity, indicating useful genetic variation for selection and breeding.",
+      "Traits with higher heritability were likely identified as more reliable targets for phenotype-based selection in improvement programs.",
+      "Principal component analysis likely helped distinguish the main morphological traits contributing to genotype differentiation and breeding value."
+    ],
+    "research_gaps": [
+      "No abstract details are available on sample size, experimental environment, or specific morphological traits assessed, limiting reproducibility and interpretation.",
+      "Morphological characterization alone does not confirm underlying molecular markers or genomic regions controlling the traits.",
+      "The study likely stops at trait dissection and does not validate whether the identified superior genotypes perform consistently across locations, seasons, or end-use applications such as fodder, green manure, or agroforestry."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop and market improved Sesbania seed lines selected for superior biomass, growth habit, and adaptation for green manure, fodder, and soil improvement applications.",
+        "target_customers": "Seed companies, smallholder farmers, organic input suppliers, agroforestry programs, and development NGOs working with soil fertility restoration",
+        "revenue_model": "Certified seed sales through distributor networks and institutional bulk procurement",
+        "tech_stack_needed": "Breeding nursery infrastructure, field phenotyping protocols, seed processing and certification systems, varietal performance database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a trait-based Sesbania genotype selection toolkit for breeders and agricultural research institutes to rank genotypes by heritable morphological traits and breeding usefulness.",
+        "target_customers": "Agricultural universities, national breeding programs, germplasm banks, and crop research institutes",
+        "revenue_model": "Institutional licensing, subscription access to decision-support software, and paid customization",
+        "tech_stack_needed": "Trait database, PCA-based decision engine, web dashboard, genotype scoring framework, reporting module",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer breeding and varietal selection consulting for organizations developing Sesbania-based soil fertility, fodder, or climate-resilient cropping interventions.",
+        "target_customers": "Government agriculture departments, NGOs, seed enterprises, and climate-smart agriculture projects",
+        "revenue_model": "Consulting fees, project-based technical assistance, and breeding program design contracts",
+        "tech_stack_needed": "Field evaluation expertise, biometric analysis workflows, germplasm characterization protocols, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public and private seed companies interested in legume, green manure, or fodder crop varietal development",
+      "Agricultural research institutes and universities running breeding and germplasm evaluation programs",
+      "Smallholder farmers and agroforestry practitioners needing fast-growing nitrogen-fixing biomass crops for soil improvement and fodder"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to convert the identified high-performing and heritable Sesbania genotypes into a structured breeding and seed multiplication program, followed by multi-location validation and certified seed release. A parallel digital decision-support tool could package the trait-selection logic for breeders and institutional buyers.",
+    "bangladesh_context": "Sesbania has strong relevance in Bangladesh for green manure, fodder, soil fertility improvement, and climate-resilient farming systems, especially in rice-based and low-input agricultural landscapes. This research can support local seed system development and varietal selection for farmers facing soil degradation, seasonal flooding, and pressure to reduce chemical fertilizer dependence.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:02.921859+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3181472715",
+    "title": "Effects of bulb types and plant growth regulators on the growth and flowering of tuberose (Polianthes tuberosa L.)",
+    "year": 2021,
+    "journal": "Journal of Agriculture Food and Environment",
+    "doi": "https://doi.org/10.47440/jafe.2021.2209",
+    "citations": 0,
+    "authors": [
+      "M. T. Islam",
+      "Md. Harun Ar Rashid"
+    ],
+    "keywords": [
+      "Polianthes tuberosa",
+      "Bulb",
+      "Plant growth",
+      "Biology",
+      "Horticulture",
+      "Botany"
+    ],
+    "summary": "This study evaluated how tuberose bulb type and plant growth regulators influence plant growth and flower production under field conditions in Bangladesh. The results showed that double bulbs outperformed single bulbs, and GA3 at 400 ppm produced the highest flower yield; the best overall treatment combination was double bulbs plus GA3 at 400 ppm.",
+    "methodology": "A two-factor field experiment was conducted from March to October 2018 at the Landscaping Section, Department of Horticulture, Bangladesh Agricultural University, Mymensingh. The factors were bulb type (single and double) and plant growth regulator treatment (control, GA3 at 200 ppm, GA3 at 400 ppm, NAA at 100 ppm, and NAA at 300 ppm). The trial was arranged in a Randomized Complete Block Design with three replications, and growth and flowering traits including flower yield were measured and compared across treatments and treatment combinations.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Double bulb plants produced higher flower yield (25.35 t/ha) than single bulb plants (22.53 t/ha).",
+      "Among plant growth regulator treatments, GA3 at 400 ppm gave the highest flower yield (26.10 t/ha), while the control gave the lowest yield (12.20 t/ha).",
+      "The interaction of double bulb and GA3 at 400 ppm produced the maximum flower yield (28.91 t/ha), whereas single bulb with no growth regulator produced the minimum yield (14.63 t/ha)."
+    ],
+    "research_gaps": [
+      "The abstract does not report economic analysis, so the cost-effectiveness of using double bulbs and GA3 at 400 ppm for commercial tuberose production remains unclear.",
+      "The study was conducted at a single location and season, limiting understanding of how the treatment performs across different soils, climates, and production systems in Bangladesh.",
+      "Postharvest quality, vase life, fragrance quality, and market acceptance were not discussed, despite their importance for floriculture commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A tuberose production input package combining graded double bulbs with a ready-to-use GA3 400 ppm application protocol for commercial flower growers to increase spike and flower yield.",
+        "target_customers": "Commercial tuberose growers, nursery operators, and floriculture entrepreneurs in Bangladesh, especially around major flower-producing districts and wholesale markets",
+        "revenue_model": "Product sale through bundled bulb kits, retailer margin through agro-input dealers, and premium pricing for validated high-yield planting packages",
+        "tech_stack_needed": "Bulb grading and selection system, GA3 formulation or sourcing, application guidelines, printed or digital dosage instructions, extension demonstration plots",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farmer training and extension program on bulb selection and plant growth regulator use in tuberose, focused on maximizing flower yield and reducing trial-and-error input use.",
+        "target_customers": "Floriculture farmers, nursery owners, agricultural extension agencies, NGOs supporting horticulture value chains",
+        "revenue_model": "Training fees, institutional contracts, donor-funded capacity-building programs, paid demonstration workshops",
+        "tech_stack_needed": "Training curriculum, field demonstration plots, dosage charts, mobile advisory content, agronomy extension staff",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "On-farm floriculture advisory service that recommends optimal bulb type and growth regulator schedules for tuberose growers aiming to improve yield and market timing.",
+        "target_customers": "Medium-to-large flower farms, contract growers, floriculture cooperatives, peri-urban ornamental crop producers",
+        "revenue_model": "Per-farm consulting fee, seasonal advisory contracts, subscription-based crop management service",
+        "tech_stack_needed": "Agronomy decision protocols, farm recordkeeping system, mobile communication tools, field monitoring templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial tuberose growers producing loose flowers and spikes for urban wholesale flower markets in Bangladesh",
+      "Nursery operators and bulb suppliers seeking high-performing planting material packages for ornamental crop customers",
+      "Agricultural extension organizations, NGOs, and horticulture development projects promoting income-generating floriculture enterprises"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the experimental result into a commercial floriculture package: certified double tuberose bulbs plus a standardized GA3 400 ppm treatment protocol validated through farmer field demonstrations. This can quickly become a sellable input bundle and advisory service for flower growers targeting higher yield per hectare.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because it was conducted at Bangladesh Agricultural University and addresses practical yield improvement for tuberose, an important ornamental crop for domestic flower markets. There is market opportunity in supplying standardized planting materials and crop-management packages to Bangladeshi floriculture growers who often rely on variable-quality bulbs and informal production practices.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:05.071426+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3114307083",
+    "title": "Effects of varieties and inorganic fertilizers ongrowth and flowering of gerbera (Gerbera jamesonii)",
+    "year": 2020,
+    "journal": "Journal of Agriculture Food and Environment",
+    "doi": "https://doi.org/10.47440/jafe.2020.1402",
+    "citations": 2,
+    "authors": [
+      "M. R. Rayhan",
+      "M Harun Ar Rashid"
+    ],
+    "keywords": [
+      "Gerbera jamesonii",
+      "Gerbera",
+      "Horticulture",
+      "Biology",
+      "Agronomy",
+      "Botany"
+    ],
+    "summary": "This study evaluated how two gerbera varieties and different inorganic fertilizer treatments affect plant growth and flowering under Bangladesh conditions. The results showed that both variety and fertilizer regime significantly influenced vegetative growth and floral traits, with the Aladin variety combined with N+P+K fertilizer producing the best overall performance and highest flower yield per plant.",
+    "methodology": "A field experiment was conducted at Bangladesh Agricultural University, Mymensingh from November 2017 to May 2018 using a two-factor design. Factor A included two gerbera varieties (Mini Daisy and Aladin), and Factor B included five inorganic fertilizer treatments: control, nitrogen alone, phosphorus alone, potassium alone, and combined N+P+K. The trial was laid out in a Randomized Complete Block Design with three replications, and observations were taken on plant height, leaf number, leaf spread, days to first flower bud emergence, days to harvest maturity, number of flowers per plant, flower spread, and field life.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Both gerbera variety and inorganic fertilizer treatment had significant effects on growth and flowering traits, including plant height, leaf number, leaf spread, flower bud emergence, harvest maturity, flower number, flower spread, and field life.",
+      "The Aladin variety outperformed Mini Daisy in flower production, producing 10.89 flowers per plant compared with 10.16 for Mini Daisy.",
+      "The combined N+P+K treatment gave the highest flower yield, and the best treatment combination was Aladin with N+P+K, which produced 12.87 flowers per plant, while Mini Daisy under control conditions produced the lowest yield."
+    ],
+    "research_gaps": [
+      "The study covered only two gerbera varieties, limiting broader varietal recommendations for commercial floriculture in Bangladesh.",
+      "The experiment evaluated only inorganic fertilizers and did not compare integrated nutrient management approaches such as organic amendments or biofertilizers.",
+      "The study focused on agronomic performance and did not assess economic return, postharvest handling, market acceptability, or long-term soil effects."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a gerbera-specific fertilizer package and cultivation protocol optimized for Bangladesh, centered on balanced N+P+K application for high-yield flowering varieties such as Aladin.",
+        "target_customers": "Commercial flower growers, nursery operators, protected cultivation farms, and peri-urban ornamental plant producers in Bangladesh",
+        "revenue_model": "Product sale through agri-input dealers and nurseries, bundled with paid cultivation guides or extension support",
+        "tech_stack_needed": "Granular or water-soluble fertilizer formulation, field validation data, printed and digital dosage guides, basic agronomic decision support tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer floriculture training services teaching variety selection and fertilizer scheduling for gerbera growers to improve stem and flower yield for domestic flower markets.",
+        "target_customers": "Small and medium floriculture farmers, agricultural extension agents, youth agripreneurs, and NGO-supported horticulture groups",
+        "revenue_model": "Training fees, institutional contracts, NGO or government-sponsored farmer capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demonstration plots, mobile-based advisory content, simple nutrient recommendation charts",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide customized ornamental crop nutrient management consulting for flower farms, including variety-fertilizer matching, production planning, and yield optimization for gerbera cultivation.",
+        "target_customers": "Commercial flower farms, urban landscaping suppliers, institutional nurseries, and high-value horticulture investors in Bangladesh",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, farm audit packages",
+        "tech_stack_needed": "Agronomic field assessment tools, fertilizer planning templates, farm record systems, performance benchmarking database",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gerbera and cut-flower growers supplying urban wholesale flower markets in Bangladesh",
+      "Ornamental plant nurseries and greenhouse operators producing flowering plants for retail and landscaping",
+      "Agricultural extension providers, NGOs, and horticulture training centers supporting high-value crop diversification"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct product pathway is to convert the findings into a gerbera cultivation package that combines the Aladin variety with a standardized N+P+K fertilizer recommendation for commercial flower producers. This can be commercialized through nurseries and agri-input distributors as a bundled variety-plus-fertilizer-plus-advisory offering for cut-flower production.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh's growing floriculture sector, where improving flower yield and quality can raise returns for peri-urban and commercial growers serving domestic markets. It also fits Bangladesh's need for practical, locally validated input recommendations that can be delivered through agricultural universities, extension channels, and private agri-input networks.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:06.603814+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2792871183",
+    "title": "Efficacy of fungicides in controlling fusarium wilt of gladiolus",
+    "year": 2018,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v42i4.35787",
+    "citations": 2,
+    "authors": [
+      "L. Yasmin",
+      "MA Ali",
+      "FN Khan"
+    ],
+    "keywords": [
+      "Gladiolus",
+      "Corm",
+      "Fungicide",
+      "Fusarium wilt",
+      "Fusarium oxysporum",
+      "Biology",
+      "Mancozeb",
+      "Horticulture",
+      "Germination",
+      "Metalaxyl",
+      "Wilt disease",
+      "Agronomy"
+    ],
+    "summary": "This study evaluated six fungicides for controlling Fusarium wilt of gladiolus under naturally infested field conditions at BARI, Gazipur. Bavistin performed best, substantially reducing disease incidence and producing the highest corm germination, floral quality traits, flower stick production, corm yield, and cormel yield, while Provax and Cupravit also showed useful control effects.",
+    "methodology": "A field experiment was conducted at the Horticulture Research Centre, Bangladesh Agricultural Research Institute, Gazipur during 2010-2012 under naturally infested conditions. The study used a randomized complete block (RCB) design with four replications to compare six fungicide treatments: Bavistin, Provax, Mancozeb, Rovral, Chlorax, and Cupravit. Researchers assessed disease incidence and agronomic/horticultural performance indicators including corm germination, spike length, rachis length, florets per spike, flower sticks per plot, corms per plot, and cormel yield per hectare.",
+    "statistical_analysis": {
+      "methods": [
+        "RCB design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Bavistin was the most effective fungicide for suppressing Fusarium wilt of gladiolus under naturally infested field conditions.",
+      "Bavistin produced the highest corm germination (99.98%) and superior floral traits including spike length (73.90 cm), rachis length (43.70 cm), and florets per spike (12.63).",
+      "Bavistin also resulted in the highest production outcomes, including flower sticks per plot (38.75), corms per plot (60.23), and cormel yield (2.51 t/ha), while Provax and Cupravit were also effective alternatives."
+    ],
+    "research_gaps": [
+      "The abstract does not report the magnitude of disease reduction for each fungicide or provide statistical significance values, limiting assessment of comparative robustness.",
+      "The study was conducted at a single research location under naturally infested conditions, so performance across different agroecological zones, seasons, and pathogen pressures remains uncertain.",
+      "No economic analysis, residue assessment, resistance-management strategy, or integration with non-chemical disease management practices was presented."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a validated gladiolus wilt-management fungicide package centered on Bavistin, with treatment schedules, dosage guidance, and bundled corm-treatment protocol for commercial flower growers in Bangladesh.",
+        "target_customers": "Commercial gladiolus growers, ornamental flower nurseries, corm producers, and agri-input dealers in Bangladesh",
+        "revenue_model": "Product sales through agro-dealers, bundled crop-protection package pricing, and distributor margin partnerships",
+        "tech_stack_needed": "Fungicide formulation supply chain, corm treatment instructions, printed and digital decision guides, field validation trials, dealer training network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer a floriculture disease-management advisory service that helps growers diagnose Fusarium wilt risk and implement fungicide rotation programs using evidence from this trial.",
+        "target_customers": "High-value flower farms, horticulture entrepreneurs, nursery operators, and extension projects",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, and paid field diagnostics",
+        "tech_stack_needed": "Field scouting protocols, disease identification materials, treatment calendars, agronomist network, basic farm data collection tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a grower and dealer training program on Fusarium wilt management in gladiolus, including corm sanitation, fungicide selection, safe application, and yield optimization.",
+        "target_customers": "Department of Agricultural Extension partners, private agro-input retailers, floriculture cooperatives, and nursery owners",
+        "revenue_model": "Training fees, institutional contracts, sponsored sessions by input companies, and certification fees",
+        "tech_stack_needed": "Training curriculum, demonstration plots, extension manuals, video modules, and monitoring checklists",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Build a simple floriculture crop-care app for gladiolus growers that recommends fungicide options, application timing, and dose rates for wilt management based on local crop stage and disease pressure.",
+        "target_customers": "Progressive flower growers, nursery managers, input retailers, and extension officers",
+        "revenue_model": "Freemium subscription, dealer lead generation, and sponsored product listings",
+        "tech_stack_needed": "Mobile app, rule-based recommendation engine, localized agronomic database, Bengali language interface, farmer advisory content",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gladiolus growers producing cut flowers for urban wholesale and retail markets in Bangladesh",
+      "Ornamental plant nurseries and corm producers needing disease-free planting material and higher propagation success",
+      "Agrochemical distributors, retailers, and horticulture extension providers serving the floriculture sector"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path is to convert the trial results into a commercially packaged gladiolus wilt-management solution built around Bavistin, supported by localized application protocols and dealer-led extension. Validation across major flower-growing zones and integration into nursery/corm-treatment services would make the offering commercially credible and scalable.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh's growing floriculture sector, where disease losses in gladiolus reduce income for commercial flower farmers and nurseries. A locally validated fungicide protocol from BARI can support input companies, extension programs, and flower growers in improving yield and quality in domestic markets.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:07.429484+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4388554619",
+    "title": "The vase life of two rose cultivars and the effects of different floral preservatives",
+    "year": 2023,
+    "journal": "Journal of Agriculture Food and Environment",
+    "doi": "https://doi.org/10.47440/jafe.2023.4305",
+    "citations": 2,
+    "authors": [
+      "Tasmim MT",
+      "Rashid MHA",
+      "A Nahar",
+      "Zahura MFT",
+      "N Anjum",
+      "Suchi KF"
+    ],
+    "keywords": [
+      "Vase life",
+      "Petal",
+      "Cultivar",
+      "Horticulture",
+      "Sugar",
+      "Preservative",
+      "Completely randomized design",
+      "Mathematics",
+      "Cut flowers",
+      "Biology",
+      "Botany",
+      "Food science"
+    ],
+    "summary": "This study evaluated whether different preservative solutions could extend the vase life of two cut rose cultivars, Lincoln and Brighton, under laboratory conditions at Bangladesh Agricultural University. The results showed that cultivar performance differed significantly, with Lincoln lasting longer than Brighton, and that a 5% sugar solution was the most effective preservative, producing the best overall vase-life performance, especially for Lincoln.",
+    "methodology": "A laboratory-based two-factor experiment was conducted using a completely randomized design with three replications. Two rose cultivars, Lincoln (red) and Brighton (yellow), harvested at the half-blooming stage, were tested in five preservative treatments: পানি/control, 5% lemon juice, 0.05% CaCl2, 0.03% aspirin, and 5% sugar solution. Observations were taken on number of opened petals, number of dried petals, weight loss percentage, total solution uptake, and vase life.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (CRD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The rose cultivar Lincoln showed superior postharvest performance, including the highest total solution uptake (25.66 ml) and the longest vase life (10 days), compared with Brighton.",
+      "Preservative treatments significantly affected opened petals, dried petals, weight loss percentage, total solution uptake, and vase life.",
+      "A 5% sugar solution performed best among all tested preservatives, and the Lincoln × 5% sugar combination gave the highest vase life."
+    ],
+    "research_gaps": [
+      "The study covered only two rose cultivars, limiting the ability to generalize recommendations across the broader commercial rose market.",
+      "The experiment was conducted over a short period and in a single laboratory setting, so performance under real supply-chain, retail, and household conditions remains untested.",
+      "The work did not assess microbial growth, stem blockage, fragrance retention, color quality, or economic cost-benefit of preservatives, which are important for commercial adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Develop a ready-to-use floral preservative sachet based on the top-performing 5% sugar formulation for cut roses, targeted at florists, bouquet shops, and event decorators in Bangladesh to extend display life and reduce spoilage.",
+        "target_customers": "Urban florists, flower retailers, bouquet businesses, wedding and event decorators, and supermarket flower sections in Bangladesh",
+        "revenue_model": "Per-unit product sales through retail packs, florist bulk packs, and distributor channels",
+        "tech_stack_needed": "Stable food-grade sugar-based formulation, single-use sachet packaging, shelf-life testing, dosage instructions, branding, and distribution logistics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer florist and flower-supply-chain training on low-cost postharvest handling protocols for roses, including cultivar-specific preservative use and solution management to reduce losses.",
+        "target_customers": "Florists, flower farmers, wholesale flower traders, agricultural extension providers, and horticulture training centers",
+        "revenue_model": "Training fees, institutional contracts, and sponsored workshops",
+        "tech_stack_needed": "Standard operating procedures, training materials, demonstration kits, simple measurement tools, and extension partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide postharvest optimization consulting for commercial flower growers and retailers, using cultivar-treatment recommendations such as Lincoln with 5% sugar solution to improve vase life and reduce inventory shrinkage.",
+        "target_customers": "Commercial rose growers, floral wholesalers, premium bouquet brands, and institutional buyers managing decorative flowers",
+        "revenue_model": "Consulting fees, recurring advisory retainers, and customized protocol development contracts",
+        "tech_stack_needed": "Postharvest assessment tools, treatment protocols, cultivar benchmarking data, and quality monitoring templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial cut-flower growers producing roses for urban wholesale and retail markets in Bangladesh",
+      "Florists and bouquet retailers needing longer shelf life and reduced spoilage for cut roses",
+      "Event decorators, wedding planners, and hospitality businesses that require flowers to remain fresh over multiple days"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the best-performing treatment into a standardized commercial floral preservative sachet for roses, validated through larger multi-cultivar trials and real-market shelf-life testing. A parallel route is to package the findings into florist protocols and paid postharvest advisory services for the domestic cut-flower value chain.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh's growing urban flower market, where postharvest losses reduce profitability for growers, traders, and florists. A low-cost preservative solution such as 5% sugar is commercially attractive in Bangladesh because it uses accessible inputs and can be adopted quickly by local flower businesses with minimal regulatory complexity.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:07.543530+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2802196787",
+    "title": "Effect of foliar application of Miyobi on growth and bulb yield of onion",
+    "year": 2017,
+    "journal": "Journal of Bioscience and Agriculture Research",
+    "doi": "https://doi.org/10.18801/jbar.150117.151",
+    "citations": 0,
+    "authors": [
+      "Md. Zahurul Islam",
+      "Marcellino Monda",
+      "M. B. Akter",
+      "M N N Mazumder",
+      "M. H. Rani",
+      "M. O. Islam"
+    ],
+    "keywords": [
+      "Bulb",
+      "Yield (engineering)",
+      "Horticulture",
+      "Agronomy",
+      "Biology",
+      "Materials science"
+    ],
+    "summary": "This study evaluated whether foliar spraying of the plant growth regulator Miyobi could improve onion growth and bulb yield in the Taherpuri cultivar under field conditions at Bangladesh Agricultural University. The results showed that Miyobi improved morphological traits, growth, and yield over the water-sprayed control, with the best performance at 4 mgL-1 and statistically similar performance at 3 mgL-1, while 5 mgL-1 caused inhibitory effects.",
+    "methodology": "A field experiment was conducted at the Field Laboratory of the Department of Crop Botany, Bangladesh Agricultural University, using onion cv. Taherpuri. The treatment design included four Miyobi concentrations (2, 3, 4, and 5 mgL-1) plus a fresh-water control, applied as foliar sprays at 40 and 60 days after transplanting. Researchers measured morpho-physiological traits, growth parameters, yield-contributing characters, and final bulb yield.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Foliar application",
+        "Plant growth regulators"
+      ]
+    },
+    "findings": [
+      "Foliar application of Miyobi increased plant height, leaf number, leaf size, pseudo-stem diameter, root number, root length, dry mass production, and absolute growth rate compared with the control.",
+      "Growth and yield improved as Miyobi concentration increased up to 4 mgL-1, with 4 mgL-1 producing the highest bulb yield of 11.38 t ha-1 and 3 mgL-1 giving a statistically similar yield of 11.34 t ha-1.",
+      "Application at 5 mgL-1 reduced yield attributes and bulb yield relative to 3 and 4 mgL-1, indicating an inhibitory effect at higher concentration."
+    ],
+    "research_gaps": [
+      "The study appears limited to a single onion cultivar (Taherpuri), so the response of other commercially important onion varieties to Miyobi remains unverified.",
+      "The experiment was conducted at a single field location and season, leaving uncertainty about performance under different agroecological zones, soil types, and climatic conditions.",
+      "No economic analysis, residue assessment, or cost-benefit evaluation was provided to determine whether Miyobi application is commercially attractive and agronomically safe for large-scale farmer adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercialize a calibrated Miyobi foliar spray package for onion farmers, bundled with dosage instructions optimized at 3-4 mgL-1 to increase bulb yield while avoiding overdose-related losses.",
+        "target_customers": "Onion farmers in Bangladesh, onion input dealers, horticulture cooperatives, and contract growers supplying wholesale vegetable markets",
+        "revenue_model": "Product sale through agro-input retailers and distributor networks, with premium pricing for crop-specific formulation and extension support",
+        "tech_stack_needed": "Plant growth regulator formulation, packaging and dosing system, field validation data, printed and digital agronomic advisory materials, dealer distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Build a crop advisory app that guides onion growers on timing and dosage of foliar growth regulator sprays, including reminders for application at 40 and 60 days after transplanting and overdose warnings.",
+        "target_customers": "Smallholder onion farmers, agri-retailers, extension agents, and NGOs running digital agriculture programs in Bangladesh",
+        "revenue_model": "Freemium advisory subscription, B2B licensing to agri-input companies, and sponsored product placement from agrochemical brands",
+        "tech_stack_needed": "Mobile app, farmer database, agronomic rules engine, SMS/notification system, Bengali language interface, optional weather integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer agronomy consulting and field demonstration services to validate plant growth regulator protocols for onion across districts and adapt recommendations by cultivar and local growing conditions.",
+        "target_customers": "Agrochemical companies, seed companies, commercial farms, agricultural development projects, and government extension programs",
+        "revenue_model": "Consulting fees, field trial contracts, and training service payments",
+        "tech_stack_needed": "Field trial protocols, agronomy expertise, data collection tools, demonstration plots, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale onion farmers growing Taherpuri and similar cultivars in Bangladesh",
+      "Agro-input manufacturers and distributors seeking crop-specific plant growth regulator products for the vegetable market",
+      "Agricultural extension services, NGOs, and development programs promoting yield-enhancing horticulture practices"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the study into a crop-specific Miyobi foliar spray product or recommendation package for onion, standardized at 3-4 mgL-1 with application at 40 and 60 days after transplanting. This can be commercialized through agro-input dealers after multilocation validation and farmer-facing dosage guidance to minimize misuse at inhibitory concentrations.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because onion is a high-demand horticultural crop and improving domestic bulb yield can help reduce supply gaps and import dependence. A locally validated foliar growth regulator package suited to Bangladesh conditions and cultivars like Taherpuri could be attractive to farmers, input suppliers, and public extension systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:07.605371+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2985673738",
+    "title": "INTERACTIVE EFFECT OF NITROGEN AND PHOSPHORUS ON GROWTH AND YIE LD OF HYBRID CAPSICUM (Capsicum annuum L.) IN ROOF TOP GARDEN",
+    "year": 2019,
+    "journal": "Big Data In Agriculture",
+    "doi": "https://doi.org/10.26480/bda.02.2019.12.17",
+    "citations": 0,
+    "authors": [
+      "Md. Khalid Mahmud",
+      "Md. Forhad Hossain",
+      "Sk Monirul Islam",
+      "Asraf Ali",
+      "Md. Taslim Hossain"
+    ],
+    "keywords": [
+      "Capsicum annuum",
+      "Horticulture",
+      "Phosphorus",
+      "Agronomy",
+      "Nitrogen",
+      "Biology",
+      "Pepper",
+      "Chemistry"
+    ],
+    "summary": "This study evaluated how different nitrogen and phosphorus fertilizer doses affect the growth and yield of hybrid capsicum grown in a rooftop garden in Dhaka. Using a two-factor pot experiment, the authors found that increasing nitrogen up to 130 kg N ha-1 and phosphorus up to 80 kg P2O5 ha-1 improved most growth traits, with the combined treatment N2P2 producing the highest fruit size and yield.",
+    "methodology": "A two-factor fertilizer experiment was conducted in a rooftop garden on the third floor of the Biotechnology Department at Sher-e-Bangla Agricultural University, Dhaka, from October 2017 to March 2018. The study used a Completely Randomized Design (CRD) with three replications, testing three nitrogen levels (0, 100, and 130 kg N ha-1) and three phosphorus levels (0, 50, and 80 kg P2O5 ha-1). Growth and yield-related parameters such as plant height, fruit diameter, fruit length, individual fruit weight, yield per plant, yield per plot, and estimated yield per hectare were measured and compared across treatment combinations.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely Randomized Design (CRD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Nitrogen application significantly improved capsicum growth, with 130 kg N ha-1 producing the highest plant height of 87.45 cm and generally better growth parameters than lower nitrogen doses.",
+      "Phosphorus application also significantly enhanced growth, with 80 kg P2O5 ha-1 producing the highest plant height of 79.45 cm and improving most measured traits relative to lower phosphorus levels.",
+      "The combined treatment of 130 kg N ha-1 and 80 kg P2O5 ha-1 (N2P2) gave the best yield performance, including the highest fruit diameter (4.26 cm), fruit length (11.91 cm), fruit yield per plant (200 g), plot yield (0.81 kg), and estimated yield (6.79 ton/ha)."
+    ],
+    "research_gaps": [
+      "The study was conducted at a single rooftop location and over one growing season, so results may not generalize across different rooftop microclimates, seasons, or urban structures.",
+      "Only nitrogen and phosphorus were varied; the effects of potassium, micronutrients, irrigation scheduling, substrate composition, and integrated nutrient management were not evaluated.",
+      "The abstract does not report economic analysis, fruit quality traits, pest and disease response, or nutrient-use efficiency metrics needed for practical rooftop farming recommendations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A rooftop capsicum fertilizer package optimized for urban growers, combining pre-measured nitrogen and phosphorus inputs equivalent to the best-performing treatment, with crop-stage application guidance for hybrid capsicum production.",
+        "target_customers": "Urban rooftop gardeners in Dhaka, commercial rooftop vegetable producers, agri-input retailers serving city growers, and NGOs promoting urban agriculture",
+        "revenue_model": "Product sale through retail packs, bundled seasonal crop kits, and distributor margins via agri-input shops and e-commerce",
+        "tech_stack_needed": "Granular or water-soluble fertilizer formulation, packaging system, crop instruction leaflet, basic agronomic decision rules, and optional QR-linked mobile guidance",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A rooftop vegetable nutrient scheduling app that recommends fertilizer doses for capsicum and similar crops based on pot size, crop stage, and target yield, using evidence from local fertilizer response trials.",
+        "target_customers": "Urban home gardeners, rooftop farming entrepreneurs, extension agents, and urban agriculture programs in Bangladesh",
+        "revenue_model": "Freemium subscription, in-app sale of fertilizer kits, and B2B licensing to extension or urban farming programs",
+        "tech_stack_needed": "Mobile app, fertilizer recommendation engine, crop database, Bengali language interface, and optional image-based crop growth logging",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "An urban rooftop agriculture advisory service offering fertilizer planning, container crop protocols, and yield optimization packages for commercial rooftop farms and institutional buildings.",
+        "target_customers": "Commercial rooftop farm operators, schools, universities, real estate developers, restaurants with rooftop gardens, and municipal greening projects",
+        "revenue_model": "Consulting fee, seasonal service contracts, training workshops, and input supply commissions",
+        "tech_stack_needed": "Agronomic SOPs, nutrient budgeting tools, field advisory templates, simple monitoring dashboards, and demonstration plots",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Urban rooftop gardeners in Dhaka and other Bangladeshi cities growing high-value vegetables in containers",
+      "Commercial rooftop farming enterprises supplying fresh capsicum and specialty vegetables to urban retail and restaurants",
+      "Agricultural input companies and retailers seeking localized fertilizer products for the urban horticulture market"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified optimum fertilizer combination into a standardized rooftop capsicum input package with clear dose and timing instructions for container cultivation. This can then be validated through multi-site rooftop demonstrations in Dhaka and commercialized through urban agri-input dealers, e-commerce, and extension-linked advisory services.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because rooftop gardening is expanding in Dhaka as a response to land scarcity, urban heat, and demand for safe vegetables. A locally validated fertilizer recommendation for capsicum can support urban horticulture businesses, household nutrition, and city-based agricultural entrepreneurship within Bangladesh's growing urban agriculture ecosystem.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:07.678364+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2963466232",
+    "title": "Effect of naphthalene acetic acid on sprouting and rooting of stem cutting in Mussaenda species",
+    "year": 2019,
+    "journal": "Progressive Agriculture",
+    "doi": "https://doi.org/10.3329/pa.v30i1.42208",
+    "citations": 4,
+    "authors": [
+      "MHA Rashid",
+      "A Nahar"
+    ],
+    "keywords": [
+      "Sprouting",
+      "Cutting",
+      "Horticulture",
+      "Randomized block design",
+      "Biology",
+      "Botany",
+      "Rubiaceae",
+      "Shoot"
+    ],
+    "summary": "This study evaluated whether naphthalene acetic acid (NAA) could improve sprouting and rooting success in stem cuttings of three ornamental Mussaenda species. In a field-based horticultural experiment at Bangladesh Agricultural University, the authors found that NAA significantly improved propagation performance, with 0.3% NAA producing the best overall results, especially for Mussaenda philippica.",
+    "methodology": "A two-factor horticultural propagation experiment was conducted from August to November 2018 at the Landscaping section of the Department of Horticulture, Bangladesh Agricultural University, Mymensingh. The factors were three Mussaenda species (Mussaenda frondosa, Mussaenda philippica, and Mussaenda erythrophylla) and five NAA concentrations (0, 0.1%, 0.2%, 0.3%, and 0.4%). Stem cuttings were evaluated for sprouting and rooting traits including number of sprouted buds, number of leaves, number of roots, and root length. The study used a randomized complete block design with three replications and assessed combined treatment effects.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Naphthalene acetic acid (NAA)"
+      ]
+    },
+    "findings": [
+      "Sprouting and rooting traits of Mussaenda stem cuttings were significantly affected by the combined effects of species and NAA concentration.",
+      "Mussaenda philippica showed the strongest overall propagation response, with the highest sprouted buds per cutting, number of roots per cutting, and root length, while Mussaenda erythrophylla had the highest number of leaves per cutting.",
+      "NAA application improved propagation performance across all three species, and 0.3% NAA was the optimal treatment, producing the highest sprouted buds, leaves, roots, and root length; the best treatment combination was M. philippica with 0.3% NAA."
+    ],
+    "research_gaps": [
+      "The study covered only one propagation season and one location, so the robustness of the results across different climates, nursery conditions, and times of year remains unknown.",
+      "Only NAA was tested; the comparative performance of other rooting hormones or combinations of plant growth regulators was not evaluated.",
+      "The work focused on early sprouting and rooting metrics but did not assess post-transplant survival, field establishment, flowering performance, or nursery-scale economic feasibility."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A ready-to-use Mussaenda cutting propagation kit containing pre-formulated 0.3% NAA rooting treatment, application instructions, and species-specific nursery protocols for ornamental plant producers and retail nurseries.",
+        "target_customers": "Ornamental nurseries, commercial flower growers, landscaping firms, and horticulture entrepreneurs in Bangladesh and South Asia",
+        "revenue_model": "Product sale through nursery input distributors and direct B2B sales to growers",
+        "tech_stack_needed": "Plant growth regulator formulation capability, packaging system, nursery protocol standardization, quality control testing, and horticultural extension materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A nursery propagation training service focused on high-success vegetative propagation of ornamental shrubs using optimized NAA treatments, with modules tailored to Mussaenda and similar landscape species.",
+        "target_customers": "Private nurseries, agricultural training institutes, horticulture departments, and urban landscaping businesses",
+        "revenue_model": "Training fees, certification fees, and institutional contracts",
+        "tech_stack_needed": "Training curriculum, demonstration nursery plots, printed and digital SOPs, and extension delivery platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Propagation optimization consulting for ornamental plant nurseries to improve rooting rates, reduce losses, and scale production of high-demand landscape shrubs using species-specific hormone protocols.",
+        "target_customers": "Medium and large ornamental nurseries, real-estate landscape suppliers, and municipal greening contractors",
+        "revenue_model": "Consulting fee, retainer contracts, and performance-based nursery optimization packages",
+        "tech_stack_needed": "Nursery audit tools, propagation SOP library, hormone treatment recommendations, and performance monitoring templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial ornamental nurseries producing flowering shrubs for urban and peri-urban landscaping markets in Bangladesh",
+      "Landscape contractors and real-estate developers sourcing colorful, year-round ornamental plants for residential and institutional projects",
+      "Agricultural universities, horticulture training centers, and government nurseries involved in ornamental plant multiplication and demonstration"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the 0.3% NAA protocol into a standardized nursery input product and propagation SOP package for Mussaenda growers. Pilot validation with commercial nurseries can quickly generate performance data, leading to packaged rooting solutions, training, and consultancy offerings for ornamental plant propagation.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh's growing ornamental horticulture and urban landscaping sector, where reliable vegetative propagation can improve nursery productivity and availability of decorative shrubs. A locally validated rooting protocol for Mussaenda can support domestic nursery enterprises, reduce propagation losses, and strengthen commercial flower and landscape plant supply chains.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:07.843794+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4410380595",
+    "title": "Effects of Floral Preservatives on The Extension of Vase Life and Quality of Tuberose",
+    "year": 2025,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v12i1.81423",
+    "citations": 0,
+    "authors": [
+      "Ashrafun Nahar",
+      "Md Harun Ar Rashid",
+      "Most Tamanna Tasmim",
+      "Mst Mukti Banu",
+      "Mst Fatema Tuz Zahura"
+    ],
+    "keywords": [
+      "Vase life",
+      "Preservative",
+      "Horticulture",
+      "Extension (predicate logic)",
+      "Biology",
+      "Mathematics",
+      "Computer science",
+      "Food science",
+      "Programming language"
+    ],
+    "summary": "This study evaluated whether simple preservative solutions could extend the vase life and maintain the postharvest quality of tuberose flowers under laboratory conditions at Bangladesh Agricultural University. Using single and double tuberose types, the researchers found that double tuberose had better postharvest performance overall, and that a 5% sugar solution was the most effective treatment for extending vase life and preserving quality compared with water, lemon juice, calcium chloride, and aspirin solutions.",
+    "methodology": "A controlled postharvest laboratory experiment was conducted from 1 August 2023 to 10 August 2023 in the Postharvest Laboratory of the Department of Horticulture, Bangladesh Agricultural University, Mymensingh. The study used a two-factor design with two tuberose types—single (C1) and double (C2)—and five preservative treatments: water control, 5% lemon juice, 0.05% CaCl2, 0.03% aspirin, and 5% sugar solution. The experiment was arranged in a Randomized Complete Block Design with 3 replications, and measured traits included total solution uptake, number of opened florets, number of dried florets, and vase life.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Postharvest Laboratory"
+      ]
+    },
+    "findings": [
+      "Double tuberose showed superior postharvest performance, including higher total solution uptake (149.00 ml) and longer vase life (11.0 days) than single tuberose.",
+      "Preservative treatments significantly affected the number of opened florets, number of dried florets, total solution uptake, and vase life.",
+      "Among the tested preservative solutions, 5% sugar solution performed best overall for extending vase life and maintaining tuberose quality, especially when used with double tuberose."
+    ],
+    "research_gaps": [
+      "The experiment was short-term and laboratory-based, so performance under commercial florist, retail, and transport conditions was not evaluated.",
+      "Only five low-cost preservative treatments were tested, with no optimization of concentration ranges, combination formulations, or microbial control additives.",
+      "The abstract does not report economic analysis, sensory/consumer acceptance, or biochemical mechanisms underlying vase life improvement."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Develop a ready-to-use cut-flower preservative sachet or liquid concentrate optimized for tuberose, based on sugar-formulated vase solution for florists, event decorators, and flower retailers in Bangladesh.",
+        "target_customers": "Flower retailers, florists, bouquet makers, wedding/event decorators, and wholesale cut-flower traders handling tuberose in Bangladesh",
+        "revenue_model": "Per-unit product sales through agro-input dealers, florist supply shops, wholesale flower markets, and e-commerce",
+        "tech_stack_needed": "Formulation chemistry, food-grade sugar-based preservative blend, packaging/sachet manufacturing, shelf-life testing, usage instructions, distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer postharvest handling advisory services and standard operating protocols for tuberose value-chain actors to reduce losses and improve vase life using validated preservative practices.",
+        "target_customers": "Commercial flower growers, flower market associations, exporters, and institutional buyers such as hotels and event companies",
+        "revenue_model": "Consulting fees, training contracts, and enterprise service packages",
+        "tech_stack_needed": "Postharvest protocols, training materials, demonstration kits, quality assessment tools, farm-to-market handling workflow design",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a practical training program for floriculture entrepreneurs on low-cost vase-life extension methods for tuberose and other cut flowers using simple preservative formulations.",
+        "target_customers": "Smallholder flower growers, women-led floriculture enterprises, youth agri-entrepreneurs, and flower shop staff in Bangladesh",
+        "revenue_model": "Training fees, sponsored workshops, NGO partnerships, and institutional capacity-building contracts",
+        "tech_stack_needed": "Curriculum, demonstration materials, printed guides, mobile-based extension content, trainer network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop a standardized postharvest testing kit for floriculture R&D and nurseries to compare preservative treatments across cut-flower varieties and storage conditions.",
+        "target_customers": "Horticulture departments, agricultural universities, nurseries, floriculture research stations, and commercial breeders",
+        "revenue_model": "Kit sales and institutional supply contracts",
+        "tech_stack_needed": "Measurement protocol, sample containers, formulation vials, data sheets or simple digital logging app, quality scoring system",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Cut-flower retailers and florists selling tuberose in urban markets such as Dhaka, Mymensingh, and Chattogram",
+      "Commercial tuberose growers and flower wholesalers seeking to reduce postharvest losses and increase product shelf life",
+      "Event decorators, wedding planners, hotels, and institutional flower buyers that require longer-lasting floral displays"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the sugar-based preservative finding into a branded, tested floral preservative formulation specifically marketed for tuberose and other cut flowers in Bangladesh. Pilot validation with growers, florists, and wholesale flower markets could quickly support product sales, user instructions, and scale-up through agro-retail and florist supply channels.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh's growing floriculture sector, where tuberose is a major commercial cut flower and postharvest losses reduce trader and florist margins. A low-cost preservative product or handling protocol fits Bangladesh's market need for affordable shelf-life extension solutions across farms, transport chains, and urban flower markets.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:07.964000+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2986866615",
+    "title": "Effect of spacing and corm size on growth and spike production of gladiolus",
+    "year": 2019,
+    "journal": "Asian Journal of Medical and Biological Research",
+    "doi": "https://doi.org/10.3329/ajmbr.v5i3.43592",
+    "citations": 2,
+    "authors": [
+      "Nusrat Jahan Methela",
+      "Md Ridowan Al Zihad",
+      "Mohammad Shafiqul Islam",
+      "Md. Habibur Rahman"
+    ],
+    "keywords": [
+      "Gladiolus",
+      "Corm",
+      "Spike (software development)",
+      "Horticulture",
+      "Randomized block design",
+      "Biology",
+      "Botany",
+      "Mathematics"
+    ],
+    "summary": "This study evaluated how different plant spacings and corm sizes affect vegetative growth and flower spike yield in gladiolus. Using a two-factor field experiment, the authors found that the widest spacing tested (25×30 cm) combined with large corms (>40 g) produced the best overall growth and spike traits, including taller plants, longer spikes, more florets, and heavier spikes.",
+    "methodology": "A two-factor field experiment on gladiolus was conducted using a Randomized Complete Block Design (RCBD). Treatments consisted of three plant spacings (25×20 cm, 20×30 cm, and 25×30 cm) and three corm size classes (small: 30±2 g, medium: 35±2 g, large: >40 g). Growth and floral performance variables measured included days to 80% emergence, plant height, number of leaves, days to first spike initiation, spike length, rachis length, number of florets per spike, and spike weight.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Plant spacing and corm size significantly affected emergence, vegetative growth, spike initiation, and flower spike quality traits in gladiolus.",
+      "The combination of 25×30 cm spacing and large corm size (>40 g) gave the highest plant height (74.61 cm), leaf number (7.98), spike length (70.00), rachis length (48.77 cm), florets per spike (14.33), and spike weight (35.60).",
+      "Wider spacing and larger planting material improved spike production performance, indicating that resource availability and corm reserves are critical drivers of cut-flower quality."
+    ],
+    "research_gaps": [
+      "The abstract does not report economic analysis, so the cost-benefit tradeoff of using wider spacing and larger corms for commercial flower production remains unclear.",
+      "The study appears limited to one location/season and does not assess whether the recommended spacing-corm combination performs consistently across different soils, climates, or management systems.",
+      "Postharvest quality, vase life, disease incidence, and market-grade yield were not described, limiting direct translation to full commercial floriculture protocols."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial production package for gladiolus growers consisting of graded large corms (>40 g) plus a best-practice cultivation protocol centered on 25×30 cm spacing to maximize spike quality and marketable stems.",
+        "target_customers": "Commercial flower growers, nursery operators, and peri-urban floriculture farms in Bangladesh and South Asia producing cut flowers for wholesale markets",
+        "revenue_model": "Sale of graded planting corms bundled with agronomy guides and seasonal input packages",
+        "tech_stack_needed": "Corm grading equipment, nursery propagation system, packaging and storage setup, printed or digital crop advisory materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training and extension service on optimized gladiolus spacing and corm selection to improve spike yield and uniformity for local flower markets.",
+        "target_customers": "Smallholder floriculture farmers, agricultural extension agencies, NGOs, and horticulture training centers",
+        "revenue_model": "Training fees, institutional contracts, and extension program partnerships",
+        "tech_stack_needed": "Training curriculum, demonstration plots, mobile advisory content, field data collection tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A floriculture decision-support platform that recommends planting density and corm grade for gladiolus production planning, yield forecasting, and input optimization.",
+        "target_customers": "Medium-to-large flower farms, nursery chains, contract growers, and agri-input advisors",
+        "revenue_model": "Subscription licensing, premium advisory modules, and enterprise dashboards",
+        "tech_stack_needed": "Web/mobile app, crop rule engine, farm database, optional image-based corm grading integration, analytics dashboard",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Standardized corm grading and planting kit for gladiolus that helps growers sort corms by weight class and maintain recommended field spacing for uniform high-quality spike production.",
+        "target_customers": "Nurseries, commercial flower growers, horticulture cooperatives, and retail gardening suppliers",
+        "revenue_model": "One-time product sale through agri-retail and nursery distribution channels",
+        "tech_stack_needed": "Mechanical or digital weighing tools, spacing markers/templates, packaging, user instructions",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial cut-flower growers producing gladiolus for urban wholesale flower markets",
+      "Nursery businesses specializing in bulbous ornamentals and propagation material supply",
+      "Agricultural extension providers, horticulture departments, and NGO-led livelihood programs promoting high-value floriculture"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the spacing and corm-size recommendation into a standardized gladiolus production package: certified large corm supply, planting layout guidance, and grower training focused on 25×30 cm spacing. This can quickly become a nursery-led input and advisory business for commercial cut-flower producers.",
+    "bangladesh_context": "Bangladesh has growing demand for high-value floriculture products, especially around urban and ceremonial markets, making improved gladiolus production practices commercially relevant. A locally adapted package based on wider spacing and larger corms could help Bangladeshi flower growers increase stem quality and profitability while supporting diversification beyond traditional crops.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:08.159113+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2038262391",
+    "title": "Response of Tuberose to Integrated Nutrient Management",
+    "year": 2012,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v4i2.10135",
+    "citations": 23,
+    "authors": [
+      "A.K.M. Rafayatul Kabir",
+      "MH Iman",
+      "MMA Mondal",
+      "S. D. Chowdhury"
+    ],
+    "keywords": [
+      "Bulb",
+      "Hectare",
+      "Randomized block design",
+      "Horticulture",
+      "Shoot",
+      "Field experiment",
+      "Yield (engineering)",
+      "Vermicompost",
+      "Poultry litter",
+      "Agronomy",
+      "Nutrient",
+      "Mathematics",
+      "Biology",
+      "Agriculture"
+    ],
+    "summary": "This study evaluated whether integrating organic manures with reduced chemical fertilizer could improve growth, bulb production, and flower yield of single tuberose under farmer-field conditions in Mymensingh. It found that combining organic fertilizers with half doses of chemical fertilizers outperformed full recommended chemical fertilizer alone, with poultry litter plus half chemical fertilizer producing the highest bulb and flower yields.",
+    "methodology": "A field experiment was conducted at a farmer’s field in Sutiakhali, Mymensingh Sadar Upazilla, from April 2009 to March 2010 on tuberose cv. single. Four fertilizer treatments were compared: full recommended chemical fertilizer, vermicompost plus half chemical fertilizer, poultry litter plus half chemical fertilizer, and cowdung plus half chemical fertilizer. The trial used a randomized complete block design with three replications and measured vegetative growth traits, bulb characteristics, and flower yield parameters on both per-plant and per-hectare bases.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized complete block design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Organic fertilizer combined with half chemical fertilizer produced better plant growth, bulb traits, and floral characteristics than full chemical fertilizer alone.",
+      "Poultry litter at 20 t ha-1 plus half chemical fertilizer gave the highest bulb and flower yields per plant and per hectare.",
+      "The poorer performance of the full chemical fertilizer treatment was associated with fewer side shoots, fewer side bulbs, and fewer flowers per plant."
+    ],
+    "research_gaps": [
+      "The abstract does not report inferential statistical outputs such as significance levels, mean separation, or variability measures, limiting confidence in treatment differences.",
+      "The study was conducted at a single location and over one production cycle, so performance across soils, climates, and seasons remains unverified.",
+      "No economic analysis, nutrient-use efficiency assessment, or postharvest quality evaluation was included, which limits direct farmer adoption and product development decisions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial blended tuberose nutrient package combining processed poultry litter with a reduced-rate chemical fertilizer recommendation for cut-flower and bulb growers, marketed as a yield-maximizing integrated nutrient management input.",
+        "target_customers": "Tuberose growers, commercial floriculture farms, bulb producers, and nursery operators in Bangladesh, especially in Mymensingh and other peri-urban flower belts",
+        "revenue_model": "Product sale through agro-dealers, distributor margin model, and bundled seasonal input packages",
+        "tech_stack_needed": "Composted and sanitized poultry litter processing, formulation and bagging line, soil/nutrient labeling, agronomic dosage guide, field demonstration data",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated nutrient management advisory service for floriculture farmers that recommends crop-specific substitution of chemical fertilizer with locally available organic manures to raise yield and lower input dependency.",
+        "target_customers": "Commercial flower farmers, nurseries, farmer cooperatives, NGO agriculture projects, and horticulture extension programs",
+        "revenue_model": "Consulting fees, training contracts, and seasonal advisory subscriptions",
+        "tech_stack_needed": "Crop advisory protocols, field diagnostics, extension materials, training modules, and optional mobile-based recommendation delivery",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on farmer training program on safe poultry litter use, integrated nutrient scheduling, and tuberose yield optimization for small and medium floriculture producers.",
+        "target_customers": "Smallholder flower growers, extension agents, input retailers, and horticulture development projects",
+        "revenue_model": "Per-trainee fee, institutional training contracts, and donor-funded capacity-building programs",
+        "tech_stack_needed": "Demonstration plots, printed nutrient schedules, trainer network, monitoring tools, and localized agronomic content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A decision-support calculator for floriculture nutrient planning that compares full chemical fertilizer with integrated organic-plus-chemical regimes for yield and input planning in tuberose.",
+        "target_customers": "Agronomists, extension officers, nursery managers, and progressive floriculture farmers",
+        "revenue_model": "Freemium advisory tool, enterprise subscription for agribusinesses, or licensing to extension platforms",
+        "tech_stack_needed": "Mobile or web app, fertilizer recommendation database, crop response logic, local unit conversion, and user input forms",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial tuberose and cut-flower growers seeking higher spike and bulb yield with lower chemical fertilizer dependence",
+      "Nursery and bulb multiplication businesses producing tuberose planting materials for regional markets",
+      "Agri-input companies and organic manure processors looking to launch floriculture-specific integrated fertilizer products"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the poultry-litter-plus-half-chemical-fertilizer treatment into a standardized commercial nutrient package for tuberose, validated through multi-location farmer demonstrations and sold through floriculture input dealers. Pairing the product with simple advisory guidance on dose, timing, and safe manure handling would accelerate adoption and reduce farmer trial risk.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because tuberose is an important floriculture crop and poultry litter is widely available from the country’s large poultry sector, creating a practical circular-economy input opportunity. A locally formulated integrated fertilizer package could reduce overreliance on chemical fertilizers, support horticultural income growth, and fit Bangladesh’s expanding commercial flower market.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:09.272037+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2767705623",
+    "title": "Effect of hot water treatment in controlling fusarium wilt of gladiolus",
+    "year": 2017,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v42i3.34498",
+    "citations": 0,
+    "authors": [
+      "L. Yasmin",
+      "MA Ali",
+      "TK Dey"
+    ],
+    "keywords": [
+      "Gladiolus",
+      "Corm",
+      "Fusarium oxysporum",
+      "Fusarium wilt",
+      "Wilt disease",
+      "Horticulture",
+      "Biology",
+      "Agronomy"
+    ],
+    "summary": "This study evaluated whether hot water treatment of gladiolus corms could control Fusarium wilt under naturally infested field conditions in Bangladesh. Using a two-factor randomized complete block design, the researchers found that treating corms at 54°C for 5 minutes was the most effective option, reducing wilt incidence and improving emergence, flower stick production, corm yield, and cormel yield; 52°C for 10 minutes was moderately effective.",
+    "methodology": "A field experiment was conducted at the Horticulture Research Centre, Bangladesh Agricultural Research Institute, Gazipur during 2010-2012 under naturally infested field conditions. The study used a two-factor randomized complete block (RCB) design with four replications. Factor A was treatment duration (5, 10, and 15 minutes) and Factor B was water temperature (50°C, 52°C, 54°C, 56°C, and control with normal water). Gladiolus corms were subjected to the hot water treatments before planting, and treatment combinations were assessed for Fusarium wilt incidence, corm emergence, flower sticks per plot, corm yield per plot, and cormel yield.",
+    "statistical_analysis": {
+      "methods": [
+        "RCB design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Hot water treatment"
+      ]
+    },
+    "findings": [
+      "Hot water treatment of gladiolus corms at 54°C for 5 minutes was the most effective treatment for suppressing Fusarium wilt under naturally infested field conditions.",
+      "The 54°C for 5 minutes treatment improved agronomic performance, including better corm emergence, more flower sticks per plot, higher corm yield, and higher cormel yield.",
+      "Treatment at 52°C for 10 minutes was moderately effective against Fusarium wilt and also improved flower, corm, and cormel yield relative to untreated control."
+    ],
+    "research_gaps": [
+      "The abstract does not report the magnitude of disease reduction or yield gains, limiting economic evaluation and threshold-setting for commercial adoption.",
+      "The study appears to be conducted at a single research location, so performance across different agro-ecological zones, cultivars, and inoculum pressures remains unclear.",
+      "No comparison is provided with fungicidal seed/corm treatment, integrated disease management approaches, or post-treatment storage effects on corm quality and viability."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A thermostatically controlled hot-water corm treatment unit optimized for gladiolus planting material, designed for nurseries and commercial flower growers to reduce Fusarium wilt without relying heavily on fungicides.",
+        "target_customers": "Commercial gladiolus growers, ornamental bulb/corm nurseries, floriculture input suppliers, and government horticulture farms in Bangladesh",
+        "revenue_model": "Product sale with optional maintenance contracts and replacement parts",
+        "tech_stack_needed": "Insulated water tank, precise digital temperature controller, timer system, corm baskets, heating element, safety shutoff, calibration tools, operator SOPs",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A nursery sanitation and pre-plant corm treatment service that standardizes hot water treatment protocols for gladiolus producers and trains staff on disease-risk reduction.",
+        "target_customers": "Small and medium floriculture farms, horticulture extension projects, private nurseries, and cooperative flower producers",
+        "revenue_model": "Service fee per batch treated, annual consulting retainer, and paid training workshops",
+        "tech_stack_needed": "Portable hot water treatment equipment, temperature validation devices, field diagnostic protocols, treatment record system, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical training and certification program on hot water treatment for bulb and corm health management in floriculture supply chains, reducing planting losses from Fusarium wilt.",
+        "target_customers": "Department of Agricultural Extension trainers, BARI-linked demonstration farms, floriculture entrepreneurs, and nursery operators",
+        "revenue_model": "Course fees, institutional training contracts, and sponsored extension modules",
+        "tech_stack_needed": "Training curriculum, demonstration kits, SOP manuals, temperature monitoring devices, video/mobile learning content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A bench-scale experimental hot water treatment system for horticultural research stations to optimize crop-specific thermotherapy protocols for corms, bulbs, and tubers.",
+        "target_customers": "Agricultural research institutes, universities, plant pathology labs, and horticulture R&D programs",
+        "revenue_model": "Equipment sales and institutional procurement contracts",
+        "tech_stack_needed": "Precision heating chamber, programmable temperature-duration controls, data logger, sample baskets, validation thermometer system",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gladiolus growers supplying cut flowers to urban wholesale and event markets in Bangladesh",
+      "Ornamental corm and bulb nurseries producing and distributing planting materials",
+      "Public and private horticulture extension agencies seeking non-chemical disease management solutions for floriculture farmers"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Institute",
+      "Horticulture Research Centre"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the validated 54°C for 5 minutes protocol into a standardized hot-water corm treatment service or compact treatment machine for nurseries and commercial growers. Pairing equipment with SOPs, operator training, and simple quality assurance can create a marketable disease-management solution for floriculture planting material.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because BARI-generated, non-chemical disease management tools can be deployed through national horticulture and extension systems to improve floriculture productivity. For Bangladesh's growing flower market, affordable corm sanitation technologies could reduce losses from soil-borne Fusarium in nursery and field production while lowering dependence on fungicides.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:09.299067+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2891195207",
+    "title": "Influence of size and plant growth regulators on corm and cormel production of gladiolus (Gladiolus grandiflorus L.)",
+    "year": 2018,
+    "journal": "Progressive Agriculture",
+    "doi": "https://doi.org/10.3329/pa.v29i2.38292",
+    "citations": 3,
+    "authors": [
+      "MHA Rashid"
+    ],
+    "keywords": [
+      "Corm",
+      "Gladiolus",
+      "Randomized block design",
+      "Horticulture",
+      "Biology",
+      "Dormancy",
+      "Germination"
+    ],
+    "summary": "This study evaluated how planting corm size and plant growth regulator treatments affect corm and cormel production in gladiolus under Bangladesh conditions. A field experiment showed that larger planting corms (4.1-5 cm) and GA3 at 500 ppm produced the best propagation outcomes, including higher numbers, weight, size, and hectare-level yield of corms and cormels.",
+    "methodology": "A two-factor field experiment was conducted from October 2017 to April 2018 at the Landscaping Section, Department of Horticulture, Bangladesh Agricultural University, Mymensingh. The factors were corm size (3-4 cm and 4.1-5 cm) and plant growth regulator treatment: GA3 at 250, 500, and 750 ppm; NAA at 100, 200, and 300 ppm; plus tap water as control. The study used a randomized complete block design with three replications and measured corm and cormel production attributes including number per plant, single corm weight, total corm and cormel weight per plant, single corm size, and yield per hectare.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "GA3",
+        "NAA",
+        "Randomized complete block design (RCBD)"
+      ]
+    },
+    "findings": [
+      "Corm size significantly affected propagation performance, with 4.1-5 cm corms outperforming 3-4 cm corms across corm and cormel production traits.",
+      "Among plant growth regulator treatments, GA3 at 500 ppm gave the maximum number of corms and cormels per plant, highest single corm weight, greatest total corm and cormel weight per plant, largest corm size, and highest hectare-level yield.",
+      "The interaction between corm size and PGR treatment was significant, and the best overall treatment combination was 4.1-5 cm corms with GA3 at 500 ppm."
+    ],
+    "research_gaps": [
+      "The study was conducted at a single location and over one growing season, limiting confidence in performance across agroecological zones and years.",
+      "Results focus on production traits only and do not report economic analysis such as treatment cost, return on investment, or profitability of GA3 and NAA use.",
+      "The work addresses corm and cormel production but does not assess post-harvest storage behavior, dormancy duration reduction, or subsequent flowering performance of the produced planting material."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A gladiolus propagation input package combining graded large-size planting corms (4.1-5 cm) with a pre-measured GA3 500 ppm treatment protocol for commercial flower growers to increase corm and cormel multiplication rates.",
+        "target_customers": "Commercial cut-flower growers, ornamental nurseries, and bulb/corm propagators in Bangladesh and neighboring South Asian markets",
+        "revenue_model": "Product sale of treated or treatment-ready corm packages, plus margin on GA3 input kits",
+        "tech_stack_needed": "Corm grading system, GA3 formulation and dosing guides, packaging, nursery handling SOPs, quality control for corm size and viability",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A nursery extension and training service teaching floriculture producers how to break dormancy and optimize corm multiplication using size grading and PGR protocols validated for gladiolus.",
+        "target_customers": "Horticulture extension agencies, private nurseries, farmer groups, and agricultural training institutes",
+        "revenue_model": "Training fees, institutional contracts, and paid advisory workshops",
+        "tech_stack_needed": "Standard operating procedures, demonstration plots, printed and digital training materials, simple record-keeping tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A specialized floriculture production advisory service for nursery operators to optimize propagation schedules, corm grading, and PGR treatment selection for improved planting material output.",
+        "target_customers": "Medium to large ornamental plant nurseries, commercial flower farms, and contract propagators",
+        "revenue_model": "Consulting fee, seasonal advisory retainer, and performance-based contracts",
+        "tech_stack_needed": "Crop protocols, nursery audit tools, dosage calculators, farm data sheets, and trial monitoring framework",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized experimental kit for horticulture colleges and research stations containing calibrated GA3/NAA treatments, corm grading guides, and data sheets for rapid replication and optimization of bulbous flower propagation trials.",
+        "target_customers": "Agricultural universities, horticulture departments, floriculture researchers, and technical training centers",
+        "revenue_model": "Kit sales and institutional supply contracts",
+        "tech_stack_needed": "Chemical input packs, measurement tools, protocol manuals, and trial recording templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gladiolus growers producing cut flowers and planting material for domestic urban flower markets in Bangladesh",
+      "Ornamental nurseries and bulb/corm propagators seeking higher multiplication rates and more uniform planting stock",
+      "Agricultural universities, horticulture extension programs, and training centers involved in floriculture technology dissemination"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the validated treatment combination into a commercial propagation protocol: sell graded 4.1-5 cm gladiolus corms bundled with a GA3 500 ppm application kit and usage instructions to nurseries and flower growers. Field validation across major floriculture zones in Bangladesh followed by nursery partnerships could quickly turn the protocol into a standardized input product and advisory service.",
+    "bangladesh_context": "The study was conducted at Bangladesh Agricultural University, making the findings directly relevant to local floriculture production systems and input conditions. In Bangladesh's growing ornamental flower market, improving gladiolus corm multiplication and dormancy management can reduce planting material constraints for nurseries and commercial growers while creating scope for locally adapted floriculture input businesses.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:09.329667+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4304811959",
+    "title": "Bulb Size Effects on Flowering and Bulb Production of Tuberose (Polianthes tuberosa L.) cv. Single",
+    "year": 2022,
+    "journal": "Asian Journal of Agricultural and Horticultural Research",
+    "doi": "https://doi.org/10.9734/ajahr/2022/v9i4200",
+    "citations": 0,
+    "authors": [
+      "Md. Mohimenul Islam",
+      "Marcellino Monda",
+      "Md. Selim Reza",
+      "Md. Jahid Hasan",
+      "Md. Shah Abdullah Al Mamun",
+      "Md. Kawsar Alam Nadim"
+    ],
+    "keywords": [
+      "Bulb",
+      "Polianthes tuberosa",
+      "Hectare",
+      "Horticulture",
+      "Yield (engineering)",
+      "Biology",
+      "Botany",
+      "Physics"
+    ],
+    "summary": "This field study evaluated how initial mother bulb size affects vegetative growth, flowering, and daughter bulb production in tuberose (Polianthes tuberosa L.) cv. Single under subtropical conditions. Larger bulbs consistently produced more vigorous plants, longer and thicker spikes, more florets, and higher flower and bulb yields per plant and per hectare, indicating that large planting bulbs are the best choice for commercial production.",
+    "methodology": "A field experiment was conducted under subtropical conditions from April 2020 to March 2021. The study compared three planting bulb size classes for tuberose cv. Single: small (1.0-1.5 cm diameter), medium (1.6-2.5 cm), and large (2.6-3.0 cm). Researchers measured vegetative growth traits, flowering traits, and bulb production traits, including plant height, leaf number and size, lateral shoots, rachis length, spike length and diameter, florets per spike, and bulb and flower yield per plant and per hectare.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Increasing mother bulb size increased vegetative growth traits, including plant height, leaf number, leaf length and breadth, and lateral shoot production.",
+      "Large bulbs produced superior flowering performance, with greater rachis length, spike length and diameter, more florets per spike, and higher flower yield per spike and per hectare.",
+      "Large bulbs also gave the highest daughter bulb production, bulb size, and bulb yield per plant and per hectare, while small bulbs produced the lowest values across most measured parameters."
+    ],
+    "research_gaps": [
+      "The abstract does not report statistical test results, effect sizes, replication, or significance levels, limiting confidence in the strength of the observed differences.",
+      "The study appears limited to one cultivar (Single) and one subtropical growing environment, so performance across other cultivars, soils, and agroecological zones remains uncertain.",
+      "No economic analysis is provided on the trade-off between the higher cost of large planting bulbs and the additional revenue from greater flower and bulb yield."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a graded premium tuberose planting-bulb product line that supplies certified large-sized bulbs (2.6-3.0 cm) to commercial flower growers to improve spike yield, bulb multiplication, and field uniformity.",
+        "target_customers": "Commercial tuberose growers, cut-flower farmers, nursery operators, and floriculture entrepreneurs in Bangladesh and similar subtropical markets",
+        "revenue_model": "Product sale of size-graded bulbs at premium pricing, plus repeat seasonal sales and wholesale contracts with nurseries and growers",
+        "tech_stack_needed": "Bulb grading equipment, nursery propagation system, quality control protocols, storage infrastructure, packaging and traceability system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer floriculture production advisory services that help growers optimize bulb selection, planting density, and propagation planning based on bulb size to maximize flower and daughter bulb yields.",
+        "target_customers": "Floriculture farms, agricultural extension agencies, input dealers, and NGO-led horticulture programs",
+        "revenue_model": "Consulting fees, training contracts, farm advisory packages, and institutional extension service agreements",
+        "tech_stack_needed": "Field protocols, training materials, farm record templates, mobile advisory channel, simple decision-support tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a grower training program on bulb grading, mother-bulb selection, and tuberose propagation management to increase cut-flower productivity and planting material quality.",
+        "target_customers": "Smallholder flower farmers, youth agripreneurs, women-led nursery businesses, and agricultural training institutes",
+        "revenue_model": "Per-trainee fees, sponsored training by development projects, certification fees, and bundled sale with planting bulbs",
+        "tech_stack_needed": "Training curriculum, demonstration plots, visual grading guides, extension videos, and nursery management SOPs",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Build a low-cost bulb grading and inventory tool for nurseries that standardizes bulb diameter classes and predicts likely flowering and bulb-production performance from planting stock size.",
+        "target_customers": "Floriculture nurseries, horticulture research stations, and commercial bulb multipliers",
+        "revenue_model": "Device sale, software subscription for inventory and grading records, and service contracts",
+        "tech_stack_needed": "Digital calipers or imaging-based measurement, mobile app, inventory database, analytics dashboard, barcode or QR traceability",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial tuberose flower growers supplying urban wholesale flower markets",
+      "Nursery operators and bulb propagators producing planting material for floriculture farms",
+      "Agricultural extension programs, NGOs, and training institutes supporting high-value horticulture enterprises"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the finding into a certified size-graded tuberose bulb supply business focused on large mother bulbs for cv. Single, supported by nursery multiplication and quality assurance. Pairing bulb sales with grower guidance on grading and crop management would create a practical, revenue-generating floriculture input service.",
+    "bangladesh_context": "The findings are directly relevant to Bangladesh's expanding floriculture sector, where higher-yielding tuberose production can improve returns for growers serving domestic flower markets. In Bangladesh, a reliable supply of graded, high-quality planting bulbs could strengthen nursery businesses, improve field uniformity, and support commercialization of high-value horticulture in peri-urban and rural production zones.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:09.453860+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2004198186",
+    "title": "Morphological Features Growth and Development of Dendrobium sp. Orchid as Influenced by Nutrient Spray",
+    "year": 2012,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v5i1.11598",
+    "citations": 8,
+    "authors": [
+      "M. H. Kabir",
+      "MG Mortuza",
+      "M. Shaiful Islam"
+    ],
+    "keywords": [
+      "Leaf area index",
+      "Dendrobium",
+      "Horticulture",
+      "Specific leaf area",
+      "Nutrient",
+      "Biology",
+      "Potassium",
+      "Leaf size",
+      "Cultivar",
+      "Phosphorus",
+      "Agronomy",
+      "Botany",
+      "Chemistry",
+      "Photosynthesis",
+      "Ecology"
+    ],
+    "summary": "This study evaluated how different foliar nutrient spray formulations affected morphological and growth traits in three Dendrobium orchid cultivars: Red Bull, Kasim Gold, and White 5 N. The results showed clear cultivar-specific responses and indicated that a lower nitrogen with higher phosphorus and potassium formulation (10:25:30) improved most leaf-related traits, while a higher nitrogen and lower potassium formulation (15:20:20) produced the greatest plant height and stem diameter.",
+    "methodology": "The research was a controlled horticultural experiment comparing three Dendrobium cultivars under different foliar nutrient spray treatments defined by N:P:K ratios. Morphophysiological and growth traits were measured across treatments, including plant height, leaf length, leaf width, leaf number, leaf area, total leaf area, leaf area index, specific leaf area, and stem diameter, to assess varietal and nutrient-response differences.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Dendrobium Red Bull had the highest plant height, leaf length, leaf area, and stem diameter among the tested cultivars.",
+      "Dendrobium White 5 N performed best for leaf number and total leaf area, while D. Kasim Gold was superior for leaf area index and leaf width.",
+      "The N:P:K 10:25:30 spray gave the strongest improvement in leaf-related traits, whereas N:P:K 15:20:20 maximized plant height and stem diameter."
+    ],
+    "research_gaps": [
+      "The abstract does not report flower yield, spike quality, vase life, or market-grade ornamental traits, limiting direct commercial recommendations for floriculture.",
+      "No statistical methods, replication details, treatment frequency, or environmental control conditions are described in the abstract, making it difficult to judge robustness and reproducibility.",
+      "The study focuses on short-term morphological responses and does not address economic optimization, nutrient-use efficiency, or performance under commercial greenhouse conditions in different seasons."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop cultivar-specific foliar nutrient spray formulations for commercial Dendrobium growers, with one formula optimized for vegetative leaf expansion and another for structural growth. The value proposition is improved nursery uniformity, faster growth, and better crop management for orchid production.",
+        "target_customers": "Commercial orchid nurseries, ornamental plant growers, greenhouse operators, and tissue-culture hardening facilities in Bangladesh and South Asia",
+        "revenue_model": "Product sales through agro-input distributors and direct B2B supply contracts with nurseries",
+        "tech_stack_needed": "Fertilizer formulation capability, foliar spray manufacturing, agronomic validation trials, labeling and dosage protocol development, distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer greenhouse nutrient management advisory services for orchid farms using cultivar-specific spray schedules based on vegetative growth targets. The service would help growers reduce trial-and-error fertilization and standardize production quality.",
+        "target_customers": "Mid-size and large ornamental horticulture farms, urban rooftop nurseries, and export-oriented orchid producers",
+        "revenue_model": "Consulting fees, seasonal advisory retainers, and on-site training packages",
+        "tech_stack_needed": "Crop protocol database, field assessment templates, mobile reporting tools, nutrient scheduling guides",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a practical training program for orchid growers on foliar nutrition, cultivar selection, and growth-stage nutrient scheduling using the study's findings as a baseline. This would target growers transitioning from hobbyist to commercial orchid production.",
+        "target_customers": "Small nursery owners, horticulture entrepreneurs, agricultural extension agencies, and vocational training institutes",
+        "revenue_model": "Course fees, institutional training contracts, and sponsored workshops by input suppliers",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed nutrient guides, video modules, extension partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a crop advisory platform for ornamental plant growers that recommends nutrient spray recipes by cultivar and growth objective such as maximizing leaf area or stem thickness. The platform could later expand to other high-value floriculture crops.",
+        "target_customers": "Commercial nurseries, agronomists, input retailers, and organized floriculture producers",
+        "revenue_model": "Subscription, premium advisory modules, and enterprise licensing for nursery chains",
+        "tech_stack_needed": "Mobile/web app, cultivar-treatment database, rule-based recommendation engine, user data dashboard, multilingual interface",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Dendrobium orchid nurseries producing ornamental plants for domestic retail and landscaping markets",
+      "Greenhouse and shade-house operators managing high-value flowering and foliage ornamentals in peri-urban Bangladesh",
+      "Agro-input companies and specialty fertilizer distributors seeking evidence-based products for floriculture growers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the nutrient-response findings into cultivar-targeted foliar fertilizer products and associated application protocols for commercial orchid nurseries. Small-scale validation in local greenhouses, followed by branded input sales and technical advisory support, would enable rapid commercialization.",
+    "bangladesh_context": "Bangladesh has growing demand for high-value ornamental horticulture in urban and peri-urban markets, making Dendrobium production a viable niche for nurseries and agri-entrepreneurs. This research is relevant because locally optimized nutrient spray protocols can improve production efficiency and reduce dependence on imported cultivation practices not tailored to Bangladeshi conditions.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:09.921616+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4381058247",
+    "title": "Effects of Plant Spacing and Indole-3-Acetic Acid on Vegetative Growth, Flowering and Yield Features of Gladiolus (&amp;lt;i&amp;gt;Gladiolus palustris&amp;lt;/i&amp;gt;)",
+    "year": 2023,
+    "journal": "American Journal of Plant Biology",
+    "doi": "https://doi.org/10.11648/j.ajpb.20230801.13",
+    "citations": 1,
+    "authors": [
+      "Md Imran Hossain",
+      "Md. Rezaul Karim",
+      "Md. Alamin",
+      "Md. Rashed Sarker",
+      "Fakhar Uddin Talukder"
+    ],
+    "keywords": [
+      "Gladiolus",
+      "Corm",
+      "Yield (engineering)",
+      "Randomized block design",
+      "Gibberellic acid",
+      "Horticulture",
+      "Vegetative reproduction",
+      "Botany",
+      "Chemistry",
+      "Biology",
+      "Physics"
+    ],
+    "summary": "This study evaluated how plant spacing and indole-3-acetic acid (IAA) concentration affect growth, flowering, and propagule yield of gladiolus under field conditions at Bangladesh Agricultural University. The best overall performance came from wider spacing (25 cm x 25 cm) combined with 150 ppm IAA, which improved plant height, flower yield, corm yield, and cormel production compared with the other tested treatments.",
+    "methodology": "A field experiment was conducted at the Horticulture Farm of Bangladesh Agricultural University, Mymensingh, from November 2020 to April 2021. The study used a two-factor treatment structure: three plant spacings (15 cm x 25 cm, 20 cm x 25 cm, and 25 cm x 25 cm) and three IAA concentrations (0, 100, and 150 ppm). Treatments were arranged in a Randomized Complete Block Design with three replications. Vegetative growth, flowering traits, and yield attributes including flower yield, corm yield, cormel yield, corm diameter, and cormel weight per plant were measured and compared across single-factor and combined treatments.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Indole-3-acetic acid (IAA) treatment"
+      ]
+    },
+    "findings": [
+      "Among spacing treatments, 25 cm x 25 cm produced the best performance for plant height (69.88 cm), flower yield (162.22 t ha^-1), corm yield (15.65 t ha^-1), and cormel yield (14.32 t ha^-1).",
+      "Among IAA treatments, 150 ppm IAA gave the highest plant height (68.51 cm), flower yield (162.67 t ha^-1), corm yield (15.57 t ha^-1), and cormel yield (13.93 t ha^-1).",
+      "The combined treatment of 25 cm x 25 cm spacing with 150 ppm IAA was the best overall, producing the highest plant height (70.73 cm), flower yield (166.67 t ha^-1), corm diameter (7 cm), and cormel weight per plant (81.87 g)."
+    ],
+    "research_gaps": [
+      "The study was conducted at a single location and in one growing season, so treatment performance across different agro-ecological zones and years remains unverified.",
+      "Only three spacing levels and three IAA concentrations were tested, leaving the economic optimum and potentially better intermediate or higher-response combinations unexplored.",
+      "The abstract does not report postharvest flower quality, vase life, cost-benefit analysis, or farmer-scale feasibility, which are critical for commercial floriculture adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A gladiolus production package combining a calibrated 150 ppm IAA input, application protocol, and spacing-based cultivation guide for commercial cut-flower growers to increase flower and corm yield.",
+        "target_customers": "Commercial flower growers, nursery operators, and bulb/corm producers in Bangladesh, especially around Mymensingh, Jessore, Savar, and peri-urban floriculture clusters",
+        "revenue_model": "Product sale of plant growth regulator packs bundled with agronomy guide; distributor and retailer margins through agri-input channels",
+        "tech_stack_needed": "IAA formulation or soluble concentrate, dosing and mixing instructions, printed or mobile cultivation protocol, demonstration plots, extension support",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A floriculture training and advisory program teaching optimal spacing and hormone use for gladiolus to improve cut-flower yield and propagation material production.",
+        "target_customers": "Small and medium floriculture farmers, agricultural extension officers, NGO livelihood programs, and horticulture students",
+        "revenue_model": "Training fees, sponsored workshops, institutional contracts with NGOs and government projects",
+        "tech_stack_needed": "Training curriculum, field demo modules, agronomy decision sheets, video content, simple record-keeping tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A crop management app for cut-flower growers that recommends spacing, plant growth regulator dosage, application timing, and yield tracking for gladiolus and similar ornamental crops.",
+        "target_customers": "Commercial ornamental growers, nursery businesses, contract growers, and agri-retail advisory networks",
+        "revenue_model": "Freemium subscription, premium advisory features, input marketplace commissions, enterprise licensing to nurseries and extension agencies",
+        "tech_stack_needed": "Mobile app, agronomy rules engine, treatment calculator for ppm preparation, farm logbook, local language interface, analytics dashboard",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Specialized floriculture yield-optimization consulting for farms transitioning into high-value gladiolus production using scientifically validated spacing and hormone protocols.",
+        "target_customers": "Large flower farms, institutional nurseries, agri-entrepreneurs, and investors entering ornamental horticulture",
+        "revenue_model": "Consulting fee, seasonal agronomy contracts, on-farm optimization audits",
+        "tech_stack_needed": "Field diagnostic protocols, treatment planning templates, yield benchmarking tools, farm performance database",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gladiolus and cut-flower growers seeking higher yield per hectare and better propagation output",
+      "Nursery and planting-material producers focused on corm and cormel multiplication for resale",
+      "Agricultural extension organizations, horticulture departments, and NGOs promoting income-generating floriculture enterprises"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the validated treatment combination into a standardized gladiolus cultivation package: 25 cm x 25 cm spacing plus 150 ppm IAA, sold with application instructions and farmer training. This can be piloted through nurseries and input dealers, then expanded into a broader floriculture advisory or digital decision-support service.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because it was conducted at BAU, Mymensingh under local field conditions, making the recommendations immediately useful for domestic floriculture production systems. For Bangladesh's growing flower market, improving gladiolus flower and corm yield can raise farmer income, strengthen local planting-material supply, and support diversification beyond staple crops.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:10.296025+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3072129664",
+    "title": "Tissue culture of Phalaenopsis: present status and future prospects",
+    "year": 2020,
+    "journal": "Journal of Advanced Biotechnology and Experimental Therapeutics",
+    "doi": "https://doi.org/10.5455/jabet.2020.d135",
+    "citations": 16,
+    "authors": [
+      "Khadiza Khatun",
+      "Ujjal Kumar Nath",
+      "Md. Shafikur Rahman"
+    ],
+    "keywords": [
+      "Phalaenopsis",
+      "Biology",
+      "Botany"
+    ],
+    "summary": "This paper reviews the current status of tissue culture-based propagation and improvement of Phalaenopsis, a high-value orchid that is difficult to multiply efficiently through conventional breeding because of delayed flowering and inconsistent floral traits. It highlights that in vitro techniques are essential for mass propagation, somaclonal variant selection, industrial production, and ex situ conservation, while emphasizing persistent challenges such as phenolic exudation, unstable regeneration, somaclonal variation, and low field survival of regenerated plantlets.",
+    "methodology": "Narrative literature review of existing in vitro propagation and tissue culture methods for Phalaenopsis, focusing on regeneration from vegetative explants, somaclonal variation-based improvement, and constraints affecting commercial-scale micropropagation and acclimatization.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "tissue culture",
+        "in vitro propagation",
+        "somaclonal variant selection",
+        "ex situ conservation"
+      ]
+    },
+    "findings": [
+      "Conventional breeding is inefficient for Phalaenopsis improvement and multiplication because flowering is delayed and flower characteristics are uneven.",
+      "Tissue culture is the primary enabling technology for large-scale propagation and for generating/selecting useful somaclonal variants in Phalaenopsis.",
+      "Commercial application is constrained by phenolic compound production in culture, instability in regeneration, somaclonal variation, and poor field recovery or acclimatization of regenerated plantlets."
+    ],
+    "research_gaps": [
+      "Stable and reproducible regeneration protocols for Phalaenopsis are still lacking across explant types and culture conditions.",
+      "Current tissue culture systems do not adequately control phenolic exudation and unintended somaclonal variation during propagation.",
+      "More effective acclimatization and post-lab recovery protocols are needed to improve survival and performance of regenerated plantlets under field or nursery conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial Phalaenopsis micropropagated plantlet production system supplying uniform, disease-free orchid clones to ornamental nurseries, greenhouse growers, and export flower businesses.",
+        "target_customers": "Commercial orchid nurseries, ornamental plant growers, greenhouse operators, cut-flower exporters, urban landscaping firms",
+        "revenue_model": "Sale of tissue-cultured plantlets and premium elite clones under contract propagation agreements",
+        "tech_stack_needed": "Plant tissue culture laboratory, sterile culture rooms, growth media optimization, mother stock management, acclimatization greenhouse, nursery distribution chain",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Standardized Phalaenopsis tissue culture starter kits containing optimized media formulations, explant preparation protocols, and contamination/phenolic management reagents for academic and commercial labs.",
+        "target_customers": "University plant biotechnology labs, private plant tissue culture labs, horticulture training institutes, orchid startups",
+        "revenue_model": "Product sale plus recurring consumables sales",
+        "tech_stack_needed": "Media formulation capability, reagent packaging, SOP documentation, QC testing, cold-chain or controlled storage logistics",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Commercial micropropagation process optimization service for orchid producers to reduce somaclonal variation, improve regeneration consistency, and raise acclimatization success rates.",
+        "target_customers": "Orchid nurseries, floriculture companies, tissue culture enterprises, agricultural biotech incubators",
+        "revenue_model": "Consulting fees, lab audit contracts, protocol licensing, training packages",
+        "tech_stack_needed": "Tissue culture expertise, protocol benchmarking tools, nursery performance tracking, greenhouse acclimatization systems",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on workforce training program in orchid micropropagation and hardening techniques for floriculture entrepreneurs and agricultural extension providers.",
+        "target_customers": "Aspiring floriculture entrepreneurs, vocational institutes, government horticulture departments, NGO livelihood programs",
+        "revenue_model": "Course fees, institutional training contracts, certification fees",
+        "tech_stack_needed": "Training lab, demonstration greenhouse, SOP manuals, audiovisual course content, starter culture materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Development and licensing of proprietary high-survival, low-variation Phalaenopsis regeneration protocols or elite ornamental clones to nurseries and floriculture companies.",
+        "target_customers": "Large-scale orchid propagators, ornamental breeding companies, export-focused floriculture firms",
+        "revenue_model": "Licensing fees, royalty on propagated plants, exclusive regional agreements",
+        "tech_stack_needed": "Validated propagation protocol, cultivar performance testing, IP protection strategy, quality assurance framework",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial orchid nurseries seeking uniform, fast-multiplying planting material for potted plant and cut-flower markets",
+      "Floriculture exporters and greenhouse ornamental producers needing reliable clonal propagation of premium Phalaenopsis varieties",
+      "University, government, and private plant biotechnology laboratories working on orchid conservation, propagation, and variety development"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the reviewed in vitro propagation knowledge into a standardized commercial micropropagation protocol for elite Phalaenopsis lines, followed by nursery-scale acclimatization and sale of uniform plantlets to floriculture growers. Value increases further if the protocol specifically reduces phenolic damage and field loss, since those are the main barriers to profitable scale-up identified in the paper.",
+    "bangladesh_context": "Bangladesh has growing interest in high-value horticulture and ornamental plants, and localized Phalaenopsis tissue culture production could reduce dependence on imported orchids while supporting nursery entrepreneurship and urban floriculture markets. The research is also relevant for ex situ conservation and for building domestic plant tissue culture capacity that can be extended to other commercially important horticultural species.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:10.908836+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2795075966",
+    "title": "Integrated management of fusarium wilt of gladiolus",
+    "year": 2018,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v43i1.36155",
+    "citations": 0,
+    "authors": [
+      "L. Yasmin",
+      "MA Ali",
+      "FN Khan"
+    ],
+    "keywords": [
+      "Corm",
+      "Gladiolus",
+      "Sowing",
+      "Fusarium wilt",
+      "Biology",
+      "Fusarium oxysporum",
+      "Horticulture",
+      "Agronomy"
+    ],
+    "summary": "This study evaluated integrated treatment combinations to manage Fusarium wilt of gladiolus under naturally infested field conditions in Bangladesh. The most effective approach combined Bavistin-treated corms, poultry refuse applied before sowing, and Bavistin soil drenching, which reduced wilt incidence and improved germination, flower quality, and corm/cormel yield.",
+    "methodology": "Field experiment conducted at the Horticulture Research Centre, Bangladesh Agricultural Research Institute, Gazipur during 2011-2013 using a randomized complete block (RCB) design with four replications. Seven management components—chemical corm treatment, hot water treatment, poultry refuse, mustard oil cake, bio-pesticide, and soil drenching—were tested in nine integrated treatment combinations against Fusarium oxysporum f. sp. gladioli under naturally infested field conditions, with evaluation of disease incidence, germination, spike traits, flower stick production, and corm/cormel yield.",
+    "statistical_analysis": {
+      "methods": [
+        "RCB design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Hot water treatment",
+        "Soil drenching"
+      ]
+    },
+    "findings": [
+      "Corm treatment with Bavistin at 0.1% for 15 minutes plus poultry refuse at 5 t/ha applied 25 days before sowing plus Bavistin at 0.1% as soil drenching at 45 days after sowing was the best integrated treatment for suppressing Fusarium wilt.",
+      "The best treatment also produced the highest germination, spike length, rachis length, number of florets per spike, flower stick yield, and corm and cormel yield.",
+      "Two other effective alternatives were Bavistin corm treatment combined with either mustard oil cake at 600 kg/ha or bio-pesticide at 64 kg/ha, followed by Bavistin soil drenching, both of which improved disease control and production traits."
+    ],
+    "research_gaps": [
+      "The abstract does not report the magnitude of disease reduction or yield gains for each treatment combination, limiting economic decision-making.",
+      "The study was conducted at a single research location under naturally infested conditions, so multi-location validation across Bangladesh's agro-ecological zones is needed.",
+      "No cost-benefit, residue, or environmental safety assessment was provided for repeated Bavistin-based integrated management."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a packaged integrated gladiolus wilt-management input bundle containing corm-treatment fungicide dosage guidance, poultry-refuse-based soil amendment protocol, and timed drenching instructions for commercial flower growers in Bangladesh.",
+        "target_customers": "Commercial gladiolus growers, ornamental flower nurseries, and cut-flower producers in Gazipur, Jashore, Savar, and other floriculture hubs in Bangladesh",
+        "revenue_model": "Product sale through agro-dealers and nursery networks, with bundled seasonal treatment kits and extension support",
+        "tech_stack_needed": "Formulated fungicide supply chain, standardized organic amendment package, printed dosing protocol, farmer advisory materials, distribution through agri-input retailers",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer a floriculture disease-management training service focused on integrated Fusarium wilt control in gladiolus, including corm sanitation, pre-sowing soil amendment timing, and drenching schedules.",
+        "target_customers": "Flower growers' associations, horticulture extension agencies, BARI-linked demonstration farms, and private nursery operators",
+        "revenue_model": "Per-training fee, institutional contracts, and donor-funded farmer field school programs",
+        "tech_stack_needed": "Curriculum content, demonstration plots, field diagnostic guides, trainer network, scheduling and outreach tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide crop-health advisory services for ornamental farms to diagnose wilt risk and prescribe integrated treatment combinations tailored to local soil infestation and input availability.",
+        "target_customers": "Mid-size and large floriculture farms, export-oriented cut-flower producers, and commercial bulb/corm producers",
+        "revenue_model": "Seasonal consulting contracts, field visit fees, and premium advisory subscriptions",
+        "tech_stack_needed": "Field scouting protocols, disease diagnosis capability, treatment decision charts, mobile communication tools, farm record templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a standardized field trial kit for ornamental disease management screening that allows nurseries, agri-input firms, and research stations to compare fungicide-organic-biopesticide combinations against Fusarium wilt.",
+        "target_customers": "Agricultural research institutes, agrochemical companies, biopesticide developers, and horticulture universities",
+        "revenue_model": "Kit sales, contract trial services, and institutional licensing",
+        "tech_stack_needed": "Protocol manuals, disease scoring sheets, treatment application tools, data collection templates, optional digital trial-recording app",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gladiolus and cut-flower growers facing Fusarium wilt losses in Bangladesh",
+      "Ornamental plant nurseries and corm producers seeking better planting material survival and flower quality",
+      "Government and private horticulture extension providers supporting disease management in floriculture"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the top-performing integrated treatment into a validated commercial crop-protection package for gladiolus growers, combining corm treatment, pre-sowing soil amendment, and timed drenching with clear application protocols. Field demonstrations and ROI data from Bangladesh floriculture clusters would support adoption through agro-input dealers and extension channels.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because gladiolus is an important high-value floriculture crop and Fusarium wilt directly reduces marketable flower sticks and planting material quality. A locally validated integrated management package fits Bangladesh's small-to-medium horticulture systems, where combining fungicide use with low-cost organic amendments like poultry refuse or mustard oil cake can improve adoption and profitability.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:11.219660+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2562123416",
+    "title": "Use of organic amendment for management of fusarium wilt of gladiolus",
+    "year": 2016,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v41i4.30700",
+    "citations": 1,
+    "authors": [
+      "L. Yasmin",
+      "MA Ali"
+    ],
+    "keywords": [
+      "Compost",
+      "Corm",
+      "Gladiolus",
+      "Biology",
+      "Horticulture",
+      "Fusarium oxysporum",
+      "Fusarium wilt",
+      "Agronomy"
+    ],
+    "summary": "This field study evaluated several organic soil amendments for controlling Fusarium wilt of gladiolus under Bangladesh conditions and for improving flower and corm production. Poultry refuse performed best, strongly suppressing disease and producing the highest germination, spike quality, flower stick production, corm yield, and cormel yield, while mustard oil cake, BARI Trico-compost, and Sesbania rostrata compost also showed beneficial effects.",
+    "methodology": "A multi-year field experiment was conducted at the Horticulture Research Centre of Bangladesh Agricultural Research Institute, Joydebpur, Gazipur, during 2009-2011 using a randomized complete block (RCB) design with four replications. Eight organic soil amendment treatments, including poultry refuse, mustard oil cake, Sesbania rostrata, municipal waste compost, BARI Trico-compost, and leachate, were applied under field conditions to assess their effectiveness against Fusarium oxysporum f. sp. gladioli. Agronomic and disease-related performance indicators included germination, spike length, rachis length, florets per spike, flower sticks per plot, corms per plot, and cormel yield per hectare.",
+    "statistical_analysis": {
+      "methods": [
+        "RCB design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Poultry refuse was the most effective organic amendment for suppressing Fusarium wilt of gladiolus under field conditions.",
+      "Plots treated with poultry refuse achieved the highest germination rate (99.98%) and superior floral traits including spike length (73.90 cm), rachis length (43.70 cm), and florets per spike (12.63).",
+      "Poultry refuse also produced the highest output metrics, including flower sticks per plot (38.75), corms per plot (60.23), and cormel yield (2.51 t ha-1), while mustard oil cake, BARI Trico-compost, and Sesbania rostrata compost were also effective alternatives."
+    ],
+    "research_gaps": [
+      "The abstract does not report quantitative disease incidence or severity reduction values for each amendment, limiting direct comparison of disease suppression efficiency.",
+      "Economic analysis of amendment costs, availability, and return on investment for commercial gladiolus growers is not provided.",
+      "The study appears limited to one research location and does not address performance across different soils, seasons, or pathogen pressure levels in other production areas."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A standardized poultry-refuse-based soil amendment product formulated specifically for Fusarium wilt suppression in gladiolus and other bulbous ornamentals, marketed as a disease-management and yield-enhancement input for commercial flower growers.",
+        "target_customers": "Commercial gladiolus growers, ornamental nurseries, bulb producers, and floriculture input dealers in Bangladesh",
+        "revenue_model": "Product sale through agri-input distributors and nursery channels",
+        "tech_stack_needed": "Composting and pathogen-safe processing system, nutrient and moisture standardization, packaging, field validation data, extension-ready application guidelines",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated floriculture soil-health advisory service that recommends crop-specific organic amendment programs for managing soil-borne diseases like Fusarium wilt in gladiolus production.",
+        "target_customers": "Medium-to-large floriculture farms, horticulture entrepreneurs, and institutional nurseries",
+        "revenue_model": "Consulting fee, seasonal advisory contract, and bundled input recommendation services",
+        "tech_stack_needed": "Field diagnostic protocols, agronomy decision guides, grower training materials, and performance monitoring tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Grower training modules on organic amendment-based management of Fusarium wilt for floriculture clusters, emphasizing poultry refuse, mustard oil cake, and Trico-compost application practices.",
+        "target_customers": "Farmer groups, nursery operators, extension agencies, and NGOs working in horticulture",
+        "revenue_model": "Training fees, institutional contracts, and donor-supported capacity-building programs",
+        "tech_stack_needed": "Demonstration plots, printed and digital agronomy guides, trainer network, and simple monitoring templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensing a validated amendment recipe or branded bio-organic soil treatment package combining organic waste inputs and application protocols for wilt-prone ornamental crops.",
+        "target_customers": "Agri-input manufacturers, compost producers, and horticultural supply companies",
+        "revenue_model": "Licensing fees, royalty on product sales, and co-branding agreements",
+        "tech_stack_needed": "Formulation know-how, quality-control protocol, replicated efficacy trials, branding, and regulatory registration support",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gladiolus and cut-flower producers in peri-urban and intensive horticulture zones of Bangladesh",
+      "Ornamental plant nurseries and bulb/corm propagation enterprises seeking disease management inputs",
+      "Agricultural input companies and compost manufacturers looking to develop specialty floriculture products"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the highest-performing treatment, poultry refuse, into a standardized, pathogen-safe commercial organic amendment for gladiolus growers, supported by dosage guidelines and demonstration trial data. Partnering with compost producers and floriculture extension networks in Bangladesh would enable pilot sales and adoption in wilt-prone production areas.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because the trial was conducted at BARI under local field conditions and addresses a practical disease constraint in high-value floriculture. Bangladesh has growing demand for safer, locally sourced agricultural inputs, so converting poultry waste and other organic materials into validated disease-suppressive products could support both flower-sector profitability and circular waste management.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:11.847427+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7128548769",
+    "title": "Exploring Marketing System and Margins of Rose in Jessore and Dhaka, Bangladesh",
+    "year": 2026,
+    "journal": "Asian Journal of Economics Business and Accounting",
+    "doi": "https://doi.org/10.9734/ajeba/2026/v26i22170",
+    "citations": 0,
+    "authors": [
+      "Tahmina Mostafa Konica",
+      "M. Moniruzzaman",
+      "SK Raha"
+    ],
+    "keywords": [
+      "Product (mathematics)",
+      "Margin (machine learning)",
+      "Rose (mathematics)",
+      "Multistage sampling",
+      "Intermediary",
+      "Marketing channel",
+      "Space (punctuation)"
+    ],
+    "summary": "This study examined how roses are marketed from production areas in Jessore to consumer markets in Dhaka, and compared marketing costs and margins across different market actors. It found that the rose trade uses relatively few channels in the producing area but many more in Dhaka, with Dhaka retailers earning the highest profits and retailers generally capturing the largest net marketing margins due to product handling and direct consumer sales.",
+    "methodology": "The research used a primary field survey based on face-to-face interviews in Gadkhali, Jessore, and Dhaka city. Data were collected from 20 rose farmers and 25 intermediaries, including local traders, retailers, and wholesaler-cum-retailers. Purposeful sampling was used to select rose growers, and convenience sampling was used to select dealers. The study analyzed marketing channels, actor-wise marketing costs, margins, and reported operational constraints in the rose marketing system.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Only 2 marketing channels were identified in the rose-producing surplus area, while 10 marketing channels were identified in Dhaka city, indicating a more complex downstream distribution system.",
+      "Retailers bore different marketing costs by location, with per-hundred-rose costs of Tk. 12.82 in Gadkhali, Tk. 27.48 in Jessore, and Tk. 90.68 in Dhaka; wholesaler-cum-retailers had the lowest reported total marketing cost at Tk. 4.54 per hundred roses.",
+      "Retailers earned the largest net marketing margins because they modified or presented the product for final consumers, and Dhaka retailers consistently earned higher profits than retailers in Gadkhali or Jessore; wholesalers and retailers had the lowest cited margin figure of Tk. 25.31."
+    ],
+    "research_gaps": [
+      "The sample size was small and geographically limited to Gadkhali, Jessore, and Dhaka, which may reduce generalizability across Bangladesh's flower markets.",
+      "The study relied on cross-sectional interview data and did not capture seasonal variation, festival-driven demand spikes, or longer-term price volatility in rose marketing.",
+      "The paper identified marketing problems such as inadequate shop space, demand fluctuation, strikes/hartals, and social issues, but did not test interventions such as cold chain logistics, digital trading, or coordinated market information systems."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Marketplace",
+        "idea": "A digital B2B rose trading marketplace linking Jessore growers and local traders with Dhaka retailers, enabling transparent daily pricing, order aggregation, and direct negotiation to reduce intermediary inefficiencies and improve producer realization.",
+        "target_customers": "Rose growers in Gadkhali/Jhikargachha, flower traders in Jessore, Dhaka-based retailers, event decorators, and urban flower shop owners",
+        "revenue_model": "Transaction commission on orders, premium seller listings, and subscription fees for bulk buyers needing regular supply",
+        "tech_stack_needed": "Mobile app, web marketplace, SMS/WhatsApp order alerts, price dashboard, digital payment integration, buyer-seller matching engine, logistics coordination module",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A daily flower market intelligence service providing location-specific rose prices, margin benchmarks, and demand forecasts for Jessore and Dhaka markets to help growers and traders plan harvest and sales timing.",
+        "target_customers": "Commercial flower growers, trader associations, wholesalers, retailers, agricultural extension actors, and microfinance institutions serving horticulture businesses",
+        "revenue_model": "Monthly subscription, institutional data license, and sponsored analytics reports",
+        "tech_stack_needed": "Data collection app, cloud database, SMS broadcast system, analytics dashboard, simple forecasting tools, market reporting workflow",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A flower supply-chain optimization advisory service for retailers and trader groups focused on reducing spoilage, improving shop-space utilization, and increasing margins in high-cost urban markets like Dhaka.",
+        "target_customers": "Dhaka flower retailers, wholesaler-cum-retailers, florist chains, and flower market cooperatives",
+        "revenue_model": "Consulting fee, training packages, and retainer-based operational improvement contracts",
+        "tech_stack_needed": "Operational audit toolkit, inventory and cost-tracking templates, training materials, basic POS/inventory software recommendations",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost rose handling and display kits including transport-friendly packaging, hydration materials, and compact display solutions to reduce damage and improve presentation for retailers with limited shop space.",
+        "target_customers": "Small flower retailers in Dhaka, Jessore, and Gadkhali; itinerant flower sellers; florists",
+        "revenue_model": "Direct product sales through wholesalers, retailer bundles, and distributor partnerships",
+        "tech_stack_needed": "Packaging materials, simple preservation inputs, compact display hardware, distribution network",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical training program for rose growers and intermediaries on post-harvest handling, urban retailing, pricing strategy, and channel selection to improve profitability across the chain.",
+        "target_customers": "Rose farmers in Jessore, local traders, retailers, cooperative leaders, and NGO livelihood programs",
+        "revenue_model": "Per-trainee fees, NGO/government-sponsored training contracts, and bundled advisory services",
+        "tech_stack_needed": "Training curriculum, demonstration materials, mobile learning content, field trainer network",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rose growers in Gadkhali union and Jhikargachha Upazila who need better market access and price realization",
+      "Dhaka city flower retailers and wholesaler-cum-retailers facing high marketing costs and demand fluctuations",
+      "Event decorators, florists, and urban institutional flower buyers that need reliable rose supply at predictable prices"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is a digital rose trading and price-information platform built around the specific Jessore-to-Dhaka supply chain mapped in the study. By digitizing market channels, publishing daily prices and margins, and coordinating orders between growers, traders, and Dhaka retailers, the research can be converted into a revenue-generating marketplace and data service.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because Jessore, especially the Gadkhali area, is a major flower-producing hub supplying dense urban markets like Dhaka where margins and costs differ sharply across intermediaries. In Bangladesh's fragmented horticultural trade environment, tools that reduce dependence on opaque intermediary chains, improve urban retail efficiency, and mitigate disruption from hartals and demand shocks could have strong market uptake.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:11.870995+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4392711875",
+    "title": "Evaluation of cultivated gladiolus varieties of Bangladesh and radio sensitivity test for varietal improvement",
+    "year": 2024,
+    "journal": "Bangladesh Journal of Nuclear Agriculture",
+    "doi": "https://doi.org/10.3329/bjnag.v37i2.71779",
+    "citations": 0,
+    "authors": [
+      "N Akhther",
+      "Md. Rafiqul Islam",
+      "MK Hassan"
+    ],
+    "keywords": [
+      "Gladiolus",
+      "Sensitivity (control systems)",
+      "Horticulture",
+      "Biology",
+      "Geography",
+      "Agronomy",
+      "Engineering"
+    ],
+    "summary": "This study evaluated cultivated gladiolus varieties under Bangladesh field conditions to identify promising cultivars for commercial production and to estimate a suitable gamma irradiation dose for mutation breeding. Red Cascade, White Prosperity, and American Beauty performed strongly on important floral and postharvest traits, and the radio-sensitivity test indicated that 30-40 Gy gamma irradiation is the most suitable range for inducing useful mutations in gladiolus.",
+    "methodology": "A field evaluation trial was conducted at the Nalitabari Sub-station of BINA, Sherpur from November 2019 to May 2020. Multiple cultivated gladiolus varieties were characterized and compared using morphological, flowering, yield, propagule, and vase-life traits, including plant height, flowering time, leaves per plant, leaf dimensions, spike and rachis length, florets per spike, flower diameter, corm production, corm weight, and vase life. A radio-sensitivity test was also conducted using gamma irradiation to assess germination, survivability, shoot length, and root length in order to determine the LD50 and optimum mutagenic dose for varietal improvement.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "gamma irradiation"
+      ]
+    },
+    "findings": [
+      "White Prosperity produced the tallest plants at 154.2 cm, indicating strong vegetative vigor under Bangladesh conditions.",
+      "Red Cascade showed superior floral performance with the longest leaves at 70.3 cm and the highest number of florets per spike at 17.3, followed closely by White Prosperity with 17.0 florets per spike.",
+      "American Beauty had the longest vase life at 9.3 days, while the radio-sensitivity assessment suggested that 30-40 Gy gamma irradiation is the optimal dose range for inducing useful mutation in gladiolus."
+    ],
+    "research_gaps": [
+      "The abstract does not report statistical significance testing, replication level, or experimental design details, limiting confidence in varietal ranking robustness.",
+      "The study identifies an optimal irradiation range but does not report mutant trait stability, heritability, or performance of subsequent generations needed for breeding commercialization.",
+      "No economic evaluation, disease resistance screening, or multi-location testing across Bangladesh agro-ecological zones is provided, which limits direct market recommendation."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop and commercialize high-performing gladiolus planting material packages centered on Red Cascade, White Prosperity, and American Beauty for Bangladeshi cut-flower growers, combining superior spike quality, floret number, and vase life.",
+        "target_customers": "Commercial flower growers, nursery operators, and cut-flower producers in Jessore, Dhaka peri-urban floriculture belts, and other Bangladesh horticulture clusters",
+        "revenue_model": "Sale of corms/cormels, premium planting kits, and seasonal bulk contracts with growers",
+        "tech_stack_needed": "Corm multiplication system, nursery propagation infrastructure, quality grading protocols, cold-chain aware packaging, and varietal performance database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Offer a mutation-breeding service for ornamental breeders using the identified 30-40 Gy gamma irradiation window to generate novel gladiolus color, spike, and vase-life variants adapted to Bangladesh.",
+        "target_customers": "Public agricultural research institutes, private ornamental breeders, university horticulture departments, and commercial nurseries",
+        "revenue_model": "Fee-for-service irradiation and screening contracts, breeding partnerships, and royalty-sharing on released varieties",
+        "tech_stack_needed": "Gamma irradiation access, controlled propagation facilities, phenotyping protocols, mutation screening workflow, and breeding data management system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Develop mutant or selected gladiolus lines from top-performing varieties and license them as region-specific ornamental cultivars for Bangladesh floriculture markets.",
+        "target_customers": "Private seed and bulb companies, nursery chains, floriculture exporters, and landscape suppliers",
+        "revenue_model": "Licensing fees, royalties per unit of propagated corm, and exclusive regional distribution agreements",
+        "tech_stack_needed": "Plant breeding pipeline, distinctness-uniformity-stability evaluation, propagation scale-up, branding, and cultivar registration support",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gladiolus and cut-flower growers seeking high-yield, market-preferred varieties for domestic flower markets in Bangladesh",
+      "Nursery owners and ornamental planting material suppliers needing reliable, high-performance corm varieties for resale",
+      "Agricultural research institutes and private breeders interested in mutation breeding tools for ornamental crop improvement"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path is to multiply and market the best-performing existing varieties such as Red Cascade, White Prosperity, and American Beauty as premium gladiolus corm products for Bangladesh flower growers. In parallel, the 30-40 Gy irradiation protocol can be used by breeders to create proprietary mutant lines that can later be licensed or sold as differentiated ornamental cultivars.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh's growing floriculture sector because it identifies gladiolus varieties suited to local production conditions and supports domestic planting material development. The mutation-breeding component also aligns with Bangladesh's public agricultural research ecosystem, especially institutions like BINA, which can help reduce dependence on imported ornamental germplasm.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:12.243991+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1992649276",
+    "title": "Profitability of Flower Production and Marketing System of Bangladesh",
+    "year": 2012,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v37i1.11179",
+    "citations": 28,
+    "authors": [
+      "Nusrat Hasan Mou"
+    ],
+    "keywords": [
+      "Profitability index",
+      "Business",
+      "Production (economics)",
+      "Hectare",
+      "Intermediary",
+      "Gross margin",
+      "Agricultural science",
+      "Agricultural economics",
+      "Marketing",
+      "Economics",
+      "Agriculture",
+      "Finance"
+    ],
+    "summary": "This study assessed the profitability of flower cultivation in Bangladesh relative to competing vegetable crops and mapped the flower marketing channels linking producers to Dhaka markets. It found that flower production generated far higher gross margins per hectare than vegetables, but the sector was constrained by weak input supply, limited technical knowledge, poor transport and storage, market instability, and underdeveloped trading infrastructure.",
+    "methodology": "The study used a field-based agricultural economics survey design with stratified random sampling. Primary data were collected from 32 flower farmers in Guptergaon under Phulpur Upazila, Mymensingh district, and from 21 flower market actors including traders, retailers, and wholesalers in different flower trading zones of Dhaka city. The analysis compared profitability of flowers versus vegetables and examined flower value chains, marketing channels, intermediary margins, and production and marketing constraints.",
+    "statistical_analysis": {
+      "methods": [
+        "Stratified random sampling",
+        "Gross margin",
+        "Marketing margin"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Market Information System (MIS)"
+      ]
+    },
+    "findings": [
+      "Flower cultivation was substantially more profitable than competing vegetable crops, with gross margins per hectare of Tk.1,359,824.20 for flowers versus Tk.46,362.14 for vegetables.",
+      "The flower marketing system involved multiple intermediaries, with average marketing margins per 100 flowers of Tk.187.56 for BRAC, Tk.638.39 for wholesaler-cum-retailers, and Tk.689.72 for retailers in Dhaka.",
+      "Major bottlenecks included expensive and insufficient mother stock, high fertilizer and insecticide costs, limited scientific knowledge and training, pest and disease pressure, weak extension services, poor transport and communication, lack of market information, unstructured markets, inadequate storage, and price instability."
+    ],
+    "research_gaps": [
+      "The sample size was small and geographically limited, covering only 32 farmers in one upazila and 21 market actors in Dhaka, which limits national generalizability.",
+      "The abstract does not indicate use of time-series or seasonal price analysis, so volatility, demand fluctuation, and strike-related disruptions were not quantified over time.",
+      "The study identifies value chains and constraints but does not test interventions such as cold storage, digital market information systems, improved planting material supply, or farmer training models."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A floriculture market information and trading platform that delivers daily wholesale and retail flower prices, demand forecasts, buyer matching, and logistics coordination for Bangladesh flower growers and traders.",
+        "target_customers": "Flower farmers in Mymensingh, Jashore, Savar and other floriculture clusters; Dhaka wholesalers and retailers; NGO-supported producer groups",
+        "revenue_model": "Monthly subscription from traders and farmer groups, transaction fees on matched sales, premium analytics packages for large buyers",
+        "tech_stack_needed": "Mobile-first web platform, SMS/USSD alerts, price database, trader onboarding system, simple forecasting model, logistics integration, multilingual dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Commercial propagation and mother stock supply business for high-demand flower varieties to address the shortage and high price of quality planting material.",
+        "target_customers": "Small and medium flower farmers, nursery operators, floriculture cooperatives, agricultural input dealers in Bangladesh",
+        "revenue_model": "Sale of mother stock, cuttings, seedlings, and bundled agronomy support services",
+        "tech_stack_needed": "Nursery infrastructure, propagation facilities, disease-free planting material protocols, distribution network, farmer advisory materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A floriculture extension and postharvest advisory service providing farmer and trader training on pest management, input use efficiency, grading, handling, and market planning.",
+        "target_customers": "Government extension programs, NGOs, SME support projects, flower farmer associations, market intermediaries",
+        "revenue_model": "Training fees, institutional contracts, donor-funded program delivery, certification modules",
+        "tech_stack_needed": "Training curriculum, field demonstration plots, advisory hotline, printed and digital content, expert agronomist network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost decentralized cold storage and transport-cooling solutions for cut flowers to reduce unsold inventory and quality loss in Dhaka-centered supply chains.",
+        "target_customers": "Flower wholesalers, retailers, market committees, producer clusters, logistics operators",
+        "revenue_model": "Equipment sales, lease-to-own financing, maintenance contracts, pay-per-use cold room access",
+        "tech_stack_needed": "Modular cold rooms, insulated crates, temperature monitoring sensors, backup power solutions, maintenance support",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Advisory and implementation support for entrepreneur-friendly SME credit products and floriculture market infrastructure planning based on identified supply chain bottlenecks.",
+        "target_customers": "Government ministries, agricultural banks, microfinance institutions, development agencies, municipal market authorities",
+        "revenue_model": "Consulting retainers, project-based advisory fees, institutional technical assistance contracts",
+        "tech_stack_needed": "Value chain analytics, credit product design tools, market infrastructure assessment framework, stakeholder consultation platform",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and commercial flower farmers in Bangladesh seeking higher-margin alternatives to vegetables",
+      "Flower wholesalers, wholesaler-cum-retailers, and urban retailers operating in Dhaka flower trading zones",
+      "Government agencies, NGOs, and SME finance providers supporting floriculture sector development and rural enterprise growth"
+    ],
+    "funding_opportunities": [
+      "BRAC"
+    ],
+    "research_to_product_pathway": "The clearest pathway is to convert the study's identified market inefficiencies into a floriculture MIS and trading support service for farmers and intermediaries, starting with Dhaka-linked flower clusters. Pairing price intelligence with quality planting material supply and basic postharvest solutions would directly address the highest-value constraints identified in the research.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because it shows floriculture can significantly outperform competing crops on a per-hectare gross margin basis, creating a strong diversification opportunity for peri-urban and rural growers. It also highlights practical sector needs in Bangladesh's market system: extension support, SME-friendly credit, transport and storage infrastructure, and organized market information for Dhaka-centered flower trade.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:12.343938+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3152051669",
+    "title": "Effect of corm size and growth regulators on growth, flowering and quality of gladiolus (Gladiolus grandiflorus L.)",
+    "year": 2018,
+    "journal": "Fundamental and applied agriculture",
+    "doi": "https://doi.org/10.5455/faa.1964",
+    "citations": 1,
+    "authors": [
+      "Md. Harun Ar Rashid"
+    ],
+    "keywords": [
+      "Gladiolus",
+      "Corm",
+      "Horticulture",
+      "Plant growth",
+      "Biology",
+      "Botany"
+    ],
+    "summary": "This study evaluated how corm size and plant growth regulators affect the growth, flowering, and flower quality of gladiolus under Bangladesh conditions. It found that larger corms (4-5 cm) combined with gibberellic acid (GA3), especially at 750 ppm, produced superior vegetative growth and floral quality, while GA3 at 500 ppm with larger corms promoted earlier flowering and longer flower duration.",
+    "methodology": "A field-based horticultural experiment was conducted at the Landscaping section of the Department of Horticulture, Bangladesh Agricultural University, Mymensingh, from October 2017 to April 2018. The study used a two-factor experimental design with two corm size classes (3-4 cm and 4-5 cm) and growth regulator treatments including GA3 at 250, 500, and 750 ppm; NAA at 100, 200, and 300 ppm; plus a water control. The experiment was laid out in a randomized complete block design with three replications, and growth, flowering, and quality parameters were measured across treatments and treatment combinations.",
+    "statistical_analysis": {
+      "methods": [
+        "randomised complete block design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "GA3",
+        "NAA"
+      ]
+    },
+    "findings": [
+      "Larger corms (4-5 cm) significantly outperformed smaller corms (3-4 cm) for key vegetative and floral traits.",
+      "GA3 at 750 ppm produced the highest plant height, leaf number, leaf length, florets per spike, spike length, and rachis length.",
+      "The combination of 4-5 cm corms and GA3 at 500 ppm promoted earlier flower initiation and longer flower duration, while 4-5 cm corms with GA3 at 750 ppm gave the best overall growth, flowering, and quality performance."
+    ],
+    "research_gaps": [
+      "The study was conducted at a single location and single growing season, limiting confidence in performance across Bangladesh's diverse agroecological zones.",
+      "No economic analysis was reported to determine whether the yield and quality gains from GA3 or larger corm use justify added input costs for commercial growers.",
+      "The abstract does not address postharvest vase life, disease incidence, corm multiplication rate, or market acceptance, which are important for commercialization of cut flowers."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A gladiolus production input package combining graded 4-5 cm planting corms with pre-measured GA3 application kits and crop instructions tailored for commercial flower growers in Bangladesh.",
+        "target_customers": "Commercial cut-flower growers, peri-urban floriculture farmers, and horticultural nurseries in Bangladesh",
+        "revenue_model": "Product sale through bundled input packs sold via nurseries, agri-dealers, and direct farm supply channels",
+        "tech_stack_needed": "Corm grading and storage system, GA3 formulation or sachets, printed or mobile cultivation protocol, basic quality control and packaging",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A paid floriculture extension and farmer training program teaching scientific gladiolus cultivation, including corm size selection and optimal GA3 use to improve spike quality and harvest timing.",
+        "target_customers": "Farmer groups, agricultural extension agencies, NGOs, and floriculture cooperatives in Bangladesh",
+        "revenue_model": "Training fees, institutional service contracts, and sponsored demonstration plots",
+        "tech_stack_needed": "Training curriculum, demonstration field plots, farmer guides, video content, and SMS or mobile advisory support",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A floriculture advisory service for nurseries and commercial growers offering crop scheduling, growth regulator protocols, and planting material recommendations to optimize premium spike production for urban flower markets.",
+        "target_customers": "Large nurseries, commercial floriculture farms, and flower traders supplying Dhaka and other city markets",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, and performance-based farm management support",
+        "tech_stack_needed": "Crop protocol database, field monitoring tools, agronomic expertise, simple record-keeping software or mobile app",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial gladiolus growers targeting cut-flower markets in major Bangladeshi cities",
+      "Horticultural nurseries producing and selling planting corms and ornamental crop inputs",
+      "Agricultural extension organizations, NGOs, and training providers supporting high-value horticulture adoption"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the findings into a standardized commercial gladiolus cultivation package centered on 4-5 cm corm grading and GA3 treatment protocols for farmers and nurseries. Pilot demonstrations with Bangladeshi floriculture growers can validate yield, quality, and profitability before scaling through nursery networks and extension partnerships.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because the abstract highlights low flower yield and quality due to limited access to scientific cultivation practices. A locally validated production protocol for gladiolus can strengthen domestic floriculture, improve quality for urban cut-flower markets, and support farmer diversification into higher-value horticulture.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:13.469480+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3111542886",
+    "title": "Exogenous Application of Antioxidants on Leaf Chlorophyll, Yield Dynamics and Berry Quality of Sweet Pepper (Capsicum annuum L.)",
+    "year": 2020,
+    "journal": "International Journal of Sustainable Agricultural Research",
+    "doi": "https://doi.org/10.18488/journal.70.2020.74.316.324",
+    "citations": 0,
+    "authors": [
+      "Md. Saidur Rahman",
+      "Mahmoda Akter",
+      "Md. Shah Newaz Chowdhury",
+      "Md. Mofizur Rahman",
+      "Mostarak Hossain Munshi"
+    ],
+    "keywords": [
+      "Pepper",
+      "Ascorbic acid",
+      "Horticulture",
+      "Sugar",
+      "Salicylic acid",
+      "Capsicum annuum",
+      "Chlorophyll",
+      "Vitamin C",
+      "Yield (engineering)",
+      "Berry",
+      "Biology",
+      "Chemistry",
+      "Food science"
+    ],
+    "summary": "This study evaluated how exogenous antioxidant treatments affect leaf chlorophyll, fruit yield, and berry quality in two Bangladeshi sweet pepper varieties, BARI Mistimorich-1 and BARI Mistimorich-2. The strongest treatment was a combined spray of ascorbic acid at 200 ppm and salicylic acid at 200 ppm, which substantially increased chlorophyll content, flowering, fruit set, yield, sugar, and vitamin C relative to the untreated control, while BARI Mistimorich-2 slightly outperformed BARI Mistimorich-1 in yield.",
+    "methodology": "A field experiment was conducted at the Central Research Farm of Sher-e-Bangla Agricultural University, Dhaka, Bangladesh. The study tested seven levels of antioxidant treatments on two sweet pepper varieties (BARI Mistimorich-1 and BARI Mistimorich-2) and assessed physiological traits (chlorophyll a, chlorophyll b, total chlorophyll), reproductive traits (flowers per plant, fruits per plant), yield per plant, and fruit quality attributes including total soluble sugar and vitamin C.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The combined antioxidant treatment of ascorbic acid 200 ppm plus salicylic acid 200 ppm produced the best overall performance, increasing chlorophyll a by 30%, chlorophyll b by 39.39%, and total chlorophyll by 33.73% compared with the control.",
+      "The same combined treatment improved reproductive performance and yield, including 17.63% more flowers per plant, 56.73% more fruits per plant, and 43.61% higher fruit yield per plant than the control.",
+      "Fruit quality also improved under the optimal antioxidant treatment, with total soluble sugar increasing by 28.67% and vitamin C by 22.75%, while BARI Mistimorich-2 yielded 4.55% more than BARI Mistimorich-1."
+    ],
+    "research_gaps": [
+      "The abstract does not report the statistical tests, replication structure, or significance thresholds, limiting assessment of result robustness and transferability.",
+      "The work appears limited to one research-farm location in Dhaka, so performance under different agroecological zones, seasons, and farmer field conditions remains unverified.",
+      "No economic analysis is provided on input cost, spray frequency, labor burden, or return on investment for antioxidant use in commercial sweet pepper production."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a pre-formulated foliar antioxidant spray pack combining ascorbic acid and salicylic acid at field-ready concentrations for sweet pepper growers to reduce flower and fruit drop and improve yield and nutritional quality.",
+        "target_customers": "Commercial sweet pepper growers, protected cultivation farmers, horticulture input dealers, and contract vegetable producers in Bangladesh",
+        "revenue_model": "Product sale through agro-input retailers and distributor networks, with premium pricing for high-value horticulture crops",
+        "tech_stack_needed": "Stable agrochemical formulation, dosage protocol, packaging for smallholder and commercial farm sizes, field validation data, and agronomic advisory label",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer crop nutrition and stress-management advisory services for high-value vegetable farms using antioxidant foliar spray schedules tailored to crop stage and variety.",
+        "target_customers": "Commercial vegetable farms, greenhouse operators, agribusinesses, and extension-linked producer groups in Bangladesh",
+        "revenue_model": "Seasonal consulting fee, bundled farm package, or pay-per-acre advisory contracts",
+        "tech_stack_needed": "Field protocols, agronomy decision guides, mobile communication tools, and demonstration trial data",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a grower training package on managing flower drop, fruit set, and berry quality in sweet pepper using antioxidant foliar applications and variety-specific practices.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer producer organizations, and private seed/input companies",
+        "revenue_model": "Training fees, institutional contracts, and sponsored extension programs",
+        "tech_stack_needed": "Training manuals, demonstration plots, spray scheduling guides, and visual advisory content in Bangla",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop a horticulture trial kit for universities and input companies to rapidly screen antioxidant combinations on sweet pepper and other high-value vegetables.",
+        "target_customers": "Agricultural universities, seed companies, crop input manufacturers, and public research stations",
+        "revenue_model": "Kit sales, institutional procurement, and contract trial services",
+        "tech_stack_needed": "Standardized treatment kits, chlorophyll measurement protocols, sampling sheets, and quality testing workflow",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Sweet pepper growers in peri-urban and commercial vegetable belts of Bangladesh seeking higher yield and reduced flower/fruit drop",
+      "Agro-input companies and distributors selling specialty foliar nutrition and crop management products for horticulture",
+      "Public and private agricultural extension organizations supporting high-value vegetable production and quality improvement"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the AA 200 ppm + SA 200 ppm treatment into a standardized foliar spray product validated across multiple Bangladeshi sweet pepper production zones. Pairing the product with simple spray-timing guidance and variety recommendations would make it commercially deployable through existing agro-input channels.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because it was conducted on BARI sweet pepper varieties under Dhaka field conditions and addresses practical constraints like flower and fruit drop in high-value vegetable production. A locally validated antioxidant spray product could fit Bangladesh's growing protected and commercial horticulture market, especially if aligned with BARI varieties and extension delivery systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:05:21.354056+00:00"
+  }
+]

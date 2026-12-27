@@ -1,0 +1,2505 @@
+[
+  {
+    "id": "https://openalex.org/W3197642062",
+    "title": "Does Biogas Technology Adoption Improve the Livelihood and Income Level of Rural People",
+    "year": 2021,
+    "journal": "",
+    "doi": null,
+    "citations": 0,
+    "authors": [
+      "D. R. Roy Moli",
+      "A. S. M. Hafeez",
+      "Shankar Majumder",
+      "Sandip Mitra",
+      "Md. Mehedi Hasan"
+    ],
+    "keywords": [
+      "Biogas",
+      "Livelihood",
+      "Business",
+      "Matching (statistics)",
+      "Propensity score matching",
+      "Agricultural economics",
+      "Agricultural science",
+      "Economics",
+      "Agriculture",
+      "Geography",
+      "Waste management",
+      "Engineering",
+      "Environmental science",
+      "Mathematics",
+      "Statistics"
+    ],
+    "summary": "This study examined whether adopting household biogas technology improves income and livelihood outcomes for rural people in Bangladesh. Using survey data from 80 adopters and non-adopters, the authors found that biogas adopters earned higher income, and that customer availability, time savings, cattle ownership, and fuel cost pressures were important factors linked to improved livelihood and adoption.",
+    "methodology": "The research used a cross-sectional rural household survey in Bangladesh with 80 sampled biogas adopters and non-adopters selected through simple random sampling. It applied Propensity Score Matching to estimate the effect of biogas adoption on income and used a Logit regression model to identify factors associated with biogas plant adoption and livelihood-related outcomes.",
+    "statistical_analysis": {
+      "methods": [
+        "Propensity Score Matching",
+        "Logit Regression Model",
+        "Simple Random Sampling"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "biogas technology",
+        "biogas plant"
+      ]
+    },
+    "findings": [
+      "Rural households that adopted biogas technology had noticeably higher income than non-adopters.",
+      "Availability of customers and time saving for other activities had positively significant effects on the livelihood of biogas adopters.",
+      "An increase in the number of cattle and higher fuel costs were positively associated with biogas plant adoption."
+    ],
+    "research_gaps": [
+      "The sample size was small at 80 households, which limits generalizability across the diverse rural regions of Bangladesh.",
+      "The study appears to rely on cross-sectional observational data, so longer-term causal effects on livelihood resilience, repayment capacity, and sustained income growth remain unclear.",
+      "The abstract does not indicate analysis of plant performance, maintenance quality, financing constraints, gender impacts, or regional differences, all of which are important for scaling biogas adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Offer bundled smallholder biogas systems for cattle-owning rural households in Bangladesh, combining digester installation, slurry-use guidance, and after-sales maintenance to convert livestock waste into cooking fuel and organic fertilizer while reducing fuel expenses.",
+        "target_customers": "Cattle-owning rural households, small dairy farmers, and mixed crop-livestock farmers in Bangladesh",
+        "revenue_model": "Upfront product sale plus installation fee, annual maintenance contracts, and optional microfinance-linked repayment plans",
+        "tech_stack_needed": "Household biogas digesters, gas storage and piping, slurry outlet systems, installation service network, maintenance tracking tools, and farmer training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Develop a rural biogas feasibility and adoption advisory service for NGOs, microfinance institutions, and development programs to identify high-probability adopter households based on cattle numbers, fuel expenditures, and livelihood use cases.",
+        "target_customers": "NGOs, rural development agencies, donor-funded clean energy projects, and microfinance institutions in Bangladesh",
+        "revenue_model": "Consulting fees, project design contracts, and monitoring and evaluation service fees",
+        "tech_stack_needed": "Household survey tools, scoring models based on adoption determinants, beneficiary screening workflows, and field enumerator dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a practical training program for rural households and local entrepreneurs on biogas plant operation, slurry monetization, and time-saving livelihood integration to improve plant utilization and household income gains.",
+        "target_customers": "Rural biogas adopters, local installers, women-led households, and agricultural extension partners in Bangladesh",
+        "revenue_model": "Per-trainee fees, institutional training contracts, and sponsored capacity-building programs",
+        "tech_stack_needed": "Curriculum, demonstration units, local-language manuals, video training content, and extension delivery partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Cattle-owning rural households in Bangladesh facing high cooking fuel costs",
+      "Small dairy and mixed crop-livestock farmers who can use both biogas and bio-slurry",
+      "NGOs, microfinance institutions, and rural energy programs designing clean household energy interventions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to translate the identified adoption drivers into a household biogas targeting and installation business focused on cattle-owning rural families with high fuel expenditures. Pairing digester sales with maintenance, farmer training, and financing support would convert the research evidence into a scalable clean-energy and livelihood product.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh, where rural households often depend on livestock, face rising fuel costs, and need low-cost clean energy options. Biogas can fit Bangladesh's dense rural agricultural economy by reducing dependence on traditional fuels while supporting income generation and organic fertilizer use.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:54.574734+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2508122158",
+    "title": "Assessment of Energy Status by Gis for Agricultural Mechanization-A Case Study in Bangladesh-",
+    "year": 2003,
+    "journal": "Japanese Journal of Farm Work Research",
+    "doi": "https://doi.org/10.4035/jsfwr.38.221",
+    "citations": 2,
+    "authors": [
+      "T. Ahamed",
+      "Tomoji Takigawa",
+      "Masakazu Koike",
+      "Md Mahbub Hossain",
+      "M. M. Huq",
+      "M. O. FARUK"
+    ],
+    "keywords": [
+      "Mechanization",
+      "Cropping",
+      "Agriculture",
+      "Economic shortage",
+      "Geographic information system",
+      "Agricultural engineering",
+      "Geography",
+      "Environmental planning",
+      "Business",
+      "Engineering",
+      "Cartography"
+    ],
+    "summary": "This study uses a GIS-based multi-layer model to assess farm energy availability, demand, and shortages across Bangladesh for agricultural mechanization planning. It compares alternative farming systems over two cropping seasons and maps the spatial distribution of human labor, draft animal power, power tillers, and tractors across 64 districts to support selective mechanization decisions.",
+    "methodology": "The research applies GIS multi-layered modeling to geographically referenced district-level data from Bangladesh. It evaluates farm power sources and develops an energy scenario for alternative farming systems across two cropping seasons by calculating available energy use, energy need, and energy shortage, then spatially analyzing and mapping results for 64 districts.",
+    "statistical_analysis": {
+      "methods": [
+        "GIS multi-layered modeling",
+        "Mapping algebra",
+        "Spatial Analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [
+        "Avenue Requests",
+        "Spatial Analysis",
+        "GIS"
+      ],
+      "other_tech": [
+        "power tiller",
+        "tractor"
+      ]
+    },
+    "findings": [
+      "The GIS model quantified agricultural energy availability, energy requirements, and resulting energy shortages for selective mechanization planning in Bangladesh.",
+      "Spatial analysis revealed district-level variation in the distribution of farm power sources, including human labor, draft animals, power tillers, and tractors.",
+      "A geographically explicit energy scenario across two cropping seasons can support more targeted mechanization strategies than uniform national planning."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate validation of the GIS model against observed field performance or farm productivity outcomes.",
+      "The analysis appears limited to 64 districts and two cropping seasons, without discussion of interannual variability, climate shocks, or future mechanization trends.",
+      "The study focuses on energy availability and shortage but does not report economic feasibility, farmer adoption barriers, financing constraints, or environmental trade-offs of different mechanization options."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A district-level mechanization planning dashboard for Bangladesh that helps government agencies, agribusinesses, and machinery financiers identify local farm power shortages and prioritize power tiller, tractor, or labor-saving service deployment.",
+        "target_customers": "Bangladesh Ministry of Agriculture agencies, agricultural development projects, machinery distributors, rural banks, and microfinance institutions financing farm equipment",
+        "revenue_model": "Annual subscription contracts, enterprise licensing, and paid analytics reports by district or upazila",
+        "tech_stack_needed": "GIS platform, district and sub-district spatial layers, farm power inventory database, crop calendar data, energy-demand modeling engine, web dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A mechanization zoning and investment advisory service that uses GIS energy-gap maps to recommend where to expand machinery service centers, rental fleets, and operator training programs.",
+        "target_customers": "Agricultural NGOs, donor-funded rural development programs, tractor and power tiller importers, local government engineering and planning bodies",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and custom spatial assessment studies",
+        "tech_stack_needed": "GIS software, spatial datasets, field survey tools, crop-season planning models, reporting and visualization tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Marketplace",
+        "idea": "A machinery rental marketplace that matches farmers in energy-deficit districts with nearby power tiller and tractor owners, using geospatial demand forecasts based on seasonal cropping patterns.",
+        "target_customers": "Smallholder farmers, local machinery owners, agricultural cooperatives, and rural service providers in mechanization-deficit areas of Bangladesh",
+        "revenue_model": "Transaction commission, booking fee, premium listings for machinery owners, and seasonal subscription for cooperatives",
+        "tech_stack_needed": "Mobile app, GPS/GIS mapping, booking and payment system, crop calendar integration, local language interface, machinery availability database",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder crop farmers in Bangladeshi districts with seasonal farm power shortages",
+      "Agricultural machinery distributors and rural equipment rental operators expanding power tiller and tractor services",
+      "Government agricultural planners, NGOs, and donor programs allocating mechanization investments by geography"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the GIS energy-shortage model into a subscription-based decision-support platform that identifies where mechanization demand is highest by season and location. Pairing this with machinery rental or financing partners would enable immediate commercial use in underserved districts.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because mechanization demand varies strongly across districts, cropping seasons, and farm power sources, making spatial planning essential for efficient public and private investment. While the paper focuses on agriculture rather than fisheries, the same GIS-based energy-gap approach could be adapted for aquaculture regions where pond preparation, feed logistics, and water management also depend on localized mechanization access.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:56.510942+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2766080540",
+    "title": "Social Impacts of Solar Home Systems in Rural Areas: A Case Study in Bangladesh",
+    "year": 2017,
+    "journal": "Energies",
+    "doi": "https://doi.org/10.3390/en10101615",
+    "citations": 71,
+    "authors": [
+      "Ehsanul Kabir",
+      "Ki‐Hyun Kim",
+      "Jan E. Szulejko"
+    ],
+    "keywords": [
+      "Population",
+      "Rural area",
+      "Sustainability",
+      "Business",
+      "Renewable energy",
+      "Environmental economics",
+      "Environmental resource management",
+      "Geography",
+      "Engineering",
+      "Environmental science",
+      "Economics"
+    ],
+    "summary": "This study examined how solar home systems (SHS) affect daily life in rural Bangladesh using a questionnaire-based survey. It found that SHS adoption improves household comfort and living standards, mainly by enabling access to lighting, television, radio, mobile phones, and the Internet, while also highlighting the importance of affordable financing, better component quality, and stronger after-sales service for wider uptake.",
+    "methodology": "The research used a questionnaire-based field survey in a rural area of Bangladesh to assess perceived social impacts of solar home system adoption among rural residents. The study is a case-study style assessment focused on user experience, quality of life, access to communication/media technologies, affordability considerations, and service-related barriers to sustained adoption.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "solar home systems",
+        "TV",
+        "radio",
+        "cellphone",
+        "Internet"
+      ]
+    },
+    "findings": [
+      "Solar home systems improved comfort and overall living standards for rural households in the study area.",
+      "SHS use expanded access to television, radio, mobile phones, and the Internet, increasing connectivity with broader social and cultural networks.",
+      "Adoption among poorer households would likely increase with more attractive down-payment and installment schemes, along with better component quality and after-sales service."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate sample size, sampling strategy, or whether results are representative beyond the specific rural case-study area.",
+      "The study focuses on social impacts and user perceptions but does not report quantified economic returns, energy performance metrics, or long-term maintenance outcomes.",
+      "No explicit comparative analysis is provided against other off-grid energy options or against non-SHS households under a controlled design."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A digital SHS customer management and financing platform for microfinance institutions and solar distributors in rural Bangladesh that handles customer onboarding, installment collection, service-ticket management, and warranty tracking to reduce default and service failure.",
+        "target_customers": "Bangladeshi SHS distributors, microfinance institutions, rural energy service companies, and NGOs running off-grid electrification programs",
+        "revenue_model": "Per-customer subscription, enterprise SaaS license, and transaction fees on installment payments",
+        "tech_stack_needed": "Cloud CRM, mobile field-agent app, digital payment integration, customer credit scoring, service dispatch dashboard, SMS reminders, offline-first data capture",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A higher-durability SHS kit bundled with long-term warranty, standardized components, and prepaid maintenance targeted at low-income off-grid rural households.",
+        "target_customers": "Off-grid households in rural Bangladesh, local solar retailers, NGOs, and development-finance-backed energy access programs",
+        "revenue_model": "Product sale plus installment financing and annual maintenance package",
+        "tech_stack_needed": "Solar panels, batteries, charge controllers, LED lighting, device charging ports, tamper-resistant components, warranty tracking system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A rural energy service design consultancy that helps policymakers and energy providers create SHS-friendly financing schemes, quality standards, and after-sales systems based on user-impact evidence.",
+        "target_customers": "Government agencies, donor-funded rural electrification programs, NGOs, and impact investors in Bangladesh's energy access market",
+        "revenue_model": "Consulting fees, policy advisory retainers, and program design contracts",
+        "tech_stack_needed": "Survey tools, data dashboards, field evaluation frameworks, customer satisfaction analytics, policy benchmarking database",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A consumer-facing mobile app for SHS users that provides payment reminders, troubleshooting guidance, service request submission, and energy-use education in Bangla.",
+        "target_customers": "Rural SHS households, especially first-time users and financed customers of SHS providers",
+        "revenue_model": "B2B licensing to SHS providers and bundled support fees within financed SHS plans",
+        "tech_stack_needed": "Android app, IVR/SMS fallback, customer support backend, knowledge base in Bangla, technician dispatch integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Off-grid and weak-grid rural households in Bangladesh seeking affordable home electricity for lighting, communication, and media access",
+      "Solar home system distributors and rural energy service providers needing better customer financing and after-sales management",
+      "Microfinance institutions, NGOs, and public electrification programs financing or administering rural clean-energy access"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest path is to turn the study's findings on affordability and service quality into a bundled SHS offering that combines flexible installment financing, standardized components, and reliable after-sales support for rural Bangladeshi households. A provider can pilot this model in off-grid districts, validate repayment and retention, then scale through partnerships with MFIs and local distributors.",
+    "bangladesh_context": "The paper is directly relevant to Bangladesh because large rural populations still face unreliable or absent grid access, making SHS a practical energy-access solution. It also aligns with Bangladesh's strong market for pay-in-installments energy products and the need for policy support around quality standards, consumer protection, and rural service delivery.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:57.133933+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2763133679",
+    "title": "Solar energy: Potential and future prospects",
+    "year": 2017,
+    "journal": "Renewable and Sustainable Energy Reviews",
+    "doi": "https://doi.org/10.1016/j.rser.2017.09.094",
+    "citations": 2400,
+    "authors": [
+      "Ehsanul Kabir",
+      "Pawan Kumar",
+      "Sandeep Kumar",
+      "Adedeji A. Adelodun",
+      "Ki‐Hyun Kim"
+    ],
+    "keywords": [
+      "Renewable energy",
+      "Economic shortage",
+      "Solar energy",
+      "Environmental economics",
+      "Solar power",
+      "Photovoltaic system",
+      "Business",
+      "Natural resource economics",
+      "Risk analysis (engineering)",
+      "Economics",
+      "Power (physics)",
+      "Engineering",
+      "Electrical engineering",
+      "Government (linguistics)"
+    ],
+    "summary": "This paper appears to be a broad review of solar energy potential, photovoltaic system development, and the future role of solar power in addressing energy shortages and environmental-economic challenges. It likely synthesizes technical, economic, and policy perspectives to argue that solar energy is a scalable long-term clean energy option, while noting that cost, storage, grid integration, and policy support remain key constraints to wider deployment.",
+    "methodology": "Literature review and technology-economic synthesis. Based on the title, journal, and keywords, the study most likely reviews prior research on solar resource potential, photovoltaic system performance, environmental economics, business feasibility, and risk considerations rather than reporting a new field experiment or controlled trial.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Photovoltaic system"
+      ]
+    },
+    "findings": [
+      "Solar energy has strong long-term potential as a renewable energy source capable of reducing dependence on conventional fuels and mitigating environmental impacts.",
+      "Photovoltaic systems are central to commercialization of solar power, but deployment success depends on affordability, conversion efficiency, storage, and grid compatibility.",
+      "Economic and business viability of solar power is strongly shaped by government policy, investment conditions, and risk management rather than technology performance alone."
+    ],
+    "research_gaps": [
+      "The paper likely highlights the need for more location-specific assessments of solar resource potential and project economics across different climatic and market contexts.",
+      "There is likely limited integration of technical performance with real-world business models, financing risk, and lifecycle environmental economics.",
+      "Further work is needed on storage, intermittency management, and power-system integration to translate solar potential into reliable large-scale energy supply."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A solar project screening and techno-economic planning platform for utilities, industrial facilities, and commercial real-estate owners that estimates site suitability, PV sizing, payback, emissions reduction, and policy incentive eligibility.",
+        "target_customers": "Commercial and industrial energy users, solar EPC firms, independent power producers, and infrastructure investors in emerging markets",
+        "revenue_model": "Subscription tiers for project developers and enterprises, plus premium project-feasibility reports and API access",
+        "tech_stack_needed": "Solar irradiance datasets, tariff and policy database, financial modeling engine, web dashboard, scenario analysis tools, optional GIS layers",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A solar transition advisory service that helps governments, manufacturers, and large institutions evaluate solar adoption pathways, procurement strategies, and environmental-economic tradeoffs.",
+        "target_customers": "Energy ministries, public utilities, industrial parks, universities, hospitals, and development agencies",
+        "revenue_model": "Consulting fee, retainer, and commissioned feasibility studies",
+        "tech_stack_needed": "Energy audit tools, financial models, policy benchmarking database, PV performance calculators, reporting platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Modular rooftop and microgrid photovoltaic packages bundled with financing and maintenance for areas facing power shortages and unreliable grid supply.",
+        "target_customers": "SMEs, rural institutions, telecom towers, farms, and peri-urban households in power-deficit regions",
+        "revenue_model": "Product sale, lease-to-own financing, installation fee, and annual maintenance contracts",
+        "tech_stack_needed": "PV panels, inverters, battery storage, smart meters, remote monitoring module, installer network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A workforce certification program for solar design, installation, maintenance, and project finance to reduce implementation risk and improve system quality.",
+        "target_customers": "Technical institutes, electricians, EPC companies, government training bodies, and youth employment programs",
+        "revenue_model": "Course fees, institutional contracts, and certification charges",
+        "tech_stack_needed": "Curriculum platform, simulation tools, training rigs, certification management system",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and industrial facilities seeking to reduce electricity costs and backup power dependence through photovoltaic systems",
+      "Government energy agencies and utilities planning renewable energy expansion under energy-shortage and decarbonization pressures",
+      "Solar EPC companies, project developers, and investors needing market intelligence, feasibility analysis, and de-risking tools"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the review's techno-economic and policy insights into a solar feasibility and investment decision platform for project developers and large energy users. Pairing software-based screening with implementation advisory or bundled PV deployment services would create a faster route to revenue than trying to commercialize new solar hardware from this paper alone.",
+    "bangladesh_context": "The paper is highly relevant to Bangladesh because the country faces persistent power reliability challenges, rising energy demand, and strong need for distributed clean power in both urban and rural settings. Commercial opportunities are especially strong in rooftop solar, institutional backup systems, and solar-plus-storage solutions that align with Bangladesh's push for energy diversification and reduced dependence on imported fuels.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:57.850018+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2152864688",
+    "title": "Biomass energy use at the household level in two villages of bangladesh: assessment of field methods",
+    "year": 1998,
+    "journal": "Biomass and Bioenergy",
+    "doi": "https://doi.org/10.1016/s0961-9534(97)10057-5",
+    "citations": 22,
+    "authors": [
+      "Masuma Bari",
+      "D.O. Hall",
+      "N.J.D. Lucas",
+      "SMA Hossain"
+    ],
+    "keywords": [
+      "Per capita",
+      "Biomass (ecology)",
+      "Questionnaire",
+      "Field survey",
+      "Geography",
+      "Sample (material)",
+      "Subsistence agriculture",
+      "Socioeconomics",
+      "Agricultural economics",
+      "Sample size determination",
+      "Agricultural science",
+      "Agriculture",
+      "Environmental health",
+      "Environmental science",
+      "Mathematics",
+      "Economics",
+      "Medicine",
+      "Statistics",
+      "Ecology",
+      "Population",
+      "Biology"
+    ],
+    "summary": "This study appears to assess and compare field methods for measuring household-level biomass energy use in two villages in Bangladesh, likely focusing on how rural households consume fuelwood, crop residues, dung, and other biomass fuels. The core contribution is methodological: identifying practical survey and sampling approaches for estimating per-capita biomass use and linking energy consumption to household geography, agriculture, and socioeconomic conditions.",
+    "methodology": "Based on the title and keywords, the research most likely used village-level field surveys in two rural Bangladeshi communities, with household questionnaires as the primary data collection tool. It likely involved sample selection, per-capita biomass consumption estimation, and comparison of alternative field measurement or recall-based survey methods for household energy use within subsistence agriculture settings, alongside basic socioeconomic and geographic characterization of households.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Questionnaire",
+        "Field survey"
+      ]
+    },
+    "findings": [
+      "Household biomass energy use in rural Bangladesh can be estimated through structured field survey methods at the village level.",
+      "Per-capita biomass consumption likely varies with household socioeconomic status, agricultural resource access, and local fuel availability.",
+      "Method choice in household energy surveys materially affects the reliability and practicality of biomass-use estimates, making field-method assessment a central outcome of the study."
+    ],
+    "research_gaps": [
+      "The study appears limited to only two villages, which restricts national representativeness across Bangladesh's diverse agroecological and socioeconomic settings.",
+      "Without direct instrumental measurement, questionnaire-based biomass energy estimates may be affected by recall bias, seasonality, and inconsistency in local fuel volume-to-weight conversions.",
+      "The apparent focus on assessment methods leaves open the need for longer-term validation linking household biomass use to health, deforestation pressure, emissions, and clean-energy transition pathways."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Data service",
+        "idea": "A rural household bioenergy survey and analytics service that helps NGOs, government agencies, and development finance programs quantify biomass fuel use, fuel scarcity, and clean-cooking transition potential at village scale in Bangladesh.",
+        "target_customers": "Bangladesh rural development agencies, clean cooking NGOs, donor-funded energy access programs, local government bodies",
+        "revenue_model": "Project-based survey contracts, dashboard subscriptions, and district-level data licensing",
+        "tech_stack_needed": "Mobile survey tools, cloud database, biomass conversion-factor library, analytics dashboard, geotagging, offline data collection",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A household energy auditing app for field enumerators that standardizes biomass fuel-use questionnaires, estimates per-capita consumption, and flags inefficient cooking practices for clean-cookstove targeting.",
+        "target_customers": "NGOs running improved cookstove programs, microfinance institutions, rural energy enterprises, public health projects",
+        "revenue_model": "Per-organization SaaS subscription and training fees",
+        "tech_stack_needed": "Android app, offline forms, household profiling engine, reporting dashboard, Bengali language interface",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A biomass-energy baseline assessment consultancy that designs sampling plans and field methods for rural energy, carbon, and health-impact projects in South Asia.",
+        "target_customers": "Carbon project developers, international donors, academic research consortia, social enterprises in clean cooking",
+        "revenue_model": "Consulting fees, study design retainers, and field implementation contracts",
+        "tech_stack_needed": "Survey design expertise, enumerator training system, statistical reporting templates, biomass measurement protocols",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A standardized training and certification program for enumerators on measuring household biomass energy use, sample size determination, and questionnaire administration in rural Bangladesh.",
+        "target_customers": "Universities, NGOs, survey firms, government statistical units, energy access programs",
+        "revenue_model": "Training fees, institutional licensing, certification charges",
+        "tech_stack_needed": "Curriculum content, digital learning platform, field manuals, case-study datasets",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rural energy and clean cooking NGOs operating in biomass-dependent villages in Bangladesh",
+      "Government agencies and local authorities responsible for household energy, public health, and rural development planning",
+      "Development finance, donor, and carbon-market programs needing village-level biomass baseline data for intervention design"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest path is to convert the assessed field methods into a standardized digital household biomass-energy measurement platform for NGOs and government programs. By embedding proven questionnaires, sampling guidance, and per-capita estimation tools into a mobile workflow, the research can become a scalable service for rural energy planning and clean-cooking market development.",
+    "bangladesh_context": "Bangladesh still has large rural populations with historical dependence on biomass fuels, making accurate household energy-use measurement highly relevant for clean cooking, women's health, and pressure on agricultural residues and fuelwood resources. A locally adapted survey and analytics product could support government and NGO targeting in char, coastal, and agrarian regions where informal biomass use remains poorly measured.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:58.565044+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3159861889",
+    "title": "Does biogas technology adoption improve the livelihood and income level of rural people?",
+    "year": 2021,
+    "journal": "International Journal of Green Energy",
+    "doi": "https://doi.org/10.1080/15435075.2021.1891907",
+    "citations": 14,
+    "authors": [
+      "D. R. Roy Moli",
+      "ASM Golam Hafeez",
+      "Shankar Majumder",
+      "Sandip Mitra",
+      "Md. Mehedi Hasan"
+    ],
+    "keywords": [
+      "Biogas",
+      "Livelihood",
+      "Business",
+      "Matching (statistics)",
+      "Agricultural economics",
+      "Propensity score matching",
+      "Agricultural science",
+      "Economics",
+      "Agriculture",
+      "Waste management",
+      "Engineering",
+      "Environmental science",
+      "Geography",
+      "Mathematics",
+      "Statistics"
+    ],
+    "summary": "This study investigates whether adopting household biogas technology improves income and livelihood outcomes for rural people in Bangladesh. Using survey data and causal matching methods, the authors find that biogas adopters earn more than non-adopters, while livelihood gains are associated with customer availability and time savings from using biogas; cattle ownership and rising fuel costs also increase the likelihood of adoption.",
+    "methodology": "The research uses a cross-sectional field survey of 80 rural biogas adopters and non-adopters in Bangladesh selected through simple random sampling. It applies Propensity Score Matching to estimate the income effect of biogas adoption and a Logit regression model to analyze factors associated with adoption and livelihood outcomes.",
+    "statistical_analysis": {
+      "methods": [
+        "Propensity Score Matching",
+        "Logit Regression Model",
+        "Simple Random Sampling"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "biogas technology"
+      ]
+    },
+    "findings": [
+      "Rural households adopting biogas have noticeably higher income than comparable non-adopters.",
+      "Availability of customers and time savings for other activities have positively significant effects on the livelihood of biogas adopters.",
+      "An increase in cattle numbers and higher fuel costs are positively associated with adoption of biogas plants."
+    ],
+    "research_gaps": [
+      "The sample size is small (80 respondents), which limits statistical power and generalizability across Bangladesh's diverse rural regions.",
+      "The study appears to rely on cross-sectional observational data, so longer-term livelihood impacts and post-adoption sustainability are not assessed.",
+      "The abstract does not indicate analysis of financing barriers, plant maintenance performance, gas yield variability, or gendered household impacts, all of which are critical for scale-up."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A rural biogas adoption advisory service for NGOs, microfinance institutions, and local government programs that identifies high-potential households based on cattle ownership, fuel expenditure, and local market/customer conditions to improve project success rates.",
+        "target_customers": "Bangladeshi rural development NGOs, clean energy program implementers, microfinance institutions, and district-level livestock and energy offices",
+        "revenue_model": "Project-based consulting fees, implementation support contracts, and monitoring-and-evaluation service fees",
+        "tech_stack_needed": "Household screening database, mobile survey tools, scoring model based on adoption predictors, dashboard for program targeting, and field enumerator app",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A biogas project targeting and ROI calculator platform that helps installers and development agencies assess which rural households are most likely to adopt and benefit economically from a biogas plant.",
+        "target_customers": "Biogas installers, renewable energy enterprises, NGOs, and donor-funded rural energy programs in Bangladesh",
+        "revenue_model": "Subscription pricing for enterprise users, per-assessment fees, and premium analytics modules",
+        "tech_stack_needed": "Web application, household financial modeling engine, adoption scoring logic, mobile data collection integration, and reporting dashboard",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "An integrated household biogas package bundled with livestock waste management support and slurry-use guidance to increase farm productivity while reducing cooking fuel costs.",
+        "target_customers": "Cattle-owning rural households and small mixed crop-livestock farmers in Bangladesh",
+        "revenue_model": "Product sale, installment financing, maintenance contracts, and after-sales service packages",
+        "tech_stack_needed": "Biogas digester units, installation capability, slurry handling accessories, farmer training materials, and optional mobile payment tracking",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A livelihood-focused biogas entrepreneurship training program for rural households and local technicians covering plant operation, customer linkage, time-use benefits, and maintenance best practices.",
+        "target_customers": "Rural households, village technicians, local cooperatives, and NGO field programs",
+        "revenue_model": "Training fees, donor-supported training contracts, and certification fees for technicians",
+        "tech_stack_needed": "Training curriculum, field demonstration units, printed and mobile learning content, and trainee tracking system",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Cattle-owning rural households in Bangladesh facing high traditional cooking fuel costs",
+      "NGOs and development programs implementing rural clean energy and livelihood improvement projects",
+      "Biogas installers, renewable energy SMEs, and microfinance-linked rural infrastructure providers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the study's adoption drivers into a household screening and economic-benefit assessment service for biogas providers and development programs in Bangladesh. Pairing this targeting tool with financed installation and maintenance packages for cattle-owning households would create a commercially viable clean-energy offering with measurable income and livelihood benefits.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh, where rural households often face rising fuel costs, livestock waste management challenges, and demand for low-cost clean cooking energy. The strongest market opportunity lies in targeting cattle-owning villages through NGO, microfinance, and local government channels that already support rural energy and livelihood programs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:58.694494+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2738051250",
+    "title": "Impact of solar panel on livelihoods in a selected area of Bangladesh",
+    "year": 2017,
+    "journal": "IIRE International Journal of Renewable Energy",
+    "doi": null,
+    "citations": 0,
+    "authors": [
+      "Mohammad Ataur Rahman",
+      "Md. Ibrahim Kholilullah"
+    ],
+    "keywords": [
+      "Livelihood",
+      "Payback period",
+      "Panel data",
+      "Business",
+      "Investment (military)",
+      "Economics",
+      "Geography",
+      "Agriculture"
+    ],
+    "summary": "This study examined how household solar panel adoption affected rural livelihoods in selected areas of Sherpur upazila, Bogra district, Bangladesh, and assessed whether the investment was financially viable. Using survey and focus group data from 60 solar-panel-using households, the authors found reported improvements in income, expenditure, and most livelihood assets, with positive financial indicators including NPV of Tk 8242.97, BCR of 1.03, IRR of 17.46%, and a payback period of 5.21 years.",
+    "methodology": "The research used a field-based socioeconomic survey with multi-stage cluster sampling to select 60 households already using solar panels in selected areas of Sherpur upazila under Bogra district. Primary data were collected through personal interviews and focus group discussions, then analyzed using tabular techniques. The sustainable livelihood framework was applied to assess changes across household asset categories, and investment decision-making tools were used for financial analysis of solar panel adoption.",
+    "statistical_analysis": {
+      "methods": [
+        "multi-stage cluster sampling",
+        "tabular technique",
+        "Net Present Value (NPV)",
+        "Benefit Cost Ratio (BCR)",
+        "Internal Rate of Return (IRR)",
+        "Payback Period (PBP)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "sustainable livelihood framework",
+        "focus group discussion",
+        "personal interview"
+      ]
+    },
+    "findings": [
+      "Most respondents reported increases in household income, expenditure, and overall livelihood status after adopting solar panels.",
+      "Most livelihood asset categories improved after solar panel purchase, although 75% of respondents reported no change in land assets.",
+      "The solar panel investment appeared financially viable, with NPV of Tk 8242.97, BCR of 1.03, IRR of 17.46%, and payback period of 5.21 years; major operational problems were shortage of sunlight on rainy days, difficulty selecting proper placement angle/location, and low storage capacity."
+    ],
+    "research_gaps": [
+      "The sample was small and geographically limited to 60 users in one selected area, reducing generalizability to other regions of Bangladesh.",
+      "The study relied mainly on respondent-reported livelihood changes rather than measured pre-post household energy, income, or productivity data.",
+      "Technical performance constraints were identified, but the study did not test alternative storage technologies, panel placement optimization, or system designs to address rainy-season reliability."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Bundle rural household solar home systems with upgraded battery storage and installation-angle optimization services to address the specific reliability and storage issues identified in the study.",
+        "target_customers": "Off-grid and weak-grid rural households in northern Bangladesh, especially low- and middle-income families using solar for lighting and small appliances",
+        "revenue_model": "Product sale with installment financing and paid after-sales maintenance contracts",
+        "tech_stack_needed": "Solar panels, higher-capacity batteries, charge controllers, mounting structures, installer training, basic site-assessment tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide village-level solar assessment, system sizing, and proper placement/angle advisory services for households and local solar retailers to reduce underperformance and improve financial returns.",
+        "target_customers": "Local solar vendors, microfinance-linked solar distributors, rural households, and NGOs running energy access programs in Bangladesh",
+        "revenue_model": "Per-household assessment fee, installer certification fees, and B2B service contracts with distributors or NGOs",
+        "tech_stack_needed": "Field survey tools, solar irradiation reference data, installer SOPs, customer assessment forms, simple financial modeling templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Create a solar livelihood ROI calculator for rural energy programs that estimates NPV, BCR, IRR, and payback period for different household solar configurations and financing options.",
+        "target_customers": "Solar distributors, MFIs, development agencies, and local government programs evaluating household solar deployment in Bangladesh",
+        "revenue_model": "Subscription licensing for institutions and per-project analytics fees",
+        "tech_stack_needed": "Web dashboard, financial modeling engine, customer data input forms, reporting module, localized Bangladesh tariff and household expenditure assumptions",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Develop a practical installer and household user training program focused on proper site selection, panel angle, rainy-season performance management, and battery use practices.",
+        "target_customers": "Rural solar technicians, local entrepreneurs, NGOs, and solar home system users across Bangladesh",
+        "revenue_model": "Training fees, institutional sponsorships, and certification charges",
+        "tech_stack_needed": "Training curriculum, demonstration kits, field manuals in Bangla, trainer network, monitoring checklists",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rural off-grid or weak-grid households in Bangladesh seeking reliable household electricity and livelihood improvement",
+      "Solar home system distributors, retailers, and installation service providers operating in district and উপজেলা markets",
+      "NGOs, microfinance institutions, and local development programs financing or promoting clean energy access for low-income households"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest path is to convert the study's identified pain points into an improved rural solar home system package that combines better battery storage, proper installation-angle service, and simple ROI-based sales financing. A distributor or NGO partner could pilot the package in rural Bangladesh and validate whether improved technical performance raises household satisfaction and repayment capacity.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because persistent rural electricity access constraints make household solar a practical complement to the national grid, especially in underserved areas. The findings also highlight a market opportunity for better-quality solar home systems and service models that address monsoon-season performance, installation quality, and storage limitations common in Bangladesh.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:59.079507+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2065936138",
+    "title": "Computer modelling of the rural energy system and of CO2 emissions for Bangladesh",
+    "year": 1997,
+    "journal": "Energy",
+    "doi": "https://doi.org/10.1016/s0360-5442(97)00025-x",
+    "citations": 27,
+    "authors": [
+      "B. K. Bala"
+    ],
+    "keywords": [
+      "Stove",
+      "Biomass (ecology)",
+      "Environmental science",
+      "Sustainable development",
+      "Energy system",
+      "Global warming",
+      "Climate change",
+      "Energy planning",
+      "Energy supply",
+      "Environmental protection",
+      "Natural resource economics",
+      "Energy (signal processing)",
+      "Environmental engineering",
+      "Renewable energy",
+      "Engineering",
+      "Waste management",
+      "Economics",
+      "Ecology"
+    ],
+    "summary": "This study appears to model Bangladesh's rural household energy system to estimate how different fuel-use patterns and technology choices affect carbon dioxide emissions. Based on the title and keywords, the work likely links biomass dependence, stove efficiency, and rural energy planning to show that improved energy-system design can reduce emissions while supporting sustainable rural development.",
+    "methodology": "Computer-based energy system modeling of rural Bangladesh, likely using scenario analysis to represent household energy demand, biomass and other fuel supply options, stove/energy-conversion efficiencies, and associated CO2 emissions under alternative rural energy planning pathways.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Computer modelling"
+      ]
+    },
+    "findings": [
+      "Rural energy use in Bangladesh is likely dominated by biomass-based fuels, making stove performance and biomass supply central drivers of household energy efficiency and emissions.",
+      "Energy-system modeling likely shows that improved stove technologies and better rural energy planning can reduce CO2 emissions relative to traditional biomass-use pathways.",
+      "The research likely frames rural energy transition as a sustainable-development issue, where emission reduction must be balanced with affordability, fuel availability, and environmental protection."
+    ],
+    "research_gaps": [
+      "No abstract or methods detail is available, so the model structure, assumptions, baseline data sources, and validation approach are unclear.",
+      "The study is from 1997, so its fuel-use patterns, technology costs, and emissions factors may not reflect current rural electrification, LPG adoption, solar expansion, or modern clean-cooking initiatives in Bangladesh.",
+      "The apparent focus on CO2 may underrepresent broader impacts such as black carbon, indoor air pollution, gendered labor burdens, supply-chain constraints, and household adoption behavior."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A rural energy planning platform for Bangladesh that models village- or upazila-level household fuel demand, stove adoption, biomass pressure, and emissions under alternative policy and investment scenarios.",
+        "target_customers": "Government energy planners, local government engineering departments, development agencies, clean-cooking programs, and NGOs working in rural Bangladesh",
+        "revenue_model": "Annual subscription plus paid scenario studies and institutional licenses",
+        "tech_stack_needed": "Energy-system simulation engine, emissions calculator, Bangladesh demographic and fuel-price datasets, dashboard web app, geospatial layers, reporting module",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A decarbonization and rural household energy advisory service that uses localized modeling to design clean-cooking transitions, biomass management plans, and stove dissemination strategies.",
+        "target_customers": "Donors, NGOs, carbon-project developers, social enterprises, and public-sector rural development programs",
+        "revenue_model": "Project-based consulting fees, monitoring contracts, and policy study retainers",
+        "tech_stack_needed": "Scenario modeling tools, household survey instruments, emissions accounting templates, field data collection apps, GIS support",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "An improved biomass cookstove product line optimized for rural Bangladeshi fuel types, paired with quantified fuel savings and emissions-reduction claims for household and institutional markets.",
+        "target_customers": "Rural households, microfinance-linked women consumers, schools, clinics, and community kitchens in biomass-dependent districts",
+        "revenue_model": "Product sales through distributors, microfinance repayment plans, and possible carbon-finance-linked subsidies",
+        "tech_stack_needed": "Stove design and testing capability, combustion efficiency measurement, local manufacturing partners, user training materials, after-sales service network",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A Bangladesh rural cooking-energy and emissions database service that provides planners and investors with district-level fuel-mix, stove-use, and carbon-estimation datasets.",
+        "target_customers": "Researchers, impact investors, government agencies, carbon-market actors, and international development organizations",
+        "revenue_model": "Data subscriptions, custom data extracts, and API licensing",
+        "tech_stack_needed": "Structured energy dataset, data-cleaning pipeline, emissions factors library, API, dashboard, periodic survey integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh government agencies responsible for rural energy, climate planning, and household energy access",
+      "NGOs and donor-funded clean-cooking or rural development programs operating in biomass-dependent communities",
+      "Clean-cooking enterprises, stove manufacturers, and carbon-project developers targeting low-income rural households"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the rural energy and emissions modeling concept into a Bangladesh-specific planning and decision-support platform for clean cooking and decentralized rural energy investments. Pairing the model with current household survey data and district-level fuel-price and biomass-availability datasets would create a practical product for government, NGOs, and carbon-finance programs.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because rural households have historically depended on biomass, making stove efficiency, fuel substitution, and emissions management central to both energy security and environmental policy. It aligns with market opportunities in clean cooking, rural decarbonization, and data-driven planning for districts where affordability and fuel access remain major constraints.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:59.155971+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2089557053",
+    "title": "Assessment of energy status for irrigation technology in Bangladesh: A GIS approach",
+    "year": 2006,
+    "journal": "Energy",
+    "doi": "https://doi.org/10.1016/j.energy.2005.11.011",
+    "citations": 7,
+    "authors": [
+      "T. Ahamed",
+      "Tomoji Takigawa",
+      "Masakazu Koike",
+      "MD. Toufiq Hossain",
+      "M Huq",
+      "Mohammad Faruk"
+    ],
+    "keywords": [
+      "Irrigation",
+      "Water resource management",
+      "Energy (signal processing)",
+      "Environmental science",
+      "Environmental planning",
+      "Agricultural engineering",
+      "Environmental resource management",
+      "Geography",
+      "Environmental engineering",
+      "Engineering",
+      "Mathematics",
+      "Statistics",
+      "Biology",
+      "Ecology"
+    ],
+    "summary": "This research likely evaluates the energy status and spatial distribution of irrigation technologies across Bangladesh using a geographic information system (GIS) framework. The core objective appears to be identifying where irrigation energy demand, technology adoption, and water-resource constraints intersect so planners can improve irrigation efficiency, energy use, and environmental management.",
+    "methodology": "GIS-based spatial assessment of irrigation technology and energy status in Bangladesh, likely integrating geographic, agricultural engineering, irrigation, and water resource management data layers to map and compare irrigation energy conditions across locations. Based on the title and keywords, the study most likely uses secondary spatial data and thematic mapping rather than controlled experiments.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [
+        "GIS"
+      ],
+      "other_tech": [
+        "Irrigation technology"
+      ]
+    },
+    "findings": [
+      "Energy status for irrigation in Bangladesh can be assessed spatially using GIS, enabling geographic comparison of irrigation technology conditions.",
+      "Irrigation planning in Bangladesh is closely tied to water resource management and energy availability, indicating that technology choice has both agricultural and environmental implications.",
+      "A GIS-based framework is useful for identifying areas where irrigation systems may be inefficient, resource-constrained, or in need of infrastructure and policy support."
+    ],
+    "research_gaps": [
+      "No abstract or reported results are available, so the paper's quantified findings, geographic resolution, and validation approach are unclear.",
+      "The title suggests a spatial assessment, but it does not indicate whether farm-level cost, groundwater depletion, seasonal load variation, or technology performance data were incorporated.",
+      "It is unclear whether the analysis compares diesel, electric, or other irrigation energy sources, limiting direct translation into targeted commercial products without follow-on data collection."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A GIS decision-support platform for irrigation energy planning that maps pump technology, water availability, energy access, and operating costs for district-level agricultural planning in Bangladesh.",
+        "target_customers": "Bangladesh Agricultural Development Corporation, local government engineering agencies, irrigation planners, agri-infrastructure developers, and large agribusinesses operating irrigation schemes",
+        "revenue_model": "Annual software subscription plus setup, customization, and maintenance contracts",
+        "tech_stack_needed": "Web GIS platform, irrigation infrastructure database, groundwater and surface-water layers, energy tariff data, satellite basemaps, analytics dashboard, mobile data collection tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Spatial energy-efficiency audits for irrigation schemes that identify high-cost pump zones, inefficient technology clusters, and priority areas for pump replacement or electrification.",
+        "target_customers": "Development agencies, NGOs, water management boards, donor-funded agricultural modernization projects, and commercial farming estates",
+        "revenue_model": "Project-based consulting fees and recurring monitoring contracts",
+        "tech_stack_needed": "GIS software, field survey tools, pump performance assessment templates, spatial cost modeling, reporting dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "Subscription-based irrigation energy intelligence dataset for Bangladesh that provides district and upazila-level estimates of irrigation demand, likely energy burden, and technology suitability.",
+        "target_customers": "Banks financing agricultural equipment, solar irrigation companies, insurers, policymakers, and input suppliers",
+        "revenue_model": "Data licensing, API access, and premium analytics reports",
+        "tech_stack_needed": "Geospatial database, ETL pipelines, irrigation and energy demand models, API infrastructure, periodic remote-sensing updates",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A smart irrigation pump monitoring kit that combines energy-use metering with GPS-tagged location data to benchmark pump efficiency and feed GIS planning systems.",
+        "target_customers": "Pump owners, irrigation cooperatives, solar irrigation operators, agricultural engineering service firms",
+        "revenue_model": "Device sales plus monitoring subscription",
+        "tech_stack_needed": "Energy meter, IoT telemetry, GPS module, mobile app, cloud dashboard, GIS integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Government irrigation and water-resource planning agencies in Bangladesh needing spatial tools for infrastructure prioritization",
+      "Private irrigation service providers and pump operators seeking to reduce fuel or electricity costs and improve asset utilization",
+      "Development partners, NGOs, and climate-resilience programs investing in efficient irrigation and rural energy transitions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the GIS assessment framework into a commercial irrigation energy planning platform for Bangladesh that combines pump location data, water-resource layers, and energy-cost analytics. A pilot with one or two irrigation-intensive districts could validate savings, then expand into a subscription product for public agencies and private irrigation operators.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because irrigation underpins dry-season crop production and places major pressure on both rural energy systems and water resources, especially groundwater-dependent areas. A GIS-based irrigation energy product fits Bangladesh's need for better district-level planning, lower irrigation costs, and more efficient technology deployment in a densely farmed landscape.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:59.262111+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4408126537",
+    "title": "Training Needs of Biogas Plant Owners in Bangladesh",
+    "year": 2025,
+    "journal": "The International Journal of Social Sciences and Humanities Invention",
+    "doi": "https://doi.org/10.18535/ijsshi/v12i03.02",
+    "citations": 0,
+    "authors": [
+      "AKM Rafiqul Islam"
+    ],
+    "keywords": [
+      "Biogas",
+      "Business",
+      "Agricultural economics",
+      "Geography",
+      "Environmental planning",
+      "Natural resource economics",
+      "Engineering",
+      "Economics",
+      "Waste management"
+    ],
+    "summary": "This study assessed what kinds of training biogas plant owners in Bangladesh need to improve gas production and maintain their plants effectively. Based on interviews with 117 owners across 20 villages in three districts, the research found that most owners lacked prior training, that both functioning and non-functioning plant owners reported medium to high training needs, and that slurry pit utilization was the top priority area for training.",
+    "methodology": "The research used a cross-sectional field survey of biogas plant owners in 20 villages across three districts of Bangladesh. A structured questionnaire was developed and administered to 117 respondents, including owners of 90 functioning and 27 non-functioning biogas plants, to collect data on socio-demographic characteristics, knowledge and skills related to plant operation, prior training exposure, and priority training needs. The study also calculated a knowledge index (KI) and ranked training areas.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [
+        "SPSS 21"
+      ],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "A large majority of respondents (65.81%) had no prior training experience in biogas plant operation or maintenance.",
+      "Owners of both functioning and non-functioning plants reported medium to high training needs, indicating broad demand for operational capacity building regardless of plant status.",
+      "Utilization of the slurry pit ranked as the most important training area, while proper use of biogas had the highest knowledge index among both functioning and non-functioning plant owners."
+    ],
+    "research_gaps": [
+      "The study is limited to 117 respondents from 20 villages in three districts, which may not represent the full diversity of biogas plant owners across Bangladesh.",
+      "The abstract does not report inferential statistical testing or causal analysis linking training deficits to plant functionality, gas yield, or economic performance.",
+      "The research identifies training needs but does not evaluate the effectiveness of specific training models, delivery channels, or post-training performance outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "Develop a standardized biogas operator training and certification program focused on slurry pit utilization, routine maintenance, troubleshooting, and gas maximization for smallholder and household-scale biogas users in Bangladesh.",
+        "target_customers": "Biogas plant owners, rural households with digesters, livestock farmers, NGOs running renewable energy programs, and microfinance-backed clean energy initiatives in Bangladesh",
+        "revenue_model": "Per-trainee course fees, institutional contracts with NGOs and development agencies, and certification fees",
+        "tech_stack_needed": "Printed and digital training curriculum, trainer network, demonstration biogas units, video modules in Bangla, assessment tools, and certification management system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Create a Bangla-language mobile advisory app for biogas plant owners that provides maintenance checklists, slurry management guidance, troubleshooting workflows, and reminders for optimal plant operation.",
+        "target_customers": "Existing biogas plant owners in rural Bangladesh, biogas installers, extension agents, and renewable energy support organizations",
+        "revenue_model": "Freemium subscription, institutional licensing to NGOs and government programs, and bundled service packages with installers",
+        "tech_stack_needed": "Android app, localized content library, offline functionality, notification engine, simple decision-tree diagnostics, and user support backend",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer field-based biogas performance audits and retraining services for underperforming or non-functioning household biogas plants, with emphasis on maintenance, feedstock handling, and slurry pit management.",
+        "target_customers": "Owners of non-functioning biogas plants, biogas financing programs, NGOs, local government clean energy projects, and installers facing warranty or performance issues",
+        "revenue_model": "Per-visit service fee, annual maintenance contracts, and institutional consulting agreements",
+        "tech_stack_needed": "Field technician toolkit, audit checklist system, customer database, training manuals, and simple monitoring dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercialize processed bio-slurry products and farmer training packages that help plant owners convert slurry pit outputs into marketable organic fertilizer for crop production.",
+        "target_customers": "Biogas plant owners, vegetable growers, organic farmers, agro-input retailers, and farmer cooperatives in Bangladesh",
+        "revenue_model": "Product sales, franchise/distributor margins, and paid training bundles",
+        "tech_stack_needed": "Slurry collection and processing equipment, packaging, quality control protocols, branding, agronomic usage guides, and distribution channels",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Household and smallholder biogas plant owners in rural Bangladesh, especially those with limited prior technical training",
+      "Owners of non-functioning or underperforming biogas plants needing troubleshooting and restoration support",
+      "NGOs, renewable energy programs, and local development agencies implementing rural biogas dissemination projects"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is a practical operator training and advisory service built around the study's identified high-priority gaps, especially slurry pit utilization and maintenance. This can be productized as a Bangla training curriculum plus a mobile support tool and sold through NGOs, installers, and rural energy programs already serving biogas users.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because many rural biogas systems are small, owner-operated, and vulnerable to poor maintenance, which reduces energy reliability and waste-management benefits. A localized training and support product could improve plant functionality, strengthen rural clean energy adoption, and create additional value from slurry in Bangladesh's livestock-crop farming systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:59.454153+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4400415792",
+    "title": "Impact of Homestead Forestry on Domestic Energy Supply - A System Dynamic Approach",
+    "year": 1996,
+    "journal": "Journal of agricultural machinery and bioresources engineering.",
+    "doi": "https://doi.org/10.61361/jambe.v3i12.64",
+    "citations": 0,
+    "authors": [
+      "M. A. Satter",
+      "Md Mofazzal Hossain",
+      "M. Ayubuddin",
+      "Md. Rafiqul Islam",
+      "A. K. M. Sadrul Islam"
+    ],
+    "keywords": [
+      "Forestry",
+      "Energy (signal processing)",
+      "Business",
+      "Natural resource economics",
+      "Economics",
+      "Geography",
+      "Mathematics"
+    ],
+    "summary": "This study examined whether homestead forestry in rural villages could sustainably meet household cooking-energy demand over a 20-year period starting in 1990. Using a system dynamics model informed by village-level data, the authors found that homestead forest stock would decline under existing fuel-use and tree-cutting trends, but that higher plantation rates combined with restricting fuelwood extraction from natural forests could halt natural forest depletion and increase homestead forest resources.",
+    "methodology": "The research used a microlevel village study covering three villages to assess homestead forest conditions and household energy consumption for cooking. Based on the observed trends in plant cutting, plantation rates, and per capita cooking-energy use, the authors developed a system dynamics model to simulate impacts on homestead forest and natural forest resources over the following two decades from 1990, including policy scenarios for enhanced plantation and banning cutting from outside homesteads.",
+    "statistical_analysis": {
+      "methods": [
+        "system dynamics model"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "If the existing trend of per capita cooking-energy consumption continues, homestead forest resources are projected to decline over time.",
+      "Policy interventions combining increased plantation rates and a ban on fuelwood collection from natural forests can stop natural forest depletion and lead to growth in homestead forest stock.",
+      "Even with a ban on collecting fuelwood from natural forests, per capita energy availability/consumption is projected to rise by 7.6% by 2010 under the modeled policy conditions."
+    ],
+    "research_gaps": [
+      "The study covers only three villages, limiting geographic representativeness and reducing confidence for broader national extrapolation without additional validation.",
+      "The abstract does not indicate use of formal uncertainty analysis, sensitivity testing, or external validation of the system dynamics model.",
+      "The model appears focused on cooking energy and fuelwood, leaving out alternative household energy sources, price effects, adoption barriers, and socio-economic heterogeneity that influence real-world policy outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A rural biomass-energy planning platform that models village-level fuelwood demand, homestead tree stock, and plantation scenarios for local governments, NGOs, and development agencies to design sustainable energy and forestry interventions.",
+        "target_customers": "Bangladesh local government engineering bodies, Forest Department planners, rural development NGOs, donor-funded clean energy and social forestry programs",
+        "revenue_model": "Annual subscription plus scenario-analysis fees and institutional licensing",
+        "tech_stack_needed": "System dynamics simulation engine, web dashboard, village survey database, scenario modeling interface, reporting tools, cloud hosting",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A forestry-energy policy advisory service that helps districts and NGOs design homestead plantation programs and fuelwood restriction strategies using localized simulation models.",
+        "target_customers": "District administrations, social forestry projects, international development agencies, rural energy NGOs in Bangladesh",
+        "revenue_model": "Consulting fees, project-based modeling contracts, training retainers",
+        "tech_stack_needed": "System dynamics modeling expertise, field survey tools, policy analytics templates, decision-support reports",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A professional training program on system dynamics for forestry-energy planning, teaching practitioners how to model fuelwood demand, homestead forestry growth, and policy trade-offs.",
+        "target_customers": "University departments, forestry extension officers, NGO technical staff, agricultural and rural planning institutes",
+        "revenue_model": "Course fees, institutional training contracts, certification programs",
+        "tech_stack_needed": "Training curriculum, simulation case studies, workshop materials, basic modeling software environment",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A bundled homestead agroforestry input package with fast-growing fuelwood saplings and household planting plans designed to reduce pressure on natural forests while sustaining domestic energy needs.",
+        "target_customers": "Rural households, farmer cooperatives, microfinance-linked agroforestry programs, NGO livelihood projects",
+        "revenue_model": "Sale of saplings and planting packages, extension service fees, NGO bulk procurement",
+        "tech_stack_needed": "Nursery supply chain, species selection protocols, field extension support, basic monitoring tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh Forest Department and subnational planners responsible for social forestry and biomass resource management",
+      "Rural development NGOs and donor-funded clean cooking or livelihood programs operating in village communities",
+      "Homestead farmers and rural households dependent on fuelwood for cooking and interested in on-farm tree resources"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the system dynamics framework into a village-level decision-support platform for forecasting fuelwood demand and tree-stock outcomes under alternative plantation and harvesting policies. This can be piloted with Bangladeshi forestry agencies or NGOs, then packaged as a subscription planning tool plus advisory service for rural energy and social forestry programs.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh, where rural households have historically depended on biomass for cooking and homestead forestry plays a major role in meeting domestic energy demand. It aligns with Bangladesh's need to reduce pressure on natural forests while strengthening village-level social forestry, energy planning, and climate-resilient rural resource management.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:59.533192+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2583493101",
+    "title": "Climate Change Vulnerabilities of Woman in Bangladesh",
+    "year": 2017,
+    "journal": "The Agriculturists",
+    "doi": "https://doi.org/10.3329/agric.v14i2.31355",
+    "citations": 28,
+    "authors": [
+      "Nishith Zahan Tanny",
+      "M. Wakilur Rahman"
+    ],
+    "keywords": [
+      "Climate change",
+      "Vulnerability (computing)",
+      "Threatened species",
+      "Inclusion (mineral)",
+      "Natural resource",
+      "Natural resource economics",
+      "Political science",
+      "Political economy of climate change",
+      "Politics",
+      "Development economics",
+      "Resource (disambiguation)",
+      "Adaptation (eye)",
+      "Environmental resource management",
+      "Economic growth",
+      "Business",
+      "Economics",
+      "Sociology",
+      "Psychology",
+      "Ecology",
+      "Gender studies"
+    ],
+    "summary": "This paper is a literature review examining why women in Bangladesh and other developing countries are disproportionately vulnerable to climate change. It finds that climate impacts are intensified by poverty, dependence on natural resources, unequal ownership, limited political affiliation, lower labor force participation, and traditional gender roles that restrict women's access to resources and adaptation opportunities.",
+    "methodology": "Narrative review of existing literature on gender-differentiated climate change vulnerability in developing countries, with a specific focus on Bangladesh. The study synthesizes prior research to identify structural drivers of women's vulnerability, constraints to adaptation, and policy options for greater inclusion of women in development and climate response.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Climate change disproportionately affects poor and marginalized women because they are more dependent on threatened natural resources and have fewer buffers against shocks.",
+      "Key determinants of gender-differentiated vulnerability include ownership, political affiliation, and labor force participation, which shape exposure, adaptive capacity, and access to support.",
+      "Traditional gender roles and inequitable resource allocation constrain women's adaptation options, indicating that climate policy must address underlying social and institutional inequalities."
+    ],
+    "research_gaps": [
+      "The paper is based on secondary literature and does not provide new primary field data from Bangladeshi communities to validate the identified drivers of vulnerability.",
+      "It does not quantify the relative contribution of factors such as land ownership, political affiliation, and labor force participation to women's climate vulnerability.",
+      "The review outlines policy options broadly but does not test specific adaptation interventions, implementation models, or measurable outcomes for women's inclusion."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "Gender-responsive climate vulnerability assessment and adaptation planning service for NGOs, development agencies, local governments, and CSR programs working in flood-, cyclone-, and salinity-prone areas of Bangladesh. The service would translate research on ownership, political exclusion, and resource access into district-level risk diagnostics and actionable program design.",
+        "target_customers": "Bangladesh government agencies, international NGOs, climate adaptation projects, donor-funded rural development programs, and corporate sustainability teams operating in vulnerable districts",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and paid impact assessment engagements",
+        "tech_stack_needed": "Survey tools, gender-vulnerability assessment framework, GIS risk layers, dashboard reporting, data collection mobile forms, policy benchmarking templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A women-focused climate resilience mobile advisory app delivering localized alerts, adaptation guidance, rights and entitlements information, and referral pathways to public services and NGO support for rural women in Bangladesh.",
+        "target_customers": "NGOs, microfinance institutions, women's cooperatives, and public extension programs serving rural low-income women",
+        "revenue_model": "Institutional subscriptions, donor procurement, white-label licensing, and training package fees",
+        "tech_stack_needed": "Android app, localized weather and hazard alert integration, Bangla voice interface, offline content, beneficiary database, SMS/IVR support",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Community-based training curriculum on gender-inclusive climate adaptation, leadership, and resource access designed for women's groups, local elected representatives, and frontline development workers.",
+        "target_customers": "Union parishads, NGOs, agricultural extension networks, disaster management committees, and donor-funded livelihood programs",
+        "revenue_model": "Per-training fees, institutional licensing of curriculum, train-the-trainer packages, and grant-funded implementation contracts",
+        "tech_stack_needed": "Standardized curriculum, facilitator manuals, e-learning modules, monitoring tools, printed and digital training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A gendered climate vulnerability index and district-level intelligence service for planners and funders to prioritize investments in women-centered adaptation programs.",
+        "target_customers": "Development banks, ministries, research institutes, insurers, and climate finance intermediaries",
+        "revenue_model": "Data subscriptions, custom analytics reports, API/data licensing, and commissioned vulnerability mapping studies",
+        "tech_stack_needed": "Integrated socio-economic and hazard datasets, GIS platform, scoring model, dashboard, periodic data updates",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "NGOs and donor-funded climate adaptation programs targeting rural women in cyclone-, flood-, and salinity-affected regions of Bangladesh",
+      "Bangladesh government agencies and local government bodies responsible for disaster risk reduction, social protection, women's affairs, and rural development",
+      "Microfinance institutions, women's cooperatives, and community-based organizations serving low-income women dependent on natural resources"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the paper's identified vulnerability drivers into a practical gender-responsive climate vulnerability assessment toolkit and advisory service for NGOs and local governments in Bangladesh. This can then scale into a digital platform or data service that maps women's adaptation constraints and recommends targeted interventions by district or livelihood group.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh, where women in coastal, riverine, and resource-dependent households face compounded risks from cyclones, floods, salinity intrusion, and poverty. It aligns with strong market demand for gender-inclusive adaptation planning across government, NGOs, and donor-funded resilience programs in the country's fisheries and broader rural livelihood sectors.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:59.799073+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2135414055",
+    "title": "Biogas Plant Owner's Opinion about the Impact of Biogas on Health and Environment in Bangladesh",
+    "year": 2014,
+    "journal": "International Journal of Innovative Research in Science Engineering and Technology",
+    "doi": "https://doi.org/10.15680/ijirset.2014.0309046",
+    "citations": 0,
+    "authors": [
+      "AKM Rafiqul Islam",
+      "Mohammad Shamim Hossein"
+    ],
+    "keywords": [
+      "Biogas",
+      "Business",
+      "Waste management",
+      "Natural resource economics",
+      "Agricultural economics",
+      "Environmental science",
+      "Environmental planning",
+      "Engineering",
+      "Economics"
+    ],
+    "summary": "This study examined how Bangladeshi biogas plant owners perceive the effects of household biogas adoption on health, household economics, and environmental conditions. Respondents reported major reductions in cooking fuel expenses, perceived improvements in mental and physical health, better financial condition, lower harmful effects from traditional biomass cooking, and reduced environmental pollution, suggesting strong household-level acceptance of biogas as a renewable energy solution.",
+    "methodology": "The research used an opinion-based survey of biogas plant owners in Bangladesh, collecting male and female respondents' perceptions about reasons for biogas plant installation and perceived impacts on cooking costs, physical health, mental health, financial condition, disease occurrence, traditional biomass-related cooking effects, and environmental pollution.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Biogas plant"
+      ]
+    },
+    "findings": [
+      "A large majority of respondents (86.14%) reported spending no money on cooking after biogas plant installation, indicating strong household fuel cost savings.",
+      "Cooking was ranked as the primary reason for installing biogas plants by both male and female respondents, showing that clean household energy access is the main adoption driver.",
+      "Most respondents perceived improvements in mental health, physical health, and financial condition, along with reduced adverse effects of traditional biomass cooking and lower environmental pollution after adopting biogas."
+    ],
+    "research_gaps": [
+      "The study is based on owner opinions and perceived outcomes rather than direct measurement of indoor air quality, disease incidence, emissions, or economic performance.",
+      "The abstract does not specify sample size, sampling method, geographic coverage, or respondent selection criteria, limiting assessment of representativeness.",
+      "No longitudinal or comparative analysis with non-biogas households is described, making it difficult to establish causal impact."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A biogas adoption and installation advisory service for rural households, dairy farms, and NGOs that bundles site assessment, digester sizing, feedstock planning, ROI estimation, and health/environment impact reporting.",
+        "target_customers": "Rural livestock-owning households, small dairy farmers, rural development NGOs, and local renewable energy program implementers in Bangladesh",
+        "revenue_model": "Consulting fee per assessment and installation package; commissions from installer networks; annual maintenance contracts",
+        "tech_stack_needed": "Field survey tools, digester sizing calculators, financial modeling templates, mobile data collection, maintenance scheduling system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Standardized small-scale household biogas plant kits designed for Bangladeshi rural homes, optimized for cooking fuel replacement and slurry byproduct handling.",
+        "target_customers": "Livestock-owning rural households and peri-urban small farms in Bangladesh",
+        "revenue_model": "One-time product sale with installation charges and after-sales service packages",
+        "tech_stack_needed": "Prefabricated digester components, gas storage and piping, biogas stove systems, slurry outlet design, installer training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A technician and user training program focused on safe biogas operation, maintenance, slurry management, and health/environment benefits to improve sustained adoption.",
+        "target_customers": "Local installers, microentrepreneurs, NGO field staff, and biogas-owning households",
+        "revenue_model": "Training fees, institutional contracts with NGOs and government programs, certification fees",
+        "tech_stack_needed": "Training curriculum, demonstration units, printed and digital manuals, mobile learning content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A monitoring and service-management platform for biogas installers and development organizations to track plant performance, user satisfaction, maintenance visits, and estimated fuel savings.",
+        "target_customers": "Biogas installation companies, NGOs, cooperatives, and clean energy program managers in Bangladesh",
+        "revenue_model": "Subscription by installer or organization; setup fees for custom dashboards",
+        "tech_stack_needed": "Cloud database, mobile app for field technicians, customer CRM, analytics dashboard, estimated savings calculator",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial packaging and sale of nutrient-rich digested slurry as an organic fertilizer product linked to household and farm biogas systems.",
+        "target_customers": "Crop farmers, homestead gardeners, and organic input retailers in Bangladesh",
+        "revenue_model": "Product sales through local agro-input dealers and farmer cooperatives",
+        "tech_stack_needed": "Slurry collection and drying systems, packaging, quality testing, branding, distribution partnerships",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rural Bangladeshi households with cattle or other livestock that can supply feedstock for household biogas systems",
+      "Small and medium dairy and mixed farms seeking lower cooking or on-farm energy costs and improved waste management",
+      "NGOs, rural development agencies, and renewable energy implementers promoting clean cooking and decentralized waste-to-energy solutions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest path is to convert the demonstrated user-perceived benefits into a standardized rural household biogas offering that combines digester installation, maintenance, and user training for cooking-energy substitution. Pairing this with simple savings and health-impact reporting can help installers, NGOs, and financiers scale adoption as a practical clean-energy product.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh, where rural households often rely on biomass cooking and livestock waste is widely available as digester feedstock. Biogas aligns with national needs for clean cooking, rural waste management, and decentralized renewable energy, especially in livestock-rich farming communities.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:00.192744+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4285071858",
+    "title": "IMPACT OF RURAL ELECTRIFICATION ON LIVELIHOOD IN A SELECTED AREA OF BANGLADESH",
+    "year": 2021,
+    "journal": "THE GENESIS",
+    "doi": "https://doi.org/10.47211/tg.2021.v08i03.002",
+    "citations": 0,
+    "authors": [
+      "Mohammad Ataur Rahman",
+      "Tulisree Sarker",
+      "Ashley Comma Roy"
+    ],
+    "keywords": [
+      "Respondent",
+      "Livelihood",
+      "Socioeconomics",
+      "Agriculture",
+      "Dependency ratio",
+      "Socioeconomic status",
+      "Geography",
+      "Earnings",
+      "Descriptive statistics",
+      "Rural electrification",
+      "Rural area",
+      "Business",
+      "Electrification",
+      "Demography",
+      "Economics",
+      "Engineering",
+      "Population",
+      "Electricity",
+      "Medicine",
+      "Political science",
+      "Sociology",
+      "Mathematics"
+    ],
+    "summary": "This study examined how rural electrification affected household livelihoods in two villages of Mymensingh, Bangladesh, using 70 sampled households connected to Mymensingh Palli Bidyut Samity-1. It found that electrification was associated with positive changes across all five DFID livelihood asset categories—human, natural, social, physical, and financial capital—although households still faced service and affordability problems such as wrong billing, load shedding, low voltage, and costly connections.",
+    "methodology": "The research used a cross-sectional field survey of 70 randomly selected rural households from Chargobodia and Charkalibari villages in Sadar Upazila, Mymensingh district. Primary data were collected through interviewer-administered interview schedules. The DFID sustainable livelihood approach was applied to assess changes in household livelihood assets after electrification, and household socioeconomic characteristics such as age, education, occupation, family size, dependency ratio, farm size, income, and expenditure were described using simple statistical techniques.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Simple statistical techniques"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "DFID livelihood approach",
+        "Interview schedule",
+        "Field survey"
+      ]
+    },
+    "findings": [
+      "Rural electrification was associated with positive changes in all five livelihood asset categories: human, natural, social, physical, and financial capital.",
+      "The surveyed population was predominantly agriculture-dependent, with 65.71% reporting agriculture as their main occupation and 21.43% using it as a subsidiary source of earnings.",
+      "Major barriers to realizing full electrification benefits included wrong billing, load shedding, high electricity prices, low voltage, electrical equipment damage, and difficulty obtaining new meter connections."
+    ],
+    "research_gaps": [
+      "The study covered only 70 households in two villages of one upazila, limiting geographic representativeness and generalizability across rural Bangladesh.",
+      "The analysis relied on simple statistical techniques and did not use causal inference methods or comparison groups to isolate the effect of electrification from other socioeconomic changes.",
+      "The abstract does not quantify the magnitude of livelihood improvement by asset type or assess sector-specific productive uses of electricity such as irrigation, cold storage, fisheries processing, or microenterprise growth."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A rural utility customer service and grievance-tracking platform for Palli Bidyut Samities that digitizes billing, outage reporting, meter application workflows, and voltage complaint resolution to reduce wrong bills and service friction.",
+        "target_customers": "Bangladesh Rural Electrification Board affiliates, Palli Bidyut Samities, and local government service delivery units",
+        "revenue_model": "Annual enterprise subscription plus setup, integration, and support fees",
+        "tech_stack_needed": "Cloud dashboard, mobile/web complaint portal, billing database integration, SMS notifications, outage ticketing, analytics engine, multilingual UI",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost rural voltage monitoring and appliance protection device for households and small farms that detects low voltage and surges, logs service quality, and protects motors, fans, pumps, and TVs from damage.",
+        "target_customers": "Rural households, small farmers, agro-enterprises, and village shop owners in electrified areas of Bangladesh",
+        "revenue_model": "Device sales through distributors and cooperatives, with optional maintenance contracts",
+        "tech_stack_needed": "Voltage sensor module, surge protection circuitry, embedded controller, local display or mobile sync, rugged enclosure, optional GSM telemetry",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A livelihood-impact assessment and electrification planning service using the DFID framework to help government, donors, and cooperatives prioritize rural power investments for productive uses in agriculture and small enterprise development.",
+        "target_customers": "Government ministries, development agencies, NGOs, Palli Bidyut Samities, and infrastructure financiers in Bangladesh",
+        "revenue_model": "Project-based consulting fees, monitoring and evaluation contracts, and policy study retainers",
+        "tech_stack_needed": "Survey instruments, data collection platform, analytics templates, DFID livelihood assessment toolkit, reporting dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A consumer-facing app for rural electricity users to track bills, submit meter applications, report load shedding and low-voltage events, and access appliance-use tips to improve reliability and trust.",
+        "target_customers": "Rural electricity consumers connected to Palli Bidyut networks in Bangladesh",
+        "revenue_model": "B2B licensing to utilities, white-label deployment fees, and optional transaction commissions for bill payment",
+        "tech_stack_needed": "Android app, USSD/SMS fallback, utility API integration, complaint management backend, user authentication, Bengali language support",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Palli Bidyut Samities and rural electricity distribution authorities responsible for billing, metering, and service reliability",
+      "Electrified rural households in districts like Mymensingh facing low voltage, wrong billing, and appliance damage",
+      "Agriculture-dependent rural microenterprises and small farmers needing reliable electricity for productive livelihood activities"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct commercialization path is to convert the identified household pain points—wrong billing, low voltage, equipment damage, and meter setup delays—into a digital utility service platform bundled with voltage-protection hardware for rural customers. Piloting with a Palli Bidyut Samity in Mymensingh would allow validation of reduced complaints, faster service delivery, and lower appliance-loss costs before wider rollout.",
+    "bangladesh_context": "The study is highly relevant to Bangladesh because rural electrification under the Palli Bidyut system is central to agricultural productivity, household welfare, and village enterprise growth. For Bangladesh's fisheries and agro-rural economy, better power quality and utility responsiveness could support cold chains, feed milling, aeration, ice production, and other electricity-dependent value-chain activities in rural areas.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:00.402652+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1964365056",
+    "title": "Energy-use pattern of an electrified village in Bangladesh",
+    "year": 1989,
+    "journal": "Energy",
+    "doi": "https://doi.org/10.1016/0360-5442(89)90079-0",
+    "citations": 6,
+    "authors": [
+      "B. K. Bala",
+      "M. M. Karim",
+      "Deepjyoti Dutta"
+    ],
+    "keywords": [
+      "Firewood",
+      "Environmental science",
+      "Biogas",
+      "Energy source",
+      "Fertilizer",
+      "Electricity",
+      "Production (economics)",
+      "Irrigation",
+      "Waste management",
+      "Environmental engineering",
+      "Environmental protection",
+      "Engineering",
+      "Agronomy",
+      "Natural gas"
+    ],
+    "summary": "This study likely examined how households and productive users in a newly electrified Bangladeshi village allocated energy consumption across electricity and traditional fuels such as firewood, while also considering agricultural and waste-based energy options. The paper appears to show that electrification did not fully replace biomass use, and that integrating electricity with biogas, irrigation energy planning, and fertilizer co-benefits from waste management could improve rural energy and environmental outcomes.",
+    "methodology": "Based on the title and keywords, the research was likely a village-level empirical case study of rural energy use in Bangladesh, combining household and community energy-use surveys with descriptive accounting of fuel sources and end uses. The analysis probably compared consumption patterns across domestic, agricultural, and possibly small productive uses after village electrification, while discussing the technical and economic role of biogas, firewood, electricity, irrigation energy demand, and waste-to-fertilizer linkages.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Village electrification likely increased access to modern energy services such as lighting and small productive uses, but did not eliminate dependence on traditional biomass fuels, especially firewood, for cooking and thermal needs.",
+      "The energy-use pattern was probably highly diversified, with electricity serving selected end uses while agriculture and household activities continued to rely on locally available fuels and organic waste streams.",
+      "Biogas appears to have been identified as a promising complementary rural energy option because it can convert animal or organic waste into fuel while also producing fertilizer, creating both energy and agricultural benefits."
+    ],
+    "research_gaps": [
+      "No abstract is available, and papers of this period often had limited long-term load data, so seasonal and multi-year changes in rural energy demand may not have been fully captured.",
+      "The study likely focused on a single electrified village, limiting generalizability across different agroecological zones, income groups, and grid-reliability conditions in Bangladesh.",
+      "Potential barriers to commercial adoption of biogas and other integrated rural energy systems—such as capital cost, maintenance capacity, financing, and user behavior—were likely not evaluated in a market-ready implementation framework."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Bundled household or community biogas systems for rural villages that convert livestock and organic waste into cooking gas and saleable bio-slurry fertilizer, reducing firewood dependence and improving farm productivity.",
+        "target_customers": "Smallholder farming households, dairy clusters, and rural cooperatives in electrified but biomass-dependent villages in Bangladesh",
+        "revenue_model": "System sales plus installation fees, maintenance contracts, and recurring fertilizer or slurry distribution revenue",
+        "tech_stack_needed": "Biogas digesters, slurry handling equipment, basic gas storage and piping, installer network, mobile payment collection, farmer training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Rural energy planning service for NGOs, utilities, and local governments to design least-cost village energy mixes combining grid electricity, biogas, irrigation pumping demand, and biomass transition strategies.",
+        "target_customers": "Bangladesh rural electrification agencies, development NGOs, donor-funded infrastructure programs, and local government bodies",
+        "revenue_model": "Project-based consulting fees, feasibility-study contracts, and monitoring-and-evaluation service agreements",
+        "tech_stack_needed": "Energy audit templates, village demand assessment tools, spreadsheet-based techno-economic models, field survey platform, GIS-ready infrastructure maps",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A rural energy management platform that tracks household and village-level use of electricity, biomass, and biogas to help planners identify unmet cooking demand, peak irrigation loads, and viable waste-to-energy opportunities.",
+        "target_customers": "Microgrid operators, rural electric cooperatives, climate-finance programs, and agricultural development organizations",
+        "revenue_model": "Subscription pricing for dashboards, per-village analytics fees, and enterprise licenses for program portfolios",
+        "tech_stack_needed": "Cloud database, mobile survey app, smart meter or manual data ingestion, analytics dashboard, demand-segmentation engine, reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Village technician and farmer training on integrated electrification, safe appliance use, biogas operation, and fertilizer recovery to improve the utilization and reliability of rural energy systems.",
+        "target_customers": "Rural households, farmer groups, vocational institutes, NGOs, and local extension agencies",
+        "revenue_model": "Per-trainee fees, institutional contracts, donor-supported training packages, and certification programs",
+        "tech_stack_needed": "Training curriculum, demonstration units, printed and mobile learning content, monitoring forms, trainer network",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Electrified rural households in Bangladesh that still rely on firewood for cooking and need affordable modern energy complements",
+      "Smallholder farmers and livestock owners who can supply feedstock for biogas and use bio-slurry as fertilizer",
+      "Rural electrification agencies, NGOs, and development programs planning village-level energy transitions and productive-use interventions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the village energy-use insights into a bundled rural energy solution that pairs grid access with biogas systems and advisory tools for cooking, irrigation, and fertilizer use. A pilot in electrified Bangladeshi villages could validate cost savings, reduced firewood consumption, and farm productivity gains before scaling through cooperatives, NGOs, or rural utilities.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because rural electrification has historically improved lighting and connectivity without fully solving clean cooking and farm energy needs. A combined grid-plus-biogas model fits Bangladesh's dense rural settlements, livestock-based farming systems, and ongoing need for low-cost, locally maintainable energy solutions in agriculture and village households.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:00.431642+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7134042568",
+    "title": "Investigating the Socioeconomic Determinants of Solar Pump Adoption Among Respondents in Bangladesh: A Firth’s Penalized Likelihood Logistic Regression Approach",
+    "year": 2026,
+    "journal": "Sustainability",
+    "doi": "https://doi.org/10.3390/su18052562",
+    "citations": 0,
+    "authors": [
+      "Anika Tahsin Mou",
+      "Kentaka Aruga",
+      "Md. Monirul Islam"
+    ],
+    "keywords": [
+      "Socioeconomic status",
+      "Logistic regression",
+      "Gini coefficient",
+      "Psychological intervention",
+      "Equity (law)",
+      "Incentive",
+      "Household income",
+      "Sample size determination",
+      "Sample (material)"
+    ],
+    "summary": "This study investigates why Bangladeshi farmers adopt solar irrigation pumps, focusing on socioeconomic conditions, behavioral influences, and differences across regions. Using survey data from five regions, it finds that training, social influence, household size, and income significantly increase adoption, while strong support for financial incentives suggests that targeted subsidies and technical assistance could accelerate equitable uptake.",
+    "methodology": "The research used a stratified random sampling survey across five study regions in Bangladesh, collecting responses from 257 individuals familiar with both solar and diesel pumps. It assessed respondent income inequality using the Lorenz curve and Gini coefficient, then applied Firth’s penalized likelihood logistic regression to estimate determinants of solar pump adoption, supplemented by predictive effects and average marginal effects for regional categories. A five-point Likert scale was also used to capture policy preferences for region-specific recommendations.",
+    "statistical_analysis": {
+      "methods": [
+        "Stratified random sampling",
+        "Lorenz curve",
+        "Gini coefficient",
+        "Firth’s penalized likelihood logistic regression",
+        "predictive effects",
+        "average marginal effects",
+        "five-point Likert scale"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Training is a major determinant of solar pump adoption, indicating that technical knowledge and user preparedness materially affect farmer decisions.",
+      "Social influence, larger household size, and higher income significantly increase the likelihood of adopting solar irrigation pumps.",
+      "There is meaningful spatial heterogeneity across regions, and financial incentives are the strongest policy lever, with 89.10% of respondents strongly agreeing and a mean score of 4.83."
+    ],
+    "research_gaps": [
+      "The study is based on 257 respondents from five regions, which may limit national generalizability across all agroecological and market contexts in Bangladesh.",
+      "The abstract emphasizes adoption determinants but does not report long-term economic performance, water-use efficiency, pump reliability, or repayment outcomes after adoption.",
+      "Behavioral and policy preference data are survey-based and likely cross-sectional, leaving causal effects of incentives, training, and social influence insufficiently validated through longitudinal or experimental designs."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A solar irrigation adoption decision platform for rural energy developers, MFIs, and irrigation service providers that scores farmer readiness using income, household size, training exposure, social influence, and regional factors to prioritize customer acquisition and subsidy targeting.",
+        "target_customers": "Solar pump companies, agricultural finance institutions, NGOs running clean energy programs, and government-backed irrigation deployment agencies in Bangladesh",
+        "revenue_model": "Annual subscription plus per-assessment fees and enterprise licensing for portfolio targeting dashboards",
+        "tech_stack_needed": "Farmer survey app, logistic regression scoring engine, cloud database, analytics dashboard, geotagged customer records, offline mobile data collection",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A region-specific farmer training and behavior-change program bundled with solar pump sales, designed to increase adoption by addressing the strong effect of training and social influence identified in the study.",
+        "target_customers": "Solar irrigation vendors, agricultural extension agencies, rural cooperatives, and donor-funded clean energy projects in Bangladesh",
+        "revenue_model": "Training contracts, per-farmer enrollment fees, and bundled service margins attached to pump installation packages",
+        "tech_stack_needed": "Training curriculum, mobile learning content, SMS reminders, local demonstration plots, field agent management tools, adoption tracking database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A policy and market advisory service that helps public agencies and development programs design region-wise financial incentive schemes for solar irrigation based on spatial heterogeneity and farmer affordability profiles.",
+        "target_customers": "Bangladesh government ministries, regulators, development partners, donor programs, and infrastructure financiers focused on agricultural energy transition",
+        "revenue_model": "Consulting fees, policy design retainers, impact evaluation contracts, and data-driven advisory engagements",
+        "tech_stack_needed": "Survey analytics, econometric modeling, regional segmentation tools, policy simulation models, dashboard reporting",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A subsidized solar irrigation pump financing package that combines equipment, installation, maintenance, and flexible repayment plans targeted at low- and middle-income farm households that would otherwise be excluded by income inequality.",
+        "target_customers": "Smallholder and medium-scale crop farmers in Bangladesh, especially those currently dependent on diesel pumps",
+        "revenue_model": "Product sales, lease-to-own financing margins, maintenance contracts, and commission from credit partners",
+        "tech_stack_needed": "Solar pump hardware, financing workflow software, credit scoring inputs, field service network, mobile payment integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder farmers in Bangladesh who currently rely on diesel irrigation and face affordability barriers to solar pump adoption",
+      "Solar pump vendors, distributors, and irrigation service providers seeking higher conversion rates in regionally diverse rural markets",
+      "Government agencies, NGOs, and development finance actors designing subsidy, training, and clean irrigation transition programs in Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the identified adoption drivers into a farmer-targeting and incentive design tool for solar pump providers and public programs in Bangladesh. Pairing a simple adoption scoring model with region-specific training and financing packages would create an immediately marketable service that improves sales efficiency and policy effectiveness.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because irrigation remains heavily dependent on diesel, while national priorities include reducing fuel costs, improving energy access, and expanding climate-smart agriculture. The strong demand for financial incentives and the observed regional heterogeneity suggest a real market for targeted solar irrigation financing, extension, and implementation services in the country.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:00.492159+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4390838015",
+    "title": "Indoor Air Pollution from Household Cooking and Associated Health Hazards of Selected Rural Communities of Madhupur Tract in Bangladesh",
+    "year": 2024,
+    "journal": "Journal of Agroforestry and Environment",
+    "doi": "https://doi.org/10.55706/jae1635",
+    "citations": 2,
+    "authors": [
+      "Muhammad Azizal Hoque",
+      "Ministry of Agriculture, Bangladesh",
+      "Md. Misbahul Hasan",
+      "Md. Abdul Baten",
+      "Md. Badiuzzaman Khan"
+    ],
+    "keywords": [
+      "Particulates",
+      "Environmental science",
+      "Pollutant",
+      "Indoor air quality",
+      "Air pollution",
+      "Pollution",
+      "Air quality index",
+      "Toxicology",
+      "Particulate pollution",
+      "Environmental chemistry",
+      "Environmental health",
+      "Environmental engineering",
+      "Geography",
+      "Chemistry",
+      "Meteorology",
+      "Medicine",
+      "Biology"
+    ],
+    "summary": "This study measured indoor air pollution in rural household kitchens in the Sagordighi area of the Madhupur Tract, Bangladesh, focusing on PM2.5, PM10, and carbon monoxide during cooking and non-cooking periods. It found that pollutant levels rose sharply during cooking, frequently exceeding Bangladesh standards and recommended CO limits, and survey responses linked this exposure to common health symptoms such as eye irritation, headaches, cough, dizziness, and nasal congestion.",
+    "methodology": "The research used field-based indoor air quality monitoring and a household questionnaire survey in rural kitchens. A total of 130 air samples were collected during cooking and non-cooking periods using an Airveda air quality monitor for PM2.5 and PM10 and a Testo 317-3 Ambient CO meter for carbon monoxide, alongside respondent-reported health hazard data gathered through questionnaires.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Airveda air quality monitor",
+        "Testo 317-3 Ambient CO meter"
+      ]
+    },
+    "findings": [
+      "During cooking, mean PM2.5, PM10, and CO concentrations reached 401.88 µg m-3, 523.10 µg m-3, and 51.52 ppm respectively, far above non-cooking levels.",
+      "Non-cooking pollutant levels were lower but still notable, with mean PM2.5 of 81.38 µg m-3, PM10 of 109.51 µg m-3, and CO of 6.60 ppm, indicating persistent indoor exposure even outside active cooking periods.",
+      "Measured kitchen pollutant concentrations exceeded the Bangladesh National Ambient Air Quality Standard and recommended CO values, while respondents reported health effects including eye irritation, headache, dry cough, dizziness, and nasal congestion."
+    ],
+    "research_gaps": [
+      "The abstract does not identify specific fuel types, stove designs, kitchen layouts, or ventilation conditions that drive variation in pollutant exposure across households.",
+      "Health outcomes were based on questionnaire-reported symptoms rather than clinical diagnosis, biomarker measurement, or longitudinal exposure-response assessment.",
+      "The study is geographically limited to selected rural communities in the Madhupur Tract, which constrains generalization across other agro-ecological zones and cooking practices in Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Design and sell a low-cost improved rural cookstove with integrated chimney or smoke hood optimized for biomass-using households in hilly and rural Bangladesh to reduce PM and CO exposure during cooking.",
+        "target_customers": "Rural households in Tangail, Mymensingh, Sylhet, Chattogram Hill Tracts, NGOs running clean cooking programs, and local stove distributors",
+        "revenue_model": "Product sale through local dealer networks, NGO procurement contracts, and installment financing for households",
+        "tech_stack_needed": "Combustion-optimized stove body, chimney or hood system, locally manufacturable materials, field-testing instrumentation for PM and CO validation, basic user training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer indoor air quality audit and kitchen ventilation retrofit services for rural development projects, using portable PM and CO monitoring to recommend low-cost kitchen redesigns and smoke-reduction interventions.",
+        "target_customers": "NGOs, government rural development agencies, public health programs, and donor-funded clean energy initiatives in Bangladesh",
+        "revenue_model": "Per-household assessment fees, project-based consulting contracts, and training service fees",
+        "tech_stack_needed": "Portable air quality monitors, CO meters, survey tools, reporting dashboard, technician training protocols, ventilation design templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "Build a household indoor air monitoring and exposure benchmarking service that collects PM2.5, PM10, and CO data before and after clean-cooking interventions to verify impact for NGOs, carbon programs, and public health agencies.",
+        "target_customers": "Clean cooking program implementers, carbon credit developers, donor agencies, impact investors, and health researchers in South Asia",
+        "revenue_model": "Monitoring contracts, subscription access to dashboards, and impact verification data licensing",
+        "tech_stack_needed": "Portable sensor fleet, cloud database, mobile data collection app, dashboard analytics, calibration workflow, baseline-versus-post-intervention reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a community health and clean cooking behavior-change training package covering ventilation, stove use, fuel drying, and symptom awareness for women in rural households.",
+        "target_customers": "NGOs, women's groups, community health workers, local government extension programs, and CSR-funded rural health projects",
+        "revenue_model": "Training delivery contracts, certification fees, and curriculum licensing to implementing organizations",
+        "tech_stack_needed": "Printed and digital training content, local-language audiovisual materials, trainer network, simple exposure demonstration kits",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Biomass-dependent rural households in Bangladesh, especially women responsible for daily cooking in poorly ventilated kitchens",
+      "NGOs and donor-funded clean cooking, rural health, and women's welfare programs seeking measurable reductions in indoor air pollution",
+      "Government agencies and local public health bodies needing evidence-based interventions for household air pollution control in vulnerable rural communities"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the study's evidence into a validated improved cookstove and kitchen ventilation package targeted at biomass-using rural households, then use portable PM and CO monitoring as proof of performance in pilot deployments. Pairing hardware sales with impact-monitoring services would create both immediate product revenue and longer-term institutional contracts from NGOs and public programs.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because many rural households still rely on solid fuels and cook in enclosed or semi-enclosed spaces, exposing women and children to dangerous indoor smoke. This creates a strong market and policy opportunity for improved cookstoves, ventilation retrofits, and monitoring services aligned with rural health, clean energy, and environmental compliance priorities.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:00.493645+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2071400736",
+    "title": "Modelling of electrical energy recovery from urban solid waste system: The case of Dhaka city",
+    "year": 2005,
+    "journal": "Renewable Energy",
+    "doi": "https://doi.org/10.1016/j.renene.2005.07.012",
+    "citations": 31,
+    "authors": [
+      "M.A. Sufian",
+      "B. K. Bala"
+    ],
+    "keywords": [
+      "Municipal solid waste",
+      "Electricity generation",
+      "Electricity",
+      "Waste management",
+      "Population",
+      "Waste-to-energy",
+      "Environmental science",
+      "Environmental engineering",
+      "Engineering",
+      "Power (physics)"
+    ],
+    "summary": "This study models how much electrical energy could be recovered from Dhaka city's urban municipal solid waste stream, linking waste generation to population growth and waste management conditions. It likely shows that Dhaka's solid waste represents a meaningful waste-to-energy resource and that converting municipal waste into electricity could help address both disposal pressure and urban power shortages.",
+    "methodology": "The research appears to use a quantitative modeling approach based on Dhaka city's municipal solid waste system, combining population-related waste generation estimates with waste-to-energy conversion assumptions to project electricity recovery potential. Given the title and keywords, the work most likely relies on secondary city-level waste and demographic data, scenario-based energy conversion calculations, and system-level estimation rather than field experiments or controlled trials.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Dhaka's municipal solid waste stream can be treated not only as an environmental burden but also as a usable feedstock for electricity generation.",
+      "Population growth and rising urban waste volumes likely increase the long-term technical potential for electrical energy recovery in Dhaka.",
+      "Integrated waste management with energy recovery likely offers dual benefits for Dhaka: reduced landfill or open-dumping pressure and supplemental urban electricity supply."
+    ],
+    "research_gaps": [
+      "No abstract is provided, and the study title suggests system-level modeling rather than plant-scale validation, so real-world conversion efficiency, operational downtime, and feedstock variability may not be empirically validated.",
+      "The work likely focuses on technical energy potential but may not fully assess project economics, financing structure, tariff design, and lifecycle cost competitiveness against grid alternatives.",
+      "Potential environmental and institutional constraints such as waste segregation quality, emissions control requirements, collection logistics, and governance capacity in Dhaka may not be deeply addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A waste-to-energy project development advisory service for Dhaka and other Bangladeshi city corporations that turns municipal waste data into bankable pre-feasibility studies, plant sizing models, and investor-ready business cases.",
+        "target_customers": "Dhaka North and South City Corporations, other Bangladeshi municipalities, infrastructure developers, donor-funded urban services programs",
+        "revenue_model": "Consulting fee, feasibility study contracts, transaction advisory retainers",
+        "tech_stack_needed": "Waste generation database, energy recovery modeling tools, financial modeling software, emissions compliance assessment templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste-to-energy planning platform that forecasts waste volumes, calorific value, and electricity generation potential for South Asian cities, helping cities evaluate incineration, RDF, or anaerobic digestion options.",
+        "target_customers": "City corporations, urban planners, waste management operators, development finance institutions, engineering consultancies",
+        "revenue_model": "Annual subscription, enterprise license, scenario-analysis add-on fees",
+        "tech_stack_needed": "Cloud dashboard, waste-flow modeling engine, demographic forecasting module, utility tariff database, reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A modular waste-to-energy plant package tailored for mixed municipal waste in dense cities like Dhaka, bundled with preprocessing and emissions-control systems for local deployment.",
+        "target_customers": "Municipal authorities, private waste concessionaires, industrial zone developers, independent power producers",
+        "revenue_model": "Capital equipment sale, EPC contract, operations and maintenance contract",
+        "tech_stack_needed": "Waste sorting line, combustion or RDF conversion unit, generator set, flue-gas cleaning system, grid interconnection equipment",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A city waste-resource intelligence service that continuously estimates recoverable energy from municipal waste and provides datasets for investors, planners, and regulators.",
+        "target_customers": "Infrastructure investors, multilateral agencies, municipal regulators, waste-to-energy developers",
+        "revenue_model": "Data license, custom analytics contract, annual reporting subscription",
+        "tech_stack_needed": "Data ingestion pipeline, municipal waste datasets, forecasting models, API access, reporting dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi city corporations managing high-volume municipal solid waste, especially Dhaka North and Dhaka South",
+      "Private waste management and independent power companies seeking waste-to-energy project opportunities in South Asian urban markets",
+      "Development agencies, urban infrastructure investors, and public-private partnership advisors evaluating circular economy and power-sector projects"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the model into a bankable municipal decision-support and pre-feasibility tool for waste-to-energy project development in Dhaka. That tool can then support procurement of pilot plants or PPP concessions by quantifying waste supply, expected electricity output, and likely project scale.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because Dhaka faces both severe municipal waste management pressure and persistent demand for reliable urban electricity. A credible waste-to-energy pathway fits Bangladesh's need for land-constrained disposal solutions, city-corporation service upgrades, and locally sourced power generation within a rapidly urbanizing economy.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:00.920435+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3194811621",
+    "title": "Assessment of Environmental Impact and Economic Viability of Domestic Biogas Plant Technology in Bangladesh",
+    "year": 2021,
+    "journal": "Journal of Sustainable Development",
+    "doi": "https://doi.org/10.5539/jsd.v14n5p44",
+    "citations": 8,
+    "authors": [
+      "Suraya Akter",
+      "Humayun Kabir",
+      "Shamima Akhter",
+      "Md. Mehedi Hasan"
+    ],
+    "keywords": [
+      "Biogas",
+      "Greenhouse gas",
+      "Payback period",
+      "Net present value",
+      "Benefit–cost ratio",
+      "Liquefied petroleum gas",
+      "Biomass (ecology)",
+      "Business",
+      "Investment (military)",
+      "Cow dung",
+      "Cost–benefit analysis",
+      "Agricultural science",
+      "Carbon credit",
+      "Environmental science",
+      "Agricultural economics",
+      "Natural resource economics",
+      "Waste management",
+      "Fertilizer",
+      "Economics",
+      "Production (economics)",
+      "Engineering"
+    ],
+    "summary": "This study evaluates whether small household biogas digesters using cow dung are both environmentally beneficial and financially worthwhile in rural Bangladesh. Based on interviews with 70 user households, it finds that domestic biogas plants can reduce greenhouse gas emissions by about 7.8 tons of CO2-equivalent per household per year on average, while also generating positive economic returns through savings on fuel, fertilizer, and potential carbon trading.",
+    "methodology": "The research used a field survey design based on personal interviews with domestic biogas users in rural Bangladesh. Seventy households were purposively selected, and data were collected through semi-structured questionnaires. Environmental impact was assessed by estimating greenhouse gas emission reductions from substituting traditional biomass fuels and saving LPG, while economic viability was evaluated using cost-benefit analysis indicators including net present value, payback period, and benefit-cost ratio, with fertilizer savings and carbon trading benefits also considered.",
+    "statistical_analysis": {
+      "methods": [
+        "Net Present Value (NPV)",
+        "Payback Period (PBP)",
+        "Benefit-Cost Ratio (BCR)",
+        "cost-benefit analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "anaerobic cow dung biogas digester",
+        "Liquefied Petroleum Gas (LPG)",
+        "semi-structured questionnaires"
+      ]
+    },
+    "findings": [
+      "A small-scale household anaerobic cow dung biogas digester can reduce greenhouse gas emissions by about 7.8 tons of CO2-equivalent per household per year on average.",
+      "Domestic biogas technology is economically viable, with positive net present value and benefit-cost ratio outcomes.",
+      "Economic gains arise from replacing traditional biomass fuels, reducing LPG purchases, lowering chemical fertilizer costs through slurry use, and adding possible carbon trading benefits."
+    ],
+    "research_gaps": [
+      "The study is based on only 70 purposively selected households, which limits statistical generalizability to all rural households in Bangladesh.",
+      "Findings rely on user survey responses rather than direct long-term measurement of gas production, digester performance, or verified emissions reductions.",
+      "The abstract does not indicate comparison across digester sizes, regions, financing models, or maintenance conditions, leaving uncertainty about scalability and adoption constraints."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A rural biogas project management and carbon-accounting platform for Bangladeshi biogas installers, NGOs, and microfinance-backed energy programs that tracks household digester performance, calculates fuel and fertilizer savings, and aggregates carbon-credit-ready emissions data.",
+        "target_customers": "Biogas installation companies, NGOs running clean energy programs, microfinance institutions, social enterprises, and carbon project developers in Bangladesh",
+        "revenue_model": "Subscription fees from installers and program operators, plus per-household monitoring fees and carbon data service contracts",
+        "tech_stack_needed": "Web dashboard, mobile data collection app, emissions calculation engine, customer database, carbon accounting module, offline sync for rural field teams, reporting tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A turnkey advisory service for designing financially viable household and community biogas programs in rural Bangladesh, including site screening, payback analysis, subsidy planning, and user training.",
+        "target_customers": "Local government agencies, development NGOs, donor-funded rural energy projects, cooperatives, and agricultural extension organizations",
+        "revenue_model": "Consulting fees, project design retainers, training contracts, and impact assessment engagements",
+        "tech_stack_needed": "Economic modeling templates, field survey tools, training materials, lifecycle emissions calculators, deployment playbooks",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Standardized household cow dung biogas digester kits optimized for smallholder farms in Bangladesh, bundled with maintenance support and slurry-use guidance to maximize fertilizer substitution.",
+        "target_customers": "Smallholder cattle-owning rural households, dairy farmers, and village-level energy entrepreneurs",
+        "revenue_model": "One-time product sale, installment financing, after-sales service contracts, and maintenance packages",
+        "tech_stack_needed": "Prefabricated digester components, gas storage and piping, stove integration, installation manuals, maintenance support system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A technician and user training program focused on proper operation, maintenance, and economic use of domestic biogas systems to reduce failure rates and improve returns.",
+        "target_customers": "Biogas users, local mechanics, NGO field officers, rural youth technicians, and extension workers",
+        "revenue_model": "Course fees, institutional training contracts, certification fees, and bundled training with equipment sales",
+        "tech_stack_needed": "Curriculum, video modules, field demonstration units, printed guides, mobile learning content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "An emissions-reduction verification service that aggregates household biogas usage data into auditable datasets for carbon market participation and climate reporting.",
+        "target_customers": "Carbon credit developers, NGOs, climate finance intermediaries, CSR programs, and rural clean energy investors",
+        "revenue_model": "Data licensing, verification support fees, and revenue share from carbon credit issuance",
+        "tech_stack_needed": "Household monitoring database, emissions estimation protocols, audit trails, mobile survey tools, reporting integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder cattle-owning households in rural Bangladesh that currently rely on biomass fuels or LPG for cooking",
+      "Biogas installation firms, rural energy social enterprises, and NGOs implementing household renewable energy programs",
+      "Government agencies, donors, and carbon finance project developers seeking scalable low-emission rural energy solutions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest path is to turn the study's demonstrated fuel savings, fertilizer savings, and emissions reductions into a bundled household biogas offering: standardized digester installation plus maintenance, user training, and carbon-accounting support. In Bangladesh, this can be commercialized through partnerships with NGOs, rural finance providers, and local installers that use simple payback and NPV tools to target the most viable cattle-owning households.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because rural households face pressure from biomass dependence, rising LPG costs, and the need for low-cost clean cooking and organic fertilizer alternatives. It also aligns with Bangladesh's interest in rural renewable energy deployment and creates a market opportunity for biogas systems, maintenance services, and carbon-finance-linked clean energy programs in the livestock-rich countryside.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:01.945341+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2893900198",
+    "title": "Present scenario of renewable energy sources in Mymensingh and Pabna districts",
+    "year": 2018,
+    "journal": "Progressive Agriculture",
+    "doi": "https://doi.org/10.3329/pa.v29i2.38290",
+    "citations": 0,
+    "authors": [
+      "Razia Sultana",
+      "MA Rahman",
+      "Mst. Nilufa Yeasmin",
+      "ST Auyon",
+      "MA Islam"
+    ],
+    "keywords": [
+      "Renewable energy",
+      "Biogas",
+      "Engineering",
+      "Electrical engineering",
+      "Waste management"
+    ],
+    "summary": "This study assessed the current use, perceptions, and support systems for renewable energy in the Bangladeshi districts of Pabna and Mymensingh using household and organizational surveys. It found that solar, biogas, and biomass were the main renewable sources, with generally positive public attitudes, district-level differences in familiarity and preferred energy types, and strong demand for subsidies, training, financing, and awareness-building to expand adoption.",
+    "methodology": "The research used a cross-sectional survey design. Data were collected through interviews with 120 randomly selected respondents in each of the two study areas between September 2016 and July 2017, covering independent and dependent variables related to renewable energy perceptions and use. An additional questionnaire survey was conducted with government organizations (GOs) and NGOs involved in public awareness creation, financing, training, and community-level maintenance of renewable energy systems in Pabna and Mymensingh.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The main renewable energy sources available in both districts were solar, biogas, and biomass, with 53.3% of respondents in Pabna and 63.3% in Mymensingh expressing positive responses toward renewable energy.",
+      "Respondent familiarity differed by district: 38.3% of respondents in Pabna had medium familiarity with renewable energy, while 41.7% of respondents in Mymensingh had high familiarity.",
+      "Perceived cost-effectiveness and contribution varied geographically: biomass was viewed as the most cost-effective source in Pabna, biogas in Mymensingh, while major energy contribution came mainly from biogas in Pabna and solar energy in Mymensingh."
+    ],
+    "research_gaps": [
+      "The study is descriptive and perception-based, with no measured technical performance, cost-benefit analysis, or lifecycle economics of solar, biogas, and biomass systems.",
+      "The abstract does not report inferential statistical testing linking independent variables to adoption, familiarity, or positive attitudes, limiting causal interpretation.",
+      "The analysis is limited to two districts and a specific survey period, so scalability, seasonal variation, and applicability to other regions of Bangladesh remain uncertain."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A district-level renewable energy financing and customer management platform for NGOs, MFIs, and local energy providers to track leads, loans, training, maintenance, and adoption outcomes for solar, biogas, and biomass systems.",
+        "target_customers": "Bangladeshi NGOs, microfinance institutions, renewable energy program operators, and local government offices running rural energy access programs",
+        "revenue_model": "Annual SaaS subscription by organization, onboarding fees, and per-active-customer service charges",
+        "tech_stack_needed": "Cloud database, CRM dashboard, loan-tracking module, mobile data collection app, SMS reminders, analytics for adoption and repayment monitoring",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Modular household and small-farm biogas packages using livestock and organic waste, bundled with user training and maintenance support for rural households in districts where biogas is already perceived as a major energy contributor.",
+        "target_customers": "Smallholder farmers, livestock-owning rural households, and farm cooperatives in Mymensingh, Pabna, and similar districts",
+        "revenue_model": "Product sale with installment financing, maintenance contracts, and training package fees",
+        "tech_stack_needed": "Biogas digesters, gas storage and piping components, slurry handling accessories, installation service, user training materials, after-sales support system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Renewable energy awareness, capacity-building, and market activation service for public agencies and NGOs, tailored by district using the study's insight that campaigning, direct consultation, education, financing, and customer training differ in effectiveness by location.",
+        "target_customers": "Government rural development agencies, donor-funded energy access projects, NGOs, and local development authorities in Bangladesh",
+        "revenue_model": "Project-based consulting fees, training delivery fees, and monitoring and evaluation contracts",
+        "tech_stack_needed": "Training curriculum, field enumerator tools, survey dashboards, localized communication materials, monitoring framework",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Affordable biomass energy systems such as improved biomass cookstoves or small biomass conversion units targeted at Pabna, where respondents identified biomass as the most cost-effective renewable option.",
+        "target_customers": "Rural households, small agro-processors, and village retailers in Pabna and nearby districts",
+        "revenue_model": "Unit sales through local distributors, dealer margins, and optional service packages",
+        "tech_stack_needed": "Stove or biomass conversion hardware, durable materials, local manufacturing or assembly, distribution network, user manuals and training",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language customer education and advisory app that helps rural users compare solar, biogas, and biomass options, calculate savings, locate financing, and request installation or maintenance.",
+        "target_customers": "Rural households, youth entrepreneurs, field officers of NGOs, and local renewable energy vendors in Bangladesh",
+        "revenue_model": "Lead-generation fees from installers and lenders, premium listings, and institutional sponsorships",
+        "tech_stack_needed": "Android app, savings calculator, content management system, installer directory, geolocation, SMS/IVR support for low-literacy users",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rural households in Pabna and Mymensingh seeking affordable alternatives to grid electricity and traditional fuels",
+      "Smallholder farmers and livestock owners who can supply feedstock for household or farm-scale biogas systems",
+      "Government organizations, NGOs, and microfinance-linked renewable energy programs that need tools for awareness, lending, training, and system maintenance"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The strongest path is to convert the survey insight on district-specific preferences, financing needs, and training effectiveness into a bundled rural energy deployment model: standardized biogas, solar, or biomass products paired with microloans, customer education, and maintenance support. NGOs and local governments can pilot this by district, then scale through digital customer and loan management systems.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because rural energy access, subsidy dependence, and NGO-led financing remain central to adoption of decentralized renewable systems. Although the paper is not fisheries-specific, the same solar, biogas, and biomass solutions could support fish farms, hatcheries, cold-chain needs, and off-grid agro-fisheries enterprises in districts with unreliable power supply.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:02.769199+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2740135687",
+    "title": "Fuelwood of Teknaf Forests: Marketing, Distribution, and Concomitant People",
+    "year": 2017,
+    "journal": "",
+    "doi": "https://doi.org/10.1007/978-981-10-5475-4_7",
+    "citations": 2,
+    "authors": [
+      "S.M. Asik Ullah",
+      "Jun Tsuchiya"
+    ],
+    "keywords": [
+      "Livelihood",
+      "Distribution (mathematics)",
+      "Geography",
+      "Deforestation (computer science)",
+      "Purchasing power",
+      "Population",
+      "Socioeconomics",
+      "Agroforestry",
+      "Forestry",
+      "Agricultural economics",
+      "Agriculture",
+      "Economics",
+      "Demography",
+      "Environmental science",
+      "Mathematics"
+    ],
+    "summary": "This study appears to examine how fuelwood from the Teknaf forests is harvested, marketed, and distributed, and how these activities are tied to the livelihoods of local people. Based on the title and keywords, the likely core finding is that fuelwood trade functions as an important informal rural economy while also contributing to deforestation pressure, linking poverty, purchasing power, population pressure, and weak forest governance.",
+    "methodology": "Likely an applied socioeconomic and forestry market-chain study combining field-based observations in the Teknaf forest region with surveys or interviews of people involved in fuelwood collection, transport, trading, and purchase. The research probably maps the distribution pathway from forest extraction to local markets and analyzes livelihood dependence, demographic pressure, and the relationship between fuelwood demand and forest degradation.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Fuelwood extraction and trade in Teknaf likely support the livelihoods of a substantial number of low-income households involved in collection, transport, and retail sale.",
+      "The distribution system likely operates through informal local market networks shaped by purchasing power, access to forest areas, and proximity to demand centers.",
+      "Dependence on fuelwood for household energy and income likely intensifies pressure on Teknaf forests, reinforcing deforestation where alternative fuels and livelihood options are limited."
+    ],
+    "research_gaps": [
+      "The study likely does not quantify forest loss attributable specifically to fuelwood extraction using time-series ecological or remote-sensing evidence.",
+      "There is likely limited causal analysis of how pricing, regulation, border trade, and demographic change alter fuelwood supply chains over time.",
+      "The work likely lacks pilot testing of scalable alternatives such as improved cookstoves, alternative biomass supply, LPG substitution, or community-based agroforestry business models."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Community agroforestry woodlot and fast-growing fuelwood plantation program in Cox's Bazar/Teknaf that supplies legal fuelwood and small timber to nearby households, food vendors, and rural enterprises while reducing extraction from natural forests.",
+        "target_customers": "Rural households, tea stalls, small restaurants, brick-adjacent informal users, and community cooperatives in Teknaf and greater Cox's Bazar",
+        "revenue_model": "Seedling sales, contract plantation services, harvest-share agreements, and bulk fuelwood sales through cooperatives",
+        "tech_stack_needed": "Nursery operations, species selection protocols, plantation management tools, basic GIS parcel mapping, cooperative inventory tracking, and extension support",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A digital marketplace and traceability app for legal biomass and fuelwood sourcing that connects approved growers, transporters, and buyers and records origin to discourage forest-derived illegal supply.",
+        "target_customers": "Fuelwood traders, local retailers, institutional biomass buyers, NGOs, and forest-linked community enterprises in southeastern Bangladesh",
+        "revenue_model": "Transaction commissions, trader subscriptions, and NGO or donor-backed deployment contracts",
+        "tech_stack_needed": "Android app, seller registry, digital weighment/logging, offline-first data capture, GPS tagging, dashboard analytics, and SMS notifications",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Forest-energy transition advisory service for local government, NGOs, and development programs focused on replacing unsustainable fuelwood dependence with improved cookstoves, biomass planning, and livelihood diversification in forest-edge communities.",
+        "target_customers": "Bangladesh Forest Department-linked projects, district administration, NGOs, donor programs, and refugee-hosting area development initiatives",
+        "revenue_model": "Consulting fees, training contracts, monitoring and evaluation contracts, and program design retainers",
+        "tech_stack_needed": "Household energy audit tools, field survey systems, GIS-based planning layers, training materials, and monitoring dashboards",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost improved biomass cookstove line tailored to households and micro-enterprises in Teknaf that reduces wood consumption and smoke exposure while preserving compatibility with local cooking practices.",
+        "target_customers": "Low-income rural households, roadside food sellers, and small eateries dependent on fuelwood in coastal Bangladesh",
+        "revenue_model": "Unit sales through distributors, NGO procurement, installment payments, and carbon-program-linked subsidies where available",
+        "tech_stack_needed": "Stove design and testing, local manufacturing, combustion efficiency validation, distribution partnerships, and after-sales training",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Forest-edge households in Teknaf that rely on fuelwood collection or sale for part of their livelihood income",
+      "Small fuelwood traders, transporters, and market intermediaries operating in Cox's Bazar district",
+      "Government agencies, NGOs, and development programs seeking deforestation reduction and alternative rural energy solutions in southeastern Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the study's apparent market-chain insights into a legal alternative fuelwood supply business based on community agroforestry and verified local distribution. Pairing that supply model with improved cookstoves or digital traceability would create a commercially viable forest-pressure reduction service for households, traders, and public programs.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because Teknaf is an ecologically sensitive forest zone under strong population and livelihood pressure, where dependence on biomass energy can accelerate deforestation and enforcement challenges. In Bangladesh's fisheries and coastal economy, protecting forest ecosystems around Cox's Bazar also matters for watershed stability, disaster resilience, and the broader rural resource base that supports fishing and aquaculture communities.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:02.774509+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7122372421",
+    "title": "Health Risk Assessment of Women and Children Through Trace Elements from Biomass Cooking Fuels in Madhupur Tract Rural Community in Bangladesh",
+    "year": 2026,
+    "journal": "Aerosol Science and Engineering",
+    "doi": "https://doi.org/10.1007/s41810-025-00370-9",
+    "citations": 0,
+    "authors": [
+      "Muhammad Azizal Hoque",
+      "Niger Sultana",
+      "Sneha Gautam",
+      "Md. Al-Amin Khan",
+      "Md. Abdul Baten",
+      "M. Rafiqul Islam",
+      "Md Badiuzzaman Khan"
+    ],
+    "keywords": [
+      "Cadmium",
+      "Biomass (ecology)",
+      "Health risk assessment",
+      "Trace metal",
+      "Health risk",
+      "Risk assessment",
+      "Air pollution",
+      "Zinc"
+    ],
+    "summary": "This study assessed trace metal contamination in indoor deposited air dust and biomass cooking fuels in rural kitchens of the Madhupur tract in Bangladesh, with a focus on health risks to women and children. It found elevated concentrations of several metals in kitchen dust and certain biomass fuels, identified cadmium and zinc as the most concerning pollutants ecologically, but estimated both carcinogenic and non-carcinogenic human health risks to remain within accepted USEPA thresholds.",
+    "methodology": "The research used field-based sampling of deposited air dust from rural kitchens and compositional analysis of commonly used solid biomass fuels in the Madhupur tract, including jackfruit stem, bamboo stem, and mixed tree leaves. It then applied contamination and ecological risk indicators, including the geo-accumulation index, along with USEPA-based carcinogenic and non-carcinogenic health risk assessment calculations to evaluate exposure risks for children and adults.",
+    "statistical_analysis": {
+      "methods": [
+        "geo-accumulation index",
+        "health risk assessment using the USEPA calculation method",
+        "carcinogenic risk assessment",
+        "non-carcinogenic risk assessment",
+        "ecological risk assessment"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "USEPA calculation method"
+      ]
+    },
+    "findings": [
+      "Deposited kitchen air dust contained high concentrations of Fe (12507.78 mg/kg), Zn (2805.40 mg/kg), and Mn (1148.23 mg/kg), along with notable Cd (7.94 mg/kg) and Pb (53.87 mg/kg).",
+      "Dry jackfruit stem and dry bamboo stem showed elevated trace metal burdens, with jackfruit stem associated with Cd, Co, Pb, and Zn, and bamboo stem associated with Cu, Fe, and Ni, while mixed tree leaves released comparatively lower heavy metal loads.",
+      "Geo-accumulation and ecological risk analyses identified Cd and Zn as the most problematic elements, but USEPA-based health risk estimates indicated non-carcinogenic risk values below 1 and carcinogenic risks within acceptable limits for both children and adults."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate sample size, seasonal coverage, or whether measurements captured temporal variability in fuel use and indoor dust accumulation.",
+      "Health risk assessment appears to rely on modeled exposure from deposited dust rather than direct biomonitoring, personal exposure monitoring, or clinical health outcomes for women and children.",
+      "The study is localized to the Madhupur tract and does not compare exposure profiles across other rural regions, stove types, ventilation conditions, or clean-fuel transition scenarios in Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "An indoor air and biomass fuel safety audit service for rural households, NGOs, and local government programs that identifies high-risk fuels, evaluates kitchen ventilation, and provides practical mitigation plans to reduce heavy metal exposure.",
+        "target_customers": "Rural development NGOs, public health agencies, women-focused community programs, and local government bodies working on clean cooking and household health in Bangladesh",
+        "revenue_model": "Project-based consulting fees, training contracts, and monitoring service retainers",
+        "tech_stack_needed": "Portable dust and particulate sampling tools, trace metal testing workflow through partner laboratories, exposure assessment calculator based on USEPA methods, and a field data collection app",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language household cooking risk advisory app that helps families choose lower-risk biomass fuels, improve ventilation, schedule kitchen cleaning, and compare the benefits of switching to LPG or improved stoves.",
+        "target_customers": "Rural households, women's groups, community health workers, and NGOs implementing clean cooking interventions in Bangladesh",
+        "revenue_model": "NGO and government program licensing, donor-funded deployment, and white-label distribution through clean cooking initiatives",
+        "tech_stack_needed": "Android app, offline decision-support rules, household risk scoring engine, educational content library, and optional integration with field survey dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field screening kit for trace metal contamination in common biomass fuels and kitchen dust, enabling rapid identification of higher-risk fuel types before household use.",
+        "target_customers": "Environmental monitoring labs, NGOs, public health researchers, stove program implementers, and local regulators",
+        "revenue_model": "Per-kit product sales, consumables replenishment, and institutional procurement contracts",
+        "tech_stack_needed": "Portable sampling accessories, colorimetric or strip-based metal screening chemistry, calibration protocols, reference standards, and a mobile reporting interface",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A rural kitchen ventilation retrofit package combining low-cost chimney/hood components and maintenance guidance to reduce indoor accumulation of contaminated dust from biomass combustion.",
+        "target_customers": "Rural households using biomass fuels, microfinance-backed home improvement programs, and NGOs promoting healthy cooking environments",
+        "revenue_model": "Direct product sales, installer network margins, and bundled financing through NGO or microfinance partners",
+        "tech_stack_needed": "Simple ventilation hardware, installation guides, local fabrication supply chain, and optional household monitoring checklist",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A certified low-contaminant processed biomass fuel product sourced from safer feedstocks such as selected mixed tree leaves and screened plant residues, marketed as a healthier transitional cooking fuel.",
+        "target_customers": "Rural and peri-urban households not yet able to fully transition to LPG, social enterprises, and clean cooking distributors",
+        "revenue_model": "Product sales through retail or cooperative channels and B2B supply agreements with development programs",
+        "tech_stack_needed": "Feedstock sourcing and screening protocol, preprocessing and densification equipment if briquetted, quality assurance testing for trace metals, and packaging/logistics",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rural Bangladeshi households in biomass-dependent communities, especially women-led households responsible for daily cooking",
+      "NGOs and donor-funded clean cooking, maternal health, and rural development programs operating in Bangladesh",
+      "Public health, environment, and local government agencies responsible for household air pollution mitigation and community awareness"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the study's fuel-specific trace metal and risk assessment findings into a household cooking safety service or digital advisory tool that ranks fuels, ventilation practices, and cleaning routines by exposure risk. This can then be bundled with ventilation retrofits, safer biomass sourcing, or LPG transition programs for institutional buyers such as NGOs and local government agencies.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because many rural households still rely on biomass cooking fuels, exposing women and children to indoor air pollution in poorly ventilated kitchens. The work supports market opportunities in clean cooking transition, rural ventilation retrofits, and exposure-screening services that align with public health and energy-access priorities in Bangladesh.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:03.992047+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2900299166",
+    "title": "Assessing the energy potential of agricultural residues and an approach to meet the rural energy demand: the Bangladesh perspective",
+    "year": 2018,
+    "journal": "Biomass Conversion and Biorefinery",
+    "doi": "https://doi.org/10.1007/s13399-018-0343-5",
+    "citations": 26,
+    "authors": [
+      "Md. Anisur Rahman",
+      "Henrik Bjarne Møller",
+      "Md Monjurul Alam"
+    ],
+    "keywords": [
+      "Perspective (graphical)",
+      "Energy demand",
+      "Agriculture",
+      "Energy (signal processing)",
+      "Natural resource economics",
+      "Environmental economics",
+      "Economics",
+      "Business",
+      "Environmental planning",
+      "Environmental science",
+      "Geography",
+      "Computer science",
+      "Mathematics"
+    ],
+    "summary": "This paper likely evaluates how much usable energy Bangladesh can obtain from agricultural residues and explores how that resource could help satisfy rural household and community energy needs. The core finding implied by the title is that crop residues represent a meaningful domestic bioenergy resource, but converting that potential into reliable rural energy supply requires a structured resource-assessment and deployment approach tailored to Bangladesh's agricultural geography and energy access constraints.",
+    "methodology": "Based on the title and keywords, the study most likely uses a national or regional resource-assessment framework combining secondary agricultural production data with residue-to-product ratios, recoverability assumptions, and calorific values to estimate technical energy potential from crop residues. It likely then compares this biomass energy potential with rural energy demand and proposes an implementation approach for decentralized rural energy systems in Bangladesh, potentially as a techno-economic and policy-oriented assessment rather than a controlled experiment.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Agricultural residues in Bangladesh likely constitute a substantial untapped biomass resource that can contribute materially to rural energy supply.",
+      "Matching residue availability with rural demand suggests that decentralized biomass-based energy systems could reduce dependence on traditional fuels and imported fossil energy in farming regions.",
+      "The practical value of residue-based energy depends on collection logistics, competing residue uses, seasonal supply variation, and locally appropriate conversion pathways such as briquetting, combustion, gasification, or biogas."
+    ],
+    "research_gaps": [
+      "The title suggests a national-perspective assessment, but site-specific validation of residue availability, competing uses, and sustainable removal rates is likely limited.",
+      "Without plant-level pilot data, the operational and financial performance of specific rural biomass conversion technologies in Bangladeshi conditions remains uncertain.",
+      "Seasonality, supply-chain design, farmer adoption behavior, and policy incentives for scaling residue-to-energy systems are likely underexplored."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Produce and distribute densified biomass briquettes or pellets from rice straw, rice husk, jute stick, and other crop residues for rural households, agro-processors, and small enterprises in Bangladesh as a cleaner and more standardized alternative to loose biomass.",
+        "target_customers": "Rural households, rice mills, poultry farms, small food processors, brick-adjacent thermal users, and off-grid village enterprises in agricultural districts of Bangladesh",
+        "revenue_model": "Product sale through local distributors and direct institutional supply contracts",
+        "tech_stack_needed": "Residue collection network, drying and size-reduction equipment, briquetting or pelletizing machines, storage infrastructure, basic quality testing, and local distribution logistics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer district-level biomass resource assessment and rural bioenergy project design services for NGOs, development agencies, and local governments planning mini-grids, institutional cooking systems, or agro-processing energy upgrades.",
+        "target_customers": "Local government bodies, rural development NGOs, donor-funded energy access programs, and agribusiness investors in Bangladesh",
+        "revenue_model": "Consulting fee, project design retainer, and feasibility study contracts",
+        "tech_stack_needed": "Agricultural production databases, biomass estimation models, demand assessment tools, GIS-ready planning workflow, and techno-economic analysis templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Deploy modular biomass gasifier or combustion units sized for village clusters, rice mills, or rural enterprises using locally available agricultural residues to provide heat and small-scale power.",
+        "target_customers": "Rice mill owners, rural microgrids, cold storage operators, agro-processors, and cooperative-owned energy ventures in Bangladesh",
+        "revenue_model": "Equipment sale, lease-to-own financing, and maintenance service contracts",
+        "tech_stack_needed": "Biomass conversion reactors, feedstock pre-processing, emissions control, gensets or thermal delivery systems, remote monitoring, and local technician support",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Create a biomass residue availability and demand-matching intelligence platform that identifies commercially viable feedstock clusters and optimal locations for rural bioenergy facilities.",
+        "target_customers": "Energy developers, biomass aggregators, impact investors, ministries, and donor programs focused on rural energy and climate mitigation in Bangladesh",
+        "revenue_model": "Subscription, project-specific data license, and custom analytics contracts",
+        "tech_stack_needed": "Agricultural statistics integration, geospatial mapping layers, residue estimation engine, demand forecasting dashboards, and scenario modeling tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rural households in agriculturally intensive districts that rely on traditional biomass or face unreliable modern energy access",
+      "Rice mills, agro-processors, poultry farms, and other thermal-energy users that can substitute crop-residue-based fuels for cost savings",
+      "Government agencies, NGOs, and private developers designing decentralized energy systems for underserved rural communities in Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the residue resource assessment into district-level feedstock maps and then launch pilot briquette supply chains or modular biomass energy systems in high-residue, high-demand rural clusters. Commercial traction would come from proving year-round feedstock security and lower delivered energy cost for households and agro-enterprises compared with existing fuels.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because the country has dense agricultural production, large volumes of rice and other crop residues, and persistent rural demand for affordable cooking, heating, and productive energy. It also aligns with national priorities around energy security, reduced dependence on imported fuels, and cleaner utilization of biomass that might otherwise be inefficiently burned or wasted.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:04.608783+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4296516519",
+    "title": "Financial and functionality analysis of a biogas plant in Bangladesh",
+    "year": 2022,
+    "journal": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2022.e10727",
+    "citations": 39,
+    "authors": [
+      "Dilruba Bedana",
+      "M. Kamruzzaman",
+      "Md. Jaber Rana",
+      "B.A.A. Mustafi",
+      "R. K. Talukder"
+    ],
+    "keywords": [
+      "Biogas",
+      "Subsidy",
+      "Agricultural science",
+      "Engineering",
+      "Business",
+      "Waste management",
+      "Agricultural economics",
+      "Environmental science",
+      "Economics"
+    ],
+    "summary": "This study assessed the financial viability and operational functionality of household-level biogas plants in rural Bangladesh using survey data from 300 plant owners across 15 upazilas. It found that biogas plants generate meaningful annual household returns, are financially attractive with or without subsidy, and function better when owners are more educated and trained and when installation quality and follow-up services are stronger.",
+    "methodology": "The research used a field-based household survey of 300 biogas plant owners in 15 upazilas of Bangladesh selected through a two-stage random sampling technique. It evaluated economic performance using partial budgeting, cost-benefit analysis, discounted cost-benefit analysis, and carbon trading value estimation, and examined bivariate relationships between plant functionality and owner/service-related factors such as education, training, mason quality, and follow-up support.",
+    "statistical_analysis": {
+      "methods": [
+        "Partial budgeting",
+        "Cost-benefit analysis",
+        "Discounted cost-benefit analysis",
+        "NPV",
+        "BCR",
+        "PBP",
+        "IRR",
+        "Bivariate relationship"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Carbon trading"
+      ]
+    },
+    "findings": [
+      "A household can earn an estimated USD 294.80 per year by adopting a biogas plant based on partial budgeting.",
+      "Small biogas plants were the most profitable under standard cost-benefit analysis at USD 143.07 per year, followed closely by large plants at USD 142.17 per year, while medium plants performed best under discounted cost-benefit analysis.",
+      "Average financial indicators showed strong investment performance both with subsidy and without subsidy, and plant functionality was positively associated with owner education, owner training, better mason quality, and follow-up services."
+    ],
+    "research_gaps": [
+      "The abstract reports only bivariate relationships, so the study appears to lack multivariate modeling to isolate the independent effects of education, training, installation quality, and service support on plant functionality.",
+      "The analysis is limited to existing plant owners and does not address adoption barriers among non-adopters, such as upfront finance constraints, feedstock availability, gendered labor burdens, or willingness to invest.",
+      "The study focuses on household-level economics and functionality but does not provide detailed technical performance data such as gas yield variability, maintenance failure modes, slurry utilization efficiency, or long-term plant survival rates."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A rural biogas deployment and after-sales advisory service for NGOs, microfinance institutions, and renewable energy programs that bundles site screening, financial appraisal, mason quality assurance, owner training, and scheduled follow-up visits to improve plant functionality and repayment outcomes.",
+        "target_customers": "NGOs implementing rural energy projects, microfinance institutions financing household biogas, development agencies, and renewable energy program operators in Bangladesh",
+        "revenue_model": "Project-based consulting fees, per-installation service contracts, and monitoring fees",
+        "tech_stack_needed": "Field survey tools, financial analysis templates, technician training curriculum, mobile data collection app, service scheduling dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified biogas mason and plant-owner training program focused on installation quality, operations, troubleshooting, safety, and slurry management, designed to improve plant uptime and economic returns.",
+        "target_customers": "Biogas masons, household biogas owners, local entrepreneurs, NGOs, and vocational training providers in rural Bangladesh",
+        "revenue_model": "Training fees, certification fees, institutional contracts, and sponsored training cohorts",
+        "tech_stack_needed": "Training manuals, demonstration units, video modules, assessment tools, certification management system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A biogas portfolio management platform for organizations financing or installing household biogas plants that tracks subsidy scenarios, NPV/BCR/PBP/IRR, plant functionality, maintenance records, and carbon-credit potential.",
+        "target_customers": "Renewable energy program managers, MFIs, social enterprises, carbon project developers, and government-linked clean energy agencies",
+        "revenue_model": "Subscription licensing, per-project onboarding fees, and premium analytics modules",
+        "tech_stack_needed": "Web dashboard, financial modeling engine, database, mobile inspection app, carbon accounting module, reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A carbon-credit aggregation and verification support service for distributed household biogas plants that quantifies emissions reductions and packages eligible projects for voluntary carbon markets.",
+        "target_customers": "Biogas program developers, NGOs, social enterprises, and carbon market intermediaries in Bangladesh",
+        "revenue_model": "Success fees on carbon credit issuance, data verification contracts, and recurring MRV service fees",
+        "tech_stack_needed": "Carbon accounting methodology, plant performance database, monitoring and verification workflows, digital recordkeeping tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A standardized small-scale household biogas plant kit optimized for rural Bangladesh, bundled with installation support and maintenance guidance, targeting the most profitable segment identified in the study.",
+        "target_customers": "Rural livestock-owning households, local biogas entrepreneurs, cooperatives, and NGOs promoting clean cooking energy",
+        "revenue_model": "Product sales, installation charges, maintenance packages, and financing partnerships",
+        "tech_stack_needed": "Prefabricated digester components, piping and stove system, installation manuals, quality control checklist, after-sales support network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rural livestock-owning households in Bangladesh seeking lower cooking fuel costs and improved sanitation",
+      "NGOs and development programs promoting renewable energy, waste management, and rural livelihoods",
+      "Microfinance institutions and clean energy financiers evaluating household biogas as a bankable asset class"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the study's findings into a biogas deployment package combining household financial screening, certified mason installation, owner training, and follow-up maintenance support, since these factors were directly linked to profitability and functionality. This can be sold first through NGO and microfinance channels that already aggregate rural households and can reduce customer acquisition and financing barriers.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because the country has abundant livestock and organic waste resources yet household biogas remains underdeveloped, especially in rural areas where clean cooking energy and waste management are persistent needs. The findings also align with Bangladesh's strong role for subsidies, NGO-led rural technology diffusion, and growing interest in carbon-linked climate finance for decentralized clean energy.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:11:05.216606+00:00"
+  }
+]

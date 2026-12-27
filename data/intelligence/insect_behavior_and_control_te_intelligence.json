@@ -1,0 +1,2181 @@
+[
+  {
+    "id": "https://openalex.org/W4403837367",
+    "title": "Review of: \"The Assembly of the Y Chromosome Reveals Amplification of Genes Regulating Male Fertility in Bactrocera Dorsalis\"",
+    "year": 2024,
+    "journal": "",
+    "doi": "https://doi.org/10.32388/8nv5t1",
+    "citations": 0,
+    "authors": [
+      "Mohd Golam Quader Khan"
+    ],
+    "keywords": [
+      "Bactrocera dorsalis",
+      "Biology",
+      "Gene",
+      "Fertility",
+      "Chromosome",
+      "Y chromosome",
+      "Genetics",
+      "Botany",
+      "Tephritidae",
+      "PEST analysis",
+      "Population",
+      "Medicine"
+    ],
+    "summary": "This publication appears to be a review or commentary on research that assembled the Y chromosome of Bactrocera dorsalis and reported amplification of genes involved in male fertility. Based on the title alone, the core implication is that Y-linked fertility genes may be important targets for understanding reproduction and for developing pest control strategies against this major agricultural pest.",
+    "methodology": "The provided record indicates a review of another study rather than a primary experimental paper. No methods are described in the supplied abstract; the underlying referenced study likely involved genome assembly and comparative analysis of the Y chromosome, but this is not explicitly stated in the text provided.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The reviewed study focused on assembly of the Y chromosome in Bactrocera dorsalis.",
+      "The title indicates amplification of genes associated with male fertility on the Y chromosome.",
+      "The work suggests a genetic basis for male reproductive function that could be relevant to pest management approaches targeting reproduction."
+    ],
+    "research_gaps": [
+      "The supplied abstract contains no methodological, validation, or experimental detail, limiting assessment of robustness and translational readiness.",
+      "It is unclear whether the identified Y-linked fertility genes were functionally validated through knockdown, knockout, or breeding assays.",
+      "No pathway is provided linking the genomic findings to deployable pest control tools such as sterile insect technique enhancement, gene-drive systems, or molecular diagnostics."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "Develop a molecular assay panel targeting Y-linked male-fertility genes in Bactrocera dorsalis for use in laboratory colonies, strain characterization, and reproductive biology research.",
+        "target_customers": "Agricultural entomology labs, insect genetics researchers, government pest surveillance laboratories, and sterile insect technique development programs",
+        "revenue_model": "Kit sales plus custom assay design service",
+        "tech_stack_needed": "PCR or qPCR primer/probe design, sequence database of Y-linked loci, validation pipeline, laboratory reagents, bioinformatics support",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide genomics-informed pest management consulting to fruit-sector growers and biosecurity agencies by translating male fertility gene discoveries into Bactrocera dorsalis control program designs.",
+        "target_customers": "Fruit exporters, plant protection agencies, quarantine authorities, and integrated pest management service providers",
+        "revenue_model": "Project-based consulting fees and annual advisory retainers",
+        "tech_stack_needed": "Genomics interpretation expertise, pest population monitoring data, decision-support reporting tools, laboratory partner network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License validated Y-chromosome fertility targets for use in next-generation reproductive suppression technologies for Bactrocera dorsalis, including genetic sterilization or sex-selection systems.",
+        "target_customers": "Ag-biotech companies, public insect control programs, and contract research organizations developing genetic pest control platforms",
+        "revenue_model": "Upfront licensing fees, milestone payments, and royalties",
+        "tech_stack_needed": "Target validation, genomic IP strategy, CRISPR or RNAi development capability, insect rearing infrastructure, regulatory dossier support",
+        "feasibility": "Low",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Government agricultural quarantine and plant protection agencies managing fruit fly outbreaks",
+      "Academic and public-sector insect genetics laboratories studying tephritid reproduction",
+      "Commercial fruit producers and exporters affected by Bactrocera dorsalis infestation and market access restrictions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to convert the identified Y-linked fertility gene knowledge into molecular markers or assays for male strain identification and reproductive quality control in Bactrocera dorsalis control programs. With functional validation, these targets could later support licensable genetic sterilization technologies for area-wide pest suppression.",
+    "bangladesh_context": "Bactrocera dorsalis is highly relevant to Bangladesh because fruit and vegetable producers face substantial losses from tephritid pests and export markets are sensitive to quarantine risk. Genomics-based reproductive control tools could complement integrated pest management and strengthen Bangladesh's horticulture productivity and compliance with plant health regulations.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:09:55.075043+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2906506467",
+    "title": "Raspberry ketone accelerates sexual maturation and improves mating performance of sterile male Queensland fruit fly, <scp><i>Bactrocera tryoni</i></scp> (Froggatt)",
+    "year": 2018,
+    "journal": "Pest Management Science",
+    "doi": "https://doi.org/10.1002/ps.5307",
+    "citations": 14,
+    "authors": [
+      "Mohammed Abul Monjur Khan",
+      "Lucas A. Shuttleworth",
+      "Terry Osborne",
+      "Damian Collins",
+      "Geoff M. Gurr",
+      "Olivia Reynolds"
+    ],
+    "keywords": [
+      "Sterile insect technique",
+      "Biology",
+      "Tephritidae",
+      "Mating",
+      "Mating disruption",
+      "PEST analysis",
+      "Bactrocera",
+      "Toxicology",
+      "Sexual maturity",
+      "Horticulture",
+      "Botany",
+      "Zoology",
+      "Ecology"
+    ],
+    "summary": "This study tested whether adding raspberry ketone (RK), a semiochemical, to the pre-release diet of sterile male Queensland fruit fly (Bactrocera tryoni) could improve their readiness and effectiveness in sterile insect technique (SIT) programs. RK-fed sterile males reached sexual maturity one day earlier, showed reduced mating latency, and had improved mating performance with fertile females, suggesting a practical way to increase SIT efficiency in horticultural pest control.",
+    "methodology": "The research used a controlled insect-rearing and mating-performance experiment on sterile male Queensland fruit flies. Adult sterile males were provided either an RK-supplemented diet or a control diet during the pre-release period, then compared for survival, age at sexual maturity, mating latency, age-related mating success with fertile females, and mating competitiveness relative to wild males.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Sterile insect technique",
+        "raspberry ketone"
+      ]
+    },
+    "findings": [
+      "Raspberry ketone supplementation accelerated sexual maturation of sterile male Bactrocera tryoni from 7 days to 6 days.",
+      "RK-fed sterile males had lower mating latency, indicating faster initiation of mating as they matured.",
+      "RK-supplemented sterile males showed improved age-related mating success with fertile females, and sterile males overall were more mating-competitive than wild males."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate whether improved mating performance under laboratory or semi-field conditions translates into higher suppression efficacy in operational SIT field releases.",
+      "The optimal RK dose, feeding duration, and delivery protocol for large-scale mass-rearing facilities are not specified.",
+      "Potential cost-benefit trade-offs, long-term effects on sterile male survival after release, and variation across environmental conditions or fruit-growing regions remain unclear."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a standardized pre-release raspberry ketone feed additive for sterile fruit fly production facilities to accelerate sexual maturity and improve mating success in SIT programs for horticultural pests.",
+        "target_customers": "Government SIT programs, commercial insect mass-rearing facilities, horticulture biosecurity agencies, and area-wide fruit fly management programs",
+        "revenue_model": "Product sales through bulk B2B feed additive contracts and recurring supply agreements",
+        "tech_stack_needed": "Semiochemical formulation, insect diet integration protocol, quality-control testing, shelf-stable packaging, and mass-rearing compatibility validation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer SIT optimization services that integrate RK dietary supplementation into existing sterile male rearing and release workflows to improve program performance and reduce time to effective field deployment.",
+        "target_customers": "National plant protection organizations, horticultural export boards, regional pest management authorities, and private biosecurity contractors",
+        "revenue_model": "Consulting fees, pilot-program contracts, and performance-based technical service agreements",
+        "tech_stack_needed": "SIT operational expertise, formulation guidance, release protocol design, monitoring framework, and performance analytics",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a laboratory-grade RK supplementation kit for research institutions evaluating mating enhancement in tephritid fruit flies and related sterile insect systems.",
+        "target_customers": "Entomology labs, agricultural universities, pest management researchers, and biosecurity R&D centers",
+        "revenue_model": "Kit sales, institutional procurement, and repeat consumables purchases",
+        "tech_stack_needed": "Measured RK formulations, insect feeding media components, SOPs for pre-release supplementation, and assay protocols for mating performance evaluation",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Government-operated sterile insect technique programs targeting fruit fly suppression in horticultural zones",
+      "Commercial and public-sector insect mass-rearing facilities supplying sterile male tephritids for area-wide pest management",
+      "Horticultural export industries seeking lower fruit fly pressure to protect market access and reduce pesticide dependence"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to formulate raspberry ketone as a validated pre-release diet additive for sterile male B. tryoni production, then run pilot trials with SIT facilities to demonstrate faster maturation and higher mating performance at operational scale. If field efficacy and cost savings are confirmed, the product can be sold as a routine input for mass-rearing and release programs.",
+    "bangladesh_context": "Bangladesh's fruit and vegetable sectors face strong pressure to reduce post-harvest losses and maintain phytosanitary standards for domestic and export markets, making improved fruit fly control highly relevant. A low-cost SIT enhancement product based on RK could support integrated pest management programs in mango, guava, and other horticultural value chains while reducing reliance on chemical insecticides.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:09:57.068280+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1743457417",
+    "title": "Impacts of temperature, relative humidity and total number of fruits on cucurbit fruit fly infestations under field condition",
+    "year": 2015,
+    "journal": "Progressive Agriculture",
+    "doi": "https://doi.org/10.3329/pa.v26i1.24507",
+    "citations": 3,
+    "authors": [
+      "MM Rahman",
+      "Taslima Sultana",
+      "MM Uddin",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Infestation",
+      "Gourd",
+      "Bitter gourd",
+      "Relative humidity",
+      "Horticulture",
+      "Biology",
+      "Toxicology",
+      "Agronomy",
+      "Veterinary medicine",
+      "Geography",
+      "Momordica",
+      "Medicine",
+      "Traditional medicine"
+    ],
+    "summary": "This field study examined how temperature, relative humidity, and fruit load influence cucurbit fruit fly infestation in three cucurbit crops: bitter gourd, ridge gourd, and snake gourd. The researchers found that infestation responses differed by crop, with temperature increasing infestation in bitter gourd, reducing it in ridge gourd, showing a weak positive effect in snake gourd, while relative humidity increased infestation in ridge and snake gourd but decreased it in bitter gourd.",
+    "methodology": "A field-based observational study was conducted at the Department of Entomology field laboratory of Bangladesh Agricultural University from April to July 2013. Three host crops—bitter gourd (BARI Karola-1), ridge gourd (BARI Jhinga-1), and snake gourd (Local Chichinga)—were monitored under natural field conditions, and percent fruit infestation by cucurbit fruit fly was compared against natural variation in temperature, relative humidity, and total number of fruits.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Fruit infestation by cucurbit fruit fly varied significantly among the three cucurbit vegetables in relation to temperature, relative humidity, and total number of fruits.",
+      "Increasing temperature had a strong positive association with infestation in bitter gourd, a negative association in ridge gourd, and a statistically insignificant but positive association in snake gourd.",
+      "Relative humidity increased infestation in ridge gourd and snake gourd but showed a negative relationship in bitter gourd, while total fruit number had a positive but weak relationship with infestation across all three crops."
+    ],
+    "research_gaps": [
+      "The study was limited to one location and one growing season, so the observed weather-infestation relationships may not generalize across regions, years, or planting windows.",
+      "The abstract does not indicate use of predictive modeling, pest monitoring traps, or threshold analysis that could convert observed correlations into actionable early-warning tools for farmers.",
+      "Only three cucurbit hosts were studied, leaving uncertainty about varietal resistance, broader host range responses, and how management interventions could modify the temperature and humidity effects."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A cucurbit fruit fly risk alert app for bitter gourd, ridge gourd, and snake gourd growers that uses local temperature, humidity, and crop stage/fruit load data to issue crop-specific infestation warnings and spray/trap timing recommendations.",
+        "target_customers": "Commercial cucurbit growers, smallholder vegetable farmers, agri-input dealers, and extension agents in Bangladesh",
+        "revenue_model": "Freemium subscription for farmers, enterprise licensing for agri-input companies and NGOs, and sponsored advisory modules tied to approved pest management products",
+        "tech_stack_needed": "Mobile app, localized weather data integration, simple crop-specific risk model, farmer dashboard, SMS notification system, Bengali language interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Climate-linked integrated pest management advisory service for cucurbit production zones that translates field weather conditions into farm-level fruit fly scouting calendars, baiting schedules, and intervention timing.",
+        "target_customers": "Producer groups, contract farming operators, NGOs running horticulture programs, and public agricultural extension projects",
+        "revenue_model": "Seasonal consulting contracts, per-district advisory packages, and training fees",
+        "tech_stack_needed": "Field monitoring protocol, weather data collection, crop calendars, advisory dashboards, extension training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A district-level pest risk data feed for cucurbit fruit fly that aggregates weather and crop-specific susceptibility patterns into weekly infestation risk maps and alerts for input suppliers and extension systems.",
+        "target_customers": "Agri-input firms, digital agriculture platforms, government extension agencies, and agricultural insurers",
+        "revenue_model": "API subscription, annual data licensing, and custom analytics reports",
+        "tech_stack_needed": "Weather data ingestion, pest-risk scoring engine, geospatial dashboards, API infrastructure, crop-specific calibration datasets",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and commercial cucurbit farmers growing bitter gourd, ridge gourd, and snake gourd in Bangladesh",
+      "Agricultural extension officers, NGO field programs, and horticulture training providers supporting vegetable growers",
+      "Agri-input companies and digital agriculture firms selling pest management products or advisory services to vegetable producers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the crop-specific weather-infestation relationships into a simple decision-support tool that combines local temperature and humidity data with fruiting status to predict fruit fly risk and recommend intervention timing. Pilot validation with cucurbit farmers in key production belts could quickly establish commercial value as a subscription advisory or extension-linked service.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because cucurbits are widely grown by smallholders and fruit fly damage reduces marketable yield and farm income. A localized weather-based advisory system fits Bangladesh's growing digital agriculture ecosystem and could support safer, more targeted pest management in line with national efforts to improve horticulture productivity.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:09:58.045726+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3197640995",
+    "title": "Raspberry ketone diet supplement reduces attraction of sterile male Queensland fruit fly to cuelure by altering expression of chemoreceptor genes",
+    "year": 2021,
+    "journal": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-021-96778-7",
+    "citations": 7,
+    "authors": [
+      "Mohammed Abul Monjur Khan",
+      "Nandan Deshpande",
+      "Lucas A. Shuttleworth",
+      "Terry Osborne",
+      "Damian Collins",
+      "Marc R. Wilkins",
+      "Geoff M. Gurr",
+      "Olivia Reynolds"
+    ],
+    "keywords": [
+      "Olfactometer",
+      "Attraction",
+      "Biology",
+      "Tephritidae",
+      "Gene",
+      "Chemoreceptor",
+      "Gene expression",
+      "Botany",
+      "PEST analysis",
+      "Genetics",
+      "Host (biology)"
+    ],
+    "summary": "This study investigated why sterile male Queensland fruit flies fed raspberry ketone (RK) as immature adults become less attracted to cuelure, a synthetic attractant used in pest control. Using behavioral testing and transcriptomic analysis, the researchers found that RK feeding significantly reduced attraction to cuelure and was associated with 269 differentially expressed genes in fly heads, including four chemoreceptor genes.",
+    "methodology": "The research combined a Y-tube olfactometer behavioral assay with transcriptomic comparison of sterile male Bactrocera tryoni. RK-fed and RK-unfed males were tested for behavioral response to cuelure, then RK-fed non-responders and RK-unfed responders were sampled for de novo RNA-seq analysis of head tissues to identify differential gene expression; gene annotation included BLAST-based homology assessment.",
+    "statistical_analysis": {
+      "methods": [
+        "de novo RNA-seq analysis",
+        "differentially expressed genes",
+        "BLAST"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Y-tube olfactometer",
+        "de novo assembly",
+        "RNA-seq"
+      ]
+    },
+    "findings": [
+      "Feeding sterile male Queensland fruit flies raspberry ketone as immature adults significantly reduced their later behavioral attraction to cuelure.",
+      "Transcriptomic comparison identified 269 differentially expressed genes between RK-fed cuelure non-responders and RK-unfed cuelure responders.",
+      "Of the differentially expressed genes, 218 were upregulated and 51 were downregulated in RK-fed non-responders, including four chemoreceptor genes, suggesting altered olfactory perception mechanisms."
+    ],
+    "research_gaps": [
+      "The abstract does not identify the specific chemoreceptor genes or validate their functional roles in reduced cuelure attraction through knockdown or receptor assays.",
+      "Many assembled genes had unknown functions and no significant BLAST matches, limiting biological interpretation and translational targeting.",
+      "The work focuses on laboratory behavioral and transcriptomic outcomes and does not report field-scale impacts on Male Annihilation Technique or sterile insect release program performance."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop an RK-based pre-release diet supplement for sterile male Queensland fruit fly production facilities to reduce recapture of released sterile males in cuelure-baited traps and improve compatibility between sterile insect technique programs and male annihilation operations.",
+        "target_customers": "Government fruit fly control programs, sterile insect production facilities, horticulture biosecurity agencies, and commercial pest management operators in citrus, mango, and stone-fruit regions",
+        "revenue_model": "Bulk product sales under supply contracts to SIT facilities and pest control agencies, with formulation licensing to insect diet manufacturers",
+        "tech_stack_needed": "Stable raspberry ketone feed formulation, insect mass-rearing integration protocols, quality-control assays, behavioral validation pipeline using olfactometer testing, and production-scale packaging",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a gene-expression biomarker panel for sterile male responsiveness to cuelure, enabling insect rearing centers to screen batches for expected lure sensitivity before release.",
+        "target_customers": "Insect mass-rearing laboratories, academic entomology labs, and government biosecurity research centers",
+        "revenue_model": "Per-test kit sales, lab service fees, or licensing of assay protocols",
+        "tech_stack_needed": "qPCR or transcriptomics assay development, validated chemoreceptor markers, sample prep workflow for fly heads, and reference expression database",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer integrated operational advisory services to optimize combined use of Male Annihilation Technique and Sterile Insect Technique based on lure-response modulation from RK feeding.",
+        "target_customers": "National plant protection organizations, regional horticulture boards, and area-wide fruit fly suppression programs",
+        "revenue_model": "Consulting fees, pilot project contracts, and performance-based program optimization agreements",
+        "tech_stack_needed": "Behavioral assay expertise, release-trap interaction modeling, operational field protocols, and pest surveillance data integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Government and regional sterile insect technique programs targeting Bactrocera tryoni suppression in horticultural production zones",
+      "Commercial horticulture pest management providers serving fruit growers vulnerable to Queensland fruit fly infestation",
+      "Biosecurity and entomology research laboratories developing lure-response assays, transcriptomic tools, and insect behavior diagnostics"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the raspberry ketone feeding protocol into a standardized pre-release diet additive for sterile male fruit fly mass-rearing facilities, followed by field validation showing reduced lure recapture and improved pest-control efficiency. A parallel productization route is a molecular quality-control assay based on the identified chemoreceptor expression changes to certify release batches.",
+    "bangladesh_context": "Although the study is on Queensland fruit fly rather than a Bangladesh-native target species, the findings are relevant to Bangladesh's horticulture and quarantine systems because fruit fly management is critical for mango and other high-value fruit supply chains. If adapted to regional Tephritidae pests, lure-response modulation and sterile insect integration could support safer, lower-residue pest control strategies aligned with export and regulatory needs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:09:58.454717+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2892881789",
+    "title": "Raspberry Ketone Increases Survival and Reduces Sterile Male Bactrocera tryoni Froggatt Response to Cue-lure: Implications for Sterile Insect Technique Programmes",
+    "year": 2017,
+    "journal": "",
+    "doi": null,
+    "citations": 0,
+    "authors": [
+      "Monjur Khan",
+      "Nicholas C. Manoukis",
+      "Geoff M. Gurr",
+      "Terry Osborne",
+      "I. Barchia",
+      "Olivia Reynolds"
+    ],
+    "keywords": [
+      "Sterile insect technique",
+      "Biology",
+      "Horticulture",
+      "Tephritidae",
+      "Insect",
+      "Botany",
+      "Toxicology",
+      "PEST analysis"
+    ],
+    "summary": "This study appears to test whether feeding or exposing sterile male Queensland fruit flies (Bactrocera tryoni) to raspberry ketone changes traits that matter for sterile insect technique (SIT) programs. Based on the title, raspberry ketone improved survival of sterile males and reduced their attraction to cue-lure, suggesting a practical pre-release treatment that could improve sterile male field persistence while altering how monitoring and male annihilation tools interact with SIT releases.",
+    "methodology": "Likely a controlled laboratory or semi-field experimental study using mass-reared sterile male Bactrocera tryoni. Sterile males were probably assigned to raspberry-ketone-treated and untreated groups, then assessed for post-treatment survival/longevity and behavioral response to cue-lure in bioassays relevant to SIT operations and trapping programs.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Raspberry ketone treatment increased survival or longevity of sterile male Bactrocera tryoni.",
+      "Raspberry ketone treatment reduced sterile male responsiveness or attraction to cue-lure.",
+      "The treatment has operational implications for SIT programs because it may improve sterile male persistence after release while also affecting trap-based monitoring and lure-based control compatibility."
+    ],
+    "research_gaps": [
+      "The title does not indicate whether the survival and cue-lure effects translate into improved field mating competitiveness against wild males under operational release conditions.",
+      "It is unclear how long the raspberry ketone effect persists after treatment and whether dose, delivery method, or fly age changes outcomes.",
+      "Potential trade-offs are not evident from the title, including effects on dispersal, mating behavior, trap recapture interpretation, and integration with cue-lure-based male annihilation programs."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A pre-release raspberry-ketone conditioning formulation for SIT facilities rearing Bactrocera tryoni and related tephritid pests, marketed as a low-cost additive that improves sterile male survival and optimizes release readiness.",
+        "target_customers": "Government biosecurity agencies, commercial insect-rearing facilities, and horticulture pest-management programs running fruit-fly SIT operations in Australia and Asia-Pacific",
+        "revenue_model": "Product sale through bulk supply contracts and recurring seasonal procurement by SIT facilities",
+        "tech_stack_needed": "Food-grade or insectary-grade raspberry ketone formulation, standardized dosing protocol, quality-control workflow, insectary integration guides, packaging for mass-rearing facilities",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "An SIT operations advisory service that redesigns trapping, monitoring, and lure deployment protocols when raspberry-ketone-treated sterile males are used, preventing misinterpretation of cue-lure trap data.",
+        "target_customers": "Plant protection departments, area-wide pest management programs, horticulture exporters, and donor-funded biosecurity projects",
+        "revenue_model": "Consulting fee, annual technical support contract, and training workshops",
+        "tech_stack_needed": "Operational SOPs, trap network design tools, field validation protocols, data dashboards for recapture and release performance",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized SIT quality-assurance kit that combines raspberry-ketone treatment protocols with behavioral assay materials to benchmark sterile male survival and lure responsiveness before release.",
+        "target_customers": "University entomology labs, contract research organizations, national agricultural research institutes, and SIT pilot programs",
+        "revenue_model": "Kit sales plus paid protocol licensing or service agreements",
+        "tech_stack_needed": "Treatment sachets or feed additive, assay cages, lure-response testing materials, digital scoring templates, QA documentation",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "National and regional fruit-fly SIT programs targeting horticultural export protection",
+      "Mass-rearing facilities producing sterile tephritid males for government or commercial pest suppression contracts",
+      "High-value horticulture producers and exporter associations affected by quarantine restrictions from fruit-fly infestations"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to market is a validated raspberry-ketone pre-release conditioning product bundled with dosing SOPs for sterile male fruit-fly facilities. Pilot trials in operational SIT programs can generate evidence on survival, recapture interpretation, and cost-per-hectare suppression benefits, enabling procurement by biosecurity agencies.",
+    "bangladesh_context": "Bangladesh's expanding mango, guava, and other horticulture sectors face fruit-fly losses and export-quality pressures, so any method that improves SIT efficiency could support safer pest control with lower insecticide dependence. A locally adapted conditioning product or advisory package could fit Bangladesh's need for integrated pest management in high-value fruit systems, especially if aligned with plant quarantine and agricultural extension programs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:09:58.503742+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2921066243",
+    "title": "Wild bacterial probiotics fed to larvae of mass‐reared Queensland fruit fly [<i>Bactrocera tryoni</i> (Froggatt)] do not impact long‐term survival, mate selection, or locomotor activity",
+    "year": 2019,
+    "journal": "Insect Science",
+    "doi": "https://doi.org/10.1111/1744-7917.12670",
+    "citations": 8,
+    "authors": [
+      "Lucas A. Shuttleworth",
+      "Mohammed Abul Monjur Khan",
+      "Damian Collins",
+      "Terry Osborne",
+      "Olivia Reynolds"
+    ],
+    "keywords": [
+      "Biology",
+      "Tephritidae",
+      "Sterile insect technique",
+      "Larva",
+      "Mating",
+      "Zoology",
+      "Bactrocera",
+      "Probiotic",
+      "PEST analysis",
+      "Insect",
+      "Lactobacillus",
+      "Bacteria",
+      "Microbiology",
+      "Botany"
+    ],
+    "summary": "This study evaluated whether adding wild gut-derived bacterial probiotics to the larval diet of mass-reared Queensland fruit fly (Bactrocera tryoni) could improve traits important for Sterile Insect Technique programs. Testing four individual bacterial isolates and a four-strain consortium, the researchers found no significant benefits for adult field survival, female mate choice, or locomotor activity compared with untreated controls.",
+    "methodology": "The research used a controlled experimental design in a mass-reared insect system. Larvae of Bactrocera tryoni were supplemented with individual wild-derived gut bacterial isolates (Asaia sp., Enterobacter sp., Lactobacillus sp., Leuconostoc sp.) and with a mixed-strain consortium, then adult outcomes were assessed through field-cage survival assays, laboratory mate selection trials using supplemented males and non-supplemented females, and laboratory locomotor activity measurements.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Sterile Insect Technique (SIT)",
+        "irradiation",
+        "field cages"
+      ]
+    },
+    "findings": [
+      "Larval supplementation with Asaia, Enterobacter, Lactobacillus, Leuconostoc, or a four-strain consortium did not significantly improve long-term adult survival in field cages.",
+      "Bacteria-supplemented males were not preferred by non-supplemented females in laboratory mate selection tests, indicating no detectable mating advantage from larval probiotic treatment.",
+      "Larval probiotic treatments did not significantly alter adult locomotor activity, suggesting limited downstream behavioral benefit from these bacterial additions at the larval stage."
+    ],
+    "research_gaps": [
+      "The study indicates that probiotic delivery at the larval stage may be ineffective, but it does not resolve whether the same strains would be beneficial if administered to adults.",
+      "The functional mechanisms by which specific gut bacterial groups might enhance fitness, competitiveness, or mating success in tephritids remain unclear.",
+      "The work focuses on survival, mate selection, and locomotor activity, leaving other commercially relevant SIT performance endpoints such as mating competitiveness against wild males, flight ability, and post-irradiation resilience insufficiently addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A standardized probiotic screening platform for SIT facilities that rapidly tests bacterial strains, delivery stages, and dose regimens against quality-control traits in Bactrocera and other tephritids, helping operators avoid ineffective larval formulations and prioritize higher-value adult-stage candidates.",
+        "target_customers": "Government and private sterile insect production facilities, tephritid mass-rearing laboratories, horticulture biosecurity agencies, and applied entomology research institutes",
+        "revenue_model": "Contract testing fees, annual facility subscriptions for screening protocols and analytics, and paid strain evaluation packages",
+        "tech_stack_needed": "Insect rearing infrastructure, microbial culture and formulation capability, irradiation-compatible trial design, behavioral assay systems, field-cage testing setups, and data management software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A microbiome optimization advisory service for SIT programs that designs evidence-based microbial intervention strategies, with emphasis on adult-stage probiotic delivery, quality assurance, and operational decision support to improve sterile male performance cost-effectively.",
+        "target_customers": "National plant protection organizations, fruit fly control programs, export-oriented horticulture industries, and regional pest management consortia",
+        "revenue_model": "Consulting retainers, project-based optimization contracts, and training fees",
+        "tech_stack_needed": "Microbiome profiling workflows, experimental design expertise, insect quality-control protocols, operational analytics dashboards, and formulation knowledge for probiotic delivery",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "An adult-stage probiotic feed additive kit for sterile fruit fly programs, formulated from validated bacterial strains with dosing instructions and compatibility guidance for mass-rearing and pre-release conditioning.",
+        "target_customers": "Commercial and government SIT production centers targeting Bactrocera and related tephritid pests",
+        "revenue_model": "Per-batch product sales and recurring supply contracts",
+        "tech_stack_needed": "Bacterial strain production, shelf-stable formulation, feed incorporation methods, quality-control testing, and regulatory documentation for biosecurity use",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Sterile Insect Technique production facilities rearing Bactrocera tryoni or other tephritid pests for area-wide control programs",
+      "Government biosecurity and horticultural pest management agencies responsible for fruit fly suppression and export market protection",
+      "Applied entomology laboratories and agricultural research institutes developing microbiome-based performance enhancers for mass-reared insects"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to use these negative results to refine product development away from larval probiotics and toward adult-stage microbial supplements or screening services for SIT operators. A commercially viable offering could start as a contract research and quality-optimization service, then transition into a validated adult probiotic formulation once efficacy is demonstrated in operational rearing systems.",
+    "bangladesh_context": "Bangladesh has strong commercial relevance because fruit fly management affects high-value horticulture and export quality, and low-cost SIT-support technologies could strengthen integrated pest management without increasing pesticide dependence. If Bangladesh expands area-wide fruit fly suppression capacity, microbiome-based quality enhancement services or products for mass-reared sterile insects could support government programs and commercial growers.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:09:59.888077+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7150181871",
+    "title": "EFFICACY EVALUATION OF METHYL EUGENOL-BASED STICKY TRAP FOR CAPTURING ORIENTAL FRUIT FLY, BACTROCERA DORSALIS IN LYCHEE ORCHARD",
+    "year": 2025,
+    "journal": "Bangladesh Journal of Entomology",
+    "doi": "https://doi.org/10.63759/bje.33.2.5",
+    "citations": 0,
+    "authors": [
+      "Rakibul Islam Roki",
+      "Soyema Khatun",
+      "Md. Mahi Imam Mollah"
+    ],
+    "keywords": [
+      "Methyl eugenol",
+      "Orchard",
+      "Bactrocera dorsalis",
+      "Trap (plumbing)",
+      "Tephritidae",
+      "Trapping"
+    ],
+    "summary": "This study evaluated methyl eugenol-baited yellow and blue sticky traps for capturing oriental fruit fly (Bactrocera dorsalis) in lychee orchards in Dinajpur Sadar, Bangladesh. Across two orchard locations, the yellow sticky trap consistently captured more male flies than the blue trap, with the highest catches on the first day and declining captures through day 7, indicating yellow traps are the better option for lure-based monitoring or male-targeted suppression.",
+    "methodology": "A field evaluation was conducted in two lychee orchards in two areas of Dinajpur Sadar, Bangladesh. Researchers deployed methyl eugenol-containing yellow and blue sticky traps, identified trapped flies as Bactrocera dorsalis, recorded captures over seven days, and compared trap performance by color and location.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Methyl eugenol-based sticky trap",
+        "Yellow sticky trap",
+        "Blue sticky trap"
+      ]
+    },
+    "findings": [
+      "Only male Bactrocera dorsalis were captured in both methyl eugenol-baited trap types.",
+      "Yellow sticky traps caught more fruit flies than blue sticky traps across both study locations, with mean captures of 174.00 +- 19.41 versus 114.75 +- 4.57.",
+      "Trap catches were highest on the first day after deployment and then gradually declined through the seventh day, suggesting lure effectiveness or male responsiveness was strongest immediately after setup."
+    ],
+    "research_gaps": [
+      "The abstract does not report formal statistical significance testing, replication details, or experimental design parameters needed to judge robustness of the yellow-versus-blue trap difference.",
+      "The trial covered only two orchards and a 7-day trapping period, limiting evidence on seasonal performance, durability, and performance under different agroecological conditions.",
+      "Because only males were captured using methyl eugenol, the study does not address female monitoring, direct fruit infestation reduction, yield protection, or integration with broader orchard pest management."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Commercialize a ready-to-use yellow methyl eugenol sticky trap kit for lychee and other fruit orchards, optimized for rapid male Bactrocera dorsalis capture during peak fruiting periods.",
+        "target_customers": "Lychee growers, mango growers, mixed-fruit orchard owners, and agricultural input dealers in northern Bangladesh and other fruit-producing regions",
+        "revenue_model": "Product sale through agro-input retailers, seasonal bulk sales to orchards, and distributor partnerships",
+        "tech_stack_needed": "Color-optimized sticky trap substrate, methyl eugenol lure formulation, weather-tolerant adhesive, field packaging, and simple deployment instructions",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer orchard fruit fly monitoring and male annihilation service packages using methyl eugenol yellow sticky traps, including placement plans, trap servicing, and pest-pressure reporting.",
+        "target_customers": "Commercial fruit orchards, contract growers, farmer cooperatives, and NGO-supported horticulture programs in Bangladesh",
+        "revenue_model": "Seasonal service contracts, per-acre monitoring fees, and advisory retainers",
+        "tech_stack_needed": "Trap deployment protocols, field technician network, mobile data collection, simple reporting dashboard, and pest threshold guidance",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Develop farmer training modules on lure-based fruit fly management centered on yellow methyl eugenol traps, including timing, density, replacement intervals, and integration with sanitation practices.",
+        "target_customers": "Department of Agricultural Extension programs, NGOs, farmer groups, and private agri-retail training networks",
+        "revenue_model": "Training fees, institutional contracts, and sponsored extension packages",
+        "tech_stack_needed": "Training content, demonstration kits, printed guides, mobile learning content, and field demonstration plots",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "Build a pest surveillance service that aggregates weekly trap-catch data from orchards to provide area-specific fruit fly risk alerts and intervention timing recommendations.",
+        "target_customers": "Large orchard operators, exporters, extension agencies, and district-level horticulture programs",
+        "revenue_model": "Subscription, institutional data contracts, and premium analytics services",
+        "tech_stack_needed": "Standardized yellow methyl eugenol traps, mobile reporting app, cloud database, analytics dashboard, and geotagged orchard records",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial lychee orchard owners in Dinajpur and other fruit-producing districts of Bangladesh",
+      "Small and medium fruit growers producing lychee, mango, and other Bactrocera-susceptible fruits",
+      "Agricultural extension agencies, NGOs, and agri-input distributors supporting horticulture pest management"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the study result into a standardized yellow methyl eugenol sticky trap product for lychee and other fruit orchards, then validate it through multi-district field demonstrations tied to reduced fruit fly pressure and easier farmer adoption. Pairing the trap with basic monitoring guidance or a service model would strengthen recurring revenue and improve pest management outcomes.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because lychee and other high-value fruit crops are vulnerable to fruit fly losses, and low-cost trap-based control fits the needs of smallholder and commercial orchards. In Bangladesh's horticulture sector, a locally validated yellow methyl eugenol trap could support safer pest management, reduce reliance on repeated insecticide sprays, and create a scalable agri-input market opportunity.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:00.708113+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2762087951",
+    "title": "Semiochemical mediated enhancement of males to complement sterile insect technique in management of the tephritid pest Bactrocera tryoni (Froggatt)",
+    "year": 2017,
+    "journal": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-017-13843-w",
+    "citations": 22,
+    "authors": [
+      "Mohammed Abul Monjur Khan",
+      "Nicholas C. Manoukis",
+      "Terry Osborne",
+      "I. Barchia",
+      "Geoff M. Gurr",
+      "Olivia Reynolds"
+    ],
+    "keywords": [
+      "Sterile insect technique",
+      "Orchard",
+      "Biology",
+      "Tephritidae",
+      "PEST analysis",
+      "Population",
+      "Integrated pest management",
+      "Horticulture",
+      "Toxicology",
+      "Semiochemical",
+      "Bactrocera",
+      "Pest control",
+      "Agronomy",
+      "Medicine"
+    ],
+    "summary": "This study evaluates whether pre-release feeding of sterile male Queensland fruit flies (Bactrocera tryoni) with raspberry ketone (RK) can make sterile insect technique (SIT) compatible with cue-lure-based male annihilation technique (MAT). Field-cage and commercial orchard trials showed that RK-supplemented sterile males survived better and were less likely to be recaptured in MAT-baited traps than untreated sterile males, suggesting a practical way to selectively suppress wild males while preserving released sterile males.",
+    "methodology": "The research used applied field experiments in two settings: controlled field cages and a commercial orchard. Sterile B. tryoni males were pre-release fed raspberry ketone (RK) and compared with RK-denied controls for post-release survival and recapture in cue-lure/MAT baited traps, to test whether semiochemical conditioning could improve SIT performance when deployed alongside male annihilation.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Sterile insect technique (SIT)",
+        "male annihilation technique (MAT)",
+        "cue-lure",
+        "raspberry ketone (RK)",
+        "field cages",
+        "baited traps"
+      ]
+    },
+    "findings": [
+      "Pre-release raspberry ketone supplementation increased the post-release survival of sterile male Bactrocera tryoni compared with RK-denied controls.",
+      "RK-supplemented sterile males were recaptured less frequently in MAT baited traps in both field-cage and orchard trials, indicating reduced attraction to lure-based male annihilation devices.",
+      "The proposed 'male replacement' strategy can increase the sterile-to-wild male ratio in the field, potentially improving suppression efficiency and reducing the number of sterile males needed for release."
+    ],
+    "research_gaps": [
+      "The abstract does not report long-term population suppression outcomes or whether the RK-assisted SIT+MAT strategy reduces fruit infestation under full commercial deployment.",
+      "Economic feasibility, including whether reduced sterile male release numbers offset the added cost of RK pre-feeding, is not quantified.",
+      "Generality across seasons, orchard systems, lure deployment intensities, and other tephritid pest species remains untested in the abstract."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A pre-release semiochemical feed additive based on raspberry ketone for sterile male fruit fly production facilities, designed to improve sterile male survival and reduce their loss in cue-lure MAT programs for horticultural pest control.",
+        "target_customers": "Government SIT production centers, area-wide fruit fly control programs, horticulture biosecurity agencies, and commercial pest management operators in citrus, stone fruit, and mixed-fruit regions",
+        "revenue_model": "Product sales to insect rearing facilities and annual supply contracts bundled with application protocols",
+        "tech_stack_needed": "RK formulation technology, sterile male rearing integration, quality-control assays for feeding uptake, packaging for insectary use, and compatibility testing with existing SIT workflows",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "An implementation service for integrating SIT and MAT into a semiochemical-assisted 'male replacement' control program tailored to commercial orchards and area-wide pest eradication zones.",
+        "target_customers": "Regional horticulture boards, orchard cooperatives, export-focused fruit producers, and plant protection agencies",
+        "revenue_model": "Consulting fees, pilot-program contracts, and monitoring service retainers",
+        "tech_stack_needed": "Operational deployment protocols, trap network design, field monitoring systems, sterile release logistics, and performance analytics dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized trial kit for fruit fly programs containing RK pre-feeding materials, trap-lure compatibility guidance, and field evaluation protocols to validate selective survival of sterile males before scaling up.",
+        "target_customers": "Research institutes, biosecurity labs, university entomology groups, and early-stage SIT programs",
+        "revenue_model": "Per-kit sales and institutional procurement contracts",
+        "tech_stack_needed": "RK consumables, trap calibration materials, SOPs, data collection templates, and insect handling accessories",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License the semiochemical pre-conditioning approach for sterile male fruit flies to established insect rearing companies and public-private pest control programs operating in tephritid management.",
+        "target_customers": "SIT technology providers, insect mass-rearing companies, and national plant protection programs",
+        "revenue_model": "Upfront licensing fees, territorial licenses, and royalties tied to sterile male production volume",
+        "tech_stack_needed": "Protectable formulation/process know-how, validation datasets, manufacturing protocols, and regulatory documentation for operational use",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Area-wide fruit fly management programs using sterile insect releases in major horticultural regions",
+      "Commercial orchard operators and grower cooperatives facing Queensland fruit fly pressure and export compliance risks",
+      "Government biosecurity and plant protection agencies responsible for invasive tephritid suppression and eradication"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the raspberry-ketone pre-feeding protocol into a standardized insectary input for sterile male production, then validate it in operational SIT+MAT programs as a cost-saving enhancement that preserves sterile males while maintaining wild male suppression. If field economics confirm fewer sterile males are needed per hectare, the product can be sold or licensed into existing mass-rearing and orchard pest management systems.",
+    "bangladesh_context": "Bangladesh's expanding horticulture sector could benefit from lower-cost, area-wide fruit fly management approaches that reduce pesticide dependence and support safer fruit production. If adapted to locally important tephritid species and integrated with national plant protection programs, semiochemical-enhanced SIT could be relevant for high-value mango and other fruit supply chains where quarantine and export quality matter.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:01.119367+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2790434517",
+    "title": "Efficacy of management approaches against cucurbit fruit fly (Bactrocera cucurbitae coquillett) of bitter gourd",
+    "year": 2018,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v42i4.35803",
+    "citations": 8,
+    "authors": [
+      "Rituraj Sarkar",
+      "Shimul Das",
+      "MM Kamal",
+      "KS Islam",
+      "M. Sarwar Jahan"
+    ],
+    "keywords": [
+      "Bitter gourd",
+      "Infestation",
+      "Bactrocera",
+      "Biology",
+      "Horticulture",
+      "Malathion",
+      "Toxicology",
+      "Bactrocera dorsalis",
+      "Methyl eugenol",
+      "Larva",
+      "Pesticide",
+      "Botany",
+      "Momordica",
+      "Agronomy",
+      "Tephritidae",
+      "PEST analysis",
+      "Traditional medicine",
+      "Medicine"
+    ],
+    "summary": "This study evaluated how severely cucurbit fruit fly infests bitter gourd at different fruiting stages and compared several chemical, botanical, trapping, and physical management options. Laboratory results showed that secufon, malathion, karate, and karanja oil caused the highest larval mortality at 72 hours at 1.00% concentration, while field results found that soil treatment with furadan plus fruit bagging reduced infestation most effectively, cutting damage to 9.46% versus 91.43% in the untreated control.",
+    "methodology": "The research used both field and laboratory experiments on bitter gourd. Field observations quantified fruit fly infestation across early, mid, and late fruiting stages and compared different management treatments, including soil application of furadan, fruit bagging, sex pheromone traps, and bait traps made with secufon plus cucurbit chop or banana chop. Laboratory bioassays tested larval mortality of Bactrocera cucurbitae after exposure to secufon, malathion, karate, and karanja oil at 0.25%, 0.50%, 0.75%, and 1.00% concentrations over multiple time intervals.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "sex pheromone trap",
+        "bait trap"
+      ]
+    },
+    "findings": [
+      "Fruit fly infestation in bitter gourd was very high across all fruiting stages, ranging up to 88.19% in early, 94.89% in mid, and 89.27% in late fruiting stages.",
+      "In laboratory assays, secufon, malathion, karate, and karanja oil all produced maximum larval mortality at 72 hours when applied at 1.00% concentration.",
+      "The most effective field treatment was furadan soil treatment at 10 kg ha-1 combined with fruit bagging, which reduced infestation to 9.46%, about tenfold lower than the untreated control at 91.43%; sex pheromone and bait traps also significantly reduced infestation."
+    ],
+    "research_gaps": [
+      "The abstract does not report statistical methods, replication level, sample size, or variability measures, limiting confidence in comparative treatment performance.",
+      "The study focuses on efficacy against infestation but does not assess yield gain, residue safety, cost-effectiveness, or farmer adoption feasibility of each control approach.",
+      "Long-term ecological impacts, resistance risk from repeated insecticide use, and integration into a full season IPM package were not described."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "An integrated bitter gourd fruit fly management kit combining pheromone traps, ready-to-use bait lures, and low-cost fruit bagging materials for commercial and smallholder cucurbit growers.",
+        "target_customers": "Bitter gourd and other cucurbit farmers, agri-input dealers, and horticulture extension programs in Bangladesh",
+        "revenue_model": "Product sale through agro-dealer networks and seasonal bundled kits",
+        "tech_stack_needed": "Pheromone lure formulation, trap hardware, bagging materials, field-use instructions, packaging and distribution system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "IPM advisory service for cucurbit growers that designs field-specific fruit fly control programs using trap deployment, bagging schedules, and targeted pesticide use to reduce crop loss and unnecessary spraying.",
+        "target_customers": "Commercial vegetable farms, farmer cooperatives, NGOs, and extension agencies working with cucurbit producers",
+        "revenue_model": "Consulting fee, seasonal service contracts, and training packages",
+        "tech_stack_needed": "Field scouting protocols, agronomy advisory workflows, trap monitoring logs, and training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training modules on safer and more effective cucurbit fruit fly management emphasizing bagging, pheromone trapping, and optimized bait trapping rather than sole dependence on broad insecticide spraying.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, lead farmers, and input retailers",
+        "revenue_model": "Per-training fees, donor-funded extension contracts, and certification programs",
+        "tech_stack_needed": "Demonstration plots, printed guides, trainer network, and simple monitoring tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Agriculture product",
+        "idea": "Botanical and reduced-chemical pest management formulations for cucurbit fruit fly control, positioned as lower-residue alternatives for vegetable farmers targeting safer market channels.",
+        "target_customers": "Vegetable farmers producing for urban fresh markets and retailers concerned about pesticide residues",
+        "revenue_model": "Input product sales and distributor margins",
+        "tech_stack_needed": "Formulation development, efficacy validation, registration support, and retail packaging",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder bitter gourd farmers in Bangladesh facing severe fruit fly losses during peak fruiting stages",
+      "Commercial cucurbit growers and contract vegetable suppliers serving urban wholesale markets",
+      "Agricultural extension agencies, NGOs, and agri-input distributors supporting integrated pest management adoption"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the proven field measures into a packaged integrated pest management offering for cucurbit growers, centered on pheromone trapping, bait trapping, and fruit bagging with clear seasonal deployment guidance. A pilot with Bangladeshi farmers and agro-input dealers could validate price point, labor practicality, and infestation reduction before scaling through dealer and extension channels.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because bitter gourd is an important high-value vegetable and fruit fly infestation can approach total crop loss under local conditions. There is strong market opportunity for practical IPM products and advisory services that help farmers reduce dependence on conventional insecticides while improving yield and marketability in Bangladesh's vegetable sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:01.124739+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2052262225",
+    "title": "&lt;i&gt;In vitro&lt;/i&gt; study of factors related to the hatching of eggs of &lt;i&gt;Oesophagostomum columbianum&lt;/i&gt;",
+    "year": 1970,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v9i1.8744",
+    "citations": 0,
+    "authors": [
+      "M. Moinuddin",
+      "N Begum",
+      "S Akhter",
+      "Peru Gopal Biswas"
+    ],
+    "keywords": [
+      "Hatching",
+      "Biology",
+      "Animal science",
+      "Incubation",
+      "Larva",
+      "Saline",
+      "Veterinary medicine",
+      "Andrology",
+      "Botany",
+      "Biochemistry",
+      "Endocrinology",
+      "Medicine"
+    ],
+    "summary": "This study examined how environmental conditions and culture media affect the in vitro hatching of Oesophagostomum columbianum eggs and early larval development. It found that hatching was optimized around 26°C, pH 6.5, and relative humidity of 80%-90%, while no hatching occurred at 4°C or pH 2, and phosphate buffer saline supplemented with serum and liver extract produced the highest hatching rates.",
+    "methodology": "An in vitro laboratory incubation study was conducted using Oesophagostomum columbianum eggs cultured under different temperature gradients, relative humidity levels, pH conditions, light exposure conditions, and media types. Eggs were incubated in phosphate buffer saline (PBS), tap water (TW), and normal saline (NS), with serum and liver extract added at different concentrations, and hatching, development, and larval survival were observed over multiple days during the study period from November 2008 to October 2009.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "phosphate buffer saline (PBS)",
+        "tap water (TW)",
+        "normal saline (NS)",
+        "serum",
+        "liver extract"
+      ]
+    },
+    "findings": [
+      "Maximum egg hatching was observed at 26°C on day 5, with 38.7% hatching, while no egg development or hatching occurred at 4°C even after transfer to room temperature.",
+      "Egg hatching did not occur at pH 2; the highest hatching rate was recorded at pH 6.5 on day 6 (40.00%), and very low hatching occurred at pH 11.5 (3.65%).",
+      "Relative humidity of 80%-90% or higher produced the highest hatching rate (51.21%) on day 5, light had no significant effect, and PBS supplemented with 15% serum and 10% liver extract gave the best culture performance (42.16% hatching)."
+    ],
+    "research_gaps": [
+      "The study is limited to in vitro egg hatching and early larval development, with no validation under field or host-animal conditions.",
+      "No statistical methods or replicate structure are reported in the abstract, limiting assessment of robustness and significance across treatments.",
+      "The work does not translate the optimized culture conditions into practical parasite control, diagnostics, or livestock health management strategies."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A standardized in vitro parasite egg incubation kit for veterinary colleges, parasitology labs, and livestock disease research programs to culture Oesophagostomum and related nematode eggs under validated conditions.",
+        "target_customers": "Veterinary universities, animal health research institutes, parasitology laboratories, and livestock disease diagnostic centers in South Asia",
+        "revenue_model": "Per-kit product sales with recurring purchases of media supplements and consumables",
+        "tech_stack_needed": "Pre-formulated PBS media, serum/liver extract supplements, incubation protocol sheets, humidity-controlled culture containers, pH-adjusted buffers, and basic microscopy support materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A fecal parasite viability and hatching assay kit that helps veterinary labs assess whether Oesophagostomum eggs in small ruminants are viable under standardized incubation conditions, supporting infection assessment and treatment decisions.",
+        "target_customers": "Veterinary diagnostic laboratories, goat and sheep health service providers, government livestock hospitals, and private veterinary practitioners",
+        "revenue_model": "Kit sales plus laboratory service fees per test",
+        "tech_stack_needed": "Sample preparation tools, PBS-based incubation media, buffered pH reagents, compact incubator or controlled-environment chamber, microscopy workflow, and result interpretation guide",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical training module on gastrointestinal nematode egg culture and parasite life-cycle monitoring for veterinary extension officers and livestock health technicians.",
+        "target_customers": "Government livestock departments, veterinary training institutes, NGOs working in small ruminant health, and private farm advisory firms",
+        "revenue_model": "Training fees, institutional contracts, and certification program charges",
+        "tech_stack_needed": "Lab training curriculum, demonstration kits, incubators, microscopy tools, SOPs for temperature/pH/humidity control, and trainee assessment materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A parasite culture and assay development service for animal health researchers and pharmaceutical firms testing anthelmintic effects on egg hatching and larval development.",
+        "target_customers": "Veterinary pharmaceutical companies, academic researchers, contract research organizations, and animal health product developers",
+        "revenue_model": "Fee-for-service assay development, contract testing, and method validation projects",
+        "tech_stack_needed": "Controlled incubation laboratory, standardized culture media, microscopy, documentation systems, and protocol optimization expertise",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Veterinary parasitology laboratories studying gastrointestinal nematodes of sheep and goats",
+      "Government and private livestock diagnostic centers serving small ruminant farmers",
+      "Veterinary universities and agricultural research institutes needing standardized parasite culture methods"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the optimized incubation conditions into a standardized parasite egg culture and viability-testing kit for veterinary labs. This can be piloted through university and government livestock laboratories, then expanded into diagnostic and anthelmintic screening services for small ruminant health programs.",
+    "bangladesh_context": "Oesophagostomum infections can affect sheep and goat productivity, which is highly relevant for Bangladesh's smallholder livestock sector. A low-cost local diagnostic or research kit based on these incubation conditions could strengthen veterinary parasitology capacity in Bangladesh and support better parasite surveillance and treatment planning.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:01.130970+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4200569730",
+    "title": "Development of efficient integrated management package against sweet potato weevil (Cylas formicarius [Fabricius, 1798])",
+    "year": 2021,
+    "journal": "Acta agriculturae Slovenica",
+    "doi": "https://doi.org/10.14720/aas.2021.117.4.2066",
+    "citations": 4,
+    "authors": [
+      "Mohammad Monirul Hasan Tipu",
+      "Raunak Jahan",
+      "Jubaidur Rahman",
+      "MM Rahman",
+      "Md. Ariful Islam",
+      "Md. Mosiur Rahman Bhuyin Apu"
+    ],
+    "keywords": [
+      "Weevil",
+      "Infestation",
+      "Sowing",
+      "Integrated pest management",
+      "Biology",
+      "Agronomy",
+      "Carbofuran",
+      "Irrigation",
+      "Crop",
+      "Pest control",
+      "Pesticide"
+    ],
+    "summary": "This study aimed to identify an effective integrated pest management package to reduce sweet potato weevil damage and improve yield under Bangladesh field conditions. In a replicated field trial at Jamalpur, the best-performing package combined November 1 planting, two earthing-ups, Carbofuran 5G application at 15 kg ha-1 at 60 days after planting with irrigation, and harvest at 130 days after planting, producing the lowest infestation and the highest marketable yield.",
+    "methodology": "A field experiment with three replications was conducted at Jamalpur, Bangladesh, to compare eight different integrated management treatments against sweet potato weevil. The treatments combined agronomic timing and crop management factors, including planting date, earthing-up frequency, Carbofuran 5G application, irrigation, and harvest timing, and outcomes were assessed using infestation by number, infestation by mass, marketable yield, and yield increase relative to control.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Carbofuran 5G"
+      ]
+    },
+    "findings": [
+      "The lowest sweet potato weevil infestation by number (2.94%) was achieved with the integrated package of November 1 planting, two earthing-ups, Carbofuran 5G at 15 kg ha-1 applied at 60 days after planting with irrigation, and harvest at 130 days after planting.",
+      "The same package also produced the lowest infestation by mass (3.22%), indicating that combining agronomic timing with chemical and cultural control is more effective than single interventions.",
+      "This integrated management package gave the highest marketable yield (23.75 kg) and the largest yield increase over control (50.86%), showing strong agronomic and economic potential for growers."
+    ],
+    "research_gaps": [
+      "The abstract does not report statistical significance testing or variance estimates, limiting confidence in how robust treatment differences are across seasons or sites.",
+      "The study appears to be from a single location and season at Jamalpur, so performance under other agroecological zones, soil types, and pest pressure levels in Bangladesh remains uncertain.",
+      "The package depends on Carbofuran, but the abstract does not address residue risk, environmental safety, regulatory acceptability, or comparison with lower-toxicity biological or botanical alternatives."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Agriculture product",
+        "idea": "A bundled sweet potato weevil management package for Bangladeshi growers that combines a crop calendar, recommended earthing-up schedule, irrigation timing, safe pesticide-use instructions, and harvest timing guidance tailored to local planting windows.",
+        "target_customers": "Sweet potato farmers in Bangladesh, especially commercial growers in weevil-prone districts such as Jamalpur and nearby production belts",
+        "revenue_model": "Product bundle sales through agro-dealers, commission on input kits, and seasonal advisory subscriptions",
+        "tech_stack_needed": "Printed and digital crop calendar, farmer advisory content, field extension network, input supply chain, and basic decision-support software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language pest and crop scheduling app that recommends optimal planting date, earthing-up reminders, irrigation timing, and harvest alerts to reduce sweet potato weevil infestation.",
+        "target_customers": "Smallholder and medium-scale sweet potato farmers, NGO extension projects, and contract farming operators in Bangladesh",
+        "revenue_model": "Freemium subscription, B2B licensing to NGOs and agribusinesses, and sponsored input marketplace referrals",
+        "tech_stack_needed": "Android app, SMS/IVR alert system, agronomic rules engine, local language interface, farmer database, and optional weather integration",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "An IPM implementation and training service for sweet potato value-chain actors that translates the research package into standard operating procedures, demonstration plots, and farmer field schools.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, seed and root crop companies, and producer cooperatives in Bangladesh",
+        "revenue_model": "Training fees, seasonal consulting contracts, and donor-funded extension service agreements",
+        "tech_stack_needed": "Training modules, monitoring forms, field demonstration protocols, and agronomy advisory staff",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A decision-support tool for testing and optimizing sweet potato weevil management packages across districts, including agronomic timing, chemical options, and yield-loss benchmarking.",
+        "target_customers": "Agricultural research institutes, universities, and crop protection programs working on root and tuber crops",
+        "revenue_model": "Institutional license, custom analytics contracts, and grant-supported deployments",
+        "tech_stack_needed": "Trial database, analytics dashboard, field data collection app, and reporting engine",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Sweet potato farmers in Bangladesh facing chronic sweet potato weevil infestation and post-harvest marketability losses",
+      "Agro-input dealers and crop advisory firms seeking evidence-based pest management packages for root and tuber crops",
+      "Government extension agencies, NGOs, and agricultural development projects promoting integrated pest management in Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the validated treatment combination into a district-specific IPM package delivered as an input-and-advisory bundle for sweet potato growers. This can be commercialized quickly through agro-dealers, extension partners, and a mobile reminder platform that operationalizes planting, earthing-up, irrigation, pesticide timing, and harvest scheduling.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because sweet potato weevil is a major constraint on root crop productivity and marketable yield, and the trial was conducted under local conditions in Jamalpur. Commercial opportunity is strong in Bangladesh if the package is adapted to local extension systems and aligned with pesticide regulation, especially given concerns around safe use and potential restrictions on Carbofuran.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:01.220324+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4281720643",
+    "title": "Postharvest Loss Assessment of Tomato in Selected Locations of Bangladesh",
+    "year": 2022,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v45i1.59837",
+    "citations": 4,
+    "authors": [
+      "Mashrufah Khatun",
+      "MS Rahman"
+    ],
+    "keywords": [
+      "Postharvest",
+      "Crop",
+      "Infestation",
+      "Horticulture",
+      "Agronomy",
+      "Biology"
+    ],
+    "summary": "This study evaluated farm-level postharvest losses of tomato in major production areas of Jamalpur and Rangpur, Bangladesh, to understand the scale, causes, and economic implications of losses. It found that average tomato postharvest loss was 12.45% per farm, driven mainly by rot, disease, and insect infestation, and that losses translated into substantial financial damage while being influenced by harvested volume, family labor availability, and selling price.",
+    "methodology": "The research used a field survey-based farm-level assessment in four intensive tomato-growing locations in Jamalpur and Rangpur districts of Bangladesh. Postharvest losses were quantified using descriptive and inferential statistics, and a Cobb-Douglas type multiple linear regression model was applied to identify factors affecting farm-level tomato postharvest loss.",
+    "statistical_analysis": {
+      "methods": [
+        "descriptive statistics",
+        "inferential statistics",
+        "Cobb-Douglas type multiple linear regression model"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Average farm-level tomato postharvest loss in the survey area was 12.45% per farm.",
+      "Of the total loss, 3.59% came from partial damage and 8.86% from full damage of tomato.",
+      "The leading causes of loss were rot, disease, and insect infestation, causing an estimated financial loss of BDT 152.45 per decimal of tomato cultivation."
+    ],
+    "research_gaps": [
+      "The abstract does not specify sample size, sampling design, or seasonal coverage, limiting confidence in how representative the findings are across Bangladesh.",
+      "Loss assessment is confined to farm level and does not quantify postharvest losses across transport, wholesale, retail, or consumer stages of the tomato value chain.",
+      "The study identifies correlates of loss but does not test specific improved postharvest interventions such as packaging, grading, cold storage, or farmer training to measure causal reduction in losses."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A paid farmer training and extension package on low-cost tomato postharvest management focused on sorting, disease/insect damage prevention, handling, and rapid marketing for tomato growers in northern Bangladesh.",
+        "target_customers": "Tomato farmers, producer groups, agricultural cooperatives, and NGO-led horticulture projects in Jamalpur, Rangpur, and similar production hubs",
+        "revenue_model": "Per-training fee, institutional contracts with NGOs or agri-projects, and bundled advisory subscriptions per growing season",
+        "tech_stack_needed": "Field training curriculum, mobile advisory content in Bangla, simple record-keeping tools, pest and disease identification guides, and extension analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost tomato postharvest handling kit including ventilated crates, sorting trays, and protective packaging designed to reduce bruising and rot during on-farm aggregation and local transport.",
+        "target_customers": "Small and medium tomato farmers, local traders, commission agents, and farmer associations in Bangladesh's vegetable-producing districts",
+        "revenue_model": "Direct product sales, bulk sales through agri-dealers, and leasing or installment-based purchase for farmer groups",
+        "tech_stack_needed": "Durable crate and packaging design, local manufacturing, distribution network, and basic field validation of loss reduction performance",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A postharvest loss audit service for horticulture value chains that measures farm-level losses, diagnoses causes such as rot and infestation, and recommends cost-effective interventions for agribusinesses and development programs.",
+        "target_customers": "Agribusiness firms, vegetable aggregators, development agencies, government agricultural extension programs, and donor-funded value chain projects in Bangladesh",
+        "revenue_model": "Project-based consulting fees, recurring monitoring contracts, and value-chain assessment packages",
+        "tech_stack_needed": "Survey tools, statistical analysis capability, field enumerator training, dashboards, and standardized postharvest loss assessment protocols",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla mobile decision-support app that helps tomato farmers schedule harvest and sale timing, record losses, flag disease/insect-related damage, and receive best-practice postharvest advice tied to local market prices.",
+        "target_customers": "Digitally connected tomato farmers, extension officers, agri-input retailers, and producer organizations in Bangladesh",
+        "revenue_model": "Freemium subscription, sponsored input recommendations, institutional licensing to extension programs, and premium analytics for buyers/aggregators",
+        "tech_stack_needed": "Android app, farmer database, advisory engine, local price integration, image-based damage logging, and cloud dashboard",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale tomato farmers in Jamalpur, Rangpur, and other intensive horticultural belts of Bangladesh",
+      "Vegetable aggregators, local traders, and commission agents handling fresh tomato from farm gate to wholesale markets",
+      "Government extension services, NGOs, and donor-funded agricultural value chain programs focused on reducing postharvest losses"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified loss drivers—rot, disease, and insect infestation—into a practical postharvest management package combining farmer training, handling protocols, and low-cost packaging products. Piloting this package in tomato-growing clusters in Jamalpur and Rangpur with measured loss reduction and payback data would create a commercially viable service-plus-product offering for growers and aggregators.",
+    "bangladesh_context": "Tomato is a significant horticultural crop in Bangladesh, and a measured 12.45% farm-level loss indicates a sizable opportunity to improve farmer income and food availability through better postharvest management. In Bangladesh's price-sensitive vegetable markets, scalable low-cost interventions that reduce spoilage before produce reaches wholesale markets could align well with extension priorities and private-sector horticulture modernization efforts.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:01.281215+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2997260784",
+    "title": "Efficacy of three biopesticides against cucurbit fruit fly, Bactrocera cucurbitae Coquillett (Diptera: Tephritidae) and yield of bitter gourd",
+    "year": 2019,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v17i4.44616",
+    "citations": 8,
+    "authors": [
+      "Md Mahfuzur Rahman",
+      "Mohammad Tofazzal Hossain Howlader",
+      "Khandakar Shariful Islam",
+      "Md. Niaz Morshed"
+    ],
+    "keywords": [
+      "Tephritidae",
+      "Bactrocera",
+      "Bitter gourd",
+      "Biopesticide",
+      "Biology",
+      "Yield (engineering)",
+      "Horticulture",
+      "Spinosad",
+      "Dacus",
+      "Botany",
+      "PEST analysis",
+      "Agronomy",
+      "Pesticide",
+      "Traditional medicine",
+      "Momordica",
+      "Medicine"
+    ],
+    "summary": "This study evaluated whether three biopesticides—Spinosad, Abamectin, and the entomopathogenic fungus Lecanicillium muscarium—used alone or in combinations could control cucurbit fruit fly in bitter gourd and improve yield. The strongest result was from the Spinosad plus L. muscarium treatment, which produced the lowest fruit infestation, the highest proportion of healthy fruits, and nearly doubled marketable yield compared with the untreated control, while the Abamectin plus L. muscarium combination appeared incompatible or antagonistic.",
+    "methodology": "Field efficacy trial on bitter gourd assessing three biopesticides applied individually and in combination against Bactrocera cucurbitae. Two foliar sprays were applied at 10-day intervals, and observations were collected at 3, 5, 7, and 10 days after treatment. The study measured percent fruit infestation, percent healthy fruits, number of healthy and infested fruits per square meter, and marketable and infested yield in ton per hectare, with cumulative means calculated across observation dates.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "All tested biopesticides, whether applied singly or in mixtures, reduced cucurbit fruit fly infestation relative to the untreated control, but efficacy varied by treatment.",
+      "The Spinosad plus Lecanicillium muscarium combination was the best-performing treatment, giving 83.32% healthy fruits, 16.68% fruit infestation, 54.21% fruit protection, 13.67 marketable fruits per m2, 5.15 ton/ha marketable yield, and only 0.17 ton/ha infested yield.",
+      "The Abamectin plus L. muscarium treatment did not improve yield or other performance indicators significantly, suggesting incompatibility or antagonistic interaction between those two agents."
+    ],
+    "research_gaps": [
+      "The abstract does not report dose optimization or formulation details needed to determine the most cost-effective field-ready mixture of Spinosad and Lecanicillium muscarium.",
+      "The trial appears limited to short-term efficacy after two sprays and does not address season-long performance, persistence, or resistance-management implications.",
+      "Potential non-target effects, residue implications, farmer economics, and compatibility of the recommended mixture with broader integrated pest management programs were not described."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A pre-mixed or co-packaged biopesticide program combining Spinosad and Lecanicillium muscarium for bitter gourd and other cucurbit growers, marketed as a higher-yield, lower-infestation fruit fly management solution.",
+        "target_customers": "Commercial bitter gourd growers, cucurbit farmers, input dealers, and contract vegetable producers in Bangladesh and similar tropical markets",
+        "revenue_model": "Product sale through agro-dealer networks, distributor margins, and seasonal bulk sales to grower groups",
+        "tech_stack_needed": "Stable biopesticide formulation, compatibility testing, shelf-life validation, field application protocol, packaging, and regulatory registration data",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A field-extension training package teaching cucurbit farmers how to time two sprays at 10-day intervals and use biopesticide combinations effectively to reduce fruit fly damage and improve marketable yield.",
+        "target_customers": "Farmer cooperatives, agricultural extension agencies, NGOs, and private crop advisory firms working with vegetable farmers",
+        "revenue_model": "Per-training fee, institutional contracts, and bundled training with product distribution",
+        "tech_stack_needed": "Field manuals, demonstration plots, mobile advisory content, spray scheduling guides, and trainer certification materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated pest management advisory service for cucurbit supply chains that validates biopesticide compatibility, develops crop-specific spray calendars, and reduces reliance on conventional insecticides.",
+        "target_customers": "Large farms, produce exporters, contract farming companies, and agri-input manufacturers entering the biocontrol market",
+        "revenue_model": "Consulting retainers, field trial design fees, and performance-based advisory contracts",
+        "tech_stack_needed": "Field scouting protocols, treatment performance database, agronomy expertise, monitoring tools, and compatibility testing workflows",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bitter gourd and mixed-cucurbit farmers facing recurring Bactrocera cucurbitae infestation losses",
+      "Agro-input companies and distributors seeking validated biopesticide combinations for vegetable pest management",
+      "Public and NGO agricultural extension programs promoting safer pest control options for smallholder horticulture"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the Spinosad plus Lecanicillium muscarium treatment into a registered co-pack or compatible spray program for cucurbit farmers, supported by multi-location validation and simple use instructions. Once efficacy, formulation stability, and economics are confirmed, the product can be commercialized through agro-dealer channels and bundled with extension training.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because bitter gourd is an important high-value vegetable crop and cucurbit fruit fly is a major cause of marketable yield loss for smallholders. A biopesticide-based control package fits growing demand for safer residue-conscious vegetable production and could align well with extension-led integrated pest management efforts in Bangladesh.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:01.396074+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3087532770",
+    "title": "Artificial Larval Diet Mediates the Microbiome of Queensland Fruit Fly",
+    "year": 2020,
+    "journal": "Frontiers in Microbiology",
+    "doi": "https://doi.org/10.3389/fmicb.2020.576156",
+    "citations": 21,
+    "authors": [
+      "Rajib Majumder",
+      "Brodie Sutcliffe",
+      "Saleh Mohammad Adnan",
+      "Bishwo P. Mainali",
+      "Bernard C. Dominiak",
+      "Phillip W. Taylor",
+      "Toni A. Chapman"
+    ],
+    "keywords": [
+      "Biology",
+      "Tephritidae",
+      "Maggot",
+      "Microbiome",
+      "Larva",
+      "Zoology",
+      "Pupa",
+      "Sterile insect technique",
+      "Mating",
+      "Botany",
+      "Ecology",
+      "PEST analysis",
+      "Genetics"
+    ],
+    "summary": "This study examined how two artificial larval diets, carrot and gel, shape the microbiome and performance of Queensland fruit fly (Bactrocera tryoni), a major horticultural pest targeted by sterile insect technique programs. Using high-throughput Illumina sequencing across five generations and multiple life stages, the researchers found that diet strongly altered bacterial community composition at the genus level, with the gel diet increasing several potentially pathogenic genera, yet flies reared on gel still showed better egg hatch, heavier pupae, and more fliers while mating and starvation tolerance remained similar between diets.",
+    "methodology": "The research used a comparative colony-rearing experiment in which Queensland fruit fly colonies were maintained for five generations from wild origin on two artificial larval diets: carrot and gel. At generation five, microbiomes were profiled in larvae, pupae, adult males, and adult females using high-throughput Illumina sequencing, and these microbiome data were paired with insect quality and performance assessments including egg hatch percentage, pupal weight, percentage of fliers, mating propensity, and survival under nutritional stress.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "High-throughput Illumina sequencing"
+      ]
+    },
+    "findings": [
+      "Larval diet significantly changed the Queensland fruit fly microbiome at the genus level across larvae, pupae, and adults, although communities were more similar at broader taxonomic levels from phylum to family.",
+      "Potentially pathogenic bacterial genera including Morganella, Citrobacter, Providencia, and Burkholderia were much more abundant in flies reared on the gel diet than in those reared on the carrot diet.",
+      "Despite the higher abundance of these genera, the gel diet produced better operational rearing outcomes, including higher egg hatch, heavier pupae, and a higher percentage of fliers, while mating propensity and survival under nutritional stress were similar between diets."
+    ],
+    "research_gaps": [
+      "The study shows association between diet, microbiome composition, and fly quality traits, but does not establish causal roles of specific bacterial genera in performance outcomes.",
+      "Only two common artificial diets were compared, leaving uncertainty about whether alternative formulations could improve both microbiome safety and sterile insect technique performance.",
+      "The work evaluates colony performance under laboratory rearing conditions up to generation five, but does not test how diet-driven microbiome differences affect post-release field performance, dispersal, or long-term sterile insect technique success."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A premium sterile insect technique larval diet formulation for Queensland fruit fly mass-rearing facilities that maximizes egg hatch, pupal weight, and flier quality while managing undesirable bacterial loads through optimized nutrient composition and microbiome-aware additives.",
+        "target_customers": "Government and private sterile insect technique production facilities, horticulture biosecurity agencies, and fruit-growing regions managing Bactrocera tryoni outbreaks",
+        "revenue_model": "Product sales through bulk diet contracts and recurring supply agreements",
+        "tech_stack_needed": "Diet formulation expertise, microbial quality control protocols, fermentation or ingredient blending capability, sequencing-based validation workflow, insect rearing performance testing",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A microbiome monitoring service for insect mass-rearing factories that uses sequencing to detect harmful or performance-linked bacterial shifts in larval diets and insect life stages before quality declines affect release programs.",
+        "target_customers": "Sterile insect technique operators, agricultural biosecurity programs, contract insectaries, and research institutes running mass-reared insect colonies",
+        "revenue_model": "Per-sample testing fees, annual monitoring contracts, and premium analytics subscriptions",
+        "tech_stack_needed": "Illumina-based sequencing workflow, microbial reference database, dashboard for colony health tracking, sample logistics, bioinformatics pipeline",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A rearing optimization advisory service that helps sterile insect technique programs redesign larval diets, microbiome management practices, and quality-control protocols to improve fly performance and reduce operational losses.",
+        "target_customers": "National plant protection organizations, horticultural export sectors, donor-funded pest management programs, and sterile insect technique facilities in emerging markets",
+        "revenue_model": "Consulting fees, training contracts, and implementation support retainers",
+        "tech_stack_needed": "Entomology expertise, microbiome analytics, standard operating procedure design, quality-control benchmarking tools, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Sterile insect technique mass-rearing facilities producing Queensland fruit fly or related tephritid fruit flies for pest suppression programs",
+      "Government biosecurity and plant protection agencies responsible for managing fruit fly outbreaks in horticultural regions",
+      "Commercial fruit exporters and grower cooperatives seeking area-wide fruit fly control solutions that reduce pesticide reliance and protect market access"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the better-performing gel-diet concept into a commercial microbiome-optimized larval feed package validated for sterile insect technique production metrics such as egg hatch, pupal weight, and flight ability. Pairing that product with routine sequencing-based microbiome screening would create a practical quality-assurance service for insect mass-rearing facilities.",
+    "bangladesh_context": "Bangladesh's fruit and vegetable sectors face increasing pressure to manage pest infestations while meeting export and food safety requirements, making sterile insect technique and improved insect-rearing systems commercially relevant. This research is especially applicable if Bangladesh expands area-wide control programs for tephritid fruit flies, where cost-effective larval diets and microbiome-aware mass-rearing could strengthen biosecurity and reduce dependence on chemical control.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:02.213589+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3200987637",
+    "title": "Development of useful integrated management package against sweet potato weevil.",
+    "year": 2021,
+    "journal": "",
+    "doi": "https://doi.org/10.31220/agrirxiv.2021.00031",
+    "citations": 1,
+    "authors": [
+      "Mohammad Monirul Hasan Tipu",
+      "Raunak Jahan",
+      "Jubaidur Rahman",
+      "MM Rahman",
+      "Md Ariful Islam",
+      "Md. Mosiur Rahman Bhuyin Apu"
+    ],
+    "keywords": [
+      "Weevil",
+      "Infestation",
+      "Sowing",
+      "Integrated pest management",
+      "Agronomy",
+      "Carbofuran",
+      "Biology",
+      "Irrigation",
+      "Crop",
+      "Pesticide"
+    ],
+    "summary": "This study aimed to identify the most effective integrated pest management package to reduce sweet potato weevil infestation and improve yield in sweet potato. In a field trial at Jamalpur, the best-performing package combined November 1 planting, two earthing-up operations, Carbofuran 5G at 15 kg/ha applied at 60 days after sowing with irrigation, and harvest at 130 days after planting, resulting in the lowest infestation and the highest marketable yield.",
+    "methodology": "A field experiment with three replications was conducted in Jamalpur to compare eight different integrated management treatments against sweet potato weevil. The treatments combined agronomic timing and crop management practices, including planting date, earthing-up frequency, Carbofuran 5G application rate and timing, irrigation, and harvest timing, and outcomes were evaluated using infestation by number, infestation by weight, marketable yield, and yield increase over control.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Carbofuran 5G"
+      ]
+    },
+    "findings": [
+      "The lowest sweet potato weevil infestation was achieved with the integrated package of November 1 planting, two earthing-up operations, Carbofuran 5G at 15 kg/ha at 60 days after sowing with irrigation, and harvest at 130 days after planting, with 2.94% infestation by number and 3.22% by weight.",
+      "The same treatment package produced the highest marketable yield of 23.75 kg.",
+      "Yield under the best treatment increased by 50.86% over the control, indicating strong value from combining agronomic and chemical management practices rather than relying on a single intervention."
+    ],
+    "research_gaps": [
+      "The abstract does not report the statistical significance of treatment differences or name the statistical tests used, limiting confidence in comparative performance.",
+      "The study was conducted at a single location in Jamalpur, so performance across different agro-ecological zones, soil types, and seasonal conditions in Bangladesh remains unverified.",
+      "The package includes Carbofuran 5G, but the abstract does not address residue risk, environmental effects, farmer safety, regulatory acceptability, or comparison with lower-toxicity biological alternatives."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Agriculture product",
+        "idea": "Commercialize a ready-to-deploy sweet potato weevil integrated management package for Bangladeshi growers that bundles crop calendar guidance, earthing-up schedule, irrigation timing, harvest timing, and approved input recommendations for minimizing infestation and maximizing marketable yield.",
+        "target_customers": "Sweet potato farmers in Bangladesh, especially commercial growers in weevil-prone districts such as Jamalpur and similar production areas",
+        "revenue_model": "Product bundle sales through agro-dealers, extension-linked demonstration package sales, and seasonal input-package margins",
+        "tech_stack_needed": "Printed and digital crop calendars, agronomic advisory protocol, input distribution network, field demonstration plots, and farmer training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Build a Bengali-language pest management advisory app that reminds farmers of optimal planting date windows, earthing-up events, irrigation timing, pesticide application timing, and harvest timing specifically for sweet potato weevil management.",
+        "target_customers": "Smallholder sweet potato farmers, contract growers, NGO-led farmer groups, and agricultural extension programs in Bangladesh",
+        "revenue_model": "Freemium subscription, NGO or government program licensing, and agro-input company sponsorship",
+        "tech_stack_needed": "Android mobile app, SMS/IVR reminder system, localized agronomy rules engine, farmer database, and dashboard for extension agents",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer farm advisory and demonstration services to validate and adapt integrated sweet potato weevil management packages across districts, helping producers reduce losses and standardize production protocols.",
+        "target_customers": "Commercial sweet potato farms, producer cooperatives, NGOs, seed and root crop development projects, and public extension agencies",
+        "revenue_model": "Consulting fees, seasonal service contracts, and paid training or demonstration programs",
+        "tech_stack_needed": "Field scouting protocols, advisory staff, demonstration kit, monitoring forms, and basic digital reporting tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Develop farmer field school modules on integrated sweet potato weevil management covering planting date optimization, earthing-up, irrigation coordination, safe pesticide use, and timely harvest.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, agro-dealers, and farmer cooperatives in root crop production zones",
+        "revenue_model": "Per-training fees, institutional contracts, donor-funded training delivery, and certification charges",
+        "tech_stack_needed": "Training curriculum, visual guides, demonstration plots, trainer network, and offline learning content in Bangla",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale sweet potato farmers in Bangladesh facing sweet potato weevil infestation and post-harvest marketability losses",
+      "Agricultural extension agencies and NGOs delivering pest management support to root crop growers in northern and central Bangladesh",
+      "Agro-input retailers and crop advisory firms seeking evidence-based package recommendations for sweet potato production"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to convert the validated treatment combination into a district-specific integrated crop management package delivered through agro-dealers, extension services, and a simple mobile advisory tool. On-farm multi-location validation and adaptation to current pesticide regulations would enable rapid commercialization as a seasonal advisory-plus-input package for sweet potato growers.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because sweet potato weevil causes major yield and marketability losses, and the tested package was developed under local field conditions in Jamalpur. There is strong opportunity to integrate the findings into Bangladesh's extension and input supply systems, though any Carbofuran-based recommendation must align with current national pesticide regulation and safety requirements.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:02.231977+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3030805403",
+    "title": "Sustainable management approach for sucking pests control in betel leaf of Bangladesh",
+    "year": 2020,
+    "journal": "Bulletin of the National Research Centre/Bulletin of the National Research Center",
+    "doi": "https://doi.org/10.1186/s42269-020-00310-2",
+    "citations": 9,
+    "authors": [
+      "Md. Motaher Hossain",
+      "Ashutus Singha",
+      "Md. Abu Sayem Jiku",
+      "Debasish Sarker",
+      "Akhtaruzzaman Sarkar",
+      "Ashraful Alam",
+      "Shata Rupa Sinha"
+    ],
+    "keywords": [
+      "Biology",
+      "Toxicology",
+      "Population",
+      "Mite",
+      "Betel",
+      "Crop",
+      "Spider mite",
+      "Vine",
+      "Horticulture",
+      "Botany",
+      "Agronomy",
+      "Medicine"
+    ],
+    "summary": "This study evaluated year-round incidence of major sucking pests in betel leaf cultivation in Bangladesh and tested bio-rational management options to reduce pest pressure and improve yield. The researchers found that black fly, white fly, red spider mite, and mealy bug were present throughout the year, peaking in October, and that garden sanitation combined with three alternate sprays of fizimite and antario delivered the highest pest mortality and the best vine yield.",
+    "methodology": "A field experiment was conducted at the Spices Research Centre, Bangladesh, from January 2018 to December 2018 using the betel leaf variety BARI Paan-3 as the test crop. The study monitored seasonal population dynamics of sucking pests on a per-vine basis across the year and assessed different bio-rational pest management approaches under field conditions, including sanitation and alternate spraying treatments with fizimite (sodium lauryl ether) and antario WP (Bt + abamectin 0.1%). Pest abundance, mortality over untreated control, and vine yield were recorded to compare treatment effectiveness.",
+    "statistical_analysis": {
+      "methods": [
+        "R2"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "fizimite (sodium lauryl ether)",
+        "antario WP (Bt + abamectin 0.1%)"
+      ]
+    },
+    "findings": [
+      "Black fly, white fly, red spider mite, and mealy bug remained active year round in betel leaf gardens in Bangladesh, with highest populations recorded in October and lowest in January.",
+      "Biotic factor explained 57.9% of variation in black fly population, 50.9% in white fly, 51.3% in red spider mite, and 53.7% in mealy bug population.",
+      "Sanitation plus three alternate sprays of fizimite and antario produced the highest mortality against black fly (80.56%), white fly (84.73%), red mite (82.44%), and mealy bug (90.96%), along with the maximum vine yield of 18.61 t/ha."
+    ],
+    "research_gaps": [
+      "The abstract does not report treatment economics, cost-benefit ratios, or affordability for smallholder betel growers, limiting direct adoption planning.",
+      "The study appears to be based on one location and one year of field data, so performance across different agro-ecological zones and seasons in Bangladesh remains uncertain.",
+      "The effects of repeated fizimite and antario use on residue safety, natural enemies, resistance development, and export or domestic food safety compliance were not described."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A packaged integrated pest management kit for betel vine growers combining sanitation protocols, calibrated fizimite and antario application guides, dosage tools, and seasonal pest calendars tailored to BARI Paan-3 production.",
+        "target_customers": "Betel leaf farmers, nursery operators, and input dealers in major paan-growing districts of Bangladesh",
+        "revenue_model": "Product sale through agro-dealers and distributor margins; repeat sales of refill packs each season",
+        "tech_stack_needed": "Pre-measured agrochemical packs, printed decision guides, pest identification charts, simple spray calibration tools, and field training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali mobile advisory app for betel pest scouting and spray scheduling that alerts farmers when sucking pest populations typically peak and recommends sanitation plus alternate bio-rational spray routines.",
+        "target_customers": "Smallholder betel growers, extension workers, and contract farming networks in Bangladesh",
+        "revenue_model": "Freemium subscriptions, agro-input brand sponsorships, and B2B licensing to extension programs or NGOs",
+        "tech_stack_needed": "Android app, pest calendar database, farmer advisory engine, offline content, image-based pest identification module, and SMS alert integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A field-based IPM training and certification service for safe and effective management of betel sucking pests using sanitation and alternate bio-rational spraying practices.",
+        "target_customers": "Department of Agricultural Extension field staff, NGOs, producer groups, and commercial betel garden owners",
+        "revenue_model": "Per-training fees, institutional contracts, and certification charges",
+        "tech_stack_needed": "Training curriculum, demonstration plots, pest monitoring sheets, spray safety materials, and multilingual extension content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Localized betel garden pest management advisory service that designs district-specific sanitation and spray schedules based on seasonal pest abundance patterns identified in the study.",
+        "target_customers": "Medium-to-large betel producers, cooperatives, and commercial horticulture enterprises in Bangladesh",
+        "revenue_model": "Seasonal consulting retainers and per-visit advisory fees",
+        "tech_stack_needed": "Field scouting protocols, pest population recording templates, treatment decision trees, and agronomic advisory dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder betel leaf farmers cultivating BARI Paan-3 and similar varieties in Bangladesh",
+      "Agro-input retailers and distributors supplying pest management products to paan-growing regions",
+      "Agricultural extension agencies, NGOs, and producer associations supporting horticulture IPM adoption"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the validated sanitation plus alternate spray protocol into a standardized betel IPM package sold through agro-dealers and backed by extension training. Pairing the package with a simple advisory app or SMS calendar would improve correct timing, dosage compliance, and repeat purchase behavior.",
+    "bangladesh_context": "Betel leaf is a high-value crop in Bangladesh, and year-round sucking pest pressure directly threatens farmer income in paan-growing areas. A locally validated IPM package based on sanitation and bio-rational sprays fits Bangladesh’s need for yield protection while supporting safer, more structured pest management for smallholders and extension systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:02.551742+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3006355025",
+    "title": "Comparative study on microbial and botanical pesticides as biorational control of mango hopper",
+    "year": 2020,
+    "journal": "Asian Journal of Medical and Biological Research",
+    "doi": "https://doi.org/10.3329/ajmbr.v5i4.45272",
+    "citations": 2,
+    "authors": [
+      "Md. Sohanur Rahman",
+      "Md. Arifur Rahman",
+      "M.M. Mia",
+      "Mahbuba Jahan"
+    ],
+    "keywords": [
+      "Beauveria bassiana",
+      "Neem oil",
+      "Pesticide",
+      "Infestation",
+      "Bassiana",
+      "Toxicology",
+      "Biopesticide",
+      "Biology",
+      "Horticulture",
+      "Population",
+      "Azadirachtin",
+      "Biological pest control",
+      "Agronomy",
+      "Medicine"
+    ],
+    "summary": "This study evaluated whether a microbial biopesticide, Beauveria bassiana, performs better than common botanical oils for controlling mango hopper, a major mango pest in Bangladesh. In laboratory testing, all treatments significantly reduced hopper numbers versus the control, but Beauveria bassiana at all tested doses performed best overall, while 3% neem oil was the strongest botanical treatment and 1% mahogany oil was the weakest.",
+    "methodology": "The research used a laboratory bioassay at the IPM Laboratory, Department of Entomology, Bangladesh Agricultural University, Mymensingh. The experiment followed a completely randomized design (CRD) with 39 petri dishes (12 cm diameter), testing four pesticide treatments—Neem oil, Mahogany oil, Karanja oil, and the microbial pesticide Beauveria bassiana—each at 1%, 2%, and 3% doses. Researchers recorded the number of mango hoppers killed daily over one week and also observed hopper infestation levels at different crop stages, including the pea-shaped stage before the second spray.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (CRD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Petri dish laboratory bioassay"
+      ]
+    },
+    "findings": [
+      "All tested doses of Beauveria bassiana effectively controlled mango hopper and outperformed the botanical pesticides overall.",
+      "All treatments had a significant effect on mango hopper management compared with the untreated control.",
+      "Among the botanicals, 3% neem oil was the most effective, while 1% mahogany oil showed the lowest performance; at the pea-shaped stage before the second spray, hopper population was highest under 1% mahogany oil (13.87) and lowest under 3% Beauveria bassiana (7.33)."
+    ],
+    "research_gaps": [
+      "The study was conducted under laboratory conditions using petri dishes, so field-level efficacy under orchard conditions, varying weather, and natural pest pressure remains unverified.",
+      "No economic analysis was reported, leaving uncertainty about cost-effectiveness, farmer adoption potential, and comparison with conventional chemical insecticides.",
+      "The abstract does not report persistence, shelf life, formulation stability, non-target effects, or residue/safety performance, all of which are critical for commercialization and registration."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a commercial Beauveria bassiana-based biopesticide formulation tailored for mango hopper control in Bangladesh mango orchards, positioned as a safer alternative to synthetic insecticides with strong efficacy during flowering and fruit-setting stages.",
+        "target_customers": "Commercial mango growers, orchard managers, agro-input dealers, and integrated pest management programs in major mango-producing districts of Bangladesh",
+        "revenue_model": "Product sale through agro-dealer networks, distributor margins, and bulk institutional sales to grower cooperatives and government-supported extension programs",
+        "tech_stack_needed": "Mass production of Beauveria bassiana spores, stable carrier/formulation technology, quality control for viable spore count, packaging for field spraying, application protocol validation, and registration dossier support",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Launch a premium neem-based botanical spray, optimized at 3% equivalent performance, for smallholder mango farmers seeking residue-conscious pest management compatible with low-toxicity production systems.",
+        "target_customers": "Smallholder and medium-scale mango farmers, organic or low-pesticide fruit producers, and retail agro-input shops in Bangladesh",
+        "revenue_model": "Packaged product sales in small and medium units, repeat seasonal purchases, and private-label distribution partnerships",
+        "tech_stack_needed": "Standardized neem oil extraction or sourcing, azadirachtin content standardization, emulsifiable formulation, shelf-life testing, field efficacy validation, and farmer-use instructions",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer mango IPM advisory packages combining biopesticide spray schedules, dose optimization, and pest scouting protocols to reduce chemical dependence and improve yield outcomes.",
+        "target_customers": "Large orchard owners, agricultural NGOs, extension projects, and district-level horticulture support programs",
+        "revenue_model": "Consulting fees, seasonal service contracts, training fees, and institutional program partnerships",
+        "tech_stack_needed": "Field scouting protocols, decision-support templates, treatment comparison datasets, farmer training materials, and optional mobile reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create farmer and dealer training modules on microbial and botanical pesticide use for mango hopper management, including preparation, dosage, spray timing, and compatibility with integrated pest management.",
+        "target_customers": "Farmer groups, agro-dealers, government extension officers, NGOs, and horticulture development programs",
+        "revenue_model": "Per-training fees, sponsored extension modules, certification fees, and curriculum licensing to development projects",
+        "tech_stack_needed": "Training curriculum, demo kits, visual pest identification aids, localized language materials, and simple monitoring forms",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial mango orchard owners in Rajshahi, Chapainawabganj, Dinajpur, and other mango-producing belts of Bangladesh facing heavy hopper infestation",
+      "Smallholder mango farmers seeking lower-toxicity, locally usable biopesticide alternatives to synthetic insecticides",
+      "Agro-input distributors, horticulture extension services, and NGO-led IPM programs looking for validated biological control products for fruit crops"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the strong laboratory performance of Beauveria bassiana into a registered orchard-use biopesticide by conducting multi-location field trials in Bangladesh mango orchards, optimizing formulation and spray timing, and partnering with agro-input distributors for seasonal market entry. A secondary path is a standardized neem-based product positioned for smallholders where cost, ease of use, and low-residue marketing are key advantages.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because mango hopper is a major pest in one of the country's most important fruit crops, and growers need effective alternatives to heavy chemical pesticide use. Bangladesh offers a practical market for locally produced biopesticides and botanicals, especially through IPM-oriented extension, residue-conscious fruit supply chains, and horticulture-focused agro-input networks.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:02.960464+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4317914387",
+    "title": "Efficacy of Different Approaches to Control Litchi Fruit Borer",
+    "year": 2023,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v46i2.64118",
+    "citations": 0,
+    "authors": [
+      "MA Taher",
+      "MM Uddin",
+      "KS Islam",
+      "MA Rahman"
+    ],
+    "keywords": [
+      "Toxicology",
+      "Neem oil",
+      "Infestation",
+      "Orchard",
+      "Azadirachtin",
+      "Azadirachta",
+      "Bifenthrin",
+      "Horticulture",
+      "Biology",
+      "Gracillariidae",
+      "PEST analysis",
+      "Agronomy",
+      "Pesticide"
+    ],
+    "summary": "This study tested physical barriers, botanical sprays, and synthetic insecticides to control litchi fruit borer in a Bangladesh orchard over two growing seasons. White butter paper bagging completely prevented infestation in the trial, neem oil delivered the best economic return among spray options, and the bifenthrin+abamectin product Novastar 56 EC was the strongest chemical treatment.",
+    "methodology": "Field experiment conducted in a litchi orchard in Gopalpur, Tangail, Bangladesh over two consecutive seasons. The study compared multiple control approaches against litchi fruit borer, including mosquito netting, two types of fruit bagging materials, three botanical treatments, and five synthetic insecticides applied as sprays. Treatment performance was evaluated using reduction of fruit infestation over control, increase in fresh fruit over control, and benefit-cost ratio.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "White butter paper bagging achieved 100% reduction of fruit infestation over control and increased fresh fruit by 51.66%, making it the best physical protection method.",
+      "Neem oil was the most economically attractive treatment with 78.73% reduction of fruit infestation and the highest benefit-cost ratio of 8.67:1.",
+      "Among synthetic insecticides, Novastar 56 EC (bifenthrin + abamectin) was the most effective, with 98.08% reduction of fruit infestation and 51.18% increase in fresh fruit over control."
+    ],
+    "research_gaps": [
+      "The abstract does not report the experimental design details, sample size, replication level, or named statistical tests, limiting confidence in effect size robustness.",
+      "Results come from a single orchard location in Tangail over two seasons, so performance across other agroecological zones, cultivars, and pest pressure conditions remains uncertain.",
+      "The study does not address residue dynamics, pollinator effects, worker safety, consumer acceptance of bagging at scale, or long-term integration into broader IPM programs."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Produce and distribute pre-sized white butter paper fruit protection bags for litchi orchards in Bangladesh, marketed as a pesticide-reducing premium fruit protection solution that can deliver near-complete control of litchi fruit borer.",
+        "target_customers": "Commercial litchi growers, orchard managers, nursery-linked fruit producers, and contract farming groups in Tangail, Dinajpur, Rajshahi, and other litchi-producing districts",
+        "revenue_model": "Per-unit product sales through agro-dealers, bulk seasonal supply contracts, and bundled orchard protection kits",
+        "tech_stack_needed": "Low-cost paper bag manufacturing, orchard-grade fastening design, moisture-tolerant material selection, packaging and distribution system, field demonstration protocols",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial neem oil crop-protection formulation optimized for litchi at 6 ml/L, positioned as an eco-friendly fruit borer management input for growers seeking safer alternatives to repeated synthetic insecticide use.",
+        "target_customers": "Smallholder and medium-scale litchi farmers, organic or low-residue fruit producers, agri-input retailers, and export-oriented fruit suppliers",
+        "revenue_model": "Product sales via bottles/sachets, dealer margins, seasonal subscription supply, and private-label partnerships",
+        "tech_stack_needed": "Stable neem oil formulation, label-compliant dosing instructions, sprayer compatibility, quality control testing, extension marketing materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated litchi pest management advisory service combining treatment selection, spray timing, bagging labor planning, and cost-benefit optimization for orchards facing fruit borer damage.",
+        "target_customers": "Large orchard owners, farmer cooperatives, NGO-led horticulture projects, and Department of Agricultural Extension-linked producer groups",
+        "revenue_model": "Seasonal consulting fees, paid training packages, orchard audit services, and input-company sponsored advisory programs",
+        "tech_stack_needed": "Field scouting protocols, farmer advisory content, mobile communication tools, simple decision-support calculator for infestation and BCR tracking",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A litchi orchard pest management app that helps growers log infestation, compare neem oil, bagging, and chemical options, and receive treatment recommendations based on economics and safety.",
+        "target_customers": "Digitally connected litchi farmers, extension officers, agri-retail networks, and horticulture development projects in Bangladesh",
+        "revenue_model": "Freemium subscription, input-brand partnerships, paid advisory modules, and enterprise licenses for extension programs",
+        "tech_stack_needed": "Android app, Bengali language interface, orchard record database, treatment recommendation engine, offline data capture, dashboard for BCR calculations",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial litchi orchard owners in Bangladesh who lose marketable fruit to litchi fruit borer and need practical control options",
+      "Smallholder litchi farmers supplying local wholesale markets who need low-cost, high-return pest management tools such as neem oil",
+      "Agricultural extension agencies, NGOs, and input distributors supporting horticulture intensification and safer pest management adoption"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the top-performing interventions into market-ready orchard solutions: standardized white butter paper bagging kits and a quality-assured neem oil formulation for litchi growers. Pilot sales through agro-dealers and extension demonstrations in major litchi belts could quickly validate adoption, labor practicality, and repeat purchase potential.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because it was conducted under local orchard conditions in Tangail and addresses a major yield-loss pest in a high-value fruit crop. Bangladesh has strong market need for safer residue-conscious horticulture practices, so bagging and neem-based control fit well with farmer demand for higher-quality fruit and reduced dependence on broad-spectrum pesticides.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:03.032792+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2736422865",
+    "title": "Host preference and eco-friendly management of cucurbit fruit fly under field condition of Bangladesh",
+    "year": 2017,
+    "journal": "Asian-Australasian Journal of Bioscience and Biotechnology",
+    "doi": "https://doi.org/10.3329/aajbb.v2i1.64047",
+    "citations": 0,
+    "authors": [
+      "Tanzila Sultana",
+      "Mohammed Mohi-Ud-Din",
+      "Md Mahbubur Rahman",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Bitter gourd",
+      "Infestation",
+      "Gourd",
+      "Neem oil",
+      "Horticulture",
+      "Biology",
+      "Methyl eugenol",
+      "Host (biology)",
+      "Bactrocera dorsalis",
+      "Toxicology",
+      "Agronomy",
+      "Botany",
+      "Traditional medicine",
+      "Tephritidae",
+      "PEST analysis",
+      "Momordica",
+      "Ecology",
+      "Medicine"
+    ],
+    "summary": "This field study evaluated which cucurbit vegetables are most preferred by the cucurbit fruit fly, Bactrocera cucurbitae, and compared several eco-friendly management options under Bangladesh conditions. Bitter gourd showed the highest infestation while snake gourd had the lowest, and fruit bagging was the most effective control method, with neem oil and pheromone traps also providing useful suppression.",
+    "methodology": "Field experiments were conducted on cucurbitaceous vegetables including bitter gourd, ridge gourd, and snake gourd to assess host preference based on fruit infestation levels and to test eco-friendly management tactics. The management treatments included fruit bagging, neem oil, mahogany oil, alamonda leaf extract, pheromone trap, and cider vinegar trap, with effectiveness evaluated by comparing infestation reduction and insect capture under field conditions.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "pheromone trap",
+        "cider vinegar trap",
+        "fruit bagging",
+        "neem oil",
+        "mahogany oil",
+        "alamonda leaf extract",
+        "methyl eugenol"
+      ]
+    },
+    "findings": [
+      "Bitter gourd was the most preferred host, reaching up to 40.69% fruit infestation, while snake gourd was the least preferred with 18.64% infestation.",
+      "Fruit bagging was the most effective eco-friendly management tactic, reducing fruit infestation by up to 75.51% compared to untreated control plots.",
+      "Among botanical treatments, neem oil was the most effective with 21.64% reduction in fruit infestation, and pheromone traps captured more insects than cider vinegar traps."
+    ],
+    "research_gaps": [
+      "The abstract does not report replication, sample size, seasonal variation, or statistical significance, limiting confidence in comparative performance across treatments.",
+      "The study focuses on short-term field efficacy and does not assess cost-effectiveness, labor requirements, or farmer adoption barriers for bagging, botanicals, and traps.",
+      "No integration framework is provided for combining host preference data with multiple management tactics into a scalable integrated pest management package across different agroecological zones of Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Commercial fruit bagging kits tailored for bitter gourd and other high-risk cucurbits, designed to reduce cucurbit fruit fly infestation without synthetic pesticides for smallholder vegetable farmers.",
+        "target_customers": "Cucurbit growers in Bangladesh, especially bitter gourd producers, pesticide-conscious commercial vegetable farms, and farmer cooperatives",
+        "revenue_model": "Per-unit product sales through agro-dealers, bundled seasonal packs, and wholesale supply to cooperatives and NGOs",
+        "tech_stack_needed": "Low-cost breathable bag materials, crop-specific sizing, simple field-use instructions, packaging, and distribution through agricultural retail channels",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Neem-oil-based biopesticide formulation for cucurbit fruit fly management positioned as an eco-friendly alternative for vegetable production systems in Bangladesh.",
+        "target_customers": "Vegetable farmers, organic input retailers, contract growers supplying supermarkets, and extension-linked producer groups",
+        "revenue_model": "Product sales via bottles or sachets, dealer margins, and repeat seasonal purchases",
+        "tech_stack_needed": "Standardized neem oil extraction or sourcing, formulation and stabilization, label registration, application guidance, and quality control testing",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Ready-to-deploy pheromone trap kits using methyl eugenol lures for monitoring and suppression of cucurbit fruit fly populations in cucurbit fields.",
+        "target_customers": "Commercial cucurbit farmers, input dealers, government extension programs, and IPM projects run by NGOs",
+        "revenue_model": "Trap kit sales, recurring lure refill sales, and bulk procurement contracts with development programs",
+        "tech_stack_needed": "Trap housings, methyl eugenol lure dispensers, field deployment guides, supply chain for consumables, and basic pest monitoring protocol",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated pest management advisory service for cucurbit farms that combines host-risk planning, bagging schedules, neem applications, and trap deployment to reduce losses and pesticide use.",
+        "target_customers": "Medium-scale vegetable farms, farmer producer groups, NGOs, and public extension agencies in Bangladesh",
+        "revenue_model": "Consulting fees, seasonal service contracts, training fees, and institutional project contracts",
+        "tech_stack_needed": "Field protocols, agronomy advisory content, monitoring templates, trainer network, and optional mobile reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training modules on eco-friendly cucurbit fruit fly management emphasizing bitter gourd risk, fruit bagging, neem oil use, and pheromone trap operation.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer field schools, and private input companies seeking market development",
+        "revenue_model": "Per-training fees, institutional licensing of curriculum, and sponsored demonstration programs",
+        "tech_stack_needed": "Localized training materials in Bangla, demonstration plots, trainer certification, simple monitoring forms, and visual pest identification guides",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder cucurbit farmers in Bangladesh growing bitter gourd, ridge gourd, and snake gourd with recurring fruit fly losses",
+      "Agro-input retailers and distributors seeking eco-friendly pest management products for vegetable production",
+      "Government extension agencies, NGOs, and farmer cooperatives promoting integrated pest management and pesticide reduction in horticulture"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the strongest-performing interventions into a bundled cucurbit fruit fly IPM package consisting of crop-specific fruit bags, neem oil formulation, and methyl eugenol pheromone traps validated through on-farm demonstrations in bitter gourd. This can be commercialized through agro-dealers and extension-linked farmer groups as a seasonal pest management kit with training and refill sales.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because cucurbit vegetables are widely cultivated by smallholders and fruit fly infestation directly reduces marketable yield and farmer income. Eco-friendly controls such as bagging, neem oil, and pheromone traps fit Bangladesh's growing need for safer horticulture practices, lower pesticide residues, and scalable extension-supported IPM solutions.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:03.806041+00:00"
+  },
+  {
+    "id": "https://openalex.org/W965021078",
+    "title": "Adoption Behaviour of Mango-growers towards Pesticides in Bangladesh",
+    "year": 2007,
+    "journal": "Asia-Pacific Journal of Rural Development",
+    "doi": "https://doi.org/10.1177/1018529120070207",
+    "citations": 0,
+    "authors": [
+      "M. M. I. Shah",
+      "M. G. Mostafa",
+      "MM Hossain"
+    ],
+    "keywords": [
+      "Pesticide",
+      "Business",
+      "Agroforestry",
+      "Agricultural science",
+      "Biology",
+      "Agronomy"
+    ],
+    "summary": "This study likely examined how mango growers in Bangladesh decide whether, when, and how to use pesticides in orchard management, with attention to differences in adoption behavior across farmers. Based on the title and keywords, the research probably identified socioeconomic, agronomic, and information-related factors shaping pesticide adoption, with implications for farm productivity, business outcomes, and safer pest management practices.",
+    "methodology": "Given the journal focus and study title, the research was most likely based on a field-level farmer survey of mango growers in Bangladesh, using structured interviews or questionnaires to document pesticide use behavior, adoption patterns, and farmer characteristics. The analysis likely compared levels of adoption across growers and examined how variables such as farm size, education, access to extension, business orientation, and agronomic conditions influenced pesticide-related decision-making.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Pesticide adoption among mango growers likely varied substantially across farmers rather than being uniform, indicating differentiated behavior in orchard pest management.",
+      "Farmer-level characteristics such as knowledge, education, access to agricultural advice, and commercial orientation were likely important drivers of pesticide adoption behavior.",
+      "The study likely highlighted the need for improved guidance on pesticide use so growers can balance fruit protection, profitability, and safe agricultural practice."
+    ],
+    "research_gaps": [
+      "No abstract or reported results are available here, so the magnitude and direction of specific adoption determinants are unclear.",
+      "The study appears focused on adoption behavior, but may not have measured downstream outcomes such as residue levels, environmental impacts, worker safety, or export compliance.",
+      "As a 2007 study, it likely predates current digital advisory tools, traceability systems, and modern integrated pest management approaches relevant to present-day commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language mango pest and pesticide decision-support app that provides orchard-specific spray timing, dosage guidance, pre-harvest intervals, and safe-use reminders for mango growers.",
+        "target_customers": "Commercial mango growers in Rajshahi, Chapainawabganj, Naogaon, Dinajpur, and agro-input dealers serving mango orchards",
+        "revenue_model": "Freemium subscription from growers, sponsored placement and analytics packages for agrochemical companies, and dealer referral commissions",
+        "tech_stack_needed": "Mobile app, pest diagnosis workflow, localized agronomic rules engine, weather data integration, SMS/IVR support, Bengali content management system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified pesticide stewardship and mango IPM training service for growers and input retailers focused on correct product selection, application timing, residue reduction, and worker safety.",
+        "target_customers": "Mango farmer groups, cooperatives, NGOs, agricultural extension partners, and pesticide retailers in Bangladesh",
+        "revenue_model": "Per-trainee fee, institutional contracts, and bundled training with agro-input distributors",
+        "tech_stack_needed": "Training curriculum, field demonstration plots, printed and digital advisory materials, trainer network, simple monitoring database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A field-ready mango pest scouting and spray calibration kit combining pest identification cards, dosage calculators, PPE guidance, and simple orchard monitoring sheets.",
+        "target_customers": "Smallholder and mid-sized mango growers, extension agents, and agri-retail shops",
+        "revenue_model": "Direct product sale through dealers, NGO procurement, and seasonal replenishment packs",
+        "tech_stack_needed": "Printed diagnostic materials, measuring tools, spray calibration accessories, packaging, optional QR-linked advisory content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Residue-risk and market-readiness consulting for mango supply chains to help orchards adopt safer pesticide practices aligned with domestic retail and export requirements.",
+        "target_customers": "Mango aggregators, exporters, contract farming programs, and high-value fruit retailers in Bangladesh",
+        "revenue_model": "Consulting retainers, audit fees, and per-orchard advisory contracts",
+        "tech_stack_needed": "Farm audit protocols, traceability records, advisory dashboards, lab testing partnerships, compliance reporting templates",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial mango growers in major producing districts of Bangladesh seeking better pest control and higher marketable yield",
+      "Agro-input retailers and pesticide dealers who advise farmers and influence product adoption decisions",
+      "Mango aggregators, exporters, and organized buyers needing lower residue risk and more consistent orchard management"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the identified determinants of pesticide adoption into a practical advisory product for mango growers—such as a Bengali mobile decision-support service or retailer-led training package tailored to the actual barriers farmers face. Commercial validation can begin with pilot programs in major mango-growing districts, measuring uptake, spray efficiency, and reduction in misuse.",
+    "bangladesh_context": "Bangladesh has a large mango-producing base where pesticide use directly affects yield, fruit quality, farmer health, and consumer trust, making behavior-focused interventions commercially relevant. There is strong opportunity for products that improve safe pesticide use, especially in districts with concentrated mango production and increasing demand for traceable, higher-quality fruit.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:03.994141+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2995783629",
+    "title": "A walk on the wild side: gut bacteria fed to mass-reared larvae of Queensland fruit fly [Bactrocera tryoni (Froggatt)] influence development",
+    "year": 2019,
+    "journal": "BMC Biotechnology",
+    "doi": "https://doi.org/10.1186/s12896-019-0579-6",
+    "citations": 21,
+    "authors": [
+      "Lucas A. Shuttleworth",
+      "Mohammed Abul Monjur Khan",
+      "Terrence Osborne",
+      "Damian Collins",
+      "Mukesh Srivastava",
+      "Olivia Reynolds"
+    ],
+    "keywords": [
+      "Biology",
+      "Tephritidae",
+      "Sterile insect technique",
+      "Pupa",
+      "Larva",
+      "Zoology",
+      "Bactrocera",
+      "PEST analysis",
+      "Bacteria",
+      "Botany",
+      "Horticulture"
+    ],
+    "summary": "This study tested whether feeding gut bacteria isolated from wild flies to mass-reared larvae of the Queensland fruit fly, Bactrocera tryoni, could improve traits important for sterile insect technique (SIT) production. The researchers found that probiotic effects were strain-specific: Enterobacter sp. and Asaia sp. sped up larval development, while Leuconostoc sp. and a four-bacteria blend reduced time to adult eclosion without harming pupal weight, emergence, flight ability, or sex ratio.",
+    "methodology": "The research used a controlled laboratory feeding experiment in which mass-reared B. tryoni larvae were supplemented with individual bacterial isolates (Enterobacter sp., Asaia sp., Lactobacillus sp., Leuconostoc sp.) or a blend of all four in the larval diet. Bacterial colonization was verified using transmission electron microscopy and gut plate counts from individual larvae, and developmental and quality outcomes were measured across life stages, including larval development time, pupal weight, adult emergence, flight ability, sex ratio, and time to adult eclosion.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Transmission electron microscopy",
+        "Plate counts"
+      ]
+    },
+    "findings": [
+      "Enterobacter sp. and Asaia sp. shortened larval development time from egg hatch to pupation in mass-reared B. tryoni.",
+      "Leuconostoc sp. and the four-strain bacterial blend significantly reduced mean time from egg hatch to adult eclosion for both male and female flies, improving production cycle speed.",
+      "Bacterial supplementation did not negatively affect key mass-rearing quality metrics, including pupal weight, emergence, flight ability, or sex ratio."
+    ],
+    "research_gaps": [
+      "The study evaluates developmental and colony quality traits but does not assess post-release field performance such as mating competitiveness, dispersal, longevity under field conditions, or SIT suppression efficacy.",
+      "The mechanisms behind strain-specific effects are unresolved, including how each bacterium alters host nutrition, metabolism, or gut community structure across larval and pupal stages.",
+      "The work is limited to laboratory mass-rearing conditions for B. tryoni and does not address scalability, formulation stability, shelf life, or transferability to other tephritid pest species or rearing systems."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A probiotic larval diet additive for sterile insect technique facilities producing B. tryoni, formulated around Leuconostoc sp. or optimized multi-strain blends to shorten rearing cycles and increase annual fly output.",
+        "target_customers": "Government and private SIT mass-rearing facilities, horticultural pest management programs, and biosecurity agencies operating fruit fly suppression or eradication programs",
+        "revenue_model": "Product sales via recurring supply contracts, with premium pricing tied to reduced rearing time and improved throughput",
+        "tech_stack_needed": "Industrial microbial fermentation, strain preservation, quality-controlled freeze-dried or liquid formulation, larval diet integration protocols, microbiology QA testing, production analytics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A microbiome optimization and rearing-performance consulting service for insect mass-rearing operations, using gut bacterial screening and diet supplementation protocols to improve production efficiency.",
+        "target_customers": "SIT program managers, insectary operators, agricultural biosecurity agencies, and contract insect production companies",
+        "revenue_model": "Consulting fees, pilot trial contracts, annual optimization retainers, and performance benchmarking packages",
+        "tech_stack_needed": "Microbiology lab capability, microscopy access, plate count workflows, strain screening pipeline, experimental design, colony performance dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized probiotic screening kit for tephritid and other beneficial or pest insect rearing programs to rapidly test bacterial strains for effects on development time and quality metrics.",
+        "target_customers": "Academic entomology labs, government insect production centers, biocontrol companies, and agricultural R&D institutes",
+        "revenue_model": "Per-kit sales, custom assay services, and licensing of validated strain panels",
+        "tech_stack_needed": "Curated bacterial strain bank, sterile diet components, SOPs for larval supplementation, microscopy validation methods, QC reference benchmarks",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License proprietary probiotic strain combinations and application methods for use in commercial and public-sector fruit fly SIT operations.",
+        "target_customers": "Biotech firms serving pest management, contract insectaries, and national plant protection organizations",
+        "revenue_model": "Upfront license fees, royalties on commercial use, and technical support agreements",
+        "tech_stack_needed": "Protected microbial strains, formulation know-how, manufacturing SOPs, efficacy data package, regulatory and biosafety documentation",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Sterile insect technique mass-rearing facilities producing fruit flies for area-wide pest suppression",
+      "National and state agricultural biosecurity agencies responsible for horticultural pest control and eradication",
+      "Commercial horticulture producers and grower groups affected by fruit fly infestation and export market access restrictions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the best-performing bacterial treatment, especially Leuconostoc sp. or a validated consortium, into a stable larval feed additive for SIT insectaries. Pilot deployment in operational rearing facilities should quantify cycle-time savings, cost per million flies produced, and consistency of adult quality before moving to supply contracts or licensing.",
+    "bangladesh_context": "This paper has limited direct relevance to Bangladesh's fisheries sector, but it is highly relevant to Bangladesh's horticulture and biosecurity systems where lower-cost insect production technologies could support area-wide pest management and reduce pesticide dependence. If Bangladesh expands domestic sterile insect or insectary capabilities for high-value crop protection, probiotic-assisted mass rearing could become a practical efficiency lever.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:06.954056+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1035296219",
+    "title": "Host Preference of Epilachna Beetle, Epilachna dodecastigma (Wied.) among Cucurbitaceous Vegetables",
+    "year": 2015,
+    "journal": "International Journal of Applied Sciences and Biotechnology",
+    "doi": "https://doi.org/10.3126/ijasbt.v3i2.12809",
+    "citations": 3,
+    "authors": [
+      "M. Asafuddaullah",
+      "M. M. Uddin",
+      "K. S. Islam",
+      "Mohammad Tofazzal Hossain Howlader",
+      "Md Mizanur Rahman"
+    ],
+    "keywords": [
+      "Biology",
+      "Infestation",
+      "Bitter gourd",
+      "Fecundity",
+      "Crop",
+      "Host (biology)",
+      "Gourd",
+      "Horticulture",
+      "Agronomy",
+      "Momordica",
+      "Ecology",
+      "Population",
+      "Traditional medicine",
+      "Medicine"
+    ],
+    "summary": "This study evaluated how strongly the Epilachna beetle, Epilachna dodecastigma, prefers different cucurbit crops and varieties under field, net cage, and laboratory conditions at Bangladesh Agricultural University. Across measures of beetle incidence, crop infestation, food consumption, and egg laying, cucumber was consistently the most preferred host and bottle gourd the least preferred, with the cucumber variety Sitol Sosa most susceptible and the bottle gourd variety BARI Lau-4 least susceptible.",
+    "methodology": "The research used a comparative experimental design combining open-field trials, net cage tests, and laboratory observations. Four cucurbitaceous crops—cucumber, bottle gourd, sweet gourd, and bitter gourd—were assessed, with three varieties from each crop tested for host preference. Researchers collected primary data on insect incidence, leaf and twig infestation, daily food consumption, and fecundity/oviposition to compare host suitability across crop species and varieties.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "net cage"
+      ]
+    },
+    "findings": [
+      "Cucumber was the most preferred host crop for Epilachna beetle, while bottle gourd was the least preferred in both open-field and net cage conditions.",
+      "Among the tested varieties, Sitol Sosa showed the highest insect incidence and infestation, whereas BARI Lau-4 showed the lowest.",
+      "Patterns in food consumption and oviposition in net cage and laboratory tests aligned with field infestation results, confirming cucumber and Sitol Sosa as the most favorable hosts for beetle feeding and reproduction."
+    ],
+    "research_gaps": [
+      "The study covered only four cucurbit crops and three varieties per crop, so the host preference results may not generalize to the wider range of commercial cucurbit cultivars grown in Bangladesh.",
+      "Experiments were conducted at a single institutional location, limiting understanding of how agroecological zone, season, and farm management affect host preference.",
+      "The work identified relative susceptibility but did not test integrated pest management interventions, resistance mechanisms, or economic injury thresholds needed for farm-level recommendations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A varietal pest-risk advisory service for cucurbit growers that recommends lower-risk crop and variety choices, especially promoting less-preferred hosts such as bottle gourd lines in high Epilachna pressure areas.",
+        "target_customers": "Commercial cucurbit farmers, seed distributors, contract growers, and agricultural extension programs in Bangladesh",
+        "revenue_model": "Seasonal consulting fee, institutional contracts with extension agencies, and bundled advisory packages with seed suppliers",
+        "tech_stack_needed": "Field scouting protocols, pest incidence database, crop-variety susceptibility scoring system, farmer advisory dashboards, and SMS/mobile recommendation delivery",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "An IPM training package focused on host-based pest management for cucurbits, teaching farmers how to reduce Epilachna damage through crop/variety selection and targeted monitoring.",
+        "target_customers": "NGOs, Department of Agricultural Extension partners, farmer cooperatives, and horticulture input retailers",
+        "revenue_model": "Training fees, donor-funded program contracts, and certification-based course sales",
+        "tech_stack_needed": "Training curriculum, pest identification guides, demonstration plots, mobile learning content, and printed decision-support materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized host-preference screening kit for seed companies and public breeders to rapidly evaluate cucurbit lines for susceptibility to Epilachna beetle before release.",
+        "target_customers": "Public agricultural research institutes, plant breeders, seed companies, and university entomology departments",
+        "revenue_model": "Kit sales, contract screening services, and annual subscriptions for susceptibility benchmarking data",
+        "tech_stack_needed": "Net cage assay setup, insect rearing protocols, digital scoring sheets, image-based damage assessment tools, and benchmarking database",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A pest-resilient cucurbit seed portfolio marketed around lower Epilachna preference, combining less-susceptible bottle gourd or improved lines with agronomic guidance for smallholders.",
+        "target_customers": "Smallholder vegetable farmers, agro-dealers, and institutional procurement programs",
+        "revenue_model": "Seed sales, premium branded packets, and bundled agronomy support",
+        "tech_stack_needed": "Seed multiplication, varietal validation trials, packaging, QR-linked advisory content, and dealer distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Cucurbit farmers in Bangladesh growing cucumber, bottle gourd, sweet gourd, and bitter gourd under open-field conditions",
+      "Seed companies and public-sector breeders developing or marketing cucurbit varieties with improved pest tolerance",
+      "Agricultural extension agencies, NGOs, and horticulture development projects delivering pest management support to vegetable growers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is to convert the host-preference evidence into a cucurbit pest-risk advisory and varietal recommendation service for Bangladeshi growers, starting with cucumber-heavy production zones where Epilachna pressure is highest. This can then expand into breeder screening services and branded lower-susceptibility seed offerings once additional varietal validation is completed.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because it was conducted at Bangladesh Agricultural University and focuses on major cucurbit vegetables widely grown by local farmers. It supports Bangladesh's need for lower-pesticide, variety-based pest management in vegetable systems where extension services, public varieties such as BARI lines, and smallholder profitability are key market and policy concerns.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:10:26.225046+00:00"
+  }
+]

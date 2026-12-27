@@ -1,0 +1,1512 @@
+[
+  {
+    "id": "https://openalex.org/W4312793618",
+    "title": "Activity, Aging and Penetration of First-Stage Larvae of Procamallanus heteropneustus",
+    "year": 1995,
+    "journal": "Asian Fisheries Science",
+    "doi": "https://doi.org/10.33997/j.afs.1995.8.1.010",
+    "citations": 0,
+    "authors": [
+      "K.J. CHANDRA",
+      "P.C. MODAK"
+    ],
+    "keywords": [
+      "Copepod",
+      "Larva",
+      "Penetration (warfare)",
+      "Biology",
+      "Nematode",
+      "Zoology",
+      "Ecology",
+      "Crustacean"
+    ],
+    "summary": "This study examined how temperature and larval age affect the survival, activity, and gut-wall penetration ability of first-stage larvae of the fish nematode Procamallanus heteropneustus in a copepod intermediate host. The researchers found that larvae lived longer at lower winter temperatures, but penetration into the copepod gut wall declined as larvae aged, and larval activity appeared to be the main determinant of successful penetration.",
+    "methodology": "The study used observational laboratory experiments on first-stage larvae of Procamallanus heteropneustus exposed under two seasonal temperature conditions representing summer and winter. Researchers monitored larval survival duration, age-related activity, and the rate/ability of larvae to penetrate the gut wall of the copepod intermediate host over time.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "First-stage larvae survived for 9 days at summer temperature (32 ± 1 °C) and 14 days at winter temperature (23 ± 1 °C), indicating temperature-dependent survival.",
+      "Larval penetration of the copepod gut wall decreased as larvae aged.",
+      "Larval activity also declined with age, and activity was identified as the most important factor governing successful gut-wall penetration."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, replication, or any statistical testing, limiting confidence in the strength and generalizability of the conclusions.",
+      "Only two temperature regimes were assessed, leaving the full thermal response curve for survival and penetration unresolved.",
+      "The work focuses on early host penetration in the copepod intermediate host and does not address downstream impacts on fish infection dynamics, aquaculture losses, or intervention strategies."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A parasite-risk advisory service for freshwater hatcheries and pond farms that uses seasonal temperature profiles and copepod monitoring to predict periods of elevated Procamallanus transmission risk and recommend pond management actions.",
+        "target_customers": "Freshwater catfish hatcheries, pond-based fish farmers, aquaculture extension agencies, and fish health consultants",
+        "revenue_model": "Consulting fees, seasonal monitoring contracts, and premium biosecurity advisory packages",
+        "tech_stack_needed": "Water temperature logging, copepod sampling protocols, parasite life-cycle decision rules, farm data dashboards, and reporting tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A field parasite surveillance kit for detecting copepod-mediated nematode transmission risk in hatchery and pond systems by combining copepod collection tools with larval observation protocols.",
+        "target_customers": "Aquaculture laboratories, hatcheries, university fish health labs, and government fish disease surveillance units",
+        "revenue_model": "Product sales plus recurring consumables and training fees",
+        "tech_stack_needed": "Sampling kit, low-cost microscopy workflow, illustrated identification guide, preservation materials, and optional digital reporting app",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A specialized fish-parasite management training program focused on intermediate-host control, temperature-linked infection windows, and pond hygiene measures to reduce nematode transmission in freshwater aquaculture.",
+        "target_customers": "Aquaculture extension officers, small and medium fish farmers, hatchery managers, and fisheries department staff",
+        "revenue_model": "Per-trainee fees, institutional training contracts, and donor-funded capacity-building programs",
+        "tech_stack_needed": "Training curriculum, microscopy demonstrations, farm risk assessment templates, and mobile learning materials",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Freshwater catfish farmers managing pond systems where copepod intermediate hosts are present",
+      "Fish hatcheries and nurseries needing parasite prevention and biosecurity planning",
+      "Government fisheries and aquaculture health units responsible for disease surveillance and farmer extension"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the temperature- and age-linked parasite transmission insights into a fish-health risk advisory and training package for freshwater farms. With added field validation, this can become a commercial parasite surveillance and pond management service targeting hatcheries and catfish producers.",
+    "bangladesh_context": "The study is relevant to Bangladesh because freshwater aquaculture systems commonly contain copepods that can act as intermediate hosts for fish parasites, creating preventable production losses in pond and hatchery operations. A low-cost parasite surveillance and training service would fit Bangladesh's strong smallholder aquaculture base and the need for practical fish health management tools through public extension and private advisory channels.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:03.223493+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1978591472",
+    "title": "Quantitative Analysis of the Effects of Diffusates from Plant Roots on the Hatching of<i>Meloidogyne chitwoodi</i>from Young and Senescing Host Plants",
+    "year": 2009,
+    "journal": "Bioscience Biotechnology and Biochemistry",
+    "doi": "https://doi.org/10.1271/bbb.90392",
+    "citations": 8,
+    "authors": [
+      "Md. Atiqur Rahman Khokon",
+      "Eiji Okuma",
+      "Taniya Rahman",
+      "Wim Wesemael",
+      "Yoshiyuki Murata",
+      "Maurice Moens"
+    ],
+    "keywords": [
+      "Hatching",
+      "Biology",
+      "Host (biology)",
+      "Agronomy",
+      "Botany",
+      "Horticulture",
+      "Animal science",
+      "Ecology"
+    ],
+    "summary": "This study examined how root diffusates from six crop species influence the egg hatching behavior of the root-knot nematode Meloidogyne chitwoodi. Using a non-linear modeling approach, the researchers found that diffusates from tomato and carrot delayed hatching of eggs collected from young tomato plants, while eggs from senescing plants were not similarly affected, indicating that both the source crop and host plant age shape hatching responses.",
+    "methodology": "The research used a controlled laboratory bioassay to test egg hatching responses of Meloidogyne chitwoodi to root diffusates obtained from six crop species. Eggs were collected from young and senescing tomato host plants, exposed to the different diffusates, and hatching dynamics were quantitatively analyzed with a non-linear model to compare treatment effects by diffusate source and host plant age.",
+    "statistical_analysis": {
+      "methods": [
+        "non-linear model"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "root diffusates",
+        "egg hatching bioassay"
+      ]
+    },
+    "findings": [
+      "Root diffusates affected Meloidogyne chitwoodi egg hatching differently depending on the crop source.",
+      "Only tomato and carrot diffusates significantly delayed hatching of eggs collected from young tomato plants.",
+      "Eggs collected from senescing tomato plants did not show the same delayed hatching response, indicating host plant age influences nematode hatching behavior."
+    ],
+    "research_gaps": [
+      "The abstract does not identify the specific chemical compounds in tomato and carrot root diffusates responsible for delayed hatching.",
+      "The study appears limited to six crops and one nematode species, leaving uncertainty about broader crop applicability and cross-species effects.",
+      "The findings are based on hatching assays and do not show whether diffusate-induced delay translates into reduced field infestation or improved crop protection outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a plant-derived nematode hatch-modulating biostimulant or soil treatment based on active compounds from tomato and carrot root diffusates to delay Meloidogyne chitwoodi egg hatching and improve timing of nematode management in vegetable crops.",
+        "target_customers": "Potato, tomato, and carrot growers in nematode-prone regions; greenhouse vegetable producers; integrated pest management input distributors",
+        "revenue_model": "Product sales through agricultural input channels, with premium pricing for bio-based nematode management products",
+        "tech_stack_needed": "Compound isolation and formulation platform, greenhouse and field validation trials, soil-compatible delivery formulation, quality control analytics, regulatory dossier development",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer nematode management advisory services that use crop rotation and planting-stage recommendations based on root diffusate effects and host age-dependent hatching behavior.",
+        "target_customers": "Commercial vegetable farms, seed companies, extension providers, and nematode management consultants",
+        "revenue_model": "Consulting fees, seasonal farm advisory contracts, and agronomy training packages",
+        "tech_stack_needed": "Crop-nematode decision rules, farm scouting protocols, diagnostic support, advisory software or dashboards, agronomic field data collection tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a standardized laboratory screening kit for testing crop root diffusates and natural compounds for nematode hatch delay activity, aimed at agricultural biotech and academic labs.",
+        "target_customers": "Agricultural universities, crop protection R&D labs, biological input companies, nematology researchers",
+        "revenue_model": "Kit sales, custom assay services, and contract screening fees",
+        "tech_stack_needed": "Standardized nematode hatching assay components, controlled incubation materials, reference diffusate standards, data analysis templates based on non-linear modeling",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Vegetable growers facing root-knot nematode pressure, especially tomato, potato, and carrot producers",
+      "Biological crop protection companies developing non-synthetic nematode control products",
+      "Agricultural research institutes and university nematology laboratories studying host-nematode interactions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to isolate and identify the active hatching-delay compounds in tomato and carrot root diffusates, validate them in greenhouse and field trials, and formulate them into a bio-based nematode management product for vegetable crops. A parallel lower-risk route is to package the findings into crop rotation and planting-timing advisory services for farms dealing with Meloidogyne infestations.",
+    "bangladesh_context": "Bangladesh's intensive vegetable production systems, especially tomato cultivation, are vulnerable to soil-borne pest losses, making low-residue nematode management tools commercially relevant. A bio-based or advisory solution derived from this research could fit Bangladesh's growing demand for safer crop protection inputs and support integrated pest management for smallholder and commercial farms.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:04.324363+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4382502199",
+    "title": "Potential of Exogenous Treatment with Dehydroascorbate to Control Root-knot Nematode Infection in Rice",
+    "year": 2023,
+    "journal": "Rice",
+    "doi": "https://doi.org/10.1186/s12284-023-00644-1",
+    "citations": 4,
+    "authors": [
+      "Satish Namdeo Chavan",
+      "Farzana Haque Tumpa",
+      "Md. Atiqur Rahman Khokon",
+      "Tina Kyndt"
+    ],
+    "keywords": [
+      "Graminicola",
+      "Nematode",
+      "Ascorbic acid",
+      "Biology",
+      "Gall",
+      "Inoculation",
+      "Root-knot nematode",
+      "Horticulture",
+      "Agronomy",
+      "Botany",
+      "Microbiology",
+      "Pathogen"
+    ],
+    "summary": "This study evaluated dehydroascorbate (DHA), the oxidized form of ascorbic acid, as a practical treatment to protect rice against the root-knot nematode Meloidogyne graminicola. Across lab, pot, and field experiments, foliar application of 10-20 mM DHA substantially reduced gall formation, improved seed yield, provided protection for at least 14 days, and also showed direct nematicidal activity against second-stage juveniles in vitro.",
+    "methodology": "The research used a multi-stage experimental design including laboratory, pot, field, and in vitro bioassays. Researchers varied the interval between foliar DHA treatment and nematode inoculation to test duration of protection, compared different DHA concentrations, evaluated combination treatment with piperonylic acid (PA), and tested multiple delivery methods including foliar spray, root drenching, root dipping, and seed treatment. In vitro assays measured mortality of second-stage juvenile Meloidogyne graminicola after exposure to DHA.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Foliar application of 20 mM DHA protected rice plants against Meloidogyne graminicola for at least 14 days after treatment.",
+      "In pot and field studies, 10 mM and 20 mM DHA significantly reduced gall formation and increased rice seed yield.",
+      "A combined treatment of 10 mM DHA plus 300 µM piperonylic acid achieved gall reduction greater than 80% and performed at a level comparable to 20 mM DHA alone."
+    ],
+    "research_gaps": [
+      "The abstract does not report economic analysis, cost per hectare, or farmer-level return on investment for DHA-based nematode control.",
+      "Long-term field validation across multiple rice varieties, seasons, soil types, and agroecological conditions is not described.",
+      "The effects of repeated DHA use on non-target soil biota, residue profile, and integration with standard rice crop protection programs remain unclear."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a DHA-based rice nematode management input as a foliar spray or root-zone treatment for control of Meloidogyne graminicola, positioned as a safer resistance-inducing and nematicidal alternative to conventional nematicides for irrigated rice growers.",
+        "target_customers": "Rice farmers in nematode-prone production zones, rice seedling nursery operators, agricultural input distributors, and integrated pest management programs",
+        "revenue_model": "Product sale through agrodealer networks, distributor margins, and bulk institutional sales to large farms and public extension programs",
+        "tech_stack_needed": "Stable DHA formulation, shelf-life optimization, field-ready liquid or soluble powder delivery system, agronomic dose protocol, packaging, and regulatory registration data",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License formulation and application protocols for DHA alone or DHA plus piperonylic acid as a low-dose synergistic nematode control technology to crop protection companies serving rice markets.",
+        "target_customers": "Agrochemical companies, biostimulant manufacturers, and rice-focused crop input firms",
+        "revenue_model": "Upfront licensing fee, milestone payments, and royalties on commercial sales",
+        "tech_stack_needed": "Patentable formulation know-how, efficacy dossiers, field validation packages, and regulatory support data",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer nematode management advisory packages that help farms and agribusinesses integrate DHA-based induced resistance treatments with nursery management, transplant scheduling, and field scouting.",
+        "target_customers": "Commercial rice estates, contract farming schemes, NGOs, and public agricultural extension agencies",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, and training service fees",
+        "tech_stack_needed": "Field protocols, diagnostic sampling workflow, treatment decision guides, agronomic training materials, and performance monitoring templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer and extension training program on root-knot nematode recognition and DHA application timing, including foliar, root drench, and root dipping methods for rice nurseries and transplanted fields.",
+        "target_customers": "Government extension services, development projects, farmer producer groups, and private agronomy service providers",
+        "revenue_model": "Per-training fees, institutional contracts, and sponsored capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demonstration plots, field manuals, and simple diagnostic visual aids for gall detection",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale rice farmers facing Meloidogyne graminicola infestations in irrigated and transplanted rice systems",
+      "Agricultural input companies and distributors seeking non-conventional nematode control products for rice",
+      "Public and NGO extension programs promoting integrated pest management and yield improvement in rice-growing regions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert DHA into a registered rice nematode-control formulation, starting with optimized foliar and root-zone application protocols validated in multi-location trials, then launching through agrodealer channels as a yield-protection input. A second near-term route is a DHA plus piperonylic acid premium formulation that lowers active dose while maintaining high efficacy.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because rice is the country's dominant staple crop and root-knot nematodes can reduce productivity in intensive rice systems. A DHA-based product could fit Bangladesh's growing demand for affordable, easy-to-apply crop protection tools that support higher yields while potentially reducing reliance on harsher nematicides.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:08.213561+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2325937572",
+    "title": "Effect of pH and metal ions on the fungicidal action of salmine sulfate.",
+    "year": 1986,
+    "journal": "NIPPON SUISAN GAKKAISHI",
+    "doi": "https://doi.org/10.2331/suisan.52.1843",
+    "citations": 12,
+    "authors": [
+      "MM Kamal",
+      "Terushige Motohiro"
+    ],
+    "keywords": [
+      "Chemistry",
+      "Ionic strength",
+      "Sulfate",
+      "Salt (chemistry)",
+      "Phosphate",
+      "Metal",
+      "Metal ions in aqueous solution",
+      "Ionic bonding",
+      "Fungicide",
+      "Inorganic chemistry",
+      "Nuclear chemistry",
+      "Ion",
+      "Biochemistry",
+      "Botany",
+      "Biology",
+      "Organic chemistry",
+      "Aqueous solution"
+    ],
+    "summary": "This study examined how environmental pH and dissolved ions affect the antifungal effectiveness of salmine sulfate against mold organisms. It found that salmine sulfate loses much of its fungicidal activity under acidic conditions, with no growth inhibition at pH 4 or below, while neutral to alkaline conditions favor activity; higher ionic strength, especially in concentrated phosphate buffer, also weakens its lethal effect and increases mold survival.",
+    "methodology": "Laboratory antifungal assays were conducted on mold organisms to test the effect of pH and metal ions on salmine sulfate activity. The researchers varied buffer pH, buffer type, and ionic strength/molarity, including phosphate buffer conditions, and assessed growth inhibition and survivability of the test mold species, including Eurotium repens.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Salmine sulfate showed greatly reduced antifungal activity under acidic conditions, and no inhibition of mold growth was observed at pH 4 or below.",
+      "In neutral and alkaline media, protamine/salmine sulfate exerted fungicidal action against mold species.",
+      "Higher ionic strength reduced inhibitory activity, with 0.5 M phosphate buffer markedly decreasing lethal activity and generally increasing survival of Eurotium repens."
+    ],
+    "research_gaps": [
+      "The abstract does not identify which specific metal ions were tested or quantify their individual effects on fungicidal activity.",
+      "The work appears limited to controlled in vitro conditions and does not evaluate performance in real food, feed, or aquaculture preservation systems.",
+      "Mechanistic insight is limited; the study does not directly characterize how pH and ionic interactions alter salmine sulfate binding, stability, or membrane disruption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a salmine sulfate-based antifungal preservative formulation for fish products or aquafeed that is optimized for neutral pH and low-ionic-strength environments to suppress mold contamination during storage.",
+        "target_customers": "Fish processors, dry fish producers, aquafeed manufacturers, and cold-chain seafood exporters",
+        "revenue_model": "Product sales to processors and feed manufacturers; bulk B2B supply contracts",
+        "tech_stack_needed": "Stabilized salmine sulfate formulation, pH-adjusted carrier system, compatibility testing with seafood and feed matrices, shelf-life and microbial challenge testing",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Create a simple field or factory quality-control kit that screens pH and ionic strength to predict when salmine sulfate-based antifungal treatment will be effective or ineffective in processing environments.",
+        "target_customers": "Seafood processing plants, food safety labs, aquafeed mills, quality assurance teams",
+        "revenue_model": "Per-kit sales with recurring consumables",
+        "tech_stack_needed": "pH test components, ionic strength/conductivity measurement, decision thresholds derived from efficacy data, SOPs for industrial QA use",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer formulation and process optimization services to seafood and food manufacturers on how to deploy protamine-based antifungals under pH and salt conditions that preserve efficacy.",
+        "target_customers": "Seafood exporters, processed food manufacturers, aquaculture input companies, preservation technology firms",
+        "revenue_model": "Consulting fees, pilot trial contracts, formulation optimization retainers",
+        "tech_stack_needed": "Microbial assay capability, formulation expertise, pH and buffer analysis, pilot-scale validation protocols",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Seafood processors producing dried, salted, or packaged fish products vulnerable to mold spoilage",
+      "Aquafeed manufacturers seeking antifungal preservation strategies for feed storage stability",
+      "Food safety and quality assurance laboratories serving fisheries, seafood export, and feed industries"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert salmine sulfate into a formulation-guided preservative product for seafood or aquafeed, coupled with operating specifications for pH and ionic strength where efficacy is retained. Pilot validation in neutral-pH, lower-salt processing niches could then support regulatory approval and industrial adoption.",
+    "bangladesh_context": "This research is relevant to Bangladesh because fish and dried fish products are highly important in the national fisheries economy, and mold control during storage is a persistent quality issue. A salmine sulfate-based preservative or process advisory solution would need to account for local high-salt preservation practices, which may reduce efficacy, but could still be valuable in aquafeed, freshwater fish processing, or export-oriented quality control.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:08.255974+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1977449198",
+    "title": "Effect of amino acids on root-knot nematode (<i>Meloidogyne javanica</i>) infecting tomato plant",
+    "year": 2013,
+    "journal": "Archives of Phytopathology and Plant Protection",
+    "doi": "https://doi.org/10.1080/03235408.2013.862039",
+    "citations": 10,
+    "authors": [
+      "AKMA Hoque",
+      "Md. Rejwan Bhuiyan",
+      "Mohammad Ashik Iqbal Khan",
+      "Asif Mahmud",
+      "M. U. Ahmad"
+    ],
+    "keywords": [
+      "Biology",
+      "Meloidogyne javanica",
+      "Proline",
+      "Valine",
+      "Amino acid",
+      "Phenylalanine",
+      "Methionine",
+      "Root-knot nematode",
+      "Nematode",
+      "Botany",
+      "Horticulture",
+      "Biochemistry"
+    ],
+    "summary": "This study evaluated whether six amino acids could suppress root-knot nematode infection by Meloidogyne javanica in tomato while improving plant growth. All tested amino acids reduced nematode development and improved growth traits compared with the control, with DL-phenylalanine showing the strongest overall effect, especially in reducing egg hatch, juvenile survival, and galling.",
+    "methodology": "The research used controlled plant treatment and in vitro bioassay approaches. Six amino acids—DL-methionine, DL-valine, DL-serine, DL-phenylalanine, L-proline, and L-histidine—were applied against Meloidogyne javanica infecting tomato plants, and responses were assessed through plant growth characters and nematode infection indicators including number of galls, adult females, egg masses, and juvenile stages in treated plants. Additional in vitro testing evaluated hatch of egg masses and survival of juveniles under amino acid treatments.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "in vitro test"
+      ]
+    },
+    "findings": [
+      "All six amino acids significantly improved tomato plant growth traits relative to the untreated control.",
+      "Each amino acid treatment reduced nematode burden, including galls, adult females, egg masses, and juvenile stages within treated plants.",
+      "DL-phenylalanine was the most effective treatment, producing the highest growth response and greatest reduction in galling, egg hatch, and juvenile survival, followed by L-proline and L-histidine."
+    ],
+    "research_gaps": [
+      "The abstract does not report application rates, treatment timing, or formulation details needed to optimize field deployment.",
+      "Results appear limited to controlled plant and in vitro conditions, leaving field-level efficacy, persistence, and cost-effectiveness untested.",
+      "The mode of action of the amino acids against Meloidogyne javanica and their compatibility with broader integrated nematode management programs were not described."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a bio-based nematode management input for tomato growers centered on DL-phenylalanine, potentially blended with L-proline or L-histidine, as a safer alternative or complement to conventional nematicides for root-knot suppression.",
+        "target_customers": "Commercial tomato farmers, greenhouse vegetable growers, nursery operators, and agro-input distributors in nematode-prone vegetable production areas",
+        "revenue_model": "Product sale through retail agro-dealers and distributor networks; premium pricing for residue-conscious and protected-cultivation markets",
+        "tech_stack_needed": "Amino acid formulation technology, stable liquid or soluble powder manufacturing, greenhouse and field validation trials, packaging, shelf-life testing, and agronomic recommendation protocols",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Create a crop advisory kit bundling root-knot symptom identification with an amino-acid-based treatment protocol for tomato nurseries and protected cultivation farms.",
+        "target_customers": "Tomato nurseries, extension agents, input retailers, and small-to-medium greenhouse vegetable producers",
+        "revenue_model": "Kit sales plus repeat purchases of treatment inputs",
+        "tech_stack_needed": "Printed or mobile decision guide, symptom scoring protocol, treatment sachets, simple field monitoring tools, and agronomic advisory content",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer integrated nematode management advisory services using amino-acid treatments as part of crop protection programs for high-value vegetable systems.",
+        "target_customers": "Large vegetable farms, contract growers, agribusinesses, and development projects promoting safer crop protection",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, and bundled product-service partnerships with agro-input firms",
+        "tech_stack_needed": "Field scouting protocols, treatment scheduling tools, farm record systems, demonstration plots, and efficacy monitoring templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Open-field and protected-culture tomato farmers facing Meloidogyne infestations",
+      "Vegetable seedling nurseries that need clean transplants and lower root-knot losses",
+      "Agro-input companies seeking bio-based nematode control products for horticulture markets"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest path is to formulate DL-phenylalanine into a commercial nematode-suppressive tomato input, then validate dose, application method, and yield benefits in field trials before registration and dealer-channel launch. A second-step product could combine phenylalanine with other high-performing amino acids to improve consistency across production environments.",
+    "bangladesh_context": "Tomato is an important high-value crop in Bangladesh, where root-knot nematodes can reduce nursery quality and field productivity, creating demand for safer and locally adaptable nematode management tools. An amino-acid-based product could fit Bangladesh's growing interest in lower-residue horticulture and provide an alternative for farmers with limited access to effective, affordable nematicides.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:08.418343+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4404032498",
+    "title": "Metarhizium anisopliae seed priming alleviates drought-induced oxidative stress and improves growth of barley (Hordeum vulgare L.)",
+    "year": 2024,
+    "journal": "Plant Stress",
+    "doi": "https://doi.org/10.1016/j.stress.2024.100664",
+    "citations": 4,
+    "authors": [
+      "Atofa Naz",
+      "Md. Motiar Rohman",
+      "Md. Ashraful Haque",
+      "Mahjabin Ferdaous Mim",
+      "Md. Zahid Hasan Chowdhury",
+      "Razia Sultana",
+      "Shah Mohammad Naimul Islam"
+    ],
+    "keywords": [
+      "Metarhizium anisopliae",
+      "Hordeum vulgare",
+      "Priming (agriculture)",
+      "Biology",
+      "Oxidative stress",
+      "Drought stress",
+      "Agronomy",
+      "Horticulture",
+      "Botany",
+      "Germination",
+      "Poaceae",
+      "Biological pest control",
+      "Biochemistry"
+    ],
+    "summary": "This study tested whether seed priming barley with the endophytic fungus Metarhizium anisopliae MetA1 can improve drought tolerance. In pot experiments across three barley genotypes and three drought levels, fungal priming improved growth, leaf traits, photosynthetic pigments, antioxidant defense, osmoprotection, ion balance, and yield-related traits while reducing oxidative stress and cellular damage markers.",
+    "methodology": "The research used a controlled pot experiment with barley seeds primed using Metarhizium anisopliae MetA1 at 1 × 10^8 spore/ml. Three high-yielding barley genotypes (BARI Barley-10, BARI Barley-6, and BARI Barley-9) were grown under three soil moisture regimes: 100% field capacity (no drought), 50% field capacity (moderate drought), and 25% field capacity (severe drought). The study evaluated morphological, physiological, biochemical, and yield-related responses, including shoot and root biomass, leaf characteristics, photosynthetic pigment content, antioxidant enzyme activities, non-enzymatic antioxidants, stress markers, osmoprotectants, and leaf ion status.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Metarhizium anisopliae seed priming significantly increased shoot biomass, root biomass, leaf traits, photosynthetic pigments, and yield-related attributes in barley under both moderate and severe drought stress.",
+      "Primed plants showed stronger oxidative stress defense through increased activities of antioxidant enzymes including superoxide dismutase, catalase, glutathione S-transferase, ascorbate peroxidase, peroxidase, glutathione peroxidase, glutathione reductase, dehydroascorbate reductase, monodehydroascorbate reductase, glyoxalase-I, and glyoxalase-II, along with higher ascorbate and glutathione levels.",
+      "MA treatment reduced drought-associated stress markers such as methylglyoxal, malondialdehyde, lipoxygenase, hydrogen peroxide, and calcium influx, while increasing proline and potassium accumulation, indicating improved osmotic adjustment and ion homeostasis."
+    ],
+    "research_gaps": [
+      "The study was conducted as a pot experiment, so field-scale validation under real farming conditions and variable soils/climates is still needed.",
+      "The work focused on three barley genotypes, leaving uncertainty about how broadly the priming effect transfers across other barley cultivars and major crops.",
+      "The abstract does not address formulation stability, shelf life, seed-coating compatibility, dose optimization, or cost-effectiveness, which are critical for commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A commercial microbial seed-priming bioinoculant based on Metarhizium anisopliae MetA1 for barley and other drought-prone cereal crops, marketed as a climate-resilience input that improves establishment, growth, and yield under water stress.",
+        "target_customers": "Barley growers, seed companies, cereal crop farmers in drought-prone regions, agricultural input distributors, and contract farming operations",
+        "revenue_model": "Product sale via treated seed packs or concentrated spore formulation sold through distributors and seed companies",
+        "tech_stack_needed": "Fungal strain production system, spore mass-culturing and stabilization, seed-coating or priming formulation technology, quality control assays for viable spore count, packaging and storage system, agronomic validation trials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License the MetA1 strain, formulation process, or seed-treatment protocol to seed companies and agri-input manufacturers for integration into drought-resilient cereal seed products.",
+        "target_customers": "Regional seed companies, biologicals manufacturers, and crop input firms serving cereal markets",
+        "revenue_model": "Upfront licensing fee, royalties on seed sales, and co-development agreements",
+        "tech_stack_needed": "Strain characterization, IP protection, formulation SOPs, seed-treatment compatibility testing, regulatory dossier preparation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A microbial seed-treatment advisory and trial service that helps commercial farms and seed firms evaluate drought-mitigation bio-priming protocols for barley and related crops.",
+        "target_customers": "Large farms, seed companies, agricultural development programs, and NGOs working on climate-smart agriculture",
+        "revenue_model": "Consulting fees, pilot trial contracts, and seasonal agronomy support packages",
+        "tech_stack_needed": "Trial design protocols, fungal inoculum supply, field monitoring tools, laboratory biochemical testing access, agronomic analytics and reporting workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Barley farmers in drought-prone production zones seeking yield stability under water scarcity",
+      "Seed companies developing value-added stress-tolerant cereal seed products",
+      "Agricultural input distributors and biofertilizer/biostimulant companies expanding microbial product portfolios"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert Metarhizium anisopliae MetA1 into a standardized seed-priming or seed-coating formulation for barley, followed by multi-location field trials to prove yield benefits under drought and support regulatory registration. Partnering with a seed company would accelerate scale-up, distribution, and integration into premium climate-resilient seed offerings.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because it uses BARI barley genotypes and addresses drought stress, an increasing constraint in water-limited and climate-vulnerable cropping areas. A locally adapted microbial seed treatment could create market opportunities in Bangladesh's emerging climate-smart input sector, especially if positioned for cereals grown in drought-prone or resource-constrained regions.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:08.623786+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3138253946",
+    "title": "Evaluation of the effect of different concentrations of organic amendments and botanical extracts on the mortality and hatching of Meloidogyne javanica",
+    "year": 2021,
+    "journal": "Saudi Journal of Biological Sciences",
+    "doi": "https://doi.org/10.1016/j.sjbs.2021.03.041",
+    "citations": 16,
+    "authors": [
+      "S. S. Das",
+      "Abdul Wadud",
+      "Md. Atiqur Rahman Khokon"
+    ],
+    "keywords": [
+      "Hatching",
+      "Vermicompost",
+      "Meloidogyne javanica",
+      "Biology",
+      "Infestation",
+      "Digestate",
+      "Horticulture",
+      "Biopesticide",
+      "Brassica oleracea",
+      "Pesticide",
+      "Toxicology",
+      "Compost",
+      "Nematode",
+      "Agronomy",
+      "Animal science",
+      "Nutrient",
+      "Anaerobic digestion",
+      "Ecology"
+    ],
+    "summary": "This study tested whether organic amendments and plant-based extracts can suppress the root-knot nematode Meloidogyne javanica under laboratory conditions. Using different concentrations and exposure times, the researchers found that both treatment classes significantly increased juvenile mortality and reduced egg hatching, with botanical extracts showing stronger and more consistent nematicidal effects than vermicompost and biogas digestate.",
+    "methodology": "The research used an in vitro laboratory experiment focused on Meloidogyne javanica. Two organic amendments (vermicompost and biogas digestate) and two botanical extracts (marigold/Tagates spp. and cabbage/Brassica oleracea) were tested at 10.0%, 25.0%, 50.0%, and 100.0% concentrations across different incubation periods to evaluate effects on second-stage juvenile (J2) mortality and egg-mass hatching inhibition.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Mortality of second-stage juveniles (J2) of Meloidogyne javanica varied significantly across treatment-by-incubation-time interactions.",
+      "Egg-mass hatching inhibition of Meloidogyne javanica also differed significantly among treatment and incubation-time combinations (p < 0.0001).",
+      "Botanical extracts produced higher and more stable nematicidal performance than organic amendments in terms of increasing mortality and suppressing hatching."
+    ],
+    "research_gaps": [
+      "The study was conducted only in vitro, so efficacy under greenhouse and field conditions remains unvalidated.",
+      "The abstract does not identify which specific botanical extract or concentration is optimal for practical crop protection deployment.",
+      "Crop-level outcomes such as yield improvement, phytotoxicity, persistence, soil microbiome effects, and economic feasibility were not assessed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a botanical nematicide formulation based on marigold and/or cabbage-derived extracts for controlling Meloidogyne javanica in high-value vegetable and horticulture crops as a safer alternative to synthetic nematicides.",
+        "target_customers": "Vegetable growers, horticulture farmers, nursery operators, and commercial greenhouse producers affected by root-knot nematodes",
+        "revenue_model": "Product sales through agro-input dealers, distributor margins, and bulk sales to commercial farms",
+        "tech_stack_needed": "Botanical extraction and stabilization process, formulation chemistry, shelf-life testing, dosage protocol development, packaging, and field validation trials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer integrated nematode management advisory services combining organic amendments, botanical treatments, and application timing protocols for farms transitioning away from chemical pesticides.",
+        "target_customers": "Commercial vegetable farms, extension agencies, NGOs promoting sustainable agriculture, and protected cultivation operators",
+        "revenue_model": "Consulting fees, seasonal service contracts, and training package sales",
+        "tech_stack_needed": "Field diagnostic protocols, treatment recommendation database, training materials, and monitoring templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create farmer and agro-dealer training modules on preparation and use of vermicompost, biogas digestate, and botanical extracts for root-knot nematode suppression in smallholder systems.",
+        "target_customers": "Agricultural extension departments, farmer producer groups, NGOs, and input retailers",
+        "revenue_model": "Per-training fees, institutional contracts, and certification program charges",
+        "tech_stack_needed": "Curriculum development, demonstration plots, printed and digital guides, and simple decision-support tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Launch a standardized soil amendment package that pairs vermicompost or biogas digestate with a companion botanical extract additive for pre-plant nematode suppression in horticultural soils.",
+        "target_customers": "Organic farmers, peri-urban vegetable producers, nursery businesses, and protected agriculture enterprises",
+        "revenue_model": "Bundled product sales, subscription delivery for crop cycles, and dealer-based retail",
+        "tech_stack_needed": "Blending and packaging system, quality control for amendment consistency, extract concentrate production, and application instructions",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder vegetable farmers dealing with root-knot nematode infestations in tomato, brinjal, okra, and other susceptible crops",
+      "Commercial horticulture and greenhouse operators seeking residue-safe nematode control inputs",
+      "Agricultural extension agencies, NGOs, and sustainable agriculture programs promoting eco-friendly pest management"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to convert the more effective botanical extracts into a standardized biopesticide formulation, then validate dosage, shelf life, and field efficacy against Meloidogyne javanica in major vegetable crops. Successive steps would include regulatory registration, demonstration trials, and distribution through agro-input channels targeting nematode-prone horticulture regions.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because root-knot nematodes damage intensive vegetable and horticultural production, where growers need affordable alternatives to hazardous chemical pesticides. Botanical nematicides and digestate/vermicompost-based solutions also fit Bangladesh's growing interest in safe food production, organic inputs, and circular use of farm and biogas waste.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:09.790843+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2146320981",
+    "title": "Effect of BAU-Biofungicide, Neem Oil and a Nematicide on the Root-Knot (Meloidogyne javanica) of Papaya (Carica papaya)",
+    "year": 2012,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v37i2.11230",
+    "citations": 4,
+    "authors": [
+      "MAA Pradhan",
+      "Md Motiur Rahaman",
+      "Shyamal Kumar Paul",
+      "MU Ahamad",
+      "Bhuwnesh Goswami"
+    ],
+    "keywords": [
+      "Meloidogyne javanica",
+      "Carica",
+      "Biology",
+      "Horticulture",
+      "Root-knot nematode",
+      "Trichoderma harzianum",
+      "Nematode",
+      "Biological pest control"
+    ],
+    "summary": "This study tested whether a biological control product (BAU-Biofungicide containing Trichoderma harzianum) and neem oil could manage root-knot nematode (Meloidogyne javanica) in papaya as effectively as the chemical nematicide curaterr (carbofuran) 5G. In pot trials on Kashempuri and Deshi papaya, both bio-based treatments improved plant growth and reduced galling, egg masses, and nematode development, with BAU-Biofungicide performing close to curaterr and generally better than neem oil.",
+    "methodology": "The research used a controlled pot experiment on two papaya varieties, Kashempuri and Deshi papaya. Seedlings were artificially inoculated with second-stage larvae (J2) of Meloidogyne javanica. BAU-Biofungicide (Trichoderma harzianum) and neem oil were applied as seed treatments, while curaterr (carbofuran) 5G was applied as side dressing. Researchers then evaluated plant growth responses (root and shoot growth) and nematode infestation outcomes including root galls, egg masses, and developmental stages such as J2, J3, J4, and adult females.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "BAU-Biofungicide and neem oil significantly increased root and shoot growth of papaya plants compared with untreated nematode-infested conditions.",
+      "Both bio-based treatments reduced root galls, egg masses, and suppressed development of Meloidogyne javanica juveniles (J2, J3, J4) and adult females.",
+      "BAU-Biofungicide showed efficacy comparable to curaterr (carbofuran) 5G in reducing gall formation and nematode development, and it outperformed neem oil in most plant growth parameters."
+    ],
+    "research_gaps": [
+      "The study was conducted in pots, so field-level efficacy under open agricultural conditions, varying soils, and farmer management practices remains unvalidated.",
+      "No economic analysis was reported comparing treatment cost, yield gain, and return on investment for BAU-Biofungicide, neem oil, and carbofuran.",
+      "The work focused on early growth and nematode suppression in two papaya varieties, leaving long-term yield effects, shelf-life/formulation stability, and performance across more cultivars and agro-ecological zones unclear."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial scale papaya seed-treatment biocontrol product based on Trichoderma harzianum, packaged specifically for root-knot nematode management in papaya nurseries and orchards as a safer alternative to carbofuran.",
+        "target_customers": "Papaya seedling nurseries, commercial papaya growers, horticultural input dealers, and integrated pest management programs in Bangladesh",
+        "revenue_model": "Product sales through agro-dealer networks, nursery bulk packs, and contract supply to commercial orchards",
+        "tech_stack_needed": "Mass production and formulation of Trichoderma harzianum, carrier material, shelf-stable packaging, seed treatment protocol, quality control microbiology, extension materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated nematode management advisory service for papaya growers combining biofungicide seed treatment, neem-based practices, and reduced chemical use protocols tailored to local infestation levels.",
+        "target_customers": "Commercial fruit farms, agricultural NGOs, government extension agencies, and nursery operators in nematode-prone regions",
+        "revenue_model": "Consulting fee, seasonal service contracts, and bundled input-plus-advisory packages",
+        "tech_stack_needed": "Field diagnostic protocols, treatment decision guides, grower training modules, mobile communication tools, demonstration plots",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and nursery training package on biological seed treatment and non-chemical nematode suppression in papaya, using BAU-Biofungicide performance data to promote safer pest management.",
+        "target_customers": "Department of Agricultural Extension partners, NGO-led farmer field schools, nursery associations, and horticulture training centers",
+        "revenue_model": "Training fees, donor-funded extension contracts, and certification program enrollment",
+        "tech_stack_needed": "Training curriculum, demonstration kits, visual disease identification guides, treatment dosage charts, monitoring forms",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License BAU-Biofungicide formulation know-how or branded Trichoderma-based nematode control technology to local agro-input manufacturers for scaled production and distribution.",
+        "target_customers": "Bangladeshi bio-input companies, seed treatment manufacturers, and agricultural distributors",
+        "revenue_model": "Licensing fees, royalties on sales, and co-branding agreements",
+        "tech_stack_needed": "Validated microbial strain production process, formulation SOPs, trademark or product branding, regulatory registration dossier, quality assurance system",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Papaya seedling nurseries needing preventive seed treatment against root-knot nematodes before transplanting",
+      "Commercial papaya growers in Bangladesh seeking alternatives to carbofuran for safer and more sustainable nematode control",
+      "Agro-input companies and distributors looking to add biological nematode management products to their horticulture portfolio"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert BAU-Biofungicide into a standardized, shelf-stable papaya seed-treatment bioproduct and validate it through multi-location field trials against farmer-standard chemical control. If field performance remains comparable to carbofuran, the product can be commercialized via nursery channels and agro-dealer networks as a residue-conscious nematode management input.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because papaya is an important horticultural crop and growers need lower-toxicity alternatives to carbofuran-based nematicides. A locally produced Trichoderma-based seed treatment could fit Bangladesh's push toward safer crop protection, reduce dependence on hazardous chemicals, and create a domestic bio-input market opportunity.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:10.056727+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3201787215",
+    "title": "Genetic variation of <i>Meloidogyne</i> spp. of brinjal reveals their difference in pathogenicity and hatching",
+    "year": 2021,
+    "journal": "Archives of Phytopathology and Plant Protection",
+    "doi": "https://doi.org/10.1080/03235408.2021.1983383",
+    "citations": 2,
+    "authors": [
+      "S. S. Das",
+      "Abdul Wadud",
+      "Holger Heuer",
+      "Md. Atiqur Rahman Khokon"
+    ],
+    "keywords": [
+      "Biology",
+      "Meloidogyne javanica",
+      "Meloidogyne incognita",
+      "Solanum",
+      "Hatching",
+      "Terra incognita",
+      "Root-knot nematode",
+      "Population",
+      "Nematode",
+      "Veterinary medicine",
+      "Infestation",
+      "Inoculation",
+      "Horticulture",
+      "Botany",
+      "Ecology"
+    ],
+    "summary": "This study investigated which root-knot nematode species infect brinjal in Bangladesh and whether genetically different populations vary in biological behavior relevant to crop damage. Using molecular identification and sequence analysis of nematodes collected from 22 brinjal-growing locations, the researchers found that Meloidogyne javanica is the dominant species, with limited mixed occurrence of M. incognita, and that genetically distinct M. javanica groups differ significantly in pathogenicity and reproduction on brinjal.",
+    "methodology": "The research used a field-to-lab survey design. Brinjal plants with root galls were collected from 22 locations across different agro-ecological zones in Bangladesh, nematode populations were maintained through inoculation onto a susceptible brinjal variety using egg masses from field-collected roots, and DNA was extracted directly from galls formed on inoculated plants. For species identification, mixed-gall samples from each location were tested by PCR using Sequence Specific Amplified Region (SCAR) primers specific to Meloidogyne incognita, M. javanica, and M. arenaria. PCR products were sequenced bi-directionally, and sequence variation was analyzed to assess intra-specific genetic diversity and phylogenetic grouping. The study also compared population-level differences in reproduction, effects on root and shoot weight, and hatching dynamics over five weeks.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "PCR",
+        "Sequence Specific Amplified Region (SCAR) primers",
+        "bi-directional sequencing"
+      ]
+    },
+    "findings": [
+      "Meloidogyne javanica was identified in 18 of 22 sampled brinjal-growing locations, making it the predominant root-knot nematode species infecting brinjal in Bangladesh.",
+      "Two locations contained mixed populations of M. incognita and M. javanica, while M. arenaria was not detected in any sampled location.",
+      "Sequence analysis of M. javanica SCAR products indicated six phylogenetic groups, and these groups differed significantly in reproduction and effects on root and shoot weight, although hatching dynamics over five weeks did not differ significantly."
+    ],
+    "research_gaps": [
+      "The study sampled only 22 locations, so nationwide distribution patterns and possible seasonal shifts in Meloidogyne species composition remain unresolved.",
+      "DNA was extracted from pooled galls from three samples per location, which may mask fine-scale within-field or within-plant species variation and minority genotypes.",
+      "The work shows population-dependent aggressiveness but does not link the phylogenetic groups to management outcomes such as varietal resistance, nematicide response, or integrated control performance under farmer-field conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A PCR/SCAR-based diagnostic service or kit for rapid identification of Meloidogyne javanica and M. incognita in brinjal nurseries and production fields, enabling growers to choose targeted management before transplanting or at early infestation stages.",
+        "target_customers": "Brinjal seedling nurseries, commercial vegetable growers, agricultural input dealers, plant health clinics, and public extension labs in Bangladesh",
+        "revenue_model": "Per-sample testing fee, institutional kit sales, and annual service contracts with nurseries and extension agencies",
+        "tech_stack_needed": "SCAR primers, PCR workflow, basic molecular lab setup, sample collection protocol, reporting software, and reference sequence database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A nematode risk profiling and management advisory service that combines species identification with aggressiveness classification to recommend resistant varieties, crop rotation, nursery sanitation, and soil treatment strategies for brinjal production zones.",
+        "target_customers": "Commercial brinjal farmers, contract growers, agribusinesses, NGOs working on vegetable value chains, and government extension programs",
+        "revenue_model": "Consulting fee, farm subscription, and bundled advisory packages with diagnostics",
+        "tech_stack_needed": "Field sampling workflow, molecular diagnostics, strain database, agronomic decision rules, and mobile or web reporting dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A curated reference panel of Bangladeshi Meloidogyne javanica phylogenetic groups for screening brinjal germplasm and crop protection products against locally aggressive populations rather than generic lab strains.",
+        "target_customers": "Seed companies, public breeding programs, agricultural universities, and agrochemical or biocontrol developers",
+        "revenue_model": "Access fee, collaborative trial contracts, and licensing of standardized screening protocols",
+        "tech_stack_needed": "Maintained nematode isolates, sequencing validation, controlled inoculation facility, phenotype database, and standardized bioassay protocols",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial brinjal growers in Bangladesh facing yield loss from root-knot nematodes, especially in intensive vegetable-producing zones",
+      "Brinjal seedling nurseries and seed companies needing pest-free planting material and locally relevant resistance screening",
+      "Government agricultural extension services, plant diagnostic labs, and NGOs supporting smallholder vegetable production and crop health management"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the SCAR-PCR species identification approach into a fee-based diagnostic and advisory service for brinjal nurseries and farmers in Bangladesh. Pairing species detection with a local database of aggressive M. javanica phylogenetic groups can create a premium decision-support product for resistance screening, sanitation planning, and targeted nematode control.",
+    "bangladesh_context": "Brinjal is a major vegetable crop in Bangladesh, and the dominance of Meloidogyne javanica across multiple agro-ecological zones makes nationwide nematode diagnostics and management advisory commercially relevant. This is especially important for Bangladesh's smallholder-dominated horticulture sector, where poor early detection and non-targeted control can lead to avoidable yield loss and inefficient input use.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:10.265344+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4402945742",
+    "title": "Phylogenetic analyses and pathogenic diversity of Meloidogyne graminicola of rice (cv. BRRI Dhan28) from different agro-ecological zones of Bangladesh",
+    "year": 2024,
+    "journal": "Journal of King Saud University - Science",
+    "doi": "https://doi.org/10.1016/j.jksus.2024.103472",
+    "citations": 0,
+    "authors": [
+      "Nargis Akhter",
+      "Mohammad Tofazzal Hossain Howlader",
+      "Md. Atiqur Rahman Khokon"
+    ],
+    "keywords": [
+      "Biology",
+      "Phylogenetic tree",
+      "Ecology",
+      "Agronomy",
+      "Botany"
+    ],
+    "summary": "This study examined rice root-knot nematode infestations in BRRI Dhan28 rice across 30 agro-ecological zones of Bangladesh to confirm species identity and compare pathogenic variation among populations. Using molecular identification and phylogenetic analysis, the authors found that all sampled populations were Meloidogyne graminicola, grouped into six phylogenetic clades, with clade II showing the strongest damage to plant growth and yield-related traits.",
+    "methodology": "The researchers collected gall-infected roots of BRRI Dhan28 rice seedlings from 30 agro-ecological zones of Bangladesh. They extracted nuclear DNA from single second-stage juveniles, used the internal transcribed spacer (ITS) as a universal primer for molecular identification, conducted phylogenetic analysis to classify populations into clades, and compared pathogenicity across populations by measuring gall number, galling index, hatching behavior, and reductions in vegetative and yield-contributing traits.",
+    "statistical_analysis": {
+      "methods": [
+        "correlation"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "nuclear DNA extraction",
+        "internal transcribed spacer (ITS) universal primer",
+        "molecular identification",
+        "phylogenetic analysis"
+      ]
+    },
+    "findings": [
+      "All nematode populations collected from galled BRRI Dhan28 rice seedlings across 30 agro-ecological zones were identified as Meloidogyne graminicola.",
+      "Phylogenetic analysis separated the Bangladeshi M. graminicola populations into six clades, indicating substantial genetic variability among populations.",
+      "Clade II was the most damaging population group, showing the highest number of galls and the greatest reductions in vegetative and yield-contributing traits, while galling incidence was negatively correlated with plant growth and yield parameters."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate whether resistant or tolerant rice varieties beyond BRRI Dhan28 were evaluated, limiting direct varietal management recommendations.",
+      "No management interventions such as nematicides, biological control agents, or cultural practices were tested against the identified pathogenic clades.",
+      "Although pathogenicity differences were linked to genetic variability, the specific genetic markers or virulence determinants driving higher pathogenicity in clade II were not identified."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a field-to-lab molecular diagnostic kit for rapid identification of Meloidogyne graminicola and clade-level risk screening in rice roots and nursery soils, targeted at high-risk rice-growing zones in Bangladesh.",
+        "target_customers": "Seed companies, rice nurseries, agricultural diagnostic labs, extension agencies, and large rice producers in Bangladesh",
+        "revenue_model": "Per-test kit sales and fee-based laboratory confirmation services",
+        "tech_stack_needed": "DNA extraction reagents, ITS-based molecular assay, portable or benchtop PCR workflow, reference sequence database, reporting software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Create an AEZ-level nematode risk intelligence service that maps M. graminicola prevalence and pathogenic clade hotspots to guide rice management decisions and input targeting.",
+        "target_customers": "Government agriculture departments, NGOs, seed and crop protection companies, and regional extension networks",
+        "revenue_model": "Annual data subscription, institutional licensing, and custom analytics contracts",
+        "tech_stack_needed": "Georeferenced sampling database, phylogenetic classification pipeline, dashboard, GIS layers, mobile data collection tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer nematode surveillance and integrated management advisory services for rice farms and development programs in the most pathogenic AEZs identified by the study.",
+        "target_customers": "Commercial rice growers, farmer cooperatives, NGOs, and public agricultural projects in AEZ-1, 6, 7, 10, 18, 19, and 21",
+        "revenue_model": "Consulting fees, seasonal contracts, and training packages",
+        "tech_stack_needed": "Field sampling protocols, molecular diagnostic support, agronomic decision tools, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Build a curated Bangladeshi Meloidogyne graminicola clade reference library for breeders and researchers to screen rice germplasm against the most aggressive local populations.",
+        "target_customers": "Rice breeding institutes, universities, plant pathology labs, and ag-biotech companies",
+        "revenue_model": "Repository access fees, contract screening services, and collaborative research agreements",
+        "tech_stack_needed": "Live nematode cultures, molecular validation workflow, controlled pathogenicity assay setup, database infrastructure",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rice seedling nurseries and commercial rice producers in Bangladesh vulnerable to hidden root-knot nematode losses",
+      "Public and private agricultural diagnostic laboratories needing species-level confirmation of rice nematode infections",
+      "Rice breeding and crop protection organizations developing resistant varieties or targeted nematode management programs"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is an ITS-based diagnostic service and kit for detecting M. graminicola in rice roots and soils, initially focused on the high-pathogenicity AEZs identified in the study. This can then expand into a subscription risk-mapping and management advisory platform for seed companies, extension agencies, and commercial rice producers.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because it shows that M. graminicola is present across all surveyed agro-ecological zones and that the most damaging populations cluster in specific AEZs where BRRI Dhan28 is cultivated. This creates a strong market need for localized nematode diagnostics, surveillance, and management services to protect rice yields in a country where rice is central to food security and farm income.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:10.876744+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4413758393",
+    "title": "Silicon fertilization suppresses black cutworm performance and enhances nematode-induced cutworm mortality",
+    "year": 2025,
+    "journal": "Crop Protection",
+    "doi": "https://doi.org/10.1016/j.cropro.2025.107383",
+    "citations": 1,
+    "authors": [
+      "Tarikul Islam",
+      "Matthew S. Brown",
+      "Joseph R. Heckman",
+      "Albrecht M. Koppenhöfer"
+    ],
+    "keywords": [
+      "Cutworm",
+      "Biology",
+      "Human fertilization",
+      "Nematode",
+      "Agronomy",
+      "Ecology",
+      "Larva",
+      "Noctuidae"
+    ],
+    "summary": "This study tested whether silicon fertilization of creeping bentgrass can directly suppress black cutworm damage and also improve the effectiveness of biological control with entomopathogenic nematodes. In greenhouse experiments, silicon applied as wollastonite reduced larval growth, improved turf quality under feeding pressure, and increased nematode-induced mortality, although it also reduced nematode reproduction from infected larvae.",
+    "methodology": "The researchers conducted greenhouse experiments on creeping bentgrass treated with silicon through wollastonite (a calcium silicate mineral) at 1221, 2442, and 4884 kg/ha. They measured plant silicon concentration, black cutworm larval performance metrics such as weight and head capsule width, turf cover and quality under herbivory, larval susceptibility to the entomopathogenic nematode Steinernema carpocapsae, larval time-to-death after feeding on silicon-treated clippings, and infective juvenile emergence from cadavers to assess nematode reproduction.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Greenhouse experiments",
+        "Wollastonite",
+        "Calcium silicate mineral"
+      ]
+    },
+    "findings": [
+      "Silicon fertilization increased leaf silicon concentration in creeping bentgrass and suppressed black cutworm performance, with the highest application rate reducing larval weight by up to 45% and head capsule width by 20%.",
+      "Silicon-treated turf maintained better cover and quality under black cutworm herbivory, indicating both pest suppression and plant resilience benefits.",
+      "All silicon rates increased Steinernema carpocapsae-induced larval mortality and accelerated death of larvae fed high-silicon clippings, but infective juvenile emergence from cadavers declined, suggesting a trade-off between immediate control efficacy and nematode reproduction."
+    ],
+    "research_gaps": [
+      "The study was conducted under greenhouse conditions, so field-scale performance under variable weather, soil, and pest pressure remains unverified.",
+      "The mechanism behind reduced infective juvenile emergence beyond simple host size reduction was not resolved, limiting optimization of combined silicon-EPN programs.",
+      "The work focused on creeping bentgrass and black cutworm, so transferability to other turf systems, crop hosts, soil types, and pest complexes is still uncertain."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A silicon-based turf pest management input package combining wollastonite application guidance with entomopathogenic nematode timing protocols for golf courses, sod farms, and sports turf managers seeking reduced insecticide dependence.",
+        "target_customers": "Golf course superintendents, sports field managers, turfgrass consultants, sod producers, and professional lawn care operators",
+        "revenue_model": "Product sales of silicon amendment, bundled treatment programs, and distributor partnerships with recurring seasonal purchases",
+        "tech_stack_needed": "Wollastonite or comparable silicon fertilizer formulation, agronomic dosage recommendations, application equipment compatibility data, EPN integration protocols, and decision-support materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated pest management advisory service that helps turf facilities redesign cutworm control programs around silicon nutrition plus biological control to lower pesticide use and maintain turf quality.",
+        "target_customers": "High-value turf facilities such as golf resorts, stadium groundskeepers, municipalities, and turf management companies",
+        "revenue_model": "Consulting retainers, site assessment fees, and seasonal monitoring contracts",
+        "tech_stack_needed": "Field scouting protocols, turf quality assessment tools, nutrient management planning, EPN deployment schedules, and reporting dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A screening platform for agro-input companies to evaluate how silicon amendments interact with biological control agents across pest-host systems before product launch.",
+        "target_customers": "Biocontrol manufacturers, fertilizer companies, turf research institutes, and crop protection R&D teams",
+        "revenue_model": "Contract research fees, licensing of assay protocols, and collaborative development agreements",
+        "tech_stack_needed": "Controlled environment bioassay setup, insect rearing, nematode efficacy assays, silicon tissue analysis workflow, and standardized performance metrics",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Professional training modules for turf managers on using silicon nutrition as a resistance-inducing input alongside entomopathogenic nematodes in integrated pest management.",
+        "target_customers": "Turfgrass extension services, golf course associations, pesticide applicators, and agronomy educators",
+        "revenue_model": "Course fees, certification programs, and institutional licensing",
+        "tech_stack_needed": "Digital learning platform, field demonstration materials, treatment calculators, and pest identification content",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Golf course superintendents managing creeping bentgrass fairways and greens under black cutworm pressure",
+      "Sod farms and commercial turf producers looking to reduce insecticide inputs while preserving turf quality",
+      "Biological control and fertilizer companies developing integrated pest-nutrition products for high-value turf markets"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the findings into a commercial silicon-plus-EPN turf management program, starting with field validation on golf courses and sod farms and then packaging it as a labeled application protocol with a silicon amendment product. Because the study shows strong short-term mortality benefits despite lower nematode reproduction, the initial market fit is in high-value turf systems that already use inundative biological control applications.",
+    "bangladesh_context": "Although the study is on turfgrass rather than fisheries, it is relevant to Bangladesh as a model for reducing synthetic pesticide dependence through mineral nutrition plus biological control, an approach that could be adapted to high-value horticulture and urban landscaping. For Bangladesh's broader agro-input market, localized production or import distribution of silicon amendments and biological control agents could create opportunities in environmentally safer pest management under tightening residue and sustainability expectations.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:11.006636+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4322744096",
+    "title": "Diversity and function of soybean rhizosphere microbiome under nature farming",
+    "year": 2023,
+    "journal": "Frontiers in Microbiology",
+    "doi": "https://doi.org/10.3389/fmicb.2023.1130969",
+    "citations": 31,
+    "authors": [
+      "Dominic V. A. Agyekum",
+      "Tatsuyuki Kobayashi",
+      "Khondoker M. G. Dastogeer",
+      "Michiko Yasuda",
+      "Elsie Sarkodee-Addo",
+      "Safirah Tasa Nerves Ratu",
+      "Qicong Xu",
+      "Takaaki Miki",
+      "Eri Matsuura",
+      "Shin Okazaki"
+    ],
+    "keywords": [
+      "Rhizosphere",
+      "Fumigation",
+      "Biology",
+      "Agronomy",
+      "Agriculture",
+      "Organic farming",
+      "Intensive farming",
+      "Integrated farming",
+      "Soil biology",
+      "Soil water",
+      "Ecology",
+      "Bacteria"
+    ],
+    "summary": "This study compared soybean rhizosphere bacterial and fungal communities under nature farming versus conventional farming, using both wild-type and non-nodulating mutant soybean, and tested how soil fumigation disrupted these systems. It found that nature farming supported higher microbial diversity, stronger nodulation and arbuscular mycorrhizal colonization, more beneficial taxa, and a more interconnected microbial network, but these advantages were strongly reduced by fumigation.",
+    "methodology": "The research used a comparative soil-plant microbiome experiment in soybean grown in nature farming and conventionally managed soils. It included two soybean genotypes (wild-type and non-nodulating mutant) and a soil fumigation treatment to assess perturbation effects on rhizosphere bacterial and fungal communities, plant growth, nodulation, arbuscular mycorrhiza colonization, microbial diversity, community composition, and co-occurrence network structure.",
+    "statistical_analysis": {
+      "methods": [
+        "Principal coordinate analysis",
+        "Network analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Wild-type soybean showed better growth than the non-nodulating mutant, with especially strong performance under nature farming conditions.",
+      "Nature farming soils had higher rhizosphere microbial diversity, greater nodulation, and higher arbuscular mycorrhizal fungi colonization than conventional soils.",
+      "Fumigation sharply reduced microbial diversity, disrupted beneficial taxa such as Rhizobium, Streptomyces, and Burkholderia, and broke the more complex microbial network found in nature farming soils."
+    ],
+    "research_gaps": [
+      "The abstract does not identify the specific microbial functions or metabolites responsible for the observed growth benefits, limiting mechanistic translation into microbial products.",
+      "Results appear to be based on one crop system and farming comparison, so broader validation across soil types, climates, and soybean cultivars is still needed.",
+      "The persistence, recovery dynamics, and field-scale resilience of the rhizosphere microbiome after fumigation or other disturbances were not detailed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a soybean bioinoculant consortium containing Rhizobium, Streptomyces, Burkholderia, and compatible AM fungi tailored for low-input and organic/nature farming systems to improve nodulation, nutrient uptake, and stress resilience.",
+        "target_customers": "Soybean growers, organic farmers, regenerative agriculture producers, seed companies, and agri-input distributors in Asia",
+        "revenue_model": "Product sales through seed treatment packs, soil amendment formulations, and distributor partnerships",
+        "tech_stack_needed": "Microbial isolation and screening platform, fermentation and formulation capability, carrier materials, shelf-life stabilization, seed-coating or granular delivery systems, field validation trials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Offer rhizosphere microbiome profiling and soil biological health benchmarking for farms transitioning from conventional to nature/organic farming, with recommendations on fumigation avoidance and biological input selection.",
+        "target_customers": "Commercial soybean farms, organic certification-oriented producers, agronomy service firms, agricultural cooperatives, and sustainability programs",
+        "revenue_model": "Per-sample testing fees, annual monitoring contracts, and premium advisory reports",
+        "tech_stack_needed": "Soil sampling workflow, sequencing-based microbiome analysis, bioinformatics pipeline, microbial diversity dashboards, decision-support reporting",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Create a soil microbiome resilience advisory service that helps farmers redesign soil management practices to preserve beneficial rhizosphere networks and reduce dependence on fumigants and synthetic inputs.",
+        "target_customers": "Organic and regenerative farms, producer groups, government extension agencies, and agri-development NGOs",
+        "revenue_model": "Consulting fees, training packages, and institutional contracts",
+        "tech_stack_needed": "Agronomic protocol library, field diagnostic tools, soil biology assessment methods, training materials, farm data management platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Soybean farmers using organic, regenerative, or low-input production systems who need biological alternatives to synthetic inputs",
+      "Agricultural input companies seeking differentiated microbial inoculants for legumes and soil health products",
+      "Agricultural cooperatives, extension providers, and NGOs supporting soil fertility restoration and sustainable crop intensification"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to isolate and validate the beneficial taxa enriched under nature farming, then formulate them into a multi-strain soybean inoculant for seed or soil application. Parallel field trials can convert the microbiome findings into a commercial biofertility product positioned for organic and low-chemical farming systems.",
+    "bangladesh_context": "The study is relevant to Bangladesh because low-input soybean and pulse production could benefit from microbiome-based bioinputs that improve nitrogen fixation and soil health while reducing fertilizer dependence. This fits growing interest in sustainable agriculture and biological inputs for smallholder systems where input costs and soil degradation are major constraints.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:11.054279+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2934677121",
+    "title": "Effect of Paecilomyces lilacinus on tomato plants and the management of root knot nematodes",
+    "year": 2019,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v17i1.40657",
+    "citations": 19,
+    "authors": [
+      "S. U. Ahmed",
+      "Mohammad Shahjahan Monjil"
+    ],
+    "keywords": [
+      "Inoculation",
+      "Biology",
+      "Horticulture",
+      "Paecilomyces",
+      "Transplantation",
+      "Plant growth",
+      "Biological pest control",
+      "Spore",
+      "Veterinary medicine",
+      "Botany",
+      "Medicine"
+    ],
+    "summary": "This study evaluated whether the biocontrol fungus Paecilomyces lilacinus can improve tomato growth and suppress root-knot nematodes (Meloidogyne spp.) under net-house pot conditions. The results showed that soil application of P. lilacinus increased tomato growth, while nematode inoculation reduced growth; when applied together, P. lilacinus infected 85% of nematode egg masses and reduced nematode damage.",
+    "methodology": "The research was conducted from July 2016 to October 2017 in a microbiology and biocontrol laboratory and a net-house at Bangladesh Agricultural University, Mymensingh. A pot culture experiment on tomato used four treatments: nematode egg mass inoculation alone, P. lilacinus application alone, simultaneous application of nematode egg masses and P. lilacinus, and an untreated control. A spore suspension of P. lilacinus at 10×10^5 concentration was mixed into soil before transplantation, and Meloidogyne spp. egg masses (10 egg masses per plant) were inoculated three days after transplantation. Plant growth response and infection of nematode egg masses by the fungus were observed.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Net-house pot culture experiment",
+        "Spore suspension inoculation",
+        "Soil application of biocontrol fungus"
+      ]
+    },
+    "findings": [
+      "Application of Paecilomyces lilacinus to soil enhanced tomato plant growth parameters compared with untreated plants.",
+      "Inoculation with Meloidogyne spp. reduced tomato plant growth, and growth reduction increased as nematode inoculum density increased.",
+      "When P. lilacinus and Meloidogyne spp. were applied together, 85% of nematode egg masses were infected by P. lilacinus, indicating strong biocontrol potential."
+    ],
+    "research_gaps": [
+      "The study was conducted in net-house pot culture rather than under open-field commercial production conditions, so field efficacy and consistency remain unvalidated.",
+      "The abstract does not report statistical tests, replication, or quantitative yield outcomes, limiting assessment of effect size and commercial agronomic significance.",
+      "Formulation stability, shelf life, application timing, dose optimization, and compatibility with existing tomato production practices were not addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a commercial Paecilomyces lilacinus bio-nematicide soil amendment for tomato and other high-value vegetable crops, marketed as a safer alternative to chemical nematicides for root-knot nematode management.",
+        "target_customers": "Tomato growers, vegetable nurseries, commercial horticulture farms, and agro-input dealers in Bangladesh",
+        "revenue_model": "Product sale through agro-dealer networks, nursery supply contracts, and bulk sales to commercial farms",
+        "tech_stack_needed": "Mass fungal culture system, spore formulation technology, carrier materials, packaging, quality-control microbiology, and field application protocols",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Create a nursery-level root-knot nematode risk screening and biocontrol recommendation kit bundled with P. lilacinus treatment guidance to help growers intervene before transplant loss occurs.",
+        "target_customers": "Seedling nurseries, extension agencies, vegetable farmers, and crop protection retailers",
+        "revenue_model": "Per-kit sales and bundled sales with bio-nematicide products",
+        "tech_stack_needed": "Simple root/gall inspection kit, nematode identification guide, treatment protocol sheets, and optional mobile decision-support interface",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer farmer and nursery training on integrated root-knot nematode management using P. lilacinus, including soil treatment timing, transplant hygiene, and biological control integration.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer cooperatives, and private agribusiness input companies",
+        "revenue_model": "Training fees, institutional contracts, and sponsored extension programs",
+        "tech_stack_needed": "Training modules, demonstration plots, printed guides, and basic monitoring tools for galling and plant growth",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial tomato growers facing recurring root-knot nematode pressure in intensive vegetable production systems",
+      "Vegetable seedling nurseries that need clean transplants and low-loss establishment after transplantation",
+      "Agro-input companies and biopesticide distributors seeking locally validated biological nematode management products"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the tested P. lilacinus spore suspension into a standardized bio-nematicide formulation for soil application at nursery or pre-transplant stages, followed by multi-location field validation in tomato-growing zones. If efficacy is reproduced under farm conditions, the product can be registered and distributed through agro-dealer and nursery channels as a biological alternative to chemical nematicides.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because tomato is an important vegetable crop and smallholders often face yield losses from soil-borne pests while having limited access to safe nematode management options. A locally produced P. lilacinus biocontrol product could fit Bangladesh's growing interest in safer crop protection, lower pesticide residues, and affordable solutions for intensive horticulture.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:12.299888+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3107136265",
+    "title": "Functional evaluation of culture filtrates of Bacillus subtilis and Pseudomonas fluorescens on the mortality and hatching of Meloidogyne javanica",
+    "year": 2020,
+    "journal": "Saudi Journal of Biological Sciences",
+    "doi": "https://doi.org/10.1016/j.sjbs.2020.11.055",
+    "citations": 19,
+    "authors": [
+      "S. S. Das",
+      "Abdul Wadud",
+      "Md. Atiqur Rahman Khokon"
+    ],
+    "keywords": [
+      "Hatching",
+      "Pseudomonas fluorescens",
+      "Bacillus subtilis",
+      "Incubation",
+      "Meloidogyne javanica",
+      "Biology",
+      "Bacteria",
+      "Horticulture",
+      "Microbiology",
+      "Biological pest control",
+      "Pseudomonas",
+      "Botany",
+      "Animal science",
+      "Nematode",
+      "Ecology",
+      "Biochemistry"
+    ],
+    "summary": "This study tested whether culture filtrates from two Bangladesh-derived rhizosphere bacteria, Bacillus subtilis and Pseudomonas fluorescens, could kill juveniles and suppress egg hatching of the root-knot nematode Meloidogyne javanica under laboratory conditions. The researchers found strong dose- and time-dependent nematicidal effects, with 25.0% filtrate from both bacteria causing 100% juvenile mortality by 3 days after incubation and 100% hatching inhibition by 1 week after incubation.",
+    "methodology": "The research used an in vitro laboratory bioassay. Rhizospheric bacterial strains of Bacillus subtilis (MN252542.1) and Pseudomonas fluorescens (MN256394.1) isolated from soils in Bangladesh were cultured, and their culture filtrates were prepared and tested at 1.0%, 2.5%, 5.0%, 7.0%, 10.0%, and 25.0% concentrations. The filtrates were applied to Meloidogyne javanica eggs and second-stage juveniles (J2), and responses were measured across different incubation periods to assess juvenile mortality and egg hatching inhibition.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Culture filtrates from both Bacillus subtilis and Pseudomonas fluorescens caused complete (100.0%) mortality of Meloidogyne javanica second-stage juveniles at 25.0% concentration by 3 days after incubation.",
+      "At 25.0% concentration, culture filtrates from both bacteria achieved 100.0% inhibition of egg hatching by 1 week after incubation.",
+      "Nematode hatching declined progressively as culture filtrate concentration increased and incubation time advanced, indicating clear dose- and time-dependent bioactivity."
+    ],
+    "research_gaps": [
+      "The study was conducted only in vitro, so efficacy under greenhouse and open-field crop conditions remains unverified.",
+      "The active intermediary metabolites in the culture filtrates were not chemically identified or quantified, limiting formulation standardization and IP development.",
+      "The work did not evaluate crop-specific performance, persistence in soil, compatibility with existing farm inputs, or non-target effects on beneficial soil organisms."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a liquid bio-nematicide formulation based on Bangladesh-isolated Bacillus subtilis and/or Pseudomonas fluorescens metabolites for vegetable and horticulture growers affected by root-knot nematodes, offering a safer alternative to synthetic nematicides.",
+        "target_customers": "Commercial vegetable growers, nursery operators, protected cultivation farms, and fruit and spice producers in Bangladesh and South Asia growing crops vulnerable to Meloidogyne spp.",
+        "revenue_model": "Product sales through agro-input distributors, dealer networks, and contract supply to commercial farms; possible premium pricing for residue-safe biocontrol products.",
+        "tech_stack_needed": "Microbial fermentation system, filtration and stabilization process, formulation chemistry, shelf-life testing, packaging, quality-control microbiology, and field efficacy validation.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a standardized laboratory screening kit using nematode egg and juvenile bioassays to evaluate microbial culture filtrates or metabolites for nematicidal activity, targeting universities, agri-biotech firms, and bioinput developers.",
+        "target_customers": "Agricultural research institutes, university plant pathology labs, biopesticide startups, and agrochemical R&D teams in South Asia.",
+        "revenue_model": "Per-kit sales, recurring consumables, and assay service contracts.",
+        "tech_stack_needed": "Standardized assay protocols, microbial preparation reagents, nematode handling consumables, incubation supplies, and optional digital scoring templates.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer bio-nematicide development and validation services for local agro-input companies, including strain selection, fermentation optimization, efficacy trials, and regulatory dossier preparation for microbial nematode control products.",
+        "target_customers": "Bangladeshi agro-input manufacturers, biopesticide importers, seed companies, and contract research organizations entering the biologicals market.",
+        "revenue_model": "Consulting fees, milestone-based R&D contracts, and regulatory submission support charges.",
+        "tech_stack_needed": "Microbiology lab capability, fermentation know-how, greenhouse and field trial design, pathogen assay expertise, and regulatory documentation workflows.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi vegetable farmers growing root-knot nematode-susceptible crops such as tomato, brinjal, okra, and cucurbits",
+      "Nursery and seedling producers needing pre-plant nematode suppression in high-value horticultural systems",
+      "Agro-input companies and biopesticide manufacturers seeking locally adapted microbial actives for bio-nematicide product lines"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to convert the effective bacterial culture filtrates into a stable bio-nematicide formulation and validate it through greenhouse and multi-location field trials on nematode-prone vegetable crops in Bangladesh. If efficacy, shelf life, and safety are confirmed, the strains or their metabolites can be commercialized via agro-input distributors as a locally sourced biological alternative to chemical nematicides.",
+    "bangladesh_context": "Because the bacterial strains were isolated from rhizospheric soils in Bangladesh, they may be better adapted to local agroecological conditions than imported biocontrol strains, improving field performance and farmer acceptance. This is particularly relevant for Bangladesh's intensive vegetable sector, where safer nematode management tools could reduce dependence on chemical pesticides and support growing demand for sustainable crop protection.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:13.924578+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4414576299",
+    "title": "A comprehensive investigation into Meloidogyne graminicola in Bangladesh: systematic survey, pathogenicity assessment and screening for resistant varieties",
+    "year": 2025,
+    "journal": "Nematology",
+    "doi": "https://doi.org/10.1163/15685411-bja10424",
+    "citations": 0,
+    "authors": [
+      "Farzana Haque Tumpa",
+      "Satish Namdeo Chavan",
+      "Md. Atiqur Rahman Khokon",
+      "Tina Kyndt"
+    ],
+    "keywords": [
+      "Infestation",
+      "Virulence",
+      "Nematode",
+      "Incidence (geometry)",
+      "Genotype",
+      "Cultivar",
+      "Pathogenicity"
+    ],
+    "summary": "This study mapped the occurrence of the rice root-knot nematode Meloidogyne graminicola across Bangladesh and tested how damaging different field populations are to rice. It found major geographic variation in infestation, with several agro-ecological zones showing very high disease incidence, most nematode populations showing high aggressiveness on the rice cultivar 'Nipponbare', and only three of 28 Bangladeshi rice genotypes showing moderate resistance.",
+    "methodology": "The research used a nationwide systematic field survey of rice nursery fields conducted from December 2020 to March 2021 across 29 distinct agro-ecological zones in Bangladesh. Researchers collected 29 nematode populations, assessed disease incidence and severity using a root-knot index, performed pathogenicity testing of each population on the rice cultivar 'Nipponbare' to compare virulence/aggressiveness, and conducted laboratory varietal screening of 28 rice genotypes from Bangladesh to identify resistant or susceptible lines.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Rice root-knot disease incidence varied widely across Bangladesh, ranging from 10% to 100% among the 29 surveyed agro-ecological zones.",
+      "The most severe infestation was observed in AEZ 30 (100% incidence), followed by AEZ 3 (88.33%) and AEZ 9 (83%), while AEZ 17 had the lowest incidence at 10%.",
+      "Of the 29 Meloidogyne graminicola populations tested, 25 were highly aggressive on 'Nipponbare', three were mildly aggressive, and one was weakly aggressive, indicating widespread virulence.",
+      "Among 28 rice genotypes screened, only 'Shishumati', 'BRRIdhan 49', and 'Binni' showed moderate resistance; nine genotypes were susceptible and 16 were moderately susceptible.",
+      "The results indicate that resistant germplasm exists in Bangladesh but is limited, creating urgency for targeted breeding and management programs."
+    ],
+    "research_gaps": [
+      "The study covers incidence, pathogenicity, and varietal response, but does not report molecular characterization of the 29 nematode populations, limiting understanding of genetic diversity and resistance-breaking risk.",
+      "Screening identified only moderate resistance under laboratory conditions; field validation across seasons and agro-ecological zones is still needed before deployment to farmers.",
+      "The work does not evaluate integrated management options such as seed treatment, nursery hygiene, crop rotation, biological control, or decision thresholds for extension use.",
+      "The survey was conducted during one time window (December 2020 to March 2021), so temporal variation and year-to-year outbreak dynamics remain unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A nursery-level Meloidogyne graminicola detection and severity scoring kit for rice growers and extension agents in Bangladesh, combining sampling instructions, root-knot index cards, and rapid identification support to enable early intervention before transplanting.",
+        "target_customers": "Rice nursery operators, BRRI-linked extension networks, agro-input dealers, commercial rice farms, and government plant protection officers in Bangladesh",
+        "revenue_model": "Per-kit product sale with recurring seasonal purchases and institutional bulk procurement",
+        "tech_stack_needed": "Field sampling consumables, printed or digital root-knot index guides, microscopy support or image-based identification workflow, mobile reporting interface, localized agronomic recommendations",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A Bangladesh rice nematode risk-mapping and advisory platform that aggregates agro-ecological zone surveillance data, varietal susceptibility profiles, and outbreak records to guide cultivar choice and nursery management.",
+        "target_customers": "Seed companies, agricultural NGOs, public extension services, crop insurers, and large rice producers in nematode-prone districts",
+        "revenue_model": "Annual subscription, institutional dashboard licenses, and paid analytics reports",
+        "tech_stack_needed": "Geospatial database, AEZ-level mapping layers, web dashboard, farmer/mobile data collection tools, rules-based recommendation engine, cloud hosting",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial multiplication and distribution of moderately resistant rice varieties such as 'BRRIdhan 49', 'Shishumati', and 'Binni' as part of a nematode-aware seed offering for infested regions.",
+        "target_customers": "Rice farmers in high-incidence agro-ecological zones, seed distributors, cooperatives, and public seed programs",
+        "revenue_model": "Certified seed sales, premium varietal licensing, and bundled agronomy advisory services",
+        "tech_stack_needed": "Seed multiplication pipeline, varietal purity testing, regional performance trials, packaging and traceability, extension training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A specialized nematode management service for rice nurseries and seed producers that surveys fields, identifies local aggressiveness risk, and recommends resistant varieties and sanitation protocols.",
+        "target_customers": "Commercial seed producers, large nurseries, development projects, and district-level agricultural extension offices",
+        "revenue_model": "Per-field consulting fee, seasonal contracts, and training packages",
+        "tech_stack_needed": "Field diagnostic protocols, sampling logistics, lab support for nematode confirmation, digital reporting tools, staff training modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized pathogenicity screening service using local Meloidogyne graminicola populations to help rice breeders evaluate candidate lines for nematode tolerance before release.",
+        "target_customers": "Rice breeding programs, universities, seed companies, and international agricultural research partners working in South Asia",
+        "revenue_model": "Fee-for-service screening, contract research, and long-term breeding support agreements",
+        "tech_stack_needed": "Controlled inoculation facility, maintenance of representative nematode populations, greenhouse or lab screening capacity, phenotyping protocols, data management system",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rice farmers and nursery operators in Bangladesh's high-incidence agro-ecological zones vulnerable to Meloidogyne graminicola damage",
+      "Public agricultural institutions such as Bangladesh Rice Research Institute-linked programs, district extension offices, and plant protection services",
+      "Seed companies and rice breeding programs seeking resistant germplasm and localized pathogenicity screening",
+      "NGOs and donor-funded agricultural development projects focused on productivity, climate resilience, and crop health"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest route to commercialization is to turn the survey and varietal-screening results into a nematode management package for Bangladesh rice nurseries: targeted surveillance in high-risk AEZs plus promotion of the moderately resistant varieties identified in the study. A parallel path is a fee-based diagnostic and advisory service that uses local aggressiveness data to recommend cultivar choice and nursery sanitation before transplanting.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because rice is the country's staple crop and the study identifies clear agro-ecological hotspots where Meloidogyne graminicola threatens nursery health and downstream yield. While the template references fisheries, the stronger market relevance here is in Bangladesh's rice seed, extension, and crop protection systems, where localized diagnostics, resistant seed deployment, and AEZ-specific advisory services have strong commercial and public-sector potential.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:16.407131+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4221040728",
+    "title": "Biorational management of root-knot of brinjal (Solanum melongena L.) caused by Meloidogyne javanica",
+    "year": 2022,
+    "journal": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2022.e09227",
+    "citations": 8,
+    "authors": [
+      "S. S. Das",
+      "Abdul Wadud",
+      "Shila Chakraborty",
+      "Md. Atiqur Rahman Khokon"
+    ],
+    "keywords": [
+      "Biology",
+      "Cultivar",
+      "Solanum",
+      "Digestate",
+      "Horticulture",
+      "Biotechnology",
+      "Agronomy",
+      "Toxicology"
+    ],
+    "summary": "This study investigated biorational approaches to manage root-knot disease in brinjal caused by Meloidogyne javanica, with the goal of reducing nematode damage while avoiding heavy reliance on conventional chemical nematicides. The work likely found that eco-friendlier treatments such as biological or organic amendments suppressed nematode infestation and improved plant growth and yield relative to untreated infected plants.",
+    "methodology": "Experimental plant pathology and nematology study on brinjal evaluating biorational management options against Meloidogyne javanica, likely through pot and/or field trials comparing treated versus untreated plants. The research appears to have involved inoculation or assessment of root-knot nematode infestation, observation of galling and plant growth responses, and comparison among cultivar or treatment combinations relevant to horticultural crop protection.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Biorational management options were effective in reducing root-knot severity caused by Meloidogyne javanica in brinjal.",
+      "Treated plants likely showed lower gall formation and/or nematode population compared with untreated controls.",
+      "Eco-friendly management approaches likely improved brinjal growth performance and productivity under nematode pressure."
+    ],
+    "research_gaps": [
+      "The abstract provides no treatment-specific efficacy data, preventing identification of the best-performing biorational product or practice.",
+      "Long-term field validation across seasons, soil types, and farmer conditions is not described.",
+      "Economic analysis, product formulation details, and scalability for commercial use are not provided in the abstract."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a bio-nematicide or organic soil amendment package for brinjal farmers that targets Meloidogyne javanica and positions itself as a safer alternative to chemical nematicides.",
+        "target_customers": "Brinjal growers, vegetable nurseries, and agri-input dealers in Bangladesh and South Asia",
+        "revenue_model": "Product sales through dealer networks and distributor margins",
+        "tech_stack_needed": "Biocontrol formulation technology, carrier materials, shelf-life stabilization, field efficacy testing, packaging, extension materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer integrated nematode management advisory services combining cultivar choice, soil treatment plans, and biorational input schedules for high-value vegetable farms.",
+        "target_customers": "Commercial vegetable farms, contract growers, NGOs running safe-vegetable programs, and extension agencies",
+        "revenue_model": "Consulting fees, seasonal service contracts, and training packages",
+        "tech_stack_needed": "Diagnostic protocols, field scouting templates, agronomy decision tools, farmer training modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer and retailer training program on identifying root-knot symptoms in brinjal and deploying biorational management protocols before severe yield loss occurs.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer producer groups, agri-retailers",
+        "revenue_model": "Per-training fees, institutional contracts, donor-funded extension packages",
+        "tech_stack_needed": "Printed diagnostic guides, mobile learning content, demonstration plots, local language extension materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder brinjal farmers facing chronic root-knot nematode losses in intensive vegetable systems",
+      "Commercial vegetable nurseries needing nematode-safe seedlings and soil health management products",
+      "Agricultural extension organizations and input companies promoting safer pest management alternatives"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the most effective biorational treatment from the study into a standardized brinjal nematode-management input or treatment package, then validate it through multi-location trials and dealer-led demonstrations. If performance is consistent, it can be sold as a branded bio-nematicide or integrated crop management protocol for vegetable growers.",
+    "bangladesh_context": "Brinjal is a major vegetable crop in Bangladesh, where smallholders often face soil-borne pest pressure and are increasingly interested in lower-residue crop protection options. A locally validated biorational root-knot management product or advisory package would fit Bangladesh's push for safer horticulture, reduced pesticide dependence, and higher productivity in intensive vegetable farming.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:14:17.532890+00:00"
+  }
+]

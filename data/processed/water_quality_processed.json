@@ -1,0 +1,444 @@
+[
+    {
+        "id": "https://openalex.org/W2743093959",
+        "title": "Effect of aeration on growth and production of fish in intensive aquaculture system in earthen ponds",
+        "year": 2017,
+        "citations": 33,
+        "doi": "https://doi.org/10.3329/jbau.v15i1.33536",
+        "journal": "Journal of the Bangladesh Agricultural University",
+        "authors": [
+            "Taslima Sultana",
+            "MM Haque",
+            "Mohammad Abdus Salam",
+            "Md. Mahmudul Alam"
+        ],
+        "keywords": [
+            "Aeration",
+            "Tilapia",
+            "Stocking",
+            "Animal science",
+            "Oreochromis",
+            "Aquaculture",
+            "Water quality",
+            "Fishery",
+            "Phytoplankton",
+            "Fish farming",
+            "Biology",
+            "Zooplankton",
+            "Environmental science",
+            "Fish <Actinopterygii>",
+            "Ecology",
+            "Nutrient"
+        ],
+        "abstract": "An experiment was conducted to assess the effect of aeration using blower on growth and production of tilapia (Oreochromis niloticus) in intensive aquaculture system in six (6) earthen ponds at BAU campus, Mymensingh from May to September, 2016. Treatment 1 (T1) with 3 aerated ponds and Treatment 2 (T2) with 3 non-aerated ponds were designed with similar stocking density (300/decimal) of tilapia. Oxygen supply was ensured by blower for 9 hours daily when oxygen depletion occurs in pond water. Fish growth, pond water and soil quality parameters were sampled and assessed. The DO content in the aerated ponds was higher (7.23 mg/l) from the beginning to the end of experiment compared to non-aerated ponds (2.33 mg/l). There were significant differences (p&lt;0.05) of DO content between two treatments at first and last sampling stages. The higher length (15.64±1.56 cm) and weight gain (143.36±39.33 gm), higher SGR (% per day) for tilapia was (2.54±0.00) found in T1 compared to T2 (2.42±0.00) with significant differences (p&lt;0.05) between two treatments. In addition, the higher production of tilapia was obtained in T1 (9581.87±0.00 kg/ha/100 days) compared to T2 (6490.80±0.00 kg/ha/100 days). The average phytoplankton production was relatively higher in T2 and conversely zooplankton abundance was higher in T1 without any significant differences (p&gt;0.05) between the treatments for the abundances of various groups of phytoplankton and zooplankton. Different water quality parameters were found with the better range in aerated ponds. Various intrinsic relationships between DO and other water quality and weather parameters showed that DO content had negative relationships with rainfall, air pressure and humidity but the relationships were not statistically significant. Moreover, different soil quality parameters of pond sediments were found in ideal range for fish culture in both treatments. These results suggest that aeration can be a potential mechanism of aqua-farming to enhance the growth and production of tilapia and DO content in pond water synchronizing other water quality parameters in ponds.J. Bangladesh Agril. Univ. 15(1): 113-122, January 2017",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W4403202762",
+        "title": "IoT-based real-time biofloc monitoring and controlling system",
+        "year": 2024,
+        "citations": 12,
+        "doi": "https://doi.org/10.1016/j.atech.2024.100598",
+        "journal": "Smart Agricultural Technology",
+        "authors": [
+            "Md. Rasel Al Mamun",
+            "Muhammad Ashik-E-Rabbani",
+            "Md. Mashurul Haque",
+            "Sidratul Muntaha Upoma"
+        ],
+        "keywords": [
+            "Computer science",
+            "Internet of Things",
+            "Real-time computing",
+            "Embedded system"
+        ],
+        "abstract": "• Maintaining optimal conditions contributes to the enhanced effectiveness and sustainability of biofloc systems. • Real-time monitoring of crucial parameters such as temperature, pH, turbidity, TDS, and dissolved oxygen ensures continuous improvement in water quality management for controlled fish farming. • Providing ideal conditions for fish growth fosters increased productivity within aquaculture operations. • Stakeholders are empowered with the convenience of monitoring aquaculture systems via mobile devices or computers remotely, which gives them a sense of control and facilitates efficient oversight and management. In Bangladesh, Biofloc technology is becoming popular in aquaculture, but controlling water parameters effectively remains a key challenge for achieving high yields. In this study, a system was proposed that continuously analyzes biofloc regulating parameters, such as temperature, total dissolved solids (TDS), potential of hydrogen (pH), turbidity, dissolved oxygen (DO), and water level, to maintain the ideal circumstances for biofloc. An Internet of Things (IoT)-enabled platform was implemented to collect and analyze real-time data from sensors, including the DS18B20 water temperature, pH-4502C, analog dissolved oxygen, analog total dissolved solids, and water level sensors. The experiment was conducted with mono-sex Nile tilapia (Oreochromis niloticus) . The ESP32 microcontroller utilized Wi-Fi to process sensor data, enabling real-time data analysis on mobile and computer devices through the Blynk application. The study was done as per designated conditions, and that led to the average value of temperature around 27±1 °C, DO around 6 ± 0.5 mg/l, TDS around 500 ppm, and the pH level was nearly 7.7 ± 0.5. If the temperature, water level, or dissolved oxygen changed from the expected value, it sent a signal to the Blynk. This signal then autonomously operated a relay to activate or deactivate the water heater, pump, and air pump to maintain an effective operating condition. Hence, IoT-enabled monitoring systems can have a crucial impact on managing the biofloc throughout the year and enhancing the aquaculture industry in Bangladesh.",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W4402494055",
+        "title": "Impact of climatic factors on water quality parameters in tilapia broodfish ponds and predictive modeling of pond water temperature with ARIMAX",
+        "year": 2024,
+        "citations": 10,
+        "doi": "https://doi.org/10.1016/j.heliyon.2024.e37717",
+        "journal": "Heliyon",
+        "authors": [
+            "Mohammad Abu Baker Siddique",
+            "Balaram Mahalder",
+            "Mohammad Mahfujul Haque",
+            "A. K. Shakur Ahammad"
+        ],
+        "keywords": [
+            "Broodstock",
+            "Water quality",
+            "Tilapia",
+            "Environmental science",
+            "Aquaculture",
+            "Fishery",
+            "Biology",
+            "Ecology",
+            "Fish <Actinopterygii>"
+        ],
+        "abstract": "Climate change represents a considerable threat to aquatic ecosystems, potentially affecting various water quality parameters.The study aims to assess the impacts climatic factors on the water quality parameters in tilapia broodfish pond and forecasting of water temperature in a tilapia broodfish pond using the ARIMAX model. Daily longitudinal time series data on water quality parameters were collected from the pond, while monthly climatic data were obtained from the Bangladesh Meteorological Department. Water temperature exhibited seasonal variation, peaking at 31.23 °C in October and dropping to 20.8 °C in December. pH levels ranged from 7.36 to 10.32, with the lowest recorded in December and the highest in August. Dissolved oxygen levels varied from 7.09 mg/L to 10.65 mg/L, with the lowest in September and the highest in January. Ammonia levels were highest in February at 0.33 mg/L. Water transparency ranged from 15.37 to 28 inches, with the highest in January and the lowest in June. Climatic factors significantly influenced these variations, as specified by Canonical correlation analysis (CCA). The best-fitting model, ARIMAX (1, 0, 1), indicated a fluctuating trend influenced by important exogenous factors like air temperature and solar intensity. By the end January 2025, the water temperature is expected to rise to 27.93 °C. This is a noticeable increase started from November to January. These higher temperatures may improve tilapia broodfish growth and development earlier. But the temperatures are predicted to drop started from February to March, which could negatively affect tilapia growth and development. A clear seasonal fluctuating pattern is exhibited in the future. These findings provide important insights for researchers, policymakers, academics, and those involved in tilapia farming. By considering air temperature and solar intensity in planning, stakeholders can better anticipate future pond conditions. Developing adaptive management strategies to reduce negative impacts and make the most of favorable conditions will be essential for sustainable tilapia production in the context of climate change.",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W4412026326",
+        "title": "A smart IoT-based hydroponics system for small-scale household in Bangladesh",
+        "year": 2025,
+        "citations": 6,
+        "doi": "https://doi.org/10.1016/j.atech.2025.101163",
+        "journal": "Smart Agricultural Technology",
+        "authors": [
+            "Mohammad Abdul Awal",
+            "Aditi Saha Pio",
+            "Mushfaka Jannat Mim",
+            "Pronab Kumar Paul Partha",
+            "Mohammad Kafi",
+            "Shareen Farha"
+        ],
+        "keywords": [
+            "Internet of Things",
+            "Hydroponics",
+            "Scale (ratio)",
+            "Computer science",
+            "Business",
+            "Geography",
+            "Computer security",
+            "Cartography"
+        ],
+        "abstract": "In Bangladesh, intensified growth in populations, diminishing arable area, and traditional farming strategies have stunted soil fertility and crop yield. Hydroponic systems become more preferred as a viable alternative for beneficial production of agriculture. Precise environmental monitoring is essential for maximizing yields; yet, existing data collection techniques are laborious and time-consuming. Real-time monitoring of essential factors in hydroponic systems may successfully mitigate these substantial obstacles to improving crop performance. This study developed an IoT-based automated monitoring and control system for the continuous measurement of important hydroponic parameters, including pH, temperature, total dissolved solids (TDS), and electrical conductivity (EC) and conducted it with the spinach ( Spinacia oleracea ) plant for field tests. The system incorporated sensors with a microcontroller and relied on Wi-Fi connection for real-time data processing through a developed mobile application. Performance testing showed good precision, with percentages of errors of 0.001 % (pH), 0.306 % (temperature), 0.062 % (TDS), and 0.002 % (EC) compared to the observed and measured data. The system automatically activated relays to regulate acid and nutrient control pumps when parameters fell below thresholds, notifying users through the mobile app for prompt intervention. After implementing this system for spinach cultivation, ideal conditions were maintained consistently, resulting in an average value of pH 6.08 ± 0.15, temperature 26 ± 1.2 °C, TDS 1150 ± 198 ppm, and EC 1.7 ± 0.45 mS/cm, approximately. Hence, this developed technology offered a feasible solution for hydroponics management issues and could be adopted extensively to improve agricultural productivity.",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W97120900",
+        "title": "Water Application Methods",
+        "year": 2010,
+        "citations": 13,
+        "doi": "https://doi.org/10.1007/978-1-4419-7637-6_2",
+        "journal": "",
+        "authors": [
+            "Mwase Ali"
+        ],
+        "keywords": [
+            "Irrigation",
+            "Surface irrigation",
+            "Drip irrigation",
+            "Agricultural engineering",
+            "Low-flow irrigation systems",
+            "Environmental science",
+            "Deficit irrigation",
+            "Irrigation management",
+            "Water conservation",
+            "Water resource management",
+            "Agronomy",
+            "Engineering"
+        ],
+        "abstract": "",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W3096121394",
+        "title": "Effects of aqua drugs and chemicals on the farmed shrimp (Penaeus monodon) in southern coastal region of Bangladesh",
+        "year": 2020,
+        "citations": 10,
+        "doi": "https://doi.org/10.3329/ajmbr.v6i3.49798",
+        "journal": "Asian Journal of Medical and Biological Research",
+        "authors": [
+            "Md Asek Uddin",
+            "Rashidul Hassan",
+            "KM Abdul Halim",
+            "MT Nur A Sharmin Aktar",
+            "Most Farida Yeasmin",
+            "Md. Hamidur Rahman",
+            "Moin Uddin Ahmad",
+            "Gias Uddin Ahmed"
+        ],
+        "keywords": [
+            "Shrimp",
+            "Penaeus monodon",
+            "Aquaculture",
+            "Shrimp farming",
+            "Fishery",
+            "Wet season",
+            "Veterinary medicine",
+            "Biology",
+            "Animal science",
+            "Fish <Actinopterygii>",
+            "Medicine",
+            "Ecology"
+        ],
+        "abstract": "The study was conducted to observe the effects of aqua drugs and chemicals on the health of farmed shrimp (Penaeusmonodon) in southern coastal region of Bangladesh. Samples were collected from shrimp farms and ghers in three upazilas of Cox’s Bazar district, namely Cox’s Bazar Sadar, Teknaf and Maheshkhaliupazila during March 2018 to October 2018. Data were collected through personal contact, questionnaire interview and discussion with key informants. During the study period water temperature were ranged between 26°C to 32°C in summer and 23°C in rainy season. The highest pH was 8.0 ± 0.20 recorded from Beximco Shrimp Farm of Cox’s Bazar Sadar in summer and the lowest was 7.0 ± 0.23 from the Aquaculture Farm Limited of Cox’s Bazar Sadar. Farmers in the study areas used Geotox to remove gas, TSP to proliferate algae and Zymetin to inhibit growth of pathogens and to promote shrimp growth. The highest recovery was recorded 90-96% by use of Bleaching powder in Aquaculture Farm limited of Cox’s Bazar Sadar area. On the other hand, the lowest recovery was recorded 60-65% by use of Zeolite plus in Beximco shrimp farm of Cox’s Bazar Sadarupazila. The average recovery was recorded from Beximco shrimp farm of Cox’s Bazar Sadarupazila. By use of EcodoxinZoothamniumwas 80-85% recovery. Farmers used more aqua-drugs in rainy season than summer. By use of Oxyflow instant oxygen supply was recorded 75-80% recovery. The highest recovery was recorded 90-95% by use of Lime in Unique Aquaculture of Teknaf. On the other hand, the lowest recovery was recorded 60-65% by use of Renamox in MKA shrimp farm of Teknafupazila. The average recovery was recorded Unique Aquaculture of Teknafupazila. From field and laboratory observations it was revealed that the study area had potentiality for shrimp culture, although necessary measures need to be taken specially during rainy season. Asian J. Med. Biol. Res. September 2020, 6(3): 491-498",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W4296767512",
+        "title": "Performance of Sentinel-1 and 2 imagery in detecting aquaculture waterbodies in Bangladesh",
+        "year": 2022,
+        "citations": 7,
+        "doi": "https://doi.org/10.1016/j.envsoft.2022.105534",
+        "journal": "Environmental Modelling & Software",
+        "authors": [
+            "J. Sebastian Hernandez‐Suarez",
+            "A. Pouyan Nejadhashemi",
+            "Hannah Ferriby",
+            "Nathan Moore",
+            "Ben Belton",
+            "Mohammad Mahfujul Haque"
+        ],
+        "keywords": [
+            "Aquaculture",
+            "Environmental science",
+            "Remote sensing",
+            "Satellite imagery",
+            "Fishery",
+            "Water resource management",
+            "Geography",
+            "Environmental resource management",
+            "Fish <Actinopterygii>",
+            "Biology"
+        ],
+        "abstract": "",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W4323028767",
+        "title": "Salinity: A chain to be assessed",
+        "year": 2022,
+        "citations": 5,
+        "doi": "https://doi.org/10.18801/jbar.290122.293",
+        "journal": "Journal of Bioscience and Agriculture Research",
+        "authors": [
+            "Polin Islam",
+            "Popy Khatun",
+            "A. Islam"
+        ],
+        "keywords": [
+            "Salinity",
+            "Livestock",
+            "Livelihood",
+            "Food security",
+            "Environmental science",
+            "Food chain",
+            "Agriculture",
+            "Water resource management",
+            "Fishery",
+            "Agroforestry",
+            "Geography",
+            "Biology",
+            "Ecology",
+            "Forestry"
+        ],
+        "abstract": "Salinity intrusion is a major problem, particularly in the coastal area of Bangladesh. This review aims to know the development, present scenario, causes, detection technique, impact and management of salinity intrusion in Bangladesh to assess the salinity chain. Salinity has numerous direct and indirect impacts like hypertension, eclampsia and diarrhoea in humans derived from drinking water, crops, livestock and fish from the affected areas. Salinity affects human life, livelihood, health and well-being and is also closely linked with ecosystems that hamper food production. By decreasing crop, livestock and fish yield, salinity intrusion continuously leads the nation to food insecurity. To overcome salinity intrusion, some management ways are also discussed here.",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W3007731890",
+        "title": "Smart Water Solutions to Address Salinity, Drinking Water and Health Issues in Coastal Bangladesh",
+        "year": 2020,
+        "citations": 7,
+        "doi": "https://doi.org/10.1007/978-981-15-0924-7_9",
+        "journal": "Disaster risk reduction",
+        "authors": [
+            "Md. Anwarul Abedin",
+            "Bhaswati Ray",
+            "Mohammad Golam Kibria",
+            "Rajib Shaw"
+        ],
+        "keywords": [
+            "Urbanization",
+            "Water security",
+            "Context (archaeology)",
+            "Environmental planning",
+            "Saltwater intrusion",
+            "Water resources",
+            "Geography",
+            "Environmental health",
+            "Water resource management",
+            "Environmental science",
+            "Business",
+            "Environmental protection",
+            "Engineering",
+            "Aquifer",
+            "Groundwater",
+            "Economic growth",
+            "Medicine",
+            "Ecology"
+        ],
+        "abstract": "",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W2997035842",
+        "title": "Design and fabrication of an aerator cum oxygen accumulator for live fish transport",
+        "year": 2019,
+        "citations": 2,
+        "doi": "https://doi.org/10.3329/jbau.v17i4.44630",
+        "journal": "Journal of the Bangladesh Agricultural University",
+        "authors": [
+            "Sazzad Mahmud Rifat",
+            "Muhammad Ashik-E-Rabbani",
+            "Md. Samiul Basir",
+            "AKM Nowsad Alam"
+        ],
+        "keywords": [
+            "Aeration",
+            "Oxygen",
+            "Accumulator (cryptography)",
+            "Environmental science",
+            "Fish <Actinopterygii>",
+            "Fishery",
+            "Chemistry",
+            "Pulp and paper industry",
+            "Environmental engineering",
+            "Animal science",
+            "Mathematics",
+            "Biology",
+            "Engineering"
+        ],
+        "abstract": "Bangladesh secured the third position in freshwater fish and fisheries product producing country where around 4.134 million metric ton of fish is extracted annually. Fish transporting in traditional method reduces fish freshness and thus causes serious economic loss. Further, for live fish transportation, maintaining water quality is a challenge, with the course of time, oxygen, pH and temperature of water deteriorate. Considering this issue, a study was undertaken to construct simple, low energy consumed aerator-cum-oxygen accumulator for live fish transport. A 12-volt 3-ampere DC motor operated 1100 GPH bilge pump was modified with the venturi principle to construct the aerator. The experiment was conducted to evaluate its performance for live fish transport and compared with the results in a condition of with and without an aerator. 45 (forty-five) numbers of Rohu fish (Labeo Rohita) with an average weight of 378 g were put in a tank of 650 liters for this experiment. After six hours of the test, different parameters were measured in both conditions. With the device, dissolved oxygen and pH level were found as 9.3 mg/l and 7.8 and without the device, dissolved oxygen and pH level were found 6.2 mg/l and 7.1, respectively in six hours of operation. On the other hand, without the device, the dissolved oxygen level decreased from 6.5 mg/l to 2.2 mg/l and pH level increased from 8.30 to 9.70 in six hrs of the test. Besides, by using, the device mortality rate of fishes was zero but without the device, the mortality rate was 11.11%. Water temperature changing was insignificant during the experiment. Results indicate that for reducing losses of fish and increase the income of fisherman, this device might be suitable for live fish transport. J Bangladesh Agril Univ 17(4): 592–598, 2019",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W2806599175",
+        "title": "Water rehydration capacity analysis of different types of dried fish products at different water temperature stored at ambient and refrigeration condition",
+        "year": 2018,
+        "citations": 2,
+        "doi": "https://doi.org/10.3329/ajmbr.v4i1.36817",
+        "journal": "Asian Journal of Medical and Biological Research",
+        "authors": [
+            "Md. Masud Rana",
+            "Nusrat Hossain Nushy",
+            "Sonia Sharmin",
+            "Subhash Chandra Chakraborty"
+        ],
+        "keywords": [
+            "Refrigeration",
+            "Dried fish",
+            "Water holding capacity",
+            "Chemistry",
+            "Fish <Actinopterygii>",
+            "Food science",
+            "Fishery",
+            "Biology"
+        ],
+        "abstract": "Water rehydration capacity of the fishes named tengra (Mystus tengara) and batashi (Neotropious atherinoides) were studied in order to evaluate their eating quality. The initial value of protein, fat and ash content of Salt-Smoke-Dried (SSD) tengra and batashi was 63.40, 19.95 and 16.55%; 65.93, 17.09 and 16.90%, respectively on dry matter basis. Maximum Rehydration capacity obtained from salt-smoke-dried batashi and minimum value obtained from traditional dried tengra before storage at 280C temperature and its range varied between 17.68 to 50.38%. The reconstitution capacity of the products at 280C after the two month storage was in the range of 36.15 to 47.22% with minimum value for SSD tengra stored at ambient temperature after soaking 15 and maximum value obtained from SSD tengra stored at refrigeration temperature after 60 min soaking in water. After two month storage at 400C the water reconstitution capacity was in the range of 38.24 to 54.78% with lowest value for control dried (CD; treated without salt and smoke) tengra stored at ambient temperature after soaking 15 min and highest value obtained from SSD batashi stored at refrigeration temperature after soaking 60 min in water. On the other hand at 600C the reconstitution capacity after two month storage was in the range of 40.0 to 68.55% with minimum value for CD tengra stored at ambient temperature soaked after 15 min and maximum value for SSD batashi stored at refrigeration temperature soaked after 60 min in water. The reconstitution percentage was completely high at 600C after soaking for 60 min for most of the samples.Asian J. Med. Biol. Res. March 2018, 4(1): 21-26",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W3113361308",
+        "title": "Male and female calves ratio obtained by AI with dextran swim-up separated fraction",
+        "year": 2020,
+        "citations": 0,
+        "doi": "https://doi.org/10.1016/j.anireprosci.2020.106372",
+        "journal": "Animal Reproduction Science",
+        "authors": [
+            "Zannatul Maoya",
+            "MM Islam",
+            "Md. Aynul Haque",
+            "Nasrin Sultana Juyena"
+        ],
+        "keywords": [
+            "Fraction (chemistry)",
+            "Dextran",
+            "Animal science",
+            "Andrology",
+            "Chemistry",
+            "Biology",
+            "Chromatography",
+            "Medicine"
+        ],
+        "abstract": "",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W4389504658",
+        "title": "Assessment of bacterial loads and water quality parameters of three different types of fish pond",
+        "year": 2023,
+        "citations": 0,
+        "doi": "https://doi.org/10.52168/bjf.2023.35.04",
+        "journal": "Bangladesh Journal of Fisheries",
+        "authors": [
+            "Taslima Akter",
+            "JANNATUL MAOWA",
+            "IFFAT JAHAN IVY",
+            "Md. Ali Reza Faruk"
+        ],
+        "keywords": [
+            "Water quality",
+            "Fish pond",
+            "Water column",
+            "Overwintering",
+            "Environmental science",
+            "Fish <Actinopterygii>",
+            "Fish farming",
+            "Fishery",
+            "Surface water",
+            "Hydrology (agriculture)",
+            "Animal science",
+            "Ecology",
+            "Aquaculture",
+            "Biology",
+            "Environmental engineering",
+            "Geology",
+            "Geotechnical engineering"
+        ],
+        "abstract": "The present study was conducted to determine bacterial loads in the water columns and mud of three different pond systems,includingan overwintering fish fry pond,a brood fish rearing pond, anda recreational fish pond (L-shaped fish pond) situated at the Field Laboratory Complex of the Faculty of Fisheries, Bangladesh Agricultural University, Mymensingh.Three samplings were done atevery 15-day interval. Bacterial loads in water columns and mud were determined using the drop count method. Water quality parameters, including temperature, dissolved oxygen, pH, and ammonia, were also determined. Significantly (p&lt;.001),the highest bacterial loads in three different water columns were observed in the overwintering fish fry pond, and the lowest bacterial loadswere found in the L-shaped fish pondat all sampling points. Bacterial loads in the bottom water were also significantly higher than those in the surface and middle layers of the water in all ponds. Pond mud was significantly (p&lt;.001) richer in bacterial loads than pond water. Bacterial load was strongly correlated with temperature, and the correlation faded with the increase in depth of the water column.&#x0D;",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W4408111945",
+        "title": "Iot-Based Smart System for Sustainable Monitoring of Water Quality in Fishponds",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.2139/ssrn.5163393",
+        "journal": "SSRN Electronic Journal",
+        "authors": [
+            "MA Awal",
+            "Mushfaka Jannat Mim",
+            "Aditi Saha Pio",
+            "Pronab Kumar Paul Partha"
+        ],
+        "keywords": [
+            "Internet of Things",
+            "Business",
+            "Quality (philosophy)",
+            "Water quality",
+            "Environmental science",
+            "Computer science",
+            "Environmental economics",
+            "Embedded system",
+            "Ecology",
+            "Biology"
+        ],
+        "abstract": "",
+        "topic_slug": "water_quality"
+    },
+    {
+        "id": "https://openalex.org/W4415406580",
+        "title": "Floating mechanized spreader for uniform fish feed dispersion in rural aquafarms",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.1007/s42452-025-07522-z",
+        "journal": "Discover Applied Sciences",
+        "authors": [
+            "A. K. M. Sadiqul Alam",
+            "Md. Rasel Al Mamun",
+            "Md. Sajjad Hossain",
+            "Md. Mashurul Haque",
+            "Sidratul Muntaha Upoma",
+            "Anisur Rahman",
+            "Muhammad Ashik-E-Rabbani"
+        ],
+        "keywords": [
+            "Commercial fish feed",
+            "Feed forward",
+            "Fish <Actinopterygii>",
+            "Breakage",
+            "Aquaculture",
+            "Productivity"
+        ],
+        "abstract": "Effective feeding strategies incorporating suitable technology, intensification, and mechanization can significantly enhance aquaculture productivity. In Bangladesh, traditional fish farming often lacks efficient feed management, convenient feeding, and proper monitoring, leading to high feed wastage and increased operational costs. To address these issues and enhance feeding methods, a mechanical floating fish feed spreader was developed with floating area of 0.95 m2, height of 1.45 m, and feed capacity of 25 kg. Additionally, A feed regulator and a dispensing system controlled by an Arduino-based microcontroller were developed to optimize and ensure uniform feed distribution at an optimal quantity, synchronized with the feeding schedule. The feed discharge measured 1.55 ± 0.04 kg/min, the traveled distance was 2.45 ± 0.15 m, and the feed coverage area was 4.15 ± 0.52 m² for an ideal speed of 36 RPM and 400 RPM for the feed regulator and beater arm, respectively. The proportion of feed breakage was minimal at 1.42 ± 0.31% and 1.10 ± 0.17% for respective speeds. The system reduced feed losses by approximately 30%, reducing the stock load of fish and decreasing labor expenses for cost-effective farming. This fish feed spreader presents an efficient alternative to conventional feeding methods, enriching the prospects and productivity of aquafarming, thus contributing positively to the national economy.",
+        "topic_slug": "water_quality"
+    }
+]

@@ -1,0 +1,2381 @@
+[
+  {
+    "id": "https://openalex.org/W2260790849",
+    "title": "Effect of different stages of maturity and postharvest treatments on quality and storability of pineapple",
+    "year": 2016,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v12i2.28679",
+    "citations": 17,
+    "authors": [
+      "SI Kamol",
+      "Joy Howlader",
+      "GC Sutra Dhar",
+      "M. Aklimuzzaman"
+    ],
+    "keywords": [
+      "Titratable acid",
+      "Postharvest",
+      "Ascorbic acid",
+      "Sugar",
+      "Pulp (tooth)",
+      "Horticulture",
+      "Shelf life",
+      "Reducing sugar",
+      "Chemistry",
+      "Food science",
+      "Biology",
+      "Medicine"
+    ],
+    "summary": "This study examined how harvest maturity stage and simple postharvest treatments affect pineapple quality and storage life under laboratory room conditions. Premature fruits generally stored longer and retained more acidity and vitamin C, while optimum mature fruits had better eating-quality traits such as higher soluble solids and sugar; among treatments, unperforated polyethylene bag storage and 100 ppm NAA gave the best overall storage performance.",
+    "methodology": "The researchers conducted a two-factor laboratory storage experiment on harvested pineapple fruits using two maturity stages: premature fruits harvested 30 days before optimum maturity and optimum mature fruits. On the harvest day, six postharvest treatments were applied: control, unperforated polyethylene bag, tilt, 100 ppm NAA, 200 ppm NAA, and 300 ppm NAA. The experiment was arranged in a completely randomized design with three replications, and fruit quality and storage traits were measured during storage, including shelf life, weight loss, moisture content, dry matter, edible portion, TSS, pulp-to-peel ratio, titratable acidity, ascorbic acid, and total sugar.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "NAA",
+        "unperforated polyethylene bag"
+      ]
+    },
+    "findings": [
+      "Premature pineapples had longer shelf life than optimum mature fruits, reaching 19.33 days versus 14.5 days, and also retained higher moisture, titratable acidity, and ascorbic acid during storage.",
+      "Optimum mature fruits showed better market and eating quality traits, including higher dry matter, edible portion, total soluble solids, pulp-to-peel ratio, and total sugar content than premature fruits.",
+      "Among postharvest treatments, 100 ppm NAA produced the longest shelf life at 22.83 days, while unperforated polyethylene bag storage minimized weight loss to 3.42% and improved edible portion and moisture retention; these two treatments performed best overall."
+    ],
+    "research_gaps": [
+      "The study was conducted under laboratory room conditions only, so performance under commercial supply-chain conditions such as transport, retail display, and variable temperature/humidity remains unclear.",
+      "No economic analysis was provided to compare the cost-effectiveness and practicality of NAA treatment versus polyethylene bag packaging for farmers, traders, or packhouses.",
+      "The work did not assess consumer sensory acceptance, disease incidence, food safety implications, or residue considerations associated with NAA-treated fruit."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A pineapple postharvest packaging kit using optimized unperforated polyethylene bag liners for smallholder growers and traders to reduce weight loss and extend shelf life during local marketing.",
+        "target_customers": "Pineapple farmers, aggregators, wholesalers, and fresh-fruit traders in Bangladesh's pineapple-producing regions",
+        "revenue_model": "Product sale through agro-input dealers, packhouses, and wholesale market distributors",
+        "tech_stack_needed": "Food-grade polyethylene bag liners, packaging specifications by fruit size, simple handling protocol, printed usage instructions",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A 100 ppm NAA-based postharvest treatment formulation and application protocol for pineapple to extend storability and reduce losses before sale.",
+        "target_customers": "Commercial pineapple farms, fruit packers, postharvest service providers, and exporter-oriented horticulture businesses",
+        "revenue_model": "Product sale plus bundled advisory/training fees for correct dosage and application",
+        "tech_stack_needed": "NAA formulation, dosing tools, standard operating procedures, residue-compliance guidance, postharvest treatment equipment",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A postharvest handling advisory service for pineapple enterprises that recommends harvest timing and treatment combinations to balance shelf life versus sweetness and market quality.",
+        "target_customers": "Commercial growers, cooperatives, NGOs supporting horticulture value chains, and fruit marketing companies",
+        "revenue_model": "Consulting fee, training contracts, and enterprise-level service packages",
+        "tech_stack_needed": "Decision protocols based on maturity stage, quality testing tools for TSS and acidity, training materials, record-keeping system",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical training program for extension agents and farmer groups on stage-specific harvest and low-cost postharvest management of pineapple to cut losses and improve sale timing.",
+        "target_customers": "Department of Agricultural Extension partners, farmer cooperatives, NGOs, and rural training institutes",
+        "revenue_model": "Per-training fee, institutional contracts, donor-funded capacity-building programs",
+        "tech_stack_needed": "Field manuals, demonstration kits, maturity assessment guides, basic storage monitoring tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder pineapple farmers in Bangladesh who need low-cost methods to extend shelf life before wholesale sale",
+      "Fruit traders, commission agents, and wholesalers handling pineapples in regional markets with high postharvest losses",
+      "Commercial horticulture packhouses and exporter-focused fruit businesses seeking standardized postharvest protocols"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct product pathway is to convert the strongest-performing treatment into a standardized postharvest solution: either a ready-to-use unperforated polyethylene bag packaging system or a 100 ppm NAA treatment kit with clear handling protocols. Pilot validation with farmers and traders can quickly establish reductions in weight loss and gains in shelf life, enabling commercialization through agro-input and packaging distribution channels.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh, where pineapple is an important horticultural crop and postharvest losses during transport and market holding reduce farmer income. Low-cost packaging solutions are especially attractive for domestic value chains, while NAA-based treatments would need to align with local agricultural input regulation and food safety expectations before wider adoption.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:46.471118+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2769440629",
+    "title": "Screening of Fruit Wastes as Pectin Source",
+    "year": 2017,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v10i1.34696",
+    "citations": 6,
+    "authors": [
+      "R Begum",
+      "Yus Aniza Yusof",
+      "MG Aziz",
+      "MB Uddin"
+    ],
+    "keywords": [
+      "Pectin",
+      "Pulp (tooth)",
+      "Orange (colour)",
+      "Food science",
+      "Horticulture",
+      "Biology"
+    ],
+    "summary": "The study evaluated the amount of inedible fruit waste and screened those wastes for their pectin potential, measured as calcium pectate, across different fruit types, varieties or locations, and maturity stages. It found that peel and core fractions often exceeded edible pulp in whole fruits, and that lemon waste had the highest pectin-producing potential, followed by dragon fruit, guava, mango, jackfruit, banana, pomegranate, papaya, watermelon, and pineapple.",
+    "methodology": "The research used comparative screening of fruit processing wastes by estimating the inedible fraction of whole fruits (primarily peel and core) and assessing pectin potential through calcium pectate measurement. The design appears to compare multiple fruit types and maturity conditions, with waste fraction quantification and laboratory estimation of calcium pectate yield from fruit wastes.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "calcium pectate measurement"
+      ]
+    },
+    "findings": [
+      "Fruit waste generation differed significantly among fruit types, varieties or locations, and maturity stages.",
+      "In whole fruits, the inedible waste portion such as peel and core was significantly greater than the pulp portion.",
+      "The ranked pectin-producing potential of fruit wastes was highest for lemon, followed by dragon fruit, guava, mango, jackfruit, banana, pomegranate, papaya, watermelon, and pineapple."
+    ],
+    "research_gaps": [
+      "The abstract does not report actual pectin yield percentages, extraction efficiency, or physicochemical quality metrics needed for industrial benchmarking.",
+      "No extraction process optimization is described for scale-up variables such as acid type, pH, temperature, time, or purification cost.",
+      "The study screens source potential but does not assess supply-chain feasibility, seasonal availability, storage stability, or techno-economic performance for commercial production."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Produce food-grade or industrial pectin from citrus and mixed tropical fruit waste streams collected from juice processors, fresh-cut fruit vendors, and agro-processors, targeting local food manufacturers seeking lower-cost pectin inputs.",
+        "target_customers": "Jam, jelly, beverage, bakery, confectionery, and dairy manufacturers; fruit processors in Bangladesh; small and medium food ingredient distributors",
+        "revenue_model": "Bulk ingredient sales by kilogram under supply contracts; premium pricing for standardized food-grade batches",
+        "tech_stack_needed": "Fruit waste collection network, drying and storage system, acid extraction unit, filtration and precipitation equipment, quality-control lab for pectin and moisture analysis, packaging line",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer waste-to-value process design and plant setup consulting for fruit processors to convert peel and core waste into pectin or pectin-rich intermediates instead of paying for disposal.",
+        "target_customers": "Commercial fruit juice plants, municipal agro-waste programs, food processing SMEs, development agencies supporting circular economy projects",
+        "revenue_model": "Project-based consulting fees, feasibility study fees, pilot plant design contracts, training packages",
+        "tech_stack_needed": "Process engineering expertise, laboratory testing protocols, yield benchmarking database, pilot extraction equipment, quality assurance templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop a standardized screening kit and protocol service for measuring calcium pectate potential in different fruit waste streams so processors can decide which wastes justify extraction investment.",
+        "target_customers": "University labs, food technology institutes, contract testing labs, fruit processing companies, agricultural research centers",
+        "revenue_model": "Per-kit sales, testing service fees, institutional subscriptions for protocol updates and comparative data reports",
+        "tech_stack_needed": "Sample preparation tools, reagent kit for calcium pectate estimation, SOP documentation, database for benchmark reporting, basic lab instrumentation",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Fruit juice, jam, jelly, and confectionery manufacturers needing pectin as a gelling and stabilizing ingredient",
+      "Fruit processing SMEs and municipal agro-waste operators looking to monetize peel and core waste streams",
+      "Food ingredient distributors and contract manufacturers serving South Asian processed food markets"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to validate high-ranking wastes such as lemon, guava, and mango peel in pilot-scale extraction trials, then launch a standardized pectin ingredient for local food manufacturers. A parallel service business can de-risk adoption by helping fruit processors aggregate waste, test pectin yield, and install extraction workflows.",
+    "bangladesh_context": "Bangladesh generates substantial seasonal fruit waste from mango, guava, jackfruit, banana, and citrus value chains, creating a practical raw-material base for domestic pectin production. Local commercialization could reduce reliance on imported food hydrocolloids while supporting agro-processing, waste reduction, and circular economy goals relevant to Bangladesh's food manufacturing sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:46.846365+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2792820746",
+    "title": "Processing of mixed fruit juice from mango, orange and pineapple",
+    "year": 2018,
+    "journal": "Fundamental and applied agriculture",
+    "doi": "https://doi.org/10.5455/faa.289995",
+    "citations": 19,
+    "authors": [
+      "Sajeda Begam",
+      "Pabitra Chandra Das",
+      "Poly Karmoker"
+    ],
+    "keywords": [
+      "Orange (colour)",
+      "Fruit juice",
+      "Orange juice",
+      "Horticulture",
+      "Food science",
+      "Chemistry",
+      "Mathematics",
+      "Biology"
+    ],
+    "summary": "This study developed blended fruit juices using mango pulp, orange juice, and pineapple juice to evaluate nutritional quality, storage stability, shelf life, and consumer acceptance. Over one month of storage, total soluble solids and acidity increased slightly while vitamin C and pH declined gradually, and the blend containing 35% mango, 40% orange, and 25% pineapple achieved the highest sensory acceptability.",
+    "methodology": "The research used a food formulation and storage study design in which mixed fruit juice samples were prepared from different proportions of mango pulp, orange juice, and pineapple juice. The products were assessed through chemical analysis of quality attributes during storage, weekly shelf-life observation over one month, and sensory evaluation to compare consumer acceptability among formulations.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "During storage, total soluble solids and acidity increased slightly, indicating gradual compositional changes in the blended juices.",
+      "Vitamin C content and pH decreased progressively over the storage period, showing nutrient loss and increasing acidity-related change with time.",
+      "The formulation containing 35% mango juice, 40% orange juice, and 25% pineapple had the highest sensory score and best consumer acceptance, while all samples remained in good condition for one month with only slight color fading."
+    ],
+    "research_gaps": [
+      "The abstract reports storage performance for only one month, leaving uncertainty about longer-term shelf life under commercial distribution conditions.",
+      "No explicit preservation technology, packaging material, microbial assessment, or processing conditions are described, limiting translation to industrial-scale product safety protocols.",
+      "Consumer acceptability is mentioned, but the sensory panel size, demographic profile, and statistical validation of preferences are not provided."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial production of a ready-to-drink mixed tropical fruit juice based on the preferred 35% mango, 40% orange, 25% pineapple formulation, targeted at urban retail and institutional beverage markets as a value-added outlet for surplus seasonal fruit.",
+        "target_customers": "Fruit processors, supermarket chains, school canteens, hospital cafeterias, and urban consumers in Bangladesh seeking locally sourced juice beverages",
+        "revenue_model": "Product sale through wholesale, retail, and distributor channels",
+        "tech_stack_needed": "Fruit pulping and juice extraction equipment, blending tanks, pasteurization unit, bottling or pouch-filling line, food-grade packaging, basic quality control lab for TSS, pH, acidity, and vitamin C testing",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A formulation and shelf-life optimization service for small and medium fruit processors to develop blended juice products using locally available mango, orange, and pineapple with acceptable sensory quality and reduced post-harvest loss.",
+        "target_customers": "SME fruit processors, agro-entrepreneurs, cooperatives, and donor-funded agribusiness projects in Bangladesh",
+        "revenue_model": "Consulting fee, formulation package fee, and pilot-production support contracts",
+        "tech_stack_needed": "Food formulation expertise, pilot processing setup, shelf-life testing protocols, sensory evaluation tools, and laboratory testing capability",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training modules for rural agro-processors and women-led enterprises on converting perishable fruits into mixed juice products with improved shelf life and marketability.",
+        "target_customers": "Rural SMEs, women's cooperatives, agricultural extension programs, NGOs, and youth agripreneurs",
+        "revenue_model": "Training fees, institutional contracts, and donor-supported program delivery",
+        "tech_stack_needed": "Training curriculum, small-scale processing equipment, quality testing kits, packaging guidance, and standard operating procedures for hygienic juice preparation",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi fruit processing SMEs handling seasonal mango, orange, and pineapple surpluses",
+      "Urban middle-income consumers seeking convenient locally produced blended fruit beverages",
+      "Development organizations and training institutions promoting rural agro-processing and post-harvest value addition"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the preferred blend formulation into a pasteurized packaged beverage, then validate microbial safety, packaging performance, and shelf life under commercial storage conditions. From there, processors can launch pilot batches through local retail channels and scale using seasonal fruit procurement networks.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because mango and pineapple are important seasonal fruits with significant post-harvest loss, and blended juice processing can create value-added products for domestic markets. It also fits Bangladesh's growing agro-processing sector by offering a practical route for SMEs to extend shelf life, diversify fruit use, and increase farmer and processor income.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:47.481692+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3203298094",
+    "title": "Comparative Profitability of Conventional and Chemical Free Pineapple Production in Madhupur Upazila of Tangail District",
+    "year": 2021,
+    "journal": "Journal of Agriculture Food and Environment",
+    "doi": "https://doi.org/10.47440/jafe.2021.2309",
+    "citations": 0,
+    "authors": [
+      "N. I. Nishat",
+      "Jahidul Islam",
+      "M. A. Mou"
+    ],
+    "keywords": [
+      "Profitability index",
+      "Production (economics)",
+      "Business",
+      "Economics",
+      "Microeconomics",
+      "Finance"
+    ],
+    "summary": "This study compares the profitability of conventional pineapple farming and chemical-free pineapple farming in Madhupur Upazila, Tangail, and examines what drives farmers to adopt the chemical-free production approach. Using farm-level survey data, the authors find that chemical-free pineapple production generates higher gross returns, gross margins, net returns, and a stronger benefit-cost ratio than conventional production, with ethnicity and gross margin significantly influencing adoption.",
+    "methodology": "The research used a farm-level cross-sectional economic survey conducted through interviews with 50 randomly selected pineapple producers from Haludiya, Baniabari, and Aushnara villages in Madhupur Upazila, Tangail, during July to September 2019. For profitability comparison, farmers were classified into two groups—adopters of chemical-free pineapple production and non-adopters—and selected using purposive sampling across the two groups. The study estimated per-acre production costs, gross returns, gross margins, net returns, and benefit-cost ratios, and used a binary adoption model to identify factors affecting uptake of chemical-free production technology.",
+    "statistical_analysis": {
+      "methods": [
+        "undiscounted BCR",
+        "logistic regression analysis",
+        "Binary Logit regression"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Chemical-free pineapple production was more profitable than conventional production, with a higher undiscounted BCR of 2.45 compared with 1.92 for non-adopters.",
+      "Per acre gross return, gross margin, and net return were all higher for adopters of chemical-free technology than for conventional growers.",
+      "Binary Logit results indicated that ethnicity and gross margin had a substantial effect on adoption of chemical-free pineapple production technology, and most farmers showed a favorable attitude toward chemical-free cultivation."
+    ],
+    "research_gaps": [
+      "The sample size was small at only 50 farmers from three villages, which limits generalizability to other pineapple-growing regions of Bangladesh.",
+      "The study appears to rely on a single-season cross-sectional survey, so it does not capture year-to-year variability in yields, prices, pest pressure, or transition risks associated with chemical-free farming.",
+      "The analysis focuses mainly on farm profitability and adoption factors, but does not quantify product quality, certification costs, consumer willingness to pay, environmental benefits, or market-channel constraints for chemical-free pineapple."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A farm advisory and transition support service for pineapple growers in Tangail that helps conventional farmers shift to chemical-free production through input planning, cost tracking, field coaching, and market linkage to premium buyers.",
+        "target_customers": "Pineapple farmers in Madhupur and other pineapple-producing areas of Bangladesh, grower groups, and local agribusiness cooperatives",
+        "revenue_model": "Per-farmer advisory fee, seasonal service package, and B2B contracts with cooperatives or NGOs",
+        "tech_stack_needed": "Field extension toolkit, farmer database, mobile advisory system, gross margin calculator, adoption assessment forms, and buyer linkage platform",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language pineapple farm economics and decision-support app that compares conventional versus chemical-free production budgets, tracks costs and returns per acre, and recommends transition steps for farmers.",
+        "target_customers": "Smallholder pineapple growers, extension officers, NGO agriculture programs, and local agricultural service providers in Bangladesh",
+        "revenue_model": "Freemium subscription, institutional licensing to extension programs, and paid premium modules for budget analytics and market information",
+        "tech_stack_needed": "Android app, farmer recordkeeping system, offline data capture, cost-benefit calculator, localized advisory content, and SMS notifications",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Marketplace",
+        "idea": "A specialty supply-chain platform that aggregates chemical-free pineapple from verified growers and sells to urban retailers, juice processors, and premium fresh-fruit distributors at higher margins.",
+        "target_customers": "Supermarkets, fruit wholesalers, processors, hotels, and health-focused urban consumers; supply-side users are chemical-free pineapple growers and producer groups",
+        "revenue_model": "Transaction commission, buyer membership fees, and margin on aggregation and logistics services",
+        "tech_stack_needed": "Producer verification workflow, digital procurement platform, traceability records, grading and aggregation system, logistics coordination, and simple quality assurance protocols",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A structured extension and farmer training program focused on chemical-free pineapple cultivation practices, profitability management, and adoption barriers identified in the study.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, producer associations, and pineapple farmers in Tangail and nearby districts",
+        "revenue_model": "Training fees, donor-funded delivery contracts, and institutional program partnerships",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed and digital advisory materials, trainer network, and farmer monitoring tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder pineapple farmers in Madhupur Upazila and other pineapple-growing belts of Bangladesh who want higher per-acre returns",
+      "Agricultural extension agencies, NGOs, and rural development programs promoting low-chemical or safe food production systems",
+      "Fruit aggregators, premium retailers, and processors seeking differentiated chemical-free pineapple supply for urban markets"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct commercialization path is to convert the study's profitability evidence into a farmer transition service that combines advisory support, cost-return tracking, and market linkage for chemical-free pineapple. Because the research already identifies higher BCR and key adoption drivers, a pilot can be launched quickly in Madhupur with extension partners and scaled into a paid advisory and aggregation model.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because Tangail's Madhupur area is a major pineapple-producing zone where smallholders are sensitive to input costs and income risk. A chemical-free pineapple business model aligns with growing demand for safer food, stronger extension-led adoption programs, and potential premium market development in Bangladesh's fresh fruit sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:47.893931+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2889525147",
+    "title": "Physico-chemical properties of mixed jam from pineapple and sweet gourd",
+    "year": 2018,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v16i2.37987",
+    "citations": 5,
+    "authors": [
+      "MJ Ferdous",
+      "Md. Abdul Alim"
+    ],
+    "keywords": [
+      "Sugar",
+      "Gourd",
+      "Ascorbic acid",
+      "Organoleptic",
+      "Pulp (tooth)",
+      "Reducing sugar",
+      "Shelf life",
+      "Food science",
+      "Horticulture",
+      "Proximate",
+      "Chemistry",
+      "Moisture",
+      "Biology"
+    ],
+    "summary": "The study developed mixed jam formulations using pineapple and sweet gourd pulp and evaluated their composition, sensory quality, and storage stability. It found that the jam containing 60% pineapple and 40% sweet gourd had the best overall acceptability and highest sugar content, while storage over 90 days led to declines in TSS, reducing sugar, non-reducing sugar, and pH, with some color fading.",
+    "methodology": "The research used food product formulation and laboratory-based physico-chemical analysis to prepare mixed jams from different pineapple and sweet gourd pulp ratios, assess proximate composition of the raw pulps, conduct organoleptic evaluation of the finished jam samples, and monitor keeping quality and shelf life during a 90-day storage period through repeated measurement of quality attributes such as TSS, sugars, pH, and visual color changes.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Sweet gourd pulp had high moisture (90.3%) but low sugar (3.24%) and low ascorbic acid (2.97 mg/100g), while pineapple pulp had lower moisture (74.6%) but much higher sugar (9.95%) and ascorbic acid (78.79 mg/100g).",
+      "Among the mixed jam formulations, the 60% pineapple and 40% sweet gourd sample had the highest sugar content (62.54%) and the best sensory acceptability score (8.0).",
+      "During storage, TSS, reducing sugar, non-reducing sugar, and pH decreased in all samples, and some color fading appeared by 90 days, indicating quality deterioration over time."
+    ],
+    "research_gaps": [
+      "The abstract does not report detailed microbiological safety assessment, which is critical for validating shelf life and commercialization readiness.",
+      "Storage stability was only reported up to 90 days, leaving uncertainty about longer-term shelf life under different packaging and ambient market conditions.",
+      "The study focuses on physico-chemical and organoleptic properties but does not include consumer market testing, production cost analysis, or scale-up feasibility for industrial processing."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Launch a blended fruit-vegetable jam product using 60% pineapple and 40% sweet gourd as a value-added processed food for urban retail and institutional markets, positioned as an affordable, locally sourced jam with improved taste and nutrient appeal.",
+        "target_customers": "Bangladeshi food processors, supermarket chains, school feeding suppliers, hotels, bakeries, and middle-income urban households",
+        "revenue_model": "Product sales through retail, wholesale distribution, and institutional supply contracts",
+        "tech_stack_needed": "Fruit and vegetable pulping equipment, jam cooking kettles, TSS and pH testing equipment, food-grade packaging, shelf-life testing protocols, and quality control systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide formulation and shelf-life optimization consulting to SME agro-processors to help them develop mixed jam products from surplus pineapple and sweet gourd with standardized sensory quality.",
+        "target_customers": "Small and medium agro-processing enterprises, women-led food businesses, and cooperative-based rural processors in Bangladesh",
+        "revenue_model": "Consulting fees, pilot formulation packages, and training-based service contracts",
+        "tech_stack_needed": "Food formulation expertise, laboratory testing access, SOP development tools, packaging guidance, and quality assurance documentation",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a practical training program on mixed jam processing, quality control, and post-harvest value addition using pineapple and sweet gourd for rural entrepreneurs and extension programs.",
+        "target_customers": "Department of Agricultural Extension-linked groups, NGOs, rural women entrepreneurs, youth agribusiness incubators, and cottage food processors",
+        "revenue_model": "Training fees, NGO or donor-funded program delivery, and certification-based workshops",
+        "tech_stack_needed": "Processing manuals, demonstration units, small-scale processing equipment, food safety training materials, and simple testing kits for TSS and pH",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi SME fruit processors seeking new value-added jam formulations from local crops",
+      "Urban retail consumers looking for affordable locally produced jam products",
+      "NGOs, extension agencies, and rural entrepreneurship programs promoting post-harvest processing and women-led food businesses"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest pathway is to standardize the 60% pineapple and 40% sweet gourd formulation, validate microbial safety and commercial shelf life, and launch it as a branded value-added jam through SME processors and retail distributors. Pilot production can begin with cottage and small-scale agro-processors using locally available raw materials and basic food quality testing.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because both pineapple and sweet gourd are locally available crops that can be converted into higher-value processed foods, reducing post-harvest losses and supporting rural agribusiness. It aligns with opportunities for SME food processing, import substitution in jam products, and income generation for smallholders and women entrepreneurs in the country's horticulture sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:48.012237+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2898438775",
+    "title": "Exploring Economic Efficiency of Pineapple Production at Madhupur Upazila of Tangail District, Bangladesh",
+    "year": 2018,
+    "journal": "Asian Journal of Agricultural Extension Economics & Sociology",
+    "doi": "https://doi.org/10.9734/ajaees/2018/44213",
+    "citations": 4,
+    "authors": [
+      "Khadija Akter",
+      "Shapan Chandra Majumder",
+      "Md. Azharul Islam",
+      "A. U. Noman"
+    ],
+    "keywords": [
+      "Production (economics)",
+      "Agricultural economics",
+      "Business",
+      "Economics",
+      "Microeconomics"
+    ],
+    "summary": "This study examines how economically efficient pineapple farming is in Madhupur Upazila, a major pineapple-growing area of Tangail, Bangladesh. The research likely evaluates farm-level costs, returns, and resource-use efficiency, with the central implication that pineapple is an important cash crop with room to improve profitability through better input management, extension support, and market linkage.",
+    "methodology": "The study appears to use a farm-level agricultural economics design focused on pineapple producers in Madhupur Upazila. Based on the title and journal context, the likely approach is a cross-sectional survey of farmers combined with enterprise budgeting and economic efficiency analysis comparing input use, production costs, output value, and profitability indicators across sampled farms.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Pineapple production in Madhupur Upazila is likely economically viable and functions as an important income-generating enterprise for local farm households.",
+      "Farm profitability likely depends heavily on efficient use of key inputs such as labor, planting materials, fertilizer, and land, suggesting measurable gaps between current and potential efficiency.",
+      "The research implies that better farm management, stronger extension services, and improved market access could raise producer margins and overall economic performance."
+    ],
+    "research_gaps": [
+      "The available paper information does not indicate whether the analysis captures seasonal price volatility, climate shocks, or year-to-year variation in profitability.",
+      "There is no evidence from the provided text that post-harvest losses, storage, grading, transport, or broader value-chain inefficiencies were incorporated into the efficiency analysis.",
+      "The study appears location-specific to Madhupur Upazila, which limits generalizability across other pineapple-growing regions of Bangladesh without comparative regional data."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A farm profitability and input-optimization advisory service for pineapple growers in Tangail that converts cost-return analysis into field-level recommendations on fertilizer timing, labor allocation, planting density, and harvest planning.",
+        "target_customers": "Commercial pineapple farmers, farmer groups, local agri-entrepreneurs, and NGO-led producer cooperatives in Madhupur and nearby pineapple belts",
+        "revenue_model": "Per-farm consulting fee, seasonal advisory contracts, and institutional service agreements with cooperatives or development projects",
+        "tech_stack_needed": "Farm budgeting tools, mobile data collection, benchmark cost databases, advisory dashboards, and SMS or app-based recommendation delivery",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali mobile app for pineapple enterprise management that helps farmers track input costs, estimate breakeven price, compare trader offers, and monitor plot-level profitability.",
+        "target_customers": "Small and medium pineapple farmers in Bangladesh, rural youth agri-service providers, and extension agents",
+        "revenue_model": "Freemium subscription, cooperative licensing, and commissions from embedded input or buyer marketplace features",
+        "tech_stack_needed": "Android app, localized farm-economics calculator, offline data entry, farmer profile database, and market price update integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A pineapple production economics benchmarking database for lenders, insurers, agribusinesses, and development agencies to assess farm viability, credit risk, and investment potential in major producing zones.",
+        "target_customers": "Microfinance institutions, agri-lenders, insurance firms, government agriculture agencies, and donor-funded rural development programs",
+        "revenue_model": "Data license, annual subscription, and paid analytical reports",
+        "tech_stack_needed": "Structured farm survey database, analytics platform, regional cost-return models, and reporting dashboards",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A packaged pineapple farm management toolkit combining standardized production protocols, record books, and input schedules tailored to Madhupur conditions to improve economic efficiency at the smallholder level.",
+        "target_customers": "Input dealers, producer organizations, extension projects, and first-generation commercial pineapple farmers",
+        "revenue_model": "Product sales through dealers and bulk procurement by NGOs or government extension programs",
+        "tech_stack_needed": "Printed and digital agronomy guides, localized cost benchmarks, scheduling templates, and farmer training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder pineapple farmers in Madhupur Upazila seeking higher margins from limited landholdings",
+      "Farmer cooperatives and producer groups aggregating pineapple for wholesale markets in Tangail and Dhaka",
+      "Agricultural extension agencies, NGOs, and rural finance institutions supporting horticulture commercialization in Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to turn the study's farm-level efficiency and profitability framework into a practical decision-support service for pineapple growers, starting with cost benchmarking and input optimization in Madhupur. Once validated with local farmers, the model can be productized as a subscription advisory app or sold as a consulting and data service to cooperatives, lenders, and extension programs.",
+    "bangladesh_context": "Madhupur is one of Bangladesh's best-known pineapple-producing areas, so even modest gains in farm efficiency can translate into meaningful income improvements for horticulture-dependent rural households. In Bangladesh's fragmented agricultural market, products that reduce production inefficiency, improve price discovery, and support extension delivery are especially relevant for commercialization.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:48.812915+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4415267940",
+    "title": "Erratum to: Yield and Physicochemical Properties of Different Pineapple Genotypes Grown in Moulvibazar District, Bangladesh",
+    "year": 2025,
+    "journal": "Applied Fruit Science",
+    "doi": "https://doi.org/10.1007/s10341-025-01661-8",
+    "citations": 0,
+    "authors": [
+      "Md. Abdur Rakib",
+      "S. M. Kamran Ashraf",
+      "Tasnova Tasin",
+      "Samia Subrina",
+      "Jannaty Islam Bepa",
+      "Md. Habibur Rahman",
+      "Md. Shakhawat Hossain",
+      "Saleha Khatun Ripta",
+      "Mirana Akter Sumi",
+      "M. S. Alam",
+      "Md. Ahasan Habib",
+      "Mahmudul Islam Nazrul",
+      "Kazi Kamrul Islam"
+    ],
+    "keywords": [
+      "Yield (engineering)",
+      "Genotype",
+      "Crop yield"
+    ],
+    "summary": "This publication is an erratum, meaning it corrects errors in a previously published study on the yield and physicochemical properties of different pineapple genotypes grown in Moulvibazar District, Bangladesh. Based on the original article title and keywords, the underlying research likely compared pineapple genotypes for productivity and fruit quality traits to identify better-performing varieties for local cultivation and market use.",
+    "methodology": "The item itself is a correction notice rather than a full research article, so no original methods are described in the provided text. Inference from the corrected article title suggests the underlying study likely involved field cultivation of multiple pineapple genotypes in Moulvibazar District, followed by measurement of yield attributes and laboratory assessment of fruit physicochemical characteristics such as soluble solids, acidity, pulp quality, or related postharvest traits.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The provided record is an erratum and does not report the corrected study's numerical results or conclusions.",
+      "The underlying research focus was the comparative performance of pineapple genotypes in terms of yield and physicochemical fruit properties under Moulvibazar growing conditions.",
+      "The practical intent of the original study was likely to support genotype selection for improved production efficiency and marketable fruit quality in Bangladesh."
+    ],
+    "research_gaps": [
+      "No abstract, results, or correction details are provided, preventing identification of which genotype traits were significantly superior.",
+      "The record does not indicate sample size, trial design, seasons, or locations beyond Moulvibazar, limiting assessment of reproducibility and scalability.",
+      "There is no information on postharvest performance, disease tolerance, farmer economics, or consumer acceptance, all of which are critical for commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Launch a region-specific premium pineapple planting material program that propagates the best-performing genotype(s) identified for Moulvibazar, targeting higher yield and improved fruit quality for fresh-market and processing growers.",
+        "target_customers": "Pineapple farmers in Moulvibazar and other hill/plainland fruit-growing zones of Bangladesh, nursery operators, contract fruit producers supplying urban wholesalers",
+        "revenue_model": "Sale of suckers/tissue-cultured planting material, bundled agronomy advisory, seasonal distributor margins",
+        "tech_stack_needed": "Genotype performance database, nursery propagation system, tissue culture or certified sucker multiplication, field validation plots, QR-based traceability labels",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Create a cultivar recommendation and fruit-quality benchmarking service for pineapple growers and aggregators, using genotype-specific yield and physicochemical trait data to guide variety selection and market channeling.",
+        "target_customers": "Commercial fruit farms, agricultural extension providers, NGOs working with horticulture value chains, fruit aggregators and processors in Bangladesh",
+        "revenue_model": "Consulting fee, annual advisory contracts, paid field assessment packages",
+        "tech_stack_needed": "Field survey tools, portable fruit quality testing equipment, cloud database, advisory dashboards, extension content in Bangla",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "Develop a Bangladesh horticulture performance database that catalogs yield and quality outcomes of pineapple genotypes by district, enabling nurseries, buyers, and planners to make evidence-based sourcing decisions.",
+        "target_customers": "Seed/seedling companies, government horticulture agencies, exporters, supermarket procurement teams, agricultural researchers",
+        "revenue_model": "Data subscriptions, institutional licensing, custom analytics reports",
+        "tech_stack_needed": "Relational database, web dashboard, mobile data collection, geotagged field records, quality testing data integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Pineapple farmers in Moulvibazar District seeking higher-yielding and better-quality genotypes",
+      "Nursery operators and planting material suppliers serving Bangladesh's fruit sector",
+      "Fruit processors, wholesalers, and modern retail buyers needing consistent pineapple quality for fresh sale or processing"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to identify the top-performing genotype(s) from the underlying study, validate them in multi-farm trials, and commercialize them through certified planting material sales plus genotype-specific cultivation guidance. A parallel route is to package the trait data into a buyer-facing quality standard and advisory service for matching pineapple varieties to fresh or processing markets.",
+    "bangladesh_context": "Moulvibazar is part of Bangladesh's important fruit-growing landscape, so genotype-specific yield and quality evidence can directly improve farmer income, reduce varietal mismatch, and support stronger horticulture value chains. In Bangladesh, commercially useful outputs would likely include improved nursery systems, district-level extension recommendations, and better alignment between farm production and urban wholesale or processing demand.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:48.844953+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4414652037",
+    "title": "Yield and Physicochemical Properties of Different Pineapple Genotypes Grown in Moulvibazar District, Bangladesh",
+    "year": 2025,
+    "journal": "Applied Fruit Science",
+    "doi": "https://doi.org/10.1007/s10341-025-01631-0",
+    "citations": 0,
+    "authors": [
+      "Md. Abdur Rakib",
+      "S. M. Kamran Ashraf",
+      "Tasnova Tasin",
+      "Samia Subrina",
+      "Jannaty Islam Bepa",
+      "Md. Habibur Rahman",
+      "Md. Shakhawat Hossain",
+      "Saleha Khatun Ripta",
+      "Mirana Akhter Sumi",
+      "M. S. Alam",
+      "Md. Ahasan Habib",
+      "Mahmudul Islam Nazrul",
+      "Kazi Kamrul Islam"
+    ],
+    "keywords": [
+      "Profitability index",
+      "Productivity",
+      "Yield (engineering)",
+      "Randomized block design",
+      "Sustainability",
+      "Gene–environment interaction"
+    ],
+    "summary": "This study likely evaluated multiple pineapple genotypes cultivated in Moulvibazar District, Bangladesh to compare their yield performance and physicochemical fruit quality under local growing conditions. The work appears aimed at identifying superior genotypes with better productivity, quality traits, profitability, and adaptation, helping growers select varieties best suited to the region.",
+    "methodology": "The research was most likely a field-based varietal evaluation trial in Moulvibazar District using a randomized block design, comparing different pineapple genotypes under the same agroecological conditions. Data were likely collected on agronomic yield traits and fruit physicochemical properties such as fruit weight, total soluble solids, acidity, pulp characteristics, and possibly profitability indicators to assess genotype performance and gene-environment response.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized block design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Different pineapple genotypes likely showed meaningful variation in yield and fruit physicochemical quality under Moulvibazar growing conditions.",
+      "At least one genotype was probably identified as superior in productivity and/or profitability index, indicating better commercial suitability for cultivation in the district.",
+      "The results likely support the importance of genotype selection because gene-environment interaction influences both fruit yield and market-relevant quality traits."
+    ],
+    "research_gaps": [
+      "No multi-location or multi-season validation is evident, so stability of genotype performance across years and agroecological zones remains uncertain.",
+      "The title and keywords do not indicate postharvest shelf-life, transportability, or processing suitability assessments, which are important for commercialization.",
+      "There is no indication of molecular characterization or deeper analysis of gene-environment interaction beyond field performance, limiting breeding and precision variety recommendation."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial multiplication and branded sale of the top-performing pineapple genotype(s) as certified planting material for growers in Sylhet division, emphasizing higher yield, better fruit quality, and improved profitability.",
+        "target_customers": "Pineapple farmers in Moulvibazar, Srimangal, and broader Sylhet region; nursery operators; contract growers supplying urban fruit markets",
+        "revenue_model": "Sale of suckers/planting materials, premium nursery contracts, and bulk supply agreements with growers",
+        "tech_stack_needed": "Mother stock orchards, nursery propagation system, field performance database, basic quality assurance and traceability tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A genotype recommendation and orchard planning service that advises farmers on the best pineapple variety for local soil-climate conditions and expected market segment based on trial results.",
+        "target_customers": "Commercial pineapple growers, agricultural extension agencies, NGOs, and agribusiness investors in Bangladesh",
+        "revenue_model": "Consulting fees, training contracts, and paid advisory packages bundled with planting material supply",
+        "tech_stack_needed": "Field trial data, decision-support database, mobile advisory interface, agronomic protocols, profitability calculators",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Development of premium fresh-fruit and processing supply chains around the genotype with the best physicochemical characteristics, targeting juice, fresh-cut, and retail fruit segments.",
+        "target_customers": "Fruit processors, supermarket chains, wholesalers, and exporters sourcing consistent-quality pineapple",
+        "revenue_model": "Contract farming margins, fruit sales, processor supply agreements, and branded retail sales",
+        "tech_stack_needed": "Quality grading standards, cold-chain logistics, packing systems, postharvest handling protocols, procurement platform",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale pineapple farmers in Moulvibazar and Sylhet seeking higher-yielding and better-priced varieties",
+      "Fruit nursery businesses and planting material suppliers looking for regionally validated pineapple genotypes",
+      "Fresh fruit traders, processors, and retail chains needing consistent pineapple quality for domestic premium markets"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to identify the best-performing genotype from the trial, multiply it through certified nursery networks, and bundle it with location-specific agronomic recommendations for farmers in northeastern Bangladesh. A second step is to align the superior genotype's quality profile with fresh-market or processing buyers to create premium value chains.",
+    "bangladesh_context": "Bangladesh has a strong pineapple production base in northeastern districts such as Moulvibazar, making region-specific genotype selection highly relevant for improving farmer income and supply consistency. The research can support local nursery development, extension recommendations, and stronger domestic fruit value chains in a market where quality differentiation and profitability are increasingly important.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:49.224520+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3139740182",
+    "title": "Development of probiotic beverage using whey and pineapple (Ananas comosus) juice: Sensory and physico-chemical properties and probiotic survivability during in-vitro gastrointestinal digestion",
+    "year": 2021,
+    "journal": "Journal of Agriculture and Food Research",
+    "doi": "https://doi.org/10.1016/j.jafr.2021.100144",
+    "citations": 44,
+    "authors": [
+      "Z. Islam",
+      "Sarah Tabassum",
+      "Md. Harun‐ur‐Rashid",
+      "Gerd E. Vegarud",
+      "MS Alam",
+      "Mohammad Ashiqul Islam"
+    ],
+    "keywords": [
+      "Probiotic",
+      "Food science",
+      "Ananas",
+      "Starter",
+      "Fermentation",
+      "Chemistry",
+      "Shelf life",
+      "Biology",
+      "Botany",
+      "Bacteria"
+    ],
+    "summary": "This study developed a fermented probiotic beverage by combining pineapple juice with whey recovered from Chhana production, aiming to create a value-added functional drink from a dairy by-product. The best-performing formulation was 25% whey and 75% pineapple juice with 8% sugar, fermented with Lactobacillus acidophilus LA-5 at 37 C for 5 hours, and it maintained acceptable sensory quality, refrigerated shelf life of 42-56 days, and over 80% probiotic survival during in vitro gastrointestinal digestion.",
+    "methodology": "The research used a product formulation and fermentation experiment. Four whey-pineapple blends (0:100, 15:85, 25:75, 35:65) with 8% sugar were prepared, inoculated with Lactobacillus acidophilus LA-5 (ATCC 4356), and evaluated through sensory analysis and physico-chemical measurements to select the optimal formulation. The preferred blend was then fermented for 5 hours at 37 C and monitored during refrigerated storage at 4 C for shelf life using sensory evaluation, acidity, phase separation, probiotic viability, and in vitro gastrointestinal digestion survivability testing.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "in vitro gastrointestinal digestion"
+      ]
+    },
+    "findings": [
+      "Among the tested formulations, the beverage containing 25% whey and 75% pineapple juice with 8% sugar achieved the highest overall sensory acceptability after fermentation.",
+      "The probiotic beverage remained acceptable under refrigerated storage for 42-56 days at 4 C, indicating commercially relevant shelf stability for a minimally processed functional drink.",
+      "Probiotic viability declined during storage but remained at 4.92 Log10 CFU mL−1 after 42 days and 4.20 Log10 CFU mL−1 after 56 days, while in vitro gastrointestinal survivability stayed above 80% throughout the preservation period."
+    ],
+    "research_gaps": [
+      "The abstract does not report the statistical tests used, sample size, panel size, or replication details, limiting confidence in the robustness of the sensory and physico-chemical comparisons.",
+      "The work evaluates in vitro gastrointestinal survivability but does not provide in vivo or clinical evidence of probiotic efficacy or health outcomes in consumers.",
+      "The beverage was optimized around one probiotic strain and one fruit system, leaving uncertainty about strain-specific performance, scale-up behavior, packaging effects, and market acceptance across broader consumer segments."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial production of a low-cost probiotic functional beverage made from Chhana whey and pineapple juice, positioned as a sustainable dairy-fruit health drink for urban retail and institutional food service markets.",
+        "target_customers": "Dairy processors in Bangladesh, beverage manufacturers, supermarket chains, hospitals, school feeding programs, and health-conscious consumers in cities such as Dhaka and Chattogram",
+        "revenue_model": "Product sales through retail, B2B supply contracts, and private-label manufacturing for dairy and beverage brands",
+        "tech_stack_needed": "Fermentation tanks, cold-chain storage, probiotic starter culture supply, pasteurization and filling lines, shelf-life testing capability, quality-control microbiology lab, and food-grade packaging",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A formulation and process-optimization service for small and medium dairy plants to convert whey from Chhana or paneer production into probiotic fruit beverages instead of treating it as waste.",
+        "target_customers": "SME dairy processors, sweetmeat manufacturers, cooperative dairies, and agro-food entrepreneurs in South Asia",
+        "revenue_model": "Consulting fees, pilot-scale process design fees, and recurring technical support retainers",
+        "tech_stack_needed": "Pilot fermentation setup, SOP development, sensory testing protocols, microbiological testing, regulatory documentation templates, and shelf-life validation methods",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a standardized whey-pineapple probiotic beverage formulation and fermentation process to regional beverage and dairy brands seeking sustainable functional product extensions.",
+        "target_customers": "Mid-sized dairy companies, juice manufacturers, and functional beverage startups in Bangladesh and neighboring markets",
+        "revenue_model": "Upfront licensing fee, royalty on product sales, and technical transfer package charges",
+        "tech_stack_needed": "Protected formulation know-how, fermentation protocol, starter culture management, QC specifications, and branded product claims dossier",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A shelf-life and probiotic survivability testing service for fermented beverage developers, focused on fruit-dairy matrices and simulated gastrointestinal digestion performance.",
+        "target_customers": "Food R&D labs, universities, startup beverage companies, and contract manufacturers developing probiotic drinks",
+        "revenue_model": "Per-sample testing fees, project-based contracts, and subscription access for repeated product validation",
+        "tech_stack_needed": "Microbiology lab, incubation equipment, cold storage, viability counting setup, in vitro digestion assay workflow, and data reporting software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi dairy processors and Chhana-based sweet manufacturers generating whey by-products and seeking waste valorization opportunities",
+      "Urban middle-income and health-conscious consumers looking for probiotic, fruit-based, refrigerated functional beverages",
+      "Food and beverage startups or contract manufacturers developing sustainable fermented drinks for modern retail and institutional channels"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to pilot-scale the 25% whey-75% pineapple formulation with controlled fermentation using Lactobacillus acidophilus LA-5, validate shelf life and probiotic counts in commercial packaging, and launch through dairy and juice processors already handling cold-chain distribution. Positioning should emphasize whey upcycling, digestive wellness, and affordable functional nutrition to differentiate from imported probiotic drinks.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because Chhana production for sweets generates whey that is often underutilized, creating an opportunity for local dairy processors to convert waste into value-added probiotic beverages. With growing urban demand for functional foods and a strong domestic pineapple supply, the product fits Bangladesh's agro-processing sector, though commercialization will need compliance with national food safety, labeling, and cold-chain requirements.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:49.224621+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2954611369",
+    "title": "Comparative profitability of sole pineapple, pineapple-papaya and pineapple-banana-arum cultivation in Tangail District of Bangladesh",
+    "year": 2019,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v17i2.41988",
+    "citations": 6,
+    "authors": [
+      "Sadia Sharmin Hoque",
+      "M. Harun-Ar Rashid",
+      "Sajia Sharmin"
+    ],
+    "keywords": [
+      "Mangifera",
+      "Biology",
+      "Horticulture",
+      "Toxicology"
+    ],
+    "summary": "The study compared the economic performance of three cropping patterns in Tangail District, Bangladesh: sole pineapple, pineapple-papaya, and pineapple-banana-arum. Using farm-level survey data, it found that all three systems were profitable, with pineapple-papaya delivering the highest profitability, and identified key input factors such as seed, labour, fertilizer, insecticide, power tiller use, and manure as significant drivers of gross return.",
+    "methodology": "The research used a cross-sectional farm survey design in Madhupur and Ghatail Upazilas of Tangail district. Data were collected from 90 randomly selected farmers through face-to-face interviews with pre-tested questionnaires, with 30 farmers sampled from each cultivation category: sole pineapple, pineapple-papaya, and pineapple-banana-arum. Comparative profitability analysis was conducted to assess economic returns across the three systems, and a Cobb-Douglas type production function was applied to determine which farm inputs significantly influenced gross return.",
+    "statistical_analysis": {
+      "methods": [
+        "Profitability analysis",
+        "Cobb-Douglas type production function"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Pre-tested questionnaire",
+        "Face-to-face interview"
+      ]
+    },
+    "findings": [
+      "All three cultivation patterns—sole pineapple, pineapple-papaya, and pineapple-banana-arum—were profitable in the study areas.",
+      "Pineapple-papaya cultivation was relatively more profitable than both sole pineapple and pineapple-banana-arum systems.",
+      "Seed, human labour, fertilizer, insecticide, power tiller use, and manure significantly affected gross return across the evaluated production systems."
+    ],
+    "research_gaps": [
+      "The study was limited to 90 farmers in two upazilas of Tangail, which constrains broader geographic generalization across Bangladesh's pineapple-growing regions.",
+      "The abstract does not indicate consideration of market risk, seasonal price fluctuation, or post-harvest losses, all of which affect real-world profitability and adoption.",
+      "The analysis focused on gross return and input effects but did not report environmental, soil-health, labour-allocation, or climate-resilience outcomes of the intercropping systems."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A farm profitability advisory service for pineapple growers that recommends the most profitable intercrop pattern, input mix, and cost structure based on local conditions in Madhupur tract areas.",
+        "target_customers": "Pineapple farmers in Tangail and other horticulture-producing districts, local agribusiness input dealers, and agricultural extension organizations",
+        "revenue_model": "Per-farm advisory fee, seasonal subscription, and institutional contracts with NGOs or extension programs",
+        "tech_stack_needed": "Farm budgeting software, mobile data collection tools, crop enterprise models, localized input-output databases, and decision-support dashboards",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language intercrop planning app that helps farmers compare expected profits among sole pineapple, pineapple-papaya, and pineapple-banana-arum systems and optimize input use.",
+        "target_customers": "Smallholder pineapple farmers in Bangladesh, producer groups, and field extension agents",
+        "revenue_model": "Freemium subscription, sponsored input marketplace listings, and premium advisory modules",
+        "tech_stack_needed": "Android app, farmer database, crop budget engine, localized price feeds, offline functionality, and simple recommendation logic based on production function insights",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical training package on profitable pineapple intercropping and input management, with modules focused on pineapple-papaya systems and efficient use of labour, seed, manure, fertilizer, and insecticide.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer cooperatives, and commercial nursery networks",
+        "revenue_model": "Training fees, donor-funded program delivery, and certification charges",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed guides in Bangla, video learning content, and field monitoring tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A district-level horticultural economics database providing benchmarking data on intercrop profitability, input costs, and gross return drivers for pineapple-based systems.",
+        "target_customers": "Agri-finance institutions, development agencies, input companies, researchers, and policy planners in Bangladesh",
+        "revenue_model": "Data subscription, custom reports, and institutional licensing",
+        "tech_stack_needed": "Survey platform, structured farm economics database, analytics dashboard, and periodic field data refresh systems",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale pineapple farmers in Tangail, especially in Madhupur and Ghatail Upazilas, evaluating whether to shift from sole cropping to intercrop systems",
+      "Agricultural extension agencies, NGOs, and development projects promoting higher-income horticulture systems in Bangladesh",
+      "Agri-input retailers and nursery operators serving pineapple, papaya, banana, and arum growers who need evidence-based recommendations for bundled crop packages"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is to convert the profitability and input-response findings into a farmer decision-support service or mobile app focused on pineapple intercropping economics in Bangladesh. This can then be bundled with extension training and input advisory packages for Tangail-area growers and scaled through cooperatives, NGOs, or agri-retail networks.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh's high-value horticulture sector, particularly the pineapple-growing belt of Tangail where land-use efficiency and farm income diversification are critical. It supports commercially viable intercrop advisory services that align with Bangladesh's need to raise smallholder profitability through better crop intensification and extension-led technology adoption.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:49.246770+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3203119508",
+    "title": "A comparative profitability of pineapple-mono crop and pineapple intercrops of Modhupur area in Tangail district of Bangladesh",
+    "year": 2018,
+    "journal": "Asian-Australasian Journal of Food Safety and Security",
+    "doi": "https://doi.org/10.3329/aajfss.v2i2.55908",
+    "citations": 5,
+    "authors": [
+      "Tipu Sultan",
+      "Syful Islam",
+      "Md Shofiqul Islam",
+      "Md Imrul Kaysar"
+    ],
+    "keywords": [
+      "Hectare",
+      "Crop",
+      "Agriculture",
+      "Ananas",
+      "Benefit–cost ratio",
+      "Agricultural science",
+      "Cropping",
+      "Mathematics",
+      "Toxicology",
+      "Horticulture",
+      "Production (economics)",
+      "Agronomy",
+      "Biology",
+      "Net present value",
+      "Economics"
+    ],
+    "summary": "This study compares the economics of pineapple grown as a monocrop versus pineapple grown with intercrops in the Madhupur area of Tangail, Bangladesh. Using survey data from 60 farmers, it finds that intercropping systems—especially pineapple with papaya—generate substantially higher net returns and benefit-cost ratios than pineapple monocropping, indicating that diversified pineapple-based cropping is the more profitable production strategy.",
+    "methodology": "The research used a farm-level survey design based on personal interviews with 60 randomly selected pineapple growers from Ausnara, Oronkhola, Sonia, and Motel Bazar unions in Madhupur Upazila, Tangail District, during July to October 2013. A simple random sampling approach was used, and the analysis relied on tabular and statistical analysis alongside cost-and-return and profitability comparisons across pineapple monocrop and intercrop systems.",
+    "statistical_analysis": {
+      "methods": [
+        "simple random sampling",
+        "tabular analysis",
+        "statistical analysis",
+        "cost and return analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "prepared interview schedule"
+      ]
+    },
+    "findings": [
+      "Pineapple intercropping is more profitable than pineapple monocropping in the Madhupur study area.",
+      "Pineapple + papaya delivered the highest net return at Tk.492111.00 per hectare, far exceeding pineapple monocrop at Tk.157675.28 per hectare.",
+      "The benefit-cost ratio was highest for pineapple + papaya (2.24), followed by pineapple + banana + aroid (1.52), both outperforming pineapple monocrop (1.50)."
+    ],
+    "research_gaps": [
+      "The study is geographically limited to 60 farmers in selected unions of one upazila, which restricts generalizability to other pineapple-growing regions of Bangladesh.",
+      "The abstract does not indicate use of inferential statistical tests, so it is unclear whether profit differences across cropping systems are statistically significant.",
+      "The analysis focuses on farm profitability but does not assess market risk, post-harvest losses, input toxicity, soil health, or long-term sustainability of specific intercrop combinations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A pineapple intercropping advisory service that helps growers in Tangail and other pineapple belts choose the most profitable crop combinations, optimize input use, and plan seasonal cash flow based on enterprise budgets proven in the study.",
+        "target_customers": "Pineapple farmers in Madhupur, grower cooperatives, agricultural NGOs, and local input dealers serving horticulture producers",
+        "revenue_model": "Per-farm advisory fee, seasonal package subscription, and institutional contracts with NGOs or cooperatives",
+        "tech_stack_needed": "Farm budgeting templates, mobile data collection tools, agronomy decision rules for pineapple-papaya-banana-aroid systems, and localized market price database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali mobile app for pineapple-based intercrop planning that compares expected costs, returns, and BCR across monocrop and intercrop options for smallholders.",
+        "target_customers": "Smallholder pineapple farmers in Bangladesh, extension agents, and agri-entrepreneurs working in horticulture value chains",
+        "revenue_model": "Freemium subscription, sponsored input marketplace referrals, and premium advisory modules",
+        "tech_stack_needed": "Android app, offline-first mobile interface, crop budget calculator, localized price feeds, and farmer profile database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farmer training package focused on profitable pineapple intercropping models, including pineapple + papaya and pineapple + banana + aroid, with modules on spacing, input management, and income diversification.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, producer groups, and commercial nurseries in pineapple-growing districts",
+        "revenue_model": "Training fees, donor-funded program delivery, and institutional service contracts",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed and digital extension materials, and simple farm-economics calculators",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A regional horticulture profitability database that benchmarks crop-combination economics for pineapple-growing areas and supports lenders, insurers, and development programs in financing intercrop models with stronger returns.",
+        "target_customers": "Agricultural lenders, microfinance institutions, agribusiness investors, NGOs, and policy planners in Bangladesh",
+        "revenue_model": "Data licensing, analytics subscription, and custom reporting contracts",
+        "tech_stack_needed": "Farmer survey platform, structured cost-return database, dashboard analytics, and periodic field validation workflows",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder pineapple growers in Madhupur and other upland horticulture zones of Bangladesh seeking higher per-hectare returns",
+      "Agricultural extension providers, NGOs, and farmer organizations promoting income diversification and climate-resilient cropping systems",
+      "Agri-finance institutions and input suppliers that need economically validated crop packages for lending, bundling, and farmer outreach"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the study's cost-return evidence into a farmer decision-support service or mobile app focused on pineapple intercropping recommendations, beginning with pineapple + papaya as the lead commercial package. This can then be bundled with extension training, input planning, and localized market intelligence for pineapple-growing communities in Tangail and similar districts.",
+    "bangladesh_context": "The findings are directly relevant to Bangladesh's pineapple-producing regions, especially Madhupur in Tangail, where smallholders can raise land productivity and income through intercrop-based systems. In Bangladesh's context of fragmented landholdings and strong demand for horticultural diversification, evidence-backed pineapple intercropping services could align well with extension programs and rural livelihood improvement efforts.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:49.529921+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2972860997",
+    "title": "Effects of different application methods of chitosan on growth, yield and quality of tomato (Lycopersicon esculentum Mill.)",
+    "year": 2019,
+    "journal": "Archives of Agriculture and Environmental Science",
+    "doi": "https://doi.org/10.26832/24566632.2019.040301",
+    "citations": 23,
+    "authors": [
+      "M. Parvin",
+      "H. M. Zakir",
+      "Naznin Sultana",
+      "A.K.M. Kafi",
+      "H. Seal"
+    ],
+    "keywords": [
+      "Lycopersicon",
+      "Mill",
+      "Chitosan",
+      "Yield (engineering)",
+      "Horticulture",
+      "Quality (philosophy)",
+      "Mathematics",
+      "Chemistry",
+      "Biology",
+      "Materials science",
+      "Physics",
+      "Composite material",
+      "Biochemistry"
+    ],
+    "summary": "This study evaluated how different soil and foliar application methods of chitosan affect tomato growth, yield, and fruit quality in a pot experiment. It found that chitosan significantly improved several growth and yield traits compared with the control, with the combination of soil application at 80 ppm plus foliar spray at 60 ppm producing the highest yield, while foliar spray at 80 ppm was most consistently effective across many growth and biochemical parameters.",
+    "methodology": "A controlled pot experiment on tomato (Lycopersicon esculentum Mill.) was conducted using a completely randomized design with four replications and 12 treatment combinations. Treatments included control, soil application of chitosan at 80 and 120 ppm, foliar spraying at 60, 80, and 100 ppm, and combinations of soil plus foliar applications. Researchers measured plant growth traits, flowering traits, fruit size, yield, vitamin C, lycopene, and major mineral contents in harvested fruits.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (CRD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Chitosan application method and dose caused significant variation in tomato growth traits, including number of leaves, number of flower clusters, flowering duration, fruit length, and yield.",
+      "The highest tomato yield was obtained from T6, the combination of soil application of chitosan at 80 ppm and foliar spraying at 60 ppm, while the control produced the lowest yield.",
+      "Fruit quality and nutrient composition were altered by treatment; vitamin C and lycopene varied across treatments, and different application regimes maximized different minerals, while foliar spray at 80 ppm was judged most effective for many growth and biochemical parameters."
+    ],
+    "research_gaps": [
+      "The experiment was conducted in pots rather than open-field or commercial greenhouse conditions, limiting direct translation to farm-scale performance.",
+      "The abstract does not report economic analysis, input cost-benefit, or return on investment for different chitosan application methods and doses.",
+      "The study compares application methods and doses but does not clarify the mechanism of action of chitosan on nutrient uptake, fruit biochemistry, or stress tolerance under variable agro-climatic conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a tomato-specific chitosan biostimulant package with labeled foliar and soil-use protocols optimized around the high-performing 80 ppm foliar and 80 ppm soil + 60 ppm foliar regimes for yield and quality improvement.",
+        "target_customers": "Commercial tomato growers, protected-cultivation vegetable farmers, and input dealers serving tomato-producing regions",
+        "revenue_model": "Product sale through agro-dealer networks, bulk farm sales, and seasonal distributor contracts",
+        "tech_stack_needed": "Chitosan formulation capability, quality-controlled liquid or soluble concentrate production, crop protocol sheets, field demonstration trials, and packaging for foliar and soil application",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer agronomy advisory services that help tomato farms adopt chitosan application schedules to improve fruit quality traits such as vitamin C, lycopene, and mineral content while optimizing yield.",
+        "target_customers": "Large tomato farms, greenhouse operators, contract growers, and agri-input companies launching biostimulant lines",
+        "revenue_model": "Consulting fee, seasonal advisory retainers, and paid on-farm trial packages",
+        "tech_stack_needed": "Agronomy expertise, treatment scheduling tools, quality testing partnerships, and farm recordkeeping templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a grower training program on chitosan-based biostimulant use in tomato production, focusing on dose selection, foliar spray timing, soil application integration, and quality-oriented production.",
+        "target_customers": "Extension agencies, NGOs, farmer producer groups, seed companies, and agrochemical retailers",
+        "revenue_model": "Training fees, institutional contracts, sponsored demonstrations, and certification course enrollment",
+        "tech_stack_needed": "Training curriculum, demonstration kits, mobile-friendly learning materials, and simple decision-support charts",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop a standardized trial kit for testing chitosan responses in tomato and other high-value vegetables, including pre-measured treatment doses and crop data collection protocols.",
+        "target_customers": "Agricultural universities, private R&D farms, input manufacturers, and extension trial networks",
+        "revenue_model": "Kit sales, institutional procurement, and custom trial design services",
+        "tech_stack_needed": "Pre-formulated chitosan dose packs, trial protocol documentation, plant and fruit assessment templates, and optional lab testing integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial tomato growers seeking higher yield and improved fruit quality through biostimulant inputs",
+      "Greenhouse and net-house vegetable producers needing foliar-compatible crop enhancement products",
+      "Agri-input manufacturers and distributors looking to add chitosan-based biostimulants to their vegetable crop portfolio"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the tested chitosan regimes into a branded tomato biostimulant product with validated dose recommendations, then run multi-location field trials to support registration, dealer adoption, and grower trust. Pairing the formulation with application guidance for foliar and combined soil-foliar use would create a practical, market-ready input for yield and quality enhancement.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because tomato is a widely cultivated, high-value horticultural crop where growers need affordable yield-improving inputs that also enhance nutritional quality. Chitosan-based biostimulants could fit Bangladesh's growing interest in safer, lower-residue crop management products and offer market opportunity through local agro-input companies and extension-driven vegetable intensification.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:50.042232+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3121560445",
+    "title": "Assessment of economic profitability and soil nutrient status of Eucalyptus and Gamar based agroforestry practices in the Madhupur Sal forest of Bangladesh",
+    "year": 2020,
+    "journal": "Journal of Agriculture Food and Environment",
+    "doi": "https://doi.org/10.47440/jafe.2020.1207",
+    "citations": 1,
+    "authors": [
+      "Mohammad Kamrul Hasan",
+      "Md Rezaul Karim"
+    ],
+    "keywords": [
+      "Eucalyptus",
+      "Agroforestry",
+      "Profitability index",
+      "Soil nutrients",
+      "Nutrient",
+      "Forestry",
+      "Environmental science",
+      "Business",
+      "Geography",
+      "Biology",
+      "Ecology"
+    ],
+    "summary": "This study evaluated whether Eucalyptus- and Gamar-based agroforestry systems in the Madhupur Sal forest of Bangladesh outperform comparable non-agroforestry cropping systems in profitability and soil fertility. Across four agroforestry models, the researchers found consistently higher net returns, benefit-cost ratios, and land equivalent ratios than sole-crop alternatives, while also observing generally better soil organic matter, nitrogen, phosphorus, and potassium status under agroforestry.",
+    "methodology": "The research used a comparative field-based assessment in the Madhupur Sal forest from July 2017 to September 2018. Four agroforestry practices and their corresponding non-agroforestry practices were selected on 0.2 ha plots through literature review, focus group discussion, and practical observation. Researchers collected farm-level cost and return data from tree and crop components and gathered soil samples from each plot for chemical analysis of nutrient status, then calculated profitability and land-use efficiency indicators for each system.",
+    "statistical_analysis": {
+      "methods": [
+        "benefit-cost ratio (BCR)",
+        "land equivalent ratio (LER)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "soil chemical analysis"
+      ]
+    },
+    "findings": [
+      "All selected agroforestry practices were more economically profitable than their corresponding non-agroforestry practices.",
+      "The Eucalyptus-Akashmoni-Teak-Papaya-Ginger-Pineapple-Banana system was the top-performing model, with net return of 707110 Tk/ha, BCR of 3.87, and LER of 1.76.",
+      "Most agroforestry plots showed higher soil organic matter, total nitrogen, available phosphorus, and exchangeable potassium than non-agroforestry plots, indicating soil fertility benefits alongside income gains."
+    ],
+    "research_gaps": [
+      "The abstract does not report formal statistical significance testing, variance measures, or sample replication details, limiting confidence in the robustness of comparisons.",
+      "The study covers a relatively short observation window and does not assess long-term nutrient dynamics, tree-crop competition, or yield stability over full tree rotations.",
+      "The analysis is confined to one forest landscape in Madhupur and does not address scalability across other Bangladeshi agroecological zones, market conditions, or farmer types."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "Agroforestry farm planning and profitability advisory service that designs species combinations such as Eucalyptus/Gamar mixed with fruit and spice crops for smallholders in forest-edge and upland areas of Bangladesh, using enterprise budgets and soil fertility benchmarks to maximize returns.",
+        "target_customers": "Smallholder farmers, social forestry participants, NGO livelihood programs, and forest-fringe producer groups in Madhupur and similar Sal forest zones",
+        "revenue_model": "Consulting fee per farm plan, project-based contracts with NGOs, and paid training packages",
+        "tech_stack_needed": "Farm budgeting tools, soil testing workflow, mobile data collection, species recommendation database, and simple decision-support software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Localized agroforestry profitability and soil health benchmarking service that aggregates plot-level cost-return and nutrient data to guide tree-crop system selection in Bangladesh's upland farming regions.",
+        "target_customers": "Agribusinesses, NGOs, development agencies, microfinance institutions, and government extension programs supporting agroforestry adoption",
+        "revenue_model": "Data subscription, custom reports, institutional licenses, and advisory retainers",
+        "tech_stack_needed": "Field survey platform, soil analysis database, analytics dashboard, geotagged farm records, and benchmarking engine",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training program on profitable agroforestry package adoption, covering crop-tree combinations, input optimization, soil fertility improvement, and financial planning based on the most successful Madhupur models.",
+        "target_customers": "Forest-dependent households, farmer cooperatives, extension officers, and NGO field trainers in Bangladesh",
+        "revenue_model": "Per-trainee fee, institutional training contracts, and donor-funded capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demonstration plots, mobile learning content, soil testing kits, and enterprise budget templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A field decision-support calculator that estimates BCR and LER for proposed agroforestry combinations using local price, yield, and soil nutrient inputs, helping practitioners compare agroforestry against sole cropping before investment.",
+        "target_customers": "Extension agencies, researchers, NGOs, and commercial farm advisors working in agroforestry system design",
+        "revenue_model": "Software license, freemium SaaS subscription, and institutional customization fees",
+        "tech_stack_needed": "Web or mobile app, enterprise budgeting model, LER/BCR calculation engine, crop-tree input database, and optional soil test integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder farmers in Madhupur and other Sal forest-adjacent upland areas seeking higher returns from limited land",
+      "NGOs and development projects promoting climate-resilient livelihoods, social forestry, and reduced fertilizer dependence in rural Bangladesh",
+      "Government agricultural and forestry extension services needing evidence-based agroforestry recommendations for forest-fringe communities"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to turn the study's validated high-performing tree-crop combinations and profitability metrics into a field advisory service or digital decision-support tool for Bangladeshi farmers and extension agents. Pairing plot-level soil testing with enterprise-budget recommendations would create a practical product that improves adoption confidence and monetizes through advisory fees or institutional subscriptions.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because Madhupur Sal forest areas face land pressure, livelihood constraints, and tension between forest conservation and farm income generation. Agroforestry models that raise profitability while improving soil nutrients can support forest-fringe households, reduce fertilizer dependence, and fit national interests in sustainable land use and social forestry.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:50.555157+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2273426625",
+    "title": "Preparation of Pineapple (&lt;i&gt;Ananas comosus&lt;/i&gt;) Candy Using Osmotic Dehydration Combined With Solar Drying",
+    "year": 2016,
+    "journal": "The Agriculturists",
+    "doi": "https://doi.org/10.3329/agric.v13i1.26551",
+    "citations": 4,
+    "authors": [
+      "Sultana Anjuman Ara Khanom",
+      "Md. Mashiar Rahman",
+      "M. Burhan Uddin"
+    ],
+    "keywords": [
+      "Ananas",
+      "Sugar",
+      "Food science",
+      "Dehydration",
+      "Osmotic dehydration",
+      "Chemistry",
+      "Horticulture",
+      "Mathematics",
+      "Biology",
+      "Sucrose",
+      "Biochemistry"
+    ],
+    "summary": "The study developed pineapple candy from fresh pineapple slices using osmotic dehydration in 40%, 50%, and 60% sugar solutions followed by solar drying, and evaluated which processing combination produced the most acceptable product. Thinner slices dried faster, and the best sensory performance came from 0.5 cm slices treated with 60% sugar solution, with 0.5 cm slices treated with 50% sugar also rated highly.",
+    "methodology": "Fresh pineapple slices of two thickness levels (0.5 cm and 1.0 cm) were immersed overnight in sucrose solutions of 40%, 50%, and 60% concentration for osmotic dehydration, then dried using a solar drier to produce candy. Product acceptability was evaluated through sensory assessment of colour, flavour, texture, and overall acceptability, and treatment combinations were compared to identify the preferred formulation.",
+    "statistical_analysis": {
+      "methods": [
+        "ANOVA",
+        "DMRT"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "solar drier",
+        "osmotic dehydration"
+      ]
+    },
+    "findings": [
+      "Pineapple slices with 0.5 cm thickness dried more quickly than 1.0 cm slices under solar drying conditions.",
+      "Sensory evaluation showed that candies made from 0.5 cm slices treated in 60% sugar solution and 0.5 cm slices treated in 50% sugar solution were preferred and ranked as 'like very much'.",
+      "Among all treatments, 0.5 cm pineapple slices osmosed in 60% sugar solution produced the most acceptable candy overall."
+    ],
+    "research_gaps": [
+      "The abstract does not report shelf-life, microbial stability, packaging performance, or storage behavior of the pineapple candy.",
+      "No economic analysis was provided on sugar concentration, drying time, solar dryer productivity, or unit production cost for small-scale commercialization.",
+      "The study focused on sensory acceptability but did not report instrumental measurements such as moisture content, water activity, nutrient retention, or texture profile."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Launch a small-scale premium solar-dried pineapple candy product line based on the optimized 0.5 cm slice and 60% sugar osmotic treatment, targeting domestic retail, school snacks, tourist outlets, and export-oriented dried fruit buyers with a low-energy processed fruit snack.",
+        "target_customers": "Fruit processors, agro-based SMEs, supermarket chains, tourist gift shops, institutional snack distributors, and export traders in Bangladesh",
+        "revenue_model": "Product sale through wholesale, retail, and private-label contracts",
+        "tech_stack_needed": "Food-grade slicers, sugar osmotic treatment tanks, solar dryers, moisture control equipment, hygienic packaging line, labeling and shelf-life testing",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Develop and sell modular solar dryer systems optimized for fruit candy and dried fruit processing, with process guidelines for pineapple slice thickness and osmotic pre-treatment to improve drying efficiency for rural processors.",
+        "target_customers": "Rural agro-processors, farmer cooperatives, NGO livelihood programs, horticulture entrepreneurs, and vocational training centers",
+        "revenue_model": "Hardware sales, installation fees, and maintenance/service packages",
+        "tech_stack_needed": "Solar drying chamber design, airflow control, food-safe trays, temperature and humidity monitoring, optional battery-powered fans",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer hands-on training and standard operating procedure packages for pineapple value addition using osmotic dehydration and solar drying, helping microenterprises convert seasonal surplus fruit into shelf-stable candy.",
+        "target_customers": "Women-led SMEs, agricultural extension agencies, NGOs, youth entrepreneurs, and community-based food processing groups",
+        "revenue_model": "Training fees, institutional contracts, and paid certification or SOP manuals",
+        "tech_stack_needed": "Processing curriculum, pilot solar dryer setup, quality control checklists, sensory evaluation templates, packaging guidance",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide product development consulting for fruit processors to optimize sugar concentration, slice thickness, drying schedules, and sensory quality for commercial dried fruit snacks.",
+        "target_customers": "SME food manufacturers, horticulture processing startups, contract processors, and development projects promoting agro-processing",
+        "revenue_model": "Consulting fee, pilot trial fee, and formulation optimization contracts",
+        "tech_stack_needed": "Pilot processing facility, food technologist expertise, sensory testing panels, basic lab testing for moisture and quality assurance",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium fruit processing enterprises in Bangladesh seeking value-added products from seasonal pineapple surplus",
+      "Farmer cooperatives and rural women entrepreneurs interested in low-cost postharvest processing technologies",
+      "Retail and wholesale snack distributors looking for locally produced dried fruit confectionery products"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to standardize the best-performing formulation—0.5 cm pineapple slices treated in 60% sugar solution and solar dried—then validate shelf life, food safety, and packaging for commercial launch as a branded dried fruit candy. Pilot production through SME processors or cooperatives can quickly translate the lab-scale method into a marketable snack product with low energy costs.",
+    "bangladesh_context": "This research is relevant to Bangladesh because pineapple is an important horticultural crop and postharvest losses remain a challenge, especially during peak harvest periods. Solar drying and simple sugar-based osmotic treatment fit Bangladesh's low-cost agro-processing context and can support rural enterprise development, import substitution in snack foods, and value addition for domestic fruit producers.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:50.758330+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7117241567",
+    "title": "Profitability of pineapple intercrops in Madhupur upazila of Tangail district of Bangladesh",
+    "year": 2025,
+    "journal": "Archives of Agriculture and Environmental Science",
+    "doi": "https://doi.org/10.26832/24566632.2025.100404",
+    "citations": 0,
+    "authors": [
+      "Fariha Hossain Tonni",
+      "Mohammad Ataur Rahman",
+      "Md. Akhtaruzzaman Khan",
+      "Esrat Jahan"
+    ],
+    "keywords": [
+      "Intercropping",
+      "Profitability index",
+      "Hectare",
+      "Agriculture",
+      "Loan",
+      "Gross margin",
+      "Production (economics)",
+      "Benefit–cost ratio"
+    ],
+    "summary": "This study examined whether pineapple-based intercropping systems in Madhupur upazila are economically attractive for farmers and what socioeconomic and production constraints shape adoption. Using survey data from 90 farmers, it found that all three intercrops were profitable, with pineapple-ginger generating the highest net return and benefit-cost ratio, while high input costs and pest pressure remained major barriers.",
+    "methodology": "The research used a farm-level cross-sectional survey design based on primary data collected from 90 randomly selected farmers in five villages of Madhupur upazila, Tangail district, Bangladesh. Farmers were grouped equally across three intercropping patterns—pineapple-aroid, pineapple-ginger, and pineapple-turmeric—and the study applied tabular analysis and profitability analysis to assess socioeconomic characteristics, agricultural loan profiles, production costs, returns, and constraints.",
+    "statistical_analysis": {
+      "methods": [
+        "tabular analysis",
+        "profitability analysis",
+        "Benefit-Cost Ratio (BCR)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "All three pineapple intercropping systems were economically viable, with BCRs of 2.38 for pineapple-aroid, 2.68 for pineapple-ginger, and 2.40 for pineapple-turmeric.",
+      "Pineapple-ginger was the most profitable system, producing a net return of Tk. 1206978.03 per hectare, higher than pineapple-turmeric and pineapple-aroid.",
+      "Farmers generally had moderate landholdings and income levels, many accessed agricultural loans with strong repayment performance, but high input costs and pest infestations were prominent operational constraints."
+    ],
+    "research_gaps": [
+      "The study is geographically limited to five villages in one upazila, which restricts generalizability across Bangladesh's diverse agroecological zones.",
+      "The analysis relies on tabular and profitability comparisons without explicit inferential statistics, limiting evidence on whether profit differences across intercropping patterns are statistically significant.",
+      "The study identifies production constraints such as input costs and pest infestations but does not test specific mitigation strategies, extension interventions, or financing models to improve farmer outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A farm economics advisory service for pineapple growers that provides crop-pattern selection, cost benchmarking, enterprise budgeting, and loan-readiness support, with a focus on recommending high-return intercrops such as pineapple-ginger.",
+        "target_customers": "Pineapple farmers in Tangail and other upland horticulture zones of Bangladesh, agricultural cooperatives, NGO livelihood programs, and microfinance-linked producer groups",
+        "revenue_model": "Per-farmer advisory fee, cooperative contracts, and bundled service agreements with NGOs or agri-finance institutions",
+        "tech_stack_needed": "Farm budgeting software, mobile data collection tools, localized crop gross margin models, and advisory dashboards in Bangla",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-language intercrop decision-support app that helps farmers compare pineapple-aroid, pineapple-ginger, and pineapple-turmeric profitability, track costs, and receive pest and input management alerts.",
+        "target_customers": "Smallholder pineapple farmers in Bangladesh, extension agents, and rural input dealers serving pineapple-growing belts",
+        "revenue_model": "Freemium subscription, dealer sponsorships, and premium agronomic advisory packages",
+        "tech_stack_needed": "Android app, farmer cost-and-return calculator, localized pest alert content, offline data capture, and SMS or push notification capability",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "An integrated input package for pineapple intercropping that bundles optimized fertilizer schedules, pest management products, and crop-specific recommendations for ginger, turmeric, and aroid intercrops to reduce input inefficiency and yield loss.",
+        "target_customers": "Pineapple intercrop farmers, agri-retailers, and contract farming aggregators in Tangail, Mymensingh, and similar production areas",
+        "revenue_model": "Product sales through dealer networks and direct bundled seasonal packages",
+        "tech_stack_needed": "Input formulation partnerships, pest management protocols, packaging, field demonstration plots, and extension materials",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A lender-facing agri-credit scoring and crop enterprise database built around pineapple intercropping profitability and repayment behavior to support better seasonal lending decisions.",
+        "target_customers": "Microfinance institutions, agricultural banks, NGO credit programs, and rural finance intermediaries in Bangladesh",
+        "revenue_model": "Institutional subscription, data licensing, and underwriting support fees",
+        "tech_stack_needed": "Farmer enterprise datasets, repayment analytics, crop budget database, dashboard reporting, and secure cloud data storage",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical farmer training program on profitable pineapple intercropping, cost control, and pest management using evidence from Madhupur to improve adoption of higher-return crop combinations.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer producer groups, and private agronomy service providers",
+        "revenue_model": "Training fees, donor-funded program delivery, and institutional service contracts",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed guides, video modules, and simple financial planning templates",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder pineapple farmers in Madhupur and other terrace-land horticulture zones seeking higher per-hectare returns from intercropping",
+      "Agricultural lenders and microfinance institutions financing seasonal crop production for horticulture farmers in Bangladesh",
+      "Extension agencies, NGOs, and agribusiness input suppliers working to improve productivity, profitability, and pest management in pineapple-based systems"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is a Bangla farm advisory and profitability calculator tailored to pineapple intercropping, starting with enterprise budgets and pest-cost tracking for pineapple-ginger, pineapple-turmeric, and pineapple-aroid systems. This can then expand into bundled advisory, credit scoring, and input recommendation services for growers and rural finance providers.",
+    "bangladesh_context": "The findings are directly relevant to Bangladesh's horticulture sector, especially pineapple-growing areas like Tangail where land-use efficiency and farmer profitability are central concerns. There is strong market potential for services that combine crop budgeting, pest management, and agri-credit support, particularly within government extension and rural lending ecosystems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:51.682520+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1995323357",
+    "title": "Effect of potassium on growth, yield and quality of pineapple in tropical peat",
+    "year": 2001,
+    "journal": "Fruits",
+    "doi": "https://doi.org/10.1051/fruits:2001111",
+    "citations": 24,
+    "authors": [
+      "A. H. M. Razzaque",
+      "Mohamed Hanafi"
+    ],
+    "keywords": [
+      "Peat",
+      "Yield (engineering)",
+      "Potassium",
+      "Tropics",
+      "Agronomy",
+      "Tropical fruit",
+      "Environmental science",
+      "Agroforestry",
+      "Quality (philosophy)",
+      "Subtropics",
+      "Horticulture",
+      "Biology",
+      "Chemistry",
+      "Ecology"
+    ],
+    "summary": "This study evaluated how different potassium fertilizer rates affect the growth, yield, and fruit quality of Gandul pineapple grown on tropical peat soils in Malaysia. Across two field sites, low-to-moderate potassium application improved some yield traits, but high potassium rates generally reduced growth and yield performance, while having little effect on fruit sugar and acidity.",
+    "methodology": "The research used two field experiments at two separate pineapple plantations on tropical peat soil. Six potassium application rates (0, 266, 532, 798, 1064, and 1330 kg/ha K2O) were tested on Gandul pineapple using a randomized complete block design with three replications, and plant growth, fruit size, fruit weight, sugar, and acidity were measured.",
+    "statistical_analysis": {
+      "methods": [
+        "randomized complete block design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Potassium application did not significantly affect plant height or leaf number at either site.",
+      "Potassium significantly affected some yield components: fruit diameter at site 1, and fruit length and fruit weight at site 2.",
+      "The 266 kg/ha K2O treatment produced the highest fruit weight, while higher potassium rates tended to reduce yield attributes and had little effect on fruit sugar and acidity."
+    ],
+    "research_gaps": [
+      "The study was limited to two field sites and one pineapple cultivar (Gandul), so the results may not generalize to other peat environments or cultivars.",
+      "The abstract does not report economic analysis of fertilizer cost versus yield benefit, which limits direct farm-level decision making.",
+      "The work focuses on short-term growth, yield, and basic quality traits without assessing longer-term soil nutrient dynamics, nutrient-use efficiency, or environmental effects of repeated potassium application on peat soils."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A precision fertilizer advisory service for peat-grown pineapple that recommends site-specific potassium rates to avoid over-application and maximize fruit weight and profitability.",
+        "target_customers": "Commercial pineapple growers on peat soils in Malaysia and other tropical peat-growing regions, plantation managers, and agronomy service providers",
+        "revenue_model": "Per-farm consulting fee, seasonal agronomy contracts, and premium subscription for recurring fertilizer recommendations",
+        "tech_stack_needed": "Soil testing workflow, agronomic decision rules, mobile reporting dashboard, farm data collection tools, and yield-response database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A crop-specific peat-soil pineapple fertilizer formulation with reduced potassium loading and balanced nutrients optimized for Gandul or similar cultivars.",
+        "target_customers": "Fertilizer distributors, pineapple estates, and contract growers operating on tropical peat soils",
+        "revenue_model": "Product sales through agricultural input channels and bulk supply agreements with plantations",
+        "tech_stack_needed": "Fertilizer formulation capability, field validation trials, packaging, quality control, and distribution network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A plantation nutrient management platform that tracks fertilizer application rates, compares them with response benchmarks for peat-grown pineapple, and flags likely over-fertilization risks.",
+        "target_customers": "Large pineapple plantations, agribusiness groups, and technical field officers managing multiple farm blocks",
+        "revenue_model": "Annual subscription by farm area, enterprise licenses, and add-on analytics modules",
+        "tech_stack_needed": "Cloud database, farm management dashboard, mobile data entry, analytics engine, and integration with soil and yield records",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial pineapple growers cultivating on tropical peat soils",
+      "Agricultural input companies developing fertilizer products for fruit crops in Southeast Asia",
+      "Plantation agronomists and extension providers supporting nutrient management decisions for pineapple estates"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the dose-response evidence into a peat-soil potassium recommendation package for pineapple, delivered either as a fertilizer advisory service or as a crop-specific fertilizer product. Follow-on multi-site validation and economic optimization trials would support commercialization by proving yield gains and input savings under real plantation conditions.",
+    "bangladesh_context": "Although Bangladesh is not a major peat-based pineapple producer at the scale of Malaysia, the findings are relevant for high-rainfall horticultural zones where fertilizer efficiency and soil-specific nutrient management are critical. For Bangladesh's fruit sector, the commercial opportunity lies in adapting site-specific fertilizer advisory models for pineapple and other high-value crops to reduce input waste and improve farm profitability.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:51.888280+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3024029263",
+    "title": "Use of Agrochemicals in Pineapple Farming: A case study from Madhupur Forest Areas of Bangladesh",
+    "year": 2020,
+    "journal": "",
+    "doi": null,
+    "citations": 4,
+    "authors": [
+      "M. Ashraful Alam",
+      "Mohammed Asaduzzaman Sarker",
+      "Mohammad Jiaul Hoque",
+      "MA Khan"
+    ],
+    "keywords": [
+      "Agriculture",
+      "Agrochemical",
+      "Respondent",
+      "Agricultural science",
+      "Agroforestry",
+      "Business",
+      "Geography",
+      "Toxicology",
+      "Environmental science",
+      "Biology"
+    ],
+    "summary": "This case study examined how extensively pineapple farmers in Jalchatra village of Madhupur, Bangladesh use agrochemicals and found widespread overuse. Most farmers reported high levels of agrochemical application, including chemicals used during cultivation and artificial ripening, with over 90% using higher-than-recommended doses and frequencies.",
+    "methodology": "The research used a field-based questionnaire survey of 60 randomly selected pineapple farmers from a population of 300 farmers in Jalchatra village, Madhupur upazila, during September to October 2017. It assessed the extent of agrochemical use in pineapple farming and examined relationships between farmer characteristics and agrochemical-use intensity through correlation analysis.",
+    "statistical_analysis": {
+      "methods": [
+        "correlation analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "A majority of respondents (62%) had a high extent of agrochemical use, while 38% had a medium extent of use in pineapple farming.",
+      "Farmers extensively applied urea, TSP, MoP, superfix, gibberellic acid, calcium carbide and formalin during cultivation, fruit enlargement and artificial ripening.",
+      "More than 90% of farmers used agrochemicals at higher doses and frequencies, and extent of use was significantly related to age, farming experience, extension media contact, training on agrochemical use and knowledge of harmful effects."
+    ],
+    "research_gaps": [
+      "The study is limited to one village and a sample of 60 farmers, which constrains generalizability across Bangladesh's pineapple-growing regions.",
+      "The abstract reports extent of use and correlations but does not quantify residue levels, environmental contamination, or direct human health outcomes from the identified chemicals.",
+      "No intervention, adoption trial, or economic comparison was conducted to test safer input practices, residue-free ripening alternatives, or farmer behavior-change mechanisms."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A fee-based safe pineapple production and ripening certification program for growers that trains farmers on proper fertilizer and plant-growth-regulator dosing, legal ripening methods, and reduction of hazardous chemicals such as formalin and calcium carbide. The value proposition is better market access, reduced regulatory risk, and improved consumer trust for pineapple from Madhupur and other producing zones.",
+        "target_customers": "Pineapple farmers, farmer groups, local input dealers, agricultural extension partners, and wholesale aggregators in Madhupur and other pineapple-producing districts of Bangladesh",
+        "revenue_model": "Per-farmer training fees, B2B contracts with cooperatives and buyers, certification fees, and donor or NGO-supported program delivery",
+        "tech_stack_needed": "Training curriculum, mobile learning content in Bangla, farmer recordkeeping tools, simple residue-awareness materials, QR-based certification database, and field extension support",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid screening service and portable test-kit offering for suspected unsafe ripening and chemical contamination in pineapple supply chains, focused on detecting improper post-harvest chemical use and enabling safer sourcing by traders and retailers.",
+        "target_customers": "Fruit wholesalers, supermarket chains, food safety inspectors, municipal market authorities, and large institutional buyers in Bangladesh",
+        "revenue_model": "Per-test sales, subscription testing contracts, and bundled compliance auditing services",
+        "tech_stack_needed": "Portable residue screening kits, sampling protocols, result-reporting app, cloud database, and optional lab confirmation partnerships",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A digital decision-support platform for pineapple input management that provides crop-stage-specific fertilizer and agrochemical guidance, alerts against unsafe ripening chemicals, and tracks input histories for traceable production.",
+        "target_customers": "Commercial pineapple farms, producer cooperatives, agri-retail networks, NGOs running good agricultural practice programs, and agribusiness off-takers",
+        "revenue_model": "Subscription licensing to cooperatives and agribusinesses, freemium farmer access, and enterprise dashboard fees",
+        "tech_stack_needed": "Mobile app, farmer database, rules-based recommendation engine, Bangla UX, SMS/IVR support, analytics dashboard, and optional integration with extension services",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A compliance and monitoring advisory service for government and development agencies to design safer pineapple chemical-use protocols, retailer compliance systems, and enforcement strategies targeting hazardous ripening practices.",
+        "target_customers": "Department of Agricultural Extension, food safety regulators, district administrations, NGOs, and development partners in Bangladesh",
+        "revenue_model": "Consulting fees, policy design contracts, monitoring and evaluation contracts, and training-of-trainers packages",
+        "tech_stack_needed": "Survey tools, compliance scorecards, policy analytics, training materials, and field monitoring workflows",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Pineapple farmers in Madhupur and other Bangladesh production clusters who need safer and more efficient input-use guidance",
+      "Fruit wholesalers, retailers, and supermarket chains seeking traceable and chemically safer pineapple supply",
+      "Government agricultural extension, food safety agencies, and NGOs implementing good agricultural practice and public health programs"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the study's evidence of widespread overdosing and unsafe ripening into a farmer-facing safe-input advisory and certification service for pineapple supply chains in Madhupur. This can be paired with rapid compliance screening for buyers, creating immediate commercial value through traceability, premium pricing, and reduced food-safety risk.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because Madhupur is a major pineapple-growing area where unsafe agrochemical and ripening practices can affect farmer livelihoods, consumer safety, and market confidence. There is clear opportunity for services aligned with agricultural extension and food-safety enforcement to improve compliance, reduce hazardous chemical misuse, and strengthen domestic fruit value chains.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:52.397556+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4224263108",
+    "title": "Financial profitability and value chain analysis of pineapple in Tangail, Bangladesh",
+    "year": 2022,
+    "journal": "World Food Policy",
+    "doi": "https://doi.org/10.1002/wfp2.12039",
+    "citations": 10,
+    "authors": [
+      "Md. Taj Uddin",
+      "Suvojit Suvagata Roy",
+      "Aurup Ratan Dhar"
+    ],
+    "keywords": [
+      "Profitability index",
+      "Production (economics)",
+      "Business",
+      "Descriptive statistics",
+      "Government (linguistics)",
+      "Agricultural science",
+      "Quality (philosophy)",
+      "Agricultural economics",
+      "Agriculture",
+      "Value (mathematics)",
+      "Net present value",
+      "Marketing",
+      "Finance",
+      "Economics",
+      "Mathematics"
+    ],
+    "summary": "This study evaluated the financial profitability of pineapple farming and mapped the pineapple value chain in Madhupur upazila of Tangail, Bangladesh. Using interviews with 100 stakeholders, it found pineapple production to be profitable, identified wholesalers as the largest contributors to per-piece value addition, and highlighted income, farming experience, credit access, market price, labor availability, and lower paddy output as important drivers of pineapple adoption.",
+    "methodology": "The research used a field-based cross-sectional survey with primary data collected from 100 randomly selected stakeholders through a structured questionnaire in Madhupur upazila, Tangail. The analysis combined profitability assessment, value chain analysis, and descriptive, mathematical, and statistical techniques to examine production economics, value addition by market actors, adoption factors, and production/marketing constraints.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Profitability analysis",
+        "Value chain analysis",
+        "Net present value",
+        "Profitability index"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Structured questionnaire"
+      ]
+    },
+    "findings": [
+      "Pineapple production was financially profitable in the study area, indicating strong economic potential for growers in Madhupur upazila.",
+      "A total of Tk. 38 in value was added per pineapple across the chain, with wholesalers contributing the highest share at Tk. 13 per piece, or 34.2% of total value addition.",
+      "Six factors positively influenced farmers' adoption of pineapple production: income, farming experience, credit access, market price, labor availability, and lower production of paddy."
+    ],
+    "research_gaps": [
+      "The study is geographically limited to Madhupur upazila in Tangail, which reduces confidence in generalizing the profitability and value-chain results to other pineapple-producing regions of Bangladesh.",
+      "The abstract does not report detailed econometric specifications, effect sizes, or significance levels for the six adoption factors, limiting the strength of causal interpretation.",
+      "Post-harvest preservation, processing, and working-capital constraints are identified, but no tested intervention model or comparative analysis of alternative business solutions is provided."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Establish a pineapple processing and preservation business in Tangail producing fresh-cut, dried, and juice-grade pineapple to reduce post-harvest losses and capture value currently lost due to weak processing infrastructure.",
+        "target_customers": "Urban retail chains in Dhaka, institutional food buyers, juice processors, and export-oriented fruit traders sourcing from Tangail and nearby districts",
+        "revenue_model": "Product sales to wholesalers, retailers, and food processors; contract processing fees for farmer groups and aggregators",
+        "tech_stack_needed": "Cold storage, grading and sorting equipment, washing and cutting lines, dehydration or juice processing units, packaging systems, basic inventory and procurement software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Build a pineapple market intelligence and input-price monitoring service that gives farmers and traders weekly price signals, buyer connections, and seasonal profitability benchmarks.",
+        "target_customers": "Pineapple farmers, local wholesalers, commission agents, NGOs, and agribusiness aggregators in Tangail and other fruit-growing districts",
+        "revenue_model": "Subscription fees, B2B dashboard licenses, sponsored advisory services from input firms or buyers",
+        "tech_stack_needed": "Mobile data collection, SMS/app alerts, market price database, analytics dashboard, call center or agent network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer value-chain upgrading and quality assurance advisory for farmer groups and local enterprises focused on reducing input-cost inefficiencies, improving fruit quality, and strengthening market linkages.",
+        "target_customers": "Farmer cooperatives, NGOs, development projects, local processors, and district-level agricultural programs in Bangladesh",
+        "revenue_model": "Consulting fees, training contracts, donor-funded technical assistance engagements",
+        "tech_stack_needed": "Field advisory protocols, training materials, quality grading tools, simple cost-accounting templates, supply-chain mapping tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a grower and trader training program on profitable pineapple cultivation, quality management, and post-harvest handling tailored to Giant Kew-dominant production systems.",
+        "target_customers": "Pineapple farmers, rural youth agripreneurs, extension workers, and small traders in Tangail",
+        "revenue_model": "Per-trainee fees, institutional training contracts, bundled training with input suppliers or microfinance providers",
+        "tech_stack_needed": "Training curriculum, demonstration plots, mobile learning content, extension support materials, farmer record-keeping tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Pineapple farmers in Madhupur and other fruit-growing areas of Bangladesh seeking higher profitability and better market access",
+      "Wholesalers, aggregators, and commission agents handling large pineapple volumes and looking to improve margins through better logistics and quality control",
+      "Fruit processors, retailers, and institutional buyers needing reliable pineapple supply, standardized quality, and reduced spoilage"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the identified preservation, processing, and working-capital bottlenecks into a Tangail-based pineapple aggregation and processing enterprise that buys from farmers, grades fruit, and sells higher-margin processed products. A parallel digital price and buyer-linkage service could improve farmer decision-making and secure supply for the processor.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh's horticulture economy, especially in Tangail where pineapple is an important cash crop and where weak post-harvest infrastructure limits value capture. Although not fisheries-specific, the findings align with Bangladesh's broader agri-value-chain development needs around rural credit, processing capacity, transport, and stronger public and NGO quality oversight.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:52.416062+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4226150522",
+    "title": "Determinants of Post-harvest Losses of Pineapple: A Farm-level Study in Moulvibazar District, Bangladesh",
+    "year": 2022,
+    "journal": "South Asian Journal of Social Studies and Economics",
+    "doi": "https://doi.org/10.9734/sajsse/2022/v13i330360",
+    "citations": 1,
+    "authors": [
+      "Maimuna Begum",
+      "Bibi Marium",
+      "Modhumita Bhattachirjee Pia",
+      "Ayesha Begum"
+    ],
+    "keywords": [
+      "Descriptive statistics",
+      "Simple random sample",
+      "Agricultural science",
+      "Production (economics)",
+      "Ranking (information retrieval)",
+      "Business",
+      "Marketing",
+      "Geography",
+      "Agricultural economics",
+      "Mathematics",
+      "Statistics",
+      "Economics",
+      "Environmental science",
+      "Computer science",
+      "Sociology"
+    ],
+    "summary": "This study examined the farm-level factors associated with post-harvest pineapple losses in major producing upazilas of Moulvibazar, Bangladesh. Using survey data from 320 farmers, it found that education, farm size, farming experience, and yield were significantly associated with loss levels, while harvesting, grading, sorting, storage, packaging, transportation, and marketing were identified as major operational drivers of losses. The results suggest that better storage, packaging, sorting/grading, market access, and transport infrastructure could reduce losses and improve farmer income.",
+    "methodology": "The research used an empirical farm-level survey design during the April-June 2019 pineapple harvesting season in five purposively selected major pineapple-producing upazilas of Moulvibazar district: Sreemangal, Barlekha, Kulaura, Juri, and Rajnagar. Data were collected through structured questionnaires administered in face-to-face interviews with 320 pineapple farmers selected using simple random sampling. The study then applied descriptive and inferential analysis to identify determinants of post-harvest losses and underlying post-harvest management factors.",
+    "statistical_analysis": {
+      "methods": [
+        "descriptive statistics",
+        "chi-square",
+        "factor analysis",
+        "ranking of percentage"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "structured questionnaires",
+        "face-to-face interviews"
+      ]
+    },
+    "findings": [
+      "All surveyed pineapple farmers (100%) were engaged in marketing their produce through direct or indirect channels as a strategy to reduce post-harvest losses.",
+      "Chi-square analysis showed significant associations between post-harvest losses and farmers' education level (P=0.049), farm size (P=0.000), farm experience (P=0.021), and yield (P=0.000).",
+      "Factor analysis identified harvesting, grading, sorting, storage, packaging, transportation, and marketing as the main factors affecting pineapple post-harvest losses at farm level, with transport infrastructure emerging as a major constraint."
+    ],
+    "research_gaps": [
+      "The study is limited to one district and one harvesting season, so findings may not capture seasonal variation or conditions in other pineapple-producing regions of Bangladesh.",
+      "The abstract does not indicate direct measurement of physical loss volumes, quality degradation, or economic loss valuation across the supply chain beyond farm level.",
+      "No intervention trial was conducted to test the effectiveness or cost-benefit of improved storage, packaging, grading, or transportation solutions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Introduce low-cost, pineapple-specific protective packaging and stackable transport crates for farmers and traders in Moulvibazar to reduce bruising, compression damage, and spoilage during handling and transport.",
+        "target_customers": "Pineapple farmers, local aggregators, transporters, and wholesale traders in Moulvibazar and other fruit-producing districts of Bangladesh",
+        "revenue_model": "Product sale through agro-dealers, cooperatives, and bulk orders from trader groups",
+        "tech_stack_needed": "Durable food-grade crates, cushioning inserts, package design optimized for pineapple shape and ventilation, local manufacturing or assembly capacity",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide post-harvest handling training and farm advisory services focused on harvesting timing, sorting, grading, packaging, storage, and market linkage improvement for pineapple producers.",
+        "target_customers": "Farmer groups, NGOs, agricultural extension programs, development projects, and commercial buyer networks working with fruit growers",
+        "revenue_model": "Training fees, donor-funded service contracts, and enterprise advisory retainers",
+        "tech_stack_needed": "Training curriculum, field demonstration kits, grading standards, extension materials, mobile communication tools for follow-up support",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Marketplace",
+        "idea": "Build a buyer-seller linkage platform for pineapple farmers that improves real-time market discovery and coordinates direct sales to wholesalers, processors, and urban retailers to reduce delays and unsold produce.",
+        "target_customers": "Pineapple farmers, local traders, wholesalers, institutional buyers, and fresh produce retailers in Bangladesh",
+        "revenue_model": "Transaction commission, subscription from buyers, and premium logistics coordination fees",
+        "tech_stack_needed": "Mobile app or USSD interface, farmer onboarding system, pricing dashboard, order management, logistics coordination module",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Develop decentralized small-scale storage units for fruit collection points to extend pineapple shelf life between harvest and sale, especially in areas with weak transport connectivity.",
+        "target_customers": "Farmer cooperatives, rural aggregators, local market operators, and agri-entrepreneurs in pineapple clusters",
+        "revenue_model": "Unit sales, lease-to-own financing, and maintenance service contracts",
+        "tech_stack_needed": "Low-cost storage infrastructure, temperature/ventilation control, possibly solar backup, monitoring sensors, local servicing network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium pineapple farmers in Sreemangal, Barlekha, Kulaura, Juri, and Rajnagar who face post-harvest handling and market access losses",
+      "Fruit aggregators, wholesalers, and transport operators handling pineapples from farm gate to regional markets",
+      "NGOs, agricultural extension agencies, and rural development programs seeking scalable loss-reduction solutions for horticulture value chains"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct commercialization pathway is to turn the identified operational loss points—especially packaging, storage, grading, and transportation—into a bundled post-harvest solution for pineapple clusters. A commercially viable offering could combine protective crates, basic storage infrastructure, and farmer training delivered through cooperatives or agro-input channels in Moulvibazar.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because pineapple is an important high-value horticultural crop in regions like Moulvibazar, where weak rural transport and limited post-harvest infrastructure raise farmer losses. Solutions aligned with Bangladesh's agricultural extension efforts and growing interest in value-chain modernization could improve farmer income, reduce food loss, and strengthen domestic fruit marketing systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:52.911539+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2968596374",
+    "title": "Effect of sugar and starch on chemical and organoleptic parameters of pineapple bar during storage",
+    "year": 2019,
+    "journal": "Progressive Agriculture",
+    "doi": "https://doi.org/10.3329/pa.v30i2.42519",
+    "citations": 3,
+    "authors": [
+      "EH Biswas",
+      "MA Islam",
+      "R Ferdowsi",
+      "Yus Aniza Yusof",
+      "MG Aziz"
+    ],
+    "keywords": [
+      "Browning",
+      "Sugar",
+      "Starch",
+      "Food science",
+      "Organoleptic",
+      "Pulp (tooth)",
+      "Reducing sugar",
+      "Mathematics",
+      "Chemistry",
+      "Horticulture",
+      "Biology",
+      "Medicine"
+    ],
+    "summary": "This study investigated how varying pineapple pulp, sugar, and starch levels affect the quality of pineapple fruit bars during preparation and storage, with emphasis on browning and consumer acceptability. The researchers found that formulation strongly influences product quality, and the best-performing recipe was 86% pineapple pulp, 2% starch, and 12% sugar, while sugar was identified as the main driver of non-enzymatic browning and starch helped preserve color.",
+    "methodology": "The researchers formulated four pineapple bar samples using an Extreme Vertex mixture design with pineapple pulp, sugar, and starch as formulation factors. They evaluated non-enzymatic browning and overall acceptability as response variables, applied a quadratic linear model to assess formulation effects, and conducted organoleptic/sensory assessment across the formulations during storage.",
+    "statistical_analysis": {
+      "methods": [
+        "Extreme Vertex mixture design",
+        "quadratic linear model"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The formulation containing 86% pineapple pulp, 2% starch, and 12% sugar (F4) achieved the highest scores across the sensory attributes studied.",
+      "Differences in ingredient composition significantly affected the measured quality responses, and the formulation-response relationship fit a quadratic linear model at p<0.05.",
+      "Sugar was the principal contributor to non-enzymatic browning, while starch helped retain color by forming a protective film around reducing groups."
+    ],
+    "research_gaps": [
+      "The study appears limited to four formulations, leaving a narrow optimization space for ingredient ratios and processing conditions.",
+      "The abstract does not indicate evaluation of microbial stability, nutritional retention, or packaging effects, which are critical for real commercial shelf-life validation.",
+      "Consumer testing appears focused on general organoleptic acceptability without evidence of larger market-segment validation, price sensitivity analysis, or scale-up trials."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial production of a shelf-stable pineapple fruit bar optimized at 86% pulp, 2% starch, and 12% sugar for retail snack markets, school nutrition channels, and agro-processing brands seeking value-added pineapple products.",
+        "target_customers": "Fruit processing companies, SME food manufacturers, supermarket private-label snack brands, school feeding suppliers, and health-oriented snack distributors",
+        "revenue_model": "Product sale through wholesale, retail distribution, and private-label manufacturing contracts",
+        "tech_stack_needed": "Fruit pulping equipment, controlled mixing/formulation system, dehydration or drying line, food-safe packaging, shelf-life testing capability, quality control for browning and texture",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A formulation optimization and shelf-life consulting service for tropical fruit processors to reduce browning and improve sensory quality in fruit bars and leather-type products using starch-sugar balancing.",
+        "target_customers": "Small and medium fruit processors, cooperatives, contract manufacturers, and agricultural extension-linked food enterprises",
+        "revenue_model": "Consulting fee, pilot formulation package, and paid factory troubleshooting engagements",
+        "tech_stack_needed": "Food formulation expertise, pilot-scale processing setup, sensory evaluation protocols, browning measurement workflow, storage testing capability",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A digital formulation decision-support tool for fruit snack manufacturers that predicts likely browning and acceptability outcomes based on pulp, sugar, and starch ratios.",
+        "target_customers": "R&D teams in food processing companies, university food technology labs, incubators for agro-processing startups",
+        "revenue_model": "Subscription, enterprise license, or per-project formulation analysis fee",
+        "tech_stack_needed": "Formulation database, predictive model engine, web dashboard, sensory and quality input templates, cloud hosting",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training program for pineapple growers' groups and rural women-led food enterprises on converting surplus pineapple into stable, marketable fruit bars with lower browning and better consumer appeal.",
+        "target_customers": "Farmer producer organizations, NGOs, rural entrepreneurship programs, women-led cottage food enterprises, agricultural extension agencies",
+        "revenue_model": "Training fees, donor-funded capacity-building contracts, and certification program fees",
+        "tech_stack_needed": "Training curriculum, pilot processing kits, standard operating procedures, sensory evaluation guides, basic food safety materials",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Pineapple processing SMEs seeking value-added products from fresh fruit and processing surplus",
+      "Packaged snack brands targeting school-age children, urban consumers, and health-conscious buyers with fruit-based products",
+      "Development agencies, extension programs, and rural entrepreneurship initiatives promoting agro-processing income generation"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to standardize the F4 formulation into a pilot-scale pineapple bar product, then validate packaging, shelf life, food safety, and consumer acceptance in commercial retail settings. From there, the formulation can be licensed or manufactured by local fruit processors as a branded or private-label value-added pineapple snack.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because pineapple is an important horticultural crop and post-harvest losses remain a persistent challenge for growers and processors. A locally manufactured pineapple bar with optimized color retention and acceptability could support SME agro-processing, reduce fruit waste, and fit Bangladesh's growing market for shelf-stable, low-cost packaged foods.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:52.971413+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4387058570",
+    "title": "The cost-benefit analysis and constraints of pineapple production in Bangladesh",
+    "year": 2023,
+    "journal": "Archives of Agriculture and Environmental Science",
+    "doi": "https://doi.org/10.26832/24566632.2023.0803018",
+    "citations": 7,
+    "authors": [
+      "Tumpa Datta",
+      "Jiban Krishna Saha",
+      "Md. Ataur Rahman",
+      "Abhijit Chowdhury",
+      "Muslima Akter",
+      "Akhi Das Gupta"
+    ],
+    "keywords": [
+      "Benefit–cost ratio",
+      "Production (economics)",
+      "Agriculture",
+      "Net income",
+      "Agricultural science",
+      "Productivity",
+      "Profitability index",
+      "Business",
+      "Multistage sampling",
+      "Economic shortage",
+      "Total cost",
+      "Agricultural economics",
+      "Net present value",
+      "Economics",
+      "Mathematics",
+      "Geography",
+      "Statistics",
+      "Environmental science"
+    ],
+    "summary": "This study assessed the profitability of pineapple farming in Sreemangal, Moulvibazar District, Bangladesh, and identified the main production constraints faced by farmers. Using survey data from 100 farmers, it found pineapple production to be financially profitable, with a benefit-cost ratio of 1.48 and a net return of Tk. 501,445, while highlighting operational barriers such as animal damage, limited credit, labor shortages, costly fertilizer, inadequate storage, and poor seed quality.",
+    "methodology": "The research used a farm-level economic survey design. Primary data were collected from 100 pineapple farmers during the harvesting season through structured questionnaires and face-to-face interviews, and respondents were selected using a multi-stage sampling approach. The study then applied cost-return accounting and nonparametric comparison methods to estimate profitability and identify perceived production constraints.",
+    "statistical_analysis": {
+      "methods": [
+        "Net return analysis",
+        "Benefit-Cost Ratio",
+        "Kruskal-Wallis One Way Analysis of Variance (ANOVA)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Structured questionnaires",
+        "Face to face interviews",
+        "Multi-stage sampling"
+      ]
+    },
+    "findings": [
+      "Pineapple production in the study area was profitable, with a reported total production cost of Tk. 740,767, total return exceeding costs, and a net return of Tk. 501,445.",
+      "The Benefit-Cost Ratio of 1.48 indicates that pineapple farming generated positive economic returns for surveyed farmers in Sreemangal.",
+      "Major farmer-reported constraints were animal damage, lack of credit availability, natural calamities, labor supply shortages, expensive fertilizer, inadequate storage facilities, and poor seed quality."
+    ],
+    "research_gaps": [
+      "The study is geographically limited to Sreemangal in Moulvibazar District, reducing generalizability to other pineapple-growing regions of Bangladesh.",
+      "The analysis is based on cross-sectional farmer interviews during one harvesting season and does not capture year-to-year variability, price volatility, or climate shocks over time.",
+      "Although constraints are identified, the study does not test specific interventions such as improved planting material, storage systems, crop protection measures, or tailored credit products."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A pineapple farm profitability and input optimization advisory service for commercial growers and producer groups in Moulvibazar and other pineapple clusters, helping farmers reduce avoidable costs, improve gross margins, and plan around labor and fertilizer constraints.",
+        "target_customers": "Medium and large pineapple farmers, farmer cooperatives, contract farming groups, and agricultural NGOs working in pineapple-producing areas of Bangladesh",
+        "revenue_model": "Per-farm consulting fee, seasonal advisory contracts, and NGO or agribusiness-paid group training packages",
+        "tech_stack_needed": "Farm budgeting templates, mobile data collection tools, advisory dashboard, local cost and price database, agronomy decision protocols",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language farm management app for pineapple growers that tracks production costs, estimates net return and BCR, alerts farmers to input needs, and links them to credit, labor, and input suppliers.",
+        "target_customers": "Smallholder pineapple farmers in Bangladesh, farmer associations, microfinance-linked agricultural clients",
+        "revenue_model": "Freemium subscription, lead-generation fees from input suppliers and lenders, and enterprise licensing to NGOs or agri-development projects",
+        "tech_stack_needed": "Android app, cloud database, offline data capture, cost calculator, localized advisory content, SMS/USSD integration, lender and supplier directory",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A bundled pineapple production support kit including quality planting material access, crop protection solutions against animal damage, and postharvest storage aids tailored to Bangladesh's humid production environments.",
+        "target_customers": "Pineapple farmers, rural agri-retailers, producer groups, and local distributors in intensive fruit-growing regions",
+        "revenue_model": "Direct product sales through agri-dealers and farmer groups, with seasonal package pricing",
+        "tech_stack_needed": "Improved seed/planting material supply chain, low-cost fencing or deterrent components, postharvest crates or storage materials, dealer distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A localized market and farm-economics intelligence service providing pineapple cost benchmarks, seasonal return estimates, and constraint hotspot reporting for banks, NGOs, agribusinesses, and policymakers.",
+        "target_customers": "Agricultural lenders, development organizations, fruit traders, government agriculture offices, and agribusiness investors",
+        "revenue_model": "Data subscriptions, custom analytical reports, and institutional dashboard licenses",
+        "tech_stack_needed": "Survey data platform, analytics dashboard, regional price and cost database, reporting engine, field enumerator tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "An evidence-based advisory service for public agencies and donor programs to design interventions on rural credit, storage infrastructure, input quality control, and labor bottlenecks in pineapple value chains.",
+        "target_customers": "Department of Agricultural Extension, local government bodies, donor-funded rural development programs, and agricultural policy units in Bangladesh",
+        "revenue_model": "Project-based advisory contracts, policy study fees, and donor-funded technical assistance",
+        "tech_stack_needed": "Economic analysis models, survey instruments, stakeholder consultation process, policy simulation and reporting tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale pineapple farmers in Sreemangal, Moulvibazar, and other intensive pineapple-growing areas of Bangladesh",
+      "Agricultural NGOs, extension providers, and donor projects supporting horticulture productivity and farmer income improvement",
+      "Banks, microfinance institutions, and agribusiness input suppliers serving fruit growers and rural producer networks"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the study's cost-return framework and constraint findings into a Bengali digital advisory tool that helps pineapple farmers record costs, calculate BCR, and receive recommendations on credit access, input use, labor planning, and storage options. Partnering with local extension services, NGOs, and agri-input distributors could rapidly validate and scale the service in major pineapple-producing districts.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh's fruit and horticulture sector because they identify pineapple as a profitable crop while exposing structural bottlenecks common in rural markets, especially credit access, input quality, storage shortages, and climate-related risks. In Bangladesh, this creates commercial opportunities for extension-tech, agri-finance, and postharvest solutions targeted at high-value fruit producers in areas such as Moulvibazar.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:53.524140+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3026266951",
+    "title": "Effect of Hormone and Ripening Agent on Mass Transfer of Pineapple",
+    "year": 2020,
+    "journal": "Asian Food Science Journal",
+    "doi": "https://doi.org/10.9734/afsj/2020/v15i330151",
+    "citations": 0,
+    "authors": [
+      "Md. Mobarak Hossain",
+      "Md. Tanjil Hossain",
+      "Md. Entaduzzaman Jony",
+      "Md. Nazrul Islam"
+    ],
+    "keywords": [
+      "Sugar",
+      "Ripening",
+      "Mass transfer coefficient",
+      "Mass transfer",
+      "Reducing sugar",
+      "Salt (chemistry)",
+      "Chemistry",
+      "Food science",
+      "Horticulture",
+      "Chromatography",
+      "Biology"
+    ],
+    "summary": "This study investigated how pineapple production method, osmotic solution composition, and fruit-to-solution ratio affect mass transfer during osmotic treatment of pineapple slices. It found that organic pineapple showed higher mass transfer coefficients than pineapple grown with growth regulator and medicine (GRM), sugar-salt solution outperformed sugar-only solution, and the highest mass transfer occurred at the lowest fruit-to-solution ratio tested (1:6).",
+    "methodology": "Fresh organic pineapple and GRM pineapple were collected, cut into 8 mm slices, and immersed for different time periods in two osmotic media: 60% sugar solution and a 55/5% sugar-salt mixture solution. The experiment compared three fruit-to-solution ratios (1:6, 1:8, and 1:10), and mass transfer coefficients were calculated from the resulting dehydration/solute transfer data.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Organic pineapple had a higher mass transfer coefficient than GRM pineapple (0.1583/min1/2 vs. 0.1502/min1/2), suggesting cultivation inputs affected osmotic transfer behavior.",
+      "The 55/5% sugar-salt mixture solution produced higher mass transfer coefficients than the 60% sugar solution, indicating mixed solute systems improved osmotic dehydration performance.",
+      "Fruit-to-solution ratio significantly influenced transfer rate, with the maximum reported mass transfer coefficient of 0.2281/min1/2 at 1:6 and the minimum of 0.1504/min1/2 at 1:10 for GRM pineapple."
+    ],
+    "research_gaps": [
+      "The abstract does not report replication, variability, or any statistical significance testing, limiting confidence in whether observed differences are robust.",
+      "The study focuses on mass transfer coefficients only and does not evaluate downstream product quality attributes such as texture, color, sensory acceptance, shelf life, or nutrient retention.",
+      "The role of specific hormones, growth regulators, or ripening agents is not chemically characterized, making it difficult to identify which preharvest or postharvest treatments drive the observed differences."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Standardized osmotic dehydration processing protocol and ingredient system for pineapple processors using optimized sugar-salt formulations and fruit-to-solution ratios to improve drying efficiency and product consistency.",
+        "target_customers": "Pineapple processors, fruit drying SMEs, agro-processors, and contract food manufacturers in Bangladesh and other tropical fruit-producing countries",
+        "revenue_model": "Product sale of premixed osmotic solutions plus paid process optimization packages",
+        "tech_stack_needed": "Food-grade sugar-salt premix, process SOPs, quality control tools, moisture and solids testing equipment, pilot dehydration setup",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Postharvest process optimization service for fruit processors to reduce drying time and improve yield by selecting cultivar/input regimes and osmotic conditions based on measured mass transfer performance.",
+        "target_customers": "Commercial fruit processors, export-oriented dried fruit manufacturers, cooperatives, and agricultural extension agencies",
+        "revenue_model": "Consulting fee, training contracts, and plant-level optimization engagements",
+        "tech_stack_needed": "Process modeling spreadsheets, lab testing for mass transfer coefficient estimation, pilot-scale osmotic dehydration equipment, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Technical training module for SME food processors on low-cost osmotic dehydration of pineapple using optimized sugar-salt solutions and fruit-to-solution handling practices.",
+        "target_customers": "SME agro-processors, vocational food technology institutes, NGOs supporting rural value addition, and women-led food enterprises",
+        "revenue_model": "Training fees, institutional partnerships, and donor-funded capacity building programs",
+        "tech_stack_needed": "Training curriculum, demonstration processing units, quality testing kits, printed SOP manuals, simple batch record tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Bench-top mass transfer testing kit and protocol for fruit processors and food labs to compare raw material lots and optimize osmotic dehydration settings before production scale-up.",
+        "target_customers": "University food engineering labs, quality assurance units in fruit processing companies, and public food research institutes",
+        "revenue_model": "Equipment sale and recurring revenue from consumables and calibration services",
+        "tech_stack_needed": "Small-scale immersion vessels, weighing system, sample preparation tools, data logging interface, calculation software for mass transfer coefficient estimation",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium pineapple processing enterprises producing dried fruit, candied fruit, or intermediate ingredients",
+      "Large food manufacturers sourcing dehydrated pineapple for snacks, bakery, cereal, and confectionery applications",
+      "Agricultural extension organizations, training institutes, and NGOs promoting rural agro-processing and postharvest value addition"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified high-performing osmotic treatment conditions into a standardized pineapple pre-drying processing package for SMEs and industrial processors. With pilot validation on product quality and cost savings, this can be commercialized as a process protocol, ingredient premix, and technical support service for dried fruit manufacturing.",
+    "bangladesh_context": "Bangladesh has strong need for postharvest value addition in horticulture, and improved pineapple dehydration methods could help reduce losses, extend shelf life, and create rural processing income. The findings are relevant for Bangladeshi agro-processors seeking low-cost preservation technologies and for extension programs promoting safer, more efficient fruit processing beyond fresh-market sales.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:07:58.821397+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7133482384",
+    "title": "Effect of preservatives on nutritional quality, shelf life, and profitability of pineapple pomace balls",
+    "year": 2026,
+    "journal": "Exploration of Foods and Foodomics",
+    "doi": "https://doi.org/10.37349/eff.2026.1010119",
+    "citations": 0,
+    "authors": [
+      "Mohammad Mainuddin Molla",
+      "Biddut Chandra Dey",
+      "Ashfak Ahmed Sabuz",
+      "Shahnaj Pervin",
+      "Mahfujul Alam",
+      "Anjumanara Khatun",
+      "Md. Golam Ferdous Chowdhury",
+      "Md. Alamgir Hossain",
+      "Ifran-Al Rafi",
+      "Taslima Ayesha Akter Nasrin"
+    ],
+    "keywords": [
+      "Pomace",
+      "Shelf life",
+      "Preservative",
+      "Potassium sorbate",
+      "Potassium permanganate",
+      "Polyethylene",
+      "Stillage"
+    ],
+    "summary": "This study aimed to convert pineapple processing waste (pineapple pomace) into value-added pomace balls (laddus) and assess how preservative treatments affect nutritional quality, shelf life, and profitability. Preservative-treated formulations using potassium metabisulfite and potassium sorbate improved nutrient retention and storage stability, remained free of detectable microbes and mycotoxins after 60 days, and showed commercial potential with a cost-benefit ratio of 1:1.33.",
+    "methodology": "The research used a food product development and storage study design. Pineapple pomace was processed into laddu-type pomace balls and treated with different proportions of potassium metabisulfite (KMS) and potassium sorbate (KS), including single and combined treatments. Products were packed in polyethylene terephthalate (PET) boxes and stored at room temperature for shelf-life evaluation. Quality assessment included measurements of total soluble solids, energy value, crude fiber, crude protein, vitamin C, β-carotene, total sugars, water activity, preservative residue levels, microbial and mycotoxin status after storage, sensory-quality related traits such as color and texture, and an economic cost-benefit assessment.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "potassium metabisulfite (KMS)",
+        "potassium sorbate (KS)",
+        "polyethylene terephthalate (PET) boxes",
+        "mycotoxin testing",
+        "water activity measurement"
+      ]
+    },
+    "findings": [
+      "Preservative-treated pineapple pomace balls had higher total soluble solids, energy value, crude fiber, crude protein, vitamin C, β-carotene, and total sugars than the control.",
+      "Water activity decreased in the laddus during storage, and preservative-treated samples remained free from detectable microbes and mycotoxins after 60 days, while the control showed microbial activity.",
+      "The T4 formulation performed best for color, texture, and low water activity, and the product demonstrated economic promise with a cost-benefit ratio of 1:1.33 and shelf life extended from 30 to more than 60 days."
+    ],
+    "research_gaps": [
+      "The abstract does not specify sensory panel size, scoring protocol, or consumer acceptance testing, limiting confidence in broader market acceptability.",
+      "No detailed statistical methods, replication scheme, or significance testing are reported, making it difficult to judge robustness of treatment differences.",
+      "The study appears limited to room-temperature storage in PET packaging; longer-term storage, alternative packaging systems, and scale-up validation under commercial distribution conditions were not addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial production of preservative-stabilized pineapple pomace balls as a low-cost, value-added snack using waste from pineapple jelly and jam processors, targeting agro-processors and small food manufacturers in Bangladesh with a product that reduces waste disposal costs while generating new revenue.",
+        "target_customers": "Pineapple processing industries, small-scale pineapple processors, rural food entrepreneurs, and sweet/snack manufacturers in pineapple-producing areas of Bangladesh",
+        "revenue_model": "Product sale through wholesale supply, co-manufacturing contracts, and branded retail distribution",
+        "tech_stack_needed": "Pomace drying and mixing equipment, food-grade preservative dosing system, laddu/forming line, PET packaging, water activity testing, microbial quality control, shelf-life testing workflow",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A waste-to-value process implementation service that helps pineapple processors convert pomace into shelf-stable pomace balls with standardized preservative use, packaging, and quality assurance protocols.",
+        "target_customers": "Medium and small pineapple jam/jelly factories, agro-food SMEs, cooperatives, and NGO-supported rural enterprises",
+        "revenue_model": "Consulting fee, training contracts, plant setup fee, and recurring quality-audit service payments",
+        "tech_stack_needed": "Standard operating procedures, formulation templates, food safety compliance toolkit, shelf-life validation protocols, packaging recommendations, and staff training modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training and extension program for women-led cottage industries and rural entrepreneurs to produce pineapple pomace laddus safely and profitably from processing waste.",
+        "target_customers": "Rural SMEs, women entrepreneur groups, youth agribusiness startups, extension agencies, and NGO livelihood programs in pineapple-growing regions",
+        "revenue_model": "Per-trainee fee, institutional training contracts, and donor-funded capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demonstration kits, preservative handling guides, packaging materials, quality checklists, and simple economic planning tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a standardized pineapple pomace ball formulation and shelf-life protocol to food manufacturers seeking to launch waste-derived functional snacks under their own brands.",
+        "target_customers": "Bangladeshi processed food companies, confectionery brands, and regional fruit processors",
+        "revenue_model": "Upfront licensing fee, royalty on production volume, and technical support retainer",
+        "tech_stack_needed": "Documented formulation, preservative compliance specifications, packaging standard, QC manual, and brand-ready product development dossier",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Pineapple jam and jelly processing companies generating large volumes of pomace waste in Bangladesh",
+      "Small-scale pineapple processors and cottage food manufacturers in hilly pineapple-growing regions",
+      "NGOs, cooperatives, and rural entrepreneurship programs promoting agro-waste valorization and income generation"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to standardize the top-performing preservative-treated formulation, validate it in pilot-scale production, and commercialize it through pineapple processors already generating pomace as a by-product. A packaged pomace laddu line with PET-based retail packs, basic food safety QC, and clear shelf-life claims could be launched quickly through SME snack channels.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because pineapple production and processing generate pomace waste that can cause localized environmental pollution if discarded. Converting that waste into a shelf-stable snack fits Bangladesh’s growing agro-processing sector, offers new income streams for small processors, and supports circular economy approaches in fruit-producing regions.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:01.161503+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3083525164",
+    "title": "Socio-Economic Status of Pineapple Growers in Moulvibazar District of Bangladesh",
+    "year": 2020,
+    "journal": "Asian Journal of Agricultural Extension Economics & Sociology",
+    "doi": "https://doi.org/10.9734/ajaees/2020/v38i830398",
+    "citations": 7,
+    "authors": [
+      "Tumpa Datta",
+      "Jiban Krishna Saha",
+      "Md. Ataur Rahman",
+      "Muslima Akter",
+      "Md. Rashid Ahmed"
+    ],
+    "keywords": [
+      "Agriculture",
+      "Cropping",
+      "Descriptive statistics",
+      "Simple random sample",
+      "Agricultural science",
+      "Socioeconomics",
+      "Geography",
+      "Government (linguistics)",
+      "Business",
+      "Mathematics",
+      "Economics",
+      "Medicine",
+      "Population",
+      "Environmental health",
+      "Statistics"
+    ],
+    "summary": "This study assessed the socio-economic characteristics of pineapple growers in Sreemangal upazila of Moulvibazar district, Bangladesh, to understand their livelihood conditions and farming context. Using survey data from 100 randomly selected growers during the 2017-2018 cropping season, it found that most farmers were small- to medium-scale, largely literate, primarily dependent on agriculture, and moderately experienced, but still needed stronger extension training, easier land market access, and supportive incentives.",
+    "methodology": "The study used a primary field survey based on a structured questionnaire administered to pineapple growers during the 2017-2018 cropping season. Sreemangal upazila of Moulvibazar district was selected purposively, and 100 pineapple growers across small, medium, and large farm categories were selected using simple random sampling. The analysis focused on socio-economic profiling of farmers using descriptive quantitative summaries.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "frequency",
+        "sum",
+        "average",
+        "percentage",
+        "ratios",
+        "simple random sampling"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "structured questionnaire"
+      ]
+    },
+    "findings": [
+      "Most pineapple growers were small-scale (44%) or medium-scale (30%), with an average farm size of 2.130 ha.",
+      "The grower population was predominantly middle-aged, 81% married, and 95% literate, with more than 60% having only primary education.",
+      "Agriculture was the primary occupation for 91% of respondents, most had 11-20 years of farming experience, some received extension training, and only about one sixth accessed credit from banks or NGOs."
+    ],
+    "research_gaps": [
+      "The study is limited to one upazila in Moulvibazar, so findings may not represent pineapple growers in other production zones of Bangladesh.",
+      "The analysis is descriptive only and does not test causal links between training, credit, land access, farm size, and profitability or productivity.",
+      "The study does not examine market chain performance, post-harvest losses, price dynamics, input use efficiency, or youth adoption barriers in depth."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language pineapple farmer advisory app for Sreemangal and other pineapple-growing areas that delivers extension guidance, crop calendars, pest alerts, training content, and links to input suppliers and buyers to improve productivity and reduce information gaps.",
+        "target_customers": "Pineapple growers in Moulvibazar and other Bangladeshi horticulture districts; Department of Agricultural Extension programs; NGOs running farmer support projects",
+        "revenue_model": "Freemium farmer access with institutional subscriptions from government projects, NGOs, and agribusiness sponsors",
+        "tech_stack_needed": "Android mobile app, SMS/IVR support, farmer database, localized agronomic content management system, call-center integration, offline functionality",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A field-based farmer training and capacity-building service focused on pineapple production economics, land-use planning, credit readiness, and good agricultural practices for small and medium growers.",
+        "target_customers": "Government agricultural extension offices, NGOs, rural development projects, farmer cooperatives, microfinance institutions",
+        "revenue_model": "Training fees, project contracts, and per-session service agreements",
+        "tech_stack_needed": "Training curriculum, field demonstration kits, survey tools, digital attendance and assessment system, extension content library",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Marketplace",
+        "idea": "A localized pineapple trading and land-lease facilitation marketplace that helps growers buy, sell, rent, or lease land more efficiently while also connecting them to buyers and seasonal finance providers.",
+        "target_customers": "Pineapple farmers, local landowners, traders, commission agents, rural banks, NGOs in agricultural finance",
+        "revenue_model": "Transaction commissions, listing fees, lead-generation fees for lenders and buyers, premium market intelligence services",
+        "tech_stack_needed": "Mobile/web marketplace platform, user verification, geotagged land and farm listings, price bulletin system, digital payments integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small-scale pineapple growers in Sreemangal and nearby upazilas who need low-cost training, market access, and production guidance",
+      "Medium-sized commercial pineapple farmers seeking better land access, finance connections, and operational efficiency",
+      "Government extension agencies, NGOs, and rural development programs supporting horticulture livelihoods in Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the identified training, credit, and land-access gaps into a farmer support platform that combines extension content, advisory services, and market-linkage tools for pineapple growers. A pilot in Sreemangal with extension offices and grower groups could validate uptake, then scale as a subscription or project-funded service across Bangladesh's fruit-growing regions.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because pineapple is an important horticultural crop in areas like Moulvibazar, where smallholder livelihoods depend on better extension, finance, and land-use efficiency. The study also aligns with Bangladesh's agricultural development priorities by highlighting roles for government extension offices, banks, and NGOs in improving rural income and youth engagement in commercial fruit production.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:03.229025+00:00"
+  }
+]

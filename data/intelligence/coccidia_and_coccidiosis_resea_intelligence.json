@@ -1,0 +1,1984 @@
+[
+  {
+    "id": "https://openalex.org/W4413517838",
+    "title": "Efficacy of Routinely Used Anticoccidials Against <i>Eimeria tenella</i> Field Isolates in Chicken: Bangladesh Perspective",
+    "year": 2025,
+    "journal": "Veterinary Medicine and Science",
+    "doi": "https://doi.org/10.1002/vms3.70579",
+    "citations": 3,
+    "authors": [
+      "Bimal Chandra Karmakar",
+      "Nusrat Nowrin Shohana",
+      "Anita Rani Dey",
+      "A Anisuzzaman",
+      "Sharmin Aqter Rony",
+      "Shirin Akter",
+      "Mohammad Zahangir Alam"
+    ],
+    "keywords": [
+      "Eimeria",
+      "Coccidiosis",
+      "Veterinary medicine",
+      "Biology",
+      "Animal science",
+      "Feed conversion ratio",
+      "Body weight",
+      "Medicine"
+    ],
+    "summary": "This study experimentally tested how well five commonly used anticoccidial drugs control caecal coccidiosis caused by Eimeria tenella field isolates in broiler chickens in Bangladesh. Among the evaluated drugs, toltrazuril showed the highest efficacy across isolates, the amprolium + sulphaquinoxaline combination ranked second, while sulphaclozine showed clear resistance in all isolates and maduramicin showed only limited to partial effectiveness.",
+    "methodology": "Controlled in vivo anticoccidial efficacy trial using seven Eimeria tenella field isolates in Ross broiler chickens. A total of 112 birds were reared under standardized conditions on anticoccidial-free feed until day 11, then allocated into seven groups of 16 birds each; treatment groups received one of five anticoccidials at manufacturer-recommended doses starting on day 12 and continuing to 7 days post-infection. On day 14, each bird was challenged with 7.5 Ã 10^4 sporulated oocysts from field isolates. Drug performance was assessed using a composite global index derived from weight gain, feed conversion ratio, lesion score, oocyst index, and mortality, and efficacy was interpreted through percentage GI relative to negative non-treated control. The work is an applied veterinary pharmacology and poultry health resistance-screening study rather than a field survey or molecular characterization study.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for performance and disease outcome variables",
+        "Analysis of variance (ANOVA)",
+        "Duncan's multiple range test for post hoc mean separation",
+        "Global Index (GI) composite scoring",
+        "Percent GI relative to negative non-treated control (%GI NNC)",
+        "Comparative efficacy ranking across drug treatments and isolates",
+        "Mortality-based outcome assessment",
+        "Feed conversion ratio calculation",
+        "Body weight gain calculation",
+        "Lesion score and oocyst index scoring"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Excel"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "car",
+        "emmeans",
+        "multcomp",
+        "lme4"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported",
+        "Potential future use of resistance prediction models",
+        "Treatment recommendation systems based on farm history and efficacy data"
+      ],
+      "gis_remote_sensing": [
+        "None used",
+        "Potential future geospatial mapping of anticoccidial resistance hotspots by district"
+      ],
+      "other_tech": [
+        "Experimental oocyst challenge infection",
+        "Parasitological lesion scoring",
+        "Oocyst quantification/indexing",
+        "Standard poultry performance measurements"
+      ]
+    },
+    "findings": [
+      "Toltrazuril was the most effective anticoccidial against the tested Eimeria tenella field isolates under Bangladesh conditions.",
+      "Amprolium + sulphaquinoxaline showed the second-best efficacy, suggesting utility where toltrazuril is unavailable or where rotation programs are needed.",
+      "Sulphaclozine showed evident resistance in all tested isolates, and maduramicin demonstrated limited efficacy to partial resistance, indicating loss of field usefulness for routine control of caecal coccidiosis."
+    ],
+    "research_gaps": [
+      "The study appears limited to seven field isolates and one Eimeria species, so it does not establish national-scale resistance patterns across Bangladesh or efficacy against mixed-species coccidiosis complexes common in commercial farms.",
+      "No molecular or genomic characterization of resistance mechanisms was performed, leaving uncertainty about whether reduced efficacy is due to stable drug resistance, management factors, or isolate-specific virulence.",
+      "The work evaluates short-term experimental efficacy only and does not address economic cost-benefit, residue implications, withdrawal compliance, optimal rotation/shuttle programs, or integration with vaccination and biosecurity strategies."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A poultry coccidiosis drug-sensitivity screening service and kit that tests farm-specific Eimeria isolates against commonly used anticoccidials and returns ranked treatment recommendations for Bangladeshi broiler farms.",
+        "target_customers": "Commercial broiler integrators, hatchery-linked grow-out networks, veterinary diagnostic labs, and large independent poultry farms in Bangladesh",
+        "revenue_model": "Per-test fee, annual service contracts with integrators, and premium rapid-turnaround reporting",
+        "tech_stack_needed": "Sample collection kits, parasitology lab workflow, controlled challenge assay capacity, reporting software, farm database, optional PCR/speciation module",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A poultry health decision-support platform that tracks farm-level anticoccidial use, performance, lesion scores, and suspected resistance to recommend rotation or shuttle programs and flag ineffective drugs such as sulphaclozine in specific regions.",
+        "target_customers": "Poultry integrators, feed mills with veterinary extension services, contract farming companies, and poultry consultants in Bangladesh",
+        "revenue_model": "Subscription by farm or enterprise, enterprise dashboards, consulting add-ons, and anonymized benchmarking reports",
+        "tech_stack_needed": "Cloud database, mobile/web dashboards, analytics engine, rules-based recommendation system, API integration with farm management software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A toltrazuril-based targeted coccidiosis control product bundle with dosing guides, stewardship protocols, and rotation schedules designed specifically for Bangladeshi broiler production systems to preserve efficacy and improve feed conversion.",
+        "target_customers": "Veterinary pharmaceutical distributors, poultry medicine retailers, commercial broiler farms, and integrator procurement teams",
+        "revenue_model": "Product sales, bundled advisory packages, distributor partnerships, and recurring farm supply contracts",
+        "tech_stack_needed": "Formulation or licensed distribution rights, packaging, veterinary labeling, field support materials, dosing calculators, pharmacovigilance system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A veterinarian and farm-manager training program on anticoccidial resistance management, lesion scoring, evidence-based drug rotation, and avoiding prolonged single-drug exposure.",
+        "target_customers": "Private poultry veterinarians, feed-company technical officers, farm supervisors, government livestock extension staff, and poultry producer associations",
+        "revenue_model": "Course fees, certification fees, sponsored industry workshops, and institutional training contracts",
+        "tech_stack_needed": "Training curriculum, e-learning portal, lesion scoring image library, field manuals, webinar platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial broiler farm operators in Bangladesh facing recurrent coccidiosis-associated mortality, poor weight gain, and worsening feed conversion",
+      "Poultry integrators and feed companies that provide technical health support and need evidence-based anticoccidial rotation programs across multiple contract farms",
+      "Veterinary pharmaceutical companies and distributors seeking validated positioning data for anticoccidial products in the Bangladesh poultry market"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative applied poultry health grants",
+      "Ministry of Fisheries and Livestock, Government of Bangladesh, livestock disease control and productivity support programs",
+      "World Organisation for Animal Health (WOAH) and FAO poultry health and antimicrobial/antiparasitic stewardship initiatives",
+      "Bill & Melinda Gates Foundation livestock productivity and animal health innovation programs relevant to LMIC poultry systems",
+      "USAID Bangladesh agricultural market systems and livestock resilience programs"
+    ],
+    "research_to_product_pathway": "The fastest commercialization path is to convert these efficacy findings into a farm-facing coccidiosis resistance testing and treatment recommendation service, initially centered on toltrazuril-based protocols and drug-rotation stewardship. This can then expand into a subscription decision-support platform linked to veterinary pharmacies, integrators, and diagnostic labs.",
+    "bangladesh_context": "Although the paper is in poultry rather than fisheries, it is highly relevant to Bangladesh's broader animal protein sector because broiler farming is a major low-cost protein source and disease-driven feed inefficiency directly affects farm margins. The market opportunity is strongest in veterinary drug stewardship, resistance monitoring, and integrator-led farm health services within Bangladesh's rapidly expanding commercial poultry industry.",
+    "business_ideas": [
+      "A poultry coccidiosis drug-sensitivity screening service and kit that tests farm-specific Eimeria isolates against commonly used anticoccidials and returns ranked treatment recommendations for Bangladeshi broiler farms.",
+      "A poultry health decision-support platform that tracks farm-level anticoccidial use, performance, lesion scores, and suspected resistance to recommend rotation or shuttle programs and flag ineffective drugs such as sulphaclozine in specific regions.",
+      "A toltrazuril-based targeted coccidiosis control product bundle with dosing guides, stewardship protocols, and rotation schedules designed specifically for Bangladeshi broiler production systems to preserve efficacy and improve feed conversion.",
+      "A veterinarian and farm-manager training program on anticoccidial resistance management, lesion scoring, evidence-based drug rotation, and avoiding prolonged single-drug exposure."
+    ],
+    "saas_ideas": [
+      "A poultry health decision-support platform that tracks farm-level anticoccidial use, performance, lesion scores, and suspected resistance to recommend rotation or shuttle programs and flag ineffective drugs such as sulphaclozine in specific regions."
+    ],
+    "processed_at": "2026-06-06T14:41:31.331904+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2883599550",
+    "title": "PREVALENCE OF PARASITIC INFECTIONS OF GAME BIRDS IN DHAKA CITY CORPORATION, BANGLADESH",
+    "year": 2018,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v16i1.37366",
+    "citations": 11,
+    "authors": [
+      "Tanjila Hasan",
+      "Sarmila Mazumder",
+      "M. M. Hossan",
+      "M. S. Hossain",
+      "Noreen Begum",
+      "Popy Rani Paul"
+    ],
+    "keywords": [
+      "Ascaridia galli",
+      "Veterinary medicine",
+      "Eimeria",
+      "Biology",
+      "Budgerigar",
+      "Helminths",
+      "Zoology",
+      "Medicine"
+    ],
+    "summary": "This study surveyed intestinal parasites in captive game birds sold or kept in Dhaka City Corporation to estimate infection prevalence and examine whether age, sex, season, and treatment status were associated with infection risk. Fecal examination of 60 birds found an overall parasite prevalence of 45%, with Ascaridia galli as the dominant parasite, followed by Eimeria spp. and Balantidium coli; infection patterns varied by bird species and were higher in summer and in untreated birds.",
+    "methodology": "Cross-sectional field epidemiology study using fecal sample collection from 60 captive game birds—budgerigar, parrot, cockatoo, dove, turkey, and teeter/quail-type birds—from multiple locations in Dhaka Municipality between June and November 2017. Samples were analyzed by coprological/parasitological microscopy to detect intestinal parasites, with prevalence estimated overall and by host species. The study also stratified infection status by age class, sex, season, and treatment history, and calculated comparative risk measures using odds ratios.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence estimation",
+        "Species-wise parasite prevalence tabulation",
+        "Cross-tabulation by age, sex, season, and treatment status",
+        "Odds ratio calculation for binary group comparisons",
+        "Likely chi-square test or Fisher's exact test for association between categorical variables",
+        "Percentage-based comparative epidemiological analysis"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "epiR",
+        "epitools",
+        "dplyr",
+        "ggplot2",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; simple risk stratification models could be applicable for larger surveillance datasets"
+      ],
+      "gis_remote_sensing": [
+        "None used in the study; basic outbreak mapping in QGIS or ArcGIS could support urban bird-health surveillance"
+      ],
+      "other_tech": [
+        "Light microscopy for fecal parasitology",
+        "Coprological examination",
+        "Standard ova/oocyst identification based on morphology"
+      ]
+    },
+    "findings": [
+      "Overall intestinal parasite prevalence in the sampled game birds was 45%, indicating a substantial burden of enteric parasitism in captive urban birds in Dhaka.",
+      "Ascaridia galli was the most prevalent parasite (21.67% overall), followed by Eimeria spp. (13.33%) and Balantidium coli (10%), suggesting helminthiasis and coccidiosis are the main parasitic threats in these birds.",
+      "Parasite occurrence varied by bird species and host factors: doves had notably high Balantidium coli prevalence, budgerigars and teeter showed substantial Ascaridia/Eimeria burden, and infection odds were higher in summer and among non-treated birds."
+    ],
+    "research_gaps": [
+      "The sample size was small (n=60) and limited to one urban area and a short sampling period, reducing statistical power and broader generalizability across Bangladesh.",
+      "Parasite identification appears to rely only on morphology from fecal microscopy, with no molecular confirmation, parasite load quantification, or antimicrobial/anthelmintic resistance assessment.",
+      "The study does not assess production losses, mortality, zoonotic risk, housing/hygiene management factors, or intervention efficacy through controlled treatment trials."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost avian fecal parasite screening kit for pet shops, ornamental bird breeders, and small veterinary clinics in Bangladesh, focused on rapid detection of Ascaridia galli, Eimeria spp., and Balantidium coli.",
+        "target_customers": "Urban pet bird retailers, ornamental bird breeders, private veterinary clinics, zoo aviaries, and district livestock offices in Bangladesh.",
+        "revenue_model": "Per-kit product sales plus recurring reagent sales and optional lab confirmation fees.",
+        "tech_stack_needed": "Microscopy consumables, flotation/sedimentation reagents, parasite identification guide, optional smartphone-assisted image capture and reporting workflow.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A bird health record and deworming scheduler app for cage bird owners and breeders that tracks species, age, symptoms, treatment history, and season-linked parasite risk, with reminders and tele-vet referrals.",
+        "target_customers": "Budgerigar/parrot breeders, pet bird hobbyists, avian veterinarians, and bird markets in Dhaka and other major Bangladeshi cities.",
+        "revenue_model": "Freemium subscription, in-app veterinary referrals, and affiliate sales of dewormers, disinfectants, and feed supplements.",
+        "tech_stack_needed": "Android app, cloud database, rules-based risk engine, Bangla interface, notification system, optional image upload for remote consultation.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical biosecurity and parasite-control training package for ornamental/game bird breeders and sellers covering fecal screening, cage sanitation, quarantine, and treatment protocols.",
+        "target_customers": "Bird market associations, breeder cooperatives, livestock extension services, NGOs, and veterinary paraprofessionals.",
+        "revenue_model": "Training fees, institutional contracts, certification charges, and bundled sale of SOP manuals and starter hygiene kits.",
+        "tech_stack_needed": "Curriculum development, printed/Bangla digital materials, demonstration kits, LMS or webinar delivery platform.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "An avian health management service offering routine flock audits, fecal testing, treatment plans, and sanitation redesign for commercial ornamental bird operations and zoos.",
+        "target_customers": "Large bird breeders, urban aviaries, zoos, pet wholesalers, and premium pet retail chains.",
+        "revenue_model": "Monthly retainer, per-visit consulting fee, and bundled diagnostic service charges.",
+        "tech_stack_needed": "Field sampling tools, microscopy lab access, farm/aviary audit checklist software, CRM, digital reporting dashboard.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A targeted avian deworming and anticoccidial product bundle packaged for small-scale ornamental bird keepers, with dosage guides by species and age class.",
+        "target_customers": "Pet pharmacies, livestock input retailers, ornamental bird breeders, and bird owners in Bangladesh.",
+        "revenue_model": "Product sales through veterinary pharmacies and retail distribution partnerships.",
+        "tech_stack_needed": "Formulation/procurement of approved antiparasitic drugs, packaging, dosing calculator, regulatory compliance documentation, distribution network.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Ornamental and pet bird breeders in Dhaka, Chattogram, and other urban centers managing budgerigars, parrots, cockatoos, doves, and turkeys.",
+      "Private veterinary clinics, avian practitioners, and diagnostic laboratories serving companion birds and small aviaries.",
+      "Government livestock extension units, zoos, and bird market operators responsible for animal health surveillance and biosecurity compliance."
+    ],
+    "funding_opportunities": [
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for livestock and animal health innovation projects.",
+      "Department of Livestock Services (DLS), Ministry of Fisheries and Livestock, Bangladesh, for applied animal health surveillance and extension partnerships.",
+      "World Organisation for Animal Health (WOAH) and FAO small-grant or technical assistance programs for animal disease surveillance, diagnostics, and capacity building in South Asia."
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the prevalence data into a standardized urban avian parasite screening service bundled with a simple fecal test kit and deworming schedule for breeders and pet bird sellers. Pilot deployment through Dhaka bird markets and private vet clinics could generate immediate service revenue while building a larger surveillance dataset for a digital health platform.",
+    "bangladesh_context": "Although this study concerns game and ornamental birds rather than fisheries, it is highly relevant to Bangladesh's broader livestock and companion animal health market, especially in dense urban bird-trading hubs where weak biosecurity enables parasite spread. Bangladesh's growing veterinary services sector and DLS-led animal health programs create a practical market for low-cost diagnostics, treatment compliance tools, and breeder training services.",
+    "business_ideas": [
+      "A low-cost avian fecal parasite screening kit for pet shops, ornamental bird breeders, and small veterinary clinics in Bangladesh, focused on rapid detection of Ascaridia galli, Eimeria spp., and Balantidium coli.",
+      "A bird health record and deworming scheduler app for cage bird owners and breeders that tracks species, age, symptoms, treatment history, and season-linked parasite risk, with reminders and tele-vet referrals.",
+      "A practical biosecurity and parasite-control training package for ornamental/game bird breeders and sellers covering fecal screening, cage sanitation, quarantine, and treatment protocols.",
+      "An avian health management service offering routine flock audits, fecal testing, treatment plans, and sanitation redesign for commercial ornamental bird operations and zoos.",
+      "A targeted avian deworming and anticoccidial product bundle packaged for small-scale ornamental bird keepers, with dosage guides by species and age class."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:44:34.017680+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2057801037",
+    "title": "Sulfonamide Resistance in Chicken Coccidiosis: A Clinico-Pathological Study",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Microbiology",
+    "doi": "https://doi.org/10.3329/bjm.v25i1.4860",
+    "citations": 5,
+    "authors": [
+      "AMAM Zonaed Siddiki",
+      "M. J. Karim",
+      "Emdadul Haque Chawdhury"
+    ],
+    "keywords": [
+      "Coccidiosis",
+      "Histopathology",
+      "Veterinary medicine",
+      "Pathological",
+      "Biology",
+      "Medicine",
+      "Internal medicine",
+      "Pathology"
+    ],
+    "summary": "This study experimentally evaluated whether field isolates of chicken coccidia in Bangladesh were resistant to the sulfonamide anticoccidial Esb3 (sodium sulfachloropyrazine monohydrate). The results indicate poor efficacy at 1 and 2 g/L, with only the highest dose showing improved weight gain, while histopathology suggested the drug mainly arrested parasite development temporarily rather than eliminating infection, leading to relapse after treatment withdrawal.",
+    "methodology": "Controlled in vivo veterinary challenge trial using 12-day-old chicks infected with sporulated oocysts from four field coccidial isolates. Each isolate group was divided into infected untreated controls and three treatment subgroups receiving Esb3 in drinking water at 1, 2, or 2.5 g/L for 3 consecutive days. Outcomes were assessed through body-weight gain, fecal oocyst count reduction, clinical observation of coccidiosis, and postmortem histopathological examination of intestinal/caecal lesions and parasite developmental stages.",
+    "statistical_analysis": {
+      "methods": [
+        "Comparative treatment-control efficacy assessment",
+        "Dose-response comparison across 3 Esb3 concentrations",
+        "Group mean comparison for weight gain",
+        "Null-hypothesis significance testing using p-values",
+        "Likely one-way ANOVA for weight gain among subgroups",
+        "Possible post hoc pairwise mean comparison or t-tests",
+        "Descriptive parasitological analysis of fecal oocyst counts",
+        "Semi-quantitative clinico-pathological lesion assessment",
+        "Histopathological endpoint interpretation"
+      ],
+      "software_tools": [
+        "Manual calculation and tabulation",
+        "Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "car",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the study",
+        "Potential future application: predictive resistance-risk modeling for farm outbreaks",
+        "Potential future application: computer vision for fecal oocyst counting or lesion scoring"
+      ],
+      "gis_remote_sensing": [
+        "Not used",
+        "Potential future application: farm-level resistance surveillance mapping in poultry production clusters"
+      ],
+      "other_tech": [
+        "Light microscopy for oocyst counting",
+        "Histopathology tissue processing and microscopy",
+        "Experimental oral infection challenge",
+        "Veterinary pathology lesion scoring"
+      ]
+    },
+    "findings": [
+      "Esb3 at 1 and 2 g/L did not produce a statistically significant improvement in weight gain compared with infected untreated controls, indicating substantial loss of field efficacy.",
+      "The highest tested dose (2.5 g/L) improved weight gain significantly, but histopathology still suggested incomplete parasite clearance rather than definitive cure.",
+      "Treated chicks could show reduced or minimal oocyst shedding during dosing, yet parasite stages persisted in arrested or stunted form and resumed development after treatment withdrawal, consistent with sulfonamide resistance/tolerance in field coccidial isolates."
+    ],
+    "research_gaps": [
+      "The study does not identify the Eimeria species composition of the field isolates, limiting species-specific resistance interpretation and treatment recommendations.",
+      "Sample sizes were modest and apparently restricted to short-term outcomes, with no farm-scale validation of productivity, mortality, or recurrence under commercial conditions.",
+      "No molecular, pharmacokinetic, or mechanism-of-resistance work was done, so the biological basis of sulfonamide resistance and cross-resistance to other anticoccidials remains unknown."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A poultry-side coccidiosis drug-sensitivity screening kit combining fecal oocyst quantification, lesion scoring templates, and decision support to detect likely sulfonamide treatment failure before flock-wide losses escalate.",
+        "target_customers": "Commercial broiler and layer farms, poultry hatchery-linked extension services, veterinary diagnostic labs, feed-integrator technical teams in Bangladesh",
+        "revenue_model": "Per-kit product sale plus optional lab confirmation service and subscription decision-support dashboard",
+        "tech_stack_needed": "Sample prep consumables, microscopy/counting chamber, mobile app for guided scoring, image capture, cloud database, treatment recommendation algorithm",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A next-generation anticoccidial rotation package for Bangladeshi poultry combining alternative active ingredients, phytogenic adjuncts, and evidence-based rotation protocols to reduce resistance-driven treatment failure.",
+        "target_customers": "Poultry pharmaceutical companies, feed mills with medicated premix lines, commercial broiler operators, contract farming networks",
+        "revenue_model": "Product sales through veterinary distributors and licensing/co-branding with animal health firms",
+        "tech_stack_needed": "Formulation chemistry, stability testing, controlled efficacy trials, field validation network, regulatory dossier preparation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A poultry health resistance surveillance platform that aggregates farm treatment records, oocyst counts, lesion data, and outcomes to map anticoccidial resistance hotspots and optimize drug rotation schedules.",
+        "target_customers": "Large poultry integrators, veterinary hospital networks, livestock departments, pharma technical service teams",
+        "revenue_model": "Annual subscription, enterprise dashboard licensing, paid analytics reports, API/data service contracts",
+        "tech_stack_needed": "Mobile data collection app, cloud database, analytics engine, dashboard, geospatial mapping, optional ML forecasting",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A veterinarian and farm-manager training program on coccidiosis resistance management, covering diagnosis, histopathology interpretation, drug rotation, withdrawal monitoring, and biosecurity-based control.",
+        "target_customers": "Poultry veterinarians, livestock extension officers, commercial farm supervisors, veterinary students and para-vets",
+        "revenue_model": "Course fees, institutional contracts, certification fees, sponsored continuing education by poultry pharma companies",
+        "tech_stack_needed": "E-learning platform, microscopy image library, case-based modules, printable SOPs, webinar delivery tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial broiler farms in Bangladesh facing recurrent coccidiosis and poor response to legacy sulfonamides",
+      "Poultry pharmaceutical and feed additive companies seeking validated anticoccidial alternatives or rotation products",
+      "Veterinary diagnostic laboratories and poultry integrators needing flock-level resistance monitoring and treatment optimization"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) competitive poultry health research support",
+      "Department of Livestock Services (DLS), Bangladesh, for field surveillance and extension-linked validation",
+      "World Organisation for Animal Health (WOAH) and FAO animal health program funding for antimicrobial/antiparasitic stewardship and disease control",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity initiatives",
+      "USAID Bangladesh agriculture and food security programs supporting poultry value-chain resilience"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study’s resistance evidence into a farm-ready coccidiosis treatment-failure diagnostic and decision-support package that pairs fecal oocyst monitoring with standardized lesion/histopathology scoring and drug-rotation recommendations. Pilot it with integrators and diagnostic labs, then expand into a subscription surveillance platform and bundled alternative anticoccidial product line.",
+    "bangladesh_context": "Although this paper is about poultry rather than fisheries, it is highly relevant to Bangladesh’s broader animal protein sector because poultry is a major agribusiness with dense farm clustering and frequent therapeutic misuse risks. Bangladesh offers a strong market for low-cost veterinary diagnostics, resistance surveillance, and locally adapted anticoccidial management tools under livestock regulatory oversight and growing commercial farm adoption.",
+    "business_ideas": [
+      "A poultry-side coccidiosis drug-sensitivity screening kit combining fecal oocyst quantification, lesion scoring templates, and decision support to detect likely sulfonamide treatment failure before flock-wide losses escalate.",
+      "A next-generation anticoccidial rotation package for Bangladeshi poultry combining alternative active ingredients, phytogenic adjuncts, and evidence-based rotation protocols to reduce resistance-driven treatment failure.",
+      "A poultry health resistance surveillance platform that aggregates farm treatment records, oocyst counts, lesion data, and outcomes to map anticoccidial resistance hotspots and optimize drug rotation schedules.",
+      "A veterinarian and farm-manager training program on coccidiosis resistance management, covering diagnosis, histopathology interpretation, drug rotation, withdrawal monitoring, and biosecurity-based control."
+    ],
+    "saas_ideas": [
+      "A poultry health resistance surveillance platform that aggregates farm treatment records, oocyst counts, lesion data, and outcomes to map anticoccidial resistance hotspots and optimize drug rotation schedules."
+    ],
+    "processed_at": "2026-06-06T14:45:09.173182+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2560511207",
+    "title": "Evaluation of anti-coccidial drug sensitivity against experimental coccidiosis in broiler chicks",
+    "year": 2016,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v14i1.30597",
+    "citations": 4,
+    "authors": [
+      "MA Lovelu",
+      "MH Talukder",
+      "MZ Alam",
+      "M. J. Karim"
+    ],
+    "keywords": [
+      "Broiler",
+      "Coccidia",
+      "Coccidiosis",
+      "Eimeria",
+      "Veterinary medicine",
+      "Animal science",
+      "Weight gain",
+      "Group B",
+      "Biology",
+      "Group A",
+      "Body weight",
+      "Internal medicine",
+      "Medicine",
+      "Endocrinology",
+      "Parasite hosting"
+    ],
+    "summary": "This study tested two anticoccidial drugs, sulphaclozine sodium and toltrazuril, in broiler chicks experimentally infected with Eimeria tenella to compare their effects on growth recovery and oocyst shedding. Sulphaclozine sodium, especially at 2 g/L, produced weight gain close to uninfected controls, while toltrazuril, especially at 1.5 ml/L, more strongly reduced fecal oocyst output; both drugs outperformed infected untreated birds.",
+    "methodology": "Controlled in vivo poultry challenge trial using 96 day-old broiler chicks reared under coccidia-free conditions. Birds were allocated into six treatment groups (A-F), each split into four subgroups of four birds. At 23 days of age, all groups except the negative control were orally challenged with 10^4 sporulated oocysts of Eimeria tenella to induce caecal coccidiosis. Treatments began at 3 days post-infection and were administered in drinking water for 4 consecutive days: sulphaclozine sodium at 2 g/L and 3 g/L, and toltrazuril at 1 ml/L and 1.5 ml/L. Outcomes assessed included post-treatment body weight gain and fecal oocyst counts over time, with infected untreated and uninfected untreated controls used for comparison.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized controlled experimental design",
+        "Group mean comparison",
+        "Tests of statistical significance for treatment effects",
+        "Likely one-way ANOVA across treatment groups",
+        "Likely post hoc pairwise mean comparison based on reported P<0.05",
+        "Descriptive statistics for body weight gain",
+        "Descriptive quantification of fecal oocyst counts",
+        "Dose-response comparison across two dose levels per drug"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "agricolae",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques were reported",
+        "Potentially applicable: predictive dosing optimization using random forest or gradient boosting on flock performance and oocyst load data"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable in this laboratory-based poultry infection trial"
+      ],
+      "other_tech": [
+        "Experimental oral oocyst challenge with sporulated Eimeria tenella",
+        "Fecal oocyst counting by parasitological methods, likely McMaster-type counting or microscopic enumeration",
+        "Controlled medicated drinking-water delivery"
+      ]
+    },
+    "findings": [
+      "Sulphaclozine sodium at 2 g/L produced body weight gain nearly equivalent to the uninfected negative control, indicating strong recovery of growth performance after E. tenella infection.",
+      "Toltrazuril reduced oocyst shedding more effectively than sulphaclozine sodium, with the lowest final oocyst count observed in the 1.5 ml/L toltrazuril group (31.32 x 10^6) compared with the infected untreated group (53.59 x 10^6).",
+      "Both anticoccidial treatments improved outcomes relative to infected untreated birds, but the two drugs showed different strengths: sulphaclozine sodium favored weight gain, whereas toltrazuril favored parasite suppression."
+    ],
+    "research_gaps": [
+      "The study used a small sample size and short follow-up period, limiting confidence in long-term efficacy, relapse risk, and production-scale performance.",
+      "Only one Eimeria species (E. tenella) and one experimental infection model were tested; field infections in Bangladesh often involve mixed Eimeria species and variable farm conditions.",
+      "The paper did not report lesion scoring, feed conversion ratio, mortality, residue considerations, economic return, or molecular evidence of drug resistance, all of which are important for commercial decision-making."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A Bangladesh-targeted anticoccidial treatment pack for broiler farms that pairs sulphaclozine sodium for growth recovery and toltrazuril for high-shedding outbreaks, bundled with dosing instructions, withdrawal guidance, and flock treatment protocols.",
+        "target_customers": "Commercial broiler farms, contract growers, poultry medicine distributors, and veterinary pharmacies in Bangladesh",
+        "revenue_model": "Product sales through veterinary distributors and integrator networks, with premium pricing for protocol bundles and repeat seasonal orders",
+        "tech_stack_needed": "Pharmaceutical formulation or sourcing, packaging, quality assurance, printed protocol guides, field veterinary support, and basic treatment record system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A poultry coccidiosis decision-support app that recommends treatment choice and dose based on bird age, fecal score, oocyst count, body-weight depression, and prior drug history to reduce misuse and improve flock outcomes.",
+        "target_customers": "Poultry veterinarians, medium-to-large broiler farms, integrator field officers, and agro-vet service providers",
+        "revenue_model": "Subscription from farms and integrators, plus enterprise licensing to poultry companies and sponsored distribution through drug manufacturers",
+        "tech_stack_needed": "Android app, cloud database, treatment rules engine, optional lab data integration, dashboard analytics, Bengali language interface",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost farm or district-lab fecal oocyst counting kit with standard operating procedures for monitoring coccidiosis burden before and after treatment, enabling evidence-based drug selection.",
+        "target_customers": "District livestock laboratories, poultry diagnostic labs, veterinary colleges, integrator health teams, and larger broiler farms",
+        "revenue_model": "Per-kit sales, recurring consumables, and training fees",
+        "tech_stack_needed": "Sample collection supplies, flotation reagents, counting chamber, microscope compatibility, printed or app-based interpretation guide, optional image capture support",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farm biosecurity and anticoccidial stewardship training program focused on coccidiosis prevention, dosing accuracy, resistance management, and performance monitoring in broiler operations.",
+        "target_customers": "Broiler integrators, feed companies, veterinary extension services, and commercial farm clusters in Bangladesh",
+        "revenue_model": "Per-training contract, certification fees, and bundled service agreements with poultry companies",
+        "tech_stack_needed": "Training curriculum, field trainers, printed and digital modules, simple data collection forms, performance benchmarking tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial broiler farms in Bangladesh experiencing recurring coccidiosis losses and poor feed-to-gain performance",
+      "Poultry integrator companies managing contract growers and flock health protocols at scale",
+      "Veterinary pharmaceutical distributors, agro-vet retailers, and poultry consultants serving broiler belts around Dhaka, Gazipur, Chattogram, and Bogura"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative poultry health research and technology transfer programs",
+      "Department of Livestock Services (DLS), Government of Bangladesh, for poultry disease control, extension, and farm productivity initiatives",
+      "World Bank or IFC agribusiness and livestock productivity support programs in Bangladesh, especially those linked to food security and commercial poultry modernization"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the findings into a validated broiler coccidiosis treatment protocol package combining drug product positioning, dose guidance, and simple oocyst-monitoring diagnostics for field veterinarians and commercial farms. A follow-on multi-farm field trial in Bangladesh can generate the efficacy, economics, and stewardship data needed for distributor adoption and integrator procurement.",
+    "bangladesh_context": "Although this paper is in poultry rather than fisheries, it is highly relevant to Bangladesh's livestock economy because broiler production is a major protein source and coccidiosis directly reduces farmer profitability. There is a strong market opportunity for practical, low-cost veterinary therapeutics, diagnostics, and advisory tools that fit Bangladesh's dense small-to-medium commercial poultry sector and medicine distribution networks.",
+    "business_ideas": [
+      "A Bangladesh-targeted anticoccidial treatment pack for broiler farms that pairs sulphaclozine sodium for growth recovery and toltrazuril for high-shedding outbreaks, bundled with dosing instructions, withdrawal guidance, and flock treatment protocols.",
+      "A poultry coccidiosis decision-support app that recommends treatment choice and dose based on bird age, fecal score, oocyst count, body-weight depression, and prior drug history to reduce misuse and improve flock outcomes.",
+      "A low-cost farm or district-lab fecal oocyst counting kit with standard operating procedures for monitoring coccidiosis burden before and after treatment, enabling evidence-based drug selection.",
+      "A farm biosecurity and anticoccidial stewardship training program focused on coccidiosis prevention, dosing accuracy, resistance management, and performance monitoring in broiler operations."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:45:57.129815+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2157469834",
+    "title": "Compatibility of a Combination of Tiamulin and Chlortetracycline with Salinomycin in Feed During a Pulsed Medication Program Coadministration in Broilers",
+    "year": 2008,
+    "journal": "Poultry Science",
+    "doi": "https://doi.org/10.3382/ps.2008-00219",
+    "citations": 9,
+    "authors": [
+      "K.M.S. Islam",
+      "S Afrin",
+      "P.M. Das",
+      "Mohammad Mahmudul Hassan",
+      "M. Valks",
+      "U. Klein",
+      "David Burch",
+      "Barbara W. Kemppainen"
+    ],
+    "keywords": [
+      "Salinomycin",
+      "Tiamulin",
+      "Chlortetracycline",
+      "Tylosin",
+      "Animal science",
+      "Chemistry",
+      "Biology",
+      "Antibiotics",
+      "Biochemistry"
+    ],
+    "summary": "This study tested whether broiler chickens could safely receive pulsed feed medication with tiamulin plus chlortetracycline while continuously consuming salinomycin, a combination previously associated with growth depression when given continuously. In a 35-day controlled broiler trial, intermittent pulse dosing avoided the performance losses and clinical toxicity seen with continuous coadministration, supporting practical compatibility of tiamulin 50 mg/kg plus chlortetracycline 150 mg/kg with salinomycin 60 mg/kg under the tested schedule.",
+    "methodology": "Controlled in vivo poultry feeding trial using 200 day-old Hubbard Classic broiler chicks randomized into 4 treatment groups, each with 5 replicate cages of 10 birds. All birds received salinomycin at 60 mg/kg continuously in feed for 35 days, while treatment groups additionally received tiamulin plus chlortetracycline at specified inclusion rates in pulsed feeding periods from days 1-10 and 21-27 instead of continuous dosing. Growth performance endpoints included body weight gain, feed intake, and feed efficiency across the 35-day trial. Safety assessment included mortality monitoring, weekly clinical observation, necropsy and histopathology on sampled birds, and serum biochemistry on day 35 measuring creatine kinase, lactate dehydrogenase, and aspartate aminotransferase. Serology was conducted on days 1, 19, and 35 to assess antibodies against Mycoplasma gallisepticum and Mycoplasma synoviae, mainly to verify flock health status and absence of confounding infection.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design",
+        "Replicated cage-based treatment comparison",
+        "Group mean comparison for body weight gain, feed intake, and feed efficiency",
+        "One-way ANOVA or general linear model for treatment effects on performance metrics",
+        "Post hoc multiple comparison testing likely if ANOVA significant",
+        "Descriptive analysis of mortality",
+        "Clinical pathology interpretation of serum enzyme values",
+        "Histopathological qualitative assessment",
+        "Serological titer comparison over time using descriptive or repeated-measures comparison"
+      ],
+      "software_tools": [
+        "SAS",
+        "SPSS",
+        "Minitab",
+        "Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "nlme",
+        "lme4",
+        "emmeans",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques reported",
+        "Potential application: anomaly detection on flock performance data for early adverse drug interaction detection",
+        "Potential application: predictive modeling of feed-medication compatibility and growth outcomes"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Feed premix medication delivery",
+        "Serum enzyme clinical chemistry assays",
+        "Mycoplasma serology",
+        "Necropsy",
+        "Histopathology"
+      ]
+    },
+    "findings": [
+      "Pulsed administration of tiamulin plus chlortetracycline with continuous salinomycin did not significantly reduce weight gain, feed intake, or feed efficiency compared with salinomycin-only controls.",
+      "No clinical signs of drug interaction toxicity were observed, and this was supported by mortality patterns, necropsy, histopathology, and serum enzyme measurements.",
+      "The highest tested pulse regimen, tiamulin 50 mg/kg plus chlortetracycline 150 mg/kg on days 1-10 and 21-27, appeared operationally compatible with salinomycin 60 mg/kg in healthy broilers under non-Mycoplasma-challenged conditions."
+    ],
+    "research_gaps": [
+      "The trial evaluated compatibility and safety but not therapeutic efficacy under active Mycoplasma gallisepticum or Mycoplasma synoviae infection, which the authors explicitly identified as needing further study.",
+      "The study duration was limited to a single 35-day broiler cycle and did not assess residue kinetics, withdrawal optimization, or long-term antimicrobial resistance implications.",
+      "Dose-range detail and statistical reporting in the abstract are limited, with no confidence intervals, exact P-values, or explicit analysis of pen-level variability and interaction terms."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A validated pulsed-medication feed program combining tiamulin and chlortetracycline with ionophore-compatible scheduling guidelines for broiler producers, sold as a veterinary feed additive protocol package with premix formulations and use instructions.",
+        "target_customers": "Commercial broiler integrators, feed mills, poultry veterinary service providers, and contract growers in South Asia",
+        "revenue_model": "Premix product sales plus margin on medicated feed formulations and veterinary protocol licensing",
+        "tech_stack_needed": "Feed premix manufacturing, stability testing, veterinary formulation expertise, label-compliance system, field validation data",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A poultry medication compatibility and pulsed-dosing decision-support platform that recommends safe timing of antibiotics and anticoccidials based on bird age, feed program, disease status, and local regulations.",
+        "target_customers": "Poultry integrators, hatchery-linked veterinary teams, feed manufacturers, and farm management companies",
+        "revenue_model": "Annual subscription per production complex or per veterinarian seat",
+        "tech_stack_needed": "Web dashboard, rule-based compatibility engine, performance database, alerting system, mobile access, optional ML for outcome prediction",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "On-farm medication program auditing and optimization service focused on preventing adverse feed-drug interactions while maintaining growth performance and flock health.",
+        "target_customers": "Medium-to-large poultry farms, integrators, veterinary pharmaceutical distributors, and feed mills",
+        "revenue_model": "Per-farm consulting fee, retainer contracts, and training packages",
+        "tech_stack_needed": "Veterinary nutrition expertise, SOP templates, performance analytics, feed program audit tools, lab partnerships for residue and pathology testing",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A continuing education program for poultry veterinarians and feed formulators on ionophore-antibiotic compatibility, pulsed medication strategies, and safe broiler therapeutics.",
+        "target_customers": "Feed mill nutritionists, poultry veterinarians, livestock extension officers, and agribusiness training centers",
+        "revenue_model": "Course fees, corporate training contracts, certification fees",
+        "tech_stack_needed": "Curriculum content, LMS platform, case-study database, webinar tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Large broiler integrators using medicated feed and seeking to avoid performance losses from antibiotic-ionophore interactions",
+      "Commercial feed mills formulating poultry rations with coccidiostats and therapeutic antibiotic premixes",
+      "Poultry veterinary practitioners and animal health distributors serving disease-control programs in intensive broiler production"
+    ],
+    "funding_opportunities": [
+      "USDA Small Business Innovation Research (SBIR) program for animal health and feed technology",
+      "Bill & Melinda Gates Foundation livestock health and food systems funding calls relevant to low-cost poultry productivity tools",
+      "Bangladesh Livestock Research Institute and Department of Livestock Services collaborative grants or public-private pilot funding for poultry health management"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the pulsed tiamulin-chlortetracycline plus salinomycin regimen into a commercially standardized medicated-feed protocol or premix package, then validate it in multi-farm field trials with efficacy, residue, and regulatory data. This can be paired with a digital decision-support tool that helps veterinarians and feed mills deploy age-specific pulse schedules safely.",
+    "bangladesh_context": "Although the paper is in broilers rather than fisheries, it is highly relevant to Bangladesh's broader livestock and feed-milling sector, where medication compatibility, feed cost control, and flock performance are critical commercial issues. Bangladesh's poultry market could benefit from standardized pulsed-medication protocols, but commercialization would need to align with local veterinary drug regulations, antimicrobial stewardship concerns, and feed manufacturing practices.",
+    "business_ideas": [
+      "A validated pulsed-medication feed program combining tiamulin and chlortetracycline with ionophore-compatible scheduling guidelines for broiler producers, sold as a veterinary feed additive protocol package with premix formulations and use instructions.",
+      "A poultry medication compatibility and pulsed-dosing decision-support platform that recommends safe timing of antibiotics and anticoccidials based on bird age, feed program, disease status, and local regulations.",
+      "On-farm medication program auditing and optimization service focused on preventing adverse feed-drug interactions while maintaining growth performance and flock health.",
+      "A continuing education program for poultry veterinarians and feed formulators on ionophore-antibiotic compatibility, pulsed medication strategies, and safe broiler therapeutics."
+    ],
+    "saas_ideas": [
+      "A poultry medication compatibility and pulsed-dosing decision-support platform that recommends safe timing of antibiotics and anticoccidials based on bird age, feed program, disease status, and local regulations."
+    ],
+    "processed_at": "2026-06-06T14:46:27.747158+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3202288496",
+    "title": "ITS1-PCR based identification of chicken Eimeria species in poultry litter from Mymensingh district, Bangladesh",
+    "year": 2021,
+    "journal": "Journal of Advanced Veterinary and Animal Research",
+    "doi": "https://doi.org/10.5455/javar.2021.h538",
+    "citations": 6,
+    "authors": [
+      "Mohammad Zahangir Alam",
+      "Anita Rani Dey",
+      "Shanaz Parvin",
+      "Shirin Akter",
+      "Sharmin Aqter Rony"
+    ],
+    "keywords": [
+      "Eimeria",
+      "Eimeria acervulina",
+      "Biology",
+      "Polymerase chain reaction",
+      "Poultry litter",
+      "Coccidiosis",
+      "genomic DNA",
+      "Veterinary medicine",
+      "Internal transcribed spacer",
+      "Agarose gel electrophoresis",
+      "Microbiology",
+      "Gene",
+      "Genetics",
+      "Ecology",
+      "Ribosomal RNA"
+    ],
+    "summary": "This study aimed to identify which chicken Eimeria species were present in poultry litter collected from the Mymensingh district of Bangladesh using species-specific ITS1-PCR. The work showed that poultry litter contained detectable Eimeria DNA and that at least one pathogenic chicken coccidia species, Eimeria brunetti, was identified, demonstrating the usefulness of molecular litter surveillance for coccidiosis monitoring in local poultry systems.",
+    "methodology": "The research used a field-to-laboratory molecular diagnostic design. Poultry litter samples were collected from chicken production environments in Mymensingh district, genomic DNA was extracted from the litter-associated oocyst material, and species identification was performed using PCR amplification targeting the Internal Transcribed Spacer 1 (ITS1) region of Eimeria ribosomal DNA with species-specific primers. Amplified products were visualized by 1.5% agarose gel electrophoresis, and species presence was inferred from expected amplicon band sizes. The study is best characterized as pathogen surveillance using targeted molecular diagnostics rather than microscopy-only parasitology.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence reporting of Eimeria species presence/absence in litter samples",
+        "Qualitative band-based PCR result interpretation by expected amplicon size",
+        "Sample-wise frequency/count summarization of positive detections",
+        "Potential contingency/tabulation analysis of species occurrence by sample source, if performed",
+        "No advanced inferential statistics clearly reported in the abstract"
+      ],
+      "software_tools": [
+        "Excel",
+        "Gel documentation system software",
+        "Basic PCR thermocycler software"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "ggplot2",
+        "dplyr",
+        "epiR"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future classification models for outbreak risk prediction from litter surveillance data"
+      ],
+      "gis_remote_sensing": [
+        "None reported"
+      ],
+      "other_tech": [
+        "ITS1-PCR",
+        "Genomic DNA extraction",
+        "Species-specific PCR primers",
+        "Agarose gel electrophoresis",
+        "Molecular pathogen surveillance",
+        "DNA-based coccidiosis diagnostics"
+      ]
+    },
+    "findings": [
+      "Chicken Eimeria species could be detected directly from poultry litter using ITS1-PCR, showing that litter is a practical non-invasive surveillance substrate.",
+      "The study identified Eimeria brunetti in poultry litter samples from Mymensingh district, confirming circulation of pathogenic coccidia in the local poultry environment.",
+      "Molecular identification using the ITS1 region provided species-level resolution that is more reliable than gross lesion assessment or morphology alone for epidemiological monitoring."
+    ],
+    "research_gaps": [
+      "The abstract does not provide sample size, farm coverage, or prevalence estimates, limiting epidemiological interpretation and market-sizing for surveillance tools.",
+      "Only limited species findings are reported; broader multiplex screening across all major chicken Eimeria species and mixed infections was not clearly described in the abstract.",
+      "The study appears cross-sectional and molecular-only, without linking litter PCR positivity to bird health, production losses, drug resistance status, vaccination history, or economic outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost poultry litter PCR diagnostic kit for rapid detection of major chicken Eimeria species in Bangladeshi commercial and smallholder farms, enabling early coccidiosis management and targeted anticoccidial use.",
+        "target_customers": "Poultry diagnostic laboratories, large broiler and layer integrators, veterinary hospitals, feed companies with veterinary advisory teams, and district-level livestock offices in Bangladesh",
+        "revenue_model": "Per-kit sales, bundled reagent subscriptions, and fee-for-service testing through partner labs",
+        "tech_stack_needed": "Species-specific primers, DNA extraction consumables for litter samples, portable or benchtop PCR platform, gel or lateral-flow readout, SOPs, cold-chain reagents, quality control panels",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm-level coccidiosis surveillance and control advisory service based on routine litter sampling, PCR testing, and tailored recommendations on biosecurity, anticoccidials, and vaccination schedules.",
+        "target_customers": "Medium-to-large poultry farms, contract growers, hatchery-linked production networks, and poultry feed/veterinary companies in Bangladesh",
+        "revenue_model": "Service contracts, per-farm monitoring fees, annual biosecurity packages, and bundled testing-plus-advisory retainers",
+        "tech_stack_needed": "Sample logistics workflow, diagnostic lab partnership, reporting dashboard, veterinary field staff, SOPs for litter collection, disease-risk scoring templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A poultry health intelligence dashboard that aggregates litter PCR results, farm metadata, treatment history, and seasonal trends to map coccidiosis risk and support decision-making for integrators and veterinarians.",
+        "target_customers": "Poultry integrators, veterinary diagnostic chains, pharmaceutical companies, livestock development programs, and regulatory surveillance units",
+        "revenue_model": "Subscription licensing, enterprise dashboards, premium analytics modules, and anonymized benchmarking reports",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile sample-entry app, analytics engine, API integration with diagnostic labs, alerting and reporting system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on molecular poultry disease diagnostics training for veterinary colleges, private labs, and field veterinarians focused on Eimeria species identification from litter and fecal samples.",
+        "target_customers": "Veterinary universities, private diagnostic labs, government livestock departments, and poultry company technical teams",
+        "revenue_model": "Training fees, institutional workshops, certification programs, and sponsored industry sessions",
+        "tech_stack_needed": "Training curricula, PCR lab setup, demo kits, SOP manuals, bilingual learning materials, trainer network",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial broiler and layer farms in Bangladesh with recurring coccidiosis-related production losses",
+      "Poultry diagnostic laboratories and veterinary hospitals seeking molecular parasite detection services",
+      "Feed mills, veterinary pharmaceutical firms, and poultry integrators that provide flock health management to contract growers"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative poultry health innovation grants",
+      "World Organisation for Animal Health (WOAH) laboratory capacity and animal health surveillance support programs",
+      "Bill & Melinda Gates Foundation or Feed the Future livestock health programs focused on smallholder productivity in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the ITS1-PCR workflow into a standardized poultry litter Eimeria detection kit or lab service validated across major chicken-producing districts in Bangladesh. Once validated against farm performance and disease outcomes, the testing workflow can be bundled with recurring surveillance and treatment advisory services for commercial poultry operations.",
+    "bangladesh_context": "Although this paper is on poultry rather than fisheries, it is highly relevant to Bangladesh's livestock and feed economy because coccidiosis causes major losses in dense commercial poultry systems common around districts like Mymensingh. Bangladesh has a growing need for affordable local molecular diagnostics, and a litter-based surveillance product could fit well within expanding private veterinary lab networks and poultry integrator services.",
+    "business_ideas": [
+      "A low-cost poultry litter PCR diagnostic kit for rapid detection of major chicken Eimeria species in Bangladeshi commercial and smallholder farms, enabling early coccidiosis management and targeted anticoccidial use.",
+      "Farm-level coccidiosis surveillance and control advisory service based on routine litter sampling, PCR testing, and tailored recommendations on biosecurity, anticoccidials, and vaccination schedules.",
+      "A poultry health intelligence dashboard that aggregates litter PCR results, farm metadata, treatment history, and seasonal trends to map coccidiosis risk and support decision-making for integrators and veterinarians.",
+      "Hands-on molecular poultry disease diagnostics training for veterinary colleges, private labs, and field veterinarians focused on Eimeria species identification from litter and fecal samples."
+    ],
+    "saas_ideas": [
+      "A poultry health intelligence dashboard that aggregates litter PCR results, farm metadata, treatment history, and seasonal trends to map coccidiosis risk and support decision-making for integrators and veterinarians."
+    ],
+    "processed_at": "2026-06-06T14:47:04.562921+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3164542681",
+    "title": "Small-scale farmers' perception and practice on coccidiosis management in broiler farm at Gazipur, Bangladesh.",
+    "year": 2021,
+    "journal": "PubMed",
+    "doi": "https://doi.org/10.17420/ap6701.315",
+    "citations": 8,
+    "authors": [
+      "Sharmin Aqter Rony",
+      "Aminul Islam",
+      "A Anisuzzaman",
+      "Mohammad Zahangir Alam"
+    ],
+    "keywords": [
+      "Coccidiosis",
+      "Flock",
+      "Veterinary medicine",
+      "Broiler",
+      "Biosecurity",
+      "Coccidia",
+      "Litter",
+      "Poultry farming",
+      "Medicine",
+      "Biology",
+      "Animal science",
+      "Agronomy"
+    ],
+    "summary": "This study assessed how small-scale broiler farmers in Gazipur, Bangladesh perceive and manage coccidiosis, and estimated infection prevalence through farm surveys and bird examinations. Despite widespread use of routine anticoccidial drugs and common management practices such as all-in-all-out production, coccidiosis was detected in all surveyed farms, with a bird-level prevalence of 34.48%, suggesting persistent biosecurity, litter-management, and drug-use problems.",
+    "methodology": "The research used a cross-sectional field survey combined with basic veterinary diagnostic examination. A semi-structured questionnaire was administered to 119 randomly selected small-scale broiler producers in Gazipur district to collect data on farm management, litter use, flock intervals, chick sourcing, biosecurity, chemoprophylaxis, and traditional medicine use. Coccidiosis was detected in 58 broilers using gross pathological examination of intestines and microscopic examination for coccidial oocysts or lesions consistent with Eimeria infection.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Prevalence estimation",
+        "Frequency distribution",
+        "Percentage analysis",
+        "Cross-sectional survey analysis",
+        "Bird-level prevalence calculation",
+        "Farm-level management-practice comparison",
+        "Likely chi-square test or Fisher's exact test for association between farm practices and coccidiosis occurrence",
+        "Likely odds ratio estimation for risk-factor screening"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "epiR",
+        "epitools",
+        "ggplot2",
+        "stats",
+        "survey"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Risk prediction model for coccidiosis outbreaks using farm-management variables",
+        "Random forest classification for identifying high-risk farms",
+        "Logistic regression-based decision support",
+        "Clustering of farms by biosecurity and drug-use behavior",
+        "Anomaly detection for unusual mortality or feed-conversion patterns"
+      ],
+      "gis_remote_sensing": [
+        "GIS mapping of coccidiosis prevalence by farm location",
+        "Hotspot mapping of poultry disease risk in Gazipur",
+        "QGIS or ArcGIS-based farm density mapping",
+        "Spatial risk-layer development for veterinary extension planning"
+      ],
+      "other_tech": [
+        "Microscopic oocyst detection",
+        "Gross intestinal lesion scoring",
+        "Fecal oocyst counting using McMaster technique",
+        "PCR-based Eimeria species identification",
+        "Anticoccidial resistance monitoring",
+        "Digital farm recordkeeping"
+      ]
+    },
+    "findings": [
+      "Bird-level prevalence of coccidiosis was 34.48% among examined broilers, indicating substantial disease burden in small-scale broiler farms in Gazipur.",
+      "Coccidiosis was present in all surveyed farms despite routine anticoccidial medication, suggesting that drug use alone was insufficient and may be poorly timed, overused, or contributing to resistance.",
+      "Most farmers used floor rearing and all farms used a mixture of old and new litter, a practice that can maintain coccidial oocysts in the environment and increase reinfection risk.",
+      "Most farmers applied chemoprophylaxis around 15 to 18 days of age, with amprolium being the most commonly used anticoccidial, followed by toltrazuril and several sulfonamide drugs.",
+      "A small proportion of farmers used traditional herbal preparations from Litsea glutinosa, Shorea robusta, and Terminalia arjuna during outbreaks, indicating demand for alternative or complementary coccidiosis-control products."
+    ],
+    "research_gaps": [
+      "The study did not identify Eimeria species molecularly, so species-specific epidemiology and pathogenicity patterns remain unknown.",
+      "No formal evaluation of anticoccidial drug resistance was reported, despite widespread and repeated drug use across farms.",
+      "The sample size for diagnostic bird examination was relatively small compared with the number of surveyed farms, limiting precision of prevalence and risk-factor estimates.",
+      "The study did not quantify economic losses such as mortality, weight gain reduction, feed conversion ratio changes, or treatment costs.",
+      "The effectiveness and safety of the reported herbal treatments were not experimentally tested under controlled conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language poultry health advisory app that helps small-scale broiler farmers identify coccidiosis risk, schedule proper anticoccidial rotation, manage litter replacement, and receive outbreak alerts based on flock age, mortality, fecal signs, and local disease reports.",
+        "target_customers": "Small-scale broiler farmers, poultry dealers, veterinary field assistants, and feed-medicine retailers in Gazipur and other poultry-producing districts of Bangladesh",
+        "revenue_model": "Freemium app with paid subscription for advanced advisory, veterinary teleconsultation fees, and B2B licensing to feed companies and poultry integrators",
+        "tech_stack_needed": "Android mobile app, Bengali user interface, rule-based decision engine, farm record database, SMS/WhatsApp notification system, analytics dashboard, optional ML risk model trained on farm-practice and disease data",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field diagnostic kit for rapid detection of poultry coccidiosis using fecal flotation materials, oocyst-counting guidance, lesion-scoring cards, and smartphone-assisted microscopy support.",
+        "target_customers": "Veterinary practitioners, poultry diagnostic laboratories, livestock extension officers, poultry integrators, and medium-to-large broiler farms in Bangladesh",
+        "revenue_model": "Per-kit product sales, refill consumables, training fees, and bundled diagnostic service contracts",
+        "tech_stack_needed": "Fecal flotation reagents, disposable collection tubes, low-cost microscope or phone microscope adapter, image reference library, printed lesion score charts, optional computer-vision oocyst detection module",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical coccidiosis-control certification program for small broiler farmers covering litter disposal, all-in-all-out implementation, flock downtime, drug rotation, vaccine use, and safe anticoccidial administration.",
+        "target_customers": "Small-scale broiler producers, poultry farm workers, rural youth entrepreneurs, feed dealers, veterinary medicine sellers, NGOs, and Department of Livestock Services extension projects",
+        "revenue_model": "Per-participant training fee, NGO/government contract delivery, sponsored training by feed and animal-health companies, and certification fees",
+        "tech_stack_needed": "Training curriculum, Bengali manuals, video modules, demonstration farms, mobile-based quizzes, farm audit checklist, trainer network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A standardized poultry litter-management and oocyst-reduction product bundle including litter sanitizer, moisture-control additive, and protocol cards for reducing coccidial oocyst survival between broiler flocks.",
+        "target_customers": "Broiler farmers, poultry integrators, feed shops, veterinary medicine retailers, and contract growing operations in Bangladesh",
+        "revenue_model": "Product sales through agro-vet dealers, distributor margins, and bulk supply contracts with poultry integrators",
+        "tech_stack_needed": "Litter acidifier or sanitizer formulation, moisture absorbent, packaging, field efficacy trials, regulatory approval, dealer distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A poultry farm biosecurity and anticoccidial stewardship consulting service that audits farms, designs drug-rotation plans, recommends litter replacement schedules, and monitors recurrent outbreaks.",
+        "target_customers": "Commercial broiler farms, poultry integrators, hatcheries, feed companies, veterinary drug companies, and livestock development programs",
+        "revenue_model": "Farm audit fees, monthly advisory retainers, outbreak investigation fees, and corporate consulting contracts",
+        "tech_stack_needed": "Farm audit tools, epidemiological questionnaire, prevalence database, veterinary diagnostic partnerships, reporting dashboard, standard operating procedures",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small-scale broiler farmers in Gazipur and other poultry-intensive districts who rear birds on floor systems and face recurrent coccidiosis losses",
+      "Agro-vet medicine retailers and poultry feed dealers who advise farmers on anticoccidial drugs and farm inputs",
+      "Veterinary practitioners and para-veterinary field workers providing diagnosis and treatment to village-level poultry farms",
+      "Poultry integrators, hatcheries, and feed companies seeking to reduce mortality, improve feed conversion, and standardize farm biosecurity",
+      "Government livestock extension agencies and NGOs implementing food-safety, antimicrobial stewardship, and smallholder livestock productivity programs"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Department of Livestock Services poultry health and extension programs",
+      "Krishi Gobeshona Foundation competitive grants",
+      "Bangladesh Agricultural Research Council research funding",
+      "World Bank Livestock and Dairy Development Project in Bangladesh",
+      "FAO poultry biosecurity and antimicrobial resistance programs",
+      "USAID Feed the Future Bangladesh activities",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity grants",
+      "CGIAR/ILRI animal health and One Health research programs",
+      "UK Fleming Fund antimicrobial resistance surveillance support",
+      "ACIAR livestock systems and biosecurity research funding"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the survey findings into a Bengali mobile decision-support and training service for coccidiosis prevention, starting with litter management, flock downtime, and drug-rotation recommendations for small-scale broiler farmers. Field validation can be done through pilot farms in Gazipur measuring reduced coccidiosis prevalence, lower treatment cost, mortality reduction, and improved feed conversion.",
+    "bangladesh_context": "Although this study concerns poultry rather than fisheries, it is highly relevant to Bangladesh's broader smallholder animal-protein economy, where low-margin producers rely heavily on informal drug advice and face weak biosecurity enforcement. Gazipur is close to major poultry markets and input suppliers, making it a practical launch region for livestock health advisory tools, diagnostic services, and antimicrobial-stewardship products under Department of Livestock Services oversight.",
+    "business_ideas": [
+      "A Bengali-language poultry health advisory app that helps small-scale broiler farmers identify coccidiosis risk, schedule proper anticoccidial rotation, manage litter replacement, and receive outbreak alerts based on flock age, mortality, fecal signs, and local disease reports.",
+      "A low-cost field diagnostic kit for rapid detection of poultry coccidiosis using fecal flotation materials, oocyst-counting guidance, lesion-scoring cards, and smartphone-assisted microscopy support.",
+      "A practical coccidiosis-control certification program for small broiler farmers covering litter disposal, all-in-all-out implementation, flock downtime, drug rotation, vaccine use, and safe anticoccidial administration.",
+      "A standardized poultry litter-management and oocyst-reduction product bundle including litter sanitizer, moisture-control additive, and protocol cards for reducing coccidial oocyst survival between broiler flocks.",
+      "A poultry farm biosecurity and anticoccidial stewardship consulting service that audits farms, designs drug-rotation plans, recommends litter replacement schedules, and monitors recurrent outbreaks."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:48:00.917104+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2397520391",
+    "title": "Studies of the comparative efficacy of alcoholic extracts of Bironja, Turmeric, and Veranda leaves with that of patent drug Nilzan agains trematodiasis in sheep",
+    "year": 2016,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v3i1.27873",
+    "citations": 2,
+    "authors": [
+      "Tahmina Begum",
+      "Bayzer Rahman",
+      "Sukumar Saha",
+      "Mahbub Mostofa",
+      "Md Abdul Awal"
+    ],
+    "keywords": [
+      "Drug administration",
+      "Body weight",
+      "Chemistry",
+      "Biology",
+      "Medicine",
+      "Animal science",
+      "Traditional medicine",
+      "Veterinary medicine",
+      "Pharmacology",
+      "Internal medicine"
+    ],
+    "summary": "This study evaluated whether three locally available plant extracts—Bironja, turmeric, and Veranda leaves—could control trematode infections in sheep as lower-cost alternatives to the commercial anthelmintic Nilzan. In a dose-comparison trial on 75 naturally infected sheep, Nilzan delivered the highest efficacy (73-89%), Bironja showed moderate activity (15-52%) and was the best-performing plant treatment, turmeric had weak activity (11-15%), and Veranda leaves were essentially ineffective (4-8%).",
+    "methodology": "Controlled in vivo veterinary efficacy trial using 75 naturally trematode-infected sheep aged 2-3 years and weighing about 10-12 kg. Animals were allocated into 15 groups of five animals each and treated orally with different dose levels of powdered/alcoholic plant preparations: Bironja at 3, 6, and 9 ml/kg body weight; turmeric at 2, 4, and 6 ml/kg body weight; Veranda leaves at 2, 4, and 6 ml/kg body weight; and Nilzan at 30 mg/kg body weight as the reference patent drug. The study compared post-treatment antiparasitic efficacy across trematode species, likely using reductions in parasite burden or fecal egg counts and observing body-weight related outcomes and comparative therapeutic performance among treatments.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (group-wise efficacy percentages)",
+        "Dose-response comparison across treatment groups",
+        "Comparative efficacy analysis versus positive control (Nilzan)",
+        "Pre-treatment vs post-treatment parasite reduction assessment, likely fecal egg count reduction",
+        "Group mean comparison, likely one-way ANOVA or t-tests if applied in full paper",
+        "Percent reduction calculation for anthelmintic efficacy"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "stats",
+        "emmeans",
+        "nlme"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; future dose-response modeling or treatment outcome prediction could be applied"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Parasitological fecal examination microscopy",
+        "Dose-based oral drenching",
+        "Basic veterinary field trial protocols"
+      ]
+    },
+    "findings": [
+      "Nilzan was substantially more effective than all plant-based treatments, achieving 73-89% efficacy against trematodes in sheep.",
+      "Among the tested indigenous botanicals, Bironja showed the strongest antiparasitic effect with efficacy ranging from 15% to 52%, indicating partial but inferior activity relative to the commercial drug.",
+      "Turmeric exhibited only weak activity (11-15%), while Veranda leaves were largely ineffective (4-8%), making them poor standalone candidates for trematodiasis treatment in sheep under the tested conditions."
+    ],
+    "research_gaps": [
+      "The abstract does not specify trematode species-specific outcomes, diagnostic methods, parasite load quantification approach, or whether efficacy was measured by fecal egg count reduction, worm recovery, or clinical response.",
+      "Sample size per group was small and likely underpowered for strong statistical inference; no variance measures, significance testing, randomization details, or blinding procedures are reported.",
+      "The active phytochemical constituents, extraction standardization, toxicity/safety profile, treatment repeatability, withdrawal period, and economic cost-benefit versus Nilzan were not evaluated."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a standardized Bironja-based botanical anthelmintic adjunct for small ruminants, positioned as a low-cost supportive deworming product for low-input livestock systems where synthetic drug access is limited or resistance is emerging.",
+        "target_customers": "Smallholder sheep and goat farmers, village veterinary drug shops, livestock cooperatives, NGO livestock programs in Bangladesh and South Asia",
+        "revenue_model": "Product sale through veterinary distributors and agro-dealers; bulk institutional sales to NGOs and cooperatives",
+        "tech_stack_needed": "Botanical raw material sourcing, solvent extraction and standardization, formulation chemistry, quality control assays, small-scale GMP manufacturing, veterinary field validation",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide integrated parasite-control advisory services for sheep and goat farms combining deworming schedules, fecal monitoring, drug rotation, and evidence-based use of local ethnoveterinary products.",
+        "target_customers": "Commercial small-ruminant farms, government livestock extension programs, veterinary hospitals, development agencies working with rural farmers",
+        "revenue_model": "Consulting fees, training contracts, annual herd health service packages",
+        "tech_stack_needed": "Veterinary protocols, field diagnostics, farm record systems, training materials, optional mobile reporting dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Create a livestock parasite management app that helps farmers and para-vets log symptoms, dosing, body weight, deworming history, and treatment response, while recommending validated products rather than ineffective herbal remedies.",
+        "target_customers": "Para-veterinarians, livestock extension officers, sheep and goat farmers in Bangladesh",
+        "revenue_model": "Freemium app for farmers; subscription or licensing for NGOs, extension agencies, and vet networks",
+        "tech_stack_needed": "Android app, offline data capture, dosing calculator, multilingual UI, cloud database, analytics dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Commercialize a low-cost field efficacy testing kit and protocol package for veterinary colleges and pharma companies to compare herbal and synthetic anthelmintics using standardized fecal egg count reduction methods.",
+        "target_customers": "Veterinary universities, animal health researchers, herbal medicine developers, veterinary pharmaceutical firms",
+        "revenue_model": "Kit sales, protocol licensing, training workshops",
+        "tech_stack_needed": "Sample collection supplies, microscopy workflow, data sheets or companion software, reference standards, training modules",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sheep and goat farmers in Bangladesh with limited access to commercial anthelmintics and interest in lower-cost treatments",
+      "Veterinary pharmaceutical distributors and ethnoveterinary product manufacturers seeking locally sourced antiparasitic formulations",
+      "Government livestock extension services, NGOs, and para-veterinary networks delivering animal health programs in rural areas"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative applied animal health grants",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh agricultural research funding programs",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity initiatives",
+      "FAO Technical Cooperation Programme for animal health and parasite management",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary service strengthening programs"
+    ],
+    "research_to_product_pathway": "The most viable route is to further validate Bironja as a standardized botanical adjunct rather than a replacement for synthetic anthelmintics, then formulate it into a quality-controlled veterinary oral product targeted at low-input sheep and goat systems. Parallel commercialization of a parasite-management advisory service or dosing app is likely faster and lower risk because the current efficacy data do not yet support a standalone herbal drug claim.",
+    "bangladesh_context": "Although this paper focuses on sheep rather than fisheries, it is highly relevant to Bangladesh's broader rural livestock economy, where low-cost animal health inputs and ethnoveterinary practices are common. In Bangladesh, commercialization would require alignment with Directorate of Livestock Services practices, veterinary drug regulation, and farmer demand for affordable deworming solutions in smallholder production systems.",
+    "business_ideas": [
+      "Develop a standardized Bironja-based botanical anthelmintic adjunct for small ruminants, positioned as a low-cost supportive deworming product for low-input livestock systems where synthetic drug access is limited or resistance is emerging.",
+      "Provide integrated parasite-control advisory services for sheep and goat farms combining deworming schedules, fecal monitoring, drug rotation, and evidence-based use of local ethnoveterinary products.",
+      "Create a livestock parasite management app that helps farmers and para-vets log symptoms, dosing, body weight, deworming history, and treatment response, while recommending validated products rather than ineffective herbal remedies.",
+      "Commercialize a low-cost field efficacy testing kit and protocol package for veterinary colleges and pharma companies to compare herbal and synthetic anthelmintics using standardized fecal egg count reduction methods."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:48:47.211833+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2062410705",
+    "title": "Comparative efficacy of alcoholic extracts of black Peppers (Piper nigrum) and Chutra leaves (Urtica dioica) with Esb3 against coccidiosis in chickens",
+    "year": 2015,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v2i1.23043",
+    "citations": 4,
+    "authors": [
+      "Bayzer Rahman",
+      "Tahmina Begum",
+      "Yousuf Ali Sarker",
+      "Md Quamrul Hassan",
+      "Sukumar Saha",
+      "Mahmudul Hasan Sikder",
+      "Md Abdul Awal"
+    ],
+    "keywords": [
+      "Coccidiosis",
+      "Biology",
+      "Feces",
+      "Veterinary medicine",
+      "Animal science",
+      "Piper",
+      "Breed",
+      "Pepper",
+      "Traditional medicine",
+      "Horticulture",
+      "Botany",
+      "Medicine",
+      "Microbiology"
+    ],
+    "summary": "This study compared alcoholic extracts of black pepper (Piper nigrum) and Chutra/stinging nettle leaves (Urtica dioica) against the anticoccidial drug Esb3 for treating coccidiosis in Fayoumi chickens. Both plant extracts reduced fecal oocyst counts and improved survival relative to untreated controls, with Chutra appearing more effective than black pepper, while Esb3 produced the fastest oocyst clearance and full survival.",
+    "methodology": "A small controlled in vivo poultry treatment trial was conducted using 16 naturally or experimentally coccidiosis-affected Fayoumi chickens divided into four groups of four birds: untreated control, alcoholic black pepper extract at 9 ml/kg body weight, alcoholic Chutra leaf extract at 9 ml/kg body weight, and Esb3 at 1 ml/liter drinking water. Birds were monitored for 18 days at 3-day intervals. Treatment efficacy was assessed through mortality/survival observation, fecal oocyst counts per gram of feces, biochemical measurement of SGPT, and hematological parameters including total erythrocyte count, hemoglobin, packed cell volume, and erythrocyte sedimentation rate.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for mortality, survival, oocyst counts, hematological parameters, and biochemical parameters",
+        "Repeated measurement over time at 3-day intervals",
+        "Comparison of treatment group means versus control",
+        "Likely one-way ANOVA or repeated-measures ANOVA for oocyst count and blood parameters",
+        "Post-hoc pairwise comparison such as Duncan's multiple range test, Tukey HSD, or least significant difference test",
+        "Percentage reduction in fecal oocyst count",
+        "Mortality rate and survival proportion calculation",
+        "Basic parasitological fecal oocyst per gram counting"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "GraphPad Prism",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "lme4",
+        "nlme",
+        "survival",
+        "emmeans",
+        "multcomp"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "lifelines"
+      ],
+      "ai_ml_techniques": [
+        "Predictive modeling for coccidiosis outbreak risk using farm, weather, litter, and mortality data",
+        "Computer vision for automated fecal abnormality or bloody droppings detection in poultry houses",
+        "Machine-learning-based decision support for herbal versus conventional anticoccidial treatment selection",
+        "Anomaly detection from poultry weight gain, feed intake, and mortality records"
+      ],
+      "gis_remote_sensing": [
+        "GIS mapping of poultry disease hotspots",
+        "Spatial analysis of coccidiosis prevalence by farm density, humidity, and management practice",
+        "QGIS or ArcGIS for regional poultry health surveillance",
+        "Climate-linked risk mapping using rainfall, temperature, and humidity layers"
+      ],
+      "other_tech": [
+        "Microscopic fecal oocyst counting using McMaster or similar counting chamber",
+        "Hematology analyzer or manual hemocytometer-based erythrocyte counting",
+        "Biochemical SGPT assay",
+        "Alcoholic extraction of medicinal plant compounds",
+        "Phytochemical standardization using HPLC or GC-MS for piperine and nettle bioactive compounds",
+        "PCR-based Eimeria species identification for future validation"
+      ]
+    },
+    "findings": [
+      "Untreated control chickens had complete mortality within 5-7 days, indicating severe coccidiosis under the study conditions.",
+      "Black pepper extract and Chutra leaf extract both reduced fecal oocyst counts compared with the control, with very few oocysts observed from about 6 days after medication.",
+      "Chutra leaf extract appeared more effective than black pepper extract based on lower mortality, while Esb3 was the most effective treatment with all birds surviving and oocysts beginning to disappear from feces from the 3rd day onward.",
+      "Mortality remained substantial in the black pepper group, where two of four birds died, and lower in the Chutra group, where one of four birds died.",
+      "The study suggests potential anticoccidial activity of plant-derived alcoholic extracts, but efficacy was inferior to the commercial anticoccidial Esb3."
+    ],
+    "research_gaps": [
+      "The sample size was extremely small, with only four birds per treatment group, limiting statistical power and commercial confidence.",
+      "The abstract does not clarify whether infection was natural or experimentally standardized, nor does it identify the Eimeria species involved.",
+      "The plant extracts were not chemically standardized, so active compounds, batch consistency, dose-response relationships, and stability remain unknown.",
+      "No comparison was made against modern anticoccidials, vaccines, or integrated management strategies beyond Esb3.",
+      "Safety, residue risk, palatability, withdrawal period, growth performance, feed conversion ratio, and carcass quality were not adequately assessed.",
+      "Alcoholic extract delivery at 9 ml/kg body weight may be impractical for large-scale poultry production without reformulation.",
+      "No economic analysis was included to determine whether herbal treatment would be cost-competitive for smallholder or commercial poultry farms."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a standardized herbal anticoccidial feed or water additive based on Urtica dioica and Piper nigrum extracts for smallholder and semi-commercial poultry farms seeking lower-cost supportive coccidiosis control.",
+        "target_customers": "Smallholder poultry farmers, broiler and layer farms, poultry input dealers, and veterinary pharmacies in Bangladesh and South Asia",
+        "revenue_model": "Product sale through agrovet shops, distributor margins, bulk sales to poultry integrators, and private-label manufacturing for feed companies",
+        "tech_stack_needed": "Botanical raw material sourcing, GMP-compliant extraction, phytochemical standardization by HPLC or GC-MS, formulation into water-soluble powder or premix, stability testing, field efficacy trials, packaging, and veterinary regulatory documentation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Create a low-cost poultry coccidiosis monitoring kit combining fecal oocyst flotation supplies, McMaster-style counting slide, sampling protocol, and treatment decision guide for field veterinarians and farm managers.",
+        "target_customers": "Poultry veterinarians, livestock extension officers, diagnostic labs, commercial poultry farms, university veterinary clinics, and NGO livestock programs",
+        "revenue_model": "Per-kit sales, replacement consumables, training package fees, and bundled veterinary service contracts",
+        "tech_stack_needed": "Microscopy accessories, fecal flotation reagents, printed or mobile SOPs, optional smartphone microscope adapter, data capture app, and reference image database",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Build a poultry disease decision-support app that helps farmers identify coccidiosis signs, record mortality and fecal symptoms, calculate herbal or approved anticoccidial dosing, and alert veterinarians when outbreaks escalate.",
+        "target_customers": "Small and medium poultry farmers, poultry farm supervisors, feed dealers, veterinary field representatives, and livestock extension agencies",
+        "revenue_model": "Freemium app, subscription for farm analytics, veterinary teleconsultation fees, and partnerships with feed and animal-health companies",
+        "tech_stack_needed": "Android app, Bengali-language interface, symptom checklist, dosing calculator, farm record database, image upload, rule-based triage engine, optional ML classifier for feces images, SMS/WhatsApp alerts, and cloud backend",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Offer standardized phytochemical reference extracts and bioassay services for screening medicinal plants against poultry Eimeria species.",
+        "target_customers": "Veterinary universities, animal nutrition companies, herbal medicine manufacturers, poultry research institutes, and contract research organizations",
+        "revenue_model": "Fee-for-service bioassays, extract sales, contract research projects, and analytical testing fees",
+        "tech_stack_needed": "Controlled Eimeria challenge model, animal trial facility, fecal oocyst counting workflow, HPLC/LC-MS phytochemical profiling, hematology and biochemistry lab capacity, and statistical reporting pipeline",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Launch a practical coccidiosis control training program for poultry farmers covering litter management, anticoccidial rotation, herbal supportive treatments, fecal monitoring, and biosecurity.",
+        "target_customers": "Poultry farmer cooperatives, hatcheries, feed mills, veterinary drug distributors, NGOs, and government livestock extension programs",
+        "revenue_model": "Training fees, sponsored workshops, certification fees, and bundled sales of monitoring kits or farm advisory subscriptions",
+        "tech_stack_needed": "Training curriculum in Bengali, demonstration farms, printed guides, mobile learning modules, farm audit checklists, and simple data collection tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder chicken farmers in rural Bangladesh who need affordable coccidiosis prevention and treatment options",
+      "Commercial broiler and layer farms seeking integrated coccidiosis control and reduced losses from mortality and poor feed conversion",
+      "Agrovet retailers and veterinary pharmacies that sell poultry medicines, herbal additives, disinfectants, and diagnostic supplies",
+      "Feed mills and poultry integrators interested in natural feed additives or anticoccidial-support products",
+      "Veterinary practitioners and livestock extension officers who diagnose and manage poultry parasitic diseases",
+      "Universities, veterinary research institutes, and contract research labs developing alternatives to conventional anticoccidials"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council competitive research grants",
+      "Krishi Gobeshona Foundation research funding in Bangladesh",
+      "Department of Livestock Services Bangladesh livestock health and extension programs",
+      "World Bank Livestock and Dairy Development Project in Bangladesh",
+      "FAO animal health and antimicrobial resistance reduction programs",
+      "USAID Feed the Future livestock and poultry value chain programs",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity initiatives",
+      "UK BBSRC or Innovate UK grants for animal health and alternatives to antimicrobials",
+      "International Foundation for Science grants for early-career researchers in animal health",
+      "ACIAR livestock systems and biosecurity research programs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to repeat the study with a larger controlled Eimeria challenge trial, standardize Urtica dioica and Piper nigrum extract chemistry, and reformulate the extracts into a stable water-soluble poultry additive or feed premix. If efficacy, safety, and cost are validated against approved anticoccidials, the product can be registered and distributed through agrovet retailers and feed companies.",
+    "bangladesh_context": "Coccidiosis is a major economic disease for Bangladesh's growing poultry sector, especially among small and medium farms where litter moisture, high stocking density, and limited veterinary access increase outbreak risk. Although the paper is poultry-focused rather than fisheries-focused, Bangladesh's animal protein sector would benefit from locally sourced, evidence-based herbal health products and low-cost diagnostic tools that reduce mortality, improve farm profitability, and support safer drug use.",
+    "business_ideas": [
+      "Develop a standardized herbal anticoccidial feed or water additive based on Urtica dioica and Piper nigrum extracts for smallholder and semi-commercial poultry farms seeking lower-cost supportive coccidiosis control.",
+      "Create a low-cost poultry coccidiosis monitoring kit combining fecal oocyst flotation supplies, McMaster-style counting slide, sampling protocol, and treatment decision guide for field veterinarians and farm managers.",
+      "Build a poultry disease decision-support app that helps farmers identify coccidiosis signs, record mortality and fecal symptoms, calculate herbal or approved anticoccidial dosing, and alert veterinarians when outbreaks escalate.",
+      "Offer standardized phytochemical reference extracts and bioassay services for screening medicinal plants against poultry Eimeria species.",
+      "Launch a practical coccidiosis control training program for poultry farmers covering litter management, anticoccidial rotation, herbal supportive treatments, fecal monitoring, and biosecurity."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:49:46.121877+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2089283107",
+    "title": "Ontogenic development of immunoglobulins (Igs)-positive lymphocytes in the lymphoid organs of native chickens of Bangladesh",
+    "year": 2013,
+    "journal": "International Journal of Veterinary Science and Medicine",
+    "doi": "https://doi.org/10.1016/j.ijvsm.2013.09.002",
+    "citations": 2,
+    "authors": [
+      "Md Nabiul Islam",
+      "Mohammed Zahirul Islam Khan",
+      "Mir Rubayet Jahan",
+      "Ryutaro Fujinaga",
+      "Koh Shinoda"
+    ],
+    "keywords": [
+      "Bursa of Fabricius",
+      "White pulp",
+      "Spleen",
+      "Biology",
+      "Lymphatic system",
+      "Antibody",
+      "Peyer's patch",
+      "Immunoperoxidase",
+      "Pathology",
+      "Immune system",
+      "Marginal zone",
+      "Tonsil",
+      "Red pulp",
+      "Immunology",
+      "B cell",
+      "Monoclonal antibody",
+      "Medicine"
+    ],
+    "summary": "This study mapped when and where immunoglobulin-positive lymphocytes first appear during embryonic development in native chickens of Bangladesh, focusing on major lymphoid organs from embryonic day 8 to 20. The key finding was that IgM-positive lymphocytes emerged earliest and most abundantly in the bursa of Fabricius, followed later by the spleen and cecal tonsil, while IgG appeared only at embryonic day 20 and IgA was not detected, indicating staged maturation of avian humoral immunity with the bursa as the primary early site of B-cell development.",
+    "methodology": "The research used a developmental histology and immunohistochemistry design on embryos of native Bangladeshi chickens collected across embryonic days 8-20. Lymphoid organs including bursa of Fabricius, spleen, thymus, and cecal tonsil were fixed through routine paraffin histology workflows, sectioned at 6 µm, and stained by indirect immunoperoxidase using anti-chicken immunoglobulin antibodies to detect IgM, IgG, and IgA positive lymphocytes. The investigators then examined tissue sections microscopically to determine first appearance, tissue localization, and relative frequency of immunoglobulin-positive lymphocyte populations across developmental stages, with statistical comparison among organs and embryonic days.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive histomorphology",
+        "Semi-quantitative or quantitative cell frequency counting",
+        "Comparative analysis across embryonic days",
+        "Comparative analysis across organs",
+        "Tests of statistical significance for differences in lymphocyte frequencies",
+        "Likely one-way ANOVA or repeated group mean comparison",
+        "Likely post hoc multiple comparison testing",
+        "Basic percentage/frequency tabulation"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "rstatix"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Digital pathology image analysis",
+        "Cell detection/classification from histology images using CNNs",
+        "Automated immunostaining quantification"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Paraffin embedding",
+        "Microtomy",
+        "Indirect immunoperoxidase immunohistochemistry",
+        "Light microscopy",
+        "Anti-chicken immunoglobulin antibody staining",
+        "Embryonic tissue histology"
+      ]
+    },
+    "findings": [
+      "IgM-positive lymphocytes were first detected in bursal follicles at embryonic day 10, indicating the bursa of Fabricius as the earliest embryonic site of detectable B-cell immunoglobulin expression.",
+      "IgM-positive cells appeared later in spleen white pulp at embryonic day 14 and in cecal tonsil lamina propria at embryonic day 20, with frequencies increasing significantly from embryonic day 14 to 20.",
+      "IgG-positive lymphocytes were first observed only at embryonic day 20 in the bursa and spleen, while IgA-positive lymphocytes were absent from all examined developing lymphoid organs; both IgM and IgG cell frequencies were significantly higher in the bursa than in spleen, thymus, or cecal tonsil."
+    ],
+    "research_gaps": [
+      "The study ends at embryonic day 20 and does not track post-hatch immune maturation, which is critical for vaccination timing and chick health management.",
+      "Sample size, strain-to-strain variation, and quantitative image-analysis details are not provided in the abstract, limiting reproducibility and translational benchmarking.",
+      "The work is descriptive and does not test functional immunity, antigen responsiveness, maternal antibody interactions, or links between lymphocyte ontogeny and disease resistance in native Bangladeshi poultry lines."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Embryonic and early chick immune-development histology/IHC kit for poultry breeding and vaccine R&D labs, including validated antibody panels for chicken IgM, IgG, and IgA plus reference scoring standards for bursa and spleen maturation.",
+        "target_customers": "Poultry vaccine manufacturers, veterinary universities, poultry breeding companies, government livestock diagnostic laboratories in Bangladesh and South Asia",
+        "revenue_model": "Per-kit sales with premium pricing for validated antibody panels and recurring sales of reagents and controls",
+        "tech_stack_needed": "Monoclonal/polyclonal antibody production or sourcing, immunohistochemistry reagents, reference image atlas, QC manufacturing workflow, optional digital scoring software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Digital avian immunology atlas and image-analysis platform that benchmarks normal embryonic lymphoid organ development in native chickens, helping researchers and hatcheries identify delayed immune organ maturation or incubation-related developmental defects.",
+        "target_customers": "Veterinary pathology labs, poultry research institutes, hatchery R&D teams, agricultural universities",
+        "revenue_model": "Annual software subscription plus setup/training fees and optional image-analysis service contracts",
+        "tech_stack_needed": "Whole-slide imaging, cloud database, annotation tools, CNN-based cell detection, dashboard for stage-wise comparison, pathology workflow integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Poultry immune-readiness consulting service that translates embryonic lymphoid development data into optimized breeder nutrition, incubation management, and post-hatch vaccination schedules for native and improved chicken lines.",
+        "target_customers": "Commercial hatcheries, integrated poultry producers, breeder farms, government livestock extension programs in Bangladesh",
+        "revenue_model": "Consulting fees, annual service retainers, customized flock audit packages",
+        "tech_stack_needed": "Veterinary immunology expertise, hatchery data collection tools, statistical benchmarking models, reporting dashboards",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Specialized training program for veterinary diagnosticians and poultry lab technicians on avian lymphoid organ histology, immunohistochemistry, and interpretation of immune ontogeny for disease preparedness and vaccine studies.",
+        "target_customers": "Veterinary colleges, livestock department labs, private diagnostic centers, poultry pharmaceutical firms",
+        "revenue_model": "Per-trainee course fees, institutional training contracts, certification fees",
+        "tech_stack_needed": "Training curriculum, slide banks, microscopy lab access, digital pathology modules, LMS platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry hatcheries and breeder operations in Bangladesh seeking better chick quality and vaccine timing",
+      "Veterinary diagnostic and pathology laboratories performing poultry immune and disease investigations",
+      "Poultry vaccine developers, animal health companies, and university research groups working on avian immunology and breed resilience"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Fisheries and Livestock research grants through livestock development and disease-control programs",
+      "Bangladesh Agricultural Research Council (BARC) competitive agricultural research funding",
+      "World Organisation for Animal Health (WOAH) and FAO poultry health capacity-building programs",
+      "Bill & Melinda Gates Foundation livestock health initiatives relevant to smallholder poultry systems",
+      "USAID Feed the Future programs supporting livestock productivity and veterinary innovation in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the developmental immunohistology findings into a standardized avian immune-maturity diagnostic kit and digital reference atlas for hatcheries, vaccine companies, and veterinary labs. A second near-term route is a consulting and training service that uses these developmental benchmarks to improve incubation practices and optimize first-vaccination timing in native chicken production systems.",
+    "bangladesh_context": "Although this paper is on poultry rather than fisheries, it is highly relevant to Bangladesh's broader livestock sector, where native chicken health, hatchability, and vaccine effectiveness are important for rural income and food security. Bangladesh has a strong market need for affordable poultry diagnostics, hatchery quality tools, and locally validated immune-development benchmarks that fit indigenous breeds and local production conditions.",
+    "business_ideas": [
+      "Embryonic and early chick immune-development histology/IHC kit for poultry breeding and vaccine R&D labs, including validated antibody panels for chicken IgM, IgG, and IgA plus reference scoring standards for bursa and spleen maturation.",
+      "Digital avian immunology atlas and image-analysis platform that benchmarks normal embryonic lymphoid organ development in native chickens, helping researchers and hatcheries identify delayed immune organ maturation or incubation-related developmental defects.",
+      "Poultry immune-readiness consulting service that translates embryonic lymphoid development data into optimized breeder nutrition, incubation management, and post-hatch vaccination schedules for native and improved chicken lines.",
+      "Specialized training program for veterinary diagnosticians and poultry lab technicians on avian lymphoid organ histology, immunohistochemistry, and interpretation of immune ontogeny for disease preparedness and vaccine studies."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:50:20.147529+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2400931680",
+    "title": "Effect of indigenous herbal preparations on coccidiosis of poultry",
+    "year": 2016,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v3i1.27869",
+    "citations": 2,
+    "authors": [
+      "Abm Jalal Uddin",
+      "Maksudur Rashid",
+      "Muhammad Inam Makki Khan",
+      "Md Abdul Awal",
+      "Md Abdus Sobhan",
+      "AWM Shamsul Islam"
+    ],
+    "keywords": [
+      "Coccidiosis",
+      "Feces",
+      "Eimeria",
+      "Veterinary medicine",
+      "Biology",
+      "Body weight",
+      "Medicine",
+      "Animal science",
+      "Microbiology"
+    ],
+    "summary": "This study tested five indigenous plant leaf extracts—mango, pineapple, guava, chutra, and thankuni—as alternatives to conventional anticoccidial drugs in experimentally infected chickens. In a controlled infection trial with 96 chicks, the 10 ml/kg dose performed best overall, with chutra leaf extract showing the strongest efficacy by eliminating detectable oocysts by day 8, causing no mortality, and performing close to the commercial drug Embazine®.",
+    "methodology": "Controlled in vivo poultry infection trial using 96 chicks experimentally infected with Eimeria spp.-induced coccidiosis. Birds were divided into 24 treatment groups receiving 10% crude aqueous extracts of mango, pineapple, guava, chutra, and thankuni leaves at 1, 5, and 10 ml/kg body weight, alongside a reference anticoccidial drug group treated with Embazine® at recommended dose. Treatment efficacy was assessed through repeated fecal oocyst counts over time and mortality outcomes, with comparative evaluation across botanical treatments and dose levels.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for oocyst count and mortality",
+        "Dose-response comparison across 1, 5, and 10 ml/kg treatments",
+        "Group-wise hypothesis testing for reduction in fecal oocyst counts",
+        "Likely one-way ANOVA or repeated comparison of means across treatment groups",
+        "Significance testing using p-values (reported P<0.01)",
+        "Percent mortality calculation",
+        "Time-to-clearance style observational comparison based on days to zero detectable oocysts"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "survival",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the reported study",
+        "Future application: predictive dose-response modeling",
+        "Future application: treatment efficacy classification from fecal/oocyst time-series"
+      ],
+      "gis_remote_sensing": [
+        "None"
+      ],
+      "other_tech": [
+        "Experimental Eimeria infection challenge model",
+        "Crude aqueous herbal extraction",
+        "Fecal microscopy for oocyst counting",
+        "Veterinary therapeutic comparison against a commercial anticoccidial"
+      ]
+    },
+    "findings": [
+      "Among all tested herbal preparations, chutra leaf extract at 10 ml/kg body weight was the most effective, eliminating detectable fecal oocysts by day 8 and producing zero mortality.",
+      "The 10 ml/kg dose was consistently more effective than 1 ml/kg and 5 ml/kg across herbal treatments, indicating a clear dose-dependent therapeutic effect.",
+      "Mango and pineapple extracts also reduced oocyst shedding substantially, but guava remained less effective by day 12 and mortality remained high in several groups, showing that not all indigenous botanicals are equally viable anticoccidial candidates."
+    ],
+    "research_gaps": [
+      "The abstract does not identify the botanical species behind 'chutra,' creating a major reproducibility and IP development problem for product standardization.",
+      "The trial appears small and fragmented across 24 groups, with no detailed reporting of randomization, replication structure, confidence intervals, lesion scores, feed conversion ratio, or body-weight gain outcomes.",
+      "No phytochemical profiling, active-compound isolation, toxicity testing, stability testing, or field validation under commercial farm conditions was performed, limiting translation into a regulated veterinary product."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a standardized phytogenic anticoccidial poultry drench or feed additive based on chutra leaf extract, positioned as a low-cost herbal alternative for broiler and smallholder poultry farms facing drug resistance and residue concerns.",
+        "target_customers": "Broiler farmers, backyard poultry producers, poultry input distributors, and veterinary pharmacies in Bangladesh and South Asia.",
+        "revenue_model": "Product sales through veterinary channels, poultry dealers, and contract farming networks; repeat sales per flock cycle.",
+        "tech_stack_needed": "Botanical raw-material sourcing system, extract standardization workflow, basic phytochemical QC, formulation equipment, shelf-life testing, packaging, and veterinary field trial data management.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer on-farm coccidiosis management packages combining herbal intervention protocols, fecal monitoring, litter hygiene guidance, and resistance-aware drug rotation planning for poultry producers.",
+        "target_customers": "Commercial poultry farms, hatchery-linked contract growers, livestock NGOs, and veterinary service providers in Bangladesh.",
+        "revenue_model": "Per-farm consulting fee, annual service contracts, and bundled sales with herbal products or diagnostics.",
+        "tech_stack_needed": "Veterinary decision-support SOPs, mobile reporting tools, fecal count record templates, training materials, and customer CRM.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Create a low-cost farm-level fecal oocyst monitoring kit and companion advisory protocol to help farmers decide when to use herbal anticoccidials versus conventional drugs.",
+        "target_customers": "Poultry veterinarians, feed companies with extension networks, medium-scale broiler farms, and livestock extension agencies.",
+        "revenue_model": "Kit sales, recurring reagent sales, and premium advisory subscriptions.",
+        "tech_stack_needed": "Simple microscopy consumables or smartphone-assisted imaging, sample prep tools, counting guides, optional image-analysis software, and mobile app integration.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Build a veterinary and farmer training program on evidence-based herbal therapeutics for poultry coccidiosis, including dosing, preparation, biosecurity, and treatment monitoring.",
+        "target_customers": "Livestock extension officers, veterinary students, private poultry consultants, NGOs, and farmer cooperatives.",
+        "revenue_model": "Training fees, certification programs, institutional contracts, and sponsored workshops by feed or animal health companies.",
+        "tech_stack_needed": "Curriculum content, demonstration farms, multilingual training media, webinar platform, and assessment tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "If the active botanical identity and compounds in chutra are resolved, develop an extract-standardization process and license the formulation to animal health manufacturers as a botanical anticoccidial technology.",
+        "target_customers": "Veterinary pharmaceutical manufacturers, herbal medicine companies, and poultry health product formulators.",
+        "revenue_model": "Licensing fees, milestone payments, royalties on product sales, and co-development agreements.",
+        "tech_stack_needed": "Botanical authentication, phytochemical fingerprinting, extraction process optimization, formulation science, patent strategy, and regulatory dossier development.",
+        "feasibility": "Low",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium broiler farmers in Bangladesh who face recurring coccidiosis losses and rising anticoccidial drug costs.",
+      "Veterinary pharmaceutical and feed-additive companies seeking herbal or residue-conscious poultry health products.",
+      "NGOs, government livestock extension services, and development programs promoting low-cost indigenous livestock health solutions."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative applied research grants",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh",
+      "Ministry of Science and Technology, Government of Bangladesh special allocation for applied agricultural biotechnology",
+      "International Foundation for Science (IFS) small grants for early-career researchers in animal health",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity programs",
+      "USAID Feed the Future livestock and market systems innovation funding"
+    ],
+    "research_to_product_pathway": "The fastest path is to identify and authenticate the 'chutra' plant species, standardize a safe aqueous extract, and run larger broiler field trials comparing it against existing anticoccidials on oocyst load, mortality, weight gain, and feed conversion. If efficacy and safety hold, the extract can be launched first as a veterinary herbal feed additive or oral drench for smallholder and commercial poultry markets.",
+    "bangladesh_context": "Bangladesh has a large, price-sensitive poultry sector where coccidiosis causes substantial losses and overuse of conventional anticoccidials raises resistance and residue concerns. A locally sourced herbal anticoccidial could fit well within Bangladesh's livestock input market, especially if developed under veterinary herbal product guidelines and distributed through existing poultry medicine and feed networks.",
+    "business_ideas": [
+      "Develop a standardized phytogenic anticoccidial poultry drench or feed additive based on chutra leaf extract, positioned as a low-cost herbal alternative for broiler and smallholder poultry farms facing drug resistance and residue concerns.",
+      "Offer on-farm coccidiosis management packages combining herbal intervention protocols, fecal monitoring, litter hygiene guidance, and resistance-aware drug rotation planning for poultry producers.",
+      "Create a low-cost farm-level fecal oocyst monitoring kit and companion advisory protocol to help farmers decide when to use herbal anticoccidials versus conventional drugs.",
+      "Build a veterinary and farmer training program on evidence-based herbal therapeutics for poultry coccidiosis, including dosing, preparation, biosecurity, and treatment monitoring.",
+      "If the active botanical identity and compounds in chutra are resolved, develop an extract-standardization process and license the formulation to animal health manufacturers as a botanical anticoccidial technology."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:50:55.148850+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4412432021",
+    "title": "Molecular detection and risk factors of Eimeria in native and exotic chickens under varying management systems in Bangladesh",
+    "year": 2025,
+    "journal": "PLoS ONE",
+    "doi": "https://doi.org/10.1371/journal.pone.0327037",
+    "citations": 0,
+    "authors": [
+      "Mahbubur Rahman",
+      "A R M Beni Amin",
+      "Kazi Farah Tasfia",
+      "Makoto Matsubayashi",
+      "M Shahiduzzaman"
+    ],
+    "keywords": [
+      "Eimeria",
+      "Veterinary medicine",
+      "Broiler",
+      "Biology",
+      "Feces",
+      "Litter",
+      "Breed",
+      "Prevalence",
+      "Animal science",
+      "Medicine",
+      "Ecology",
+      "Population",
+      "Environmental health"
+    ],
+    "summary": "This cross-sectional study in Bangladesh aimed to determine the prevalence, molecular detection, and risk factors of Eimeria spp. infection in native and exotic chickens under various management systems. Key findings include an overall Eimeria prevalence of 5.8%, with higher rates in exotic breeds and specific native breeds like Aseel, Broiler, and Sonali, and identified commercial feed and intensive rearing as significant risk factors.",
+    "methodology": "The research employed a cross-sectional study design involving the collection of 1,500 fecal samples from chickens across multiple districts. Fecal examination was performed using flotation and McMaster techniques, followed by molecular detection for Eimeria species identification. A questionnaire survey was also conducted to assess potential risk factors.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "An overall Eimeria oocyst prevalence of 5.8% (87 out of 1,500 chickens) was observed.",
+      "Prevalence was significantly higher in exotic breeds (7.96%) compared to native breeds (4.13%).",
+      "Specific breeds showed varying prevalence: Aseel (18.40%), Broiler (13.98%), Sonali (12.09%), and Deshi (3.40%), with no infection in Naked Neck, Hilly, or Fayoumi breeds.",
+      "Molecular analysis detected six Eimeria species, with E. tenella (62.07%) and E. acervulina (25.28%) being the most common.",
+      "Chickens fed commercial feed had significantly higher infection rates (7.88%) than those on local feed (3.99%) (p < 0.0013).",
+      "Intensive rearing systems (15.27%) showed higher infection rates compared to free-ranging systems.",
+      "This study represents the first comprehensive report on Eimeria infection status in all native chicken breeds under different management systems in Bangladesh."
+    ],
+    "research_gaps": [
+      "The cross-sectional nature of the study limits understanding of seasonal variations and long-term disease dynamics; longitudinal studies are needed.",
+      "The study identifies risk factors but does not evaluate the efficacy of specific intervention strategies (e.g., improved biosecurity protocols, specific feed additives, or vaccination programs).",
+      "The economic impact of Eimeria infection on different chicken breeds and management systems in Bangladesh is not quantified.",
+      "The specific components or contaminants within commercial feed contributing to the significantly higher infection rates were not identified."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a rapid, cost-effective molecular diagnostic kit for on-farm detection and differentiation of key Eimeria species (E. tenella, E. acervulina) in chicken fecal samples, enabling targeted treatment and prevention.",
+        "target_customers": "Poultry farmers (commercial and smallholder), veterinary clinics, diagnostic laboratories, and feed companies in Bangladesh and other developing countries.",
+        "revenue_model": "Product sale per diagnostic kit.",
+        "tech_stack_needed": "Molecular biology techniques (e.g., PCR, LAMP), reagent development, potentially a portable reader for field use.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer specialized veterinary consulting services for poultry farms, focusing on Eimeria prevention and control through optimized biosecurity, litter management, and feed strategies tailored to specific breeds and management systems in Bangladesh.",
+        "target_customers": "Commercial broiler farms, Sonali chicken farms, large-scale native chicken breeders, and government agricultural extension services.",
+        "revenue_model": "Consulting fees (per project or retainer basis).",
+        "tech_stack_needed": "Data analysis tools for farm assessment, educational materials, and potentially a mobile application for farm data collection and recommendations.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop and commercialize targeted feed additives or supplements designed to reduce Eimeria infection rates, particularly for commercial feed formulations, based on the identified risk factors and species prevalence.",
+        "target_customers": "Poultry feed manufacturers, large-scale poultry farms, and veterinary pharmaceutical companies.",
+        "revenue_model": "Product sale (per ton of feed additive or supplement).",
+        "tech_stack_needed": "Nutritional science, veterinary pharmacology, feed formulation expertise, and R&D for novel anti-coccidial compounds or probiotics.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Poultry Farmers (Broiler, Sonali): Seeking solutions to reduce Eimeria prevalence, improve feed conversion ratio, and minimize economic losses from coccidiosis.",
+      "Native Chicken Breeders/Farmers (Aseel, Deshi): Interested in understanding and managing Eimeria risk factors to improve the health and productivity of their local breeds, especially for those adopting more intensive systems.",
+      "Veterinary Clinics and Diagnostic Laboratories: Requiring accurate and rapid diagnostic tools for Eimeria species identification to guide treatment and prevention strategies for their poultry clients.",
+      "Poultry Feed Manufacturers: Interested in incorporating anti-coccidial strategies or supplements into their commercial feed formulations to offer a healthier product and reduce disease incidence on farms.",
+      "Government Agricultural Extension Services & NGOs: Seeking evidence-based recommendations and tools to support smallholder farmers and improve national poultry health and food security."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising direct path involves leveraging the molecular detection methods used in this study to develop a rapid, field-deployable molecular diagnostic kit for Eimeria species, enabling targeted treatment and management strategies for poultry farmers.",
+    "bangladesh_context": "This research provides crucial baseline data on Eimeria prevalence and risk factors across diverse chicken breeds and management systems specific to Bangladesh, directly informing national poultry health strategies, feed industry practices, and farmer education programs to enhance food security and economic stability in the country.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T07:05:59.918798+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4414706412",
+    "title": "Comparative susceptibility of native chicken breeds of Bangladesh to experimental Eimeria tenella infection",
+    "year": 2025,
+    "journal": "Veterinary Parasitology Regional Studies and Reports",
+    "doi": "https://doi.org/10.1016/j.vprsr.2025.101353",
+    "citations": 0,
+    "authors": [
+      "Dipesh Aryal",
+      "Kazi Farah Tasfia",
+      "Al Nur Tarak",
+      "Asmita Bhujel",
+      "M Shahiduzzaman"
+    ],
+    "keywords": [
+      "Eimeria",
+      "Coccidiosis",
+      "Pathological",
+      "Parasite hosting",
+      "Lesion",
+      "Coccidia",
+      "Disease",
+      "Biosecurity"
+    ],
+    "summary": "This research aims to experimentally compare the susceptibility of various native chicken breeds in Bangladesh to infection with Eimeria tenella, a causative agent of coccidiosis. The study will likely identify breeds exhibiting higher resistance or susceptibility, quantify associated pathological lesions, and assess parasite shedding patterns.",
+    "methodology": "The research design involves controlled laboratory experiments where different native chicken breeds from Bangladesh are experimentally infected with a standardized dose of Eimeria tenella oocysts. Key parameters to be measured include clinical signs, body weight changes, feed conversion ratio, post-mortem examination for intestinal lesion scoring (specifically in the ceca for E. tenella), and quantification of oocyst shedding in feces to assess parasite hosting.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Identification of specific native chicken breeds in Bangladesh that exhibit significantly higher or lower susceptibility to experimental Eimeria tenella infection.",
+      "Quantification of the severity of pathological lesions (e.g., lesion scores) in the ceca of different native chicken breeds following Eimeria tenella challenge.",
+      "Determination of variations in parasite shedding (oocyst output) among the native chicken breeds, indicating differences in their ability to host and transmit the parasite.",
+      "Correlation between breed susceptibility, pathological impact, and potential effects on production parameters such as weight gain or feed efficiency."
+    ],
+    "research_gaps": [
+      "The study focuses solely on Eimeria tenella; susceptibility to other economically important Eimeria species prevalent in Bangladesh's poultry needs investigation.",
+      "The mechanisms underlying observed resistance or susceptibility (e.g., genetic markers, specific immune responses) are likely not explored in this initial comparative study.",
+      "The research is experimental; validation of findings under diverse field conditions, including co-infections and environmental stressors, is needed.",
+      "Economic impact assessment of coccidiosis in different native breeds and the cost-benefit of selecting resistant breeds are not addressed.",
+      "Comparison of native breed susceptibility with common commercial broiler or layer breeds could provide broader context for disease management strategies."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "Develop and offer specialized consulting services for poultry farmers and breeding companies on selecting and managing native chicken breeds for enhanced coccidiosis resistance. This includes advising on breed selection, biosecurity protocols tailored to breed susceptibility, and sustainable disease management strategies.",
+        "target_customers": "Small to medium-scale poultry farmers in Bangladesh, native chicken breeding farms, agricultural cooperatives, government extension services, and NGOs supporting rural livelihoods.",
+        "revenue_model": "Per-project consulting fees, annual retainer for breeding programs, or workshop/training fees.",
+        "tech_stack_needed": "Database of breed susceptibility profiles, educational materials, potentially a simple decision-support tool (web-based or mobile app) for breed selection.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Establish a breeding program to selectively breed and supply native chicken chicks with documented higher genetic resistance to Eimeria tenella. This would involve identifying and propagating superior parent stock based on the research findings.",
+        "target_customers": "Commercial and smallholder poultry farmers seeking more resilient and productive native chicken stock, government agricultural departments for distribution programs.",
+        "revenue_model": "Sale of day-old chicks or hatching eggs, potentially licensing of breeding lines.",
+        "tech_stack_needed": "Genetic selection tools (if markers are identified later), robust hatchery infrastructure, animal husbandry expertise, record-keeping systems.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Design and deliver practical training programs for poultry farmers and veterinary technicians on effective coccidiosis prevention and control, emphasizing breed-specific biosecurity and management practices based on susceptibility data.",
+        "target_customers": "Individual poultry farmers, veterinary professionals, agricultural extension workers, students in animal science, and NGOs involved in livestock development.",
+        "revenue_model": "Course fees per participant, institutional contracts for customized training, or grant funding for community outreach.",
+        "tech_stack_needed": "Curriculum development, training materials (manuals, presentations), practical demonstration facilities, online learning platform (optional).",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and commercial poultry farmers in Bangladesh: Seeking resilient native chicken breeds and effective disease management strategies to reduce economic losses from coccidiosis.",
+      "Poultry breeding companies and hatcheries: Interested in developing and supplying native chicken lines with improved genetic resistance to Eimeria tenella.",
+      "Veterinarians and animal health professionals: Requiring up-to-date information and tools for diagnosing, preventing, and treating coccidiosis in native chicken populations.",
+      "Government agricultural agencies and NGOs: Focused on improving food security, rural livelihoods, and sustainable poultry production practices in Bangladesh."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising direct path involves leveraging the identified resistant native chicken breeds to establish a selective breeding program, supplying farmers with genetically superior chicks that naturally exhibit lower susceptibility to Eimeria tenella, thereby reducing disease burden and reliance on medication.",
+    "bangladesh_context": "Native chicken breeds are vital for the livelihoods of millions of rural households in Bangladesh, contributing significantly to food security and income. Understanding their comparative susceptibility to Eimeria tenella is crucial for developing sustainable, breed-specific disease management strategies, reducing economic losses, and enhancing the productivity of the country's indigenous poultry sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T09:28:54.086999+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4225337074",
+    "title": "Phylogenetic analysis of <i>Eimeria tenella</i> isolated from the litter of different chicken farms in Mymensingh, Bangladesh",
+    "year": 2022,
+    "journal": "Veterinary Medicine and Science",
+    "doi": "https://doi.org/10.1002/vms3.799",
+    "citations": 16,
+    "authors": [
+      "Mohammad Zahangir Alam",
+      "Anita Rani Dey",
+      "Sharmin Aqter Rony",
+      "Shahnaz Parvin",
+      "Shirin Akter"
+    ],
+    "keywords": [
+      "Eimeria",
+      "Phylogenetic tree",
+      "Biology",
+      "Litter",
+      "Veterinary medicine",
+      "Phylogenetic relationship",
+      "Genetics",
+      "Ecology",
+      "Gene",
+      "Medicine"
+    ],
+    "summary": "This study investigated the genetic diversity of Eimeria tenella, a major cause of caecal coccidiosis in chickens, by analyzing litter samples from 18 broiler farms in Mymensingh, Bangladesh. Researchers identified seven distinct genotypes and six single nucleotide polymorphisms, providing baseline genetic data crucial for developing more effective control strategies against this economically significant poultry parasite.",
+    "methodology": "The research involved collecting litter slurry from 18 broiler farms. Oocysts were isolated and identified using parasitological techniques, followed by genomic DNA extraction from sporulated oocysts. For molecular analysis, the internal transcribed spacer 1 (ITS1) gene of E. tenella was amplified using species-specific primers and then sequenced. The resulting 263 bp sequences were edited, aligned, and used to construct a neighbour-joining phylogenetic tree with reference sequences from the GenBank database.",
+    "statistical_analysis": {
+      "methods": [
+        "Nucleotide diversity calculation",
+        "Genotype diversity calculation",
+        "Phylogenetic tree construction (Neighbour-joining method)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Species-specific primers",
+        "GenBank database"
+      ]
+    },
+    "findings": [
+      "Seven distinct genotypes and six single nucleotide polymorphisms (SNPs) were detected among the 18 E. tenella isolates.",
+      "The nucleotide diversity was calculated at 0.00507, and the genotype diversity was 0.8235.",
+      "Phylogenetic analysis using the neighbour-joining method grouped the studied E. tenella isolates with reference E. tenella isolates with strong nodal support (100%).",
+      "Nucleotide sequences of different Eimeria species (E. tenella, E. necatrix, E. acervulina, E. brunetti, E. maxima, E. mitis, E. praecox) formed separate clusters, indicating species-specific genetic differentiation without clear geographical boundaries.",
+      "This study represents the first genetic analysis of E. tenella from the Mymensingh district, Bangladesh, providing crucial baseline data on species conformation and genetic variations."
+    ],
+    "research_gaps": [
+      "Further extensive investigation is needed to fully reveal the population genetic structure of E. tenella.",
+      "The current findings provide baseline data, implying a need for more comprehensive and ongoing genetic surveillance.",
+      "The study highlights the need for research that directly translates genetic insights into specific, effective control strategies."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a rapid, PCR-based diagnostic kit capable of identifying specific E. tenella genotypes prevalent in poultry farms, allowing for targeted treatment and prevention strategies.",
+        "target_customers": "Poultry farmers, veterinary diagnostic labs, animal health companies, feed manufacturers.",
+        "revenue_model": "Product sale per kit, licensing to diagnostic manufacturers.",
+        "tech_stack_needed": "Molecular biology techniques (PCR, qPCR), primer design, bioinformatics for genotype identification.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer specialized veterinary consulting services to poultry farms, leveraging genetic data to recommend tailored coccidiosis control programs, including specific anticoccidial drugs or vaccine strains based on identified E. tenella genotypes.",
+        "target_customers": "Large-scale commercial poultry farms, poultry integrators, veterinary practices.",
+        "revenue_model": "Consulting fees (per project, retainer), service packages.",
+        "tech_stack_needed": "Veterinary expertise, molecular diagnostic capabilities (potentially outsourced), data analysis for epidemiological trends.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License the identified E. tenella genotypes and associated genetic markers to pharmaceutical companies for the development of new, genotype-specific vaccines or improved anticoccidial drugs.",
+        "target_customers": "Animal pharmaceutical companies, vaccine manufacturers.",
+        "revenue_model": "Licensing fees, royalties on product sales.",
+        "tech_stack_needed": "Intellectual property protection, genetic sequencing data, in-vitro/in-vivo validation capabilities.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry farmers: Seeking solutions to reduce morbidity, mortality, and financial losses from coccidiosis.",
+      "Veterinary diagnostic laboratories: Requiring accurate and rapid tools for Eimeria species and genotype identification.",
+      "Animal health pharmaceutical companies: Interested in developing new vaccines or anticoccidial drugs based on prevalent genotypes.",
+      "Government animal health agencies: Needing data for disease surveillance, policy making, and national control programs.",
+      "Poultry feed manufacturers: Looking for insights to formulate feeds with appropriate anticoccidial additives."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising direct path involves developing a rapid molecular diagnostic kit based on the identified E. tenella genotypes and SNPs, enabling poultry farmers and veterinarians to quickly identify specific strains and implement targeted, effective control strategies.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh's poultry sector, particularly in Mymensingh, by providing the first baseline genetic data on E. tenella. This information is critical for understanding the local epidemiology of coccidiosis, which causes significant financial losses, and for planning effective, region-specific control strategies to improve poultry health and productivity in the country.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-13T09:23:03.719281+00:00"
+  }
+]

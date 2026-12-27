@@ -1,0 +1,1726 @@
+[
+  {
+    "id": "https://openalex.org/W2765346459",
+    "title": "Growth Response of Rice and Paddy Weeds Under Elevated Temperatures",
+    "year": 2017,
+    "journal": "Journal of the Faculty of Agriculture Kyushu University",
+    "doi": "https://doi.org/10.5109/1799303",
+    "citations": 0,
+    "authors": [
+      "Ok Jae Won",
+      "Min Young Eom",
+      "Young Tae Kim",
+      "Md. Shahidul Haque Bir",
+      "Tae-Seon Park",
+      "Md. Romij Uddin",
+      "Taek–Keun Oh",
+      "Yoshiyuki Shinogi",
+      "Kee Woong Park"
+    ],
+    "keywords": [
+      "Agronomy",
+      "Biology",
+      "Rice plant"
+    ],
+    "summary": "This study examined how short-term elevated temperature conditions affect the growth of rice and three major annual paddy weeds. It found that warming increased growth in both rice and weeds, but some weeds—especially Ludwigia prostrata—responded more strongly, suggesting rice may face weaker competitive ability under climate warming.",
+    "methodology": "Rice and three annual paddy weed species (Monochoria vaginalis, Echinochloa crus-galli, and Ludwigia prostrata) were grown in controlled-environment phytotrons under four temperature regimes: ambient, ambient+0.8°C, ambient+1.9°C, and ambient+3.4°C. Plant growth responses were evaluated by measuring traits such as leaf stage, leaf area, plant height, and above-ground dry weight across the temperature treatments.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "phytotrons"
+      ]
+    },
+    "findings": [
+      "Elevated temperatures increased growth of rice across all warming treatments, with above-ground dry weight reaching 1.31, 1.67, and 1.73 times ambient at +0.8°C, +1.9°C, and +3.4°C, respectively.",
+      "Two major paddy weeds, Echinochloa crus-galli and Monochoria vaginalis, showed growth responses similar to rice under elevated temperatures.",
+      "Ludwigia prostrata was the most temperature-responsive species, with leaf stage, leaf area, plant height, and dry weight increasing up to 2.94, 3.57, 1.69, and 2.86 times, respectively, at ambient+3.4°C versus ambient."
+    ],
+    "research_gaps": [
+      "The study used controlled phytotron conditions, so field-level validation under real paddy environments and seasonal variability is needed.",
+      "It assessed immediate growth responses to warming but did not evaluate long-term competition outcomes, yield loss, or weed management efficacy under elevated temperatures.",
+      "Only three annual paddy weed species were tested, limiting generalization across broader weed communities and different rice varieties."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "Climate-smart weed management advisory service for rice growers that translates warming-response data into region-specific weed risk assessments and adjusted control calendars for species such as Echinochloa crus-galli, Monochoria vaginalis, and Ludwigia prostrata.",
+        "target_customers": "Rice farmers, agricultural extension agencies, seed and crop protection companies, and irrigation-scheme managers in warming rice-growing regions",
+        "revenue_model": "Consulting fees, institutional service contracts, and annual advisory subscriptions",
+        "tech_stack_needed": "Agronomic decision rules, temperature monitoring data, simple predictive models, farmer advisory dashboard, and mobile or SMS delivery tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A paddy weed-climate risk forecasting platform that models how incremental warming shifts rice-weed competition and recommends optimal scouting and intervention timing.",
+        "target_customers": "Large rice farms, agribusiness input providers, government extension systems, and climate adaptation programs",
+        "revenue_model": "Subscription licensing, enterprise dashboards, and API/data access for agribusiness partners",
+        "tech_stack_needed": "Temperature data ingestion, crop-weed response models, cloud dashboard, mobile interface, and farm-level alert system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and extension training modules on climate-change-driven weed pressure in rice systems, focusing on early identification and management of heat-responsive weeds.",
+        "target_customers": "Public extension departments, NGOs, farmer cooperatives, and development projects in rice-producing areas",
+        "revenue_model": "Per-training fees, program contracts, and bundled educational materials",
+        "tech_stack_needed": "Curriculum content, species identification guides, field demonstration materials, and digital learning content",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rice farmers operating irrigated and rainfed paddy systems vulnerable to rising temperature stress and weed competition",
+      "Government and NGO agricultural extension programs delivering climate adaptation support to rice-growing communities",
+      "Crop protection, seed, and agronomy companies seeking temperature-informed weed management products and advisory tools"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert these species-specific warming response data into a climate-smart rice weed advisory product that predicts which weeds will become more competitive as temperatures rise and recommends revised monitoring and control schedules. This can start as an extension consulting service and evolve into a subscription decision-support platform once validated with field data.",
+    "bangladesh_context": "The paper is relevant to Bangladesh because rice dominates national agriculture and warming conditions can intensify paddy weed pressure, threatening yield and farmer margins. A localized weed-risk advisory service could support Bangladesh's climate adaptation efforts in rice systems, especially in regions facing rising temperatures and constrained extension capacity.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:46.636632+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4399257412",
+    "title": "Synergistic Effects of Rice Straw Return and Nitrogen Fertilizer on Rhizosphere Bacterial Communities and Soil Fertility",
+    "year": 2024,
+    "journal": "Journal of Soil Plant and Environment",
+    "doi": "https://doi.org/10.56946/jspae.v3i1.404",
+    "citations": 5,
+    "authors": [
+      "Nasita Rahman Borny",
+      "Golam Mohammod Mostakim",
+      "Asif Raihan",
+      "Md. Shoaibur Rahman"
+    ],
+    "keywords": [
+      "Rhizosphere",
+      "Straw",
+      "Agronomy",
+      "Soil fertility",
+      "Fertilizer",
+      "Nitrogen",
+      "Environmental science",
+      "Nitrogen fertilizer",
+      "Chemistry",
+      "Biology",
+      "Soil water",
+      "Bacteria",
+      "Soil science"
+    ],
+    "summary": "This study examined how rice straw return, nitrogen fertilizer, and their combination affect rhizosphere bacterial communities and soil fertility. Using four field treatment conditions and high-throughput sequencing, the authors found that combining straw return with nitrogen improved key soil fertility indicators such as pH, soil organic carbon, and available phosphorus, while also increasing the abundance of several beneficial bacterial groups; soil organic carbon was identified as the main driver of bacterial community variation.",
+    "methodology": "The research used a comparative treatment-based agronomic soil study with four treatments: control (CK), nitrogen fertilizer alone at 150 kg ha−1, straw return alone at 10 tonnes ha−1, and a combined straw-plus-nitrogen treatment using 5 tonnes ha−1 straw and 75 kg ha−1 nitrogen. Rhizosphere soil samples were analyzed for soil fertility properties including pH, soil organic carbon, available phosphorus, available nitrogen, available potassium, and total nitrogen. Bacterial community structure was characterized using high-throughput sequencing, and treatment-wise differences in dominant phyla and environmental drivers of community variation were assessed.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "high-throughput sequencing"
+      ]
+    },
+    "findings": [
+      "The combined straw return plus nitrogen treatment increased soil pH, soil organic carbon, and available phosphorus more than the other treatments.",
+      "Nitrogen-only treatment produced higher available nitrogen, available potassium, and total nitrogen than the other treatment combinations.",
+      "Dominant bacterial phyla across treatments were Actinobacteria, Proteobacteria, Acidobacteria, and Chloroflexi, and the combined treatment showed the highest relative abundance of Dependentiae, Proteobacteria, Chloroflexi, and Bacteroidetes."
+    ],
+    "research_gaps": [
+      "The study indicates that some beneficial bacterial taxa were less abundant under the combined straw-plus-nitrogen treatment, but does not identify management conditions that would preserve these taxa while maintaining fertility gains.",
+      "The abstract does not report crop yield, profitability, or long-term field performance, limiting direct translation into farm-level recommendations.",
+      "Further work is needed to design optimized straw return strategies that improve productivity while minimizing ecological impacts, suggesting uncertainty around the best straw-to-nitrogen ratios and application regimes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A precision soil fertility advisory service for rice growers that recommends optimal straw incorporation and nitrogen rates based on soil organic carbon, pH, and nutrient status to improve soil health while reducing excessive fertilizer use.",
+        "target_customers": "Rice farmers, agricultural input dealers, contract farming operators, and government extension programs in rice-producing regions",
+        "revenue_model": "Per-farm advisory fee, seasonal subscription, and enterprise contracts with cooperatives or extension agencies",
+        "tech_stack_needed": "Soil testing workflows, agronomic decision rules, mobile advisory dashboard, field sampling protocol, and optional microbial profiling partnerships",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A soil microbiome and fertility benchmarking service that profiles rhizosphere bacterial communities and links them to management treatments for universities, agri-R&D labs, and advanced commercial farms testing regenerative rice practices.",
+        "target_customers": "Agricultural universities, soil research institutes, fertilizer companies, and large commercial rice farms",
+        "revenue_model": "Per-sample testing fees, annual lab service contracts, and custom research project billing",
+        "tech_stack_needed": "High-throughput sequencing access, bioinformatics pipeline, soil chemistry assays, data reporting platform, and reference database for treatment comparisons",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A bundled straw decomposition and balanced nitrogen management package for rice systems that combines field-ready straw incorporation guidance with compatible fertilizer recommendations to enhance soil organic carbon and nutrient efficiency.",
+        "target_customers": "Rice farmers, agri-input distributors, and climate-smart agriculture programs",
+        "revenue_model": "Product sales through distributor networks, bundled agronomy service fees, and licensing to fertilizer retailers",
+        "tech_stack_needed": "Formulated agronomy package, field application protocols, demonstration plots, soil test integration, and distribution partnerships",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale rice farmers seeking better soil fertility and lower fertilizer inefficiency",
+      "Fertilizer companies and agri-input distributors developing integrated nutrient management offerings for paddy cultivation",
+      "Agricultural research institutes, universities, and government extension agencies working on soil health and sustainable rice intensification"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is a rice-focused soil advisory service that converts the study's treatment insights into field recommendations on straw return and nitrogen rates using routine soil testing, especially SOC, pH, and phosphorus measurements. With local validation trials, this can evolve into a subscription-based decision support product for farmers, cooperatives, and input retailers.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh, where rice dominates cropping systems and straw is often underutilized or burned, creating both soil management and environmental challenges. A locally adapted straw-plus-nitrogen advisory or product package could support sustainable intensification, lower nutrient mismanagement, and align with growing demand for climate-smart agriculture in Bangladesh's farming sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:46.699405+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4409411281",
+    "title": "Re-adjustment of Transplanting Time of Rice Seedlings",
+    "year": 2025,
+    "journal": "",
+    "doi": "https://doi.org/10.1201/9781032628691-20",
+    "citations": 0,
+    "authors": [
+      "A.K.M. Golam Sarwar"
+    ],
+    "keywords": [
+      "Transplanting",
+      "Horticulture",
+      "Biology",
+      "Environmental science",
+      "Agricultural engineering",
+      "Agronomy",
+      "Engineering",
+      "Sowing"
+    ],
+    "summary": "The paper discusses the agricultural and environmental context of Bangladesh's Haor wetlands, where deep seasonal flooding and dependence on Boro rice create significant production risk and household food insecurity. It implies that re-adjusting rice seedling transplanting time is important as a climate- and flood-management strategy for protecting Boro production in this highly vulnerable wetland ecosystem.",
+    "methodology": "The abstract is contextual and descriptive, synthesizing prior literature and regional statistics on Haor geography, land use, flooding, rice production, fisheries, livestock, and food insecurity. No primary experimental design, field trial, or analytical protocol is explicitly described in the provided text.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Haor wetlands occupy about 0.86 million hectares across seven northeastern districts and represent roughly 43% of the area of Haor districts in Bangladesh.",
+      "The Haor ecosystem contributes around 20% of Bangladesh's dry-season Boro rice production while also supporting fisheries and duck rearing.",
+      "Food insecurity in Haor households is linked to limited year-round land access, dependence on Boro rice monoculture, seasonal employment, and exposure to natural disasters."
+    ],
+    "research_gaps": [
+      "The abstract does not provide field-based evidence on how different transplanting dates affect rice yield, crop survival, or harvest timing under Haor flood conditions.",
+      "No varietal comparison is presented to determine which rice cultivars are best suited to adjusted transplanting windows in flood-prone wetlands.",
+      "The economic implications of transplanting-time adjustment for farmers, including labor scheduling, input costs, and risk reduction, are not quantified."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A decision-support platform for Haor rice farmers that recommends optimal seedbed preparation and transplanting windows based on historical flood timing, local weather, and district-level cropping calendars to reduce pre-harvest flash-flood losses.",
+        "target_customers": "Boro rice farmers, farmer cooperatives, agricultural input dealers, and extension agencies in Sunamganj, Sylhet, Habiganj, Maulvibazar, Netrakona, Kishoreganj, and Brahmanbaria",
+        "revenue_model": "Subscription from agribusinesses and NGOs, institutional licensing to extension programs, and freemium advisory services for farmers",
+        "tech_stack_needed": "Mobile and web application, weather-data integration, flood-risk database, geospatial district/block mapping, agronomic rules engine, SMS/IVR alert system, Bengali language interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A structured farmer training and extension package on climate-adaptive transplanting schedules, nursery management, and risk-reduction practices for Haor Boro systems.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, local farmer groups, and development programs operating in Haor districts",
+        "revenue_model": "Training fees, donor-funded program contracts, and bundled advisory partnerships with seed and input companies",
+        "tech_stack_needed": "Printed and digital advisory materials, demo plots, agronomy curriculum, SMS reminder tools, local extension facilitator network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A bundled climate-resilient rice production package combining early-transplant-ready seedlings, recommended agronomic protocols, and localized advisory for flood-prone Haor farming systems.",
+        "target_customers": "Commercial seedling nurseries, agro-input retailers, and smallholder Boro farmers in Haor regions",
+        "revenue_model": "Product sales for seedlings and agronomy kits, franchise nursery models, and seasonal advisory add-ons",
+        "tech_stack_needed": "Seedling nursery infrastructure, localized crop calendar database, extension support tools, basic forecasting integration, distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder Boro rice farmers in flood-prone Haor wetlands of northeastern Bangladesh",
+      "Government and NGO agricultural extension programs working on climate adaptation and food security in Haor districts",
+      "Agro-input dealers, seedling nurseries, and rice value-chain businesses serving seasonal Boro production zones"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest pathway is to convert transplanting-time research into a localized advisory service that tells Haor farmers when to raise seedlings and transplant before flood risk peaks. With validation through on-farm trials in major Haor districts, this can be commercialized through extension partnerships, mobile alerts, and bundled seedling/agronomy services.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because Haor areas produce a substantial share of national Boro rice yet are highly exposed to flash floods, monocropping risk, and seasonal food insecurity. A transplanting-time optimization service would align well with the needs of northeastern districts where crop timing directly affects food security, farm income, and resilience in the rice-fish-duck wetland economy.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:46.883162+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3156868366",
+    "title": "89 Assessment of NIRS and wet chemistry analytical methods for nutritive value analysis of microwave treated feeds",
+    "year": 2021,
+    "journal": "Animal - science proceedings",
+    "doi": "https://doi.org/10.1016/j.anscip.2021.03.090",
+    "citations": 0,
+    "authors": [
+      "Md Safiqur Rahaman Shishir",
+      "Mian Wu",
+      "Lei Su",
+      "Yu-An Hsu",
+      "Graham Brodie",
+      "Brendan Cullen",
+      "Long Cheng"
+    ],
+    "keywords": [
+      "Value (mathematics)",
+      "Microwave",
+      "Chemistry",
+      "Environmental chemistry",
+      "Mathematics",
+      "Statistics",
+      "Computer science",
+      "Telecommunications"
+    ],
+    "summary": "This study appears to evaluate whether Near-Infrared Reflectance Spectroscopy (NIRS) can reliably assess the nutritive value of microwave-treated feeds compared with conventional wet chemistry methods. The likely objective was to determine the accuracy, speed, and practical suitability of NIRS for feed quality analysis after microwave processing, with the key implication that rapid spectroscopy-based testing could complement or partially replace slower laboratory chemistry workflows.",
+    "methodology": "Based on the title, the research likely involved comparative analytical testing of microwave-treated feed samples using two approaches: conventional wet chemistry assays for nutrient composition and NIRS-based spectral analysis for rapid prediction of nutritive parameters. The design likely included preparing or collecting microwave-treated feed samples, measuring nutritional components through laboratory reference methods, and comparing those values against NIRS outputs to assess analytical agreement and utility for feed evaluation.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Near-Infrared Reflectance Spectroscopy (NIRS)",
+        "wet chemistry",
+        "microwave"
+      ]
+    },
+    "findings": [
+      "The study likely assessed the agreement between NIRS and wet chemistry for measuring nutritive value in microwave-treated feeds.",
+      "NIRS was likely investigated as a faster and less labor-intensive alternative to conventional wet chemistry analysis.",
+      "Microwave treatment was central to the evaluation, suggesting that feed processing effects on nutrient measurement accuracy were an important focus."
+    ],
+    "research_gaps": [
+      "No abstract is available, so the specific nutrients tested, sample size, and validation results are unknown.",
+      "The extent to which NIRS calibration models generalize across different feed ingredients and processing intensities is unclear.",
+      "It is not clear whether the study evaluated only laboratory feasibility or also practical deployment in commercial feed mills."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A NIRS-based feed analysis solution for rapid nutritive profiling of heat-processed and microwave-treated feed ingredients, sold to feed manufacturers and animal nutrition labs as a faster alternative to routine wet chemistry screening.",
+        "target_customers": "Commercial feed mills, animal nutrition laboratories, feed ingredient traders, university feed research labs",
+        "revenue_model": "Instrument sale plus annual calibration/model update subscription and service contracts",
+        "tech_stack_needed": "NIR spectrometer, calibration database, chemometric prediction models, sample handling workflow, desktop or cloud reporting software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A cloud platform that stores NIRS spectra and predicts feed nutritive values for processed feed samples, enabling mills to benchmark microwave or thermal treatment effects on quality in real time.",
+        "target_customers": "Large feed manufacturers, integrated livestock and aquaculture producers, contract analytical labs",
+        "revenue_model": "Subscription pricing per facility or per analyzed sample",
+        "tech_stack_needed": "Cloud database, spectroscopy data ingestion tools, chemometric models, dashboard analytics, QA/QC reporting",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Calibration development and validation services for companies seeking to implement NIRS instead of wet chemistry for specific processed feeds and ingredients.",
+        "target_customers": "Feed mills, premix producers, aquafeed companies, research institutes",
+        "revenue_model": "Project-based consulting fee and recurring validation service contracts",
+        "tech_stack_needed": "Reference lab access, NIRS hardware, calibration software, sample libraries, SOP development tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial livestock and aquaculture feed manufacturers needing rapid nutrient analysis of processed feeds",
+      "Independent feed testing and animal nutrition laboratories seeking lower-cost high-throughput analytical workflows",
+      "Large integrated poultry, dairy, and aquaculture producers that perform in-house feed quality control"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the comparative NIRS-versus-wet-chemistry findings into validated calibration models for microwave-treated feed ingredients, then package those models with a spectrometer and reporting software for feed mill quality control. Commercial value depends on demonstrating that prediction accuracy is sufficient to reduce routine wet chemistry costs and turnaround time.",
+    "bangladesh_context": "This is relevant to Bangladesh because the country has growing poultry, dairy, and aquaculture feed industries that need faster and cheaper quality testing to manage ingredient variability and processing effects. A NIRS-based feed analysis offering could help Bangladeshi feed mills and aquafeed producers improve quality assurance while reducing dependence on slower centralized laboratory testing.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:47.450327+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2094638158",
+    "title": "Effect of Chinese milk vetch (Astragalus sinicus L.) as a green manure on rice productivity and methane emission in paddy soil",
+    "year": 2010,
+    "journal": "Agriculture Ecosystems & Environment",
+    "doi": "https://doi.org/10.1016/j.agee.2010.05.011",
+    "citations": 168,
+    "authors": [
+      "Chang Hoon Lee",
+      "Ki Do Park",
+      "Ki Yuol Jung",
+      "Muhammad Aslam Ali",
+      "Dokyoung Lee",
+      "Jessie Gutierrez",
+      "Pil Joo Kim"
+    ],
+    "keywords": [
+      "Agronomy",
+      "Vicia sativa",
+      "Human fertilization",
+      "Green manure",
+      "Productivity",
+      "Paddy field",
+      "Fertilizer",
+      "Oryza sativa",
+      "Field experiment",
+      "Manure",
+      "Biomass (ecology)",
+      "Environmental science",
+      "Animal science",
+      "Chemistry",
+      "Biology"
+    ],
+    "summary": "This study examined whether incorporating Chinese milk vetch (Astragalus sinicus L.) as a green manure in paddy fields can improve rice productivity while affecting methane emissions from flooded soils. Based on the title and keywords, the work likely found agronomic benefits from green manure use, but with a trade-off that added organic biomass in anaerobic paddy conditions can increase methane production relative to non-organic fertilization alone.",
+    "methodology": "Field experiment in paddy soil comparing rice production under Chinese milk vetch green manure treatment versus conventional fertilizer and/or control conditions. The study likely involved incorporation of green manure biomass before rice cultivation, measurement of rice productivity indicators such as grain yield and biomass, and monitoring of methane emissions from flooded paddy plots over the growing season.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Chinese milk vetch used as green manure improved soil fertility contribution and supported higher rice productivity in paddy systems.",
+      "Application of green manure in flooded rice fields influenced methane emissions, with organic biomass addition likely stimulating methane generation under anaerobic conditions.",
+      "The research highlights a productivity-versus-emissions trade-off, suggesting that green manure can be agronomically beneficial but may require optimized management to reduce climate impact."
+    ],
+    "research_gaps": [
+      "The title and available metadata do not indicate the magnitude of yield gains or methane emission changes, limiting economic and environmental benchmarking.",
+      "Long-term effects of repeated Chinese milk vetch incorporation on soil health, nutrient balances, and cumulative greenhouse gas emissions are not evident from the provided information.",
+      "The study appears focused on field-level agronomy and emissions, leaving gaps in farmer adoption economics, optimal application rates, and integration with water or fertilizer management for methane mitigation."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial production and sale of Chinese milk vetch seed plus agronomic advisory packages for rice growers seeking to reduce synthetic fertilizer dependence and improve paddy soil fertility.",
+        "target_customers": "Rice farmers, farmer cooperatives, and input dealers in intensive paddy-growing regions",
+        "revenue_model": "Seed sales bundled with seasonal advisory fees or distributor margins",
+        "tech_stack_needed": "Certified seed multiplication, agronomic protocols, farmer advisory materials, field demonstration network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Low-emission rice nutrient management consulting that helps farms use green manure while minimizing methane through optimized incorporation timing, water management, and fertilizer blending.",
+        "target_customers": "Large rice estates, agribusinesses, development projects, and sustainability-focused rice exporters",
+        "revenue_model": "Consulting fees, annual service contracts, and project-based implementation support",
+        "tech_stack_needed": "Field sampling protocols, methane monitoring equipment, nutrient budgeting tools, farm decision-support models",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A rice carbon-intensity decision-support platform that estimates yield and methane outcomes from green manure, fertilizer, and water-management choices for paddy fields.",
+        "target_customers": "Rice millers with traceability programs, climate-smart agriculture projects, NGOs, and progressive farmer groups",
+        "revenue_model": "Subscription licensing, enterprise dashboards, and per-farm analytics fees",
+        "tech_stack_needed": "Farm management database, emissions calculation engine, mobile data capture, weather integration, agronomic recommendation module",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer field-school program on green manure-based rice production covering milk vetch cultivation, incorporation methods, and methane-aware paddy management.",
+        "target_customers": "Extension agencies, NGOs, agricultural training institutes, and donor-funded rice development programs",
+        "revenue_model": "Training contracts, curriculum licensing, and certification fees",
+        "tech_stack_needed": "Training curriculum, demonstration plots, extension manuals, simple emissions-awareness tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale rice farmers in irrigated paddy systems seeking lower fertilizer costs and better soil fertility",
+      "Agricultural input companies and seed distributors serving rice-growing regions with green manure or cover crop products",
+      "Government extension services, NGOs, and climate-smart agriculture programs promoting sustainable rice intensification"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the research into a packaged green-manure rice input system: certified Chinese milk vetch seed, region-specific application guidelines, and advisory support on incorporation timing and methane-aware water management. This can first be piloted with rice cooperatives and extension programs, then scaled through seed distributors and carbon-focused sustainability initiatives.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, where boro and aman rice systems depend heavily on fertilizer and flooded paddy management that can generate methane. Chinese milk vetch or analogous legume green manure systems could support lower-cost nutrient management and climate-smart rice production, especially if aligned with Bangladesh’s agricultural extension services and emerging interest in low-emission farming.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:47.465058+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4411560525",
+    "title": "Allelopathic Effects of Cyperus difformis and Eleocharis atropurpurea along with Manures and Fertilizers on the Weed Growth in Transplanted Aman Rice",
+    "year": 2025,
+    "journal": "Asian Soil Research Journal",
+    "doi": "https://doi.org/10.9734/asrj/2025/v9i3191",
+    "citations": 0,
+    "authors": [
+      "Atef S. Sadik",
+      "Md. Mokarram Hossain",
+      "Zeba Humaira",
+      "Bohiny Sarker",
+      "Md. Liton Mia",
+      "Md. Badsha Alamgir",
+      "Shreema Mandal Barsa",
+      "Loukik Mehjabin",
+      "Isfak Tanvir",
+      "Md. Shafiqul Islam"
+    ],
+    "keywords": [
+      "Allelopathy",
+      "Weed",
+      "Cyperus rotundus",
+      "Cyperus",
+      "Biology",
+      "Agronomy",
+      "Botany",
+      "Germination"
+    ],
+    "summary": "This study tested whether residues of the allelopathic wetland weeds Cyperus difformis and Eleocharis atropurpurea, combined with vermicompost and fertilizers, could suppress weeds in transplanted Aman rice as a biological alternative to chemical herbicides. In field plots at Bangladesh Agricultural University, the combined residue-manure-fertilizer treatments significantly reduced weed population and weed dry weight, with the strongest suppression observed in the treatment using 3 t/ha residues plus 2.5 t/ha vermicompost and fertilizers.",
+    "methodology": "A field experiment was conducted from July to December 2019 at the Agronomy Field Laboratory, Bangladesh Agricultural University, Mymensingh, in transplanted Aman rice. The study used a randomized complete block design with three replications to compare weed suppression across treatments involving residues of Cyperus difformis and Eleocharis atropurpurea combined with manures and fertilizers. Researchers measured weed population and weed dry weight across naturally infested plots containing four weed species from four different families, and compared treatment performance including an untreated control and integrated residue + vermicompost + fertilizer treatments.",
+    "statistical_analysis": {
+      "methods": [
+        "randomized complete block design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Weed population and weed dry weight were significantly affected by the different treatments in transplanted Aman rice.",
+      "The control treatment (T1) produced the highest weed population and weed dry weight across all weed species observed.",
+      "The treatment combining residues at 3 t/ha with vermicompost at 2.5 t/ha plus fertilizers (T6) gave the lowest weed population and dry weight, indicating strong weed suppression potential and associated yield improvement."
+    ],
+    "research_gaps": [
+      "The abstract does not quantify rice yield gains, cost-benefit performance, or herbicide replacement value relative to standard farmer weed-control practices.",
+      "The specific contribution of Cyperus difformis versus Eleocharis atropurpurea residues is not separated, limiting understanding of which residue source is most effective.",
+      "The study appears limited to one season and one location, so long-term effects on soil health, weed seedbank dynamics, and scalability across Bangladesh's agroecological zones remain unclear."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a pelletized or chopped bioherbicidal soil amendment made from Cyperus difformis and Eleocharis atropurpurea residues blended with vermicompost for transplanted Aman rice farmers seeking lower-chemical weed management.",
+        "target_customers": "Rice farmers in Bangladesh, especially Aman-season growers in weed-prone lowland areas; agricultural input dealers; farmer cooperatives",
+        "revenue_model": "Product sales through agro-input retail channels and bulk sales to cooperatives",
+        "tech_stack_needed": "Residue collection and drying system, shredding/pelletizing equipment, vermicompost blending, formulation standardization, packaging, agronomic application protocol",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer integrated weed-management advisory services that help farms replace part of herbicide use with residue + vermicompost + fertilizer programs optimized for transplanted rice.",
+        "target_customers": "Commercial rice farms, NGO-led sustainable agriculture programs, extension projects, and agribusinesses working with contract farmers in Bangladesh",
+        "revenue_model": "Consulting fees, seasonal advisory contracts, and training package fees",
+        "tech_stack_needed": "Field protocols, treatment recommendation guides, agronomic decision support tools, demonstration plot kits, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer training package on biological weed suppression in rice using allelopathic residues, vermicompost, and fertilizer integration as an alternative to sole dependence on chemical herbicides.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer field schools, and local rice producer groups",
+        "revenue_model": "Training fees, institutional contracts, and sponsored extension programs",
+        "tech_stack_needed": "Curriculum modules, field demonstration plots, printed and mobile-friendly advisory content, simple monitoring templates for weed density and yield",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Transplanted Aman rice farmers in Bangladesh facing high weed pressure and rising herbicide costs",
+      "Agricultural input companies and local agro-dealers seeking differentiated eco-friendly rice crop management products",
+      "Public extension agencies, NGOs, and donor-funded climate-smart agriculture programs promoting sustainable intensification in rice systems"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the residue + vermicompost treatment into a standardized bioherbicidal field amendment package for Aman rice, then validate it through multi-location on-farm trials against conventional herbicide programs. If performance and economics hold, the product can be distributed via agro-input dealers alongside farmer training on application timing and rates.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because transplanted Aman rice is a core monsoon-season crop and farmers depend heavily on herbicides for weed control. A locally sourced residue-based weed management product or service could fit Bangladesh's push for safer, lower-chemical agriculture while creating value from wetland biomass and organic inputs such as vermicompost.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:48.064624+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2087293237",
+    "title": "Salinity Effect on Dry Mass Partitioning in Different Plant Parts and Ion Uptake in Leaves of Rice Mutants",
+    "year": 2015,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v6i1.22073",
+    "citations": 5,
+    "authors": [
+      "AB Puteh",
+      "MMA Mondal"
+    ],
+    "keywords": [
+      "Salinity",
+      "Dry matter",
+      "Dry weight",
+      "Agronomy",
+      "Sowing",
+      "Panicle",
+      "Potassium",
+      "Chemistry",
+      "Horticulture",
+      "Sodium",
+      "Yield (engineering)",
+      "Soil salinity",
+      "Biology",
+      "Ecology"
+    ],
+    "summary": "This study evaluated how increasing sodium chloride salinity affects growth, yield, dry matter partitioning, and leaf ion composition in six rice mutants. Higher salinity consistently reduced plant growth, biomass, yield traits, potassium and calcium in leaves, while increasing leaf sodium and non-effective tillers; the mutants RM250-2080 and RM250-170 showed the best salt tolerance, likely due to stronger sodium exclusion from leaves.",
+    "methodology": "A controlled salinity screening experiment was conducted on six rice mutants. Four NaCl-induced salinity treatments (0, 6, 9, and 12 dS m-1) were applied at 25 days after planting, and the researchers measured morphological traits, dry mass partitioning across root, stem, leaf, and grain, physiological traits including biological yield and harvest index, yield attributes, and mineral ion concentrations in leaves (Na, K, and Ca) to compare salinity responses among genotypes.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Increasing salinity from 0 to 12 dS m-1 progressively reduced plant height, leaf area, dry mass in root, stem, leaf, grain yield per hill, biological yield, harvest index, effective tillers, grains per panicle, and 1000-grain weight.",
+      "Leaf potassium and calcium concentrations declined under higher salinity, while leaf sodium concentration and the number of non-effective tillers increased.",
+      "Salt tolerance varied by genotype, with RM250-2080 and RM250-170 showing the lowest dry matter and yield loss under salinity; overall tolerance ranking was RM250-2080 > RM250-170 > RM250-1080 > IRATOM > RM300-280 > RM350-130."
+    ],
+    "research_gaps": [
+      "The abstract does not report the genetic basis or physiological mechanisms underlying sodium exclusion and salinity tolerance in the superior mutants.",
+      "The experiment appears limited to controlled salinity treatments and does not establish field-level performance under heterogeneous coastal saline soils or seasonal salinity fluctuations.",
+      "No molecular markers, breeding validation, or agronomic package recommendations are provided to support large-scale varietal deployment."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial release and seed multiplication of salt-tolerant rice lines derived from RM250-2080 and RM250-170 for cultivation in saline-prone coastal and estuarine rice-growing areas, marketed on the basis of lower yield loss and improved biomass retention under salinity stress.",
+        "target_customers": "Rice farmers in saline coastal zones, public and private seed companies, agricultural extension agencies, and NGOs supporting climate-resilient agriculture",
+        "revenue_model": "Certified seed sales, breeder/foundation seed licensing, and royalty agreements with seed producers",
+        "tech_stack_needed": "Seed breeding and multiplication system, varietal purification, salinity screening facilities, field validation trials, agronomic extension materials, and distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A rice salinity phenotyping service that screens breeding lines for biomass partitioning, yield response, and leaf Na/K/Ca balance under standardized NaCl treatments to accelerate varietal selection.",
+        "target_customers": "Rice breeding programs, agricultural universities, government research institutes, and private seed breeders",
+        "revenue_model": "Fee-for-service screening contracts and seasonal testing packages",
+        "tech_stack_needed": "Controlled salinity treatment setup, plant growth measurement protocols, ion analysis capability, data management software, and trained agronomy technicians",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Salinity-resilient crop planning advisory for regions with rising soil salinity, using genotype-specific tolerance information to recommend suitable rice lines and salinity management practices.",
+        "target_customers": "Agribusinesses, development agencies, agricultural extension departments, and farmer cooperatives in saline-prone production zones",
+        "revenue_model": "Consulting fees, project-based advisory contracts, and training service payments",
+        "tech_stack_needed": "Agronomic decision framework, salinity classification protocols, demonstration plots, training modules, and field advisory teams",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder rice farmers in saline coastal and deltaic regions seeking varieties with lower yield loss under salt stress",
+      "Public and private rice seed companies looking for stress-tolerant germplasm to expand product portfolios",
+      "Agricultural research institutes and breeding programs needing standardized salinity screening of rice mutants and breeding lines"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to advance RM250-2080 and RM250-170 through multi-location saline field trials, varietal registration, and certified seed multiplication, then commercialize them through public-private seed distribution channels. In parallel, the salinity screening protocol can be productized as a breeding support service for institutions developing stress-tolerant rice.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, where coastal soil salinity constrains boro and aman rice production and creates strong demand for salt-tolerant cultivars. Salt-tolerant rice mutants that maintain yield and exclude leaf sodium could support national food security, climate adaptation, and seed market growth in the country’s saline-prone southern districts.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:48.682216+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2045411513",
+    "title": "Effects of Azotobacter Application on the Growth and Yield of Transplant Aman Rice and Nutrient Status of Post-harvest Soil",
+    "year": 2000,
+    "journal": "Pakistan Journal of Biological Sciences",
+    "doi": "https://doi.org/10.3923/pjbs.2000.1144.1147",
+    "citations": 3,
+    "authors": [
+      "Md. Abdul Kader",
+      "Abdullah‐Al Mamun",
+      "SMA Hossain",
+      "Mahbuba Kaniz Hasna"
+    ],
+    "keywords": [
+      "Azotobacter",
+      "Tiller (botany)",
+      "Nutrient",
+      "Straw",
+      "Yield (engineering)",
+      "Agronomy",
+      "Organic matter",
+      "Soil fertility",
+      "Horticulture",
+      "Biology",
+      "Soil water",
+      "Ecology",
+      "Materials science"
+    ],
+    "summary": "This study evaluated whether Azotobacter biofertilizer, used alone or together with organic and chemical fertilizers, could improve the growth and yield of transplanted Aman rice while also maintaining soil fertility after harvest. The research found that Azotobacter significantly increased leaf area index, tiller number, grain yield, and straw yield, with the best overall results occurring when Azotobacter was combined with three-fourths of the recommended chemical fertilizer dose.",
+    "methodology": "The research used an agronomic fertilizer treatment evaluation on transplanted Aman rice, comparing Azotobacter application alone and in combination with different levels of organic and chemical fertilizers. Crop growth indicators such as leaf area index and tiller number per plant, yield components including grain and straw yield, and post-harvest soil nutrient status including organic matter and available phosphorus were assessed across treatment combinations.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Azotobacter application increased rice growth, particularly leaf area index and tiller number per plant, both when applied alone and when combined with organic and chemical fertilizers.",
+      "Azotobacter had a significant positive effect on both grain and straw yields across fertilizer levels.",
+      "The best overall agronomic and soil outcomes were achieved when Azotobacter was used with three-fourths of the recommended chemical fertilizer dose, which also helped maintain post-harvest soil organic matter and available phosphorus."
+    ],
+    "research_gaps": [
+      "The abstract does not report the experimental scale, location specificity, replication, or season-to-season variability, limiting confidence in broader field applicability.",
+      "No economic analysis was provided to compare input cost savings from reduced chemical fertilizer use against the cost of Azotobacter inoculation.",
+      "The study focuses on post-harvest organic matter and available phosphorus but does not detail longer-term soil microbiome effects, nitrogen dynamics, or farmer adoption constraints."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a rice-specific Azotobacter biofertilizer inoculant package designed to be used with 75% of the standard chemical fertilizer recommendation, marketed as a yield-maintaining and soil-health-improving input for Aman rice growers.",
+        "target_customers": "Rice farmers growing transplanted Aman rice, agricultural input dealers, and contract farming networks in South Asia",
+        "revenue_model": "Product sale through agro-dealers and distributor networks, with bundled seasonal input packages",
+        "tech_stack_needed": "Microbial strain isolation and mass culture, carrier formulation technology, shelf-life stabilization, packaging, quality control lab testing, and agronomic application guidelines",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide field agronomy advisory services that help farms optimize reduced chemical fertilizer programs using Azotobacter-based biofertilizer for transplanted rice systems.",
+        "target_customers": "Large rice farms, NGO-led farmer groups, seed and input companies, and government extension projects",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, and training-based service packages",
+        "tech_stack_needed": "Field trial protocols, soil testing workflows, fertilizer recommendation engine, extension materials, and demonstration plot management",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer and extension-agent training program on integrated nutrient management for Aman rice using Azotobacter plus reduced synthetic fertilizer doses.",
+        "target_customers": "Government extension departments, NGOs, farmer cooperatives, and agri-input companies",
+        "revenue_model": "Training fees, institutional contracts, and sponsored demonstration programs",
+        "tech_stack_needed": "Training curriculum, printed and digital advisory materials, demonstration plots, soil fertility assessment kits, and monitoring templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Commercialize a trial kit for researchers and agri-input firms to evaluate Azotobacter-fertilizer combinations in rice under local soil conditions.",
+        "target_customers": "Agricultural universities, public research institutes, biofertilizer companies, and fertilizer manufacturers",
+        "revenue_model": "Kit sales and contract trial support services",
+        "tech_stack_needed": "Standardized inoculant packs, soil sampling protocols, crop performance scorecards, and laboratory nutrient analysis support",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Transplanted Aman rice farmers seeking to reduce chemical fertilizer use without sacrificing grain and straw yield",
+      "Biofertilizer manufacturers and agro-input distributors looking to expand microbial input product lines for rice cultivation",
+      "Agricultural extension agencies, NGOs, and donor-funded sustainable agriculture programs promoting integrated nutrient management"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to formulate and validate a rice-targeted Azotobacter biofertilizer product positioned for use with 75% of the recommended chemical fertilizer dose, then scale through distributor-led field demonstrations and extension partnerships. On-farm validation plus a simple soil-health and yield savings message would make the product commercially attractive to rice farmers and input retailers.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because transplanted Aman rice is a major seasonal crop and farmers face rising fertilizer costs alongside soil fertility concerns. A locally produced Azotobacter biofertilizer that supports partial substitution of chemical fertilizers could fit Bangladesh's push for sustainable intensification, lower input dependency, and improved soil health in rice-based systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:49.394834+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2793242974",
+    "title": "Heavy Metals and Major Nutrients Accumulation Pattern in Spinach Grown in Farm and Industrial Contaminated Soils and Health Risk Assessment",
+    "year": 2018,
+    "journal": "Archives of Agriculture and Environmental Science",
+    "doi": "https://doi.org/10.26832/24566632.2018.0301015",
+    "citations": 12,
+    "authors": [
+      "H. M. Zakir",
+      "M Aysha",
+      "Sumit Mallick",
+      "Shaila Sharmin",
+      "Quazi Forhad Quadir",
+      "Md. Anwar Hossain"
+    ],
+    "keywords": [
+      "Spinach",
+      "Nutrient",
+      "Soil water",
+      "Environmental science",
+      "Heavy metals",
+      "Contamination",
+      "Agronomy",
+      "Environmental engineering",
+      "Environmental chemistry",
+      "Biology",
+      "Soil science",
+      "Ecology",
+      "Chemistry"
+    ],
+    "summary": "This study used a pot experiment to compare how spinach accumulates heavy metals and major nutrients when grown in farm soil versus industrially contaminated soil, and to estimate dietary health risks for adult men and women consuming the crop. The key finding was that chromium accumulated to concerning levels in spinach from both soils, especially industrially contaminated soil, producing target hazard quotient values above safe limits, while the spinach also remained a useful dietary source of sulfur, calcium, and magnesium.",
+    "methodology": "A controlled pot experiment was conducted using spinach grown in farm soil and industrially contaminated soil. Heavy metals (Fe, Mn, Cu, Zn, Cr, Pb) were measured in aqueous extracts of spinach leaves and roots using atomic absorption spectrophotometry, and major nutrient accumulation patterns were compared between plant parts and soil sources. Human health risk was assessed for adult male and female consumers using calculated target hazard quotient (THQ) values based on spinach consumption.",
+    "statistical_analysis": {
+      "methods": [
+        "Target Hazard Quotient (THQ)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Atomic absorption spectrophotometer (AAS)"
+      ]
+    },
+    "findings": [
+      "Spinach grown in both farm and industrially contaminated soils accumulated chromium at levels high enough to pose potential health concerns, with higher risk associated with industrially contaminated soil.",
+      "The accumulation order of heavy metals in leaves was Fe > Zn > Cr > Mn > Cu > Pb in industrial soil and Fe > Mn > Cr > Zn > Cu > Pb in farm soil; major nutrients accumulated as K > S > Ca > Mg > P in industrial soil and S > K > Ca > Mg > P in farm soil.",
+      "Chromium THQ exceeded 1 for both sexes in both soil types, with female consumers showing greater vulnerability than males; THQ values were highest for spinach from industrially contaminated soil."
+    ],
+    "research_gaps": [
+      "The study was based on a pot experiment, so field-scale validation under real agricultural conditions is needed before broad risk conclusions are applied.",
+      "Health risk assessment focused on adult male and female consumers only, leaving uncertainty for children, elderly populations, and households with different spinach consumption rates.",
+      "The abstract does not report soil physicochemical drivers, chromium speciation, or remediation treatments, limiting understanding of why chromium uptake was high and how it could be reduced."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid spinach-and-soil heavy metal screening service and test kit focused on chromium risk for peri-urban vegetable farms near industrial areas, allowing growers and buyers to identify unsafe lots before harvest or sale.",
+        "target_customers": "Peri-urban spinach growers, wholesale vegetable aggregators, municipal food safety authorities, supermarket sourcing teams, and NGOs working on safe food systems",
+        "revenue_model": "Per-test kit sales, lab confirmation fees, and B2B screening contracts with buyers and regulators",
+        "tech_stack_needed": "Portable field sampling tools, AAS-linked lab workflow, sample tracking software, contamination threshold database, and reporting dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A soil-to-crop contamination risk assessment and safe-cropping advisory service for farms near industrial belts, including crop suitability recommendations, harvest restrictions, and mitigation guidance.",
+        "target_customers": "Commercial vegetable farms, contract growers, industrial estate-adjacent landowners, local agricultural extension providers, and development agencies",
+        "revenue_model": "Consulting fees, annual monitoring contracts, and training packages",
+        "tech_stack_needed": "Soil and plant testing protocols, AAS lab access, risk assessment calculators using THQ, field data collection tools, and advisory report templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A contamination compliance platform for fresh produce supply chains that tracks soil test results, crop-specific uptake risk, and consumer safety thresholds for leafy vegetables sourced from industrially exposed regions.",
+        "target_customers": "Food processors, supermarket chains, export-oriented produce suppliers, certification bodies, and municipal regulators",
+        "revenue_model": "Subscription licensing, enterprise onboarding fees, and premium analytics modules",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile data entry app, lab integration, threshold rule engine, and audit trail features",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farmer and extension training program on safe vegetable production in contaminated soils, emphasizing chromium risk in leafy vegetables and crop/soil management strategies to reduce uptake.",
+        "target_customers": "Government extension services, NGOs, farmer cooperatives, and agribusiness input distributors",
+        "revenue_model": "Training fees, institutional contracts, and donor-funded implementation",
+        "tech_stack_needed": "Training curriculum, field demonstration kits, printed and mobile advisory materials, and basic contamination testing support",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Spinach and leafy vegetable farmers operating near industrial zones or wastewater-affected areas",
+      "Fresh produce buyers, wholesalers, and supermarkets that need food safety screening for local vegetables",
+      "Public-sector agriculture, food safety, and environmental regulators responsible for contaminated land and market surveillance"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to turn the chromium-focused crop safety findings into a spinach/leafy-vegetable contamination testing and advisory service for farms near industrial areas. By combining AAS-based lab testing with THQ-based risk reports and safe-cropping recommendations, the research can be commercialized as a practical compliance and decision-support offering for growers, buyers, and regulators.",
+    "bangladesh_context": "The study is highly relevant to Bangladesh because peri-urban vegetable production often occurs near industrial clusters where soil contamination can enter the food chain. A chromium screening and advisory business would fit Bangladesh's need for safer domestic vegetable markets, stronger monitoring around industrial belts, and better protection of vulnerable consumers, especially women identified here as facing higher estimated risk.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:49.809220+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2047732683",
+    "title": "Effects of Tillage and Different Thicknesses of Water Hyacinth Mulch on",
+    "year": 2012,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v4i2.10126",
+    "citations": 0,
+    "authors": [
+      "M. M. Kabir",
+      "MA Rahim",
+      "HF El Taj",
+      "DAN Majumder",
+      "Shreef Mahmood"
+    ],
+    "keywords": [
+      "Mulch",
+      "Hyacinth",
+      "Tillage",
+      "Yield (engineering)",
+      "Mathematics",
+      "Plastic mulch",
+      "Bulb",
+      "Conventional tillage",
+      "Agronomy",
+      "Environmental science",
+      "Horticulture",
+      "Biology",
+      "Physics"
+    ],
+    "summary": "This study evaluated how tillage practice and different thicknesses of water hyacinth mulch affect garlic growth, bulb yield, and farm profitability. The best-performing treatment was zero tillage combined with 10 cm mulch, which produced the highest bulb yield (9.92 t/ha) and the highest benefit-cost ratio (2.89), while zero tillage without mulch gave the lowest yield.",
+    "methodology": "The research used a comparative agronomic field experiment assessing garlic growth parameters, bulb yield, and economic returns under combinations of tillage systems and varying water hyacinth mulch thicknesses. Treatments included zero tillage and conventional tillage with different mulch depths, followed by yield measurement and economic analysis of production cost and benefit-cost ratio.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Garlic growth parameters and bulb yield differed significantly across the mulch-thickness and tillage treatments.",
+      "Zero tillage combined with 10 cm thick water hyacinth mulch produced the highest garlic yield at 9.92 t/ha.",
+      "The highest production cost occurred under 12 cm mulch with conventional tillage, but the highest benefit-cost ratio (2.89) was achieved with zero tillage plus 10 cm mulch."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate the duration, location-specific environmental conditions, or whether results were validated across multiple seasons or sites.",
+      "The study appears focused on yield and basic economic return, with limited information on soil health effects, moisture retention dynamics, weed suppression, or labor trade-offs over time.",
+      "There is no evidence in the abstract of comparison with alternative organic mulches, mechanized application methods, or supply-chain feasibility for large-scale water hyacinth mulch use."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Processed water hyacinth mulch products standardized at agronomically effective thickness recommendations for garlic and other spice/vegetable crops, marketed as a low-cost weed-suppressing and moisture-conserving organic mulch for conservation agriculture.",
+        "target_customers": "Garlic growers, smallholder vegetable farmers, spice producers, and agro-input dealers in Bangladesh",
+        "revenue_model": "Product sale through bale or compressed-pack mulch units via dealer networks and direct farm supply",
+        "tech_stack_needed": "Water hyacinth collection system, drying and sanitization process, shredding/compression equipment, packaging, field-use guidelines",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm advisory service for zero-tillage and organic mulching adoption, helping growers optimize mulch thickness, input costs, and expected returns for garlic cultivation.",
+        "target_customers": "Commercial garlic farms, farmer cooperatives, NGO-led agriculture programs, and extension agencies",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, and training package fees",
+        "tech_stack_needed": "Agronomy protocols, cost-benefit calculators, field training materials, demonstration plots",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on farmer training modules on converting invasive water hyacinth into productive mulch for zero-tillage garlic systems, including application thickness and profitability benchmarking.",
+        "target_customers": "Department of Agricultural Extension programs, NGOs, farmer groups, rural development projects",
+        "revenue_model": "Institutional training contracts, donor-funded program delivery, certification fees",
+        "tech_stack_needed": "Curriculum, demonstration farms, printed/mobile extension content, economic decision-support templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A simple crop economics decision-support platform that recommends tillage-mulch combinations and estimates yield and benefit-cost ratio for garlic production under local conditions.",
+        "target_customers": "Agri-input companies, extension services, commercial growers, and digital agriculture startups",
+        "revenue_model": "Subscription licensing for institutions and per-farmer advisory bundles",
+        "tech_stack_needed": "Web/mobile app, agronomic rules engine, localized crop budget database, advisory dashboard",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale garlic farmers seeking higher yields with lower tillage costs",
+      "Agricultural extension agencies and NGOs promoting conservation agriculture and low-cost soil management practices",
+      "Agri-input processors or rural enterprises interested in converting water hyacinth biomass into marketable farm inputs"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to convert the validated zero-tillage plus 10 cm water hyacinth mulch practice into a standardized mulch input package bundled with application guidance and farm economics support for garlic growers. Pilot distribution through farmer cooperatives and extension programs could quickly test product-market fit and scale through agro-dealer channels.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because water hyacinth is widely available as an invasive aquatic biomass and garlic is an important high-value crop for smallholders. A commercial mulch product or advisory service based on this practice could reduce tillage costs, improve profitability, and align with Bangladesh's need for low-cost, locally sourced sustainable agriculture inputs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:49.809242+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4392711895",
+    "title": "Effect of Gamma Irradiation on Embryogenic Calli of Rice and Subsequent Shoot and Regeneration",
+    "year": 2024,
+    "journal": "Bangladesh Journal of Nuclear Agriculture",
+    "doi": "https://doi.org/10.3329/bjnag.v37i2.71778",
+    "citations": 2,
+    "authors": [
+      "Md. Moshiul Islam",
+      "Mst. Arjina Akter",
+      "MKA Nadim",
+      "MS Reza",
+      "MI Uddin",
+      "F Khatun"
+    ],
+    "keywords": [
+      "Regeneration (biology)",
+      "Shoot",
+      "Gamma irradiation",
+      "Horticulture",
+      "Irradiation",
+      "Biology",
+      "Rice plant",
+      "Botany",
+      "Physics"
+    ],
+    "summary": "This study evaluated how low-dose gamma irradiation affects callus induction, shoot regeneration, root formation, and plantlet recovery in two rice varieties, Binadhan-13 and BR5, using embryogenic calli under light and dark incubation. The results showed that dark incubation improved callus induction, Binadhan-13 performed better overall than BR5, and 4 Gy was the most favorable irradiation dose for shoot and root regeneration among the irradiated treatments, while higher doses reduced regeneration performance.",
+    "methodology": "The researchers conducted an in vitro tissue culture experiment at the Tissue Culture Laboratory of the Biotechnology Division, Bangladesh Institute of Nuclear Agriculture (BINA), from May 2021 to January 2022. Embryogenic calli were induced from two rice varieties (Binadhan-13 and BR5/Dulabhog), exposed to low doses of 60Co gamma irradiation (4, 6, and 8 Gy), and incubated under two conditions (light and dark). The study then assessed callus induction, shoot regeneration, root induction, plantlet formation, and successful transfer of regenerated plantlets to soil in pots.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "in vitro tissue culture",
+        "60Co gamma ray"
+      ]
+    },
+    "findings": [
+      "Dark incubation produced higher callus induction (77.14%) than light incubation (67.14%) at 21 days.",
+      "Binadhan-13 showed stronger callus induction and regeneration performance than BR5 across treatments.",
+      "Among irradiated treatments, 4 Gy gave the best shoot regeneration and root induction, while regeneration declined as gamma dose increased to 6 and 8 Gy."
+    ],
+    "research_gaps": [
+      "The study only tested two rice varieties, limiting generalizability across broader indica or Bangladeshi rice germplasm.",
+      "Only low gamma doses (4, 6, and 8 Gy) were evaluated, so the optimal dose range and threshold for mutation versus regeneration damage remain unresolved.",
+      "The work focused on in vitro regeneration and pot transfer, but did not assess field performance, trait stability, mutation outcomes, yield, or stress tolerance in subsequent generations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A standardized rice mutation-breeding tissue culture kit and protocol package optimized for low-dose gamma irradiation of embryogenic calli, targeted at crop research labs and public breeding institutes seeking faster varietal improvement workflows.",
+        "target_customers": "Bangladesh agricultural research institutes, university plant biotechnology labs, nuclear agriculture programs, and rice breeding centers in South Asia",
+        "revenue_model": "Product sale for media/protocol kits plus paid technical support and annual lab service contracts",
+        "tech_stack_needed": "Tissue culture media formulations, SOPs for embryogenic callus induction, irradiation dose-planning guides, growth room/incubation setup, regeneration scoring templates, and pot acclimatization protocols",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A mutation breeding and regeneration optimization service for rice breeders that designs irradiation dose-response experiments and variety-specific regeneration pipelines using 60Co gamma ray protocols.",
+        "target_customers": "Public rice breeding programs, seed companies, agricultural universities, and government crop improvement agencies",
+        "revenue_model": "Consulting fee per project, contract research, and training workshop fees",
+        "tech_stack_needed": "Plant tissue culture lab, irradiation facility access, regeneration analytics templates, experimental design expertise, and greenhouse acclimatization capability",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on certification training in nuclear-assisted plant tissue culture and rice regeneration for laboratory technicians and breeders, focused on callus induction, low-dose gamma treatment, and plantlet recovery.",
+        "target_customers": "BINA staff, university students, private seed company technicians, and government extension-linked breeding personnel in Bangladesh",
+        "revenue_model": "Course fees, institutional training contracts, and sponsored capacity-building programs",
+        "tech_stack_needed": "Training curriculum, tissue culture consumables, irradiation facility demonstrations, visual SOPs, and regeneration monitoring tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensing of improved rice mutant lines developed using the reported regeneration protocol, especially if future breeding work converts regenerated irradiated lines into high-yielding or stress-tolerant varieties.",
+        "target_customers": "Seed companies, public breeding agencies, and regional varietal dissemination programs",
+        "revenue_model": "Licensing fees, royalty on seed sales, and breeder seed distribution agreements",
+        "tech_stack_needed": "Mutation breeding pipeline, varietal evaluation trials, trait screening, seed multiplication system, and plant variety protection support",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Public-sector rice breeding institutes in Bangladesh working on mutation breeding and varietal development",
+      "University and government plant biotechnology laboratories needing reproducible rice tissue culture and regeneration protocols",
+      "Private seed companies seeking pre-breeding tools to generate novel rice variability for future cultivar pipelines"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert this protocol into a standardized service or kit for rice mutation breeding, using Binadhan-13-like high-responding genotypes and 4 Gy irradiation as a starting optimization point. With follow-on validation in field trials, the protocol can feed a pipeline that produces licensable mutant rice lines or paid regeneration/irradiation services for breeding programs.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because rice is the country's core staple crop and BINA already provides institutional infrastructure for nuclear-assisted crop improvement. A commercially packaged regeneration and mutation-breeding service could support faster development of locally adapted rice varieties for Bangladeshi seed systems and public breeding programs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:49.846369+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2053008859",
+    "title": "Analysis of Farmers’ Perception and Decision on Soil Management in Relation to Climate Change",
+    "year": 2015,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v6i2.22124",
+    "citations": 1,
+    "authors": [
+      "MS Hossen",
+      "MAH Mozumder",
+      "MN Islam"
+    ],
+    "keywords": [
+      "Relation (database)",
+      "Perception",
+      "Climate change",
+      "Environmental resource management",
+      "Business",
+      "Environmental science",
+      "Environmental planning",
+      "Psychology",
+      "Computer science",
+      "Ecology",
+      "Biology"
+    ],
+    "summary": "This study examined how farmers in Ludhua village, Senbagh upazila, Noakhali perceive climate change and whether they understand soil carbon sequestration-related soil management practices. It found that most farmers recognized climate change impacts and already used practices such as crop rotation, irrigation, fertilization, composting, and residue management that can improve soil organic carbon, even though a majority lacked explicit knowledge of soil carbon and soil carbon sequestration concepts.",
+    "methodology": "The research used a field-based survey design conducted from November 2012 to February 2013 in Ludhua village under Senbagh upazila of Noakhali district, Bangladesh. Data were collected from 94 randomly selected farmers to assess perceptions of climate change, beliefs about causes of extreme events, awareness of soil carbon sequestration, and adoption of soil management practices such as organic farming, crop residue use, composting, crop rotation, irrigation, and fertilization.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "A large majority of farmers (77%) perceived that climate has changed, and 69.5% specifically reported increasing temperature.",
+      "While 57.2% of farmers had no idea about soil carbon and soil carbon sequestration, many were already applying practices supportive of soil organic carbon improvement, including crop rotation (90.3%), irrigation (98.96%), and fertilization (96.8%).",
+      "Farmers showed strong recognition of soil health benefits from organic inputs: 94.7% believed organic farming improves soil health, 86.1% understood crop residue as important, and 53.2% identified composting as a way to increase soil organic matter."
+    ],
+    "research_gaps": [
+      "The study measures perception and self-reported practice adoption but does not quantify actual changes in soil organic carbon or carbon sequestration outcomes in the field.",
+      "The sample is limited to 94 farmers in a single village of Noakhali, which restricts generalizability across Bangladesh's diverse agroecological zones.",
+      "The analysis does not examine socioeconomic, educational, landholding, or extension-service factors that may influence awareness of soil carbon sequestration and adoption of improved soil management."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A farmer training and extension package on climate-smart soil management that converts existing practices such as composting, residue retention, and crop rotation into explicit soil carbon sequestration strategies, with simple Bengali modules and demonstration plots.",
+        "target_customers": "Department of Agricultural Extension field programs, NGOs working with smallholder farmers, farmer cooperatives in coastal and delta districts of Bangladesh",
+        "revenue_model": "Institutional training contracts, per-farmer enrollment fees through NGO programs, donor-funded extension packages",
+        "tech_stack_needed": "Localized training curriculum, printed guides, SMS or voice-based advisory content, demonstration plot monitoring tools, basic farmer data collection system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali mobile advisory app that helps smallholders choose soil management actions for crop yield and soil health under changing climate, including residue management, composting, crop rotation planning, and irrigation/fertilization guidance.",
+        "target_customers": "Smallholder crop farmers in Bangladesh, agri-input retailers bundling advisory services, agricultural NGOs",
+        "revenue_model": "Freemium subscription, B2B licensing to NGOs and agri-input companies, embedded advertising or lead generation for farm inputs",
+        "tech_stack_needed": "Android app, farmer advisory database, localized weather integration, rules-based recommendation engine, offline functionality, voice interface for low-literacy users",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A soil carbon and climate-smart agriculture advisory service for development agencies and public programs that designs adoption campaigns based on farmer perception gaps and existing practices.",
+        "target_customers": "Government agriculture departments, climate adaptation projects, international development agencies, NGOs implementing resilience programs in Bangladesh",
+        "revenue_model": "Project-based consulting fees, monitoring and evaluation contracts, training and implementation retainers",
+        "tech_stack_needed": "Survey instruments, farmer segmentation analytics, training content, field enumerator tools, dashboard for adoption tracking",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized farmer perception and soil management assessment toolkit for researchers and implementers to quickly diagnose climate awareness, SCS knowledge, and management practice adoption across districts.",
+        "target_customers": "Agricultural universities, research institutes, NGOs, donor-funded agriculture projects in South Asia",
+        "revenue_model": "Tool licensing, training workshops, paid survey deployment services",
+        "tech_stack_needed": "Digital survey platform, analytics dashboard, multilingual questionnaire templates, reporting engine",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder crop farmers in climate-vulnerable districts of Bangladesh who already use basic soil management practices but lack formal knowledge of soil carbon sequestration",
+      "Agricultural extension agencies and NGO-led farmer support programs seeking scalable climate-smart soil management training tools",
+      "Development partners and research organizations designing adaptation, soil health, and sustainable agriculture interventions in Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the study's insight—farmers already practice soil-improving behaviors without understanding SCS—into a targeted extension product that teaches the carbon and productivity benefits of composting, residue retention, and crop rotation. This can be commercialized first as a training and advisory service for NGOs and government programs, then digitized into a Bengali mobile advisory platform for scale.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because agriculture remains climate-sensitive and many smallholders already use management practices that can be reframed as climate-smart soil strategies. In Bangladesh's extension-driven farm support market, there is a clear opportunity to improve resilience and soil health by linking farmer perception, practical training, and locally adapted advisory services in districts exposed to floods, cyclones, and temperature stress.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:49.901964+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4403566516",
+    "title": "Phosphate Sorption Characteristics in Some Soils of Ganges Tidal Floodplains",
+    "year": 2024,
+    "journal": "Asian Journal of Soil Science and Plant Nutrition",
+    "doi": "https://doi.org/10.9734/ajsspn/2024/v10i4404",
+    "citations": 1,
+    "authors": [
+      "Tithi Sarker",
+      "Jannatun Nayeema",
+      "Joy Sarker",
+      "Mst. Jannatul Ferdous",
+      "Mst. Bushra Fatema",
+      "Md. Sadiqul Amin"
+    ],
+    "keywords": [
+      "Floodplain",
+      "Sorption",
+      "Phosphate",
+      "Soil water",
+      "Environmental science",
+      "Hydrology (agriculture)",
+      "Environmental chemistry",
+      "Geology",
+      "Soil science",
+      "Chemistry",
+      "Geotechnical engineering",
+      "Ecology",
+      "Biology",
+      "Adsorption"
+    ],
+    "summary": "This study evaluated how strongly four representative soils from Bangladesh's Ganges tidal floodplain retain added phosphorus, with the aim of understanding phosphorus availability in rice-vegetable production systems. Laboratory adsorption tests showed soil-specific differences in phosphate sorption, and overall the Langmuir isotherm fit the data better than Freundlich or Temkin, indicating relatively uniform sorption behavior as soil surfaces became saturated.",
+    "methodology": "The research used a laboratory adsorption experiment on four soil series—Bajoa, Dumuria, Jhalakati, and Ghior—collected from the Ganges tidal floodplain in Bangladesh. Selected physical and chemical soil properties were measured in triplicate using standard methods, and phosphorus adsorption behavior was evaluated by fitting the experimental data to Freundlich, Langmuir, and Temkin adsorption isotherm models.",
+    "statistical_analysis": {
+      "methods": [
+        "Freundlich adsorption isotherm",
+        "Langmuir adsorption isotherm",
+        "Temkin adsorption isotherm"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Phosphate sorption capacity differed among the four floodplain soils, showing clear soil-series-specific behavior.",
+      "Jhalakati soil showed the highest phosphate sorption under the Freundlich model, Bajoa under the Langmuir model, and Dumuria under the Temkin model.",
+      "Across the tested soils, the Langmuir equation provided the best overall fit to phosphorus adsorption data, suggesting relatively constant sorption affinity with increasing surface saturation."
+    ],
+    "research_gaps": [
+      "The study was limited to four soil series and may not capture the full spatial variability of phosphorus sorption across the wider Ganges tidal floodplain.",
+      "Results are based on laboratory adsorption experiments rather than field trials, so translation to crop phosphorus uptake and fertilizer response under real farming conditions remains uncertain.",
+      "The abstract does not report detailed mechanistic links between sorption behavior and specific soil properties such as clay mineralogy, iron/aluminum oxides, salinity, pH, or organic matter."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A soil phosphorus management advisory service for rice-vegetable farmers in tidal floodplain areas that uses soil-series-specific sorption behavior to recommend optimized phosphate fertilizer doses and timing.",
+        "target_customers": "Commercial rice-vegetable growers, agricultural input dealers, and agronomy service providers in coastal and tidal floodplain districts of Bangladesh",
+        "revenue_model": "Per-farm advisory fee, seasonal consulting contracts, and B2B partnerships with fertilizer distributors",
+        "tech_stack_needed": "Soil sampling workflow, lab phosphorus sorption testing, soil classification database, fertilizer recommendation engine, agronomist dashboard, mobile reporting tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A soil sorption database and decision-support dataset mapping phosphorus retention characteristics of Bangladesh floodplain soils for use by fertilizer companies, NGOs, and agricultural planners.",
+        "target_customers": "Fertilizer manufacturers, government agricultural extension agencies, NGOs, and agricultural researchers in Bangladesh",
+        "revenue_model": "Annual data licensing, institutional subscriptions, and custom analytics projects",
+        "tech_stack_needed": "Georeferenced soil database, adsorption isotherm parameter repository, GIS integration, API access, cloud database infrastructure",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A fertilizer recommendation platform that predicts phosphorus fixation risk by soil series and generates site-specific P application plans for rice-vegetable systems in floodplain environments.",
+        "target_customers": "Agri-retail chains, crop advisory startups, cooperatives, and larger commercial farms in Bangladesh",
+        "revenue_model": "Subscription pricing for agribusiness clients, per-recommendation fee, and enterprise licensing",
+        "tech_stack_needed": "Web platform, soil-type classification module, adsorption model engine based on Langmuir parameters, farmer data input interface, reporting dashboard",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A professional training package for extension officers and fertilizer retailers on interpreting phosphorus sorption behavior and reducing over-application in floodplain soils.",
+        "target_customers": "Department of Agricultural Extension staff, NGO field agronomists, private fertilizer retailers, and lead farmers",
+        "revenue_model": "Training fees, institutional contracts, and certification program charges",
+        "tech_stack_needed": "Curriculum materials, soil test interpretation guides, case-study database, digital learning modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rice-vegetable farmers operating on Ganges tidal floodplain soils in southwestern Bangladesh",
+      "Fertilizer companies and agri-input dealers seeking more precise phosphorus recommendation tools for floodplain markets",
+      "Government extension services, NGOs, and development programs focused on nutrient management and sustainable intensification in coastal Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct product path is to convert the soil-series-specific phosphate sorption findings into a phosphorus recommendation service or software tool for rice-vegetable systems in the Ganges tidal floodplain. This would start with expanded field validation, calibration of Langmuir-based recommendation rules by soil type, and packaging into advisory reports or a subscription decision-support platform for farmers and input providers.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because the Ganges tidal floodplain supports intensive rice-vegetable cultivation where inefficient phosphorus use can raise costs and lower nutrient-use efficiency. Soil-specific fertilizer guidance could help Bangladeshi farmers and extension services reduce excess phosphate application, improve yields, and support more efficient nutrient management in coastal and floodplain agriculture.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:50.034327+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2898578287",
+    "title": "Methane emission patterns from different rice genotypes under irrigated rice culture",
+    "year": 2018,
+    "journal": "Fundamental and applied agriculture",
+    "doi": "https://doi.org/10.5455/faa.10569",
+    "citations": 2,
+    "authors": [
+      "M. Rafiqul Islam",
+      "Imran Ahammad Siddique",
+      "Md. Haidar Ali",
+      "Md. Rafiqul Islam",
+      "Abdullah Al Mahmud"
+    ],
+    "keywords": [
+      "Genotype",
+      "Methane",
+      "Agronomy",
+      "Biology",
+      "Environmental science",
+      "Gene",
+      "Ecology",
+      "Genetics"
+    ],
+    "summary": "This study evaluated eight irrigated rice genotypes to identify varieties that can reduce methane emissions without sacrificing grain yield. Methane release varied strongly by growth stage and genotype, with emissions peaking around tillering to flowering; although some low-emission varieties had poor yield, BINA dhan-17 and several improved genotypes showed lower yield-scaled methane emissions, suggesting genotype choice can help balance climate and food-security goals.",
+    "methodology": "A field experiment was conducted under irrigated rice culture using eight rice genotypes. Methane emissions were monitored across rice growth stages using a manually operated closed chamber technique following standard guidelines, and CH4 concentrations in collected air samples were quantified by gas chromatography. The study compared cumulative methane emissions, temporal emission peaks by genotype duration class, grain yield, and yield-scaled methane emission, and examined relationships between methane emission and plant traits including root biomass, above-ground biomass, and growth duration.",
+    "statistical_analysis": {
+      "methods": [
+        "correlation"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "manual operated closed chamber technique",
+        "gas chromatography"
+      ]
+    },
+    "findings": [
+      "Methane emissions ranged from 43.6 to 579.2 mg CH4 m-2 d-1 across growth stages, with higher emissions from maximum tillering to flowering and peak fluxes at 67 DAT in short-duration genotypes and 84 DAT in long-duration genotypes.",
+      "Root biomass and growth duration were significantly positively correlated with methane emission (p < 0.01), while above-ground biomass showed no significant effect.",
+      "BRRI dhan29 had the highest cumulative methane emission at 257.6 kg CH4 ha-1 with 6.55 t ha-1 yield, while Kheyaliboro had the lowest cumulative emission at 158.9 kg CH4 ha-1 but poor yield; yield-scaled methane emission ranked best to worst as BINA dhan-17, BRRI dhan55, BRRI dhan28, BINA dhan-10, BRRI dhan29, BINA dhan-6, BR16, and Kheyaliboro, with 14-45% reduction attributable to genotype choice."
+    ],
+    "research_gaps": [
+      "The study was limited to eight genotypes under irrigated conditions and does not establish whether the same emission patterns hold across broader germplasm, seasons, soils, or agroecological zones.",
+      "Methane was the focal outcome; other key climate and sustainability metrics such as nitrous oxide emissions, total greenhouse gas balance, water productivity, and farmer profitability were not assessed.",
+      "The work identifies genotype-level differences and correlations with root biomass and duration, but does not resolve the physiological or genetic mechanisms needed for breeding low-methane, high-yield varieties."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial seed positioning and climate-smart varietal packages centered on low yield-scaled methane rice genotypes such as BINA dhan-17 for irrigated boro systems, marketed as a dual-benefit option for yield and lower climate footprint.",
+        "target_customers": "Irrigated rice farmers in Bangladesh, seed companies, BRRI/BINA-linked seed multipliers, and climate-smart agriculture programs",
+        "revenue_model": "Seed sales, premium certified seed pricing, and bundled agronomic advisory fees",
+        "tech_stack_needed": "Seed multiplication system, varietal performance database, printed/mobile agronomy guides, basic emissions benchmarking data",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A rice methane benchmarking service that compares genotypes on cumulative and yield-scaled methane emissions for research institutes, carbon-project developers, and sustainable procurement programs.",
+        "target_customers": "Rice breeders, agricultural research institutes, carbon market project developers, sustainability teams in rice value chains",
+        "revenue_model": "Data licensing, contract benchmarking studies, and annual subscription access to genotype performance datasets",
+        "tech_stack_needed": "Field emissions database, analytics dashboard, chamber-based sampling protocols, gas chromatography access, reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Advisory service for government and development projects to design low-emission rice varietal recommendations using yield-scaled methane as a decision metric rather than emissions alone.",
+        "target_customers": "Ministry of Agriculture programs, NGOs, donor-funded climate-smart agriculture projects, extension agencies",
+        "revenue_model": "Consulting fees, project-based contracts, training workshops",
+        "tech_stack_needed": "Decision-support framework, varietal trial data, emissions measurement protocols, extension content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized field methane phenotyping kit and protocol package for rice breeding programs to screen varieties for low methane emission and yield-scaled performance.",
+        "target_customers": "Rice breeding stations, agricultural universities, public-sector research labs, private seed breeders",
+        "revenue_model": "Product sale, training fee, service and maintenance contracts",
+        "tech_stack_needed": "Closed chamber hardware, sample collection accessories, calibration standards, gas chromatography service linkage, data sheets/software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Irrigated boro rice farmers in Bangladesh seeking high-yield varieties with lower climate footprint",
+      "Public and private rice seed producers looking to differentiate climate-smart rice varieties",
+      "Agricultural research institutes and breeding programs screening rice genotypes for low methane and high yield performance"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified low yield-scaled methane genotypes into a climate-smart seed product and advisory package for irrigated rice farmers. Parallel validation across major rice-growing zones in Bangladesh could support varietal branding, extension uptake, and eventual use in low-emission rice certification or carbon-accounting programs.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because irrigated boro rice is a major contributor to national food security and also a likely source of methane emissions under flooded conditions. Using genotype selection to reduce yield-scaled methane fits Bangladesh's need to increase rice productivity while responding to climate mitigation pressures and sustainability-focused agricultural policy.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:50.120524+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3008021893",
+    "title": "Soil Microbial Status and Methane Emission under Waste Materials Application in Rice Paddy Field",
+    "year": 2019,
+    "journal": "International Journal of Environmental Sciences & Natural Resources",
+    "doi": "https://doi.org/10.19080/ijesnr.2019.18.555977",
+    "citations": 1,
+    "authors": [
+      "Rehana Khatun"
+    ],
+    "keywords": [
+      "Paddy field",
+      "Methane",
+      "Environmental science",
+      "Waste management",
+      "Environmental chemistry",
+      "Environmental engineering",
+      "Agronomy",
+      "Chemistry",
+      "Engineering",
+      "Biology"
+    ],
+    "summary": "This field study examined how different decomposed waste materials combined with chemical fertilizer affect soil microbial communities and methane emissions in a Boro rice paddy in Bangladesh. Using a replicated randomized field trial, the research compared farm waste, kitchen waste, and municipal solid waste amendments against unfertilized and chemical-fertilizer controls to assess post-harvest bacterial, fungal, and nematode populations alongside CH4 emission outcomes.",
+    "methodology": "A field experiment was conducted during the Boro rice season (December 2015 to April 2016) at the Environmental Science Field Laboratory of Bangladesh Agricultural University, Mymensingh, Bangladesh. The study used five treatments: no fertilizer control, 100% chemical fertilizer, 50% well-decomposed farm waste plus 50% chemical fertilizer, 50% well-decomposed kitchen waste plus 50% chemical fertilizer, and 50% well-decomposed municipal solid waste plus 50% chemical fertilizer. The experiment was arranged in a randomized complete block design with three replications. Post-harvest soil samples were used to count populations of bacteria, fungi, and nematodes, and methane emission was monitored as an outcome variable in the rice paddy system.",
+    "statistical_analysis": {
+      "methods": [
+        "randomized complete block design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The study established a comparative field framework for evaluating how decomposed organic waste amendments combined with chemical fertilizer influence methane emission in irrigated Boro rice paddies.",
+      "Post-harvest soil microbial status was assessed through counts of bacteria, fungi, and nematodes, indicating that the research focused on biological changes in soil linked to waste-material application.",
+      "Farm waste, kitchen waste, and municipal solid waste were each tested as partial substitutes for chemical fertilizer, showing practical interest in integrated nutrient management using recycled waste streams in rice systems."
+    ],
+    "research_gaps": [
+      "The abstract does not report quantitative methane emission results or microbial count outcomes, limiting interpretation of treatment effectiveness.",
+      "The study covers only one season and one experimental site, so long-term effects and performance across different soils and agroecological zones remain unclear.",
+      "No information is provided on waste characterization, pathogen/heavy metal risks in municipal solid waste, or economic feasibility for farmer adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Produce and sell standardized, well-decomposed rice-safe organic fertilizer blends made from farm, kitchen, or screened municipal organic waste for partial substitution of chemical fertilizer in paddy cultivation, positioned as a soil-health and low-emission input.",
+        "target_customers": "Boro rice farmers, farmer cooperatives, input dealers, and commercial compost distributors in Bangladesh",
+        "revenue_model": "Product sale through dealer networks, bulk contracts with cooperatives, and premium pricing for quality-certified compost blends",
+        "tech_stack_needed": "Composting infrastructure, feedstock sorting and contamination screening, moisture and maturity testing, packaging, field validation data, and basic traceability system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer farm nutrient-management advisory services that help rice growers replace part of synthetic fertilizer use with locally available decomposed waste materials while monitoring likely methane implications and soil biological health.",
+        "target_customers": "Large rice farms, agricultural extension projects, NGOs, and local government agriculture programs in Bangladesh",
+        "revenue_model": "Consulting fees, seasonal advisory contracts, and training-based service packages",
+        "tech_stack_needed": "Field sampling protocols, soil testing partnerships, treatment recommendation engine, mobile data collection, and farmer reporting dashboards",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Develop a practical training and certification program on safe decomposition and agronomic use of farm, kitchen, and municipal organic waste for rice production, emphasizing contamination control and field application methods.",
+        "target_customers": "Municipal waste managers, compost entrepreneurs, agricultural extension officers, and rice farmer groups",
+        "revenue_model": "Training fees, institutional contracts, certification charges, and donor-supported capacity-building programs",
+        "tech_stack_needed": "Curriculum content, demonstration plots, training materials, compost quality protocols, and simple mobile learning tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Build a field data service that benchmarks soil microbial indicators and fertilizer-waste treatment performance in rice paddies for compost producers and agricultural programs seeking evidence-based product positioning.",
+        "target_customers": "Compost manufacturers, agricultural research organizations, NGOs, and sustainability programs in rice value chains",
+        "revenue_model": "Data subscription, custom field trial contracts, and reporting fees",
+        "tech_stack_needed": "Field trial database, lab partnerships for microbial counts, emissions measurement capability, analytics dashboard, and geotagged farm records",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Boro rice farmers in Bangladesh seeking lower-cost alternatives to full chemical fertilizer dependence",
+      "Compost and organic input manufacturers using farm waste, kitchen waste, or municipal organic waste as feedstock",
+      "Municipal authorities and waste-management operators looking for productive agricultural reuse pathways for organic solid waste"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the tested waste-fertilizer combinations into a standardized compost-based paddy input product validated through multi-location trials for yield, methane reduction, and soil microbial benefits. Pairing the product with farmer training and compost quality certification would make it commercially credible and scalable in Bangladesh.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because Boro rice is a major irrigated crop and the country faces both fertilizer cost pressure and growing municipal and household organic waste streams. A safe waste-to-compost pathway for paddy fields could support sustainable intensification, but adoption will depend on contamination control, extension support, and alignment with local agricultural and waste-management practices.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:50.284883+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2006888424",
+    "title": "Efficacy of Monsoon Rainfall in Salt Leaching through a Field Soil after Wheat Cultivation under Saline Water Irrigation",
+    "year": 2013,
+    "journal": "Environment Control in Biology",
+    "doi": "https://doi.org/10.2525/ecb.51.35",
+    "citations": 4,
+    "authors": [
+      "M. A. Mojid",
+      "Taposh K. ACHARJEE"
+    ],
+    "keywords": [
+      "Salinity",
+      "Soil salinity",
+      "Leaching (pedology)",
+      "Leaching model",
+      "Irrigation",
+      "Saline water",
+      "Soil water",
+      "Agronomy",
+      "Environmental science",
+      "Soil horizon",
+      "Soil science",
+      "Chemistry",
+      "Biology",
+      "Ecology"
+    ],
+    "summary": "This study examined how effectively monsoon rainfall removes salts from agricultural soil after wheat cultivation when the field had been irrigated with increasingly saline water. It found that rainfall nearly cleared accumulated salts from the top 0-20 cm soil layer, but could not fully remove salt from the full 0-60 cm root zone, especially in lower layers, meaning saline irrigation at 4-13 dS m−1 caused net salt accumulation despite substantial seasonal rainfall.",
+    "methodology": "A replicated field experiment was conducted after wheat cultivation using five irrigation-induced soil salinity treatments created with fresh water and synthetic saline water made by dissolving NaCl in borehole water. Soil samples were collected from 0-20, 20-40, and 40-60 cm layers at roughly 15-day intervals during the rainy season (April-September 2011), and electrical conductivity of saturation extracts and soil pH were measured to track rainfall-driven salt leaching through the soil profile.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "electrical conductivity (EC) measurement on saturation extracts",
+        "soil pH measurement",
+        "synthetic saline water prepared with sodium chloride (NaCl)"
+      ]
+    },
+    "findings": [
+      "Monsoon rainfall leached accumulated salt almost completely from the top 0-20 cm soil layer across all treatments by the end of the rainy season.",
+      "Salt moved downward from the upper layer and temporarily increased salinity in the 20-40 cm and 40-60 cm layers before partial leaching occurred.",
+      "Even with 1673 mm of rainfall, salinity in the bottom layer of saline irrigation treatments did not return to pre-irrigation non-saline levels, indicating net salt accumulation in the root zone under irrigation water of 4-13 dS m−1.",
+      "Salt removal was fastest early in the leaching period, despite lower rainfall amount and frequency, and slowed later as soil salt concentration declined.",
+      "The rate of salt removal was inversely related to salt concentration dynamics in the soil profile, with highly saline soils showing rapid initial EC reduction."
+    ],
+    "research_gaps": [
+      "The study covered only one rainy season after one wheat crop cycle, so long-term multi-year salt balance and carryover effects on subsequent crops remain unresolved.",
+      "It focused on EC and pH changes but did not quantify crop yield impacts, economic thresholds, or management trade-offs for farmers using saline irrigation.",
+      "The experiment used synthetic NaCl-based saline water, which may not fully represent the mixed ionic composition and sodicity risks of real canal, groundwater, or coastal saline irrigation sources."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A salinity-risk decision support platform that predicts whether monsoon rainfall will adequately leach salts from different soil depths after saline irrigation and recommends crop-specific irrigation and leaching schedules.",
+        "target_customers": "Commercial farms, irrigation scheme managers, agricultural input companies, and government extension agencies in salt-affected regions",
+        "revenue_model": "Annual subscription by farm or district, enterprise licenses for agribusiness and government programs",
+        "tech_stack_needed": "Soil EC database, rainfall data integration, field sampling workflow, salinity-leaching model, dashboard, mobile advisory interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A field salinity auditing and irrigation management service that measures soil-profile EC before and after monsoon, identifies hidden subsoil salt buildup, and prescribes drainage, crop rotation, and irrigation-water blending strategies.",
+        "target_customers": "Medium to large farms, agricultural development projects, water-user associations, and coastal irrigation programs",
+        "revenue_model": "Per-field assessment fee, seasonal service contracts, advisory retainers",
+        "tech_stack_needed": "Portable EC and pH meters, soil sampling kits, field data capture app, salinity interpretation protocols",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost soil-profile salinity monitoring kit with depth-specific probes or guided sampling tools to detect when surface leaching masks persistent root-zone salinity after the rainy season.",
+        "target_customers": "Soil testing labs, extension departments, research institutes, and progressive farmers in saline-prone areas",
+        "revenue_model": "Device sales, maintenance, calibration services, bundled seasonal monitoring plans",
+        "tech_stack_needed": "EC sensors or portable conductivity meter, depth sampling accessories, calibration standards, mobile logging app",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A training program for extension officers and irrigation advisers on interpreting monsoon leaching effectiveness, subsoil salinity persistence, and safe use of marginal-quality irrigation water for wheat and other dry-season crops.",
+        "target_customers": "Government agricultural extension systems, NGOs, donor-funded climate adaptation projects, and agronomy service providers",
+        "revenue_model": "Training fees, institutional contracts, certification programs",
+        "tech_stack_needed": "Curriculum, demonstration plots, soil testing kits, advisory manuals, e-learning modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Coastal and inland farmers using brackish or marginal groundwater for dry-season wheat and other field crops",
+      "Government agricultural extension and irrigation departments managing salinity-prone production zones",
+      "Soil testing laboratories, agronomy consultants, and NGO-led climate-resilient agriculture programs"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest path is to convert the observed soil-depth-specific leaching behavior into a salinity advisory tool that combines irrigation water EC, soil-layer sampling, and monsoon rainfall data to predict residual root-zone salinity after the rainy season. This can be commercialized first as a consulting and monitoring service, then scaled into a subscription decision-support platform for farmers and extension agencies.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh, where dry-season agriculture in coastal and salinity-affected areas often relies on brackish groundwater or surface water and farmers may assume monsoon rainfall fully resets soil salinity. The study shows that subsoil salinity can persist despite heavy monsoon rains, creating demand for better irrigation-water management, soil monitoring, and extension support within Bangladesh's climate-vulnerable farming systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:52.161316+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4411901703",
+    "title": "The allelopathic effects of Eleocharis atropurpurea and Fimbristylis dichotoma on weed management of Aman rice",
+    "year": 2025,
+    "journal": "Journal of the Sylhet Agricultural University",
+    "doi": "https://doi.org/10.3329/jsau.v11i1.82685",
+    "citations": 0,
+    "authors": [
+      "MS Islam",
+      "Rayhan Ahammed",
+      "Md. Liton Mia"
+    ],
+    "keywords": [
+      "Allelopathy",
+      "Weed",
+      "Agronomy",
+      "Weed control",
+      "Biology",
+      "Chemistry",
+      "Germination"
+    ],
+    "summary": "This study evaluated whether residues of two allelopathic sedge species, Eleocharis atropurpurea and Fimbristylis dichotoma, can suppress weeds in Aman rice as a biological alternative to chemical weed control. In a field trial with five residue-management treatments and three rice varieties, higher residue application rates reduced weed density and weed dry weight, with the study recommending 3.0 t ha-1 residue application for more sustainable weed management.",
+    "methodology": "The research used a field experiment conducted from July to December 2019 at the Agronomy Field Laboratory of Bangladesh Agricultural University, Mymensingh. The trial tested five weed-management treatments based on residues of Eleocharis atropurpurea and Fimbristylis dichotoma (no residues, 1.0 t ha-1, 2.0 t ha-1, 3.0 t ha-1, and farmers' practice) across three Aman rice varieties: BRRI dhan34, Nizershail, and Kalozira. Weed response was assessed through field measurements of weed density and weed dry weight.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Residues of Eleocharis atropurpurea and Fimbristylis dichotoma suppressed weed growth in Aman rice relative to the no-residue treatment.",
+      "The highest weed pressure was observed in BRRI dhan34 under the no-residue treatment, where shama weed density reached 15.98 and weed dry weight reached 12.35 g.",
+      "The lowest reported weed burden occurred under farmers' practice, and the authors recommend higher residue application rates, especially 3.0 t ha-1, as a sustainable weed-control option."
+    ],
+    "research_gaps": [
+      "The abstract reports weed suppression outcomes but does not provide rice yield, grain quality, or profitability data needed to judge farm-level adoption potential.",
+      "The active allelochemicals released from Eleocharis atropurpurea and Fimbristylis dichotoma were not identified or chemically characterized in the abstract.",
+      "The study appears limited to one location and one season, leaving uncertainty about performance across Bangladesh's diverse agroecological zones, weed communities, and residue availability conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a standardized bioherbicidal mulch or chopped residue product made from Eleocharis atropurpurea and Fimbristylis dichotoma for Aman rice farmers seeking to reduce herbicide use while controlling common paddy weeds.",
+        "target_customers": "Aman rice farmers in Bangladesh, farmer cooperatives, organic rice producers, and input dealers serving smallholder paddy systems",
+        "revenue_model": "Product sale through agro-input retailers and cooperatives, with premium pricing for organic or low-chemical production systems",
+        "tech_stack_needed": "Biomass collection and drying system, residue processing and pelletizing or baling equipment, formulation standardization, packaging, agronomic application guidelines",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer integrated weed-management advisory services that incorporate allelopathic residue use, residue-rate recommendations, and variety-specific weed suppression strategies for Aman rice farms.",
+        "target_customers": "Commercial rice farms, NGO-led climate-smart agriculture programs, agricultural extension projects, and contract farming operators in Bangladesh",
+        "revenue_model": "Consulting fees, seasonal advisory contracts, and training package sales",
+        "tech_stack_needed": "Field agronomy protocols, decision-support tools, training materials, demonstration plots, simple mobile advisory interface",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer training and extension package on producing, handling, and applying allelopathic plant residues as a low-chemical weed-control method in transplanted Aman rice.",
+        "target_customers": "Department of Agricultural Extension field staff, NGOs, farmer field schools, and producer groups in rice-growing districts",
+        "revenue_model": "Training fees, institutional contracts, and donor-funded extension delivery",
+        "tech_stack_needed": "Localized training curriculum, printed and digital extension content, demonstration trials, monitoring templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Build a residue-screening platform for agricultural researchers and agri-input companies to test allelopathic biomass sources and optimal rates for weed suppression in rice and other crops.",
+        "target_customers": "Agricultural universities, public research institutes, bio-input startups, and seed or crop-protection companies",
+        "revenue_model": "Contract research, screening service fees, and collaborative R&D agreements",
+        "tech_stack_needed": "Controlled field and pot trial protocols, biomass processing setup, weed assessment tools, chemical analysis capability for allelochemical profiling",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder Aman rice farmers in Bangladesh who want lower-cost and lower-chemical weed control options",
+      "Organic and low-residue rice producers targeting premium or health-conscious markets",
+      "Agricultural extension agencies, NGOs, and development programs promoting sustainable rice intensification"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the tested plant residues into a standardized field-applied bioherbicidal mulch product, then validate performance against common herbicide programs across multiple Aman rice zones in Bangladesh. If multi-location trials confirm reliable weed suppression without yield penalties, the product can be commercialized through agro-input dealers and extension-linked farmer groups.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because Aman rice is a major seasonal crop and farmers face rising concerns over herbicide cost, misuse, and environmental exposure. A locally sourced allelopathic weed-management product or service could fit Bangladesh's push toward safer, more sustainable rice production, especially if aligned with public extension and smallholder-focused input distribution.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:16:53.287242+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2014835248",
+    "title": "Effect of Bulking Materials on Composting of Layer Litter",
+    "year": 2015,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v6i1.22054",
+    "citations": 2,
+    "authors": [
+      "F Alam",
+      "MA Hashem",
+      "MM Rahman",
+      "SEM Rahman",
+      "MM Hossain",
+      "Z Rahman"
+    ],
+    "keywords": [
+      "Litter",
+      "Compost",
+      "Straw",
+      "Animal science",
+      "Chemistry",
+      "Agronomy",
+      "Biology"
+    ],
+    "summary": "This study evaluated whether poultry layer litter can be composted effectively with different bulking materials and compared the resulting nutrient quality over time. Among five anaerobic under-soil-surface composting treatments, mixing layer litter with crop residues performed best around 20 days, showing comparatively favorable dry matter, crude protein, ash, pH, and C/N ratio characteristics.",
+    "methodology": "An experimental composting study was conducted using five treatments: layer litter alone, and layer litter mixed separately with straw, tree leaves, crop residues, or saw dust. Composting was done anaerobically under the soil surface, and samples were collected at 0, 10, 20, and 30 days for proximate analysis and measurement of pH and C/N ratio.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "proximate analysis"
+      ]
+    },
+    "findings": [
+      "Layer litter composted with crop residues (T4) showed the strongest overall performance at 20 days, including the highest dry matter (51.5%), crude protein (19.5%), and ash content (18.5%).",
+      "Straw-amended compost (T2) produced the highest crude fiber values during composting, including 22.2% at 10 days and 18.0% at 20 days.",
+      "pH initially decreased during the first 10 days and then increased, while C/N ratios increased across all treatments, with the highest C/N ratio at 30 days observed in the crop residue treatment (27.9)."
+    ],
+    "research_gaps": [
+      "The study covered only a 30-day composting period, limiting understanding of longer-term compost maturity, stabilization, and field performance.",
+      "No plant growth, soil fertility, pathogen reduction, or crop-yield validation was reported, so agronomic effectiveness and biosafety remain uncertain.",
+      "The experiment did not report economic analysis, scalability, or operational comparisons for farm-level adoption of different bulking materials."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A standardized poultry litter compost product formulated with crop residues and marketed to vegetable growers, rice farmers, and peri-urban horticulture producers as a lower-cost organic fertilizer alternative.",
+        "target_customers": "Poultry farms with litter disposal needs, crop farmers in Bangladesh, horticulture nurseries, and organic input dealers",
+        "revenue_model": "Product sale through bagged compost, bulk farm-gate sales, and dealer distribution margins",
+        "tech_stack_needed": "Composting pits or trench systems, feedstock mixing protocols, moisture and pH monitoring tools, sieving and bagging equipment, quality testing for proximate composition and C/N ratio",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A farm waste management advisory service that helps poultry operators convert layer litter and locally available crop residues into marketable compost using optimized 20-day processing protocols.",
+        "target_customers": "Commercial layer farms, small and medium poultry enterprises, agricultural cooperatives, and NGOs supporting circular agriculture",
+        "revenue_model": "Consulting fees, training contracts, and recurring technical support retainers",
+        "tech_stack_needed": "Standard operating procedures, lab testing access, on-farm monitoring checklists, mobile reporting tools, and training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical composting training program for poultry farmers and extension workers focused on using crop residues as bulking material to improve litter valorization and reduce unmanaged waste.",
+        "target_customers": "Department of Agricultural Extension-linked trainers, poultry producer groups, rural NGOs, and local government agricultural support programs",
+        "revenue_model": "Per-trainee fees, institutional training contracts, and donor-funded capacity-building programs",
+        "tech_stack_needed": "Demonstration units, printed and digital SOPs, basic compost testing kits, and trainer certification materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and semi-commercial poultry layer farms in Bangladesh needing safe litter disposal and value-added waste conversion",
+      "Smallholder and medium-scale crop farmers seeking affordable organic fertilizer inputs made from local biomass",
+      "Agricultural input retailers, cooperatives, and NGOs promoting integrated nutrient management and circular farming"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest pathway is to convert the crop-residue-plus-layer-litter treatment into a standardized compost production protocol, then validate it through field trials and quality certification for sale as an organic fertilizer product. A pilot with poultry farms and nearby crop producers could quickly test commercial viability using locally available residues and simple anaerobic composting infrastructure.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because the country has dense poultry production and abundant crop residues, creating strong potential for low-cost circular fertilizer businesses. It also addresses practical manure management challenges while supporting organic soil amendment demand in crop farming systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:18:04.765084+00:00"
+  }
+]

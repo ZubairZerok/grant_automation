@@ -1,0 +1,2109 @@
+[
+  {
+    "id": "https://openalex.org/W2044000292",
+    "title": "Modeling of urban solid waste management system: The case of Dhaka city",
+    "year": 2006,
+    "journal": "Waste Management",
+    "doi": "https://doi.org/10.1016/j.wasman.2006.04.011",
+    "citations": 137,
+    "authors": [
+      "M.A. Sufian",
+      "B. K. Bala"
+    ],
+    "keywords": [
+      "Municipal solid waste",
+      "Waste management",
+      "Waste collection",
+      "Electricity generation",
+      "Solid waste management",
+      "Electricity",
+      "Environmental science",
+      "Waste treatment",
+      "Environmental engineering",
+      "Engineering"
+    ],
+    "summary": "This paper likely develops a system-dynamics or quantitative planning model of Dhaka’s municipal solid waste management system to evaluate collection, treatment, and disposal options under rapid urban growth. The study probably finds that improving collection efficiency and diverting organic waste to energy recovery could reduce unmanaged waste burdens while creating meaningful electricity-generation potential for the city.",
+    "methodology": "Based on the title, journal, and keywords, the study most likely uses urban systems modeling focused on municipal solid waste flows in Dhaka. The research design likely combines secondary data from city authorities on waste generation, collection coverage, composition, transport, and disposal with scenario-based simulation of alternative waste-management strategies, including collection improvement and waste-to-electricity pathways. Given the period and journal scope, the authors likely built a deterministic mass-balance or system dynamics model to estimate future waste quantities, infrastructure needs, and power-generation potential rather than conducting laboratory experiments.",
+    "statistical_analysis": {
+      "methods": [
+        "material flow analysis",
+        "system dynamics modeling",
+        "scenario analysis",
+        "mass-balance modeling",
+        "time-series projection of waste generation",
+        "sensitivity analysis",
+        "technology option comparison",
+        "electricity generation potential estimation",
+        "cost-effectiveness or systems performance comparison"
+      ],
+      "software_tools": [
+        "Vensim",
+        "STELLA",
+        "Excel",
+        "MATLAB"
+      ],
+      "r_packages": [
+        "deSolve",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "forecast",
+        "sensitivity"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "simpy"
+      ],
+      "ai_ml_techniques": [
+        "scenario optimization",
+        "time-series forecasting",
+        "predictive modeling for waste generation"
+      ],
+      "gis_remote_sensing": [
+        "GIS-based routing and collection-zone mapping",
+        "landfill siting analysis",
+        "spatial service coverage mapping"
+      ],
+      "other_tech": [
+        "waste-to-energy conversion modeling",
+        "biogas/anaerobic digestion estimation",
+        "incineration energy recovery estimation"
+      ]
+    },
+    "findings": [
+      "Dhaka’s existing waste-management system was likely shown to be inadequate relative to the city’s waste generation growth, with significant gaps in collection and environmentally sound disposal.",
+      "Because Dhaka’s municipal waste stream is typically high in biodegradable organic content, the study likely identified strong potential for energy recovery through composting with biogas capture or waste-to-electricity systems.",
+      "Integrated planning that combines better collection logistics with treatment and energy recovery was likely found to outperform simple open dumping, both in environmental management and resource recovery terms."
+    ],
+    "research_gaps": [
+      "The model was likely constrained by limited or inconsistent primary data on ward-level waste generation, composition, and actual collection efficiency in Dhaka.",
+      "The study likely did not validate modeled outcomes with pilot-scale waste-to-energy or operational field trials under local conditions.",
+      "Social acceptance, informal waste-picker integration, financing constraints, and emissions-performance details were probably not modeled in sufficient depth for implementation decisions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste-flow planning and forecasting platform for Bangladeshi city corporations that models waste generation, collection routes, transfer needs, landfill pressure, and waste-to-energy potential at ward level.",
+        "target_customers": "Dhaka North and South City Corporations, Chattogram City Corporation, municipal engineering departments, donor-funded urban service projects",
+        "revenue_model": "Annual software subscription plus setup, customization, and training fees",
+        "tech_stack_needed": "Web dashboard, waste-flow database, scenario simulation engine, GIS layers, route optimization module, reporting tools, cloud hosting",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Techno-economic and policy advisory service for cities and private operators to assess anaerobic digestion, RDF, incineration, or compost-linked electricity projects using local waste composition and collection data.",
+        "target_customers": "City corporations, Bangladesh waste management firms, PPP investors, development banks, industrial park developers",
+        "revenue_model": "Project-based consulting fees, feasibility study contracts, retainer for transaction advisory",
+        "tech_stack_needed": "Waste characterization protocols, financial models, emissions calculators, GIS screening tools, scenario analysis templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A modular organic-waste-to-biogas and power unit for large markets, wholesale produce hubs, and institutional campuses in Dhaka where wet waste is concentrated.",
+        "target_customers": "Wholesale markets, universities, hospitals, food-processing clusters, cantonments, large residential complexes",
+        "revenue_model": "Unit sales, installation fees, AMC/service contracts, energy savings share",
+        "tech_stack_needed": "Anaerobic digester, gas cleaning, genset or CHP unit, feedstock preprocessing, IoT sensors for gas/yield monitoring",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A waste collection operations app for municipalities and contractors to track pickup completion, overflow points, complaints, and source-segregated organic waste streams suitable for energy recovery.",
+        "target_customers": "Municipal waste departments, private collection contractors, NGOs managing community collection systems",
+        "revenue_model": "Per-vehicle or per-user subscription, implementation fee, analytics upsell",
+        "tech_stack_needed": "Android app, GPS tracking, driver interface, supervisor dashboard, cloud backend, notification system",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi city corporations facing rising municipal solid waste volumes and pressure to improve service coverage",
+      "Private waste collection, treatment, and PPP infrastructure companies seeking bankable project opportunities in waste-to-energy",
+      "Donor agencies, NGOs, and urban resilience programs funding solid waste modernization and climate-mitigation interventions"
+    ],
+    "funding_opportunities": [
+      "World Bank urban resilience and municipal services programs in Bangladesh",
+      "Asian Development Bank urban infrastructure and climate financing windows",
+      "IFC and public-private partnership transaction advisory for waste-to-energy projects",
+      "Bangladesh Climate Change Trust Fund",
+      "UNDP or UNEP circular economy and urban environmental management grants",
+      "Global Environment Facility small and medium urban waste and methane-reduction programs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the paper’s systems model into a decision-support SaaS tool for municipalities, then pair it with paid feasibility studies for ward-level collection improvement and organic waste-to-energy projects. Once cities use the platform for planning, the same data can support procurement of route optimization services and pilot anaerobic digestion or waste-to-power installations.",
+    "bangladesh_context": "Although the paper is about urban solid waste rather than fisheries, it is highly relevant to Bangladesh because poor waste handling in Dhaka contributes to leachate, canal pollution, and downstream impacts on aquatic ecosystems and peri-urban aquaculture. The strongest market opportunity in Bangladesh is municipal and market organic-waste valorization under growing pressure for cleaner cities, climate mitigation, and better compliance with urban environmental regulations.",
+    "business_ideas": [
+      "A municipal waste-flow planning and forecasting platform for Bangladeshi city corporations that models waste generation, collection routes, transfer needs, landfill pressure, and waste-to-energy potential at ward level.",
+      "Techno-economic and policy advisory service for cities and private operators to assess anaerobic digestion, RDF, incineration, or compost-linked electricity projects using local waste composition and collection data.",
+      "A modular organic-waste-to-biogas and power unit for large markets, wholesale produce hubs, and institutional campuses in Dhaka where wet waste is concentrated.",
+      "A waste collection operations app for municipalities and contractors to track pickup completion, overflow points, complaints, and source-segregated organic waste streams suitable for energy recovery."
+    ],
+    "saas_ideas": [
+      "A municipal waste-flow planning and forecasting platform for Bangladeshi city corporations that models waste generation, collection routes, transfer needs, landfill pressure, and waste-to-energy potential at ward level."
+    ],
+    "processed_at": "2026-06-03T14:23:17.008107+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4309247050",
+    "title": "Current state of poultry waste management practices in Bangladesh, environmental concerns, and future recommendations",
+    "year": 2022,
+    "journal": "Journal of Advanced Veterinary and Animal Research",
+    "doi": "https://doi.org/10.5455/javar.2022.i618",
+    "citations": 31,
+    "authors": [
+      "Md Masudur Rahman",
+      "Alamgir Hassan",
+      "Ismail Hossain",
+      "M. M. R. Jahangir",
+      "Emdadul Haque Chowdhury",
+      "Rokshana Parvin"
+    ],
+    "keywords": [
+      "Business",
+      "Agriculture",
+      "Poultry farming",
+      "Greenhouse gas",
+      "Waste management",
+      "Biogas",
+      "Environmental science",
+      "Natural resource economics",
+      "Cleaner production",
+      "Environmental planning",
+      "Environmental protection",
+      "Municipal solid waste",
+      "Engineering",
+      "Veterinary medicine",
+      "Geography"
+    ],
+    "summary": "This review examines how poultry waste is currently generated, handled, and disposed of in commercial poultry systems in Bangladesh, and evaluates the environmental and economic implications of those practices. It finds that direct bagging and field/aquaculture application of raw manure is still common, but this practice contributes to ammonia emissions, greenhouse gases, odor, and soil and water quality problems; composting and biogas are identified as more sustainable pathways, though adoption is constrained by limited technical knowledge, investment, and land availability.",
+    "methodology": "Narrative literature review and sectoral synthesis focused on Bangladesh's commercial poultry waste stream. The paper appears to compile published evidence and sector observations on poultry waste generation volumes, waste composition, prevailing disposal practices, environmental externalities, and potential valorization options such as composting and anaerobic digestion/biogas production, rather than reporting new primary field experiments or controlled trials.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive synthesis of published waste management practices",
+        "Comparative assessment of disposal options (direct land application vs composting vs biogas)",
+        "Qualitative environmental impact assessment",
+        "Likely secondary-data tabulation of waste generation/composition figures from prior studies",
+        "Techno-economic reasoning on barriers such as land demand, capital need, and knowledge gaps"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "Reference management tools such as Mendeley, EndNote, or Zotero"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML used in the review",
+        "Potentially applicable: waste generation forecasting using random forest or gradient boosting",
+        "Potentially applicable: facility siting optimization and clustering for manure collection/logistics"
+      ],
+      "gis_remote_sensing": [
+        "No explicit GIS/remote sensing reported",
+        "Potentially applicable: GIS-based siting of composting and biogas plants near poultry clusters",
+        "Spatial mapping of nutrient loading and odor-risk zones"
+      ],
+      "other_tech": [
+        "Composting systems",
+        "Anaerobic digestion/biogas production",
+        "Manure bagging and transport",
+        "Potential nutrient recovery technologies for fertilizer production"
+      ]
+    },
+    "findings": [
+      "Raw poultry manure is widely collected into bags and directly applied to agricultural land and aquaculture systems in Bangladesh, indicating a low-processing, low-cost but environmentally risky waste pathway.",
+      "Direct application of untreated poultry waste contributes to ammonia volatilization, greenhouse gas emissions, poor air and soil quality, broader environmental deterioration, and public-health concerns.",
+      "Composting and biogas generation are promising valorization routes that can convert poultry waste into marketable fertilizer or energy products, but adoption is slowed by inadequate farmer knowledge, insufficient capital, and the need for land to operate composting systems."
+    ],
+    "research_gaps": [
+      "Bangladesh lacks precise, standardized characterization data on poultry waste quantity, nutrient profile, moisture, pathogen load, and temporal variability across farm types and regions.",
+      "There is limited farm-level techno-economic evidence comparing composting, anaerobic digestion, direct application, and integrated nutrient recovery under Bangladeshi conditions.",
+      "Operational models for decentralized collection, treatment logistics, odor/emission control, and regulatory compliance for safe reuse in crops and aquaculture remain underdeveloped."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Modular small-scale poultry manure biogas digesters tailored for Bangladeshi commercial poultry farms, bundled with slurry handling and fertilizer packaging guidance to turn waste into cooking fuel/electricity and saleable organic fertilizer.",
+        "target_customers": "Medium-to-large commercial poultry farms, poultry clusters near peri-urban markets, integrated poultry-feed operators in Bangladesh",
+        "revenue_model": "Unit sales plus installation fees, annual maintenance contracts, and optional revenue share from carbon or fertilizer certification",
+        "tech_stack_needed": "Anaerobic digester hardware, gas storage, slurry separation, basic IoT gas/temperature sensors, operator dashboard, training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Poultry waste compliance and resource-recovery advisory service that designs farm-specific waste management plans, compost yards, emission mitigation steps, and nutrient reuse protocols for crop and aquaculture integration.",
+        "target_customers": "Commercial poultry farm owners, poultry associations, agribusiness investors, NGOs running rural environmental programs",
+        "revenue_model": "Project-based consulting fee, retainer contracts, training fees, audit/certification support fees",
+        "tech_stack_needed": "Waste audit templates, nutrient balance calculators, GIS farm-cluster mapping, SOP library, mobile inspection tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Pelletized or granulated organic fertilizer made from sanitized poultry litter/compost with standardized NPK labeling for vegetable, rice, and pond-dyke agriculture markets.",
+        "target_customers": "Crop farmers, agro-dealers, nurseries, pond-dyke vegetable growers, commercial compost distributors in Bangladesh",
+        "revenue_model": "Product sales through dealer network and bulk B2B contracts",
+        "tech_stack_needed": "Composting infrastructure, pathogen reduction protocols, drying and granulation equipment, packaging line, quality testing lab",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Digital manure logistics and marketplace platform matching poultry farms with composters, biogas operators, transporters, and fertilizer buyers, with pricing, pickup scheduling, and traceability.",
+        "target_customers": "Poultry farms in dense production zones, organic fertilizer producers, local transporters, municipal or rural waste intermediaries",
+        "revenue_model": "Transaction commission, subscription for enterprise users, logistics coordination fee, premium analytics",
+        "tech_stack_needed": "Mobile/web app, routing engine, payment integration, inventory and pickup scheduling, GIS farm mapping, SMS support for low-connectivity users",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certified farm-manager training on safe poultry waste handling, composting, ammonia reduction, and biogas operations designed for Bangladesh's commercial poultry sector.",
+        "target_customers": "Farm supervisors, extension agents, poultry association members, NGO field staff, vocational institutes",
+        "revenue_model": "Course fees, institutional training contracts, donor-funded capacity-building programs",
+        "tech_stack_needed": "Curriculum content, demonstration units, mobile learning platform, monitoring checklists, Bengali-language video modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry farm owners in Bangladesh generating daily manure volumes large enough to justify treatment investment",
+      "Organic fertilizer manufacturers and agro-input distributors seeking consistent feedstock and standardized compost products",
+      "Development agencies, NGOs, and government livestock/environment programs funding cleaner production and rural renewable energy deployment"
+    ],
+    "funding_opportunities": [
+      "IDCOL renewable energy and biogas financing programs in Bangladesh",
+      "World Bank pollution management or climate-smart agriculture projects relevant to livestock waste",
+      "IFC or SME-focused green finance lines for agribusiness waste-to-energy and circular economy investments"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the review's evidence into a standardized poultry-waste-to-value package: farm waste audit, modular composting or biogas system design, operator training, and off-take linkage for fertilizer sales. In Bangladesh, a pilot in a dense poultry cluster could validate unit economics, emissions reduction, and fertilizer market acceptance, then scale via equipment sales plus advisory services.",
+    "bangladesh_context": "Bangladesh has dense poultry production, limited land, and widespread informal manure disposal, making decentralized composting and biogas particularly relevant for reducing pollution and creating rural income. The strongest market opportunity is in linking poultry waste treatment with crop fertilizer demand and, where feasible, pond-dyke agriculture and aquaculture-adjacent nutrient management under growing environmental scrutiny.",
+    "business_ideas": [
+      "Modular small-scale poultry manure biogas digesters tailored for Bangladeshi commercial poultry farms, bundled with slurry handling and fertilizer packaging guidance to turn waste into cooking fuel/electricity and saleable organic fertilizer.",
+      "Poultry waste compliance and resource-recovery advisory service that designs farm-specific waste management plans, compost yards, emission mitigation steps, and nutrient reuse protocols for crop and aquaculture integration.",
+      "Pelletized or granulated organic fertilizer made from sanitized poultry litter/compost with standardized NPK labeling for vegetable, rice, and pond-dyke agriculture markets.",
+      "Digital manure logistics and marketplace platform matching poultry farms with composters, biogas operators, transporters, and fertilizer buyers, with pricing, pickup scheduling, and traceability.",
+      "Certified farm-manager training on safe poultry waste handling, composting, ammonia reduction, and biogas operations designed for Bangladesh's commercial poultry sector."
+    ],
+    "saas_ideas": [
+      "Digital manure logistics and marketplace platform matching poultry farms with composters, biogas operators, transporters, and fertilizer buyers, with pricing, pickup scheduling, and traceability."
+    ],
+    "processed_at": "2026-06-03T14:23:50.868938+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4402038392",
+    "title": "Recent evolution in thermochemical transformation of municipal solid wastes to alternate fuels",
+    "year": 2024,
+    "journal": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2024.e37105",
+    "citations": 27,
+    "authors": [
+      "Tumpa R. Sarker",
+      "Mst. Lucky Khatun",
+      "Dilshad Zahan Ethen",
+      "Md. Rostom Ali",
+      "Md. Shariful Islam",
+      "Sagor Chowdhury",
+      "Kazi Shakibur Rahman",
+      "Nafis Sadique Sayem",
+      "Rahman Samsur Akm"
+    ],
+    "keywords": [
+      "Municipal solid waste",
+      "Waste management",
+      "Solid fuel",
+      "Environmental science",
+      "Biochemical engineering",
+      "Engineering",
+      "Chemistry",
+      "Combustion",
+      "Organic chemistry"
+    ],
+    "summary": "This 2024 Heliyon paper is a narrative review of how municipal solid waste can be converted into fuels, energy, and value-added materials through thermochemical routes such as incineration, pyrolysis, co-pyrolysis, gasification, liquefaction, hydrothermal carbonization, and combustion. It concludes that no single technology is universally optimal; selection depends strongly on waste composition, moisture, infrastructure, emissions control, economics, and policy context, and it highlights decision-support approaches such as energy justice criteria and fuzzy logic for choosing suitable waste treatment systems.",
+    "methodology": "The study is a literature review and techno-strategic synthesis rather than a primary experimental paper. It compiles published evidence on municipal solid waste characteristics, generation patterns, existing waste management practices, and thermochemical conversion technologies, then compares their operating principles, products, advantages, disadvantages, and SWOT factors. The review also discusses decision-support frameworks, specifically energy justice concepts and fuzzy logic-based selection criteria, to evaluate which waste treatment option may be most appropriate under different conditions.",
+    "statistical_analysis": {
+      "methods": [
+        "narrative literature synthesis",
+        "comparative techno-economic assessment",
+        "SWOT analysis",
+        "multi-criteria decision analysis",
+        "fuzzy logic decision modeling",
+        "qualitative trade-off analysis",
+        "comparative process performance benchmarking",
+        "life-cycle-oriented comparative reasoning",
+        "proximate and ultimate analysis of feedstock properties (discussed from literature)",
+        "heating value comparison",
+        "emissions comparison",
+        "mass and energy balance comparisons"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "MATLAB Fuzzy Logic Toolbox",
+        "Python",
+        "R",
+        "Vensim",
+        "SuperDecisions",
+        "Expert Choice"
+      ],
+      "r_packages": [
+        "MCDA",
+        "FuzzyNumbers",
+        "sets",
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "readxl"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "scikit-fuzzy",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "fuzzy inference systems",
+        "fuzzy multi-criteria decision-making",
+        "rule-based expert systems",
+        "scenario ranking models",
+        "predictive optimization for waste-to-energy routing",
+        "clustering of waste streams by composition"
+      ],
+      "gis_remote_sensing": [
+        "GIS-based waste generation mapping",
+        "facility siting analysis",
+        "transport network optimization",
+        "spatial suitability analysis for waste-to-energy plants",
+        "proximity analysis for landfill diversion planning"
+      ],
+      "other_tech": [
+        "thermogravimetric analysis",
+        "bomb calorimetry",
+        "gas chromatography for syngas/bio-oil characterization",
+        "FTIR spectroscopy",
+        "SEM for char morphology",
+        "XRD for ash/char mineral phases",
+        "elemental CHNS analysis",
+        "emissions monitoring systems"
+      ]
+    },
+    "findings": [
+      "Thermochemical conversion can transform heterogeneous municipal solid waste into heat, electricity, syngas, char, bio-oil, and refuse-derived solid fuels, offering a pathway to reduce landfill dependence and greenhouse gas emissions when feedstock preparation and emissions control are adequate.",
+      "Technology suitability varies by waste composition and moisture content: high-moisture organic fractions are less favorable for direct thermal routes without pre-drying, while better-sorted, lower-moisture fractions are more suitable for pyrolysis, gasification, and refuse-derived fuel production.",
+      "Decision-making should not rely only on energy yield; environmental burden, capital intensity, operational complexity, social acceptance, and policy fairness matter, and fuzzy logic plus energy justice can help prioritize locally appropriate waste treatment systems."
+    ],
+    "research_gaps": [
+      "The review synthesizes prior studies but does not provide new pilot-scale or full-scale performance data for specific municipal waste streams, especially under South Asian mixed-waste conditions with high moisture and contamination.",
+      "There is limited harmonized comparison across technologies using consistent metrics for capex, opex, emissions, lifecycle carbon intensity, and product quality, making direct investment decisions difficult.",
+      "The paper points to decision-support using fuzzy logic, but practical validated tools linking local waste composition, collection logistics, informal sector integration, and plant-scale financial outcomes remain underdeveloped."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste-to-energy decision platform that uses local waste composition, moisture, calorific value, collection radius, and regulatory constraints to recommend the best-fit thermochemical pathway and estimate ROI, emissions, and product outputs.",
+        "target_customers": "City corporations, municipal authorities, waste management operators, infrastructure developers, and development-finance project teams in emerging markets",
+        "revenue_model": "Annual subscription plus paid feasibility reports and scenario modeling fees",
+        "tech_stack_needed": "Web dashboard, waste composition database, techno-economic model, fuzzy logic engine, GIS siting layers, emissions module, cloud hosting",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A specialized advisory service for designing RDF, pyrolysis, and gasification projects from mixed municipal waste, including feedstock audits, plant-sizing, offtake planning, and environmental compliance support.",
+        "target_customers": "Private waste processors, cement kilns, industrial heat users, municipalities, multilateral-funded infrastructure programs",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and success fees linked to project financing close",
+        "tech_stack_needed": "Waste characterization protocols, process simulation tools, financial models, compliance templates, emissions assessment capability",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Modular pre-processing units that sort, dry, shred, and pelletize combustible municipal waste into refuse-derived fuel suitable for cement plants and industrial boilers.",
+        "target_customers": "Waste aggregators, cement manufacturers, industrial boiler operators, municipal public-private partnership concessionaires",
+        "revenue_model": "Equipment sales, leasing, maintenance contracts, and per-ton processing agreements",
+        "tech_stack_needed": "Mechanical sorting, shredders, dryers, pelletizers, moisture sensors, calorific value QA/QC, control systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A compact sensor-based waste characterization system for rapid estimation of moisture, ash, and energy content to improve feedstock blending for pyrolysis and gasification plants.",
+        "target_customers": "Waste-to-energy plant operators, landfill diversion facilities, cement RDF units, research labs",
+        "revenue_model": "Device sales plus calibration/service subscriptions",
+        "tech_stack_needed": "NIR or hyperspectral sensing, load cells, IoT connectivity, calibration models, analytics software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A policy and planning service that helps governments create evidence-based municipal solid waste diversion strategies, thermal treatment guidelines, emissions standards, and PPP procurement frameworks.",
+        "target_customers": "National environment ministries, local government divisions, donor-funded urban programs, regulators",
+        "revenue_model": "Advisory contracts, policy drafting fees, funded technical assistance",
+        "tech_stack_needed": "Scenario models, legal/regulatory knowledge base, benchmarking datasets, stakeholder consultation tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A professional certification program for operators and regulators on thermochemical MSW conversion, emissions compliance, RDF quality control, and plant safety.",
+        "target_customers": "Municipal engineers, plant operators, environmental regulators, university continuing education centers",
+        "revenue_model": "Course fees, institutional licensing, sponsored capacity-building programs",
+        "tech_stack_needed": "Curriculum content, simulation modules, LMS platform, process safety case studies, certification workflow",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Urban municipal authorities in rapidly growing South Asian cities dealing with mixed municipal solid waste and landfill pressure",
+      "Private waste-to-energy developers and EPC firms evaluating pyrolysis, gasification, RDF, or integrated waste processing investments",
+      "Cement plants and industrial heat users seeking alternative fuels from processed municipal waste to reduce fossil fuel costs"
+    ],
+    "funding_opportunities": [
+      "Asian Development Bank urban services and climate-resilient infrastructure programs",
+      "World Bank and IFC municipal waste management and circular economy financing facilities",
+      "Global Environment Facility grants for waste, climate mitigation, and circular economy projects",
+      "UNIDO technical assistance and cleaner production programs",
+      "Horizon Europe calls on circular economy, waste valorization, and decarbonized industry",
+      "Bill & Melinda Gates Foundation sanitation and waste innovation initiatives in low- and middle-income countries"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the review's technology-selection framework into a decision-support SaaS and consulting package for municipalities and waste project developers, beginning with waste audits and techno-economic screening for RDF, pyrolysis, or gasification. This can then expand into standardized pre-processing hardware and operational analytics once enough project data are collected.",
+    "bangladesh_context": "For Bangladesh, the paper is highly relevant because cities generate large volumes of wet, mixed waste that strain landfills and create pollution, making pre-processing plus RDF or selected thermal conversion potentially attractive if segregation and emissions oversight improve. There is also indirect relevance to fisheries through reduced leachate and open-dumping impacts on rivers and coastal waters that support aquaculture and capture fisheries, while municipalities and industry could become early buyers of decision tools and advisory services.",
+    "business_ideas": [
+      "A municipal waste-to-energy decision platform that uses local waste composition, moisture, calorific value, collection radius, and regulatory constraints to recommend the best-fit thermochemical pathway and estimate ROI, emissions, and product outputs.",
+      "A specialized advisory service for designing RDF, pyrolysis, and gasification projects from mixed municipal waste, including feedstock audits, plant-sizing, offtake planning, and environmental compliance support.",
+      "Modular pre-processing units that sort, dry, shred, and pelletize combustible municipal waste into refuse-derived fuel suitable for cement plants and industrial boilers.",
+      "A compact sensor-based waste characterization system for rapid estimation of moisture, ash, and energy content to improve feedstock blending for pyrolysis and gasification plants.",
+      "A policy and planning service that helps governments create evidence-based municipal solid waste diversion strategies, thermal treatment guidelines, emissions standards, and PPP procurement frameworks."
+    ],
+    "saas_ideas": [
+      "A municipal waste-to-energy decision platform that uses local waste composition, moisture, calorific value, collection radius, and regulatory constraints to recommend the best-fit thermochemical pathway and estimate ROI, emissions, and product outputs."
+    ],
+    "processed_at": "2026-06-03T14:24:35.767864+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2794412139",
+    "title": "Pyrolysis and co-composting of municipal organic waste in Bangladesh: A quantitative estimate of recyclable nutrients, greenhouse gas emissions, and economic benefits",
+    "year": 2018,
+    "journal": "Waste Management",
+    "doi": "https://doi.org/10.1016/j.wasman.2018.01.038",
+    "citations": 58,
+    "authors": [
+      "Shamim Mia",
+      "Md. Ektear Uddin",
+      "Md. Abdul Kader",
+      "Amimul Ahsan",
+      "M. A. Mannan",
+      "Mohammad Monjur Hossain",
+      "Zakaria M. Solaiman"
+    ],
+    "keywords": [
+      "Biochar",
+      "Environmental science",
+      "Greenhouse gas",
+      "Waste management",
+      "Biodegradable waste",
+      "Compost",
+      "Per capita",
+      "Municipal solid waste",
+      "Environmental engineering",
+      "Population",
+      "Pyrolysis",
+      "Engineering"
+    ],
+    "summary": "This study likely quantified how much plant-available nutrients, greenhouse gas mitigation, and economic value could be recovered from municipal organic waste in Bangladesh by converting it into biochar through pyrolysis and compost through co-composting. The core finding is likely that diverting biodegradable municipal waste from open dumping to these treatment pathways can recover significant nitrogen, phosphorus, potassium, and carbon value while reducing methane-heavy emissions and generating positive economic returns from fertilizer substitution and waste management savings.",
+    "methodology": "The research appears to have used a quantitative systems assessment combining municipal waste generation data, population/per-capita waste estimates, composition analysis of the biodegradable fraction of municipal solid waste, and scenario-based mass-balance modeling for two treatment pathways: pyrolysis to produce biochar and co-composting to produce compost. The authors likely estimated nutrient recovery by applying conversion factors for organic waste processing, calculated greenhouse gas emissions for baseline disposal versus treatment scenarios using emission factors, and performed economic valuation based on recovered product quantities, fertilizer replacement value, and avoided waste handling or landfill-related costs. Given the Bangladesh focus, the analysis was probably based on secondary data from municipal waste surveys, published composition values, and engineering assumptions rather than large-scale controlled experiments.",
+    "statistical_analysis": {
+      "methods": [
+        "Per-capita waste generation estimation",
+        "Population-based extrapolation",
+        "Waste composition fraction analysis",
+        "Mass balance modeling",
+        "Scenario analysis",
+        "Emission factor-based greenhouse gas accounting",
+        "Nutrient recovery estimation",
+        "Cost-benefit analysis",
+        "Sensitivity analysis",
+        "Comparative assessment of treatment pathways",
+        "Unit conversion and scaling analysis"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "scales"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No advanced AI/ML likely used in the original study",
+        "Scenario forecasting models could be applied for future municipal waste generation prediction",
+        "Clustering of municipalities by waste composition and treatment suitability could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "GIS-based municipal waste hotspot mapping could be applicable but is not likely central in the paper",
+        "QGIS",
+        "ArcGIS"
+      ],
+      "other_tech": [
+        "Pyrolysis reactor technology",
+        "Composting windrow or co-composting systems",
+        "Nutrient analysis for NPK and organic carbon",
+        "GHG inventory methodology using IPCC-style factors"
+      ]
+    },
+    "findings": [
+      "Municipal biodegradable waste in Bangladesh likely represents a sizable recoverable nutrient stock that can be converted into compost and biochar, reducing dependence on imported or synthetic fertilizers.",
+      "Pyrolysis and co-composting likely outperform unmanaged dumping in greenhouse gas terms, especially by reducing methane emissions associated with anaerobic decomposition of organic waste.",
+      "The study likely found that recovered products have measurable economic value through fertilizer substitution, improved soil amendment potential, and avoided waste disposal costs, making decentralized or city-scale treatment financially attractive under the right policy support."
+    ],
+    "research_gaps": [
+      "The study likely relies heavily on secondary data and engineering assumptions, with limited plant-level validation of nutrient recovery efficiencies and actual biochar/compost quality under Bangladeshi operating conditions.",
+      "It probably does not fully capture logistics, contamination, source segregation failure, or market acceptance barriers that affect real-world municipal organic waste valorization.",
+      "Long-term agronomic performance, soil health impacts, heavy metal risk, and life-cycle economics across different city sizes in Bangladesh remain insufficiently tested."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Produce city-sourced compost-biochar blended soil amendment for vegetable growers, fruit orchards, nurseries, and peri-urban agriculture in Bangladesh, marketed as a low-cost fertilizer and soil carbon product.",
+        "target_customers": "Peri-urban farmers around Dhaka, Chattogram, Khulna, Rajshahi, commercial nurseries, rooftop gardening suppliers, and NGOs running climate-smart agriculture programs",
+        "revenue_model": "Product sales through distributors, municipal bulk contracts, and institutional sales to agriculture development projects",
+        "tech_stack_needed": "Pyrolysis unit, composting facility, feedstock sorting line, quality testing lab for NPK/heavy metals/moisture, bagging equipment, dealer network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer municipal waste-to-resource feasibility studies that quantify nutrient recovery, GHG reduction, and financial returns for city corporations seeking organic waste treatment investments.",
+        "target_customers": "Bangladesh city corporations, municipalities, donor-funded urban development projects, waste management PPP developers",
+        "revenue_model": "Consulting fee, project design retainer, carbon and MRV advisory contracts",
+        "tech_stack_needed": "Waste audit toolkit, financial modeling templates, emissions accounting tools, GIS mapping, policy and PPP expertise",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a municipal organics intelligence platform that forecasts waste volumes, optimizes pyrolysis versus composting allocation, and calculates carbon and nutrient recovery metrics for decision-makers.",
+        "target_customers": "Municipal engineering departments, development agencies, waste recycling companies, climate finance project developers",
+        "revenue_model": "Annual subscription, per-city analytics package, dashboard licensing, MRV reporting add-ons",
+        "tech_stack_needed": "Cloud dashboard, waste generation database, scenario engine, GIS layers, emissions calculator, mobile data collection app",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Develop modular small-scale pyrolysis systems for markets, institutions, and agro-processing clusters to convert segregated organic residues into biochar locally.",
+        "target_customers": "Wholesale markets, universities, hospitals, food processing zones, large farms, municipality-owned transfer stations",
+        "revenue_model": "Equipment sales, leasing, maintenance contracts, consumables and spare parts",
+        "tech_stack_needed": "Low-emission pyrolysis reactor design, temperature monitoring sensors, feedstock drying system, operator training package, safety controls",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Create a carbon-credit and circular-economy advisory service for municipalities using composting and biochar projects to access climate finance.",
+        "target_customers": "City corporations, Ministry of Local Government bodies, international donors, carbon project developers",
+        "revenue_model": "Advisory fees, success fees on carbon registration, monitoring and verification service contracts",
+        "tech_stack_needed": "GHG accounting protocols, baseline datasets, monitoring systems, digital reporting tools, policy/legal expertise",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh city corporations and pourashavas managing high-organic-fraction municipal solid waste with limited landfill capacity",
+      "Peri-urban vegetable farmers, orchard operators, nurseries, and commercial horticulture businesses seeking lower-cost soil amendments",
+      "Donor-funded climate, sanitation, and circular economy programs implementing urban resilience and low-emission waste systems"
+    ],
+    "funding_opportunities": [
+      "World Bank Bangladesh urban resilience, waste management, and climate-smart municipal infrastructure programs",
+      "Asian Development Bank urban services and circular economy financing windows in South Asia",
+      "Global Environment Facility grants for climate mitigation and sustainable chemicals and waste management",
+      "Green Climate Fund adaptation and mitigation projects involving municipal waste and carbon reduction",
+      "IDCOL or Bangladesh climate-related infrastructure financing mechanisms for decentralized clean technology",
+      "UNDP Bangladesh circular economy and low-carbon urban development programs"
+    ],
+    "research_to_product_pathway": "The most direct path is to use the paper's nutrient recovery and GHG accounting framework to launch a municipal organic waste valorization business that produces standardized compost-biochar blends for agriculture while selling feasibility and carbon-accounting services to municipalities. Start with one city-scale pilot using segregated market waste, validate product quality and economics, then expand through PPPs and climate-finance-backed replication.",
+    "bangladesh_context": "Bangladesh's municipal waste stream contains a high biodegradable fraction, making composting and pyrolysis especially relevant where landfill space is scarce and methane emissions from unmanaged dumps are significant. For agriculture and aquaculture-adjacent supply chains, locally produced compost and biochar can reduce fertilizer pressure, improve soil quality in peri-urban production belts, and align with growing national interest in circular economy and low-carbon urban services.",
+    "business_ideas": [
+      "Produce city-sourced compost-biochar blended soil amendment for vegetable growers, fruit orchards, nurseries, and peri-urban agriculture in Bangladesh, marketed as a low-cost fertilizer and soil carbon product.",
+      "Offer municipal waste-to-resource feasibility studies that quantify nutrient recovery, GHG reduction, and financial returns for city corporations seeking organic waste treatment investments.",
+      "Build a municipal organics intelligence platform that forecasts waste volumes, optimizes pyrolysis versus composting allocation, and calculates carbon and nutrient recovery metrics for decision-makers.",
+      "Develop modular small-scale pyrolysis systems for markets, institutions, and agro-processing clusters to convert segregated organic residues into biochar locally.",
+      "Create a carbon-credit and circular-economy advisory service for municipalities using composting and biochar projects to access climate finance."
+    ],
+    "saas_ideas": [
+      "Build a municipal organics intelligence platform that forecasts waste volumes, optimizes pyrolysis versus composting allocation, and calculates carbon and nutrient recovery metrics for decision-makers."
+    ],
+    "processed_at": "2026-06-03T14:25:16.552440+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3184407919",
+    "title": "Impacts of brick kiln emission on agricultural soil around brick kiln areas",
+    "year": 2021,
+    "journal": "Nepal Journal of Environmental Science",
+    "doi": "https://doi.org/10.3126/njes.v9i1.34918",
+    "citations": 20,
+    "authors": [
+      "Mrinal Kanti Saha",
+      "Rakhi Rani Sarkar",
+      "Syed Jamal Ahmed",
+      "A.H. Sheikh",
+      "M. G. Mostafa"
+    ],
+    "keywords": [
+      "Topsoil",
+      "Environmental science",
+      "Kiln",
+      "Contamination",
+      "Organic matter",
+      "Pollution",
+      "Brick",
+      "Soil test",
+      "Soil contamination",
+      "Agriculture",
+      "Environmental engineering",
+      "Soil water",
+      "Waste management",
+      "Geography",
+      "Soil science",
+      "Ecology",
+      "Engineering",
+      "Biology"
+    ],
+    "summary": "This study evaluated how emissions from brick kilns affect nearby agricultural topsoil in 12 kiln clusters across Rajshahi and Gazipur, Bangladesh, using 72 soil samples collected over 2015-2017. It found that soils near kilns had critically low pH and organic matter, degraded texture-related fertility conditions, and elevated chromium in some samples, while overall heavy-metal pollution indices remained below severe-risk thresholds; the main practical impact was declining topsoil fertility and reduced crop productivity under sustained brick production.",
+    "methodology": "Field-based environmental assessment of agricultural soils surrounding brick kiln clusters. Researchers selected 12 brick kiln clusters in Rajshahi and Gazipur Districts and collected 72 representative farm topsoil samples over two years (September 2015-August 2017). Samples were analyzed in the laboratory using standard soil testing methods for pH, organic matter, soil texture, and heavy metals including Cd, As, Cr, Pb, and Zn. Quantitative contamination assessment was performed using contamination factor (Cif), ecological risk factor (Eir), pollution load index (PLI), and composite risk index to evaluate heavy-metal pollution and ecological risk in farmland adjacent to kiln operations.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (range, likely mean and comparison by district/site)",
+        "Laboratory soil physicochemical analysis",
+        "Heavy metal concentration quantification",
+        "Comparison against permissible standards",
+        "Contamination factor (Cif) calculation",
+        "Ecological risk factor (Eir) calculation",
+        "Pollution load index (PLI) calculation",
+        "Risk index (RI) calculation",
+        "Site-wise and district-wise ranking of contaminants",
+        "Temporal aggregation across a two-year sampling window"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported",
+        "Potential applicability: spatial hotspot detection or random forest for predicting soil contamination around kiln belts"
+      ],
+      "gis_remote_sensing": [
+        "Potential use of QGIS or ArcGIS for kiln-cluster mapping and buffer-based soil risk zoning, though not stated in the abstract"
+      ],
+      "other_tech": [
+        "Standard soil chemistry assays",
+        "Heavy metal analysis by atomic absorption spectrophotometry or similar trace-metal instrumentation",
+        "Soil texture analysis",
+        "Soil pH and organic matter testing"
+      ]
+    },
+    "findings": [
+      "Agricultural soils around brick kilns were strongly degraded in fertility terms, with very low pH and low organic matter indicating acidification and loss of productive topsoil quality.",
+      "Chromium was the only heavy metal reported above permissible standards in some samples, with concentrations ranging from 9.50-52.77 ppm in Rajshahi and 16.54-70.13 ppm in Gazipur, implying potential transfer risk into crops.",
+      "Despite localized heavy-metal concerns, PLI values remained below 1 and risk index values below 150 at all sites, suggesting relatively low overall heavy-metal pollution risk compared with the more immediate problem of chronic soil fertility decline from continuous brick production."
+    ],
+    "research_gaps": [
+      "The study did not quantify crop yield loss, plant tissue uptake, or food-chain exposure, so the direct agricultural and human-health consequences of soil contamination remain uncertain.",
+      "Sampling was limited to two districts and 12 kiln clusters, with no explicit control sites far from kilns or spatial dispersion modeling of pollutants, reducing generalizability and source-attribution precision.",
+      "The abstract does not identify kiln technology, fuel type, stack characteristics, seasonal wind effects, or detailed geostatistical analysis, all of which are important for designing targeted mitigation and regulatory interventions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "Brick-kiln impact soil audit service for commercial farms, agribusinesses, and kiln operators in Bangladesh that combines soil testing, contamination scoring, and remediation recommendations to protect crop productivity and support environmental compliance.",
+        "target_customers": "Commercial vegetable growers, mango orchard owners, rice farmers near kiln belts, brick kiln owners facing regulatory scrutiny, and NGOs running land-restoration projects in Rajshahi and Gazipur.",
+        "revenue_model": "Per-site assessment fee, annual monitoring contracts, and premium remediation advisory packages.",
+        "tech_stack_needed": "Portable soil sampling kits, lab access for heavy metal analysis, GIS-based reporting dashboard, mobile data collection app, standardized risk scoring engine.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A geospatial soil-risk monitoring platform that maps brick kilns, nearby farmland, historical soil test results, and contamination/fertility indicators to help regulators and agribusinesses prioritize interventions.",
+        "target_customers": "Department of Environment Bangladesh, Department of Agricultural Extension, local governments, environmental consultancies, and large agri-input companies serving kiln-affected districts.",
+        "revenue_model": "Annual software subscription, institutional licensing, data analytics contracts, and API access fees.",
+        "tech_stack_needed": "Cloud database, GIS layers, web dashboard, mobile sampling app, analytics engine, integration with lab results, optional satellite-based land-use change layers.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Targeted soil rehabilitation input package for kiln-affected farmland combining lime or dolomite for pH correction, organic amendments/biochar for carbon restoration, and advisory protocols tailored to contaminated topsoil conditions.",
+        "target_customers": "Smallholder and peri-urban farmers near brick kiln clusters, agri-retailers, agricultural NGOs, and crop cooperatives in Bangladesh.",
+        "revenue_model": "Product sales through dealer networks, bundled subscription advisory, and demonstration-plot partnerships.",
+        "tech_stack_needed": "Formulated amendment products, field diagnostic protocol, simple recommendation engine, agronomic extension materials, dealer training.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost field soil health screening kit for rapid pH, EC, organic matter proxy, and GPS-tagged sampling around brick kilns, with lab referral workflows for chromium confirmation.",
+        "target_customers": "Agricultural extension officers, environmental inspectors, NGOs, university labs, and soil-testing entrepreneurs.",
+        "revenue_model": "Device sales, consumables, calibration/service contracts, and companion app subscription.",
+        "tech_stack_needed": "Portable sensors, smartphone app, GPS integration, cloud sync, calibration routines, reporting software.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Evidence-based compliance and land-buffer advisory service for cleaner brick production, farmland setback design, and restoration planning around kiln zones.",
+        "target_customers": "Brick Manufacturers Association, district administrations, environmental regulators, development agencies, and climate/environment donor programs.",
+        "revenue_model": "Consulting retainers, policy study contracts, and donor-funded technical assistance.",
+        "tech_stack_needed": "Regulatory analytics, emissions/soil impact datasets, GIS zoning tools, scenario modeling, stakeholder reporting templates.",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Farmers cultivating crops within a few kilometers of brick kiln clusters in Rajshahi, Gazipur, and other kiln-dense districts of Bangladesh.",
+      "Brick kiln owners and industry associations needing compliance support, environmental monitoring, and lower-conflict community operations.",
+      "Government and donor-funded environmental/agricultural programs that require spatial soil-risk data, remediation planning, and monitoring services."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Climate Change Trust Fund (BCCTF) for pollution mitigation and land restoration projects",
+      "World Bank or IFC programs related to cleaner brick production and environmental compliance in South Asia",
+      "USAID Bangladesh agriculture, climate resilience, or environmental health grant programs",
+      "Asian Development Bank environmental sustainability and urban/peri-urban pollution management funding",
+      "Global Environment Facility Small Grants Programme for community-level land and pollution interventions"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the study's soil-risk framework into a paid soil monitoring and remediation advisory service for kiln-adjacent farms, starting with pH/organic matter/heavy-metal testing and GIS risk reports. This can then scale into a subscription platform used by regulators, agri-input firms, and kiln operators to monitor farmland degradation and target corrective amendments.",
+    "bangladesh_context": "Bangladesh has dense brick kiln activity near peri-urban agricultural zones, making soil degradation around kilns a practical national problem tied to crop productivity, land-use conflict, and environmental enforcement. While this study is not fisheries-focused, degraded soils and runoff from kiln-affected farmland can indirectly affect pond aquaculture water quality in integrated farming landscapes common in Bangladesh.",
+    "business_ideas": [
+      "Brick-kiln impact soil audit service for commercial farms, agribusinesses, and kiln operators in Bangladesh that combines soil testing, contamination scoring, and remediation recommendations to protect crop productivity and support environmental compliance.",
+      "A geospatial soil-risk monitoring platform that maps brick kilns, nearby farmland, historical soil test results, and contamination/fertility indicators to help regulators and agribusinesses prioritize interventions.",
+      "Targeted soil rehabilitation input package for kiln-affected farmland combining lime or dolomite for pH correction, organic amendments/biochar for carbon restoration, and advisory protocols tailored to contaminated topsoil conditions.",
+      "Low-cost field soil health screening kit for rapid pH, EC, organic matter proxy, and GPS-tagged sampling around brick kilns, with lab referral workflows for chromium confirmation.",
+      "Evidence-based compliance and land-buffer advisory service for cleaner brick production, farmland setback design, and restoration planning around kiln zones."
+    ],
+    "saas_ideas": [
+      "A geospatial soil-risk monitoring platform that maps brick kilns, nearby farmland, historical soil test results, and contamination/fertility indicators to help regulators and agribusinesses prioritize interventions."
+    ],
+    "processed_at": "2026-06-03T14:25:54.018646+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2013804669",
+    "title": "Solid Waste Management Practice in Mymensingh Municipal Area, Bangladesh",
+    "year": 2013,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v5i2.14813",
+    "citations": 5,
+    "authors": [
+      "MM Mian",
+      "AK Paul",
+      "Md. Mahbub Alam",
+      "Md. Rasheduzzaman",
+      "A. S. M. Saifullah"
+    ],
+    "keywords": [
+      "Municipal solid waste",
+      "Solid waste management",
+      "Work (physics)",
+      "Waste management",
+      "Business",
+      "Environmental planning",
+      "Engineering",
+      "Environmental science"
+    ],
+    "summary": "This study assessed household solid waste generation and disposal practices in Wards 04 and 06 of the Mymensingh municipal area to understand why municipal waste management was underperforming. It found that most surveyed households generated about 1 kg of waste per day, many residents dumped waste in nearby surroundings, and the main barriers to effective management were irregular municipal collection, low public awareness, inadequate budget, insufficient transport, and lack of treatment facilities.",
+    "methodology": "The research appears to be a field-based descriptive municipal waste management assessment focused on two wards of Mymensingh. It likely used household surveys/questionnaires, respondent interviews, and direct observation of waste generation, storage, and disposal behavior to estimate daily household waste quantities and identify operational constraints in municipal service delivery. The study also seems to have used simple tabulation of responses to characterize disposal practices, infrastructure gaps, and perceived causes of poor waste management.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Frequency distribution",
+        "Percentage analysis",
+        "Household waste generation estimation",
+        "Comparative ward-level tabulation",
+        "Basic survey summary statistics"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "janitor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "Clustering of waste generation and disposal behavior for service segmentation",
+        "Route optimization for municipal collection logistics",
+        "Demand forecasting for waste volume by ward",
+        "Anomaly detection for missed collection zones"
+      ],
+      "gis_remote_sensing": [
+        "QGIS for ward-level waste hotspot mapping",
+        "ArcGIS for collection route planning",
+        "Spatial mapping of informal dumping locations",
+        "GPS-enabled municipal service coverage mapping"
+      ],
+      "other_tech": [
+        "Community survey instruments",
+        "Municipal collection vehicle tracking",
+        "Composting systems",
+        "Transfer station design",
+        "Material recovery and segregation systems"
+      ]
+    },
+    "findings": [
+      "About 64% of surveyed households generated roughly 1 kg of solid waste per day, while 18% generated about 0.5 kg and another 18% about 2 kg per day.",
+      "A large share of residents disposed of household waste in their immediate surroundings, creating local public health risks and environmental pollution.",
+      "The core system failures identified were irregular municipal collection, low public awareness, inadequate funding, insufficient transport vehicles, and the absence of proper waste treatment infrastructure."
+    ],
+    "research_gaps": [
+      "The study is geographically narrow, covering only two wards, so the findings may not represent the full municipal waste profile of Mymensingh or other Bangladesh cities.",
+      "It does not provide detailed waste characterization by composition (organic, plastic, paper, hazardous, recyclable), which is essential for designing composting, recycling, or waste-to-value business models.",
+      "The analysis appears descriptive and cross-sectional, with no seasonal variation, no quantified health or environmental exposure assessment, and no economic evaluation of alternative collection or treatment systems."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste operations dashboard for secondary Bangladeshi cities that digitizes household collection schedules, complaint tracking, route management, vehicle utilization, and ward-level dumping hotspot reporting.",
+        "target_customers": "Municipal corporations, pourashavas, urban local government units, and donor-funded sanitation programs in Bangladesh",
+        "revenue_model": "Annual software subscription plus onboarding, customization, and support fees",
+        "tech_stack_needed": "Cloud dashboard, Android field app, GPS route tracking, incident reporting system, analytics engine, GIS layers, SMS notifications",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A citizen-facing waste pickup and awareness app that lets households request pickups, receive collection reminders, learn segregation practices, and report illegal dumping with geotagged photos.",
+        "target_customers": "Urban households, tenant associations, ward committees, NGOs running behavior-change campaigns",
+        "revenue_model": "Municipal licensing, NGO project contracts, sponsored campaigns, premium service requests",
+        "tech_stack_needed": "Android app, Bengali language UX, geotagging, push/SMS integration, complaint backend, lightweight analytics",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost source-segregation bin kits for Bangladeshi households and markets, optimized for high-organic-content municipal waste and linked to neighborhood compost or recycling pickup services.",
+        "target_customers": "Households in municipalities, schools, local markets, apartment clusters, NGO sanitation projects",
+        "revenue_model": "Direct product sales, B2G procurement, NGO bulk purchases",
+        "tech_stack_needed": "Durable molded bins, color-coded labeling, Bengali educational inserts, optional QR-linked guidance",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Waste system planning and optimization service for municipalities covering waste audits, route design, budget planning, transfer logistics, composting feasibility, and community engagement strategy.",
+        "target_customers": "Municipal authorities, Local Government Engineering Department-linked projects, development agencies, NGOs",
+        "revenue_model": "Project-based consulting fees and retainer contracts",
+        "tech_stack_needed": "Survey tools, GIS software, fleet optimization models, financial modeling templates, training modules",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical municipal sanitation workforce training program for drivers, sweepers, supervisors, and ward officers on collection regularity, segregation, worker safety, and community communication.",
+        "target_customers": "Municipal sanitation departments, NGOs, donor-funded urban resilience programs, vocational institutes",
+        "revenue_model": "Per-trainee fees, institutional contracts, certification program revenue",
+        "tech_stack_needed": "Training curriculum, Bengali video content, field manuals, LMS or offline tablet modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "GPS and attendance-based fleet monitoring kit for municipal waste trucks and collection teams to reduce irregular service and improve accountability.",
+        "target_customers": "Municipal waste departments and private waste contractors in Bangladesh",
+        "revenue_model": "Hardware sale plus monthly monitoring subscription",
+        "tech_stack_needed": "GPS units, SIM connectivity, driver app, fleet dashboard, route compliance analytics",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Municipal corporations and pourashavas in Bangladesh struggling with irregular household waste collection and poor service visibility",
+      "NGOs and donor-funded urban sanitation programs implementing behavior change, waste segregation, and environmental health interventions",
+      "Urban households and neighborhood associations in secondary cities such as Mymensingh seeking more reliable waste collection and cleaner living environments"
+    ],
+    "funding_opportunities": [
+      "World Bank Bangladesh urban resilience, municipal governance, and sanitation financing windows",
+      "Asian Development Bank urban services and climate-resilient infrastructure programs in Bangladesh",
+      "UNDP, UNICEF, or UN-Habitat grants for municipal waste, public health, and community-based urban environmental management"
+    ],
+    "research_to_product_pathway": "The fastest path to commercialization is to turn the study's identified pain points—irregular collection, low awareness, and weak logistics—into a lightweight municipal waste management platform bundled with field training and route monitoring. Start with a pilot in Mymensingh wards, prove reductions in missed pickups and open dumping, then sell the solution to other Bangladesh municipalities through SaaS plus implementation services.",
+    "bangladesh_context": "Although the paper is about municipal solid waste rather than fisheries, the issue is highly relevant to Bangladesh because unmanaged urban waste frequently enters canals, rivers, and floodplains that support inland fisheries and aquaculture. Stronger municipal waste systems align with Bangladesh's growing emphasis on urban environmental management, public health, and climate-resilient local government service delivery.",
+    "business_ideas": [
+      "A municipal waste operations dashboard for secondary Bangladeshi cities that digitizes household collection schedules, complaint tracking, route management, vehicle utilization, and ward-level dumping hotspot reporting.",
+      "A citizen-facing waste pickup and awareness app that lets households request pickups, receive collection reminders, learn segregation practices, and report illegal dumping with geotagged photos.",
+      "Low-cost source-segregation bin kits for Bangladeshi households and markets, optimized for high-organic-content municipal waste and linked to neighborhood compost or recycling pickup services.",
+      "Waste system planning and optimization service for municipalities covering waste audits, route design, budget planning, transfer logistics, composting feasibility, and community engagement strategy.",
+      "A practical municipal sanitation workforce training program for drivers, sweepers, supervisors, and ward officers on collection regularity, segregation, worker safety, and community communication."
+    ],
+    "saas_ideas": [
+      "A municipal waste operations dashboard for secondary Bangladeshi cities that digitizes household collection schedules, complaint tracking, route management, vehicle utilization, and ward-level dumping hotspot reporting."
+    ],
+    "processed_at": "2026-06-03T14:26:32.122345+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4242080819",
+    "title": "Municipal solid waste generation, composition and management: issues and challenges. A case study",
+    "year": 2015,
+    "journal": "Environment Protection Engineering",
+    "doi": "https://doi.org/10.37190/epe150304",
+    "citations": 17,
+    "authors": [
+      "Amimul Ahsan",
+      "Muhammed Alamgir",
+      "Monzur Alam Imteaz",
+      "Shahriar Shams",
+      "Md Kamal Rowshon",
+      "Mohammad Gulzarul Aziz",
+      "Syazwani Idrus"
+    ],
+    "keywords": [
+      "Solid waste management",
+      "Municipal solid waste",
+      "Waste management",
+      "Composition (language)",
+      "Environmental science",
+      "Environmental planning",
+      "Business",
+      "Engineering"
+    ],
+    "summary": "This case study assessed the municipal solid waste (MSW) stream and management chain in Khulna, Bangladesh, to identify where the city’s waste system is failing and what materials dominate the waste stream. It found that Khulna generates about 520 Mg of MSW per day, with food and vegetable waste making up roughly 79%, residential areas contributing 85.87% of the total, and only about half of the waste reaching the dumping site, leaving a large unmanaged fraction that creates a strong case for decentralized collection and organic waste valorization.",
+    "methodology": "The study appears to be an urban solid-waste case study based on field-based waste characterization and service-chain assessment across generation, source storage, collection, on-site storage, transportation, and disposal/dumping stages. Likely methods included household/commercial/institutional surveys, direct observation of collection and dumping practices, interviews with municipal staff/NGOs/CBOs, waste quantity estimation from municipal records and field measurements, and composition analysis through sorting of sampled waste streams into categories such as food, vegetable, and other fractions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Waste generation rate estimation",
+        "Percentage composition analysis",
+        "Sector-wise contribution analysis",
+        "Mass balance/accounting of generated vs. collected waste",
+        "Tabulation and comparative analysis across waste-management stages",
+        "Basic extrapolation from sampled units to city-wide daily tonnage"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "ArcGIS",
+        "QGIS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "sf"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "geopandas"
+      ],
+      "ai_ml_techniques": [
+        "Clustering for neighborhood waste-generation profiling",
+        "Time-series forecasting for waste generation demand",
+        "Route optimization algorithms for collection logistics",
+        "Anomaly detection for missed-collection hotspots"
+      ],
+      "gis_remote_sensing": [
+        "GIS mapping of collection coverage and dump sites",
+        "Spatial analysis of residential/commercial waste generation zones",
+        "Route optimization using network analysis",
+        "Site suitability mapping for transfer stations or composting facilities"
+      ],
+      "other_tech": [
+        "Weighbridge-based waste quantification",
+        "GPS tracking for collection vehicles",
+        "Composting systems for organic fraction",
+        "Medical waste segregation and treatment workflows"
+      ]
+    },
+    "findings": [
+      "Khulna generates an estimated 520 Mg of municipal solid waste per day, indicating substantial strain on the city’s collection and disposal infrastructure.",
+      "Organic waste dominates the stream: food and vegetable waste account for about 79% on average, making composting and biological treatment highly suitable.",
+      "Residential areas are the main source of waste at 85.87% of total generation, and only around 50% of the total waste is disposed of daily at the dumping site, leaving a major unmanaged fraction in the urban environment."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate seasonal, ward-level, or socioeconomic variation in waste generation, limiting operational planning and market sizing for localized solutions.",
+      "No techno-economic assessment is provided for composting, anaerobic digestion, transfer stations, or collection system upgrades despite the very high organic fraction.",
+      "Environmental and public-health impacts of open dumping, informal handling, leachate, methane, and medical waste interactions are not quantified, reducing the evidence base for policy and investment decisions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste operations platform for secondary cities in Bangladesh that digitizes ward-wise waste generation estimates, collection coverage, vehicle routing, missed-pickup reporting, and disposal/compost flow tracking, with a specific focus on high-organic residential waste streams like Khulna’s.",
+        "target_customers": "City corporations such as Khulna City Corporation, municipal engineering departments, donor-funded urban services projects, and NGO/CBO waste operators",
+        "revenue_model": "Annual software subscription plus onboarding, customization, and support fees; optional per-vehicle routing module charges",
+        "tech_stack_needed": "Web dashboard, Android field app, GIS base layers, route-optimization engine, cloud database, offline data capture, analytics and reporting modules",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Decentralized community composting units and source-segregation bin kits designed for dense residential neighborhoods where organic waste exceeds 79%, producing marketable compost for peri-urban agriculture and landscaping.",
+        "target_customers": "NGOs, community-based organizations, ward offices, apartment clusters, wholesale markets, and peri-urban farming cooperatives around Khulna",
+        "revenue_model": "Sale of composting units and bins, recurring maintenance contracts, and compost sales",
+        "tech_stack_needed": "Aerobic composting hardware, bin systems, odor-control features, simple moisture/temperature monitoring, training materials, and quality testing workflow",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A waste-system diagnostics and redesign consultancy for Bangladeshi municipalities that performs waste audits, collection-efficiency benchmarking, organic waste business-case modeling, and NGO/CBO integration planning.",
+        "target_customers": "Municipal governments, development agencies, PPP investors, environmental regulators, and urban infrastructure programs in Bangladesh",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and donor-funded technical assistance packages",
+        "tech_stack_needed": "Waste audit methodology, spreadsheet and GIS analysis tools, operational benchmarking templates, financial models, and policy compliance expertise",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost GPS and fill-status monitoring kits for municipal collection vehicles and communal bins to reduce the large uncollected fraction and improve accountability in waste transport chains.",
+        "target_customers": "City corporations, private waste haulers, NGO waste operators, and smart-city pilot programs in Bangladesh",
+        "revenue_model": "Device sales plus monthly monitoring subscription and maintenance fees",
+        "tech_stack_needed": "GPS modules, IoT connectivity, battery/solar options, dashboard software, alerts engine, and API integration with municipal systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "An evidence-based advisory service to structure public-private-community partnerships for organics recovery, medical waste segregation, and ward-level service expansion in secondary Bangladeshi cities.",
+        "target_customers": "Ministry of Local Government, city corporations, development partners, and national urban policy programs",
+        "revenue_model": "Advisory contracts, policy study fees, and donor-supported technical assistance",
+        "tech_stack_needed": "Policy analysis frameworks, economic modeling, stakeholder mapping, legal/regulatory review, and monitoring indicators",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh city corporations and pourashavas struggling with low waste collection coverage and high organic waste fractions",
+      "NGOs and community-based organizations already engaged in primary collection, composting, and medical waste management in urban Bangladesh",
+      "Peri-urban agricultural users, nurseries, and landscaping contractors that can purchase compost derived from segregated organic municipal waste"
+    ],
+    "funding_opportunities": [
+      "World Bank urban resilience and municipal service delivery programs in Bangladesh",
+      "Asian Development Bank urban environmental infrastructure and solid waste management financing",
+      "UNDP/UN-Habitat city climate, circular economy, and municipal capacity-building grants",
+      "Global Green Growth Institute (GGGI) Bangladesh circular economy and green cities support",
+      "Bill & Melinda Gates Foundation sanitation and inclusive urban services initiatives"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the study’s clear evidence of a high-organic, under-collected waste stream into a ward-level organics collection and composting service bundled with simple municipal operations software. A pilot in selected Khulna neighborhoods could validate collection improvement, compost yield, and unit economics, then scale to other Bangladeshi secondary cities through municipal and NGO partnerships.",
+    "bangladesh_context": "For Bangladesh, the study is especially relevant because secondary cities face rapid urbanization, weak collection systems, and strong demand for low-cost organic waste solutions that can support peri-urban agriculture. While not directly a fisheries paper, improved municipal waste management reduces drainage blockage, canal contamination, and organic pollution that can affect inland aquaculture waters and urban fish markets.",
+    "business_ideas": [
+      "A municipal waste operations platform for secondary cities in Bangladesh that digitizes ward-wise waste generation estimates, collection coverage, vehicle routing, missed-pickup reporting, and disposal/compost flow tracking, with a specific focus on high-organic residential waste streams like Khulna’s.",
+      "Decentralized community composting units and source-segregation bin kits designed for dense residential neighborhoods where organic waste exceeds 79%, producing marketable compost for peri-urban agriculture and landscaping.",
+      "A waste-system diagnostics and redesign consultancy for Bangladeshi municipalities that performs waste audits, collection-efficiency benchmarking, organic waste business-case modeling, and NGO/CBO integration planning.",
+      "Low-cost GPS and fill-status monitoring kits for municipal collection vehicles and communal bins to reduce the large uncollected fraction and improve accountability in waste transport chains.",
+      "An evidence-based advisory service to structure public-private-community partnerships for organics recovery, medical waste segregation, and ward-level service expansion in secondary Bangladeshi cities."
+    ],
+    "saas_ideas": [
+      "A municipal waste operations platform for secondary cities in Bangladesh that digitizes ward-wise waste generation estimates, collection coverage, vehicle routing, missed-pickup reporting, and disposal/compost flow tracking, with a specific focus on high-organic residential waste streams like Khulna’s."
+    ],
+    "processed_at": "2026-06-03T14:27:06.642707+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2575155815",
+    "title": "Municipal solid waste generation, composition and management: issues and challenges: a case study",
+    "year": 2015,
+    "journal": "Universiti Putra Malaysia Institutional Repository (Universiti Putra Malaysia)",
+    "doi": "https://doi.org/10.5277/epel50304",
+    "citations": 13,
+    "authors": [
+      "Amimul Ahsan",
+      "M. Alamgir",
+      "Monzur Alam Imteaz",
+      "Shahriar Shams",
+      "M. D. K. Rowshon",
+      "M.G. Aziz",
+      "Syazwani Idrus"
+    ],
+    "keywords": [
+      "Municipal solid waste",
+      "Solid waste management",
+      "Waste management",
+      "Composition (language)",
+      "Environmental science",
+      "Environmental planning",
+      "Business",
+      "Engineering"
+    ],
+    "summary": "This case study assessed how municipal solid waste is generated, composed, collected, transported, and disposed in Khulna, Bangladesh, where rapid urbanization and migration are straining city services. It found that the city generates about 520 Mg of waste per day, dominated by food and vegetable waste (~79%), with only about half collected and dumped daily, leaving a large unmanaged fraction and indicating strong potential for organics-focused recovery systems such as composting and decentralized collection services.",
+    "methodology": "The study appears to be an urban municipal solid waste management case study based on field-level assessment of the full waste chain: waste generation estimation, source-wise characterization, source storage observation, collection system review, on-site storage assessment, transportation mapping, and dumping-site evaluation. Likely methods include household/commercial/institutional surveys, municipal records review, waste composition sampling and sorting, stakeholder interviews with city authorities/NGOs/CBOs, and descriptive quantification of waste flows by source and material type.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Waste generation rate estimation",
+        "Percentage composition analysis",
+        "Source-wise proportional contribution analysis",
+        "Mass balance/waste flow accounting",
+        "Tabulation and comparative sectoral analysis",
+        "Likely extrapolation from sampled units to city-wide daily generation"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "ArcGIS",
+        "QGIS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "readr",
+        "sf",
+        "tmap"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "geopandas"
+      ],
+      "ai_ml_techniques": [
+        "Demand forecasting for waste generation time series",
+        "Route optimization using heuristics/operations research",
+        "Clustering of neighborhoods by waste profile and service gap",
+        "Predictive modeling for organics recovery potential"
+      ],
+      "gis_remote_sensing": [
+        "GIS-based waste collection route mapping",
+        "Dump-site location mapping",
+        "Ward-level service coverage mapping",
+        "Spatial hotspot analysis of uncollected waste"
+      ],
+      "other_tech": [
+        "Composting systems for organic waste",
+        "Medical waste segregation and handling systems",
+        "Weighbridge-based municipal waste tracking",
+        "GPS tracking for waste transport vehicles"
+      ]
+    },
+    "findings": [
+      "Khulna generates approximately 520 Mg of municipal solid waste per day, and the waste stream is heavily organic, with food and vegetable waste comprising about 79% on average.",
+      "Residential areas are the dominant waste source (85.87%), far exceeding commercial (11.60%), institutional (1.02%), street sweepings (0.55%), and other sources (0.96%).",
+      "Only about 50% of generated waste is collected and disposed at the dumping site each day, while the remaining half stays uncollected or unmanaged; NGOs and community-based organizations are important actors in primary collection, composting, and medical waste management."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate seasonal, socioeconomic, or ward-level variation in waste generation and composition, limiting planning precision for collection and treatment infrastructure.",
+      "No techno-economic or life-cycle evaluation is provided for alternatives such as composting, anaerobic digestion, materials recovery, or landfill upgrading despite the highly organic waste stream.",
+      "The study appears largely descriptive and does not quantify environmental and public-health impacts such as leachate, methane emissions, vector burden, or informal-sector exposure, nor does it model future waste growth under urbanization scenarios."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste intelligence platform for secondary cities in Bangladesh that tracks ward-level waste generation, collection coverage, vehicle movement, complaint hotspots, and organics recovery opportunities for city corporations and development partners.",
+        "target_customers": "Khulna City Corporation, other Bangladesh city corporations and pourashavas, donor-funded urban service projects, waste management NGOs",
+        "revenue_model": "Annual SaaS subscription plus setup, data integration, and training fees",
+        "tech_stack_needed": "Cloud dashboard, mobile data collection app, GPS/vehicle tracking integration, GIS layers, analytics engine, reporting module",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Decentralized composting units optimized for high-moisture market and household organic waste in Bangladeshi cities, producing compost for peri-urban agriculture and aquaculture pond embankment horticulture.",
+        "target_customers": "NGOs, community-based organizations, municipal authorities, market associations, peri-urban growers",
+        "revenue_model": "Sale of composting units, maintenance contracts, and compost product sales",
+        "tech_stack_needed": "Aerobic compost bins or modular reactors, shredder, moisture/aeration control, odor management, training SOPs",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A waste system redesign service for municipalities focused on source segregation, primary collection franchising, NGO/CBO integration, and route optimization to raise collection efficiency above 50%.",
+        "target_customers": "City corporations, local government engineering departments, multilateral urban resilience projects",
+        "revenue_model": "Project-based consulting fees and retainer support contracts",
+        "tech_stack_needed": "Operational audit tools, GIS mapping, routing software, survey instruments, KPI dashboards",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A citizen and waste-picker coordination app for scheduled household pickup, fee collection, complaint logging, and organic waste diversion to neighborhood compost hubs.",
+        "target_customers": "Urban households, informal waste collectors, CBOs, ward offices, apartment managers",
+        "revenue_model": "Transaction fee on pickups, B2B subscription for housing clusters, digital payment commissions",
+        "tech_stack_needed": "Android app, SMS/USSD fallback, payment gateway, geolocation, collector dispatch backend",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost smart communal bins with fill-level sensing for dense residential and market areas to reduce overflow and prioritize limited transport resources.",
+        "target_customers": "Municipalities, donor-funded smart city pilots, large markets, hospitals",
+        "revenue_model": "Hardware sales plus annual monitoring and maintenance contracts",
+        "tech_stack_needed": "Ultrasonic fill sensors, GSM/LoRa connectivity, solar power, dashboard integration, rugged bin enclosure",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Evidence-based advisory service to design public-private-community organics management frameworks, tipping fee structures, and by-laws for source segregation in Bangladesh secondary cities.",
+        "target_customers": "Ministry of Local Government, city corporations, development agencies, environmental regulators",
+        "revenue_model": "Advisory contracts, policy drafting fees, workshop and training revenue",
+        "tech_stack_needed": "Regulatory analysis toolkit, benchmarking database, financial models, stakeholder consultation workflows",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh city corporations and pourashavas struggling with low waste collection coverage and high organic waste loads",
+      "NGOs and community-based organizations engaged in primary collection, composting, and medical waste handling in urban Bangladesh",
+      "Peri-urban farmers, nurseries, and agro-input distributors that can use compost derived from municipal organics"
+    ],
+    "funding_opportunities": [
+      "World Bank Bangladesh Municipal Governance and Services or urban resilience programs",
+      "Asian Development Bank urban environmental improvement and secondary city infrastructure financing",
+      "UNDP/UN-Habitat/GIZ circular economy, solid waste management, and climate resilience grants in Bangladesh"
+    ],
+    "research_to_product_pathway": "The clearest path is to convert the study's evidence of high organic content and low collection coverage into a ward-level organics recovery business model: deploy decentralized collection plus composting services in residential and market clusters, then layer software for route optimization, fee collection, and performance reporting. A pilot in Khulna can generate operational data, compost offtake contracts, and municipal service KPIs that support scale-up to other secondary cities.",
+    "bangladesh_context": "For Bangladesh, the paper is highly relevant because cities with large wet organic waste streams can convert unmanaged waste into compost for peri-urban agriculture and reduce drainage blockage, odor, and disease burden. Although not directly about fisheries, improved urban waste management also benefits aquaculture and coastal water quality by reducing leachate and solid-waste leakage into canals, rivers, and shrimp-producing regions.",
+    "business_ideas": [
+      "A municipal waste intelligence platform for secondary cities in Bangladesh that tracks ward-level waste generation, collection coverage, vehicle movement, complaint hotspots, and organics recovery opportunities for city corporations and development partners.",
+      "Decentralized composting units optimized for high-moisture market and household organic waste in Bangladeshi cities, producing compost for peri-urban agriculture and aquaculture pond embankment horticulture.",
+      "A waste system redesign service for municipalities focused on source segregation, primary collection franchising, NGO/CBO integration, and route optimization to raise collection efficiency above 50%.",
+      "A citizen and waste-picker coordination app for scheduled household pickup, fee collection, complaint logging, and organic waste diversion to neighborhood compost hubs.",
+      "Low-cost smart communal bins with fill-level sensing for dense residential and market areas to reduce overflow and prioritize limited transport resources."
+    ],
+    "saas_ideas": [
+      "A municipal waste intelligence platform for secondary cities in Bangladesh that tracks ward-level waste generation, collection coverage, vehicle movement, complaint hotspots, and organics recovery opportunities for city corporations and development partners."
+    ],
+    "processed_at": "2026-06-03T14:27:45.827604+00:00"
+  },
+  {
+    "id": "https://openalex.org/W273325319",
+    "title": "Modeling of Solid Waste Management Systems",
+    "year": 2011,
+    "journal": "",
+    "doi": "https://doi.org/10.1007/978-3-7091-0109-4_27",
+    "citations": 5,
+    "authors": [
+      "B. K. Bala"
+    ],
+    "keywords": [
+      "Municipal solid waste",
+      "Incineration",
+      "Waste management",
+      "Waste collection",
+      "Refuse-derived fuel",
+      "Mobile incinerator",
+      "Waste treatment",
+      "Environmental science",
+      "Cleaner production",
+      "Population",
+      "Electricity generation",
+      "Municipal corporation",
+      "Engineering",
+      "Environmental engineering"
+    ],
+    "summary": "This paper likely develops a systems-level model for municipal solid waste management to evaluate alternative collection, treatment, and disposal pathways such as incineration, refuse-derived fuel production, and electricity generation. Based on the title and keywords, the study probably shows that integrated planning can improve waste handling efficiency, reduce environmental burdens, and identify economically and operationally viable mixes of conventional disposal and waste-to-energy options for growing urban populations.",
+    "methodology": "The research most likely uses a quantitative systems modeling approach for urban solid waste management, combining material flow estimation, population-driven waste generation forecasting, scenario analysis, and engineering-economic evaluation of alternative treatment options. It likely parameterizes collection, transport, processing, incineration, mobile incinerator deployment, RDF production, and possible electricity generation within a simulation or optimization framework, using municipal data and literature-based technical coefficients rather than controlled experiments.",
+    "statistical_analysis": {
+      "methods": [
+        "systems dynamics modeling",
+        "material flow analysis",
+        "mass balance calculations",
+        "scenario analysis",
+        "forecasting of waste generation from population growth",
+        "engineering-economic analysis",
+        "cost-benefit comparison of treatment alternatives",
+        "sensitivity analysis",
+        "multi-criteria comparison of waste management options",
+        "energy recovery estimation",
+        "emissions estimation"
+      ],
+      "software_tools": [
+        "STELLA",
+        "Vensim",
+        "Excel",
+        "MATLAB",
+        "LINDO/LINGO",
+        "SPSS"
+      ],
+      "r_packages": [
+        "deSolve",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "forecast",
+        "lpSolve",
+        "sensitivity"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "pyomo",
+        "simpy"
+      ],
+      "ai_ml_techniques": [
+        "scenario-based decision support",
+        "optimization modeling",
+        "time-series forecasting",
+        "clustering of waste generation profiles"
+      ],
+      "gis_remote_sensing": [
+        "ArcGIS",
+        "QGIS",
+        "route mapping for waste collection",
+        "facility siting analysis",
+        "transport network analysis"
+      ],
+      "other_tech": [
+        "waste-to-energy conversion modeling",
+        "refuse-derived fuel processing",
+        "mobile incinerator deployment analysis",
+        "municipal collection fleet planning"
+      ]
+    },
+    "findings": [
+      "Integrated solid waste management models can reveal that collection efficiency, treatment choice, and transport logistics are strongly interdependent, so isolated interventions often underperform compared with coordinated system design.",
+      "Waste-to-energy pathways such as incineration and refuse-derived fuel production are likely most effective when targeted at high-calorific fractions of municipal waste and paired with improved segregation and collection systems.",
+      "Population growth and urbanization substantially increase waste loads, making long-term planning models valuable for municipal corporations to compare landfill dependence against decentralized or mobile treatment options and electricity recovery."
+    ],
+    "research_gaps": [
+      "The study likely relies on modeled or secondary data and may lack field validation of waste composition, calorific value, operational downtime, and real collection performance under local conditions.",
+      "Environmental impacts such as air emissions, ash handling, public health externalities, and lifecycle greenhouse gas trade-offs may not be assessed in full detail across all treatment scenarios.",
+      "The model likely has limited incorporation of informal waste pickers, behavioral drivers of source segregation, financing constraints, and policy enforcement realities that strongly affect implementation in developing cities."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste planning decision-support platform that simulates city-specific waste generation, collection routes, RDF potential, incineration economics, and electricity generation under different policy scenarios for rapidly growing secondary cities.",
+        "target_customers": "City corporations, municipalities, urban development authorities, donor-funded sanitation programs, and private waste operators in South Asia",
+        "revenue_model": "Annual subscription plus setup and custom modeling fees",
+        "tech_stack_needed": "Web dashboard, optimization engine, scenario simulator, GIS integration, waste data ingestion tools, emissions and financial calculators",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Technical advisory service for feasibility assessment of mobile incinerators, decentralized waste treatment, and RDF projects for municipalities lacking in-house engineering capacity.",
+        "target_customers": "Municipal corporations, industrial estates, hospitals, development agencies, and infrastructure investors",
+        "revenue_model": "Project-based consulting fee and retainer contracts",
+        "tech_stack_needed": "Engineering models, cost databases, field audit tools, GIS siting analysis, regulatory compliance templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Modular mobile incinerator or small-scale waste-to-energy unit optimized for mixed municipal waste streams in dense urban areas with limited landfill access.",
+        "target_customers": "Municipalities, military camps, island communities, institutional campuses, and disaster-response operators",
+        "revenue_model": "Equipment sales, maintenance contracts, and operator training packages",
+        "tech_stack_needed": "Combustion system, emissions control, IoT monitoring, calorific-value screening, ash management subsystem",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Waste characterization and forecasting data service that provides city-level projections of waste quantities, composition, calorific fraction, and treatment suitability for investors and planners.",
+        "target_customers": "Waste infrastructure developers, ESG investors, utilities, donor agencies, and policy think tanks",
+        "revenue_model": "Data licensing, custom reports, and API access",
+        "tech_stack_needed": "Survey tools, forecasting models, remote data collection, cloud database, analytics API",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Professional training for municipal engineers and waste managers on integrated solid waste modeling, collection optimization, RDF system design, and waste-to-energy project appraisal.",
+        "target_customers": "Municipal engineering departments, environmental regulators, universities, and development projects",
+        "revenue_model": "Tuition fees, institutional contracts, and certification programs",
+        "tech_stack_needed": "Curriculum platform, case-study simulator, spreadsheet models, GIS exercises, certification workflow",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Urban municipal corporations in rapidly growing cities facing rising solid waste volumes and limited landfill capacity",
+      "Private waste collection and processing companies seeking to bid on municipal service contracts or develop RDF/waste-to-energy assets",
+      "Development finance institutions, NGOs, and climate-focused infrastructure investors evaluating waste management interventions in emerging markets"
+    ],
+    "funding_opportunities": [
+      "Asian Development Bank urban environmental infrastructure programs",
+      "World Bank results-based financing and urban sanitation projects",
+      "UNIDO circular economy and cleaner production programs"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the waste system model into a city-specific decision-support SaaS and advisory offering that helps municipalities compare collection upgrades, RDF facilities, mobile incinerators, and electricity recovery before capital investment. Pilot deployments with one or two secondary cities can generate local data, validate the model, and create a repeatable sales pipeline for software plus consulting.",
+    "bangladesh_context": "The work is highly relevant to Bangladesh because city corporations face growing municipal waste volumes, land scarcity, and interest in cleaner production and waste-to-energy solutions that can complement urban infrastructure planning. Although not directly a fisheries paper, better municipal waste management reduces leachate and plastic leakage into rivers and coastal zones, indirectly benefiting aquaculture, inland fisheries, and compliance with environmental regulations.",
+    "business_ideas": [
+      "A municipal waste planning decision-support platform that simulates city-specific waste generation, collection routes, RDF potential, incineration economics, and electricity generation under different policy scenarios for rapidly growing secondary cities.",
+      "Technical advisory service for feasibility assessment of mobile incinerators, decentralized waste treatment, and RDF projects for municipalities lacking in-house engineering capacity.",
+      "Modular mobile incinerator or small-scale waste-to-energy unit optimized for mixed municipal waste streams in dense urban areas with limited landfill access.",
+      "Waste characterization and forecasting data service that provides city-level projections of waste quantities, composition, calorific fraction, and treatment suitability for investors and planners.",
+      "Professional training for municipal engineers and waste managers on integrated solid waste modeling, collection optimization, RDF system design, and waste-to-energy project appraisal."
+    ],
+    "saas_ideas": [
+      "A municipal waste planning decision-support platform that simulates city-specific waste generation, collection routes, RDF potential, incineration economics, and electricity generation under different policy scenarios for rapidly growing secondary cities."
+    ],
+    "processed_at": "2026-06-03T14:28:16.803474+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1999390347",
+    "title": "Study on source separation of wastage and its management on the households in some selected wards of Mymensingh municipality",
+    "year": 2015,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v6i2.22100",
+    "citations": 2,
+    "authors": [
+      "N Sobhan",
+      "M. U. Ahmad",
+      "MA Baten",
+      "Nahid Sultana",
+      "MS Hossen"
+    ],
+    "keywords": [
+      "Respondent",
+      "Household waste",
+      "Municipal solid waste",
+      "Waste management",
+      "Socioeconomics",
+      "Solid waste management",
+      "Business",
+      "Geography",
+      "Toxicology",
+      "Agricultural science",
+      "Engineering",
+      "Environmental science",
+      "Sociology"
+    ],
+    "summary": "This study assessed household-level source separation and waste management practices in selected wards of Mymensingh municipality using a questionnaire survey of 100 households. It found low public awareness of waste separation, strong reliance on container-based storage and daily collection preferences, and that organic kitchen waste—especially vegetable and fruit residues—dominated the separated waste stream, indicating strong potential for decentralized composting and improved municipal collection services.",
+    "methodology": "Cross-sectional field survey research conducted in selected municipal wards (reported as wards 4, 6, and 8) of Mymensingh during March-October 2009. The researchers used a pre-tested and finalized structured questionnaire to collect primary data from 100 household respondents on socioeconomic characteristics, family size, occupation, income, waste generation, knowledge of source separation, types of separated waste, storage behavior, and preferences for collection/management practices. The study appears descriptive and observational, with ward-level household sampling and tabulation of responses into percentages and categorical summaries.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Frequency counts",
+        "Percentage distribution",
+        "Cross-tabulation of socioeconomic variables and waste practices",
+        "Comparative analysis of waste categories",
+        "Simple association assessment between family size and waste generation",
+        "Questionnaire-based survey tabulation"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "readxl",
+        "janitor",
+        "survey"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Household clustering/segmentation for waste behavior profiling",
+        "Predictive classification of households likely to adopt source separation",
+        "Demand forecasting for municipal waste collection routes"
+      ],
+      "gis_remote_sensing": [
+        "QGIS for ward-level service mapping",
+        "ArcGIS for municipal waste collection coverage analysis",
+        "Spatial mapping of household waste generation hotspots"
+      ],
+      "other_tech": [
+        "Structured household questionnaire survey",
+        "Container-based household waste storage",
+        "Potential use of digital survey tools such as KoboToolbox/ODK in future replications"
+      ]
+    },
+    "findings": [
+      "Only about 20% of respondents were well aware of the benefits/facilities of waste separation, showing a major awareness and behavior-change gap.",
+      "Separated waste was dominated by biodegradable kitchen waste, with vegetable and fruit waste accounting for about 64.8% of solid kitchen waste, suggesting high composting potential.",
+      "Waste generation increased with family size, and respondents favored keeping waste in containers with daily collection—preferably by a dedicated personal/private organization—for better waste management."
+    ],
+    "research_gaps": [
+      "The sample size was small (100 households) and limited to a few wards, so findings may not represent all of Mymensingh or other Bangladeshi municipalities.",
+      "The study relied on self-reported questionnaire data without direct weighing, waste audits, longitudinal monitoring, or rigorous inferential statistics.",
+      "It did not test interventions such as awareness campaigns, segregated collection pilots, composting economics, willingness-to-pay, or private-sector business models for source-separated waste."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali household waste-separation and pickup scheduling app for municipalities and private collectors in secondary Bangladeshi cities, with reminders, segregation guidance, and fee-based doorstep collection for organics and recyclables.",
+        "target_customers": "Urban households in Mymensingh and similar municipalities, private waste collection operators, city corporations, and NGOs running sanitation programs.",
+        "revenue_model": "Monthly household subscription, municipal SaaS contract, and transaction fees from premium pickup services.",
+        "tech_stack_needed": "Android app, Bengali UI/UX, SMS reminders, cloud database, collector dispatch dashboard, geolocation, analytics module.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost color-coded household waste bin kits optimized for Bangladeshi homes to separate organic kitchen waste from mixed waste, bundled with printed behavior-change instructions.",
+        "target_customers": "Municipal households, apartment associations, NGOs, schools, and municipal sanitation departments.",
+        "revenue_model": "Direct product sales, B2G procurement contracts, NGO bulk purchases.",
+        "tech_stack_needed": "Injection-molded plastic or recycled polymer bins, local manufacturing, labeling/IEC materials, distribution network.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Municipal source-separation program design service that uses ward-level surveys and pilot implementation to improve collection efficiency and reduce mixed waste volumes.",
+        "target_customers": "Municipalities, city corporations, development agencies, and donor-funded urban sanitation projects in Bangladesh.",
+        "revenue_model": "Project-based consulting fees, training contracts, monitoring and evaluation retainers.",
+        "tech_stack_needed": "Survey toolkit, analytics dashboards, route-planning templates, training materials, GIS mapping capability.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Decentralized compost production from source-separated household organic waste, creating certified compost for peri-urban vegetable growers and nursery operators around Mymensingh.",
+        "target_customers": "Farmer groups, nursery owners, urban agriculture enterprises, agro-input dealers, and municipal compost buyers.",
+        "revenue_model": "Compost bag sales, bulk supply contracts, tipping fees for organic waste processing.",
+        "tech_stack_needed": "Composting units, shredders, moisture management tools, quality testing for compost maturity and contaminants, packaging.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Municipal waste intelligence dashboard combining household survey data, collection logs, and ward-level performance indicators to track segregation adoption and optimize collection service delivery.",
+        "target_customers": "Municipal engineering departments, urban local governments, sanitation NGOs, and donor programs.",
+        "revenue_model": "Annual software subscription, setup fees, dashboard customization, support contracts.",
+        "tech_stack_needed": "Web dashboard, database, analytics engine, GIS integration, role-based access, mobile data collection integration.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Community training and behavior-change package for household source separation, including ward volunteer training, school modules, and collector orientation.",
+        "target_customers": "Municipalities, NGOs, schools, community-based organizations, and donor-funded WASH programs.",
+        "revenue_model": "Training fees, curriculum licensing, grant-funded implementation contracts.",
+        "tech_stack_needed": "Training manuals, Bengali audiovisual content, pre/post assessment tools, trainer network.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Middle-income urban households in Mymensingh municipality generating substantial kitchen waste and needing practical segregation solutions.",
+      "Private micro-entrepreneurs and NGOs offering door-to-door waste collection and recycling services in secondary Bangladeshi cities.",
+      "Municipal sanitation departments seeking low-cost ways to improve waste collection efficiency, reduce open dumping, and meet urban service expectations."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Climate Change Trust (BCCTF) for urban waste and climate-related pilot projects",
+      "World Bank urban resilience and municipal service improvement programs in Bangladesh",
+      "UNDP Bangladesh or UNCDF local government innovation grants for circular economy and municipal waste management",
+      "ADB urban governance and infrastructure support programs relevant to secondary cities",
+      "Global Affairs Canada, GIZ, or SDC-funded WASH/circular economy programs operating in Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the study's evidence on low awareness and high organic waste share into a ward-level pilot combining color-coded bins, household training, and app-enabled segregated collection. If the pilot demonstrates reduced mixed waste and stable organic capture, it can scale into a municipal service package sold to local governments and private collectors.",
+    "bangladesh_context": "For Bangladesh, especially dense secondary cities like Mymensingh, the high share of biodegradable household waste creates a strong market opportunity for composting, decentralized collection, and circular-economy services. While this paper is not fisheries-focused, better municipal waste management has downstream relevance for protecting inland water bodies and aquaculture environments from unmanaged urban waste leakage.",
+    "business_ideas": [
+      "A Bengali household waste-separation and pickup scheduling app for municipalities and private collectors in secondary Bangladeshi cities, with reminders, segregation guidance, and fee-based doorstep collection for organics and recyclables.",
+      "Low-cost color-coded household waste bin kits optimized for Bangladeshi homes to separate organic kitchen waste from mixed waste, bundled with printed behavior-change instructions.",
+      "Municipal source-separation program design service that uses ward-level surveys and pilot implementation to improve collection efficiency and reduce mixed waste volumes.",
+      "Decentralized compost production from source-separated household organic waste, creating certified compost for peri-urban vegetable growers and nursery operators around Mymensingh.",
+      "Municipal waste intelligence dashboard combining household survey data, collection logs, and ward-level performance indicators to track segregation adoption and optimize collection service delivery."
+    ],
+    "saas_ideas": [
+      "Municipal waste intelligence dashboard combining household survey data, collection logs, and ward-level performance indicators to track segregation adoption and optimize collection service delivery."
+    ],
+    "processed_at": "2026-06-03T14:28:53.695347+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3209107420",
+    "title": "A study on the potential for sustainable waste management in the Greater Toronto Area",
+    "year": 2021,
+    "journal": "",
+    "doi": "https://doi.org/10.32920/ryerson.14660367.v1",
+    "citations": 0,
+    "authors": [
+      "Md. Shamsul Alam"
+    ],
+    "keywords": [
+      "Reuse",
+      "Waste management",
+      "Environmental science",
+      "Business",
+      "Environmental planning",
+      "Engineering"
+    ],
+    "summary": "This study assessed residential waste management performance across the Greater Toronto Area municipalities using historical data from 2002-2008, focusing on landfill dependence, waste export, and alternative diversion/treatment pathways. It concludes that continued reliance on landfills and incineration is socially and environmentally constrained, and that an integrated system combining source reduction, recycling/reuse, green-bin source-separated organics, and aerobic/anaerobic organic treatment is the most sustainable option for the region.",
+    "methodology": "Comparative regional waste management policy and performance analysis using secondary administrative data from Durham, Halton, Peel, York, and the City of Toronto. The study appears to synthesize municipal waste tonnage, disposal/diversion practices, and treatment options over time, then evaluates alternative waste management strategies through a sustainability and planning lens rather than through controlled experimentation.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of municipal waste flows and diversion/disposal quantities",
+        "Time-series trend analysis across 2002-2008",
+        "Comparative cross-municipality benchmarking",
+        "Scenario or options analysis for waste management alternatives",
+        "Proportional/share analysis of diversion versus disposal streams",
+        "Policy and infrastructure gap analysis"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R",
+        "Tableau or similar dashboarding tools"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "forecast"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Waste generation forecasting",
+        "Clustering of municipalities by waste-management performance",
+        "Optimization modeling for collection and treatment routing"
+      ],
+      "gis_remote_sensing": [
+        "ArcGIS",
+        "QGIS",
+        "Landfill and transfer-station catchment mapping",
+        "Facility siting analysis for organics processing"
+      ],
+      "other_tech": [
+        "Anaerobic digestion systems",
+        "Aerobic composting systems",
+        "Green-bin source-separated organics collection infrastructure",
+        "Material recovery facility sorting technology"
+      ]
+    },
+    "findings": [
+      "The GTA historically depended heavily on landfill disposal, including significant export of municipal waste to Michigan, creating long-term disposal vulnerability when cross-border contracts expire.",
+      "Public resistance to new landfills and concern over incinerator emissions limit the social license of conventional disposal options, making diversion-focused systems more viable.",
+      "An integrated waste management model centered on source reduction, recycling/reuse, green-bin collection of source-separated organics, and aerobic/anaerobic treatment of organic waste offers the most sustainable pathway for residential waste management in the GTA."
+    ],
+    "research_gaps": [
+      "The analysis relies on historical data up to 2008 and does not evaluate how newer policies, technology adoption, or post-2010 infrastructure changes affect current feasibility.",
+      "The abstract does not indicate use of techno-economic analysis, lifecycle assessment, or quantified emissions comparisons across landfill, incineration, composting, and anaerobic digestion options.",
+      "The study focuses on residential waste and does not fully address industrial, commercial, institutional, or informal-sector waste streams, nor behavior-change mechanisms needed to improve source separation quality."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste intelligence platform that integrates collection, diversion, contamination, and organics processing data to help cities optimize landfill reduction and plan green-bin and anaerobic digestion capacity.",
+        "target_customers": "Municipal governments, regional waste authorities, and private waste haulers in large metropolitan areas",
+        "revenue_model": "Annual enterprise subscription plus implementation and analytics consulting fees",
+        "tech_stack_needed": "Cloud dashboard, ETL pipelines, GIS layers, route and capacity optimization models, forecasting analytics, API integrations with weighbridge and fleet systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated waste strategy advisory service for cities transitioning from landfill dependence toward organics diversion, composting, and anaerobic digestion infrastructure.",
+        "target_customers": "Municipal councils, development agencies, public utilities, and urban planning bodies in emerging and mid-income cities",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and policy advisory engagements",
+        "tech_stack_needed": "Waste audit methodology, scenario models, financial models, GIS siting tools, policy benchmarking database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Smart organics contamination monitoring system for curbside green-bin programs using camera-assisted inspection and bin-level feedback to improve source separation quality.",
+        "target_customers": "Municipal sanitation departments, private collection contractors, and organics processors",
+        "revenue_model": "Device sales plus software license and maintenance contracts",
+        "tech_stack_needed": "Edge cameras, computer vision models, RFID/bin ID integration, mobile inspector app, cloud reporting platform",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Modular small-scale anaerobic digestion units for segregated municipal market and community organic waste, producing biogas and digestate in dense urban areas.",
+        "target_customers": "Municipal market operators, housing clusters, institutions, and secondary cities with limited landfill access",
+        "revenue_model": "Equipment sales, installation, service contracts, and energy-sharing agreements",
+        "tech_stack_needed": "Digester vessel, feedstock pre-processing, gas handling, sensors, control system, digestate management module",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Source-separation and circular waste operations training for municipal staff, haulers, and community organizations to raise diversion rates and reduce contamination.",
+        "target_customers": "City corporations, NGOs, donor-funded urban programs, and private waste operators",
+        "revenue_model": "Per-trainee fees, institutional contracts, and certification programs",
+        "tech_stack_needed": "Curriculum platform, multilingual mobile learning app, analytics dashboard, field audit templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Large metropolitan municipal waste departments managing landfill diversion and organics programs",
+      "Private waste collection and processing companies seeking operational efficiency and compliance",
+      "Urban planning agencies and development partners funding circular economy and climate-smart sanitation infrastructure"
+    ],
+    "funding_opportunities": [
+      "Federation of Canadian Municipalities Green Municipal Fund",
+      "Natural Sciences and Engineering Research Council of Canada applied research partnerships",
+      "Sustainable Development Technology Canada for waste-to-value and methane reduction solutions"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study's integrated waste-management framework into a municipal decision-support SaaS product that benchmarks diversion performance, forecasts organics volumes, and identifies the best mix of recycling, composting, and anaerobic digestion infrastructure. Pilot deployments with one city or regional municipality can generate operational data, then expand into consulting-led software sales.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because Dhaka and other cities face landfill pressure, weak source segregation, and growing interest in composting and biogas from organic waste. A localized version of the integrated organics-diversion model could support city corporations, reduce unmanaged waste leakage affecting fish habitats and waterways, and create feedstock streams for energy and fertilizer markets linked to peri-urban agriculture and aquaculture.",
+    "business_ideas": [
+      "A municipal waste intelligence platform that integrates collection, diversion, contamination, and organics processing data to help cities optimize landfill reduction and plan green-bin and anaerobic digestion capacity.",
+      "Integrated waste strategy advisory service for cities transitioning from landfill dependence toward organics diversion, composting, and anaerobic digestion infrastructure.",
+      "Smart organics contamination monitoring system for curbside green-bin programs using camera-assisted inspection and bin-level feedback to improve source separation quality.",
+      "Modular small-scale anaerobic digestion units for segregated municipal market and community organic waste, producing biogas and digestate in dense urban areas.",
+      "Source-separation and circular waste operations training for municipal staff, haulers, and community organizations to raise diversion rates and reduce contamination."
+    ],
+    "saas_ideas": [
+      "A municipal waste intelligence platform that integrates collection, diversion, contamination, and organics processing data to help cities optimize landfill reduction and plan green-bin and anaerobic digestion capacity."
+    ],
+    "processed_at": "2026-06-03T14:29:27.000683+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4230488217",
+    "title": "A study on the potential for sustainable waste management in the Greater Toronto Area",
+    "year": 2021,
+    "journal": "",
+    "doi": "https://doi.org/10.32920/ryerson.14660367",
+    "citations": 0,
+    "authors": [
+      "Md. Shamsul Alam"
+    ],
+    "keywords": [
+      "Reuse",
+      "Waste management",
+      "Business",
+      "Environmental science",
+      "Municipal solid waste",
+      "Environmental planning",
+      "Engineering"
+    ],
+    "summary": "This study evaluated residential municipal solid waste management practices across the Greater Toronto Area, focusing on how Durham, Halton, Peel, York, and Toronto managed waste from 2002 to 2008 amid declining social acceptance of landfills and concern over incinerator emissions. It concludes that an integrated system centered on source reduction, recycling and reuse, green-bin source-separated organics collection, and aerobic/anaerobic treatment of organic waste offers the most sustainable path for the region.",
+    "methodology": "Comparative regional policy and operations analysis using historical municipal waste management data from five GTA jurisdictions and the City of Toronto over 2002-2008. The study appears to combine descriptive analysis of waste flows and diversion options with review of management practices such as landfill disposal, waste export, recycling/reuse, green-bin source-separated organics programs, and biological treatment pathways; it is best characterized as an applied systems/policy assessment rather than an experimental study.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of municipal waste quantities and management shares",
+        "Time-series trend analysis across 2002-2008",
+        "Comparative cross-jurisdiction benchmarking",
+        "Proportional analysis of disposal versus diversion streams",
+        "Scenario or options analysis for integrated waste management pathways",
+        "Likely tabulation of waste export, landfill dependence, and diversion program performance"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "Minitab",
+        "Municipal waste reporting databases and spreadsheet tools"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "readxl",
+        "forecast"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Waste generation forecasting",
+        "Clustering of municipalities by diversion performance",
+        "Optimization modeling for collection and treatment routing"
+      ],
+      "gis_remote_sensing": [
+        "ArcGIS for facility catchment and transport distance mapping",
+        "QGIS for municipal service area visualization",
+        "Spatial analysis of landfill/export logistics"
+      ],
+      "other_tech": [
+        "Anaerobic digestion systems",
+        "Aerobic composting systems",
+        "Green-bin source-separated organics collection infrastructure",
+        "Material recovery facility process tracking"
+      ]
+    },
+    "findings": [
+      "Heavy historical reliance on landfill disposal and cross-border export of GTA waste created strategic vulnerability, especially with the expiry of Michigan export arrangements.",
+      "Public opposition to new landfill siting and concern over incinerator emissions constrained conventional disposal expansion and increased the need for alternative waste strategies.",
+      "An integrated waste management model combining source reduction, recycling/reuse, source-separated organics diversion, and aerobic/anaerobic organic treatment was identified as the most sustainable solution for residential waste in the GTA."
+    ],
+    "research_gaps": [
+      "The analysis is based on 2002-2008 data and does not test whether the proposed integrated model performed economically or operationally under post-2010 conditions.",
+      "The abstract does not report detailed quantitative metrics such as diversion rates, cost per tonne, greenhouse gas reductions, contamination rates, or facility throughput constraints.",
+      "The study focuses on residential waste and does not integrate industrial, commercial, and institutional waste streams, behavioral adoption drivers, or granular neighborhood-level spatial analysis."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A municipal waste intelligence platform that integrates collection, diversion, organics contamination, treatment capacity, and disposal/export costs to help cities optimize source-separated organics and recycling programs.",
+        "target_customers": "Regional municipalities, large cities, solid waste authorities, and private haulers in Canada and other urban regions facing landfill constraints",
+        "revenue_model": "Annual enterprise subscription plus onboarding and analytics consulting fees",
+        "tech_stack_needed": "Cloud dashboard, ETL pipelines from weighbridge and route data, GIS layers, optimization engine, forecasting models, contamination analytics, API integrations with municipal reporting systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated organics diversion and anaerobic digestion planning service for municipalities transitioning away from landfill/export dependence, including business case modeling and facility sizing.",
+        "target_customers": "Municipal governments, public-private infrastructure partnerships, regional planning bodies, and waste utilities",
+        "revenue_model": "Project-based consulting fees, retained advisory contracts, and success fees tied to procurement support",
+        "tech_stack_needed": "Waste characterization models, cost-benefit tools, GIS transport analysis, GHG accounting models, policy/regulatory expertise",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Smart bin contamination monitoring and participation tracking solution for green-bin programs to improve organics quality and reduce processing costs.",
+        "target_customers": "Municipal sanitation departments, private residential waste contractors, multi-family property managers",
+        "revenue_model": "Device sales plus recurring software and maintenance contracts",
+        "tech_stack_needed": "Bin-mounted sensors or camera modules, edge AI for contamination detection, wireless connectivity, mobile inspection app, backend analytics platform",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Decision-support service for jurisdictions evaluating landfill, incineration, composting, and anaerobic digestion tradeoffs under public opposition and emissions constraints.",
+        "target_customers": "Provincial agencies, municipalities, metropolitan planning organizations, environmental ministries",
+        "revenue_model": "Advisory retainers, commissioned studies, and policy design contracts",
+        "tech_stack_needed": "Scenario modeling tools, emissions calculators, stakeholder mapping, GIS siting models, cost and risk dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Large metropolitan municipalities with mature but under-optimized recycling and organics programs",
+      "Private waste collection and processing firms seeking better route economics and lower contamination in organics streams",
+      "Public agencies and infrastructure investors planning composting or anaerobic digestion facilities under landfill scarcity and emissions scrutiny"
+    ],
+    "funding_opportunities": [
+      "Natural Sciences and Engineering Research Council of Canada (NSERC) Applied Research and Development grants",
+      "Sustainable Development Technology Canada (SDTC) for waste diversion and circular economy technologies",
+      "Federation of Canadian Municipalities Green Municipal Fund",
+      "Ontario Centre of Innovation cleantech and smart city programs",
+      "World Bank or IFC urban services and circular economy financing for emerging-market deployment"
+    ],
+    "research_to_product_pathway": "The clearest pathway is to convert the study's integrated waste-management framework into a municipal decision-support SaaS product that quantifies diversion, organics capacity, transport cost, and disposal risk by jurisdiction. Pairing software with consulting for green-bin expansion and anaerobic digestion planning creates a near-term revenue model while building proprietary operational datasets.",
+    "bangladesh_context": "Although the paper is not about fisheries, its organics-diversion and anaerobic treatment logic is directly relevant to Bangladesh's urban fish markets, municipal wet waste, and agro-processing residues, where poor segregation increases disposal and public-health burdens. A localized version could support city corporations and fish landing/wholesale markets in Dhaka or Chattogram with segregated organic waste recovery, biogas production, and cleaner compliance under evolving environmental regulation.",
+    "business_ideas": [
+      "A municipal waste intelligence platform that integrates collection, diversion, organics contamination, treatment capacity, and disposal/export costs to help cities optimize source-separated organics and recycling programs.",
+      "Integrated organics diversion and anaerobic digestion planning service for municipalities transitioning away from landfill/export dependence, including business case modeling and facility sizing.",
+      "Smart bin contamination monitoring and participation tracking solution for green-bin programs to improve organics quality and reduce processing costs.",
+      "Decision-support service for jurisdictions evaluating landfill, incineration, composting, and anaerobic digestion tradeoffs under public opposition and emissions constraints."
+    ],
+    "saas_ideas": [
+      "A municipal waste intelligence platform that integrates collection, diversion, organics contamination, treatment capacity, and disposal/export costs to help cities optimize source-separated organics and recycling programs."
+    ],
+    "processed_at": "2026-06-03T14:29:59.050487+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4411802042",
+    "title": "Effects of Municipal Solid Waste Landfill on Agricultural Land",
+    "year": 2025,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v23i2.82581",
+    "citations": 0,
+    "authors": [
+      "Rafiqul Islam",
+      "Md. Rokonuzzaman",
+      "Md. Siddikur Rahman",
+      "Mahmud Hossain Sumon"
+    ],
+    "keywords": [
+      "Municipal solid waste",
+      "Business",
+      "Agricultural land",
+      "Agriculture",
+      "Waste management",
+      "Environmental planning",
+      "Agricultural economics",
+      "Environmental science",
+      "Geography",
+      "Economics",
+      "Engineering",
+      "Archaeology"
+    ],
+    "summary": "This study evaluated how the Shambhuganj municipal solid waste landfill in Mymensingh affects nearby agricultural soils by sampling soils at the landfill edge, adjacent land, and at 20 m, 40 m, and 60 m distances. Laboratory results showed strongly acidic clay-loam soils with elevated electrical conductivity and very high exchangeable potassium, leading the authors to conclude that land surrounding the landfill is unsuitable for crop production under current conditions.",
+    "methodology": "The research used a field-based environmental soil assessment design focused on landfill-adjacent agricultural land. Soil samples were collected along a distance gradient from the municipal solid waste landfill site (landfill itself, adjacent area, and 20 m, 40 m, and 60 m away), followed by laboratory analysis of key agronomic and contamination-indicator parameters: soil texture, pH, electrical conductivity, organic matter, total nitrogen, C/N ratio, and exchangeable potassium. The study then compared observed values against agronomic optimum ranges to assess land suitability for crop production.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (range and likely mean values)",
+        "Distance-based comparative analysis across sampling points",
+        "Soil fertility/land suitability benchmarking against agronomic optimum thresholds",
+        "Likely tabular comparison of physicochemical parameters by location",
+        "Potential one-way comparison across distance classes, though not explicitly stated in the abstract"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "ggplot2",
+        "dplyr",
+        "readr",
+        "agricolae",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML explicitly used",
+        "Potential future use of spatial risk scoring",
+        "Potential clustering of contaminated vs less-affected soil zones"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing explicitly reported",
+        "Potential future GIS buffer mapping around landfill",
+        "Potential land suitability zoning using QGIS or ArcGIS"
+      ],
+      "other_tech": [
+        "Standard soil physicochemical laboratory analysis",
+        "Soil texture determination",
+        "pH and EC meter measurements",
+        "Exchangeable potassium assay",
+        "Organic matter and total nitrogen wet-lab analysis"
+      ]
+    },
+    "findings": [
+      "Soils around the Shambhuganj landfill were predominantly clay loam and strongly acidic, with an average pH of about 4.174, which is unfavorable for many crops.",
+      "Electrical conductivity ranged from 2.1 to 6.4 mS/cm, indicating elevated soluble salt content and degraded soil quality near the landfill.",
+      "Organic matter ranged from 4.52% to 6.81%, total nitrogen from 0.20% to 0.44%, C/N ratio from 7.56:1 to 14.4:1, and exchangeable potassium from 1369.87 to 4052.66 ppm; taken together, these values were interpreted as exceeding agronomic optimum levels and making nearby land unsuitable for crop production."
+    ],
+    "research_gaps": [
+      "The study appears spatially limited to a single landfill site in Shambhuganj, so findings may not generalize across other waste disposal sites, soil types, or agroecological zones in Bangladesh.",
+      "The abstract does not report heavy metals, pathogens, leachate chemistry, groundwater quality, or crop tissue contamination, which are critical for determining the full agricultural and public health impact of landfill proximity.",
+      "No seasonal replication, crop performance trials, geostatistical mapping, or inferential statistical testing are described, limiting understanding of temporal variability, contamination gradients, and causality."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "Landfill-adjacent agricultural land risk assessment and remediation advisory service for municipalities, agro-enterprises, and landowners in Bangladesh, combining soil sampling, lab interpretation, and crop suitability recommendations.",
+        "target_customers": "Municipal corporations, Union Parishads, peri-urban farmers near dumpsites, waste management operators, NGOs working on environmental health",
+        "revenue_model": "Per-site assessment fee, annual monitoring contracts, remediation planning consultancy",
+        "tech_stack_needed": "Soil testing protocols, portable pH/EC tools, partner laboratory network, GIS mapping, reporting dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A GIS-based landfill buffer and agricultural land suitability decision platform that flags at-risk farmland near waste disposal sites and recommends monitoring or remediation actions.",
+        "target_customers": "Local government engineering departments, Department of Agricultural Extension, environmental regulators, development agencies, large agribusinesses",
+        "revenue_model": "Government or institutional subscription, district-level licenses, custom analytics contracts",
+        "tech_stack_needed": "Web GIS, spatial database, satellite basemaps, soil test data ingestion, alert engine, dashboard UI",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost field soil health kit for rapid screening of pH, EC, and potassium stress in peri-urban agricultural soils exposed to landfill leachate.",
+        "target_customers": "Agricultural input dealers, extension officers, NGOs, commercial farms, municipal environmental units",
+        "revenue_model": "Device sales, consumable test strips/reagents, service calibration contracts",
+        "tech_stack_needed": "Portable sensors, IoT connectivity optional, mobile companion app, calibration software, reagent supply chain",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Soil remediation input package tailored for acidic, salt-affected, landfill-influenced soils, including lime-based amendments, gypsum where relevant, and nutrient balancing recommendations.",
+        "target_customers": "Peri-urban crop farmers, nursery operators, land reclamation contractors, agricultural cooperatives",
+        "revenue_model": "Product sales through agri-input channels, bundled advisory service, dealer commissions",
+        "tech_stack_needed": "Formulation development, field validation trials, packaging, distribution network, agronomic decision support",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Municipal landfill siting, buffer-zone compliance, and agricultural risk management advisory service using soil evidence to support zoning and environmental planning.",
+        "target_customers": "City corporations, Department of Environment, urban planners, donor-funded infrastructure projects",
+        "revenue_model": "Retainer contracts, policy study fees, environmental compliance audits",
+        "tech_stack_needed": "Regulatory expertise, GIS analysis, environmental sampling, reporting templates, stakeholder workshop tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Peri-urban farmers cultivating land within short distances of municipal waste disposal sites in Mymensingh and similar Bangladeshi municipalities",
+      "Municipal authorities and waste management operators responsible for landfill monitoring, compliance, and community risk reduction",
+      "Agricultural extension agencies, NGOs, and donor projects working on soil health, safe food production, and climate-resilient peri-urban agriculture"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Science and Technology special allocation for applied environmental and agricultural research",
+      "Department of Environment Bangladesh and Local Government Engineering Department pilot funding for landfill monitoring and remediation planning",
+      "World Bank, Asian Development Bank, or UNDP urban environmental management and solid waste improvement programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the sampling-and-interpretation workflow into a paid landfill-adjacent soil risk assessment service, then scale it into a GIS-enabled monitoring platform for municipalities and extension agencies. A validated field kit plus dashboard for pH, EC, and nutrient imbalance screening could become the core commercial product.",
+    "bangladesh_context": "Bangladesh's rapid urbanization and widespread use of open or poorly engineered municipal dumping sites create a strong market for landfill-buffer soil monitoring and safer land-use planning. Although this paper is about cropland rather than fisheries, contaminated peri-urban runoff and leachate can also affect ponds and wetland-based aquaculture systems, making integrated soil-water risk management commercially relevant.",
+    "business_ideas": [
+      "Landfill-adjacent agricultural land risk assessment and remediation advisory service for municipalities, agro-enterprises, and landowners in Bangladesh, combining soil sampling, lab interpretation, and crop suitability recommendations.",
+      "A GIS-based landfill buffer and agricultural land suitability decision platform that flags at-risk farmland near waste disposal sites and recommends monitoring or remediation actions.",
+      "Low-cost field soil health kit for rapid screening of pH, EC, and potassium stress in peri-urban agricultural soils exposed to landfill leachate.",
+      "Soil remediation input package tailored for acidic, salt-affected, landfill-influenced soils, including lime-based amendments, gypsum where relevant, and nutrient balancing recommendations.",
+      "Municipal landfill siting, buffer-zone compliance, and agricultural risk management advisory service using soil evidence to support zoning and environmental planning."
+    ],
+    "saas_ideas": [
+      "A GIS-based landfill buffer and agricultural land suitability decision platform that flags at-risk farmland near waste disposal sites and recommends monitoring or remediation actions."
+    ],
+    "processed_at": "2026-06-03T14:30:32.609241+00:00"
+  }
+]

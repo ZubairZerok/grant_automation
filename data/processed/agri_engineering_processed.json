@@ -1,0 +1,480 @@
+[
+    {
+        "id": "https://openalex.org/W4362719064",
+        "title": "Economics of field size and shape for autonomous crop machines",
+        "year": 2023,
+        "citations": 31,
+        "doi": "https://doi.org/10.1007/s11119-023-10016-w",
+        "journal": "Precision Agriculture",
+        "authors": [
+            "A.K.M. Abdullah Al-Amin",
+            "James Lowenberg‐DeBoer",
+            "Kit Franklin",
+            "Karl Behrendt"
+        ],
+        "keywords": [
+            "Profitability index",
+            "Hectare",
+            "Agricultural engineering",
+            "Field (mathematics)",
+            "Precision agriculture",
+            "Production (economics)",
+            "Agriculture",
+            "Agricultural machinery",
+            "Engineering",
+            "Mathematics",
+            "Geography",
+            "Economics"
+        ],
+        "abstract": "Field size and shape constrain spatial and temporal management of agriculture with implications for farm profitability, field biodiversity and environmental performance. Large, conventional equipment struggles to farm small, irregularly shaped fields efficiently. The study hypothesized that autonomous crop machines would make it possible to farm small, non-rectangular fields profitably, thereby preserving field biodiversity and other environmental benefits. Using the experience of the Hands Free Hectare (HFH) demonstration project, this study developed algorithms to estimate field times (h/ha) and field efficiency (%) subject to field size and shape in grain-oil-seed farms of the United Kingdom using four different equipment sets. Results show that field size and shape had a substantial impact on technical and economic performance of all equipment sets, but autonomous machines were able to farm small 1 ha rectangular and non-rectangular fields profitably. Small fields with equipment of all sizes and types required more time, but for HFH equipment sets field size and shape had least impact. Solutions of HFH linear programming model show that autonomous machines decreased wheat production cost by €15/ton to €29/ton and €24/ton to €46/ton for small rectangular and non-rectangular fields respectively, but larger 112 kW and 221 kW equipment with human operators was not profitable for small fields. Sensitivity testing shows that the farms using autonomous machines adapted easily and profitably to scenarios with increasing wage rates and reduced labour availability, whilst farms with conventional equipment struggled. Technical and economic feasibility in small fields imply that autonomous machines could facilitate biodiversity and improve environmental performance. Supplementary Information: The online version contains supplementary material available at 10.1007/s11119-023-10016-w.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W2889366797",
+        "title": "Performance evaluation of modified BAU self-propelled reaper for paddy",
+        "year": 2018,
+        "citations": 17,
+        "doi": "https://doi.org/10.3329/jbau.v16i2.37956",
+        "journal": "Journal of the Bangladesh Agricultural University",
+        "authors": [
+            "Md Mahamudun Noby",
+            "Md. Kamrul Hasan",
+            "Md Rostom Ali",
+            "Chayan Kumer Saha",
+            "Md Monjurul Alam",
+            "Md. Mosharraf Hossain"
+        ],
+        "keywords": [
+            "Economic shortage",
+            "Paddy field",
+            "Economic feasibility",
+            "Mathematics",
+            "Cost analysis",
+            "Toxicology",
+            "Crop",
+            "Environmental science",
+            "Agricultural engineering",
+            "Biology",
+            "Agronomy",
+            "Engineering",
+            "Agricultural economics",
+            "Operations research",
+            "Economics"
+        ],
+        "abstract": "Bangladesh has an agrarian economy in which paddy is the dominant crop. A significant amount of field losses of paddy occurs every year due to natural calamities and a shortage of time during the harvesting period. During this study, a modification was done on locally developed BAU self-propelled reaper and its performance was compared with manual harvesting system of paddy. Several experiments were conducted in Boro paddy (April–May 2017) and Aman paddy harvesting (November–December 2017) at BAU farm of Bangladesh Agricultural University after necessary modification works in the workshop. An experiment was also conducted on Aman paddy in 2017 at BAU farm for determining manual harvesting cost. The technical and economic performances of the modified BAU self-propelled reaper were determined based on the field experiments. Results reveal that average fuel consumption, effective field capacity and field efficiency were 2.71 L/ha, 0.255 ha/h and 77.27%, respectively for the modified BAU self-propelled reaper and 2.88 L/ha, 0.25 ha/h and 75.76%, respectively for the existing BAU self-propelled reaper. These results indicated that field performances of modified BAU self-propelled reaper were better than that of the existing BAU reaper. Paddy harvesting cost was found 916 Tk/ha for modified BAU self-propelled reaper and 9200 Tk/ha for manual harvesting system. The benefit-cost ratio of the modified BAU self-propelled reaper was 2.18. Considering the technical and economic performances, modified BAU self-propelled reaper was found suitable than the existing BAU reaper. So, the modified BAU self-propelled reaper may be introduced in Bangladesh in the commercial basis.J. Bangladesh Agril. Univ. 16(2): 171-177, August 2018",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4389409671",
+        "title": "Estimation of economic life and feasibility of combine harvesters in Bangladesh deploying a unique web-based app",
+        "year": 2023,
+        "citations": 11,
+        "doi": "https://doi.org/10.1016/j.atech.2023.100378",
+        "journal": "Smart Agricultural Technology",
+        "authors": [
+            "Habiba Akter",
+            "Md. Rostom Ali",
+            "Md. Shahinur Alam",
+            "Tumpa R. Sarker",
+            "Sahabuddin Ahamed",
+            "Chayan Kumer Saha"
+        ],
+        "keywords": [
+            "Profitability index",
+            "Depreciation (economics)",
+            "Python (programming language)",
+            "Estimation",
+            "Web application",
+            "Computer science",
+            "Software",
+            "Agriculture",
+            "Economic evaluation",
+            "Environmental economics",
+            "Agricultural engineering",
+            "Business",
+            "Engineering",
+            "Economics",
+            "World Wide Web",
+            "Profit (economics)",
+            "Systems engineering",
+            "Finance"
+        ],
+        "abstract": "Combine harvester is one of the most crucial pieces of harvesting equipment in modern agriculture. Farmers and entrepreneurs employing a combine harvester need to focus on two pivotal factors: its profitability and optimal replacement time. Proper performance in this scenario can lead to prompt, and high-quality farm operations, enhancing income and simultaneously reducing product expenses significantly. This paper proposes a web-based application that would allow estimating the economic life and feasibility of combine harvesters in Bangladesh. The minimum cost value determination process has been used to estimate economic life by applying the double declining depreciation method. A high-level Python web framework has been used for the design and development of the software. The combine harvester exhibits a consistent economic life of 10 years for 300 to 450 hours of annual use, with an increase in average yearly use from 300 to 450 hours. As average yearly usage increases, the combine harvester's economic life declines drastically after 500 hours of operation. Comparison with manual estimation shows that economic feasibility estimated by the web-based app provides more relevant data. The web-based app provides a useful tool for farmers, and entrepreneurs in Bangladesh to estimate the economic life and feasibility of combine harvesters, enabling better decision-making and improved managerial policies.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W2032234302",
+        "title": "PHYSICAL PROPERTIES OF GRAM AS A FUNCTION OF MOISTURE CONTENT",
+        "year": 2001,
+        "citations": 47,
+        "doi": "https://doi.org/10.1081/jfp-100105195",
+        "journal": "International Journal of Food Properties",
+        "authors": [
+            "M.M.I. Chowdhury",
+            "Rahul Sarker",
+            "B. K. Bala",
+            "Mohammad Anwar Hossain"
+        ],
+        "keywords": [
+            "Water content",
+            "Materials science",
+            "Bulk density",
+            "Composite material",
+            "Angle of repose",
+            "Porosity",
+            "Moisture",
+            "Particle density",
+            "Gram",
+            "Static friction",
+            "Surface roughness",
+            "Galvanization",
+            "Soil water",
+            "Volume (thermodynamics)",
+            "Soil science",
+            "Geotechnical engineering",
+            "Environmental science",
+            "Layer (electronics)"
+        ],
+        "abstract": "This study was carried out to determine the effect of moisture content on some physical properties of gram. Six levels of moisture content ranging from 10.83 to 31.20 percent (dry basis) were considered for this study. Length, width, thickness, diameter of equivalent sphere, mass of 1000 grains and porosity increased linearly from 7.968 to 8.758 mm, 5.864 to 6.554 mm, 5.713 to 6.359 mm, 6.770 to 8.795 mm, 137.97 to 172.73 g, and 33.17 to 35.85% respectively with the increase of moisture content from 10.83 to 31.20%. The angle of repose increased from 27.03 to 33.27° with the increase of moisture content. Bulk density and true density decreased linearly from 787.31 kg/m3 to 712.61 kg/m3 and 1398 kg/m3 to 1250 kg/m3, respectively. Static coefficient of friction was determined over plywood, galvanized steel, celluloid sheet, and glass sheet. Static coefficient of friction varied from material to material and depended on the roughness and wetness of the true. The highest coefficient of static friction was found over plywood and lowest for glass sheet among the materials tested.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W2883461908",
+        "title": "Performance evaluation of power-operated reapers for harvesting rice at farmers’ field",
+        "year": 2018,
+        "citations": 13,
+        "doi": "https://doi.org/10.3329/jbau.v16i1.36495",
+        "journal": "Journal of the Bangladesh Agricultural University",
+        "authors": [
+            "Md Ashraful Alam",
+            "Anwar Hossen",
+            "A. K. M. Saiful Islam",
+            "Monjurul Alam"
+        ],
+        "keywords": [
+            "Economic shortage",
+            "Production (economics)",
+            "Power consumption",
+            "Mathematics",
+            "Paddy field",
+            "Labor cost",
+            "Agricultural engineering",
+            "Toxicology",
+            "Animal science",
+            "Agricultural science",
+            "Wage",
+            "Environmental science",
+            "Agricultural economics",
+            "Economics",
+            "Power (physics)",
+            "Agronomy",
+            "Biology",
+            "Physics",
+            "Labour economics",
+            "Engineering",
+            "Mechanical engineering"
+        ],
+        "abstract": "Harvesting is one of the major labor intensive works in rice cultivation. Appropriate harvesting machinery is urgently needed to reduce labor and production costs. Production cost of rice becomes high due to labor shortage and high wage rate during harvesting time. Techno-economic performance of Korean self-propelled reaper (KR), China self-propelled reaper (CR) and BRRI reaper (BR) were evaluated in order to identify the field constrains and problems of the reapers at Mithapukur of Rangpur, Bangladesh during Aman season of 2013. The actual field capacities of the KR, CR and BR were found 0.18, 0.17 and 0.15 ha h–1with the corresponding field efficiency of 55, 68 and 56%, respectively. The variation of field capacity among the models was due to turning time losses, weight of the reaper and operator’s skill. The fuel consumption of the reapers was 4.11, 2.61 and 8.39 l ha–1 for KR, CR and BR, respectively. The shattering loss of paddy harvesting was 1.66, 1.50 and 1.45% for KR, CR and BR, respectively. The break-even area of the reapers was 9.15, 7.82 and 8.43 ha yr-1 for KR, CR and BR, respectively. It is evident that the reaper could be used successfully as labor saving and user friendly technology to eliminate post-harvest problems in Bangladesh.J. Bangladesh Agril. Univ. 16(1): 144-150, April 2018",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W3169424018",
+        "title": "Harvester Evaluation Using Real-Time Kinematic GNSS and Hiring Service Model",
+        "year": 2021,
+        "citations": 6,
+        "doi": "https://doi.org/10.3390/agriengineering3020024",
+        "journal": "AgriEngineering",
+        "authors": [
+            "Md. Shazid Hasan",
+            "Takashi Tanaka",
+            "Md. Mohsin Ali",
+            "Chayan Kumer Saha",
+            "Md. Mahmudul Alam"
+        ],
+        "keywords": [
+            "GNSS applications",
+            "Profitability index",
+            "Payback period",
+            "Investment (military)",
+            "Economic shortage",
+            "Internal rate of return",
+            "Business",
+            "Service (business)",
+            "Operations management",
+            "Computer science",
+            "Finance",
+            "Engineering",
+            "Production (economics)",
+            "Economics",
+            "Telecommunications",
+            "Marketing",
+            "Global Positioning System",
+            "Government (linguistics)"
+        ],
+        "abstract": "To reduce human drudgery and the risk of labor shortages in the Asian developing countries, the appropriate introduction of agricultural machinery, especially combine harvesters, is an urgent task. Custom hiring services (CHSs) are expected to contribute to making paddy harvesters prevalent in developing countries; however, the economic performance has been rarely quantified. The study was carried out to precisely evaluate the machine performance attributes of medium and large combine harvesters using the real-time kinematic (RTK) global navigation satellite system (GNSS) and to estimate the economic performance of CHSs of paddy harvesters in Japan, as a typical case of Asian countries. The financial profitability was evaluated by four major indicators: net present value, benefit–cost ratio, internal rate of return, and payback period. The financial indicators showed that both types of harvester could be considered financially viable. Thus, the investment in combine harvesters can be highly profitable for CHS business by a local service provider and custom-hire entrepreneur, providing a great opportunity to use a combine harvester without initial investment by general farmers. The findings demonstrated the high feasibility of CHSs of paddy harvesters in Japan, while they highlighted that further study is needed to estimate the feasibility of CHS in the other Asian developing countries.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W3137515626",
+        "title": "Development and Evaluation of Solar Powered Manually Operated Sprayer Cum Grasscutter",
+        "year": 2021,
+        "citations": 1,
+        "doi": "https://doi.org/10.5455/faa.51838",
+        "journal": "Fundamental and applied agriculture",
+        "authors": [
+            "Milufarzana Milufarzana",
+            "Golam Saklain Jim",
+            "Selina Banu",
+            "Md Rakib Hasan",
+            "Anisur Rahman"
+        ],
+        "keywords": [
+            "Sprayer",
+            "Computer graphics (images)",
+            "Environmental science",
+            "Computer science",
+            "Engineering",
+            "Mechanical engineering"
+        ],
+        "abstract": "Spraying of pesticides and cutting the grass is an important task in the agricultural sector to protect the crops from insects for obtaining high yield. In this study, a solar-powered sprayer cum grasscutter was introduced. The total fabrication cost of the solar powered sprayer cum grasscutter was 12550 Tk.. The application rate of the sprayer was 281.25 lit/ha with spray coverage of 46.7%. The theoretical field capacity and the effective field capacity of sprayer cum grasscutter were 0.08ha/hr and 0.06ha/hr respectively. The field efficiency of solar-powered sprayer cum grasscutter was found 75%, for an average of 2.1 km/hr operating speed. This research observed that cutting efficiency was 79%. The operating cost of the machine was 903.17 Tk/ha. The solar-powered sprayer cum grasscutter is free from pollution because no fuel is needed. The price of the machine is low as compared to others, which are available in the market. [Fundam Appl Agric 2021; 6(1.000): 35-42]",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4312705837",
+        "title": "Performance Evaluation of New Rotary Blades and Roller Cutter of Versatile Multi-Crop Planter on Residue Management",
+        "year": 2022,
+        "citations": 3,
+        "doi": "https://doi.org/10.17582/journal.sja/2022/38.5.211.221",
+        "journal": "Sarhad Journal of Agriculture",
+        "authors": [
+            "Abdullah Al Musabbir",
+            "Md Abedur Rahman",
+            "Naveed Anjum",
+            "Mustajab Ali"
+        ],
+        "keywords": [
+            "Residue (chemistry)",
+            "Agricultural engineering",
+            "Agronomy",
+            "Crop",
+            "Crop residue",
+            "Environmental science",
+            "Engineering",
+            "Biology",
+            "Agriculture"
+        ],
+        "abstract": "T he increasing human population poses a difficult challenge for the agricultural systems to meet up and maintain food security",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4400585017",
+        "title": "Performance Study of STR Dryer for Paddy",
+        "year": 2016,
+        "citations": 2,
+        "doi": "https://doi.org/10.61361/jambe.v7i1.114",
+        "journal": "Journal of agricultural machinery and bioresources engineering.",
+        "authors": [
+            "Shefali Aktar",
+            "R. Kibria",
+            "Md. Mahmudul Alam",
+            "M. Kabir",
+            "Chayan Kumer Saha"
+        ],
+        "keywords": [
+            "Environmental science",
+            "Agricultural engineering",
+            "Pulp and paper industry",
+            "Engineering"
+        ],
+        "abstract": "The study was conducted with a view to evaluate technical performance of a STR dryer in Bangladesh and to assess adaptability of the dryer at small paddy traders and large farmers’ levels in Bangladesh. The experiment was conducted during December 05-07, 2014 at the workshop of the Department of Farm Power and Machinery, Bangladesh Agricultural University, Mymensingh, Bangladesh. The capacity of the STR dryer was about 300 kg per batch. The study was conducted with two kinds of samples. Firstly in experiment- 1 and 2, the dryer removed moisture content of paddy from about 18.2% to 12% on an average 3 hrs time. Secondly, in experiments 2, 3 and 4, it removed moisture 14.1 to 10.9% (wb) on an average 2 hrs of time. The ambient air temperature and relative humidity were about 18.36°C-28.95°C and 55.4%-91.8%, respectively. The drying temperature of STR dryer for paddy drying was in the range of 38°C to 42°C. The drying and the heat conveying efficiencies of the STR dryer were found about 31.2% and 19.91%, respectively. The overall dryer efficiency was found about 22.7%, which satisfy the standard batch dryer performance. Considering the level of technology and the capacity, STR dryer meets the requirements of small paddy traders and large farmers of Bangladesh and recommended for adaptation in Bangladesh conditions.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W2313484042",
+        "title": "Problems in Adopting Agricultural Machinery",
+        "year": 2006,
+        "citations": 0,
+        "doi": "https://doi.org/10.4035/jsfwr.41.185",
+        "journal": "Japanese Journal of Farm Work Research",
+        "authors": [
+            "Tofael Ahamed"
+        ],
+        "keywords": [
+            "Agriculture",
+            "Agricultural engineering",
+            "Environmental science",
+            "Engineering",
+            "Biology",
+            "Ecology"
+        ],
+        "abstract": "",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4210254987",
+        "title": "Production Risk and Technical Inefficiency in Bean ( &lt;i&gt;Phaseolus Vulgaris&lt;/i&gt;) Farming",
+        "year": 2022,
+        "citations": 0,
+        "doi": "https://doi.org/10.2139/ssrn.4015143",
+        "journal": "SSRN Electronic Journal",
+        "authors": [
+            "Ratna Begum",
+            "Sajia Sharmin",
+            "Sandip Mitra",
+            "Limon Deb",
+            "M. Kamruzzaman",
+            "Md. Akhtaruzzaman Khan"
+        ],
+        "keywords": [
+            "Phaseolus",
+            "Inefficiency",
+            "Production (economics)",
+            "Agriculture",
+            "Agricultural science",
+            "Business",
+            "Agronomy",
+            "Economics",
+            "Biology"
+        ],
+        "abstract": "",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4400415823",
+        "title": "Performance of Manually Operated Mustard Oil Mill Used in Nepal",
+        "year": 1996,
+        "citations": 0,
+        "doi": "https://doi.org/10.61361/jambe.v3i12.76",
+        "journal": "Journal of agricultural machinery and bioresources engineering.",
+        "authors": [
+            "Dev Shrestha",
+            "J. Tiwari",
+            "M. D. Hussain",
+            "M. A. Zaman",
+            "Md. Ahiduzzaman"
+        ],
+        "keywords": [
+            "Mill",
+            "Mustard seed",
+            "Pulp and paper industry",
+            "Engineering",
+            "Biology",
+            "Mechanical engineering",
+            "Horticulture"
+        ],
+        "abstract": "Manually operated mustard oil mill used in Nepal has been described in this paper. Operating procedure and force analysis have been done. The result obtained from force analysis is used to estimate the pressure exerted to crush the mustard seed. The oil extraction pattern under different operating conditions at different batch sizes is determined. 20 kg batch is found optimum and 69.16% of the total oil content is extracted. The pressure developed is only 1.36 MPa which is much less than the recommended value of 7.85 MPa. The efficiency of oil extraction can be increased mainly by increasing the pressure applied on the mustard seeds; increasing the arm length of the crossed beam and/or Increasing the compression beam distance would give increased applied pressure. Some physical properties of mustard seed have been described.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4400416289",
+        "title": "Design and Development of a Power Tiller Mounted Sugarcane Harvester",
+        "year": 1996,
+        "citations": 0,
+        "doi": "https://doi.org/10.61361/jambe.v3i12.60",
+        "journal": "Journal of agricultural machinery and bioresources engineering.",
+        "authors": [
+            "S. M. I. Hossain",
+            "Mujahid Hussain",
+            "MM Hossain",
+            "Md. Ahiduzzaman"
+        ],
+        "keywords": [
+            "Tiller (botany)",
+            "Agronomy",
+            "Agricultural engineering",
+            "Engineering",
+            "Biology"
+        ],
+        "abstract": "A low cost power tiller mounted sugarcane harvester was designed and developed in the Department of Farm Power and Machinery, Bangladesh Agricultural University, Mymensingh. The harvester was mounted at the front of the power tiller. This machine was suitable for cutting the sugarcane only. The harvested cane was gathered manually. The field capacity of the machine was 0.5 ha/day. The total fabricating cost of the machine was Tk. 3955. The cost of harvesting sugarcane was Tk. 1450 and Tk. 986 per ha for manual and mechanical harvesting respectively.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4400421221",
+        "title": "Crushing Mechanism of Oil Seeds and Performances of Animal Powered Ghani",
+        "year": 1995,
+        "citations": 0,
+        "doi": "https://doi.org/10.61361/jambe.v2i1.48",
+        "journal": "Journal of agricultural machinery and bioresources engineering.",
+        "authors": [
+            "Md. Shahinoor Islam",
+            "Rituparna Sarker",
+            "Muhammad M. Hussain",
+            "Muhammad M. Hussain",
+            "Aminul Islam"
+        ],
+        "keywords": [
+            "Mechanism (biology)",
+            "Engineering",
+            "Mechanical engineering",
+            "Philosophy",
+            "Epistemology"
+        ],
+        "abstract": "This paper describes the crushing mechanism of oil seeds, analyses the forces involved and the performance of animal powered ghani used in oil extraction. Comparisons of the performances of animal powered ghani with electrical and diesel powered ghanies are made. There was no significant difference of oil recovery between the various methods of crushing. The oil yield was higher at the beginning than the subsequent operating times and it was reduced very sharply after 2 hours of crushing. The pulling force was increased with crushing time as well as with crushing load.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4400421316",
+        "title": "Development and Evaluation of a Chopping Machine for Animal Feed",
+        "year": 1995,
+        "citations": 0,
+        "doi": "https://doi.org/10.61361/jambe.v2i1.44",
+        "journal": "Journal of agricultural machinery and bioresources engineering.",
+        "authors": [
+            "A. T. M. Ziauddin",
+            "M. Nasimul Huq",
+            "Poritosh Roy"
+        ],
+        "keywords": [
+            "Computer science",
+            "Artificial intelligence"
+        ],
+        "abstract": "A manually operated chopping machine was designed, developed and tested for chopping animal feeds. The capacity of the machine was determined for chopping straw. German grass and Napier grass were compared with traditional chopping (chopping with sickle) method. The machine could chop straw at a capacity of 32.21 kg/hr to 55.36 kg/hr. The average capacity for German grass and Napier grass were 123.48 kg/hr and 171.546 kg/hr, respectively. This machine was capable of chopping 2 to 3 times higher than that of chopping by sickle. Also, it was capable to control the length of chopped straw according to requirement. The performance tests indicate that the facility could be used in the farm level with high satisfaction.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4400588023",
+        "title": "Drying of Paddy Seed Using Flat Bed Drier",
+        "year": 2009,
+        "citations": 0,
+        "doi": "https://doi.org/10.61361/jambe.v5i12.93",
+        "journal": "Journal of agricultural machinery and bioresources engineering.",
+        "authors": [
+            "B. K. Bala",
+            "M. H. Islam",
+            "Manidipa Paul",
+            "Moududul Haque"
+        ],
+        "keywords": [
+            "Agricultural engineering",
+            "Environmental science",
+            "Engineering"
+        ],
+        "abstract": "This study was conducted to evaluate the field level performance of a flat bed drier. The flat bed drier installed at Agriculture farm, Bangladesh Agricultural University, Mymensingh, was used to investigate the performance of the dryer for drying of paddy seed. The drier consists of an axial fan, a biomass furnace and a drying bin with perforated floor. Two sets of full scale experimental runs on drying of paddy seed were carried out in the month of May, 2007 and 2008. During drying ambient temperature, relative humidity, inlet air temperature and air flow rate were measured at fifteen minutes interval and three samples were collected to measure the moisture content at one hour interval. The performance of the dryer was evaluated in terms of the drying rate, specific energy utilization, drying efficiency and operational cost, pay back period and quality of dried paddy seed. The paddy seed was dried from 23.3 to 15% moisture content (wb) within 8 hours using inlet air temperature in the range of 3742°C and air flow rate in range of 0.18 0.23 m/s. The specific energy utilization, drying efficiency and operational cost were 454 kJ/kg, 74% and Tk. 0.41/kg respectively. Pay back period of the drier is about three months for drying seed paddy and about 14 months for drying paddy for consumption. The germination percentage and viability of dried paddy seed were 71% and 96.6% respectively. The drier was found suitable for drying of paddy seed in Bang Bangladesh especially during rainy season.",
+        "topic_slug": "agri_engineering"
+    },
+    {
+        "id": "https://openalex.org/W4412551694",
+        "title": "Modeling of a combine harvester speed for reducing harvesting loss of paddy",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.1007/s44279-025-00297-2",
+        "journal": "Discover Agriculture",
+        "authors": [
+            "Sahabuddin Ahamed",
+            "Md. Jobaer Hossain",
+            "Md. Rostom Ali",
+            "Chayan Kumer Saha",
+            "M. Hussain",
+            "Md. Hazrat Ali",
+            "Anisur Rahman",
+            "Md. Monjurul Schwab Alam"
+        ],
+        "keywords": [
+            "Agricultural engineering",
+            "Computer science",
+            "Engineering"
+        ],
+        "abstract": "Loss reduction of paddy during harvesting is one of the most strategic options for ensuring food security for the growing population of Bangladesh. Amongst the many other factors, harvesting speed of a paddy combine harvester is more crucial one to be focused. Developed countries have found the appropriate harvesting speed of combine harvester for paddy harvesting in their countries. However, no recommended standard harvesting speed for combine harvester operation in the paddy fields of Bangladesh have been reported in the research literatures. Hence, this study was conducted in a paddy field (BRRI Dhan 75) of Seskandi, Purbadhala, Netrokona, Bangladesh in two Aman seasons (November 2022 and November 2023) to investigate the effect of harvesting speed of combine harvester on harvesting loss of paddy. Harvesting loss was significant at low harvesting speed but tends to decrease with the increase in harvesting speed. Harvesting loss stabilizes to some extent while harvesting speed was in the range of 2.3 km/h to 3.8 km/h. Total harvesting loss (1.09% in Aman/November 2022 and 0.40% in Aman/November 2023) was lowest at 3.8 km/h harvesting speed of the selected combine harvester (FM World Half Feed DR-150A). Hence, 3.8 km/h will be the appropriate harvesting speed of the selected combine harvester for reducing harvesting loss in the paddy field of BRRI Dhan 75. A statistically significant (Significance F value: 0.00149) model has been developed to predict the harvesting loss of paddy corresponding to harvesting speed of combine harvester and moisture content of paddy. This model can best be incorporated with necessary sensors in developing harvesting loss monitoring system in the combine harvester. Dissemination of the research findings among the farmer, operator, entrepreneur and manufacturer of combine harvester is suggested to reduce paddy harvesting losses in Bangladesh.",
+        "topic_slug": "agri_engineering"
+    }
+]

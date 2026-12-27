@@ -1,0 +1,1918 @@
+[
+  {
+    "id": "https://openalex.org/W3090140471",
+    "title": "Extreme warm acclimation temperature alters oxygen consumption, micronucleus formation in erythrocytes, and gill morphology of rohu (Labeo rohita) fingerlings",
+    "year": 2020,
+    "journal": "Fish Physiology and Biochemistry",
+    "doi": "https://doi.org/10.1007/s10695-020-00886-6",
+    "citations": 24,
+    "authors": [
+      "SM Majharul Islam",
+      "Md. Mahiuddin Zahangir",
+      "Mohammad Ashaf‐Ud‐Doulah",
+      "Mt. Marufa Khatun",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Labeo",
+      "Biology",
+      "Acclimatization",
+      "Gill",
+      "Micronucleus",
+      "Hemoglobin",
+      "Aquaculture",
+      "Animal science",
+      "Ecology",
+      "Fishery",
+      "Micronucleus test",
+      "Fish <Actinopterygii>",
+      "Toxicity",
+      "Biochemistry",
+      "Internal medicine"
+    ],
+    "summary": "This study examined how exposure to an extreme warm acclimation temperature affects the physiology and cellular health of rohu (Labeo rohita) fingerlings, a major aquaculture species in South Asia. Based on the title and keywords, the researchers found that elevated temperature changed oxygen consumption, increased micronucleus formation in erythrocytes as an indicator of genotoxic or cellular stress, and altered gill morphology, suggesting that thermal stress can impair fish health and performance.",
+    "methodology": "The study appears to have used a controlled laboratory acclimation experiment in which rohu fingerlings were maintained at an extreme warm temperature and compared against a normal-temperature control or baseline condition. Measurements likely included fish oxygen consumption assays for metabolic response, micronucleus testing on erythrocytes using blood smears or microscopy for cellular damage assessment, and histological or microscopic examination of gill morphology to identify structural changes associated with thermal stress.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Micronucleus test"
+      ]
+    },
+    "findings": [
+      "Extreme warm acclimation temperature altered oxygen consumption in rohu fingerlings, indicating a measurable metabolic response to heat stress.",
+      "Warm temperature exposure increased micronucleus formation in erythrocytes, suggesting elevated cellular or genotoxic stress under thermal challenge.",
+      "Gill morphology was altered under extreme warm acclimation, implying compromised respiratory structure and possible reduced resilience in aquaculture conditions."
+    ],
+    "research_gaps": [
+      "The title and keywords do not indicate whether long-term growth, survival, feed conversion, or recovery after heat exposure were evaluated, limiting farm-level interpretation.",
+      "It is unclear whether multiple temperature levels, exposure durations, or life stages were tested, so thermal thresholds for rohu production remain insufficiently defined.",
+      "The work appears focused on physiological and cellular biomarkers rather than practical mitigation strategies such as aeration, stocking density adjustment, or nutritional interventions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A hatchery and farm stress-screening kit for rohu and other carp that combines rapid blood-smear micronucleus assessment protocols with gill health scoring to detect early thermal stress before mortality or poor growth occurs.",
+        "target_customers": "Carp hatcheries, nursery operators, and grow-out farms in Bangladesh and South Asia; aquatic animal health labs; university extension services",
+        "revenue_model": "Per-kit product sales plus paid lab validation services and training",
+        "tech_stack_needed": "Microscopy tools, standardized staining consumables, blood sampling supplies, gill scoring atlas, mobile reporting interface, cloud database for farm records",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A thermal stress decision-support platform for carp farming that integrates pond temperature and dissolved oxygen monitoring with species-specific risk thresholds derived from rohu physiology studies to trigger management alerts.",
+        "target_customers": "Medium to large pond aquaculture operators, hatchery networks, aquaculture integrators, NGOs supporting climate-resilient fish farming",
+        "revenue_model": "Monthly subscription per farm or per pond, with premium analytics and enterprise dashboards",
+        "tech_stack_needed": "Water temperature and dissolved oxygen sensors, mobile app, alert engine, farm dashboard, species-specific rule base, data storage and analytics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A climate-risk audit and thermal management advisory service for carp hatcheries that uses physiological stress markers and pond monitoring data to optimize acclimation, transport, nursery management, and emergency heat-response plans.",
+        "target_customers": "Commercial hatcheries, seed producers, fish farmer cooperatives, development agencies working on aquaculture adaptation",
+        "revenue_model": "Consulting fees, annual service contracts, and training workshops",
+        "tech_stack_needed": "Field sampling protocols, portable water quality meters, microscopy access, farm data collection tools, reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rohu and Indian major carp hatcheries managing fingerling survival during warm months",
+      "Pond-based aquaculture farms in Bangladesh facing rising water temperature and low dissolved oxygen episodes",
+      "Aquatic animal health laboratories, universities, and extension programs needing stress biomarker tools for fish health monitoring"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the identified thermal stress biomarkers—oxygen consumption changes, erythrocyte micronucleus frequency, and gill damage—into a practical farm diagnostic and alert system for hatcheries and nurseries. Pairing low-cost pond sensors with a standardized fish health screening kit would create a commercially viable solution for early heat-stress detection and management in carp aquaculture.",
+    "bangladesh_context": "Rohu is one of the most important cultured carps in Bangladesh, so heat-stress impacts on fingerlings are directly relevant to hatchery output, pond productivity, and farmer income under warming climate conditions. The research supports market opportunities for low-cost fish health diagnostics and pond monitoring services tailored to Bangladesh's carp-dominated aquaculture sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:33.358999+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2340498955",
+    "title": "Anoxia treatment for selectively controlling spider mites<i>Tetranychus urticae</i>and<i>Panonychus citri</i>with little impact on the predatory mite<i>Neoseiulus californicus</i>",
+    "year": 2016,
+    "journal": "International Journal of Acarology",
+    "doi": "https://doi.org/10.1080/01647954.2016.1171899",
+    "citations": 4,
+    "authors": [
+      "C.-H. Wang",
+      "Takeshi Suzuki",
+      "Katsumi Ohyama",
+      "Mohammad Shaef Ullah",
+      "Tetsuo Gotoh"
+    ],
+    "keywords": [
+      "Tetranychus urticae",
+      "Biology",
+      "Spider mite",
+      "Spider",
+      "Mite",
+      "PEST analysis",
+      "Acaricide",
+      "Predation",
+      "Horticulture",
+      "Botany",
+      "Toxicology",
+      "Zoology",
+      "Ecology"
+    ],
+    "summary": "This study evaluated whether short-duration anoxia treatment could selectively kill two important pest spider mites, Tetranychus urticae and Panonychus citri, while sparing the beneficial predatory mite Neoseiulus californicus. The results showed strong selective control: pest mite eggs and adult females were completely eliminated under specific temperature-time combinations, whereas survival of the predator remained moderate to very high, indicating promise for non-chemical mite management.",
+    "methodology": "The research used controlled laboratory exposure experiments in which a deoxidant-based anoxia treatment composed of iron, calcium chloride, and silicon dioxide was applied to eggs and adult females of two pest spider mite species and to eggs and adult females of the predatory mite Neoseiulus californicus. Treatments were tested at different temperatures (20°C and 25°C) and exposure durations, and post-treatment survival was compared across species and life stages to assess selectivity.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "deoxidant consisting of iron, calcium chloride and silicon dioxide",
+        "anoxia treatment"
+      ]
+    },
+    "findings": [
+      "No eggs of the pest spider mites survived after 18 hours of anoxia at 20°C or 12 hours at 25°C.",
+      "No adult female pest spider mites survived after 15 hours of anoxia at 20°C or 8 hours at 25°C.",
+      "The predatory mite Neoseiulus californicus showed substantially higher tolerance, with 53% and 72% egg survival under the pest-lethal egg treatments and more than 95% adult female survival under the pest-lethal adult treatments."
+    ],
+    "research_gaps": [
+      "The abstract reports laboratory efficacy only and does not show performance under commercial greenhouse, nursery, storage, or transport conditions.",
+      "No economic analysis, operational protocol, or packaging/system design is provided for scaling anoxia treatment into a commercial pest-control process.",
+      "The study focuses on immediate survival in a single beneficial mite species and does not address sublethal effects, reproduction after treatment, or compatibility with broader integrated pest management programs."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A sealed anoxia-treatment kit for greenhouse and nursery operators that uses deoxidant sachets to disinfest plants, seedlings, or propagation material infested with spider mites while preserving released beneficial predatory mites.",
+        "target_customers": "Commercial greenhouse vegetable growers, ornamentals nurseries, citrus nurseries, and biological-control-based horticulture producers",
+        "revenue_model": "Product sale of treatment kits and recurring sales of consumable deoxidant cartridges or sachets",
+        "tech_stack_needed": "Gas-impermeable treatment bags or chambers, deoxidant formulation, time-temperature protocol guide, optional oxygen indicator strips, simple monitoring sensors",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A compact controlled-atmosphere treatment chamber for high-value horticulture that automates oxygen depletion and exposure timing to selectively suppress spider mites before shipment or planting.",
+        "target_customers": "Large nurseries, plant exporters, seedling producers, and postharvest horticulture packhouses",
+        "revenue_model": "Equipment sale with maintenance contracts and consumables",
+        "tech_stack_needed": "Sealed chamber, oxygen sensors, temperature control, timer/controller, deoxidant or oxygen-scavenging module, safety interlocks",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "An IPM protocol design service that integrates anoxia treatment with predatory mite release programs to reduce acaricide use in protected cultivation systems.",
+        "target_customers": "Greenhouse operators, horticulture cooperatives, export farms, and biological control distributors",
+        "revenue_model": "Consulting fee, training contracts, and seasonal implementation support",
+        "tech_stack_needed": "Treatment SOPs, infestation assessment tools, environmental monitoring, training materials, compatibility decision framework for biological control",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A technical training package for growers and extension officers on selective non-chemical mite control using anoxia, focused on preserving beneficial mites and reducing resistance pressure.",
+        "target_customers": "Agricultural extension agencies, grower associations, NGOs, and commercial horticulture training centers",
+        "revenue_model": "Per-trainee fee, institutional licensing, and workshop contracts",
+        "tech_stack_needed": "Standardized curriculum, demonstration kits, treatment checklists, multilingual mobile or web learning materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Protected-cultivation growers producing vegetables, strawberries, flowers, and ornamentals with recurring spider mite problems",
+      "Citrus and fruit-plant nurseries needing residue-free pest suppression on planting material",
+      "Biological control distributors and IPM service providers supporting predatory mite-based pest management programs"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the tested anoxia protocol into a standardized treatment kit or chamber for nurseries and greenhouses, with validated exposure times at 20-25°C for plants carrying pest mites and beneficial Neoseiulus californicus. Pilot trials on commercial propagation material, followed by protocol optimization for workflow, oxygen monitoring, and cost per treatment, would enable a sellable non-chemical IPM product.",
+    "bangladesh_context": "Bangladesh has growing demand for safer pest management in horticulture and protected cultivation, especially where overuse of acaricides raises residue and resistance concerns. A low-chemical anoxia treatment system could fit Bangladesh's need for affordable IPM tools in nurseries and high-value crop production, while supporting export-oriented quality standards and reduced pesticide dependence.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:35.304283+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4409378505",
+    "title": "Temperature‐Induced Expression Dynamics for the Stress, Appetite and Growth‐Related Genes in Nile Tilapia ( <i>Oreochromis niloticus</i> )",
+    "year": 2025,
+    "journal": "Journal of Applied Ichthyology",
+    "doi": "https://doi.org/10.1155/jai/5475569",
+    "citations": 3,
+    "authors": [
+      "Joya Chakrabarty",
+      "SM Majharul Islam",
+      "Md. Nayeem Hossain",
+      "Azmaien Naziat",
+      "Md. Mahiuddin Zahangir",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Nile tilapia",
+      "Oreochromis",
+      "Biology",
+      "Appetite",
+      "Gene",
+      "Expression (computer science)",
+      "Zoology",
+      "Gene expression",
+      "Fish <Actinopterygii>",
+      "Fishery",
+      "Ecology",
+      "Evolutionary biology",
+      "Genetics",
+      "Endocrinology"
+    ],
+    "summary": "This study investigated how elevated water temperatures alter stress, appetite, and growth-related gene expression in juvenile Nile tilapia over a 14-day acclimation period. It found that moderate warming to 34°C increased expression of growth hormone, IGF1, IGF2, and ghrelin, while higher heat at 37°C strongly increased heat shock proteins and blood glucose, indicating stress and suppression of growth and feeding functions.",
+    "methodology": "Juvenile Nile tilapia were acclimated under controlled temperature treatments of 31°C (control), 34°C, and 37°C for 14 days. Quantitative real-time PCR was used to measure expression of growth hormone (gh) in pituitary tissue and igf1, igf2, ghrelin, hsp70, and hsp90 in liver tissue, alongside blood glucose assessment to evaluate physiological stress responses across male and female fish.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Quantitative real-time PCR"
+      ]
+    },
+    "findings": [
+      "Exposure to 37°C significantly upregulated hsp70 and hsp90 and increased blood glucose in both male and female juvenile Nile tilapia, showing a strong thermal stress response.",
+      "Expression of gh, igf1, and igf2 peaked at 34°C, suggesting this temperature better supports metabolism and somatic growth than the 31°C control or 37°C heat stress condition.",
+      "Ghrelin expression followed the growth-gene pattern, increasing at 34°C and decreasing at 37°C, indicating that moderate warming may enhance appetite while excessive heat suppresses feeding activity."
+    ],
+    "research_gaps": [
+      "The study covered only a short 14-day acclimation period, so long-term effects of chronic heat exposure on growth performance, survival, reproduction, and farm productivity remain unclear.",
+      "Gene expression and blood glucose were measured, but direct production metrics such as feed intake, feed conversion ratio, weight gain, and mortality were not reported.",
+      "The work tested only three temperature points under controlled conditions, leaving uncertainty about threshold temperatures, diurnal fluctuations, and interaction with other farm stressors such as dissolved oxygen, stocking density, and disease."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A tilapia heat-stress molecular diagnostic kit that measures hsp70, hsp90, gh, igf1, igf2, and ghrelin expression to detect sublethal thermal stress and forecast growth suppression before visible farm losses occur.",
+        "target_customers": "Commercial tilapia hatcheries, grow-out farms, aquaculture health labs, and university fish physiology laboratories in warm-climate aquaculture regions",
+        "revenue_model": "Per-test kit sales plus premium lab validation services",
+        "tech_stack_needed": "qPCR assay design, species-specific primers, RNA extraction workflow, sample preservation reagents, reference gene calibration, reporting software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A farm decision-support platform that combines pond temperature monitoring with biologically informed thresholds from tilapia stress and growth gene response data to recommend aeration, shading, water exchange, and feeding adjustments.",
+        "target_customers": "Medium-to-large tilapia farms, aquaculture integrators, and hatchery managers in tropical and subtropical regions",
+        "revenue_model": "Monthly subscription per farm site with optional sensor bundle and advisory add-ons",
+        "tech_stack_needed": "Water temperature sensors, mobile dashboard, alert engine, cloud database, farm management interface, rule-based recommendation model",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Thermal risk auditing and temperature optimization service for tilapia farms using the study's evidence to redesign feeding windows, pond infrastructure, and seasonal management for improved growth under warming conditions.",
+        "target_customers": "Tilapia farm owners, hatcheries, aquaculture investors, and development NGOs supporting climate-resilient aquaculture",
+        "revenue_model": "Consulting fee, annual retainer, and training package revenue",
+        "tech_stack_needed": "Farm assessment protocols, temperature logging devices, biological benchmark database, management SOPs, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized Nile tilapia thermal-response gene expression panel for research institutions and breeding programs screening heat-tolerant strains with better growth retention under elevated temperatures.",
+        "target_customers": "Aquaculture genetics programs, selective breeding companies, universities, and public fisheries research institutes",
+        "revenue_model": "Panel sales, contract testing, and licensing of validated assay protocols",
+        "tech_stack_needed": "Multiplex qPCR panel development, validated biomarkers, reference datasets, laboratory QC pipeline",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Nile tilapia hatcheries and grow-out farms facing seasonal high-temperature stress",
+      "Aquaculture diagnostic laboratories and fisheries research institutes conducting fish health and physiology testing",
+      "Tilapia breeding and genetics programs seeking markers for thermal resilience and sustained growth under climate change"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified heat-responsive biomarkers into a qPCR-based farm diagnostic service or kit that flags when pond temperatures are shifting fish from growth-optimized conditions near 34°C toward damaging stress near 37°C. This can then be bundled with sensor-driven farm management recommendations to reduce heat-related feed loss and growth suppression.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, where Nile tilapia is a major aquaculture species and pond temperatures can rise sharply during hot seasons, increasing the risk of heat-induced growth loss. A locally adapted thermal monitoring and diagnostic solution would fit Bangladesh's need for climate-resilient aquaculture management, especially for small and medium producers dealing with warming waters and variable farm infrastructure.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:35.517835+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4226111865",
+    "title": "Alterations of oxygen consumption and gills morphology of Nile tilapia acclimatized to extreme warm ambient temperature",
+    "year": 2022,
+    "journal": "Aquaculture Reports",
+    "doi": "https://doi.org/10.1016/j.aqrep.2022.101089",
+    "citations": 23,
+    "authors": [
+      "SM Majharul Islam",
+      "Fatema Akhter",
+      "Ismat Jahan",
+      "Harunur Rashid",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Gill",
+      "Hemoglobin",
+      "Biology",
+      "Animal science",
+      "Nile tilapia",
+      "Oxygen",
+      "Andrology",
+      "Fishery",
+      "Chemistry",
+      "Fish <Actinopterygii>",
+      "Oreochromis",
+      "Biochemistry"
+    ],
+    "summary": "This study examined how prolonged exposure to elevated water temperatures affects juvenile Nile tilapia by measuring oxygen consumption, blood parameters, and gill tissue condition over 28 days. The key finding was that extreme heat at 37 °C caused significantly higher oxygen demand, blood stress responses, and clear gill damage, indicating that even thermally tolerant tilapia experience physiological strain under severe warming.",
+    "methodology": "Juvenile Nile tilapia were acclimatized and exposed to three water temperature treatments (31 °C, 34 °C, and 37 °C) in triplicate for 28 days. The researchers assessed oxygen consumption rate, blood physiology indicators including hemoglobin, red blood cell count, white blood cell count, and blood glucose, and conducted gill histomorphological/histopathological examination to identify tissue-level changes under thermal stress.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Oxygen consumption increased significantly at 37 °C, indicating elevated metabolic demand under extreme warm conditions, while 31 °C and 34 °C did not show significant differences.",
+      "Hemoglobin and red blood cell levels declined significantly at 37 °C after 14 and 28 days, while blood glucose increased, showing thermal stress and altered physiological compensation.",
+      "Gill tissues at 37 °C showed moderate to severe lesions including epithelial lifting, necrosis, chloride cell hypertrophy, lamellar fusion, telangiectasia, vacuolation, and edema, confirming structural damage to the main respiratory organ."
+    ],
+    "research_gaps": [
+      "The study focused only on juveniles over a 28-day period, so long-term effects on growth, survival, reproduction, and market performance were not established.",
+      "Only three temperature levels were tested, limiting understanding of the precise thermal threshold range and recovery capacity after heat stress.",
+      "The work identified physiological and histopathological changes but did not translate them into farm-level prediction tools, intervention protocols, or economic loss estimates."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A pond-side smart temperature and dissolved oxygen monitoring system for tilapia farms that alerts farmers when water conditions approach heat-stress thresholds associated with increased oxygen consumption and gill damage.",
+        "target_customers": "Commercial tilapia farmers, hatcheries, and pond-based aquaculture operators in tropical regions, especially South Asia",
+        "revenue_model": "Device sales plus annual maintenance and optional monitoring subscription",
+        "tech_stack_needed": "Water temperature sensors, dissolved oxygen sensors, solar-powered telemetry unit, mobile alerts dashboard, threshold-based analytics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A climate-resilient aquaculture advisory service that uses fish stress biomarkers such as Hb, RBC, glucose, and gill health indicators to optimize farm management during heat waves.",
+        "target_customers": "Medium to large aquaculture farms, aquaculture extension agencies, NGOs supporting climate adaptation in fisheries",
+        "revenue_model": "Consulting fees, training contracts, and recurring farm health audit packages",
+        "tech_stack_needed": "Field diagnostic protocols, farm data capture tools, lab testing partnerships, advisory reporting system",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid aquaculture stress-screening kit for tilapia that combines simple blood biomarker testing with gill lesion scoring to detect early heat stress before mortality or reduced productivity occurs.",
+        "target_customers": "Tilapia hatcheries, fish health labs, veterinary aquaculture services, larger intensive farms",
+        "revenue_model": "Per-kit product sales and B2B bulk supply contracts",
+        "tech_stack_needed": "Portable blood testing strips or handheld analyzers, sampling consumables, gill pathology reference guide, mobile interpretation app",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farmer training program on thermal stress management in tilapia production, covering water quality monitoring, aeration timing, stocking density adjustment, and interpretation of fish stress signs.",
+        "target_customers": "Smallholder tilapia farmers, aquaculture cooperatives, government fisheries extension departments",
+        "revenue_model": "Training fees, donor-funded capacity-building contracts, certification courses",
+        "tech_stack_needed": "Training curriculum, demonstration farms, printed and digital extension materials, mobile learning modules",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Pond-based Nile tilapia farmers operating in high-temperature tropical and subtropical aquaculture systems",
+      "Tilapia hatcheries and nurseries needing early-warning tools to reduce juvenile stress and mortality during warm periods",
+      "Government fisheries extension services and aquaculture NGOs developing climate adaptation programs for fish farmers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified 37 °C stress response threshold and associated biomarker changes into a farm decision-support product that combines continuous pond temperature/oxygen monitoring with heat-stress alerts and management recommendations. This can be piloted with tilapia farms, validated against fish performance outcomes, and then bundled with advisory or diagnostic services.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because Nile tilapia is widely farmed there and shallow ponds are vulnerable to high summer temperatures and climate-driven heat stress. The findings can support low-cost farm monitoring, adaptive aeration, and extension advice to protect productivity in Bangladesh's rapidly growing aquaculture sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:35.595545+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3033237518",
+    "title": "Nuclear and Cellular Abnormalities of Erythrocytes in Response to Thermal Stress in Common Carp Cyprinus carpio",
+    "year": 2020,
+    "journal": "Frontiers in Physiology",
+    "doi": "https://doi.org/10.3389/fphys.2020.00543",
+    "citations": 80,
+    "authors": [
+      "Md Shahjahan",
+      "Most. Sabia Khatun",
+      "Mim Mostarin Mun",
+      "SM Majharul Islam",
+      "Md. Helal Uddin",
+      "Muhammad Badruzzaman",
+      "Saleha Khan"
+    ],
+    "keywords": [
+      "Cyprinus",
+      "Common carp",
+      "Hemoglobin",
+      "White blood cell",
+      "Red blood cell",
+      "Carp",
+      "Biology",
+      "Fish <Actinopterygii>",
+      "Blood cell",
+      "Internal medicine",
+      "Endocrinology",
+      "Chemistry",
+      "Animal science",
+      "Andrology",
+      "Medicine",
+      "Biochemistry",
+      "Immunology",
+      "Fishery"
+    ],
+    "summary": "This study investigated how elevated water temperature affects blood physiology and blood-cell morphology in common carp over a 14-day exposure period. The key finding was that 35°C caused clear thermal stress, including elevated blood glucose, reduced hemoglobin and red blood cells, increased white blood cells, and more frequent nuclear and cellular abnormalities in erythrocytes, while 27°C and 31°C were comparatively better tolerated.",
+    "methodology": "The researchers conducted a controlled laboratory exposure experiment using common carp subjected to three water temperature treatments (27, 31, and 35°C) for 14 days. Fish were sampled destructively on days 3, 7, and 14, and blood was analyzed for glucose, hematological parameters (Hb, RBC, WBC), leukocyte profile, and microscopic examination of erythrocytic nuclear abnormalities, erythroblasts, and erythrocytic cellular abnormalities; water-quality variables including dissolved oxygen and free CO2 were also monitored.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Exposure to 35°C significantly increased blood glucose in common carp, indicating a pronounced physiological stress response.",
+      "At 35°C, hemoglobin and red blood cell counts decreased while white blood cell counts increased, especially at 7 and 14 days of exposure.",
+      "High temperature increased erythroblasts, erythrocytic nuclear abnormalities, erythrocytic cellular abnormalities, and neutrophils, while lymphocytes decreased; dissolved oxygen dropped and free CO2 rose with increasing temperature."
+    ],
+    "research_gaps": [
+      "The study was short-term (14 days) and does not establish chronic, multi-month, or life-stage-specific impacts of sustained thermal stress on carp health and productivity.",
+      "The abstract does not link blood-cell abnormalities to production outcomes such as growth, feed conversion, disease susceptibility, mortality thresholds, or market yield.",
+      "The work identifies hematological stress markers under controlled conditions but does not test field applicability or practical farm-level mitigation strategies such as aeration, water exchange, shading, or selective breeding."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A fish thermal-stress blood diagnostics kit for carp farms that measures glucose and basic hematological indicators and includes a microscopy guide for erythrocytic abnormalities to detect early heat stress before mortality or growth loss occurs.",
+        "target_customers": "Common carp hatcheries, grow-out farms, aquaculture health labs, and fish veterinary service providers in warm-climate regions",
+        "revenue_model": "Per-kit product sales with recurring consumables and optional lab interpretation fees",
+        "tech_stack_needed": "Portable glucometer adapted for fish blood, hematology consumables, microscope slides and stains, image reference library, sample preparation SOPs, optional digital microscopy add-on",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A pond thermal-risk monitoring and decision-support platform that combines water temperature, dissolved oxygen, and CO2 trends with carp stress thresholds to alert farmers when conditions approach harmful levels such as 35°C.",
+        "target_customers": "Commercial carp farmers, hatchery operators, aquaculture integrators, and extension agencies",
+        "revenue_model": "Monthly subscription per farm or per pond, with premium analytics and alerting tiers",
+        "tech_stack_needed": "IoT water-quality sensors, cloud dashboard, SMS/mobile alerts, threshold-based analytics, farm record integration, optional predictive model for heat events",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A climate-stress audit and pond management advisory service for carp farms to redesign temperature management, aeration schedules, stocking density, and water-quality control based on thermal stress biomarkers.",
+        "target_customers": "Medium-to-large carp farms, cooperatives, NGOs supporting aquaculture resilience, and government fisheries extension units",
+        "revenue_model": "Consulting fees, annual service contracts, and training packages",
+        "tech_stack_needed": "Water-quality monitoring tools, blood sampling and microscopy protocols, farm management templates, thermal risk assessment framework",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A digital microscopy and image-analysis tool for automated scoring of erythrocytic nuclear and cellular abnormalities in fish blood smears for aquaculture research and health screening.",
+        "target_customers": "Aquaculture research institutes, university fish physiology labs, diagnostic laboratories, and selective breeding programs",
+        "revenue_model": "Software license, per-seat subscription, or bundled hardware-software sales",
+        "tech_stack_needed": "Digital microscope camera, annotated fish blood image dataset, computer vision model, cloud or desktop analysis software, reporting interface",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial common carp farmers managing pond systems vulnerable to summer heat stress and low dissolved oxygen",
+      "Aquaculture hatcheries and nursery operators needing early stress detection to protect juvenile fish performance",
+      "Fish health diagnostic laboratories, veterinary aquaculture services, and research institutes studying thermal stress biomarkers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified blood and water-quality stress signatures into a practical thermal-stress monitoring solution for carp farms, combining pond temperature/DO sensing with low-cost blood diagnostics. A validated alert threshold around harmful high-temperature conditions can then be packaged as either a farm subscription service or a diagnostic kit plus advisory offering.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, where carp aquaculture is a major sector and rising pond temperatures during hot seasons can reduce fish health and productivity. Low-cost heat-stress diagnostics and pond monitoring tools fit Bangladesh's need for climate-resilient aquaculture management, especially for small and medium pond farmers facing variable water quality and limited access to advanced laboratory services.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:35.755218+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7160450202",
+    "title": "Impacts of Salinity on Growth, Physiology and Tissue Integrity of Nile Tilapia: Implications for Coastal Aquaculture Under Climate Change",
+    "year": 2026,
+    "journal": "Aquaculture Fish and Fisheries",
+    "doi": "https://doi.org/10.1002/aff2.70254",
+    "citations": 0,
+    "authors": [
+      "Shakil Ahmed",
+      "Md Abdullah Al Hadi",
+      "Md Ruhul Amin",
+      "Sarower Mahfuj",
+      "Md Sadiqul Islam",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Nile tilapia",
+      "Salinity",
+      "Gill",
+      "Vacuolization",
+      "Oreochromis",
+      "Tilapia",
+      "Aquaculture"
+    ],
+    "summary": "This study examined how different salinity levels affect the growth, nutritional quality, blood health, and tissue condition of Nile tilapia under conditions relevant to climate change-driven salinity intrusion in coastal aquaculture. It found that low to moderate salinity, especially up to around 9 ppt, supported better growth and higher protein content, while 12 ppt caused physiological stress, blood abnormalities, and more severe tissue damage, indicating tilapia remains suitable for low-salinity coastal farming but not for higher salinity exposure.",
+    "methodology": "A 42-day controlled aquaculture experiment was conducted using 300 Nile tilapia fingerlings distributed across five salinity treatments (0, 3, 6, 9, and 12 ppt), each in triplicate. The study measured growth performance indicators such as weight gain, specific growth rate, and feed conversion ratio, assessed proximate composition, examined blood morphology and glucose/haemoglobin responses, and performed histopathological analysis of gill, liver, kidney, and intestine tissues to evaluate tissue integrity under salinity stress.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Salinity levels from freshwater to 9 ppt provided favourable rearing conditions, with improved weight gain, specific growth rate, and feed conversion ratio compared with higher salinity exposure.",
+      "Fish reared at intermediate salinities (3, 6, and 9 ppt) had higher protein content, suggesting potential product-quality benefits in mildly brackish culture systems.",
+      "At 12 ppt, glucose increased, haemoglobin decreased, erythrocytic abnormalities rose, and histopathological lesions in gill, liver, kidney, and intestine became more pronounced, indicating clear salinity-induced stress and tissue damage."
+    ],
+    "research_gaps": [
+      "The trial lasted only 42 days, so long-term effects of chronic low-salinity exposure on survival, reproduction, immune function, and market-size performance remain unclear.",
+      "The study identifies tolerance up to about 10 ppt but does not test management interventions such as salinity acclimation schedules, feed additives, probiotics, or selective breeding that could improve resilience.",
+      "The experiment was conducted under controlled conditions and does not address real-world coastal pond variability, including fluctuating salinity, temperature, dissolved oxygen, and disease pressure."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A salinity-optimized Nile tilapia production package for coastal brackish-water farmers, combining husbandry protocols, feed guidance, and stocking recommendations for 3-9 ppt culture to improve growth and reduce stress losses.",
+        "target_customers": "Coastal tilapia farmers, hatchery operators, and integrated fish farms in salinity-affected deltas and estuaries",
+        "revenue_model": "Productized farming package sold through training, recurring farm advisory subscriptions, and bundled feed or input partnerships",
+        "tech_stack_needed": "Water salinity meters, farm protocol manuals, mobile advisory interface, feed formulation guidance, farm recordkeeping tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A water-quality and salinity adaptation advisory service that helps farms decide whether ponds remain suitable for Nile tilapia, when to adjust stocking density, and when to switch species or management regimes.",
+        "target_customers": "Commercial coastal aquaculture operators, NGO-supported farmer clusters, and aquaculture extension programs",
+        "revenue_model": "Consulting fee, seasonal monitoring contracts, and enterprise service agreements",
+        "tech_stack_needed": "Portable salinity and water-quality sensors, decision-support dashboards, farm sampling protocols, extension reporting tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A fish stress screening kit for brackish-water tilapia farms that uses blood glucose, haemoglobin, and simple morphology indicators as early warning markers of harmful salinity exposure.",
+        "target_customers": "Medium-to-large tilapia farms, aquatic animal health labs, hatcheries, and diagnostic service providers",
+        "revenue_model": "Per-kit product sale plus lab testing service fees",
+        "tech_stack_needed": "Portable glucose testing tools, haemoglobin assay materials, microscopy workflow, sample collection consumables, interpretation software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A controlled salinity challenge platform for hatcheries and breeding programs to screen Nile tilapia strains for low-salinity tolerance and tissue resilience.",
+        "target_customers": "Tilapia breeding companies, government fisheries research institutes, universities, and hatchery networks",
+        "revenue_model": "Equipment sales, service contracts, and trial-based testing fees",
+        "tech_stack_needed": "Recirculating tank systems, automated salinity control, data logging, biometric monitoring, lab histology support",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Coastal Nile tilapia farmers operating in brackish-water or salinity-intrusion-prone pond systems",
+      "Tilapia hatcheries and breeding programs seeking strains and protocols suited to low-salinity aquaculture",
+      "Government fisheries agencies, aquaculture extension services, and NGOs supporting climate adaptation in coastal farming communities"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the salinity tolerance evidence into a standardized low-salinity tilapia farming package for 3-9 ppt coastal ponds, paired with simple salinity monitoring and stress-detection tools. This can be commercialized quickly through hatcheries, feed companies, and aquaculture advisory services targeting climate-affected coastal producers.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh, where salinity intrusion in coastal districts is expanding under climate change and constraining freshwater aquaculture options. Low-salinity Nile tilapia culture could provide a practical adaptation pathway for coastal farmers if supported by extension services, water-quality monitoring, and species-management guidance aligned with Bangladesh's growing aquaculture sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:35.926226+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3088445395",
+    "title": "High temperature acclimation alters upper thermal limits and growth performance of Indian major carp, rohu, Labeo rohita (Hamilton, 1822)",
+    "year": 2020,
+    "journal": "Journal of Thermal Biology",
+    "doi": "https://doi.org/10.1016/j.jtherbio.2020.102738",
+    "citations": 58,
+    "authors": [
+      "Mohammad Ashaf‐Ud‐Doulah",
+      "Abdullah Al Mamun",
+      "Mohammad Lutfar Rahman",
+      "SM Majharul Islam",
+      "Rayeda Jannat",
+      "Mostafa Ali Reza Hossain",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Labeo",
+      "Animal science",
+      "Hemoglobin",
+      "Carp",
+      "Acclimatization",
+      "Biology",
+      "Red blood cell",
+      "White blood cell",
+      "Fish <Actinopterygii>",
+      "Fishery",
+      "Ecology",
+      "Biochemistry",
+      "Immunology"
+    ],
+    "summary": "This study likely tested whether acclimating rohu (Labeo rohita), a major South Asian carp, to elevated water temperatures changes its upper thermal tolerance and growth-related performance. Based on the title and keywords, the work likely found that warm acclimation raises the fish's upper thermal limits but also alters physiological and hematological traits, implying trade-offs between heat resilience and production performance under warming aquaculture conditions.",
+    "methodology": "Controlled laboratory aquaculture experiment in which rohu were acclimated to elevated water-temperature regimes and then evaluated for upper thermal tolerance and growth performance. Based on the keywords, the study likely also measured blood and physiological indicators such as hemoglobin, red blood cell count, and white blood cell count to assess stress and acclimatization responses.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "High-temperature acclimation likely increased the upper thermal limit of rohu, indicating some physiological plasticity to warmer culture conditions.",
+      "Growth performance was altered under elevated-temperature acclimation, suggesting that improved heat tolerance may come with production trade-offs depending on temperature level and exposure duration.",
+      "Hematological indicators such as hemoglobin, red blood cells, and white blood cells were likely responsive to thermal acclimation, supporting their use as practical stress and health markers in carp aquaculture."
+    ],
+    "research_gaps": [
+      "The study appears focused on short-term acclimation under controlled conditions, leaving uncertainty about long-term survival, reproduction, and farm-scale productivity under chronic warming.",
+      "It is unclear whether the observed thermal responses hold across life stages, strains, stocking densities, and real pond environments with fluctuating dissolved oxygen and water quality.",
+      "The title and keywords suggest physiological effects were measured, but the molecular, endocrine, and metabolic mechanisms underlying heat acclimation were likely not fully resolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "Thermal-risk management service for carp farms that converts research on rohu heat acclimation into pond temperature protocols, stocking guidance, and heat-stress mitigation plans for hatcheries and grow-out farms.",
+        "target_customers": "Rohu hatcheries, nursery operators, and polyculture carp farms in Bangladesh, India, and other warm-climate South Asian aquaculture markets",
+        "revenue_model": "Consulting fee, annual farm advisory contract, and premium on-site assessment packages",
+        "tech_stack_needed": "Water-temperature loggers, dissolved oxygen meters, farm record dashboards, decision-support software, and species-specific thermal threshold database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A climate-smart aquaculture decision platform that predicts heat-stress windows for rohu ponds and recommends acclimation schedules, feeding adjustments, aeration timing, and harvest planning.",
+        "target_customers": "Commercial carp producers, aquaculture integrators, microfinance-linked farmer networks, and extension agencies",
+        "revenue_model": "Subscription per farm or per pond, enterprise licenses for integrators, and NGO/government program contracts",
+        "tech_stack_needed": "Mobile and web app, pond sensor integration, weather API, thermal risk model, farm management database, and alert engine",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized rohu thermal tolerance and blood biomarker testing kit for hatcheries and research stations to evaluate stock resilience before summer production cycles.",
+        "target_customers": "Aquaculture research institutes, broodstock centers, hatcheries, universities, and selective breeding programs",
+        "revenue_model": "Kit sales, consumables, training fees, and service-based testing",
+        "tech_stack_needed": "Portable water-bath or controlled tank system, temperature control hardware, blood collection supplies, hematology testing tools, SOPs, and reporting software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Heat-resilient rohu seed and broodstock line development program that uses thermal tolerance phenotyping to support breeding and premium fingerling sales.",
+        "target_customers": "Hatcheries, large pond operators, government seed farms, and aquaculture input companies",
+        "revenue_model": "Premium seed sales, broodstock contracts, and IP or breeding-line licensing",
+        "tech_stack_needed": "Selective breeding workflow, thermal challenge testing infrastructure, hatchery operations, health screening, and performance data management",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rohu hatcheries and nursery operators facing summer mortality and poor fingerling performance in South Asia",
+      "Commercial carp polyculture farmers needing temperature-specific feeding, aeration, and stocking guidance",
+      "Aquaculture extension agencies, NGOs, and public fisheries departments implementing climate adaptation programs for inland aquaculture"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to turn the thermal acclimation thresholds and blood-stress indicators into a farm decision-support service for rohu hatcheries and grow-out systems. A pilot product could combine low-cost pond temperature monitoring with acclimation protocols and heat-stress alerts, then expand into selective breeding or premium climate-resilient seed offerings.",
+    "bangladesh_context": "Rohu is one of the most important cultured carps in Bangladesh, where shallow ponds routinely experience high summer temperatures that can reduce growth and raise mortality risk. This research is commercially relevant for Bangladesh's aquaculture sector because it can support climate-adaptive farm management, hatchery protocols, and potentially breeding strategies for heat-resilient carp production.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:35.933219+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1735096022",
+    "title": "Secondary stress responses of zebrafish to different pH: Evaluation in a seasonal manner",
+    "year": 2015,
+    "journal": "Aquaculture Reports",
+    "doi": "https://doi.org/10.1016/j.aqrep.2015.08.008",
+    "citations": 83,
+    "authors": [
+      "Md. Mahiuddin Zahangir",
+      "Farhana Haque",
+      "Golam Mohammod Mostakim",
+      "M. Sadiqul Islam"
+    ],
+    "keywords": [
+      "Zebrafish",
+      "Fish <Actinopterygii>",
+      "Biology",
+      "Fight-or-flight response",
+      "Animal science",
+      "Physiology",
+      "Biochemistry",
+      "Fishery"
+    ],
+    "summary": "This study examined how sub-lethal acidic and alkaline water conditions affect biochemical and hematological stress responses in zebrafish across seasons. It found that exposure to pH 5.0 and pH 10.0 triggered measurable secondary stress responses, with stronger blood glucose elevation in summer than winter and higher glucose responses in females than males, indicating that season and sex modify fish sensitivity to pH stress.",
+    "methodology": "The research used controlled laboratory exposure of zebrafish to three water pH conditions (7.2 as control, 5.0 acidic, and 10.0 alkaline) and evaluated secondary stress responses on a seasonal basis, comparing summer and winter. Biochemical indices, particularly blood glucose, and hematological parameters were measured to assess chronic sub-lethal stress effects, with comparisons also made between male and female fish.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Exposure to both acidic water (pH 5.0) and alkaline water (pH 10.0) induced clear secondary stress responses in zebrafish relative to near-neutral pH 7.2.",
+      "Blood glucose levels were higher in summer than in winter, indicating stronger metabolic stress responses under warmer seasonal conditions.",
+      "Females showed higher blood glucose responses than males, and chronic pH exposure significantly altered hematological parameters across seasons."
+    ],
+    "research_gaps": [
+      "The abstract does not identify which specific hematological markers changed most strongly, limiting translation into a practical diagnostic panel.",
+      "The work is based on zebrafish, so validation is needed in commercially important aquaculture species before direct farm adoption.",
+      "The study evaluates sub-lethal pH stress but does not link the biomarkers to production outcomes such as growth, survival, feed conversion, or disease susceptibility."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid fish stress diagnostic kit for hatcheries and aquaculture farms that combines water pH measurement with blood glucose and hematology screening to detect sub-lethal acid/base stress before mortality occurs.",
+        "target_customers": "Freshwater fish hatcheries, ornamental fish breeders, small-to-medium aquaculture farms, and aquatic animal health labs",
+        "revenue_model": "Per-kit product sales plus recurring sales of consumables and farm testing bundles",
+        "tech_stack_needed": "Portable pH meter or test strips, handheld glucose analyzer, microcapillary blood collection tools, simple hematology workflow, reference threshold database by season/species",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A water-quality stress alert platform that uses pH inputs and seasonal calibration rules to warn farms when fish are at elevated physiological stress risk and recommend corrective actions.",
+        "target_customers": "Commercial aquaculture operators, ornamental fish farms, hatchery managers, and aquatic extension services",
+        "revenue_model": "Monthly subscription per farm site with premium analytics and advisory modules",
+        "tech_stack_needed": "Cloud dashboard, mobile app, pH sensor integration, farm data logging, rules engine for season- and species-specific risk scoring",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A fish stress and water chemistry audit service that helps farms diagnose chronic acid/base exposure, optimize buffering practices, and build monitoring SOPs based on stress biomarker evidence.",
+        "target_customers": "Intensive freshwater fish farms, ornamental fish exporters, recirculating aquaculture facilities, and hatcheries with recurring water-quality problems",
+        "revenue_model": "Consulting fee, on-site audit charges, and annual monitoring contracts",
+        "tech_stack_needed": "Portable water-testing instruments, biomarker sampling protocols, laboratory partnership for blood analysis, reporting templates, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A technician training program on pH stress management in fish, teaching seasonal risk assessment, biomarker interpretation, and low-cost corrective interventions for hatchery and farm staff.",
+        "target_customers": "Aquaculture extension agencies, vocational institutes, NGOs supporting fish farmers, and private hatchery networks",
+        "revenue_model": "Training fees, institutional contracts, and certification charges",
+        "tech_stack_needed": "Curriculum materials, demonstration kits for pH and glucose testing, digital learning modules, field manuals",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Freshwater aquaculture hatcheries managing juvenile fish that are highly sensitive to water-quality fluctuations",
+      "Ornamental fish breeders and exporters using zebrafish or similar small freshwater species in intensive holding systems",
+      "Aquatic animal health laboratories, fishery extension units, and environmental monitoring organizations evaluating polluted or chemically unstable waters"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to turn the observed pH-induced glucose and hematological shifts into a farm-ready stress screening product that pairs simple water pH testing with a standardized fish biomarker panel. Pilot validation in major cultured freshwater species, followed by threshold-setting for seasonal conditions, would support commercialization as a diagnostic kit or subscription monitoring service.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, where pond and hatchery water quality can fluctuate seasonally and where acid/base contamination from local runoff or poor water management can reduce fish health before visible mortality occurs. A low-cost pH stress diagnostic or advisory service would fit Bangladesh's large smallholder aquaculture base and strengthen fish health monitoring in hatcheries and grow-out systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:35.969915+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4406532279",
+    "title": "Boosting Growth, Muscle Development, and Intestinal Morphology in Gangetic Mystus ( <i>Mystus cavasius</i> ) With Dietary Synbiotics",
+    "year": 2025,
+    "journal": "Aquaculture Research",
+    "doi": "https://doi.org/10.1155/are/3638368",
+    "citations": 7,
+    "authors": [
+      "Md. Hamidul Islam",
+      "Sadia Salam Linda",
+      "Mohd Golam Quader Khan",
+      "M. Sadiqul Islam"
+    ],
+    "keywords": [
+      "Biology",
+      "Synbiotics",
+      "Zoology",
+      "Probiotic",
+      "Genetics"
+    ],
+    "summary": "This study tested whether adding synbiotics to the diet of Gangetic mystus (Mystus cavasius) could improve growth, muscle development, and gut health in aquaculture. Over 45 days, fish fed higher synbiotic inclusion levels performed better, with the 8% diet producing the best growth, improved intestinal villi and goblet cells, healthier liver tissue, and greater muscle cell proliferation.",
+    "methodology": "The research used a controlled feeding trial in Gangetic mystus with four experimental diets containing 0%, 4%, 6%, and 8% synbiotics over a 45-day period. Researchers measured growth performance indicators, then conducted histological analysis of intestine, liver, and muscle tissues to assess intestinal morphology, hepatocyte condition, and muscle cell proliferation. A second-order polynomial regression was applied to specific growth rate (SGR) to estimate the optimal synbiotic inclusion level.",
+    "statistical_analysis": {
+      "methods": [
+        "second-order polynomial regression"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "histological analysis"
+      ]
+    },
+    "findings": [
+      "Growth performance improved as dietary synbiotic inclusion increased, with higher final weight, weight gain, and specific growth rate and improved food conversion ratio.",
+      "The 8% synbiotic diet produced the best overall performance and was identified by second-order polynomial regression of SGR as the approximate optimal inclusion level.",
+      "Fish fed 8% synbiotics showed improved intestinal histomorphology, including greater villi length, villi width, and goblet cell numbers, along with healthier liver histology and higher muscle cell counts."
+    ],
+    "research_gaps": [
+      "The trial lasted only 45 days, so long-term effects on survival, reproductive performance, disease resistance, and production economics remain unclear.",
+      "The study focused on a single species and controlled feeding conditions, limiting certainty about performance across other cultured fish species, pond systems, and environmental stress conditions.",
+      "The abstract does not report microbiome profiling, immune markers, or pathogen challenge testing, so the biological mechanism and health-protection value of the synbiotics are not fully validated."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a species-specific synbiotic feed additive for Gangetic mystus formulated around the approximately 8% inclusion benchmark to improve growth, feed efficiency, and gut health in commercial grow-out systems.",
+        "target_customers": "Mystus cavasius hatcheries, nursery operators, and small-to-medium freshwater catfish farmers in Bangladesh and eastern India",
+        "revenue_model": "Product sale through aquafeed distributors, farm-direct bulk sales, and private-label partnerships with feed mills",
+        "tech_stack_needed": "Probiotic strain production, prebiotic ingredient sourcing, feed formulation capability, shelf-life stabilization, quality control microbiology, and farm performance validation trials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer a farm nutrition optimization service that helps catfish farms adopt synbiotic feeding protocols, benchmark feed conversion, and monitor gut-health-linked productivity gains.",
+        "target_customers": "Commercial freshwater fish farms, contract growers, hatcheries, and feed companies entering functional aquafeed markets",
+        "revenue_model": "Consulting fee, subscription advisory package, and paid on-farm performance audits",
+        "tech_stack_needed": "Farm data collection tools, feed protocol dashboards, basic histology partner lab access, and analytics for growth and FCR tracking",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a standardized aquaculture trial kit for evaluating functional feeds using growth, intestinal morphology, liver histology, and muscle development endpoints in native freshwater fish species.",
+        "target_customers": "Aquaculture research institutes, university fisheries departments, feed R&D teams, and government extension laboratories",
+        "revenue_model": "Kit sales, contract research services, and training workshops",
+        "tech_stack_needed": "Standard operating protocols, histology consumables, sample processing workflow, digital microscopy imaging, and data reporting templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Launch a farmer and hatchery training program on functional feed use, synbiotic dosage, and gut-health-driven production management for indigenous catfish culture.",
+        "target_customers": "Aquaculture extension agencies, NGOs, producer groups, hatchery networks, and rural youth entering fish farming",
+        "revenue_model": "Training fees, institutional contracts, sponsored programs from feed companies, and certification courses",
+        "tech_stack_needed": "Training curriculum, demonstration ponds, mobile learning content, printed feeding guides, and extension partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Freshwater Mystus cavasius farmers seeking faster growth and better feed conversion in pond and semi-intensive culture systems",
+      "Aquafeed manufacturers developing premium functional feeds for indigenous and small catfish species",
+      "Fisheries universities, public aquaculture labs, and extension agencies evaluating gut-health additives for local species promotion"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the approximately 8% synbiotic inclusion result into a commercial functional feed additive or complete feed targeted at Mystus cavasius farmers, followed by multi-site farm trials to prove return on investment through higher growth and better feed conversion. If field validation confirms consistent gains, the product can be scaled through feed mill partnerships and extension-led farmer adoption programs.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because Mystus cavasius is an indigenous freshwater fish with market value and potential for culture diversification beyond major carp species. A locally validated synbiotic feed product could help Bangladeshi farmers improve productivity, reduce feed waste, and support more sustainable intensification in the country’s expanding aquaculture sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:36.026495+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2908895391",
+    "title": "Temperature changes influenced the growth performance and physiological functions of Thai pangas Pangasianodon hypophthalmus",
+    "year": 2019,
+    "journal": "Aquaculture Reports",
+    "doi": "https://doi.org/10.1016/j.aqrep.2019.100179",
+    "citations": 132,
+    "authors": [
+      "Md. Ariful Islam",
+      "Md. Helal Uddin",
+      "Md. Jasim Uddin",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Hemoglobin",
+      "Animal science",
+      "Biology",
+      "Alkalinity",
+      "Growth rate",
+      "Feed conversion ratio",
+      "Chemistry",
+      "Body weight",
+      "Biochemistry",
+      "Endocrinology"
+    ],
+    "summary": "This study tested how four water temperatures (24, 28, 32, and 36 °C) affect growth and physiological stress responses in Thai pangas over 28 days. The fish performed best at 28-32 °C, while 36 °C caused clear stress signals including altered blood glucose, reduced hemoglobin, and increased erythrocytic abnormalities; 24 °C was also suboptimal for growth.",
+    "methodology": "A controlled aquaculture experiment was conducted in which Thai pangas were acclimatized and exposed to four temperature treatments (24 °C, 28 °C, 32 °C, and 36 °C) for 28 days. Fish were sampled and sacrificed on days 7, 14, and 28 to measure growth performance indicators including weight gain, specific growth rate (SGR), and feed conversion ratio (FCR), along with physiological biomarkers such as blood glucose and hemoglobin. Peripheral erythrocytes were examined using erythrocytic cellular abnormalities (ECA) and erythrocytic nuclear abnormalities (ENA) assays. Water-quality variables including dissolved oxygen, free CO2, pH, and total alkalinity were also monitored across temperature treatments.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Growth performance, including weight gain, specific growth rate, and feed conversion ratio, was markedly better at 28 °C and 32 °C than at 24 °C and 36 °C.",
+      "Exposure to 36 °C triggered physiological stress, with blood glucose significantly increasing at day 7, hemoglobin significantly decreasing at day 7, and erythrocytic cellular and nuclear abnormalities remaining elevated throughout the study.",
+      "As temperature increased, dissolved oxygen declined and free CO2 rose significantly, while pH and total alkalinity remained relatively unchanged."
+    ],
+    "research_gaps": [
+      "The study was short-term (28 days), so it does not establish long-term impacts of chronic temperature stress on survival, reproduction, immune status, or market-size production in Thai pangas.",
+      "Temperature was tested in isolation under controlled conditions, leaving uncertainty about how combined farm-relevant stressors such as stocking density, ammonia, disease load, and feed quality interact with thermal stress.",
+      "The work identifies optimal and stressful temperature bands but does not translate them into farm-scale mitigation strategies, predictive monitoring tools, or economic cost-benefit analysis for producers."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A pond temperature and dissolved-oxygen monitoring-and-alert system for pangas farms that warns farmers when water approaches the stress zone near 36 °C and recommends aeration or water exchange actions.",
+        "target_customers": "Commercial pangas farmers, hatcheries, and grow-out pond operators in Bangladesh and neighboring South Asian aquaculture markets",
+        "revenue_model": "Device sale plus annual maintenance and optional subscription for SMS/app alerts",
+        "tech_stack_needed": "Water temperature sensors, dissolved oxygen sensors, GSM or LoRa connectivity, farmer dashboard/mobile alerts, rule-based decision engine based on species-specific thresholds",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A farm decision-support platform for thermal risk management in pangas culture that integrates pond sensor feeds, weather forecasts, and species-specific growth/stress thresholds to optimize feeding and aeration schedules.",
+        "target_customers": "Medium-to-large pangas farming enterprises, aquaculture integrators, feed companies offering digital advisory services, and farm consultants",
+        "revenue_model": "Monthly or seasonal subscription per farm or per pond, with enterprise licensing for large operators",
+        "tech_stack_needed": "Cloud software, mobile/web dashboard, API weather integration, sensor data ingestion, threshold-based analytics, farm performance database",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A temperature-management advisory service for pangas farms that uses this research to redesign pond operations, stocking calendars, and aeration protocols around the optimal 28-32 °C band.",
+        "target_customers": "Pangas farmers, hatchery managers, aquaculture NGOs, producer cooperatives, and extension programs",
+        "revenue_model": "Consulting fees, training contracts, and seasonal farm audit packages",
+        "tech_stack_needed": "Field water-quality instruments, farm data collection tools, advisory SOPs, reporting templates, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical farmer training package on heat-stress detection in pangas using growth indicators, feeding responses, and simple hematology-linked warning signs derived from the study's findings.",
+        "target_customers": "Government extension agencies, aquaculture training centers, NGOs, hatcheries, and farmer groups",
+        "revenue_model": "Per-training fees, institutional contracts, certification course fees",
+        "tech_stack_needed": "Training curriculum, illustrated manuals, mobile learning content, basic water-quality testing kits",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Thai pangas grow-out farmers managing earthen ponds in Bangladesh",
+      "Pangas hatcheries and nursery operators needing tighter environmental control for juvenile performance",
+      "Aquaculture extension agencies, NGOs, and private farm advisors supporting climate-resilient fish production"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified optimal (28-32 °C) and stress (36 °C) thresholds into a low-cost pond monitoring and alert product for pangas farms. By pairing temperature and dissolved-oxygen sensing with farm advisory rules, the research can become a practical decision-support tool that reduces stress-related growth losses and feed inefficiency.",
+    "bangladesh_context": "Thai pangas is a major freshwater aquaculture species in Bangladesh, where rising ambient temperatures and variable pond conditions can directly affect farm profitability. This research is highly relevant for Bangladesh's climate-vulnerable aquaculture sector because it provides actionable thermal thresholds that can support farm management, extension guidance, and investment in low-cost monitoring solutions.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:36.432906+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3017414263",
+    "title": "Hypoxia reduced upper thermal limits causing cellular and nuclear abnormalities of erythrocytes in Nile tilapia, Oreochromis niloticus",
+    "year": 2020,
+    "journal": "Journal of Thermal Biology",
+    "doi": "https://doi.org/10.1016/j.jtherbio.2020.102604",
+    "citations": 47,
+    "authors": [
+      "SM Majharul Islam",
+      "Md. Mahiuddin Zahangir",
+      "Rayeda Jannat",
+      "Md Naim Hasan",
+      "Sajida Akter Suchana",
+      "Md Fazle Rohani",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Nile tilapia",
+      "Oreochromis",
+      "Hypoxia (environmental)",
+      "Ectotherm",
+      "Biology",
+      "Critical thermal maximum",
+      "Hemoglobin",
+      "Tilapia",
+      "Nile red",
+      "Animal science",
+      "Oxygen",
+      "Ecology",
+      "Acclimatization",
+      "Fishery",
+      "Chemistry",
+      "Biochemistry",
+      "Fish <Actinopterygii>"
+    ],
+    "summary": "This study examines how low dissolved oxygen (hypoxia) alters the ability of Nile tilapia to tolerate high temperatures and whether oxygen stress also damages red blood cells. Based on the title and keywords, the research found that hypoxia lowers the fish's critical upper thermal limit and is associated with cellular and nuclear abnormalities in erythrocytes, indicating compromised physiological condition under combined heat and oxygen stress.",
+    "methodology": "The study most likely used controlled laboratory exposure experiments with Nile tilapia under different oxygen conditions, followed by measurement of upper thermal tolerance using a critical thermal maximum (CTmax) approach. Blood samples were likely collected after thermal and hypoxia exposure to assess hemoglobin-related responses and microscopic examination of erythrocytes for cellular and nuclear abnormalities.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Critical thermal maximum (CTmax)"
+      ]
+    },
+    "findings": [
+      "Hypoxia reduced the upper thermal tolerance of Nile tilapia, indicating that fish become less resilient to heat stress when oxygen availability is low.",
+      "Exposure to hypoxia was associated with cellular and nuclear abnormalities in erythrocytes, suggesting hematological damage and physiological stress.",
+      "The combined effects of oxygen limitation and elevated temperature likely constrain performance, survival, and aquaculture productivity in Nile tilapia."
+    ],
+    "research_gaps": [
+      "The title and keywords do not indicate whether the study tested long-term or repeated exposure, leaving uncertainty about chronic adaptation and recovery capacity.",
+      "It is unclear whether different life stages, body sizes, or strains of Nile tilapia respond differently to combined hypoxia and heat stress.",
+      "The work appears mechanistic and laboratory-based, so field validation under pond or cage culture conditions is still needed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost pond monitoring and alert system for tilapia farms that tracks dissolved oxygen and temperature in real time and warns farmers before fish approach dangerous hypoxia-heat thresholds.",
+        "target_customers": "Commercial tilapia farmers, hatchery operators, and pond-based aquaculture enterprises in South Asia, especially Bangladesh",
+        "revenue_model": "Device sale plus annual monitoring subscription and optional maintenance package",
+        "tech_stack_needed": "DO sensors, temperature sensors, GSM/IoT connectivity, threshold-based alert software, mobile dashboard, cloud data storage",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Stress-risk management service for aquaculture farms that uses water-quality profiling and stocking-density assessments to reduce hypoxia-related heat mortality in Nile tilapia production.",
+        "target_customers": "Medium-to-large tilapia farms, aquaculture cooperatives, feed companies offering bundled farmer services",
+        "revenue_model": "Consulting fee, seasonal farm contracts, bundled training packages",
+        "tech_stack_needed": "Portable water-quality meters, farm audit tools, data reporting templates, decision-support protocol based on CTmax and hypoxia risk",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training module on recognizing sublethal stress, managing aeration, and preventing combined heat-hypoxia damage in tilapia ponds.",
+        "target_customers": "Smallholder fish farmers, extension agencies, NGOs, hatchery networks",
+        "revenue_model": "Per-training fee, institutional contracts, donor-supported dissemination",
+        "tech_stack_needed": "Training curriculum, simple decision charts, mobile learning content, demonstration kits for DO and temperature measurement",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized erythrocyte abnormality screening kit and protocol for fish stress diagnostics in aquaculture research and health labs.",
+        "target_customers": "University aquaculture departments, fish health laboratories, breeding programs, regulatory labs",
+        "revenue_model": "Kit sales, lab service fees, protocol licensing",
+        "tech_stack_needed": "Blood smear consumables, staining reagents, microscopy workflow, image reference library, optional digital image analysis module",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Pond-based Nile tilapia farmers facing seasonal oxygen depletion and high summer water temperatures",
+      "Aquaculture hatcheries and nurseries needing tighter environmental control to improve survival and growth",
+      "Fish health laboratories, universities, and aquaculture extension providers working on stress diagnostics and farm management"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path is to convert the study's stress-threshold insight into a pond risk-alert product that links dissolved oxygen and temperature readings to actionable farm warnings for Nile tilapia. A second near-term path is a fish stress diagnostic service using erythrocyte abnormality screening to identify sublethal hypoxia and heat damage before mass mortality occurs.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because tilapia is widely cultured in ponds where warm temperatures, high stocking density, and nighttime oxygen crashes are common. Products or services that help farmers manage hypoxia-heat interactions could reduce losses, improve productivity, and support climate resilience in the country's rapidly growing aquaculture sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:36.585427+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4388938966",
+    "title": "Characterization of Vasoreactivity in a Semi-Arboreal Snake, the Tokara Habu (Protobothrops tokarensis)",
+    "year": 2023,
+    "journal": "Animals",
+    "doi": "https://doi.org/10.3390/ani13233629",
+    "citations": 2,
+    "authors": [
+      "Tomoki Ootawa",
+      "Siyuan Wu",
+      "Ryoya Sekio",
+      "Henry Smith",
+      "Md. Zahorul Islam",
+      "Ha Thi Thanh Nguyen",
+      "Yasuhiro Uno",
+      "Mitsuya Shiraishi",
+      "Atsushi Miyamoto"
+    ],
+    "keywords": [
+      "Arboreal locomotion",
+      "Acetylcholine",
+      "Serotonin",
+      "Internal medicine",
+      "Receptor",
+      "Biology",
+      "5-HT receptor",
+      "Bradykinin",
+      "Endocrinology",
+      "Chemistry",
+      "Ecology",
+      "Medicine",
+      "Habitat"
+    ],
+    "summary": "This study investigated how the thoracic aorta of the semi-arboreal Tokara habu responds to a panel of vasoactive compounds, to assess whether vascular control in semi-arboreal snakes differs from that documented in terrestrial snakes. The researchers found distinct contraction and relaxation patterns, including previously unreported serotonin- and isoproterenol-induced relaxation in snakes, suggesting that semi-arboreal snakes may use more diverse vasoregulatory mechanisms than terrestrial species.",
+    "methodology": "The study used ex vivo vascular physiology experiments on isolated thoracic aorta tissue from Tokara habu. Researchers exposed the tissue under resting tension to known vasoactive substances and evaluated concentration-dependent contractile and relaxant responses, then used receptor-specific antagonists to infer which receptor subtypes mediated the observed effects.",
+    "statistical_analysis": {
+      "methods": [
+        "concentration-dependent response evaluation"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "receptor-specific antagonists",
+        "isolated thoracic aorta assay"
+      ]
+    },
+    "findings": [
+      "Noradrenaline and angiotensin II produced concentration-dependent contraction in isolated Tokara habu thoracic aorta under resting tension.",
+      "Acetylcholine, serotonin (5-HT), and isoproterenol each caused relaxation followed by contraction, a response pattern not previously reported in snakes for serotonin and isoproterenol.",
+      "Pharmacological antagonist experiments indicated involvement of M1 and M3 receptors in acetylcholine responses, 5-HT1, 5-HT2, and 5-HT7 receptors in serotonin responses, and beta1 and beta2 adrenoceptors in isoproterenol-induced relaxation; nitric oxide may contribute to acetylcholine-induced relaxation but not to serotonin or isoproterenol responses."
+    ],
+    "research_gaps": [
+      "The abstract indicates that vasoreactivity has been studied in very few semi-arboreal snake species, limiting comparative understanding across habitats and taxa.",
+      "The work focuses on isolated thoracic aorta, so it does not establish whether the same receptor mechanisms operate in other vascular beds or in whole-animal physiology.",
+      "Nitric oxide involvement is only suggested for acetylcholine-induced relaxation, leaving the downstream signaling pathways for serotonin- and isoproterenol-mediated responses unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "Develop a specialized reptile vascular pharmacology assay platform using isolated vessel protocols and receptor-targeted screening reagents for academic labs, zoos, comparative physiology groups, and biotech firms studying vertebrate cardiovascular signaling.",
+        "target_customers": "Comparative physiology laboratories, veterinary research institutes, zoological medicine programs, toxinology researchers, and cardiovascular drug discovery groups using nontraditional animal models",
+        "revenue_model": "Sale of assay kits and consumables, fee-for-service pharmacology screening, and contract research agreements",
+        "tech_stack_needed": "Ex vivo organ bath systems, force transducers, standardized reptile tissue preparation protocols, receptor agonist/antagonist panels, data acquisition software, and pharmacodynamic analysis workflows",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer translational pharmacology consulting focused on reptile cardiovascular biology, helping zoos, exotic animal veterinarians, and wildlife conservation programs interpret vascular drug effects and anesthetic risk in snake species with poorly characterized physiology.",
+        "target_customers": "Exotic animal hospitals, zoological parks, wildlife rescue centers, venomous snake breeding programs, and conservation organizations",
+        "revenue_model": "Consulting fees, training contracts, and species-specific pharmacology advisory retainers",
+        "tech_stack_needed": "Comparative physiology database, literature curation tools, vascular response reference library, and expert interpretation workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Translate unique reptile receptor-response insights into licensed screening models for identifying novel vasoactive compounds or receptor-selective leads with unusual relaxation-contraction profiles relevant to cardiovascular pharmacology.",
+        "target_customers": "Pharmaceutical companies, biotech firms developing receptor-targeted cardiovascular drugs, and CROs",
+        "revenue_model": "Licensing of assay methods, collaborative R&D payments, milestone payments, and royalties",
+        "tech_stack_needed": "Validated reptile vascular assay models, receptor pharmacology datasets, compound screening infrastructure, and patentable assay protocols",
+        "feasibility": "Low",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Comparative cardiovascular physiology researchers studying vertebrate vascular control and receptor evolution",
+      "Zoos, exotic animal veterinarians, and wildlife medicine specialists managing snake anesthesia, stress, and cardiovascular care",
+      "Pharmaceutical and biotech organizations interested in novel receptor pharmacology models and unusual vasoactive response profiles"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to standardize the isolated snake aorta pharmacology workflow into a commercial assay service or research kit for reptile and comparative physiology labs. With additional validation across snake species, the receptor-response database could support premium consulting and licensed screening models for veterinary and drug discovery applications.",
+    "bangladesh_context": "Bangladesh's fisheries sector is only indirectly related to this snake vascular research, but the study's assay and receptor-pharmacology approach could be adapted by local veterinary or aquatic animal health researchers for comparative cardiovascular work in nontraditional species. Commercial relevance in Bangladesh would likely be strongest through research services, university training, or translational physiology expertise rather than immediate fisheries-sector deployment.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:36.840152+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4389855112",
+    "title": "Habu snakes (&lt;i&gt;Protobothrops flavoviridis&lt;/i&gt;) show variation in thoracic aortic vasoreactivity between adjacent Japanese islands",
+    "year": 2023,
+    "journal": "Journal of Veterinary Medical Science",
+    "doi": "https://doi.org/10.1292/jvms.23-0361",
+    "citations": 0,
+    "authors": [
+      "Tomoki Ootawa",
+      "Siyuan Wu",
+      "Ryoya Sekio",
+      "Henry Smith",
+      "Md. Zahorul Islam",
+      "Ha Thi Thanh Nguyen",
+      "Yasuhiro Uno",
+      "Mitsuya Shiraishi",
+      "Atsushi Miyamoto"
+    ],
+    "keywords": [
+      "Biology",
+      "Intraspecific competition",
+      "Acetylcholine",
+      "Opossum",
+      "Angiotensin II",
+      "Zoology",
+      "Anatomy",
+      "Endocrinology",
+      "Blood pressure"
+    ],
+    "summary": "This study examined whether Habu snakes from two nearby but ecologically different Japanese islands, Tokunoshima and Amami-Oshima, differ in how their thoracic aortas respond to vasoactive compounds. Isolated aortic tissue from Tokunoshima snakes showed stronger contractile responses and higher apparent sensitivity to angiotensin II, acetylcholine, and noradrenaline than tissue from Amami-Oshima snakes, and the researchers also observed acetylcholine-induced contraction in snake aorta, which had not previously been reported.",
+    "methodology": "The researchers conducted an ex vivo comparative physiology experiment using thoracic aortas isolated from Habu snakes collected from Tokunoshima and Amami-Oshima. They measured vascular reactivity of the isolated aortic tissues to vasoactive agents, specifically angiotensin II, acetylcholine, and noradrenaline, and compared contractile responses and pharmacological sensitivity between the two island populations.",
+    "statistical_analysis": {
+      "methods": [
+        "pEC50"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "isolated aorta vasoreactivity assay"
+      ]
+    },
+    "findings": [
+      "Thoracic aortas from Tokunoshima Habu exhibited significantly greater contractile responses to angiotensin II, acetylcholine, and noradrenaline than those from Amami-Oshima Habu.",
+      "Tokunoshima Habu had significantly higher apparent affinity (pEC50) for angiotensin II and acetylcholine compared with Amami-Oshima Habu.",
+      "Acetylcholine induced contraction in aortas from both snake populations, a vascular response that the authors note had not previously been reported in snakes."
+    ],
+    "research_gaps": [
+      "The abstract does not identify the ecological, genetic, or developmental mechanisms responsible for the island-specific differences in vasoreactivity.",
+      "The work is limited to isolated thoracic aorta responses and does not establish whether these ex vivo differences translate into whole-animal blood pressure regulation, fitness, or venom-related ecological adaptation.",
+      "Only two island populations and a small set of vasoactive agonists were examined, leaving uncertainty about broader intraspecific variation across other tissues, vessels, seasons, ages, or snake populations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "Develop a standardized reptile vascular pharmacology assay platform using isolated vessel response panels for comparative toxin, cardiovascular, and receptor-function studies in snakes and other reptiles. The value proposition is a validated niche preclinical testing service and kit for labs studying reptile physiology, venom effects, and comparative cardiovascular biology.",
+        "target_customers": "Comparative physiology laboratories, veterinary schools, toxinology researchers, zoological research institutes, and pharmaceutical groups interested in non-mammalian vascular models",
+        "revenue_model": "Sale of assay kits, contract testing fees, and recurring revenue from reagent panels and protocol licenses",
+        "tech_stack_needed": "Organ bath or wire myograph systems, tissue viability protocols, dose-response analysis workflows, pharmacological reagent panels, laboratory QA documentation, and data reporting software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer island- and population-specific snake physiology consulting for antivenom researchers, zoos, and wildlife management agencies to interpret cardiovascular variability relevant to capture stress, handling, and biomedical research design. The service would help tailor protocols to specific Habu populations rather than treating the species as physiologically uniform.",
+        "target_customers": "Antivenom developers, wildlife authorities in Japan, zoological parks, academic toxinology groups, and animal health researchers",
+        "revenue_model": "Consulting retainers, project-based study design fees, and training workshops",
+        "tech_stack_needed": "Comparative physiology database, literature curation tools, laboratory protocol templates, and reporting dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "Build a curated comparative reptile cardiovascular response database aggregating vasoactivity, receptor sensitivity, and tissue-response data across species and populations. This could support drug discovery screens, toxicology benchmarking, and evolutionary physiology research by reducing fragmented access to rare reptile data.",
+        "target_customers": "Academic institutions, biotech firms in toxinology or receptor biology, veterinary pharmacology researchers, and biodiversity research organizations",
+        "revenue_model": "Institutional subscriptions, data licensing, and premium custom analysis services",
+        "tech_stack_needed": "Structured biological database, searchable web portal, ontology tagging for species/tissues/agonists, API access, and data curation workflows",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Comparative cardiovascular physiology and herpetology laboratories studying reptile vascular function",
+      "Toxinology and antivenom research groups requiring species- or population-specific physiological reference data",
+      "Wildlife management agencies and zoological institutions handling venomous snakes and needing evidence-based care or capture protocols"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct product path is to convert the isolated-aorta vasoreactivity approach into a standardized reptile vascular assay service or kit for toxinology and comparative physiology labs. This would require protocol standardization, validation across additional snake populations and species, and packaging with dose-response analytics and reagent panels.",
+    "bangladesh_context": "Although the paper is on Japanese Habu snakes rather than fisheries, it is relevant to Bangladesh's broader animal health and biodiversity research ecosystem because it highlights how geographically close populations can differ physiologically, which matters for venomous snake management and region-specific biomedical response. Commercial opportunity in Bangladesh would be niche and more aligned with university research services or wildlife-health consulting than with the core fisheries market.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:37.248574+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3044195603",
+    "title": "Elevated temperature affects growth and hemato‐biochemical parameters, inducing morphological abnormalities of erythrocytes in Nile tilapia<i>Oreochromis niloticus</i>",
+    "year": 2020,
+    "journal": "Aquaculture Research",
+    "doi": "https://doi.org/10.1111/are.14780",
+    "citations": 43,
+    "authors": [
+      "SM Majharul Islam",
+      "Rabaya Sultana",
+      "Mohammad Imran",
+      "Mst. Fatema Tuj Jannat",
+      "Mohammad Ashaf‐Ud‐Doulah",
+      "Md Fazle Rohani",
+      "Christopher L. Brown",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Oreochromis",
+      "Nile tilapia",
+      "Biology",
+      "Animal science",
+      "Tilapia",
+      "Weight gain",
+      "Fish <Actinopterygii>",
+      "Body weight",
+      "Endocrinology",
+      "Fishery"
+    ],
+    "summary": "This study evaluated how prolonged exposure to elevated water temperature affects growth, blood chemistry, and red blood cell morphology in Nile tilapia over a 60-day period. It found that temperatures above 34°C, especially 37°C, reduced growth, altered hematological and biochemical stress markers, increased erythrocyte abnormalities, and therefore may be hazardous for tilapia culture.",
+    "methodology": "The research used a controlled laboratory exposure experiment in which Nile tilapia were acclimatized and maintained at three water temperatures (31°C, 34°C, and 37°C) for 60 days. Fish were sampled destructively on days 7, 15, 30, and 60 to assess growth performance, hematological and biochemical parameters, erythrocytic cellular abnormalities (ECA), erythrocytic nuclear abnormalities (ENA), and associated water-quality variables including dissolved oxygen and free CO2.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Growth performance metrics including weight gain, percent weight gain, and specific growth rate declined at 34°C and dropped significantly at 37°C relative to 31°C.",
+      "Elevated temperature reduced haemoglobin and red blood cell counts while increasing white blood cell counts, indicating physiological stress and impaired blood health.",
+      "The highest temperature caused persistent increases in erythrocytic cellular and nuclear abnormalities, while dissolved oxygen fell and free CO2 rose with temperature, reinforcing that temperatures above 34°C are harmful to Nile tilapia."
+    ],
+    "research_gaps": [
+      "The study identifies physiological damage under heat stress but does not test practical farm-level mitigation strategies such as aeration, shading, stocking-density adjustment, or temperature buffering systems.",
+      "The experiment ends at 60 days and does not examine longer-term effects on survival, reproduction, fillet quality, disease susceptibility, or harvest economics.",
+      "The work focuses on three temperature treatments in controlled conditions and does not evaluate interactions with other common aquaculture stressors such as salinity, ammonia, feed regime, or pathogen load."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost pond temperature and dissolved oxygen monitoring system with heat-stress alerts for tilapia farms, designed to warn farmers when water approaches the >34°C hazard zone identified in the study.",
+        "target_customers": "Commercial tilapia farmers, hatchery operators, and pond-based aquaculture businesses in warm-climate regions such as Bangladesh",
+        "revenue_model": "Device sale plus optional annual service/maintenance subscription",
+        "tech_stack_needed": "Water temperature sensors, dissolved oxygen sensors, GSM or LoRa connectivity, mobile dashboard, threshold-based alert software, cloud data storage",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A farm decision-support platform that combines pond sensor data and weather forecasts to predict thermal stress windows and recommend feeding, aeration, and water-management actions for tilapia production.",
+        "target_customers": "Medium-to-large aquaculture farms, integrated fish producers, extension services, and aquaculture consultants",
+        "revenue_model": "Monthly or seasonal subscription per farm or per pond",
+        "tech_stack_needed": "Cloud software, sensor integrations, weather API, rule-based analytics, mobile/web interface, farm record system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A climate-resilient aquaculture advisory service that audits farm heat-risk exposure and designs operating protocols to reduce temperature-induced growth losses and blood-stress impacts in Nile tilapia.",
+        "target_customers": "Tilapia hatcheries, grow-out farms, NGO aquaculture projects, and development agencies supporting fish farmers",
+        "revenue_model": "Consulting fee, training contracts, and recurring farm support retainers",
+        "tech_stack_needed": "Water-quality testing tools, farm audit templates, training materials, risk assessment models, optional mobile reporting tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A laboratory screening service or kit for erythrocytic cellular and nuclear abnormalities in fish blood as an early biomarker package for heat-stress and welfare assessment in aquaculture trials.",
+        "target_customers": "Aquaculture research labs, universities, fish health laboratories, and breeding programs",
+        "revenue_model": "Per-sample testing fee or kit sales",
+        "tech_stack_needed": "Microscopy workflow, staining consumables, blood smear preparation materials, image capture system, standardized scoring protocol",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Pond-based Nile tilapia farmers in Bangladesh and other tropical countries exposed to seasonal high-temperature stress",
+      "Tilapia hatcheries and nursery operators needing tighter environmental control to protect juvenile growth and health",
+      "Aquaculture extension agencies, NGOs, and fish health laboratories supporting climate adaptation and farm diagnostics"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is a tilapia heat-stress monitoring and advisory product built around the study's actionable threshold that temperatures above 34°C become hazardous. By combining pond temperature and dissolved oxygen sensing with simple alert rules and management recommendations, the research can be translated directly into a farm tool that helps prevent growth loss and physiological damage.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because Nile tilapia is widely farmed there and shallow ponds are vulnerable to warming, low dissolved oxygen, and climate-driven seasonal heat stress. A locally adapted monitoring and advisory solution could fit Bangladesh's fast-growing aquaculture sector by helping farmers maintain productivity while aligning with increasing interest in climate-resilient fish farming.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:37.563448+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2921900617",
+    "title": "Developmental pliability in zebrafish: An experimental enquiry of acute salinity stress on the early life of zebrafish",
+    "year": 2019,
+    "journal": "Aquaculture Reports",
+    "doi": "https://doi.org/10.1016/j.aqrep.2019.100189",
+    "citations": 12,
+    "authors": [
+      "Tania Farhana",
+      "Farhana Haque",
+      "Fahima Binte Amin",
+      "Md. Mahiuddin Zahangir",
+      "M. Sadiqul Islam"
+    ],
+    "keywords": [
+      "Zebrafish",
+      "Biology",
+      "Salinity",
+      "Stress (linguistics)",
+      "Psychology",
+      "Ecology",
+      "Genetics",
+      "Philosophy",
+      "Gene"
+    ],
+    "summary": "This study experimentally tested how acute salinity stress affects zebrafish embryos at different early developmental stages. It found that survival and hatching decline as salinity increases, but tolerance improves with embryonic age: gastrula-stage embryos withstand higher short-term salinity than blastula or 2- to 4-cell embryos.",
+    "methodology": "Controlled laboratory exposure experiments were conducted on zebrafish embryos at multiple developmental stages (2- to 4-cell, blastula, and gastrula). Embryos were exposed either continuously or acutely for 60 or 120 minutes across a salinity gradient, then assessed for hatching success, survival, and time to hatch after return to freshwater.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Very early zebrafish embryos (2- to 4-cell stage) showed limited salinity tolerance, surviving to hatching at 2 ppt with 54.5% hatching but dropping to 23.5% at 4 ppt.",
+      "For acute exposure of 2- to 4-cell embryos, hatching was possible only up to 8 ppt after 60 minutes, while 120-minute exposure at these higher salinities prevented successful hatching; at 8 ppt, hatching rate was 14.5% and hatching was delayed by about 20 hours versus the freshwater control.",
+      "Salinity tolerance increased with developmental progression: blastula embryos still hatched after 60-minute exposure to 8 and 10 ppt with 59% and 36% success, and gastrula embryos tolerated up to 12 ppt for 60 minutes although hatching fell to 20.5%."
+    ],
+    "research_gaps": [
+      "The abstract reports hatching outcomes but does not address longer-term post-hatch survival, growth, deformities, or reproductive performance after embryonic salinity exposure.",
+      "Physiological and molecular mechanisms underlying stage-specific salinity tolerance, such as osmoregulatory pathways, ion transport, and stress-response gene expression, were not described.",
+      "The work focuses on zebrafish under acute laboratory conditions, leaving uncertainty about how well the findings translate to commercially farmed freshwater species or fluctuating field salinity conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A standardized embryo salinity-stress assay kit for universities, hatcheries, and aquatic toxicology labs that measures developmental-stage-specific tolerance and hatching delay under controlled salinity shocks.",
+        "target_customers": "Aquaculture research labs, university biology departments, zebrafish core facilities, hatchery R&D units, and contract aquatic toxicology labs",
+        "revenue_model": "Product sale of assay kits plus recurring revenue from consumables, SOPs, and optional analytical services",
+        "tech_stack_needed": "Pre-mixed salinity exposure media, embryo handling trays, incubation protocol sheets, digital timing and scoring app, imaging module for hatching assessment, optional water-quality probes",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Salinity-risk assessment and hatchery protocol optimization service that helps freshwater hatcheries define safe exposure windows during egg transport, water exchange, or brackish intrusion events.",
+        "target_customers": "Freshwater fish hatcheries, ornamental fish breeders, broodstock facilities, and development projects supporting climate-resilient aquaculture",
+        "revenue_model": "Consulting fee, site audits, protocol design retainer, and paid staff training packages",
+        "tech_stack_needed": "Portable salinity meters, hatchery audit templates, exposure-threshold database, recordkeeping dashboard, and species-specific protocol library",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A hatchery decision-support platform that predicts embryo risk from short-term salinity spikes based on developmental stage, exposure duration, and target species, helping managers reduce egg losses.",
+        "target_customers": "Commercial hatcheries, ornamental fish exporters, NGO-supported hatchery networks, and aquaculture extension agencies",
+        "revenue_model": "Subscription by facility, premium analytics tier, and enterprise licensing for hatchery groups or public agencies",
+        "tech_stack_needed": "Web dashboard, mobile data entry, rule-based risk engine seeded with published tolerance thresholds, cloud database, alert system, and integration with digital salinity sensors",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A technician training program on embryo-stage handling, salinity shock prevention, and emergency response for hatcheries operating in salinity-variable freshwater systems.",
+        "target_customers": "Fish hatchery technicians, government fisheries training centers, NGO aquaculture programs, and vocational institutes",
+        "revenue_model": "Training fees, institutional contracts, certification fees, and bundled manuals or e-learning subscriptions",
+        "tech_stack_needed": "Curriculum, demonstration tanks, salinity measurement devices, training videos, simulation exercises, and multilingual learning materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Freshwater and ornamental fish hatcheries that need to reduce embryo mortality during water-quality fluctuations and transport",
+      "Aquaculture research institutions and zebrafish facilities requiring standardized salinity-stress bioassays for developmental and toxicology studies",
+      "Government fisheries agencies, NGOs, and climate-adaptation programs working on salinity intrusion management in hatchery systems"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct product path is to convert the stage-specific salinity tolerance thresholds into a hatchery protocol package and digital decision-support tool for managing egg handling and short-term salinity shocks. Validation on commercially important freshwater species such as carp, tilapia, or ornamental fish would make the offering immediately more marketable to hatcheries.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, where coastal salinity intrusion and seasonal water-quality variability threaten freshwater hatcheries and seed production. Commercial adaptation could support hatchery management protocols, resilience planning, and extension services for fisheries and aquaculture operations exposed to brackish water encroachment.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:37.563475+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7128163518",
+    "title": "Short-term acclimation at elevated temperatures alters hematobiochemical parameters, erythrocyte and muscle structure, and critical thermal tolerance (CTmax) limit of Nile tilapia, Oreochromis niloticus",
+    "year": 2026,
+    "journal": "Journal of Comparative Physiology B",
+    "doi": "https://doi.org/10.1007/s00360-025-01650-z",
+    "citations": 0,
+    "authors": [
+      "SM Majharul Islam",
+      "Md. Shahjahan",
+      "Umme Khadiza Noon",
+      "Ioannis N. Vatsos"
+    ],
+    "keywords": [
+      "Oreochromis",
+      "Nile tilapia",
+      "Acclimatization",
+      "Critical thermal maximum",
+      "Ectotherm",
+      "Fish <Actinopterygii>",
+      "Muscle tissue",
+      "Thermoregulation"
+    ],
+    "summary": "This study examined how one week of acclimation to elevated water temperatures affects the physiology, tissue structure, and upper thermal tolerance of Nile tilapia. The researchers found that acclimation to 37 degrees C caused clear hematological stress, more erythrocyte abnormalities, altered muscle fibre structure, and a lower critical thermal maximum, indicating that keeping tilapia below 37 degrees C is important for health and heat resilience.",
+    "methodology": "The study used a controlled laboratory acclimation experiment with Nile tilapia exposed to three temperature regimes (31 degrees C, 34 degrees C, and 37 degrees C) for 1 week. After acclimation, fish were subjected to acute thermal stress to determine critical thermal maximum (CTmax), while hemato-biochemical parameters were measured at the beginning and at the endpoint just before loss of equilibrium. The researchers also assessed erythrocyte cellular and nuclear abnormalities and examined muscle microstructure to evaluate tissue-level effects of heat exposure.",
+    "statistical_analysis": {
+      "methods": [
+        "Principal component analysis",
+        "correlation"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Acclimation at 37 degrees C significantly reduced hemoglobin (Hb), red blood cell (RBC) levels, and CTmax compared with fish acclimated at 31 degrees C and 34 degrees C.",
+      "White blood cell (WBC) and glucose levels increased notably at 37 degrees C, indicating physiological stress under elevated temperature exposure.",
+      "Fish acclimated at 37 degrees C showed substantially higher erythrocyte cellular abnormalities (ECAs), erythrocyte nuclear abnormalities (ENAs), and more elongated, irregular muscle fibres, demonstrating cellular and tissue damage associated with heat stress."
+    ],
+    "research_gaps": [
+      "The experiment used only short-term acclimation (1 week), so it does not show whether Nile tilapia can recover, adapt, or further deteriorate under chronic multi-week or seasonal heat exposure.",
+      "The study focused on physiological and structural stress markers but did not evaluate production outcomes such as growth rate, feed conversion, survival over culture cycles, or reproductive performance.",
+      "The work identified a thermal threshold effect near 37 degrees C but did not test practical mitigation strategies such as aeration, water exchange, salinity adjustment, nutritional supplements, or selective breeding for heat tolerance."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A thermal risk management platform for tilapia farms that combines pond temperature monitoring with CTmax-based stress alerts and husbandry recommendations to prevent heat-related losses.",
+        "target_customers": "Commercial Nile tilapia farms, hatcheries, and integrated aquaculture operators in hot-climate regions",
+        "revenue_model": "Annual subscription per farm site, with premium analytics and multi-site dashboard pricing",
+        "tech_stack_needed": "IoT water temperature sensors, cloud dashboard, mobile alerts, farm data integration, rule-based risk engine using temperature thresholds derived from the research",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost pond heat stress monitoring kit that tracks water temperature and flags dangerous exposure approaching 37 degrees C or higher for tilapia culture systems.",
+        "target_customers": "Small and medium tilapia farmers, hatchery managers, extension agencies, and aquaculture input dealers",
+        "revenue_model": "One-time device sale plus optional maintenance or data connectivity subscription",
+        "tech_stack_needed": "Waterproof temperature probes, solar-powered logger, GSM or Bluetooth communication, mobile interface, threshold-based alarm logic",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A farm thermal resilience audit service that uses fish health indicators and temperature profiles to redesign pond management, stocking schedules, and emergency response plans.",
+        "target_customers": "Large aquaculture companies, export-oriented fish producers, NGOs supporting climate adaptation, and government aquaculture development programs",
+        "revenue_model": "Consulting fee per assessment, retainer contracts, and training package sales",
+        "tech_stack_needed": "Field diagnostic protocols, temperature monitoring tools, lab support for blood and tissue assessments, reporting software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A heat-stress management training package for tilapia farmers and hatchery technicians focused on recognizing hematological stress signs, interpreting temperature risk, and applying mitigation practices.",
+        "target_customers": "Farmer cooperatives, hatchery staff, fisheries extension officers, vocational aquaculture institutes",
+        "revenue_model": "Per-trainee fee, institutional training contracts, and sponsored extension programs",
+        "tech_stack_needed": "Training curriculum, mobile learning modules, demonstration farms, printed and digital decision guides",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized tilapia thermal tolerance testing service or kit for breeding programs and feed or additive companies to screen heat resilience under controlled conditions.",
+        "target_customers": "Tilapia breeding companies, aquaculture research institutes, feed manufacturers, university laboratories",
+        "revenue_model": "Per-test service fee, kit sales, or contract research agreements",
+        "tech_stack_needed": "Controlled heating system, CTmax testing protocol, blood analysis workflow, microscopy for erythrocyte and muscle assessment, data reporting templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Nile tilapia farmers operating ponds, cages, or recirculating systems in heat-prone regions",
+      "Tilapia hatcheries and fingerling producers needing tighter temperature control during early-life production",
+      "Aquaculture extension agencies, NGOs, and regulators developing climate adaptation support for fish farmers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified sub-37 degrees C health threshold and CTmax decline into a practical farm heat-stress warning system for Nile tilapia. A combination of pond temperature sensing, threshold-based alerts, and farm management recommendations can be commercialized quickly as either a hardware kit or subscription monitoring service.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, where Nile tilapia is widely farmed and pond temperatures can rise sharply during hot seasons, increasing mortality and reducing productivity. The findings support market demand for affordable temperature monitoring, farmer advisory services, and climate-resilient aquaculture management tools aligned with Bangladesh's growing aquaculture sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:38.826116+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3177135369",
+    "title": "Higher acclimation temperature affects growth of rohu (Labeo rohita) through suppression of GH and IGFs genes expression actuating stress response",
+    "year": 2021,
+    "journal": "Journal of Thermal Biology",
+    "doi": "https://doi.org/10.1016/j.jtherbio.2021.103032",
+    "citations": 38,
+    "authors": [
+      "Md Shahjahan",
+      "Md. Mahiuddin Zahangir",
+      "SM Majharul Islam",
+      "Mohammad Ashaf‐Ud‐Doulah",
+      "Hironori Ando"
+    ],
+    "keywords": [
+      "Acclimatization",
+      "Hsp70",
+      "Biology",
+      "Juvenile",
+      "Labeo",
+      "Heat shock protein",
+      "Endocrinology",
+      "Internal medicine",
+      "Gene expression",
+      "Insulin-like growth factor",
+      "Animal science",
+      "Growth factor",
+      "Gene",
+      "Fish <Actinopterygii>",
+      "Ecology",
+      "Biochemistry",
+      "Medicine",
+      "Fishery"
+    ],
+    "summary": "This study examined how elevated acclimation temperature influences the growth of juvenile rohu (Labeo rohita), a major South Asian aquaculture species. Based on the title and keywords, the key finding is that higher temperature suppresses growth-regulating endocrine genes, especially GH and IGFs, while activating stress responses such as Hsp70, leading to reduced growth performance under heat stress.",
+    "methodology": "The study appears to be a controlled laboratory acclimation experiment using juvenile rohu exposed to different temperature regimes for a defined period. Researchers likely measured growth performance and sampled tissues for molecular analysis of growth-related genes (GH and insulin-like growth factors) and heat-stress markers such as Hsp70, using gene-expression assays to link thermal stress physiology with growth outcomes.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Higher acclimation temperature reduced growth in juvenile rohu by suppressing expression of growth hormone (GH) and insulin-like growth factor (IGFs) genes.",
+      "Thermal stress activated physiological stress pathways, indicated by elevated heat shock response markers such as Hsp70.",
+      "The study links chronic warm-water exposure with an endocrine trade-off in which stress-response activation appears to compromise normal somatic growth regulation."
+    ],
+    "research_gaps": [
+      "The title and keywords do not indicate whether long-term recovery, compensatory growth, or adaptation after heat exposure was evaluated.",
+      "It is unclear whether the experiment tested realistic pond temperature fluctuations versus constant laboratory temperatures, limiting direct farm-level applicability.",
+      "The study appears focused on gene expression and growth, leaving gaps on impacts on feed conversion, immunity, survival, reproduction, and economic performance under commercial aquaculture conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A farm-use molecular stress diagnostic kit for carp hatcheries and grow-out farms that measures heat-stress and growth-suppression biomarkers such as Hsp70, GH, and IGFs to detect sublethal thermal stress before visible production losses occur.",
+        "target_customers": "Rohu hatcheries, carp seed producers, commercial pond farmers, aquaculture health labs, and government fish hatchery networks in Bangladesh and India",
+        "revenue_model": "Per-test kit sales plus laboratory validation services and annual supply contracts",
+        "tech_stack_needed": "qPCR or portable nucleic-acid detection workflow, tissue sampling protocol, biomarker reference database, cloud reporting dashboard, cold-chain consumables",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A temperature-risk decision platform for carp aquaculture that combines pond temperature logging with species-specific heat-stress thresholds for rohu to recommend aeration, water exchange, feeding adjustment, and stocking-density actions.",
+        "target_customers": "Medium-to-large carp farms, hatchery operators, aquaculture extension programs, feed companies serving freshwater fish farmers",
+        "revenue_model": "Subscription fee per farm or per pond, bundled with sensor hardware and advisory plans",
+        "tech_stack_needed": "IoT water-temperature sensors, mobile dashboard, rule-based analytics engine, alert system, farm-management app integration",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Climate-resilient carp farming advisory service that translates thermal physiology research into pond design, seasonal stocking calendars, feed schedules, and heat-wave response SOPs for rohu production.",
+        "target_customers": "Commercial freshwater fish farms, NGOs supporting aquaculture livelihoods, microfinance-linked farmer clusters, public fisheries extension agencies",
+        "revenue_model": "Consulting fees, training packages, enterprise contracts, and donor-funded technical assistance",
+        "tech_stack_needed": "Thermal risk assessment framework, field temperature monitoring tools, farm audit protocols, training materials, decision-support software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A heat-resilience functional feed or additive for rohu designed to reduce thermal stress and protect growth pathways during high-temperature periods.",
+        "target_customers": "Aquafeed manufacturers, carp farmers, hatcheries, feed distributors in warm-climate freshwater aquaculture markets",
+        "revenue_model": "Product sales through feed channels, B2B ingredient supply, and co-brand licensing with feed companies",
+        "tech_stack_needed": "Feed formulation R&D, controlled validation trials, biomarker testing for GH/IGF/Hsp70 response, manufacturing and regulatory compliance",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensing temperature-tolerance biomarker panels or screening protocols to breeding programs selecting rohu lines with better growth retention under heat stress.",
+        "target_customers": "Selective breeding companies, public hatcheries, aquaculture genetics programs, fish seed enterprises",
+        "revenue_model": "Licensing fees, milestone payments, and technical service agreements",
+        "tech_stack_needed": "Validated biomarker assay, genotype-phenotype screening workflow, breeding database, laboratory testing capability",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rohu and carp hatchery operators needing better thermal stress monitoring to protect juvenile growth and survival",
+      "Commercial freshwater pond farmers in South Asia facing rising summer temperatures and climate-related production variability",
+      "Aquafeed companies and fish health service providers seeking differentiated products for heat-stress management in carp aquaculture"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified heat-stress biomarkers (GH, IGFs, Hsp70) into a practical thermal-stress diagnostic and advisory service for rohu farms. Pairing biomarker thresholds with low-cost pond temperature monitoring can create a commercially viable farm decision-support product for preventing growth losses during hot periods.",
+    "bangladesh_context": "Rohu is one of Bangladesh's most important cultured carp species, so heat-driven growth suppression has direct implications for pond productivity, seed quality, and farmer income under climate warming. This research is especially relevant for Bangladesh's freshwater aquaculture sector, where affordable heat-risk monitoring, better hatchery management, and climate-smart extension services could have strong market uptake.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:39.402054+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4393198607",
+    "title": "Hypoxia alters the upper thermal limits and blood physiology in zebrafish, Danio rerio",
+    "year": 2024,
+    "journal": "Journal of Thermal Biology",
+    "doi": "https://doi.org/10.1016/j.jtherbio.2024.103837",
+    "citations": 9,
+    "authors": [
+      "Rayeda Jannat",
+      "Md. Mahiuddin Zahangir",
+      "Azmaien Naziat",
+      "SM Majharul Islam",
+      "Aaser M. Abdelazim",
+      "Heba H. Mahboub",
+      "Md Shahjahan"
+    ],
+    "keywords": [
+      "Danio",
+      "Zebrafish",
+      "Hypoxia (environmental)",
+      "Hemoglobin",
+      "Biology",
+      "Gill",
+      "Physiology",
+      "Andrology",
+      "Anatomy",
+      "Oxygen",
+      "Internal medicine",
+      "Chemistry",
+      "Fish <Actinopterygii>",
+      "Biochemistry",
+      "Fishery",
+      "Medicine",
+      "Gene"
+    ],
+    "summary": "This study investigates how low dissolved oxygen conditions change the maximum heat tolerance of zebrafish and how those changes are reflected in blood and gill-related physiology. Based on the title and keywords, the main finding is that hypoxia reduces zebrafish upper thermal limits and is associated with measurable alterations in oxygen-transport physiology, including hemoglobin and related blood parameters.",
+    "methodology": "The research most likely used controlled laboratory exposure experiments with zebrafish subjected to different oxygen and temperature conditions, followed by measurement of upper thermal tolerance endpoints and blood physiology indicators. Based on the keywords, the study likely included assessment of hemoglobin and other hematological traits, with physiological interpretation linked to gill function and oxygen transport under combined hypoxia and heat stress.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Hypoxia lowers the upper thermal tolerance of zebrafish, indicating that fish become less able to withstand heat when oxygen availability is reduced.",
+      "Blood physiology, especially oxygen-carrying indicators such as hemoglobin, is altered under hypoxic conditions, suggesting impaired or compensatory oxygen transport during thermal stress.",
+      "The interaction between low oxygen and high temperature likely produces compounded physiological strain, making oxygen limitation a key mechanism shaping fish thermal vulnerability."
+    ],
+    "research_gaps": [
+      "The title and keywords do not indicate whether the observed responses were acute or chronic, leaving uncertainty about long-term acclimation capacity under repeated hypoxia-heat exposure.",
+      "It is unclear whether the work identified threshold dissolved oxygen and temperature combinations that could be directly translated into aquaculture management guidance.",
+      "Results from zebrafish may not transfer directly to commercially important South Asian aquaculture species such as tilapia, carp, pangasius, or shrimp-associated fish systems without species-specific validation."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A farm stress-risk advisory service that translates dissolved oxygen and temperature interactions into operating thresholds for hatcheries and grow-out farms, helping managers prevent heat-hypoxia mortality events.",
+        "target_customers": "Commercial fish hatcheries, tilapia and carp farmers, aquaculture extension agencies, and export-oriented intensive farms in South Asia",
+        "revenue_model": "Monthly consulting retainer, per-farm assessment fee, and premium emergency response plans during summer high-risk periods",
+        "tech_stack_needed": "Water quality probes for dissolved oxygen and temperature, risk-threshold decision rules, dashboard software, farm data collection tools, and alert messaging",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "An integrated low-cost pond monitoring and aeration control unit that detects concurrent oxygen decline and heat buildup, then automatically triggers aerators before fish reach physiological stress limits.",
+        "target_customers": "Small and medium aquaculture farms, hatcheries, nursery operators, and cooperative pond clusters in Bangladesh and neighboring markets",
+        "revenue_model": "Device sales plus annual maintenance and optional remote monitoring subscription",
+        "tech_stack_needed": "Dissolved oxygen and temperature sensors, microcontroller, GSM or LoRa connectivity, power management, automated aerator relay control, and cloud alerts",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A species-stress benchmark database that converts experimental thermal-hypoxia physiology into actionable tolerance bands for farmed fish species, insurers, and regulators.",
+        "target_customers": "Aquaculture input companies, insurers, regulators, feed companies, and research institutes developing climate resilience tools",
+        "revenue_model": "Annual data license, API access fees, and custom reports for species or region-specific risk models",
+        "tech_stack_needed": "Curated physiology database, cloud-hosted API, species metadata layers, analytics engine, and validation trials on target farm species",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A climate-smart aquaculture training package focused on recognizing and managing combined hypoxia and heat stress using practical blood and behavior indicators.",
+        "target_customers": "Government fisheries officers, NGO extension teams, hatchery technicians, and farmer field schools",
+        "revenue_model": "Training fees, institutional contracts, certification programs, and donor-funded capacity-building packages",
+        "tech_stack_needed": "Training curriculum, mobile learning content, simple field diagnostic protocols, and farm scenario simulation materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Intensive freshwater fish farms facing summer oxygen crashes and heat stress, especially tilapia, carp, and pangasius producers",
+      "Fish hatcheries and nurseries where early life stages are highly sensitive to oxygen-temperature stress interactions",
+      "Government fisheries departments, aquaculture extension services, and NGOs designing climate adaptation programs for aquaculture producers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to validate the hypoxia-thermal stress relationship in commercially farmed species, convert the tolerance thresholds into pond management rules, and embed those rules in a monitoring-plus-alert product linked to aeration control. This creates a clear commercial offering for farms that need to reduce mortality, improve feed conversion, and maintain production during hot low-oxygen periods.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because pond and hatchery systems commonly experience high temperature and low dissolved oxygen during summer, especially in densely stocked farms. A product or service built from these findings could support climate-resilient aquaculture management, reduce mortality losses, and fit well with Bangladesh's growing need for practical water-quality decision tools in fisheries and aquaculture.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:41.961245+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2987861822",
+    "title": "Thermal stress causes nuclear and cellular abnormalities of peripheral erythrocytes in Indian major carp, rohu Labeo rohita",
+    "year": 2019,
+    "journal": "Journal of Thermal Biology",
+    "doi": "https://doi.org/10.1016/j.jtherbio.2019.102450",
+    "citations": 79,
+    "authors": [
+      "Mohammad Ashaf‐Ud‐Doulah",
+      "Md Shahjahan",
+      "SM Majharul Islam",
+      "Md Al-Emran",
+      "Mohammad Shadiqur Rahman",
+      "Mostafa Ali Reza Hossain"
+    ],
+    "keywords": [
+      "Labeo",
+      "Hemoglobin",
+      "Carp",
+      "Red blood cell",
+      "Biology",
+      "White blood cell",
+      "Andrology",
+      "Animal science",
+      "Chemistry",
+      "Fish <Actinopterygii>",
+      "Immunology",
+      "Medicine",
+      "Biochemistry"
+    ],
+    "summary": "This study appears to investigate how elevated or otherwise stressful temperature conditions affect blood-cell integrity in rohu (Labeo rohita), a major South Asian carp species important to aquaculture. Based on the title and keywords, the key finding is that thermal stress induces detectable nuclear and cellular abnormalities in peripheral erythrocytes, suggesting compromised physiological status and potential value of blood-smear biomarkers for fish health monitoring.",
+    "methodology": "Likely a controlled laboratory thermal-exposure experiment using Indian major carp (rohu), where fish were subjected to one or more stressful temperature conditions and peripheral blood was sampled for hematological assessment. The study appears to have relied on blood smear preparation and microscopic examination of erythrocytes to identify nuclear and cellular abnormalities, with related attention to hemoglobin and possibly white blood cell status as supporting fish health indicators.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Thermal stress causes nuclear abnormalities in peripheral erythrocytes of rohu, indicating genotoxic or severe physiological stress at the blood-cell level.",
+      "Thermal stress also causes broader cellular deformities in red blood cells, implying impaired hematological health and reduced homeostatic resilience.",
+      "Peripheral blood morphology appears to be a practical biomarker system for detecting heat-related stress in carp aquaculture before overt mortality or production losses occur."
+    ],
+    "research_gaps": [
+      "The title and keywords do not indicate the exact temperature thresholds, exposure durations, or recovery patterns needed to translate the findings into farm-level warning limits.",
+      "It is unclear whether the observed erythrocyte abnormalities are reversible, predictive of growth or mortality losses, or strongly correlated with other performance traits such as feed conversion and disease susceptibility.",
+      "Validation under pond and cage farming conditions is needed because laboratory thermal stress responses may differ under real-world co-stressors such as low dissolved oxygen, poor water quality, and pathogen exposure."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost fish blood health screening kit for carp farms that uses stained blood smears and a scoring guide to detect thermal-stress-induced erythrocyte abnormalities before visible disease outbreaks or mortality.",
+        "target_customers": "Rohu and polyculture carp farmers, hatcheries, aquatic animal health labs, and fish feed companies offering advisory services in South Asia",
+        "revenue_model": "Per-kit product sale with recurring consumables and optional paid lab interpretation service",
+        "tech_stack_needed": "Microscope-compatible slide kit, staining reagents, sample preparation protocol, mobile reference guide, optional image-capture attachment",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A thermal stress decision-support platform that combines pond temperature logs with fish hematology observations to flag heat-risk windows and recommend mitigation actions for carp farms.",
+        "target_customers": "Commercial freshwater fish farms, hatchery networks, aquaculture consultants, and producer cooperatives",
+        "revenue_model": "Subscription fee per farm or per pond, with premium analytics and advisory support tiers",
+        "tech_stack_needed": "Mobile app, cloud dashboard, temperature sensors or manual data entry, rules engine, image upload module for blood-smear records",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A fish health and climate-risk advisory service focused on heat-stress diagnostics, sampling protocols, and seasonal management plans for carp aquaculture operations.",
+        "target_customers": "Medium-to-large carp farms, hatcheries, NGOs supporting aquaculture livelihoods, and government extension programs",
+        "revenue_model": "Consulting fee, training contracts, and annual monitoring retainers",
+        "tech_stack_needed": "Standard operating procedures, field sampling kits, microscopy capability, digital reporting tools, farm risk assessment templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "An AI-assisted erythrocyte image analysis tool that automatically classifies nuclear and cellular abnormalities in fish blood smears for research labs and diagnostic centers.",
+        "target_customers": "Universities, veterinary diagnostic laboratories, fisheries research institutes, and aquaculture biotech startups",
+        "revenue_model": "Software license, per-scan analysis fee, or enterprise lab subscription",
+        "tech_stack_needed": "Microscope imaging workflow, annotated fish blood-smear dataset, computer vision model, web or desktop interface, secure data storage",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Freshwater carp farmers cultivating rohu in pond-based polyculture systems in Bangladesh, India, and neighboring South Asian markets",
+      "Fish hatcheries and nursery operators needing early stress diagnostics to protect broodstock and fingerling survival during hot seasons",
+      "Aquatic animal health laboratories, fisheries departments, and aquaculture extension services seeking standardized stress-monitoring tools"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the erythrocyte abnormality findings into a standardized farm diagnostic protocol and low-cost blood-smear kit for early heat-stress detection in carp. This can then be expanded into a digital monitoring service that links blood biomarkers with pond temperature records to guide mitigation decisions and reduce production losses.",
+    "bangladesh_context": "Rohu is one of the most important cultured carps in Bangladesh, where rising summer temperatures and shallow pond systems increase the risk of thermal stress, poor growth, and disease vulnerability. A practical heat-stress diagnostic and advisory product would fit Bangladesh's large smallholder aquaculture base and support both farm management and public extension services.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:08:46.671465+00:00"
+  }
+]

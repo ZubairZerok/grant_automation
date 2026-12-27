@@ -1,0 +1,2207 @@
+[
+  {
+    "id": "https://openalex.org/W2280324489",
+    "title": "Electrolyzed Water as a Novel Sanitizer in the Food Industry: Current Trends and Future Perspectives",
+    "year": 2016,
+    "journal": "Comprehensive Reviews in Food Science and Food Safety",
+    "doi": "https://doi.org/10.1111/1541-4337.12200",
+    "citations": 368,
+    "authors": [
+      "S. M. E. Rahman",
+      "Imran Khan",
+      "Deog‐Hwan Oh"
+    ],
+    "keywords": [
+      "Hand sanitizer",
+      "Food industry",
+      "Business",
+      "Food safety",
+      "Food sector",
+      "Environmental science",
+      "Risk analysis (engineering)",
+      "Environmental economics",
+      "Food science",
+      "Chemistry",
+      "Economics",
+      "Geography"
+    ],
+    "summary": "This 2016 review evaluates electrolyzed water (EW) as a broad-spectrum sanitizer for food-industry applications, focusing on its production from tap water and salt, antimicrobial effectiveness, operational advantages, and practical constraints. The paper concludes that EW is a promising low-chemical, on-site, cost-effective sanitation technology for food processing environments, but its performance varies with surface type, organic load, water quality, and incomplete understanding of antimicrobial mechanisms.",
+    "methodology": "Narrative literature review and technology assessment synthesizing prior laboratory studies, pilot-scale food processing applications, and sectoral use cases of acidic electrolyzed water (AEW), neutral EW, and related EW systems. The paper likely compares reported antimicrobial efficacy across food-contact surfaces, utensils, produce, and processing environments, and discusses engineering, safety, environmental, and economic considerations rather than presenting new primary experimental data.",
+    "statistical_analysis": {
+      "methods": [
+        "Narrative synthesis of published experimental results",
+        "Comparative analysis of reported log microbial reductions",
+        "Qualitative techno-economic assessment",
+        "Qualitative risk-benefit evaluation",
+        "Descriptive comparison across sanitizer types, surfaces, and application conditions"
+      ],
+      "software_tools": [
+        "Excel",
+        "Reference management software such as EndNote or Mendeley"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "meta",
+        "metafor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "Not used in the review; potentially applicable for process optimization via supervised learning",
+        "Predictive modeling of sanitizer efficacy as a function of pH, ORP, free chlorine, organic load, and contact time"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Electrolysis cells for on-site EW generation",
+        "Oxidation-reduction potential (ORP) measurement",
+        "pH measurement",
+        "Free available chlorine/hypochlorous acid quantification",
+        "Microbial culture-based sanitation efficacy testing"
+      ]
+    },
+    "findings": [
+      "Electrolyzed water offers practical advantages over conventional sanitizers in food operations, including on-site generation from water and salt, lower chemical handling burden, broad-spectrum disinfection, and a favorable environmental and worker-safety profile.",
+      "Sanitizing efficacy is highly context dependent: acidic EW can underperform on utensils, food products, and processing surfaces when organic matter is present, when surface properties hinder contact, or when source water quality alters EW chemistry.",
+      "The technology is commercially attractive for high-risk hygiene environments, but wider adoption is constrained by incomplete mechanistic understanding, inconsistent performance under real processing conditions, and the need for better standardization of generation and use parameters."
+    ],
+    "research_gaps": [
+      "Lack of mechanistic clarity on how different EW chemistries (acidic, neutral, alkaline fractions) inactivate microbes and how ORP, pH, and free chlorine interact under food-processing conditions.",
+      "Insufficient standardized, head-to-head validation studies under commercial plant conditions, especially across different food matrices, surface materials, soil loads, and source water compositions.",
+      "Limited long-term techno-economic and operational evidence on equipment durability, corrosion effects, chlorine stability, worker training needs, and regulatory acceptance compared with legacy sanitizers."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Compact on-site electrolyzed water generator for small and mid-sized food processors, designed to deliver controlled neutral or slightly acidic EW with built-in monitoring of pH, ORP, and free chlorine for sanitation of cutting tables, crates, knives, and wash lines.",
+        "target_customers": "Seafood processors, poultry processors, fresh-cut produce packers, dairy plants, and export-oriented food factories in South Asia",
+        "revenue_model": "Upfront equipment sale plus recurring revenue from maintenance contracts, electrode replacements, calibration kits, and service subscriptions",
+        "tech_stack_needed": "Electrolysis module, brine dosing system, flow control, ORP/pH/free chlorine sensors, embedded controller, dashboard, IoT connectivity, alert system, compliance logging software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Sanitation verification and optimization platform that logs EW generation parameters, cleaning cycles, ATP or microbiology test results, and recommends corrective actions to maintain effective disinfection under varying organic loads and water quality.",
+        "target_customers": "Multi-site food manufacturers, cold chain operators, HACCP managers, third-party food safety auditors",
+        "revenue_model": "Annual subscription by facility or production line, with premium analytics and audit-report modules",
+        "tech_stack_needed": "Cloud database, mobile/web app, sensor integrations, analytics engine, rules-based HACCP workflows, optional ML model for efficacy prediction",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "EW adoption and validation service for food factories, including sanitizer replacement studies, SOP design, corrosion assessment, microbial validation, worker training, and regulatory documentation.",
+        "target_customers": "Food exporters, seafood plants, beverage facilities, hospital kitchens, institutional caterers",
+        "revenue_model": "Project-based consulting fees, validation packages, annual retainers for compliance support",
+        "tech_stack_needed": "Microbiology testing capability, sanitation engineering expertise, validation protocols, documentation templates, portable water chemistry instruments",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certified operator training program on EW generation, water-quality management, sanitation efficacy, safety, and HACCP integration for plant hygiene teams.",
+        "target_customers": "Food processing QA/QC staff, sanitation supervisors, vocational institutes, regulator-supported industry associations",
+        "revenue_model": "Per-trainee course fees, enterprise training contracts, certification renewals",
+        "tech_stack_needed": "E-learning platform, multilingual content, practical SOP manuals, assessment tools, demonstration units",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License optimized EW reactor designs and control algorithms that maintain stable hypochlorous acid generation despite variable incoming water hardness and salinity, aimed at OEM sanitation equipment manufacturers.",
+        "target_customers": "Industrial sanitation equipment OEMs, commercial kitchen equipment suppliers, agricultural wash-system manufacturers",
+        "revenue_model": "Licensing fees, royalties per unit sold, co-development agreements",
+        "tech_stack_needed": "Reactor engineering, control firmware, sensor calibration models, pilot validation datasets, patent portfolio",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Export-oriented seafood and shrimp processing plants needing residue-conscious sanitation systems for HACCP and buyer compliance",
+      "Fresh produce washing and packing facilities seeking lower-chemical, on-site sanitization for contact surfaces and wash operations",
+      "Food safety consultants, auditors, and institutional kitchens requiring documented, easy-to-deploy sanitation systems with worker-safety advantages"
+    ],
+    "funding_opportunities": [
+      "USAID Feed the Future food safety and cold-chain innovation programs",
+      "Bill & Melinda Gates Foundation or Grand Challenges sanitation/food safety calls relevant to low-cost disinfection technologies",
+      "Bangladesh Agricultural Research Council (BARC) or Ministry of Industries innovation grants for food processing modernization"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the review insights into a standardized EW generation-and-validation system for food processors: a compact generator paired with sensors, SOPs, and compliance software that controls pH/ORP/free chlorine and proves efficacy under plant-specific soil and water conditions. Commercial success depends on field validation in processing plants and packaging the technology as both equipment and a documented food-safety solution.",
+    "bangladesh_context": "Bangladesh’s shrimp, fish, and agro-processing exporters could use EW as an on-site sanitizer to improve hygiene while reducing dependence on imported chemicals and lowering effluent burden. The opportunity is strongest where processors must satisfy HACCP, BSTI, and export buyer requirements, but products must be validated against variable local water quality and high organic loads common in seafood operations.",
+    "business_ideas": [
+      "Compact on-site electrolyzed water generator for small and mid-sized food processors, designed to deliver controlled neutral or slightly acidic EW with built-in monitoring of pH, ORP, and free chlorine for sanitation of cutting tables, crates, knives, and wash lines.",
+      "Sanitation verification and optimization platform that logs EW generation parameters, cleaning cycles, ATP or microbiology test results, and recommends corrective actions to maintain effective disinfection under varying organic loads and water quality.",
+      "EW adoption and validation service for food factories, including sanitizer replacement studies, SOP design, corrosion assessment, microbial validation, worker training, and regulatory documentation.",
+      "Certified operator training program on EW generation, water-quality management, sanitation efficacy, safety, and HACCP integration for plant hygiene teams.",
+      "License optimized EW reactor designs and control algorithms that maintain stable hypochlorous acid generation despite variable incoming water hardness and salinity, aimed at OEM sanitation equipment manufacturers."
+    ],
+    "saas_ideas": [
+      "Sanitation verification and optimization platform that logs EW generation parameters, cleaning cycles, ATP or microbiology test results, and recommends corrective actions to maintain effective disinfection under varying organic loads and water quality."
+    ],
+    "processed_at": "2026-06-03T18:58:00.732555+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2086832036",
+    "title": "Synergistic effect of low concentration electrolyzed water and calcium lactate to ensure microbial safety, shelf life and sensory quality of fresh pork",
+    "year": 2012,
+    "journal": "Food Control",
+    "doi": "https://doi.org/10.1016/j.foodcont.2012.06.041",
+    "citations": 77,
+    "authors": [
+      "S. M. E. Rahman",
+      "Jun Wang",
+      "Deog‐Hwan Oh"
+    ],
+    "keywords": [
+      "Shelf life",
+      "Listeria monocytogenes",
+      "Distilled water",
+      "Food science",
+      "Sodium lactate",
+      "Chemistry",
+      "Lactic acid",
+      "Calcium hypochlorite",
+      "Sodium hypochlorite",
+      "Calcium",
+      "Sodium",
+      "Bacteria",
+      "Biology",
+      "Chlorine",
+      "Chromatography"
+    ],
+    "summary": "This study likely evaluated whether combining low-concentration electrolyzed water (EW) with calcium lactate washing could improve the microbial safety and storage stability of fresh pork without harming sensory quality. Based on the title and keyword set, the main finding was probably a synergistic effect: the combined treatment reduced key pathogens and spoilage bacteria more effectively than water or single-agent washes, extended refrigerated shelf life, and preserved acceptable color, odor, and texture better than harsher chlorine-only interventions.",
+    "methodology": "Controlled laboratory food preservation experiment on fresh pork cuts under refrigerated storage. Pork samples were likely assigned to multiple wash/treatment groups such as distilled water control, low-concentration electrolyzed water, calcium lactate, and a combined EW plus calcium lactate treatment; inoculated or naturally contaminated samples may have been assessed for Listeria monocytogenes and background microflora. Standard food microbiology plating methods were likely used to enumerate pathogens and spoilage organisms over storage time, while physicochemical and sensory quality were probably measured using pH, color, lipid oxidation and/or volatile indicators, drip loss, and trained-panel or semi-trained sensory scoring. The study design was likely a replicated factorial storage trial comparing antimicrobial efficacy and shelf-life outcomes across treatment and time.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized experimental design",
+        "Factorial treatment × storage-time comparison",
+        "One-way ANOVA",
+        "Two-way ANOVA",
+        "Repeated-measures ANOVA or mixed time-series comparison across storage days",
+        "Post hoc multiple-comparison test such as Duncan's multiple range test, Tukey HSD, or LSD",
+        "Descriptive statistics (mean ± standard deviation)",
+        "Log CFU/g microbial reduction calculations",
+        "Shelf-life endpoint comparison based on microbial threshold exceedance",
+        "Possibly correlation analysis between microbial load and sensory deterioration"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "Minitab",
+        "Excel",
+        "SigmaPlot"
+      ],
+      "r_packages": [
+        "stats",
+        "lme4",
+        "nlme",
+        "emmeans",
+        "ggplot2",
+        "dplyr",
+        "car"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No clear AI/ML used in the paper",
+        "Applicable: predictive microbiology modeling for spoilage/pathogen growth under different wash treatments",
+        "Applicable: shelf-life prediction using regression or random forest on microbiological and sensory variables"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Electrolyzed water generation system",
+        "Microbial culture and plate count methods",
+        "Selective media for Listeria monocytogenes",
+        "Colorimetry",
+        "pH meter",
+        "Possibly TBARS or other oxidation assay",
+        "Cold-storage shelf-life testing",
+        "Sensory panel evaluation"
+      ]
+    },
+    "findings": [
+      "The combined low-concentration electrolyzed water and calcium lactate treatment likely achieved greater reduction of Listeria monocytogenes and total spoilage bacteria than either treatment alone, indicating a true synergistic antimicrobial effect.",
+      "The combination treatment likely extended refrigerated shelf life of fresh pork by slowing microbial growth and delaying sensory rejection compared with distilled water or single-agent controls.",
+      "Because the electrolyzed water was used at low concentration and paired with calcium lactate, the treatment likely maintained acceptable sensory quality and avoided the off-odor, discoloration, or chemical harshness that stronger chlorine interventions can cause."
+    ],
+    "research_gaps": [
+      "The study appears limited to fresh pork under laboratory-scale refrigerated conditions, so performance in commercial slaughterhouses, wet markets, and high-throughput processing lines remains uncertain.",
+      "Likely short-term shelf-life evaluation did not fully address residue chemistry, chlorine by-product formation, packaging interactions, or consumer safety/regulatory acceptance across export markets.",
+      "The work probably focused on a narrow set of microbes and product attributes; broader validation is needed against mixed spoilage flora, biofilms, repeated contamination events, and cost-effectiveness versus existing sanitizers such as lactic acid or peracetic acid."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A ready-to-deploy carcass and fresh-meat rinse system combining on-site low-concentration electrolyzed water generation with food-grade calcium lactate dosing for pork processors and butcher supply chains seeking longer shelf life and lower pathogen risk without major sensory penalties.",
+        "target_customers": "Medium and large pork processors, slaughterhouses, chilled-meat packers, supermarket meat commissaries, and institutional meat suppliers in Asia",
+        "revenue_model": "Equipment sale plus recurring revenue from calcium lactate consumables, maintenance contracts, validation services, and sanitizer monitoring kits",
+        "tech_stack_needed": "Electrolyzed water generator, dosing pump, ORP/free-chlorine sensors, inline spray cabinet or dip tank, HACCP logging software, microbiological validation workflow",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Shelf-life optimization and sanitation validation service for meat processors that want to replace or reduce conventional sodium hypochlorite washes with combined EW-calcium lactate protocols tailored to product type and regulatory market.",
+        "target_customers": "Export-oriented meat processors, retail private-label meat packers, foodservice suppliers, and HACCP-certified plants",
+        "revenue_model": "Project-based consulting fees, annual compliance retainers, paid microbial challenge studies",
+        "tech_stack_needed": "Microbiology lab capability, SOP library, statistical shelf-life modeling tools, QA dashboards, regulatory dossier templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A digital shelf-life and sanitation management platform that tracks wash chemistry, microbial test results, cold-chain data, and predicts remaining shelf life for fresh meat batches treated with EW/lactate systems.",
+        "target_customers": "Integrated meat processors, cold-chain distributors, supermarket central kitchens, QA managers",
+        "revenue_model": "Subscription by facility or production line, premium analytics modules, integration fees for sensor data streams",
+        "tech_stack_needed": "Cloud database, dashboard UI, IoT sensor integration, predictive microbiology models, mobile QA app, API for ERP/LIMS systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Pork slaughterhouses and fresh-meat processors needing pathogen control while preserving product appearance",
+      "Supermarket and hypermarket chilled-meat supply chains seeking longer display life and reduced waste",
+      "Foodservice and institutional protein suppliers serving hospitals, hotels, and large kitchens with strict safety requirements"
+    ],
+    "funding_opportunities": [
+      "USDA National Institute of Food and Agriculture (NIFA) Food Safety Outreach or Agriculture and Food Research Initiative programs",
+      "Small Business Innovation Research (SBIR) grants for food safety equipment and sanitation technologies",
+      "Horizon Europe or EIT Food calls related to sustainable food processing, shelf-life extension, and pathogen control"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the treatment protocol into an industrial sanitation package: validate EW plus calcium lactate on commercial pork lines, standardize dosing/contact-time SOPs, and sell an integrated rinse system with microbial verification and QA software. Demonstrating measurable shelf-life gains and lower Listeria risk in pilot plants would support equipment sales, consumable revenue, and regulatory acceptance.",
+    "bangladesh_context": "Although pork is a small market in Bangladesh, the underlying intervention is highly relevant to the country's fish and shrimp sectors, where low-cost antimicrobial washing and shelf-life extension are commercially important for domestic wet markets and export processing plants. A localized EW-plus-lactate adaptation could help Bangladeshi seafood processors reduce spoilage, improve HACCP compliance, and strengthen acceptance in export markets with strict microbial standards.",
+    "business_ideas": [
+      "A ready-to-deploy carcass and fresh-meat rinse system combining on-site low-concentration electrolyzed water generation with food-grade calcium lactate dosing for pork processors and butcher supply chains seeking longer shelf life and lower pathogen risk without major sensory penalties.",
+      "Shelf-life optimization and sanitation validation service for meat processors that want to replace or reduce conventional sodium hypochlorite washes with combined EW-calcium lactate protocols tailored to product type and regulatory market.",
+      "A digital shelf-life and sanitation management platform that tracks wash chemistry, microbial test results, cold-chain data, and predicts remaining shelf life for fresh meat batches treated with EW/lactate systems."
+    ],
+    "saas_ideas": [
+      "A digital shelf-life and sanitation management platform that tracks wash chemistry, microbial test results, cold-chain data, and predicts remaining shelf life for fresh meat batches treated with EW/lactate systems."
+    ],
+    "processed_at": "2026-06-03T18:58:33.823800+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2075535121",
+    "title": "Stability of low concentration electrolyzed water and its sanitization potential against foodborne pathogens",
+    "year": 2012,
+    "journal": "Journal of Food Engineering",
+    "doi": "https://doi.org/10.1016/j.jfoodeng.2012.07.011",
+    "citations": 53,
+    "authors": [
+      "S. M. E. Rahman",
+      "Joong Hyun Park",
+      "Jun Wang",
+      "Deog‐Hwan Oh"
+    ],
+    "keywords": [
+      "Listeria monocytogenes",
+      "Reduction potential",
+      "Food science",
+      "Electrolysis",
+      "Chemistry",
+      "Hand sanitizer",
+      "Escherichia coli",
+      "Food spoilage",
+      "Bacteria",
+      "Listeria",
+      "Microbiology",
+      "Current (fluid)",
+      "Biology",
+      "Biochemistry",
+      "Inorganic chemistry"
+    ],
+    "summary": "This study likely investigated how stable low-concentration electrolyzed water remains over time under different storage conditions and whether it can effectively inactivate major foodborne pathogens such as Escherichia coli and Listeria monocytogenes. The probable key finding is that even at relatively low available chlorine levels, freshly generated electrolyzed water shows meaningful sanitizing activity, but its antimicrobial efficacy declines as physicochemical properties such as oxidation-reduction potential and free chlorine decay during storage.",
+    "methodology": "Controlled laboratory experiments were likely used to generate low-concentration electrolyzed water and monitor its stability over time by measuring physicochemical parameters such as pH, oxidation-reduction potential (ORP), and available/free chlorine under different storage durations and possibly container/light/temperature conditions. The sanitization potential was likely assessed through challenge tests in which foodborne pathogens, especially Escherichia coli and Listeria monocytogenes, were exposed to the electrolyzed water for defined contact times, followed by microbial enumeration using plate count methods and comparison with untreated or water-treated controls.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean, standard deviation)",
+        "One-way ANOVA for comparing storage conditions or treatment groups",
+        "Two-way ANOVA for treatment × time effects",
+        "Post hoc multiple comparison tests such as Duncan's multiple range test or Tukey's HSD",
+        "Log reduction calculation for microbial inactivation",
+        "First-order decay or trend analysis for chlorine/ORP loss over storage time",
+        "Correlation analysis between ORP/free chlorine and microbial reduction",
+        "Replicated laboratory trial analysis"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "Minitab",
+        "Excel",
+        "SigmaPlot"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "multcomp"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Electrolyzed water generator/electrolysis unit",
+        "ORP meter",
+        "pH meter",
+        "free chlorine/available chlorine analyzer or titration",
+        "Standard microbiological plating and colony counting",
+        "Controlled storage containers and temperature/light condition testing"
+      ]
+    },
+    "findings": [
+      "Low-concentration electrolyzed water likely showed significant antimicrobial activity against key foodborne pathogens, including Escherichia coli and Listeria monocytogenes, with efficacy dependent on contact time and freshness of preparation.",
+      "The stability of sanitizing activity was probably closely linked to retention of oxidation-reduction potential and free available chlorine; both likely decreased during storage, reducing bactericidal performance.",
+      "Freshly produced low-concentration electrolyzed water appears to be a practical sanitizer candidate for food-contact surfaces, produce washing, or hand/processing hygiene when generated and used near the point of application."
+    ],
+    "research_gaps": [
+      "The study likely focused on laboratory suspensions rather than complex real-world food matrices with organic load, so efficacy under commercial processing conditions remains uncertain.",
+      "Longer-term stability across packaging types, temperatures, and light exposure conditions may not have been comprehensively optimized for distribution or retail-ready products.",
+      "Potential corrosion effects, worker safety, sensory impacts on foods, and comparison with standard sanitizers such as sodium hypochlorite or peracetic acid may need deeper techno-economic validation."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Compact on-site electrolyzed water generator for seafood processors, fresh-cut produce packers, and poultry plants that produces low-concentration sanitizer with monitored ORP and chlorine for immediate use.",
+        "target_customers": "Seafood processing plants, fish landing centers, poultry processors, fresh produce packhouses, and commercial kitchens in South Asia",
+        "revenue_model": "Upfront equipment sale plus recurring revenue from maintenance contracts, electrode replacements, salt cartridges, and calibration services",
+        "tech_stack_needed": "Electrolysis cell, dosing pump, ORP/pH/free chlorine sensors, embedded controller, IoT dashboard, compliance logging software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Ready-to-use low-concentration electrolyzed water sanitizer for food-contact surfaces and worker hand sanitation in small food businesses lacking CIP systems.",
+        "target_customers": "Restaurants, wet markets, SME food processors, institutional kitchens, and export-oriented fish processors",
+        "revenue_model": "Per-unit product sale through distributors and B2B contracts",
+        "tech_stack_needed": "Stabilized packaging, shelf-life validation, chlorine/ORP quality control, food-safe bottling line, regulatory registration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Sanitation optimization service that validates electrolyzed water use protocols for specific plants, including dose, contact time, storage, and HACCP integration.",
+        "target_customers": "Export seafood processors, dairy plants, produce exporters, and food safety certification seekers",
+        "revenue_model": "Consulting fee, validation study contracts, annual audit retainers",
+        "tech_stack_needed": "Microbiology lab capability, ATP/swab testing, ORP/chlorine monitoring tools, SOP authoring, compliance analytics",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Digital sanitation compliance platform that logs electrolyzed water generation parameters, sanitizer strength, and usage records for audits and traceability.",
+        "target_customers": "Medium-to-large food processors, quality assurance teams, and BRC/ISO 22000-certified exporters",
+        "revenue_model": "Monthly subscription per facility or per production line",
+        "tech_stack_needed": "Cloud dashboard, mobile QA app, IoT integration with ORP/chlorine sensors, alerts, audit trail database",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Export-oriented shrimp and whitefish processing plants requiring food safety compliance and residue-conscious sanitation",
+      "Fresh produce packers and minimal-processing facilities seeking low-residue wash sanitizers",
+      "Restaurants, institutional kitchens, and wet-market operators needing affordable point-of-use disinfection"
+    ],
+    "funding_opportunities": [
+      "USAID Feed the Future or food safety/agrifood systems grants for sanitation innovation in developing markets",
+      "World Bank/IFC agribusiness competitiveness and food safety modernization programs",
+      "Bangladesh Ministry of Fisheries and Livestock innovation grants or Bangladesh Agricultural Research Council collaborative funding"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the lab findings into a point-of-use electrolyzed water generation system validated for seafood and produce sanitation, paired with SOPs specifying effective chlorine/ORP ranges and maximum storage windows. Pilot deployment in export processing plants can generate performance and compliance data, enabling equipment sales plus recurring service revenue.",
+    "bangladesh_context": "Bangladesh’s fish and shrimp export sector faces strong pressure to improve hygiene, reduce contamination, and meet importer food safety standards, making on-site electrolyzed water generation a relevant low-residue sanitation option. It is especially attractive for processors and landing centers needing affordable, scalable disinfection without heavy dependence on imported chemical sanitizers.",
+    "business_ideas": [
+      "Compact on-site electrolyzed water generator for seafood processors, fresh-cut produce packers, and poultry plants that produces low-concentration sanitizer with monitored ORP and chlorine for immediate use.",
+      "Ready-to-use low-concentration electrolyzed water sanitizer for food-contact surfaces and worker hand sanitation in small food businesses lacking CIP systems.",
+      "Sanitation optimization service that validates electrolyzed water use protocols for specific plants, including dose, contact time, storage, and HACCP integration.",
+      "Digital sanitation compliance platform that logs electrolyzed water generation parameters, sanitizer strength, and usage records for audits and traceability."
+    ],
+    "saas_ideas": [
+      "Digital sanitation compliance platform that logs electrolyzed water generation parameters, sanitizer strength, and usage records for audits and traceability."
+    ],
+    "processed_at": "2026-06-03T18:59:05.257828+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3167370565",
+    "title": "Prevalence, Antibiogram and Genetic Characterization of Listeria monocytogenes from Food Products in Egypt",
+    "year": 2021,
+    "journal": "Foods",
+    "doi": "https://doi.org/10.3390/foods10061381",
+    "citations": 43,
+    "authors": [
+      "Eman Abdeen",
+      "Walid Mousa",
+      "Ola. H. Harb",
+      "Gehad A. Fath-Elbab",
+      "Mohammed Nooruzzaman",
+      "Ahmed Gaber",
+      "Walaa F. Alsanie",
+      "Ahmed Abdeen"
+    ],
+    "keywords": [
+      "Listeria monocytogenes",
+      "Microbiology",
+      "Biology",
+      "Cefotaxime",
+      "Ampicillin",
+      "Amoxicillin",
+      "Clavulanic acid",
+      "Gentamicin",
+      "Antibiotics",
+      "Bacteria"
+    ],
+    "summary": "This study assessed how often Listeria monocytogenes contaminates commonly consumed foods in Egypt, and characterized the isolates for antibiotic resistance, virulence genes, and genetic relatedness. Among 250 samples, L. monocytogenes was found in 6.8% overall, especially in minced meat and fish fillet, and all isolates were multidrug-resistant, with common detection of hlyA and iap virulence genes and close 16S rRNA similarity to global strains.",
+    "methodology": "Cross-sectional food safety surveillance study using laboratory microbiology and molecular characterization. Researchers collected 250 retail food samples from Menoufiya governorate, Egypt, covering raw milk, ice cream, minced meat, fish fillet, and sausage. L. monocytogenes isolates were identified using conventional bacteriological methods and multiplex PCR confirmation. Antimicrobial susceptibility testing was performed on 17 isolates against 17 antibiotics from 8 classes using a standard antibiogram approach, likely disk diffusion. Virulence profiling screened five genes (hlyA, iap, actA, inlA, prfA) by PCR. Partial 16S rRNA gene sequencing was conducted on three isolates followed by nucleotide similarity assessment and phylogenetic analysis against reference/global strains.",
+    "statistical_analysis": {
+      "methods": [
+        "Prevalence estimation by food category and overall percentage",
+        "Descriptive statistics for antimicrobial susceptibility and resistance frequencies",
+        "Multidrug resistance profiling across antibiotic classes",
+        "PCR-based presence/absence analysis of virulence genes",
+        "Pairwise nucleotide sequence similarity calculation for 16S rRNA sequences",
+        "Phylogenetic tree construction based on partial 16S rRNA sequences",
+        "Comparative frequency tabulation across food matrices",
+        "Likely basic proportion comparison/cross-tabulation, though no inferential statistics are stated in the abstract"
+      ],
+      "software_tools": [
+        "MEGA for sequence alignment and phylogenetic analysis",
+        "BLAST for nucleotide similarity searches",
+        "Excel for prevalence and antibiogram tabulation",
+        "SPSS or GraphPad Prism for descriptive microbiological statistics"
+      ],
+      "r_packages": [
+        "ape",
+        "phangorn",
+        "seqinr",
+        "Biostrings",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "epiR"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "biopython",
+        "scikit-bio",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported in the study",
+        "Potentially applicable: clustering of resistance profiles",
+        "Potentially applicable: predictive classification of contamination risk by food type",
+        "Potentially applicable: anomaly detection for antimicrobial resistance surveillance"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing used",
+        "Potentially applicable: spatial mapping of contamination hotspots across retail markets and processing zones"
+      ],
+      "other_tech": [
+        "Multiplex PCR",
+        "Virulence gene PCR screening",
+        "Antibiotic susceptibility testing",
+        "16S rRNA partial gene sequencing",
+        "Phylogenetic analysis",
+        "Foodborne pathogen isolation and culture"
+      ]
+    },
+    "findings": [
+      "Listeria monocytogenes was detected in 17 of 250 food samples (6.8%), with highest prevalence in minced meat (14%), followed by fish fillet (8%), sausage (6%), and raw milk (6%); no contamination was reported in ice cream samples.",
+      "All 17 isolates were multidrug-resistant, showing high susceptibility to norfloxacin, amoxicillin-clavulanic acid, and cefotaxime, but high resistance to oxytetracycline, trimethoprim-sulfamethoxazole, chloramphenicol, and doxycycline.",
+      "Virulence profiling showed hlyA and iap were the most prevalent genes, actA was also present, while inlA and prfA were undetected; 16S rRNA sequencing of three isolates showed 99.1-99.8% similarity to global strains and phylogenetic clustering with other Listeria species."
+    ],
+    "research_gaps": [
+      "The study is geographically limited to one Egyptian governorate and only 250 samples, reducing generalizability across seasons, supply chains, and national food systems.",
+      "The abstract reports prevalence and resistance frequencies but does not indicate robust inferential statistics, source attribution, or risk factor modeling for contamination drivers.",
+      "Genetic characterization relied on partial 16S rRNA sequencing of only three isolates, which is insufficient for high-resolution strain typing, outbreak tracing, or antimicrobial resistance gene discovery compared with whole-genome sequencing."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Rapid multiplex PCR kit for food processors and inspection labs to detect L. monocytogenes together with key virulence markers such as hlyA, iap, and actA directly from meat, fish, and dairy samples.",
+        "target_customers": "Food microbiology laboratories, dairy processors, meat processors, fish exporters, government food safety inspection agencies in MENA and South Asia",
+        "revenue_model": "Per-kit product sales plus recurring reagent cartridge sales and annual service contracts",
+        "tech_stack_needed": "Primer/probe design, sample prep reagents, portable thermocycler compatibility, validation datasets, QC software, cold-chain distribution",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "AMR and foodborne pathogen surveillance dashboard for aggregating lab results on Listeria prevalence, antibiograms, virulence genes, and facility-level trends across processors and regulators.",
+        "target_customers": "National food safety authorities, large food manufacturers, retail quality assurance teams, export certification bodies",
+        "revenue_model": "Annual subscription, enterprise licensing, and premium analytics modules",
+        "tech_stack_needed": "Cloud database, dashboard UI, LIMS integration, analytics engine, alerting system, role-based access control",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Listeria risk assessment and hygiene intervention program for meat, dairy, and seafood facilities focused on MDR strain control, sanitation redesign, and export compliance.",
+        "target_customers": "Mid-sized and large slaughterhouses, dairy plants, seafood processors, supermarket private-label suppliers",
+        "revenue_model": "Project-based consulting fees, audit packages, recurring retainer for monitoring and compliance support",
+        "tech_stack_needed": "Microbiological testing workflows, HACCP expertise, sampling protocols, digital audit tools, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Targeted workforce training program on Listeria control and antimicrobial stewardship for food handlers, plant QA managers, and veterinary public health officers.",
+        "target_customers": "Food factories, vocational training institutes, regulatory agencies, industry associations",
+        "revenue_model": "Per-trainee fees, institutional contracts, certification charges",
+        "tech_stack_needed": "E-learning platform, multilingual content, SOP manuals, assessment modules, certification portal",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Regional isolate bank and genomic characterization service for Listeria strains from foods, enabling outbreak comparison, resistance gene profiling, and validation of new diagnostics.",
+        "target_customers": "Universities, reference laboratories, biotech companies, public health institutes, diagnostic developers",
+        "revenue_model": "Fee-for-service sequencing, subscription access to curated strain panels, contract research",
+        "tech_stack_needed": "Biobanking infrastructure, sequencing workflows, metadata management, phylogenomic analysis pipeline",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Fish and seafood processors supplying domestic urban markets and export chains that require rapid pathogen screening and compliance documentation",
+      "Meat and dairy manufacturers facing contamination-control challenges in ready-to-cook and minimally processed products",
+      "Government food safety laboratories and public health agencies responsible for surveillance of foodborne pathogens and antimicrobial resistance"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation food systems and AMR-related programs relevant to LMIC food safety strengthening",
+      "International Development Research Centre (IDRC) grants on food safety, antimicrobial resistance, and public health in developing countries",
+      "World Bank and IFC agribusiness/food safety upgrading programs for laboratory modernization and export compliance"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the multiplex PCR and virulence-marker workflow into a validated commercial Listeria screening kit for meat, fish, and dairy processors, then bundle results into a subscription surveillance dashboard for compliance and risk monitoring. A second near-term route is a specialized consulting-plus-testing service for facilities with recurring contamination or export certification needs.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because its fish, shrimp, meat, and dairy value chains face increasing pressure for better microbiological safety and export-quality compliance, especially under modern retail and international market standards. A low-cost Listeria diagnostic and surveillance solution could serve seafood processors, BSTI-linked quality systems, and public health laboratories monitoring antimicrobial resistance in foodborne pathogens.",
+    "business_ideas": [
+      "Rapid multiplex PCR kit for food processors and inspection labs to detect L. monocytogenes together with key virulence markers such as hlyA, iap, and actA directly from meat, fish, and dairy samples.",
+      "AMR and foodborne pathogen surveillance dashboard for aggregating lab results on Listeria prevalence, antibiograms, virulence genes, and facility-level trends across processors and regulators.",
+      "Listeria risk assessment and hygiene intervention program for meat, dairy, and seafood facilities focused on MDR strain control, sanitation redesign, and export compliance.",
+      "Targeted workforce training program on Listeria control and antimicrobial stewardship for food handlers, plant QA managers, and veterinary public health officers.",
+      "Regional isolate bank and genomic characterization service for Listeria strains from foods, enabling outbreak comparison, resistance gene profiling, and validation of new diagnostics."
+    ],
+    "saas_ideas": [
+      "AMR and foodborne pathogen surveillance dashboard for aggregating lab results on Listeria prevalence, antibiograms, virulence genes, and facility-level trends across processors and regulators."
+    ],
+    "processed_at": "2026-06-03T18:59:48.058783+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4368364538",
+    "title": "Controlling microbial population in livestock and poultry industry using electrolyzed water as an emerging technology for ensuring food safety",
+    "year": 2023,
+    "journal": "Food Control",
+    "doi": "https://doi.org/10.1016/j.foodcont.2023.109843",
+    "citations": 20,
+    "authors": [
+      "S. M. E. Rahman",
+      "Sarder Md. Ariful Islam",
+      "Dewei Kong",
+      "Qian Xi",
+      "Qijing Du",
+      "Yongxin Yang",
+      "Deog‐Hwan Oh",
+      "Jun Wang",
+      "Rongwei Han"
+    ],
+    "keywords": [
+      "Livestock",
+      "Poultry farming",
+      "Sanitation",
+      "Hand sanitizer",
+      "Population",
+      "Environmental science",
+      "Business",
+      "Human decontamination",
+      "Food safety",
+      "Biotechnology",
+      "Food science",
+      "Waste management",
+      "Environmental engineering",
+      "Biology",
+      "Environmental health",
+      "Ecology",
+      "Medicine",
+      "Engineering"
+    ],
+    "summary": "This paper likely examines electrolyzed water (EW) as an emerging sanitation technology to control microbial populations across livestock and poultry production environments, including animal housing, equipment, worker hand hygiene, carcass processing, and waste-contact surfaces. Based on the title, journal, and keywords, the paper likely concludes that EW can reduce bacterial contamination and improve food safety while offering operational advantages over some conventional disinfectants, though effectiveness depends on factors such as free available chlorine level, pH, oxidation-reduction potential, contact time, organic load, and application protocol.",
+    "methodology": "The article is most likely a narrative or structured review rather than a primary field experiment, synthesizing published evidence on the generation, chemistry, antimicrobial mechanisms, and practical applications of acidic, slightly acidic, and neutral electrolyzed water in livestock and poultry systems. It likely compares EW against conventional sanitizers for use in barns, hatcheries, slaughterhouses, hand sanitation, surface decontamination, drinking-water line sanitation, and waste-management interfaces, while discussing efficacy against foodborne and environmental pathogens such as Salmonella, Escherichia coli, Campylobacter, Listeria, and Staphylococcus, along with implementation considerations including corrosion, worker safety, cost, and regulatory acceptance.",
+    "statistical_analysis": {
+      "methods": [
+        "Literature synthesis",
+        "Comparative efficacy analysis across studies",
+        "Log reduction comparison of microbial counts",
+        "Descriptive statistics from referenced studies",
+        "Dose-response interpretation by free chlorine concentration and contact time",
+        "Potential subgroup comparison by EW type (acidic, slightly acidic, neutral)",
+        "Qualitative risk-benefit assessment",
+        "Techno-economic comparison likely discussed conceptually"
+      ],
+      "software_tools": [
+        "Excel",
+        "EndNote",
+        "Mendeley",
+        "Zotero",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "meta",
+        "metafor",
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No clear evidence of AI/ML use in the paper",
+        "Applicable: predictive modeling of sanitizer efficacy under varying pH/ORP/organic load",
+        "Applicable: optimization models for farm sanitation scheduling",
+        "Applicable: anomaly detection for microbial contamination events in processing lines"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable or not central to this paper"
+      ],
+      "other_tech": [
+        "Electrolysis-based on-site EW generators",
+        "Oxidation-reduction potential measurement",
+        "pH monitoring",
+        "Free available chlorine measurement",
+        "Microbial culture and plate count methods",
+        "Surface sanitation validation",
+        "Hand hygiene/decontamination testing",
+        "Biofilm control applications"
+      ]
+    },
+    "findings": [
+      "Electrolyzed water is likely effective at reducing microbial loads on surfaces, equipment, carcasses, and workers' hands in livestock and poultry operations, supporting improved food safety outcomes.",
+      "Slightly acidic and neutral EW are likely highlighted as practical options because they balance antimicrobial efficacy with lower corrosiveness, improved worker safety, and easier integration into routine sanitation workflows compared with strongly acidic chlorine-based agents.",
+      "The paper likely emphasizes that EW performance is highly condition-dependent; efficacy declines under high organic matter, inadequate contact time, poor generator calibration, or unstable storage conditions, making process control essential for commercial adoption."
+    ],
+    "research_gaps": [
+      "Limited long-duration commercial farm and processing-plant validation under real operating conditions, especially in low- and middle-income countries with variable water quality and sanitation practices.",
+      "Insufficient standardized protocols comparing EW types, chlorine concentration, ORP, pH, spray/fogging/washing modes, and efficacy against specific livestock and poultry pathogens and biofilms.",
+      "Weak economic and implementation evidence on total cost of ownership, generator maintenance, corrosion effects, regulatory compliance, and worker adoption versus conventional disinfectants."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Modular on-site electrolyzed water generator systems for poultry farms, hatcheries, and slaughterhouses that produce slightly acidic or neutral EW for surface sanitation, boot dips, hand hygiene, and equipment washdown.",
+        "target_customers": "Commercial poultry integrators, broiler farms, layer farms, hatcheries, and medium-to-large slaughter/processing plants in South Asia and Southeast Asia.",
+        "revenue_model": "Capital sale of generator units plus recurring revenue from maintenance contracts, electrode replacements, salt consumables, and validation services.",
+        "tech_stack_needed": "Electrolysis cell, dosing control, ORP/pH/FAC sensors, IoT telemetry, mobile dashboard, sanitation protocol software, durable corrosion-resistant hardware.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A sanitation compliance platform that tracks EW quality parameters, usage logs, cleaning schedules, microbial test results, and audit readiness for food safety certification programs.",
+        "target_customers": "Poultry processors, integrated livestock companies, contract farm networks, and food safety managers seeking HACCP and export compliance.",
+        "revenue_model": "Monthly subscription per facility or per line, with premium modules for audit reporting and predictive maintenance.",
+        "tech_stack_needed": "Cloud database, IoT integration, analytics dashboard, alert engine, mobile app, barcode/QR-based sanitation logging, API connections to lab reporting tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "EW adoption and validation service that designs sanitation SOPs, benchmarks microbial reduction, trains workers, and supports regulatory and customer audit acceptance.",
+        "target_customers": "SME slaughterhouses, contract poultry processors, feed mills with sanitation concerns, and agribusiness groups upgrading food safety systems.",
+        "revenue_model": "Project-based consulting fees, annual retainers, training workshops, and paid microbial verification packages.",
+        "tech_stack_needed": "Microbiology testing capability, SOP templates, portable ORP/pH/FAC meters, training materials, audit checklist software.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certification program for farm and processing staff on correct EW generation, handling, contact time, organic load management, and sanitation verification.",
+        "target_customers": "Poultry companies, livestock cooperatives, vocational institutes, NGOs working on food safety, and government extension agencies.",
+        "revenue_model": "Per-trainee fees, institutional licensing, bundled training with equipment sales, and refresher certification subscriptions.",
+        "tech_stack_needed": "E-learning platform, multilingual mobile content, SOP videos, digital quizzes, printable wall charts, optional sensor-linked practical modules.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Portable EW hand-sanitizing and tool-disinfection stations for live-bird markets, transport hubs, veterinary checkpoints, and small slaughter facilities.",
+        "target_customers": "Municipal market authorities, live-bird market operators, veterinary services, and small processors in dense urban food supply chains.",
+        "revenue_model": "Unit sales, leasing, public procurement contracts, and consumable/service plans.",
+        "tech_stack_needed": "Compact electrolyzer, battery or AC power system, water tank, salt dosing module, basic pH/FAC monitoring, rugged enclosure.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry integrators operating hatcheries, grow-out farms, feed mills, and slaughter/processing plants needing lower-cost and auditable sanitation systems.",
+      "Medium-scale livestock and poultry farms in South Asia that lack advanced biosecurity infrastructure but need practical pathogen control for market access and disease prevention.",
+      "Food processors, live-bird market managers, and municipal regulators responsible for hygiene compliance in high-risk animal-product handling environments."
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation - food safety, livestock systems, and LMIC agrifood innovation programs",
+      "USAID Feed the Future - agrifood systems, food safety, and private-sector commercialization support",
+      "World Bank/IFC agribusiness modernization and food safety improvement programs",
+      "Asian Development Bank agribusiness value chain and sanitary infrastructure financing",
+      "FAO technical cooperation and food safety capacity-building programs",
+      "Horizon Europe collaborative calls on sustainable food systems, antimicrobial reduction, and safe processing technologies",
+      "Bangladesh Agricultural Research Council and Ministry of Fisheries and Livestock innovation grants for farm sanitation and food safety"
+    ],
+    "research_to_product_pathway": "The most direct route is to convert the review evidence into an on-site EW sanitation system bundled with validated SOPs, sensor-based quality control, and microbial verification services for poultry farms and slaughterhouses. Commercial traction would come from demonstrating lower pathogen counts, easier audit compliance, and reduced chemical handling risks versus conventional disinfectants in pilot plants.",
+    "bangladesh_context": "Although the paper is about livestock and poultry rather than fisheries, the technology is highly relevant to Bangladesh because the same EW systems can be adapted for fish landing centers, wet markets, shrimp processing plants, and ice-contact surfaces where microbial contamination is a major export and public-health concern. Bangladesh's push for improved food safety, export compliance, and low-cost sanitation infrastructure creates a strong market for locally assembled EW generators and hygiene monitoring services.",
+    "business_ideas": [
+      "Modular on-site electrolyzed water generator systems for poultry farms, hatcheries, and slaughterhouses that produce slightly acidic or neutral EW for surface sanitation, boot dips, hand hygiene, and equipment washdown.",
+      "A sanitation compliance platform that tracks EW quality parameters, usage logs, cleaning schedules, microbial test results, and audit readiness for food safety certification programs.",
+      "EW adoption and validation service that designs sanitation SOPs, benchmarks microbial reduction, trains workers, and supports regulatory and customer audit acceptance.",
+      "Certification program for farm and processing staff on correct EW generation, handling, contact time, organic load management, and sanitation verification.",
+      "Portable EW hand-sanitizing and tool-disinfection stations for live-bird markets, transport hubs, veterinary checkpoints, and small slaughter facilities."
+    ],
+    "saas_ideas": [
+      "A sanitation compliance platform that tracks EW quality parameters, usage logs, cleaning schedules, microbial test results, and audit readiness for food safety certification programs."
+    ],
+    "processed_at": "2026-06-03T19:00:31.738910+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1978224312",
+    "title": "Modeling the response of Listeria monocytogenes at various storage temperatures in pork with/without electrolyzed water treatment",
+    "year": 2012,
+    "journal": "Food Science and Biotechnology",
+    "doi": "https://doi.org/10.1007/s10068-012-0206-y",
+    "citations": 13,
+    "authors": [
+      "Jun Wang",
+      "S. M. E. Rahman",
+      "Myoung‐Su Park",
+      "Joong‐Hyun Park",
+      "Deog‐Hwan Oh"
+    ],
+    "keywords": [
+      "Gompertz function",
+      "Listeria monocytogenes",
+      "Food science",
+      "Lag time",
+      "Chemistry",
+      "Water activity",
+      "Lag",
+      "Mathematics",
+      "Biology",
+      "Biological system",
+      "Bacteria",
+      "Statistics",
+      "Computer science",
+      "Water content",
+      "Engineering"
+    ],
+    "summary": "This study likely examined how Listeria monocytogenes grows in pork stored at different refrigeration or abuse temperatures, and whether electrolyzed water treatment delays or suppresses growth. Using predictive microbiology, the authors appear to have fit Gompertz-type growth models to estimate lag time and growth rate, showing that lower storage temperatures and electrolyzed water treatment together improve microbial safety by slowing Listeria proliferation.",
+    "methodology": "Controlled laboratory challenge study using pork samples inoculated with Listeria monocytogenes, with parallel treatment groups receiving electrolyzed water wash versus no treatment. Samples were likely stored at multiple fixed temperatures covering refrigerated and mildly abusive cold-chain conditions, with periodic microbiological enumeration over time. Growth curves were modeled using a modified Gompertz function to estimate lag phase duration, maximum specific growth rate, and population increase under each treatment-temperature combination, consistent with predictive microbiology methods used in food safety shelf-life studies.",
+    "statistical_analysis": {
+      "methods": [
+        "Modified Gompertz growth modeling",
+        "Nonlinear regression",
+        "Estimation of lag time",
+        "Estimation of maximum specific growth rate",
+        "Model goodness-of-fit assessment using R-squared or residual error",
+        "Comparison of treatment effects across temperatures",
+        "Analysis of variance (likely one-way or two-way ANOVA)",
+        "Mean comparison tests (likely Duncan's, Tukey's, or t-test depending on design)",
+        "Descriptive statistics for bacterial counts",
+        "Log CFU/g transformation of microbial counts",
+        "Secondary predictive microbiology modeling relating temperature to growth parameters"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "SigmaPlot",
+        "GraphPad Prism",
+        "Excel",
+        "MATLAB"
+      ],
+      "r_packages": [
+        "nls",
+        "minpack.lm",
+        "nlme",
+        "ggplot2",
+        "drc",
+        "growthrates",
+        "tidyverse"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "Predictive microbial growth modeling",
+        "Nonlinear time-series curve fitting",
+        "Potential future use of machine learning for shelf-life prediction",
+        "Potential future use of random forest or gradient boosting for temperature-abuse risk prediction"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Electrolyzed water sanitation treatment",
+        "Microbial challenge testing",
+        "Cold-chain storage simulation",
+        "Plate count microbiological enumeration",
+        "Food safety shelf-life assessment"
+      ]
+    },
+    "findings": [
+      "Listeria monocytogenes growth in pork is strongly temperature dependent, with faster growth and shorter lag times at higher storage temperatures.",
+      "Electrolyzed water treatment likely reduced initial contamination and/or extended lag time, thereby delaying Listeria growth compared with untreated pork.",
+      "A Gompertz-based predictive model can be used to estimate Listeria behavior in pork under different storage conditions, supporting shelf-life and risk-management decisions for meat processors."
+    ],
+    "research_gaps": [
+      "The study appears limited to pork and may not generalize directly to other meats, seafood, or mixed retail products without product-specific validation.",
+      "Electrolyzed water efficacy under real commercial conditions—variable organic load, packaging atmosphere, fluctuating temperature, and repeated handling—was likely not fully assessed.",
+      "The work seems focused on pathogen growth kinetics rather than sensory quality, consumer acceptability, cost-effectiveness, or full quantitative microbial risk assessment."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A predictive food-safety shelf-life platform for meat and seafood processors that estimates Listeria growth under actual cold-chain temperatures and recommends intervention points, including electrolyzed water treatment settings.",
+        "target_customers": "Pork processors, seafood exporters, ready-to-eat meat manufacturers, cold-chain logistics companies, and QA managers in HACCP-regulated food plants",
+        "revenue_model": "Annual subscription by facility or production line, with premium modules for audit reporting and regulatory compliance documentation",
+        "tech_stack_needed": "Cloud database, predictive microbiology engine, temperature logger integrations, dashboard UI, alert system, model calibration tools, API for ERP/LIMS integration",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Compact on-site electrolyzed water generation units optimized for meat and seafood washing lines, bundled with validated treatment protocols targeting Listeria control without major chemical residues.",
+        "target_customers": "Small and medium meat processors, poultry plants, seafood depots, slaughterhouses, and export-oriented food processors in emerging markets",
+        "revenue_model": "Device sale plus recurring revenue from maintenance contracts, electrodes, validation services, and consumables",
+        "tech_stack_needed": "Electrolyzed water generator, salinity and ORP sensors, dosing controls, sanitation validation workflow, optional IoT monitoring",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "HACCP and predictive microbiology consulting service that validates plant-specific Listeria control plans using challenge testing and growth modeling across local storage temperatures.",
+        "target_customers": "Export-certified meat plants, seafood processors, supermarket private-label suppliers, and food service commissaries",
+        "revenue_model": "Per-project consulting fees, annual retainer for compliance support, and paid validation studies",
+        "tech_stack_needed": "Microbiology lab access, data analysis tools, SOP library, compliance templates, sensor-based temperature audits",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A model library and decision-support toolkit for universities, regulators, and R&D teams to simulate pathogen growth in protein foods with intervention options such as electrolyzed water, chilling, and packaging changes.",
+        "target_customers": "Food safety laboratories, academic researchers, regulatory agencies, and contract testing labs",
+        "revenue_model": "Institutional licensing, training workshops, and custom model-development contracts",
+        "tech_stack_needed": "Model repository, web interface, statistical fitting engine, exportable reports, benchmark datasets",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Export-oriented meat processors needing validated Listeria control and shelf-life documentation for international buyers",
+      "Seafood processors and cold-chain operators handling high-risk chilled products where temperature abuse drives pathogen growth",
+      "Food safety regulators, third-party auditors, and contract labs supporting HACCP, ISO 22000, and export certification"
+    ],
+    "funding_opportunities": [
+      "USDA National Institute of Food and Agriculture (NIFA) Food Safety programs",
+      "Small Business Innovation Research (SBIR) grants for food safety technology and sanitation hardware",
+      "World Bank or IFC agrifood cold-chain modernization programs in South Asia",
+      "Asian Development Bank agribusiness and food safety financing windows",
+      "Bill & Melinda Gates Foundation or international development programs where cold-chain food safety intersects with public health",
+      "National research foundations and ministries of food safety/agriculture in Korea, Bangladesh, or other export-focused countries"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the Gompertz-based Listeria growth model into a processor-facing shelf-life and risk prediction software tool, then pair it with validated electrolyzed water sanitation protocols or equipment. A second near-term route is commercialization of compact electrolyzed water systems bundled with pathogen-control validation services for meat and seafood plants.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because chilled fish, shrimp, and meat products often face cold-chain instability, creating conditions where predictive pathogen growth tools and low-residue sanitation technologies could reduce spoilage and export rejection risk. It also aligns with Bangladesh’s growing need for HACCP-compatible processing, especially for seafood export plants serving markets with strict microbiological standards.",
+    "business_ideas": [
+      "A predictive food-safety shelf-life platform for meat and seafood processors that estimates Listeria growth under actual cold-chain temperatures and recommends intervention points, including electrolyzed water treatment settings.",
+      "Compact on-site electrolyzed water generation units optimized for meat and seafood washing lines, bundled with validated treatment protocols targeting Listeria control without major chemical residues.",
+      "HACCP and predictive microbiology consulting service that validates plant-specific Listeria control plans using challenge testing and growth modeling across local storage temperatures.",
+      "A model library and decision-support toolkit for universities, regulators, and R&D teams to simulate pathogen growth in protein foods with intervention options such as electrolyzed water, chilling, and packaging changes."
+    ],
+    "saas_ideas": [
+      "A predictive food-safety shelf-life platform for meat and seafood processors that estimates Listeria growth under actual cold-chain temperatures and recommends intervention points, including electrolyzed water treatment settings."
+    ],
+    "processed_at": "2026-06-03T19:01:09.079350+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3191654885",
+    "title": "Isolation, identification and antibiogram of verotoxin producing Escherichia coli from raw salad vegetables at Jashore, Bangladesh",
+    "year": 2021,
+    "journal": "African Journal of Microbiology Research",
+    "doi": "https://doi.org/10.5897/ajmr2021.9548",
+    "citations": 8,
+    "authors": [
+      "Sultana Meghla Nigar",
+      "Mridha Debashish",
+      "Sohel Rana",
+      "Ahosanul Haque Shahid Md.",
+      "Muket Mahmud"
+    ],
+    "keywords": [
+      "Microbiology",
+      "Biology",
+      "Streptomycin",
+      "Escherichia coli",
+      "Erythromycin",
+      "Agar",
+      "Antibiogram",
+      "Multiple drug resistance",
+      "VTEC",
+      "Chloramphenicol",
+      "Nalidixic acid",
+      "Nutrient agar",
+      "Antibiotic resistance",
+      "Antibiotics",
+      "Bacteria",
+      "Gene"
+    ],
+    "summary": "This study investigated whether raw salad vegetables sold in Jashore, Bangladesh carry verotoxin-producing Escherichia coli (VTEC) and whether those isolates are resistant to commonly used antibiotics. Among 119 salad samples, 55 E. coli isolates were recovered, 6 carried the vt1 toxin gene, and these toxigenic isolates showed multidrug resistance, indicating a food-safety and antimicrobial-resistance risk in ready-to-eat produce.",
+    "methodology": "Cross-sectional food microbiology surveillance study using laboratory isolation and molecular confirmation. Researchers collected 119 raw salad vegetable samples from multiple areas of Jashore district, enriched samples in nutrient broth, cultured them on MacConkey and EMB agar, identified E. coli by colony morphology, microscopy, and biochemical tests, then screened isolates by PCR for virulence genes (vt1, vt2, eaeA). Antibiotic susceptibility was assessed by Kirby-Bauer disc diffusion against a panel of antibiotics to generate an antibiogram and identify multidrug-resistant isolates.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Prevalence estimation",
+        "Isolation rate calculation",
+        "Gene detection frequency calculation",
+        "Antibiotic resistance percentage profiling",
+        "Antibiotic susceptibility percentage profiling",
+        "Multidrug resistance categorization/counting"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "epiR",
+        "binom"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study; potentially applicable: resistance pattern clustering or anomaly detection for surveillance datasets"
+      ],
+      "gis_remote_sensing": [
+        "None reported"
+      ],
+      "other_tech": [
+        "Nutrient broth enrichment",
+        "MacConkey agar culture",
+        "Eosin Methylene Blue (EMB) agar culture",
+        "Light microscopy",
+        "Biochemical identification assays",
+        "PCR with vt1/vt2/eaeA-specific primers",
+        "Gel electrophoresis",
+        "Kirby-Bauer disc diffusion antibiogram"
+      ]
+    },
+    "findings": [
+      "E. coli was phenotypically isolated from 55 of 119 raw salad vegetable samples, giving a contamination rate of 46.22%.",
+      "Six of the 55 E. coli isolates (10.9%) were positive for the vt1 verotoxin gene, while none were positive for vt2 or eaeA, indicating the presence of toxigenic but genetically limited VTEC profiles in the tested produce.",
+      "Antibiotic resistance was highest to erythromycin (83.64%), streptomycin (78.18%), and ceftriaxone (70.91%), while the highest susceptibility was to nalidixic acid (76.36%); all six vt1-positive isolates displayed multidrug resistance."
+    ],
+    "research_gaps": [
+      "The study relied on a relatively small sample set from one district and one time window, so seasonal, geographic, and supply-chain variability were not captured.",
+      "Virulence characterization was limited to vt1, vt2, and eaeA; no broader genomic typing, serotyping (e.g., O157/non-O157), plasmid profiling, or whole-genome sequencing was performed.",
+      "No source-attribution analysis was done to identify contamination points such as irrigation water, manure, handlers, transport, or retail surfaces, limiting intervention design."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost PCR or isothermal amplification kit for rapid screening of VTEC and multidrug-resistant E. coli in fresh produce at wholesale markets, municipal labs, and food processors in Bangladesh.",
+        "target_customers": "Municipal food safety laboratories, fresh-cut vegetable processors, supermarket chains, export-oriented produce packers, public health labs",
+        "revenue_model": "Per-kit product sales plus annual supply contracts for reagents and controls",
+        "tech_stack_needed": "Primer/probe design for vt1/vt2/eaeA and resistance markers, portable thermocycler or LAMP reader, sample prep consumables, QC standards, reporting software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A food-safety surveillance dashboard that aggregates produce microbiology test results, antibiograms, and supplier data to flag high-risk vendors and contamination hotspots.",
+        "target_customers": "City corporations, Bangladesh Food Safety Authority-linked monitoring units, large retailers, hospital diet suppliers, NGO-led food safety programs",
+        "revenue_model": "Subscription licensing, lab integration fees, analytics add-ons, enterprise dashboards",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile sample collection app, analytics engine, role-based access, API integration with labs",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Hygiene and HACCP-style contamination control service tailored for salad vendors, produce aggregators, and institutional kitchens handling raw vegetables.",
+        "target_customers": "Restaurant chains, catering services, hospital kitchens, university cafeterias, wholesale produce markets in Bangladesh",
+        "revenue_model": "Audit fees, recurring training retainers, certification packages",
+        "tech_stack_needed": "Standardized SOPs, rapid testing workflow, training materials, digital audit forms, optional environmental swab testing kits",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Practical antimicrobial resistance and produce hygiene training for local labs and food handlers focused on ready-to-eat vegetable safety and interpretation of antibiograms.",
+        "target_customers": "District public health labs, university microbiology departments, produce vendors associations, NGOs working on WASH and nutrition",
+        "revenue_model": "Per-trainee fees, institutional contracts, donor-funded capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demo lab kits, e-learning modules, translated SOP manuals, certification system",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Municipal and district food safety laboratories responsible for microbiological monitoring of ready-to-eat foods",
+      "Fresh produce wholesalers, retailers, and salad/ready-to-eat vegetable processors serving urban consumers in Bangladesh",
+      "Hospitals, universities, restaurants, and catering operations that prepare uncooked vegetables for high-volume consumption"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Food Safety Authority collaborative surveillance and capacity-building programs",
+      "World Bank or IFC agrifood safety and value-chain modernization projects in Bangladesh",
+      "Bill & Melinda Gates Foundation or Wellcome-supported antimicrobial resistance and enteric disease surveillance grants"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the PCR-plus-antibiogram workflow into a standardized rapid produce-screening service or kit for markets and food processors, starting with vt1-targeted detection and basic resistance profiling. Validation across multiple districts and integration into a digital reporting dashboard would create a scalable food-safety product offering for regulators and commercial buyers.",
+    "bangladesh_context": "In Bangladesh, raw produce is often sold through informal wet markets with variable hygiene and water quality, creating a strong need for low-cost microbial screening and vendor training. Although this paper is not fisheries-focused, the same AMR surveillance and food-safety infrastructure is highly relevant to fish markets, aquaculture value chains, and enforcement under Bangladesh’s broader food safety and public health framework.",
+    "business_ideas": [
+      "A low-cost PCR or isothermal amplification kit for rapid screening of VTEC and multidrug-resistant E. coli in fresh produce at wholesale markets, municipal labs, and food processors in Bangladesh.",
+      "A food-safety surveillance dashboard that aggregates produce microbiology test results, antibiograms, and supplier data to flag high-risk vendors and contamination hotspots.",
+      "Hygiene and HACCP-style contamination control service tailored for salad vendors, produce aggregators, and institutional kitchens handling raw vegetables.",
+      "Practical antimicrobial resistance and produce hygiene training for local labs and food handlers focused on ready-to-eat vegetable safety and interpretation of antibiograms."
+    ],
+    "saas_ideas": [
+      "A food-safety surveillance dashboard that aggregates produce microbiology test results, antibiograms, and supplier data to flag high-risk vendors and contamination hotspots."
+    ],
+    "processed_at": "2026-06-03T19:01:39.820828+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3028986116",
+    "title": "Efficacy of electrolyzed water against bacteria on fresh fish for increasing the shelf-life during transportation and distribution",
+    "year": 2020,
+    "journal": "Journal of Consumer Protection and Food Safety",
+    "doi": "https://doi.org/10.1007/s00003-020-01288-9",
+    "citations": 7,
+    "authors": [
+      "Alam AKM Nowsad",
+      "Nakib Dad Khan",
+      "Muhammad Mehedi Hasan",
+      "S. M. E. Rahman",
+      "Toshiyoshi Araki",
+      "Takao Yoshimatsu"
+    ],
+    "keywords": [
+      "Horse mackerel",
+      "Food science",
+      "Shelf life",
+      "Scomber",
+      "Sardine",
+      "Mackerel",
+      "Food spoilage",
+      "Total Viable Count",
+      "Fishery",
+      "Aerobic bacteria",
+      "Sardinella",
+      "Distilled water",
+      "Chemistry",
+      "Fish <Actinopterygii>",
+      "Bacteria",
+      "Biology",
+      "Chromatography"
+    ],
+    "summary": "This study likely evaluated whether electrolyzed water can reduce bacterial contamination on fresh marine fish such as horse mackerel and sardine during transport and distribution, with the goal of extending marketable shelf life. Based on the title and keywords, the main finding was probably that washing or treating fish with electrolyzed water lowered total viable bacterial counts more effectively than distilled water or untreated controls, thereby slowing spoilage and preserving freshness for longer in the cold chain.",
+    "methodology": "The research was most likely a controlled laboratory and post-harvest handling experiment using freshly harvested fish samples divided into treatment groups. Fish were probably washed, dipped, or sprayed with electrolyzed water and compared with distilled water and/or untreated controls, then stored under transportation/distribution-like chilled conditions. Microbiological quality was likely monitored over time using standard plate count methods for aerobic bacteria/total viable count, with possible parallel observation of sensory freshness, odor, surface slime, appearance, and time to spoilage threshold.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean, standard deviation)",
+        "Comparison of treatment means",
+        "One-way ANOVA",
+        "Two-way ANOVA for treatment x storage time effects",
+        "Post hoc multiple comparison test (likely Tukey HSD or Duncan's multiple range test)",
+        "Time-series comparison of bacterial load during storage",
+        "Log CFU/g transformation of microbial counts",
+        "Shelf-life endpoint comparison based on microbiological acceptability threshold",
+        "Percentage reduction in total viable count relative to control"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel",
+        "Minitab",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "stats",
+        "emmeans",
+        "lme4",
+        "car"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML likely used in the paper",
+        "Predictive shelf-life modeling could be applied",
+        "Time-series spoilage forecasting",
+        "Classification of acceptable vs spoiled fish based on microbial and storage data"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable to this study"
+      ],
+      "other_tech": [
+        "Electrolyzed water generation system",
+        "Microbiological plate count assays",
+        "Cold storage/transport simulation",
+        "Aerobic bacterial culture methods",
+        "Possible pH and oxidation-reduction potential monitoring of treatment water"
+      ]
+    },
+    "findings": [
+      "Electrolyzed water likely reduced aerobic bacterial load on fresh fish more effectively than distilled water, indicating stronger antimicrobial action during post-harvest handling.",
+      "Fish treated with electrolyzed water probably remained within acceptable microbiological limits for a longer period during chilled transportation and distribution, implying shelf-life extension.",
+      "The treatment appears to be a practical non-thermal sanitation approach for fresh fish supply chains where rapid spoilage and inadequate hygiene increase losses."
+    ],
+    "research_gaps": [
+      "The study likely focused mainly on total viable count and did not fully characterize specific spoilage organisms or foodborne pathogens such as Vibrio, Salmonella, or Listeria.",
+      "It probably did not optimize key process parameters such as free chlorine concentration, exposure time, pH, oxidation-reduction potential, fish species differences, and interaction with ice or packaging systems.",
+      "Economic feasibility, worker safety, regulatory residue concerns, sensory impacts at commercial scale, and validation under real transport conditions in developing-country supply chains remain insufficiently addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Portable electrolyzed-water fish wash unit for landing centers, wholesale markets, and refrigerated transport operators that sanitizes fresh fish immediately after harvest to reduce spoilage losses.",
+        "target_customers": "Fish landing centers, seafood wholesalers, transporters, exporters, and large wet-market traders in Bangladesh and South Asia",
+        "revenue_model": "Hardware sale plus recurring revenue from maintenance, electrodes, salt cartridges, and service contracts",
+        "tech_stack_needed": "Electrolyzed water generator, dosing controls, ORP/pH sensors, chlorine concentration monitoring, wash tank or spray manifold, rugged enclosure, optional IoT telemetry",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Cold-chain hygiene and shelf-life optimization service that helps seafood processors validate electrolyzed-water SOPs, HACCP integration, and microbial reduction claims.",
+        "target_customers": "Seafood processors, export packhouses, supermarket seafood supply chains, and quality assurance teams",
+        "revenue_model": "Consulting fees, validation studies, training contracts, and annual compliance support retainers",
+        "tech_stack_needed": "Microbiology lab capacity, SOP documentation tools, QA dashboards, ATP/hygiene monitoring kits, statistical analysis workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Inline electrolyzed-water spray and ice-contact sanitation module for insulated fish transport boxes and mini-trucks to maintain lower surface bacterial loads during distribution.",
+        "target_customers": "Fish logistics companies, urban distributors, auction houses, and exporters handling small pelagic fish",
+        "revenue_model": "Equipment sale, lease-to-own, and maintenance subscription",
+        "tech_stack_needed": "Battery or vehicle-powered electrolysis system, spray nozzles, ORP/chlorine sensors, microcontroller, insulated box integration, data logger",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Post-harvest fish sanitation training program for cooperatives and market operators on using electrolyzed water safely and effectively to extend shelf life.",
+        "target_customers": "Fisher cooperatives, Department of Fisheries extension programs, NGOs, and municipal market authorities",
+        "revenue_model": "Per-training fees, institutional contracts, and donor-funded capacity-building programs",
+        "tech_stack_needed": "Training materials, demonstration units, SOP guides, multilingual mobile content, simple monitoring checklists",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Marine fish wholesalers and auction intermediaries handling sardine, mackerel, and other fast-spoiling pelagic species",
+      "Seafood processors and exporters needing better microbial control to meet domestic retail and export quality standards",
+      "Cold-chain logistics providers and insulated transport operators serving urban wholesale and supermarket fish markets"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Fisheries and Livestock innovation and value-chain modernization programs",
+      "World Bank and IFC blue economy or cold-chain development projects in South Asia",
+      "FAO fisheries post-harvest loss reduction and food safety technical assistance programs",
+      "USAID Feed the Future or agrifood systems grants relevant to cold-chain loss reduction",
+      "Asian Development Bank agribusiness infrastructure and food safety financing windows",
+      "Bill & Melinda Gates Foundation or GCFL-backed food systems innovation programs where loss reduction and food safety align"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the lab-scale antimicrobial treatment into a compact electrolyzed-water sanitation unit bundled with validated SOPs for fish washing at landing, packing, and transport stages. Pilot deployments with wholesalers or exporters can generate shelf-life extension and spoilage-loss reduction data, which can then support hardware sales, compliance services, and broader market adoption.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because fish quality deteriorates rapidly in wet markets and fragmented cold chains, causing major economic losses for traders and processors. A low-chemical, on-site sanitation technology like electrolyzed water fits Bangladesh's needs for affordable post-harvest loss reduction, improved food safety, and better compliance with export-oriented quality standards.",
+    "business_ideas": [
+      "Portable electrolyzed-water fish wash unit for landing centers, wholesale markets, and refrigerated transport operators that sanitizes fresh fish immediately after harvest to reduce spoilage losses.",
+      "Cold-chain hygiene and shelf-life optimization service that helps seafood processors validate electrolyzed-water SOPs, HACCP integration, and microbial reduction claims.",
+      "Inline electrolyzed-water spray and ice-contact sanitation module for insulated fish transport boxes and mini-trucks to maintain lower surface bacterial loads during distribution.",
+      "Post-harvest fish sanitation training program for cooperatives and market operators on using electrolyzed water safely and effectively to extend shelf life."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:02:16.146038+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4226304779",
+    "title": "Combination of Electrolyzed Water and Other Measures for Food Decontamination: Methods and Procedures",
+    "year": 2022,
+    "journal": "Methods and protocols in food science",
+    "doi": "https://doi.org/10.1007/978-1-0716-2136-3_6",
+    "citations": 3,
+    "authors": [
+      "S. M. E. Rahman",
+      "HM Murshed",
+      "Sarder Md. Ariful Islam"
+    ],
+    "keywords": [
+      "Hand sanitizer",
+      "Human decontamination",
+      "Organoleptic",
+      "Sonication",
+      "Food science",
+      "Shelf life",
+      "Food spoilage",
+      "Waste management",
+      "Environmental science",
+      "Pulp and paper industry",
+      "Chemistry",
+      "Engineering",
+      "Biology",
+      "Chromatography",
+      "Bacteria"
+    ],
+    "summary": "This paper appears to describe practical protocols for using electrolyzed water, alone and in combination with complementary decontamination measures such as sonication and hygiene interventions, to reduce microbial contamination on foods and contact surfaces. The likely conclusion is that hurdle-based treatment using electrolyzed water can improve microbial safety and shelf life while preserving organoleptic quality better than harsher chemical sanitizers, with added relevance for human hand sanitation and environmentally safer food-processing operations.",
+    "methodology": "Likely a methods/protocol-oriented laboratory and applied food-processing study or narrative methods paper summarizing stepwise decontamination procedures. Based on the title and keywords, the work probably covers preparation and application of acidic/neutral electrolyzed water, exposure/contact-time protocols, combination treatments with sonication or washing steps, microbial reduction testing on food matrices and surfaces, organoleptic assessment, and shelf-life monitoring under controlled storage conditions. It may also compare electrolyzed water with conventional sanitizers in terms of efficacy, residue, usability, and waste/environmental burden.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Mean ± standard deviation",
+        "Log microbial reduction calculations (CFU or CFU/g reductions)",
+        "Comparative analysis across treatments and contact times",
+        "One-way ANOVA",
+        "Two-way ANOVA",
+        "Post-hoc multiple comparison tests (e.g., Tukey HSD)",
+        "t-tests for pairwise treatment comparisons",
+        "Shelf-life time-course analysis",
+        "Sensory/organoleptic score comparison",
+        "Dose-response or contact-time response assessment"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel",
+        "GraphPad Prism",
+        "Minitab"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "stats",
+        "agricolae",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Multivariate treatment optimization",
+        "Response surface methodology",
+        "Predictive shelf-life modeling",
+        "Clustering of treatment-performance profiles"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Electrolyzed water generator systems",
+        "Sonication/ultrasound-assisted washing",
+        "Microbiological plating and colony counting",
+        "pH and oxidation-reduction potential measurement",
+        "Free chlorine/available chlorine monitoring",
+        "Sensory evaluation panels",
+        "Storage trials for shelf-life testing",
+        "Chromatography for residue/quality assessment if applicable"
+      ]
+    },
+    "findings": [
+      "Electrolyzed water is likely effective as a broad-spectrum sanitizer for food-contact applications, reducing bacterial load on foods and surfaces without leaving harmful residues associated with some conventional chemicals.",
+      "Combination treatments, especially electrolyzed water plus sonication or structured washing protocols, likely provide higher microbial reduction than electrolyzed water alone because of improved detachment and inactivation of surface-associated bacteria.",
+      "Properly optimized treatment conditions likely extend shelf life while maintaining organoleptic properties, making the approach attractive for fresh produce, seafood, and minimally processed foods."
+    ],
+    "research_gaps": [
+      "The paper likely lacks large-scale industrial validation across different food categories, processing line configurations, and real-world contamination loads.",
+      "There is probably limited quantitative optimization of critical process parameters such as chlorine concentration, pH, oxidation-reduction potential, sonication intensity, and contact time for specific commodities.",
+      "Long-term cost-benefit, worker safety, regulatory compliance, and wastewater/environmental performance data are likely insufficient for rapid commercial adoption in low-resource settings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Compact electrolyzed-water sanitation unit for seafood depots, produce packhouses, and small food processors that generates on-site sanitizing water for washing fish, shrimp, vegetables, knives, and work surfaces.",
+        "target_customers": "Small and medium seafood processors, fish landing centers, vegetable packhouses, cold-chain operators, institutional kitchens",
+        "revenue_model": "Unit sales plus recurring revenue from maintenance contracts, electrodes, salt cartridges, and water-quality testing kits",
+        "tech_stack_needed": "Electrolysis cell, dosing controller, ORP/pH/free-chlorine sensors, rugged enclosure, simple digital interface, QA logging module",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Food-safety implementation service that designs and validates hurdle-based decontamination SOPs using electrolyzed water, sonication, and hygiene controls for HACCP-compliant processing.",
+        "target_customers": "Export-oriented shrimp processors, ready-to-eat food manufacturers, supermarkets with fresh-cut sections, hospital food services",
+        "revenue_model": "Project-based consulting fees, annual compliance retainers, training and validation audit charges",
+        "tech_stack_needed": "Microbial testing workflow, SOP authoring tools, digital audit templates, validation datasets, portable water-quality instruments",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Integrated ultrasonic-electrolyzed wash tank for high-value perishables that combines cavitation and sanitizing water to improve decontamination while preserving texture and appearance.",
+        "target_customers": "Premium seafood processors, fresh-cut fruit and vegetable companies, research institutes piloting postharvest technologies",
+        "revenue_model": "Equipment sales, leasing, after-sales service, and performance-based pilot contracts",
+        "tech_stack_needed": "Ultrasonic transducers, electrolyzed water generator, programmable PLC controls, treatment recipe software, stainless processing tank",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certified operator training program on safe preparation, monitoring, and use of electrolyzed water in food plants, including sanitation verification and shelf-life management.",
+        "target_customers": "Factory QA managers, line supervisors, extension agencies, vocational institutes, food inspectors",
+        "revenue_model": "Course fees, corporate training packages, certification renewals, bundled equipment-training sales",
+        "tech_stack_needed": "E-learning platform, multilingual SOP content, assessment module, demonstration kits, field trainers",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Export-oriented shrimp and fish processing plants needing residue-safe microbial control and shelf-life extension",
+      "Fresh produce packhouses and minimally processed food manufacturers seeking alternatives to conventional chlorine sanitation",
+      "Institutional kitchens, hospitals, and large food-service operators requiring food-contact surface and hand sanitation solutions"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) applied agri-food technology grants",
+      "Bangladesh Fisheries Research Institute (BFRI) collaborative post-harvest technology funding",
+      "World Bank or IFC food safety and cold-chain modernization programs in South Asia",
+      "USAID Feed the Future or food systems resilience programs",
+      "FAO technical cooperation projects on food safety, post-harvest loss reduction, and sustainable processing",
+      "Horizon Europe or bilateral university-industry food safety innovation calls"
+    ],
+    "research_to_product_pathway": "The fastest pathway is to convert the protocols into a validated, small-footprint electrolyzed-water sanitation system bundled with commodity-specific SOPs for shrimp, fish, and fresh produce processors. Pilot deployments should quantify microbial reduction, shelf-life gain, operating cost, and regulatory compliance, then scale through equipment sales plus QA consulting and operator training.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because fish and shrimp processors face strict export-market hygiene requirements while needing affordable, residue-safe sanitation methods. Electrolyzed water systems could reduce spoilage and post-harvest losses in domestic wet markets and export supply chains, especially if aligned with BSTI, BFSA, and HACCP-driven compliance needs.",
+    "business_ideas": [
+      "Compact electrolyzed-water sanitation unit for seafood depots, produce packhouses, and small food processors that generates on-site sanitizing water for washing fish, shrimp, vegetables, knives, and work surfaces.",
+      "Food-safety implementation service that designs and validates hurdle-based decontamination SOPs using electrolyzed water, sonication, and hygiene controls for HACCP-compliant processing.",
+      "Integrated ultrasonic-electrolyzed wash tank for high-value perishables that combines cavitation and sanitizing water to improve decontamination while preserving texture and appearance.",
+      "Certified operator training program on safe preparation, monitoring, and use of electrolyzed water in food plants, including sanitation verification and shelf-life management."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:02:53.702206+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4380208214",
+    "title": "Hazard identification and characterization of Listeria monocytogenes in salad vegetables and milk products in Mymensingh district in Bangladesh",
+    "year": 2023,
+    "journal": "Applied Food Research",
+    "doi": "https://doi.org/10.1016/j.afres.2023.100307",
+    "citations": 5,
+    "authors": [
+      "Tanjida Akter Pospo",
+      "Sharmin Sultana",
+      "Md. Rokon-Uz-Zaman",
+      "Md. Rakibul Mozumder",
+      "Mst. Sonia Parvin",
+      "Uday Kumar Mohanta",
+      "Monzur Morshed Ahmed",
+      "Md. Taohidul Islam"
+    ],
+    "keywords": [
+      "Listeria monocytogenes",
+      "Virulence",
+      "Biology",
+      "Nalidixic acid",
+      "Food science",
+      "Antibiotic resistance",
+      "Multiplex polymerase chain reaction",
+      "Erythromycin",
+      "Food safety",
+      "Veterinary medicine",
+      "Biotechnology",
+      "Microbiology",
+      "Antibiotics",
+      "Polymerase chain reaction",
+      "Bacteria",
+      "Gene",
+      "Medicine"
+    ],
+    "summary": "This study investigated whether salad vegetables and branded milk products sold in markets across Mymensingh district, Bangladesh, were contaminated with Listeria monocytogenes, and whether the detected strains carried virulence genes and antimicrobial resistance. Out of 168 total samples, 7.1% were positive for L. monocytogenes, with the highest contamination in cucumber among vegetables and ice cream among dairy products; most isolates belonged to Lineage II or III, only a small fraction carried virulence genes, and notable resistance was found against oxacillin, nalidixic acid, erythromycin, and meropenem.",
+    "methodology": "The research used a cross-sectional market-basket surveillance design with laboratory confirmation. A total of 85 salad vegetable samples (tomato, carrot, cucumber) were collected from six markets across five upazilas of Mymensingh district, and 83 branded milk-product samples (cheese, yogurt, ice cream) were collected from Mymensingh Sadar. Samples were screened for Listeria monocytogenes using conventional culture and biochemical tests, then confirmed by PCR and MALDI-TOF mass spectrometry. Multiplex PCR was used to determine serogroup/lineage categories and detect virulence-associated genes (inlA, actA, prfA, hlyA). Antimicrobial susceptibility profiling was conducted against 22 antibiotics using the disk diffusion method to generate an antibiogram.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence estimation",
+        "Percentage/proportion comparison by sample type",
+        "Isolate frequency distribution by lineage/serogroup",
+        "Virulence gene occurrence profiling",
+        "Antibiogram profiling using disk diffusion zone-interpretation categories",
+        "Antimicrobial resistance frequency ranking",
+        "Cross-tabulation of contamination by product category",
+        "Likely basic summary statistics in tabular form"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R",
+        "WHONET"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "epiR",
+        "binom",
+        "readxl"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported",
+        "Potential future use of antimicrobial resistance pattern clustering",
+        "Potential anomaly detection for food contamination surveillance"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported",
+        "Potential market-level contamination hotspot mapping for future surveillance"
+      ],
+      "other_tech": [
+        "Selective culture-based bacterial isolation",
+        "Biochemical identification assays",
+        "PCR",
+        "Multiplex PCR",
+        "MALDI-TOF mass spectrometry",
+        "Disk diffusion antimicrobial susceptibility testing"
+      ]
+    },
+    "findings": [
+      "Overall Listeria monocytogenes prevalence across 168 food samples was 7.1%, indicating measurable contamination in commonly consumed ready-to-eat vegetables and dairy products in Mymensingh district.",
+      "Among salad vegetables, cucumber showed the highest contamination rate at 19.2%, while among milk products, ice cream had the highest contamination at 7.1%, suggesting product-specific food safety vulnerabilities.",
+      "Five isolates belonged to Lineage II and seven to Lineage III; only 16.67% of isolates carried one or more tested virulence genes, but resistance was highest to oxacillin and nalidixic acid, followed by erythromycin and meropenem, raising concern about treatment options and antimicrobial stewardship."
+    ],
+    "research_gaps": [
+      "The sample size was limited to one district and a narrow set of food categories and brands, so findings may not represent contamination patterns across Bangladesh or across informal/unbranded dairy supply chains.",
+      "The study relied on isolate detection, lineage grouping, selected virulence genes, and disk diffusion susceptibility testing, but did not include whole-genome sequencing, quantitative microbial load estimation, or source-tracking of contamination along the supply chain.",
+      "No inferential statistical analysis of risk factors was reported for market type, handling conditions, seasonality, storage temperature, hygiene practices, or brand-level differences, limiting actionability for targeted interventions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid field-to-lab Listeria monocytogenes screening kit for fresh produce vendors, dairy processors, and municipal food inspectors in Bangladesh, combining simplified sample prep with multiplex PCR targets for species confirmation and virulence markers.",
+        "target_customers": "Municipal food safety authorities, dairy processors, supermarket chains, third-party food testing labs, large produce aggregators in Bangladesh",
+        "revenue_model": "Per-kit sales plus recurring consumables and optional annual service contracts for training and QA/QC",
+        "tech_stack_needed": "Multiplex PCR reagents, portable thermocycler or benchtop PCR platform, lyophilized primers/probes, sample enrichment media, SOP software/app for result logging",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A foodborne pathogen surveillance dashboard that aggregates test results from markets, dairy plants, and private labs to track Listeria prevalence, antibiotic resistance trends, and high-risk product categories by district.",
+        "target_customers": "Bangladesh Food Safety Authority, city corporations, dairy companies, retail chains, public health labs, development agencies",
+        "revenue_model": "Annual subscription, enterprise licensing, and paid analytics modules for compliance reporting",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile data entry, analytics engine, role-based access, API integration with lab instruments and LIS systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Food safety risk auditing and HACCP-focused Listeria control consulting for dairy and ready-to-eat produce supply chains, including swab testing plans, sanitation redesign, cold-chain assessments, and resistance-aware corrective actions.",
+        "target_customers": "Medium-to-large dairy manufacturers, ice cream plants, supermarket fresh-cut vegetable suppliers, export-oriented food processors",
+        "revenue_model": "Project-based consulting fees, retainer agreements, and paid certification-readiness audits",
+        "tech_stack_needed": "Audit protocols, environmental sampling tools, microbiology lab partnerships, digital compliance templates, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical training and certification program for market vendors, dairy handlers, and plant supervisors on Listeria contamination prevention, hygienic handling, cold-chain control, and prudent antibiotic awareness.",
+        "target_customers": "Market committees, dairy cooperatives, food processors, vocational institutes, NGOs working on food safety in Bangladesh",
+        "revenue_model": "Per-trainee fee, institutional contracts, donor-funded cohort programs",
+        "tech_stack_needed": "Curriculum, multilingual digital modules, mobile learning app, demonstration kits, assessment and certification portal",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh dairy processors producing yogurt, cheese, and ice cream for urban retail markets",
+      "Municipal and national food safety regulators conducting surveillance in wet markets, supermarkets, and processing facilities",
+      "Private microbiology and food testing laboratories serving agrifood manufacturers, retailers, and exporters"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Food Safety Authority collaborative food surveillance and capacity-building programs",
+      "World Bank Program on Agricultural and Rural Transformation for Nutrition, Entrepreneurship, and Resilience in Bangladesh",
+      "USAID Bangladesh agriculture, nutrition, and food systems strengthening grants",
+      "Bill & Melinda Gates Foundation food systems and public health surveillance initiatives",
+      "International Development Research Centre funding for One Health and antimicrobial resistance in LMIC food systems",
+      "FAO technical cooperation programs on food safety and antimicrobial resistance"
+    ],
+    "research_to_product_pathway": "The fastest route to commercialization is to convert the study's PCR-plus-antibiogram workflow into a standardized Listeria testing service or kit for dairy plants and fresh-produce distributors, then layer a subscription surveillance dashboard on top of recurring test data. Early pilots can start in Mymensingh with ice cream producers, dairy brands, and high-volume vegetable markets where contamination was detected.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh because ready-to-eat vegetables and chilled dairy products are expanding in urban markets while routine pathogen surveillance remains uneven. A localized Listeria monitoring and control solution fits Bangladesh's tightening food safety oversight, rising consumer concern over hygienic foods, and the need to strengthen cold-chain and processing standards across agrifood value chains.",
+    "business_ideas": [
+      "A rapid field-to-lab Listeria monocytogenes screening kit for fresh produce vendors, dairy processors, and municipal food inspectors in Bangladesh, combining simplified sample prep with multiplex PCR targets for species confirmation and virulence markers.",
+      "A foodborne pathogen surveillance dashboard that aggregates test results from markets, dairy plants, and private labs to track Listeria prevalence, antibiotic resistance trends, and high-risk product categories by district.",
+      "Food safety risk auditing and HACCP-focused Listeria control consulting for dairy and ready-to-eat produce supply chains, including swab testing plans, sanitation redesign, cold-chain assessments, and resistance-aware corrective actions.",
+      "A practical training and certification program for market vendors, dairy handlers, and plant supervisors on Listeria contamination prevention, hygienic handling, cold-chain control, and prudent antibiotic awareness."
+    ],
+    "saas_ideas": [
+      "A foodborne pathogen surveillance dashboard that aggregates test results from markets, dairy plants, and private labs to track Listeria prevalence, antibiotic resistance trends, and high-risk product categories by district."
+    ],
+    "processed_at": "2026-06-03T19:03:33.195071+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2056602662",
+    "title": "Compliance efficacy of modified curing methods to control black bengal goat skin deterioration",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v6i2.2335",
+    "citations": 4,
+    "authors": [
+      "MHO Rashid",
+      "MP Siddique",
+      "MA Zinnah",
+      "M. A. Huq",
+      "MA Samad",
+      "MM Rahman"
+    ],
+    "keywords": [
+      "Curing (chemistry)",
+      "Veterinary medicine",
+      "Toxicology",
+      "Pulp and paper industry",
+      "Biology",
+      "Medicine",
+      "Materials science",
+      "Composite material"
+    ],
+    "summary": "This study tested whether modified curing formulations could reduce bacterial spoilage in Black Bengal goat skins compared with untreated or conventionally handled skins. Using bacteriological assessment of different skin regions and storage times, it found that formulations containing Tolcide (30L) 0.04%, Busan (40L) 0.04%, Neem oil 10%, and common salt 20% were most effective at suppressing microbial load and improving preservation quality.",
+    "methodology": "Controlled laboratory preservation trial on six intact Black Bengal goat skins collected from local markets around Bangladesh Agricultural University Campus and Mymensingh town. Skins were washed after flaying, then divided into untreated control and multiple curing-treatment groups using Neem oil, Tolcide (30L), Busan (40L), and common salt. Samples were taken at zero hour and after 24 hours ambient storage, with bacteriological swabs/excisions collected aseptically from shoulder, belly, and butt regions. Microbial spoilage was assessed through total viable count and isolation/identification of contaminating bacteria such as Staphylococci, E. coli, Bacillus, and Pseudomonas to compare preservative efficacy across curing formulations and storage conditions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive comparison of total viable count across treatments, skin regions, and storage times",
+        "Microbial load enumeration using plate count-based colony-forming unit estimation",
+        "Comparative efficacy ranking of curing agents",
+        "Likely use of mean bacterial count comparison",
+        "Likely log-transformation of microbial counts for interpretation",
+        "Basic factorial comparison by treatment x sampling time x skin region (likely informal or tabular rather than advanced inferential statistics)"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "stats",
+        "agricolae"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the study",
+        "Potential future application: classification models to predict spoilage risk from storage time, temperature, and curing formulation"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Classical microbiological culture",
+        "Total viable count plating",
+        "Aseptic sampling",
+        "Bacterial isolation and phenotypic identification",
+        "Chemical preservation/cross-protection curing formulations"
+      ]
+    },
+    "findings": [
+      "Raw and cured goat skin samples harbored mixed bacterial contamination, including Staphylococci, E. coli, Bacillus, and Pseudomonas, confirming rapid post-flaying spoilage risk.",
+      "Bacterial load varied by storage condition and anatomical region of the skin, showing that ambient delay before curing increases deterioration pressure.",
+      "Among the tested preservation systems, Tolcide (30L) 0.04%, Busan (40L) 0.04%, Neem oil 10%, and common salt 20% provided the best microbial control and were identified as the most effective curing options from a microbial quality standpoint."
+    ],
+    "research_gaps": [
+      "Very small sample size (six skins) limits statistical power and generalizability across seasons, slaughter conditions, and supply-chain actors.",
+      "The study focused on bacteriological quality but did not quantify downstream leather performance metrics such as collagen integrity, tensile strength, grain damage, hide yield, odor reduction, or tanning outcomes.",
+      "No economic, occupational safety, environmental discharge, or comparative toxicity assessment was provided for synthetic biocides versus neem-based curing systems under real tannery and trader conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A ready-to-use low-toxicity goat-skin curing kit combining optimized salt concentration with neem-based or approved antimicrobial additives for rural hide collectors and small traders to reduce spoilage losses before delivery to tanneries.",
+        "target_customers": "Village-level hide and skin collectors, slaughterhouses, livestock markets, and small leather supply-chain intermediaries in Bangladesh.",
+        "revenue_model": "Direct product sales through agro-vet distributors, leather supply wholesalers, and tannery procurement networks; repeat purchase of consumable curing packs.",
+        "tech_stack_needed": "Formulation chemistry, stable antimicrobial preservative blend, moisture-resistant packaging, simple dosage instructions in Bangla, field validation protocols, and quality-control testing for microbial reduction.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical preservation and handling certification program for goat skin collectors covering rapid post-flaying washing, timing of curing, dosage of curing agents, and contamination control to improve raw skin grade.",
+        "target_customers": "Tannery-linked procurement agents, district livestock service providers, cooperatives, and NGOs working with rural livestock value chains.",
+        "revenue_model": "Per-trainee fee, institutional contracts, donor-funded workshops, and bundled sales with curing products.",
+        "tech_stack_needed": "Training curriculum, demonstration kits, mobile instructional content, printed SOPs, and simple monitoring forms.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Microbial spoilage audit and curing-process optimization service for leather processors and hide aggregators to reduce rejection rates and standardize preservation protocols across collection points.",
+        "target_customers": "Bangladeshi tanneries, export-oriented leather processors, hide warehouses, and large livestock product traders.",
+        "revenue_model": "Consulting retainers, site audit fees, process redesign contracts, and laboratory testing charges.",
+        "tech_stack_needed": "Microbiology lab access, SOP development, sampling templates, QA dashboards, and preservative performance benchmarking.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A field decision-support app that recommends curing formulation, salt dosage, and maximum safe delay before curing based on skin type, ambient temperature, and transport time to tannery.",
+        "target_customers": "Hide collectors, slaughter point supervisors, procurement agents, and extension workers in livestock and leather value chains.",
+        "revenue_model": "Freemium app with paid enterprise dashboards for tanneries and procurement companies; sponsorship from input suppliers.",
+        "tech_stack_needed": "Android app, offline data entry, rules engine, temperature/weather integration, multilingual UI, and cloud reporting dashboard.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Black Bengal goat skin collectors and aggregators in district livestock markets of Bangladesh",
+      "Small and medium tanneries seeking lower spoilage and better raw hide quality for leather processing",
+      "Livestock extension agencies, NGOs, and training providers supporting rural value-chain upgrading"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Industries leather sector modernization programs",
+      "SME Foundation Bangladesh innovation and value-chain upgrading support",
+      "World Bank or IFC programs focused on sustainable leather, SME competitiveness, and cleaner industrial processing in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the identified effective curing formulations into a standardized field-use preservation kit paired with simple SOP-based training for collectors and traders. Pilot deployment through tannery procurement networks can validate reduced spoilage losses, after which the product can scale via livestock input distributors and leather industry associations.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because Black Bengal goats are economically important and poor skin preservation reduces value in the country’s leather supply chain. Improved low-cost curing systems can help rural collectors and tanneries reduce spoilage, support leather export quality, and align with growing pressure for safer and more standardized processing practices.",
+    "business_ideas": [
+      "A ready-to-use low-toxicity goat-skin curing kit combining optimized salt concentration with neem-based or approved antimicrobial additives for rural hide collectors and small traders to reduce spoilage losses before delivery to tanneries.",
+      "A practical preservation and handling certification program for goat skin collectors covering rapid post-flaying washing, timing of curing, dosage of curing agents, and contamination control to improve raw skin grade.",
+      "Microbial spoilage audit and curing-process optimization service for leather processors and hide aggregators to reduce rejection rates and standardize preservation protocols across collection points.",
+      "A field decision-support app that recommends curing formulation, salt dosage, and maximum safe delay before curing based on skin type, ambient temperature, and transport time to tannery."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:04:05.379198+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2913470119",
+    "title": "Application of Electrolyzed Water on Livestock",
+    "year": 2019,
+    "journal": "",
+    "doi": "https://doi.org/10.1007/978-981-13-3807-6_8",
+    "citations": 2,
+    "authors": [
+      "S. M. E. Rahman",
+      "HM Murshed"
+    ],
+    "keywords": [
+      "Livestock",
+      "Environmental science",
+      "Animal health",
+      "Production (economics)",
+      "Waste management",
+      "Business",
+      "Environmental engineering",
+      "Biotechnology",
+      "Engineering",
+      "Biology",
+      "Veterinary medicine",
+      "Ecology",
+      "Medicine"
+    ],
+    "summary": "This paper likely examines how electrolyzed water can be applied in livestock production as a disinfectant, sanitation aid, and waste-management tool to improve animal health and farm biosecurity. Based on the title and keywords, the main conclusion is likely that electrolyzed water offers a practical alternative to conventional chemical disinfectants by reducing microbial contamination in housing, drinking systems, equipment, and manure-handling environments while lowering chemical residues and environmental burden.",
+    "methodology": "Given the lack of an abstract and the broad, application-focused title, this publication was most likely a narrative review or applied technical review synthesizing prior laboratory studies, farm sanitation trials, veterinary disinfection studies, and environmental engineering evidence on acidic, neutral, and alkaline electrolyzed water in livestock systems. The paper likely compares use cases across animal housing, drinking water sanitation, wound cleaning, equipment disinfection, odor control, and waste management, rather than reporting a single large original experiment.",
+    "statistical_analysis": {
+      "methods": [
+        "Narrative literature synthesis",
+        "Comparative evaluation of published microbial reduction results",
+        "Descriptive analysis",
+        "Likely reporting of log reduction of bacterial counts",
+        "Likely comparison of treatment efficacy across disinfectants",
+        "Potential dose-response or exposure-time comparison from cited studies",
+        "Potential ANOVA or t-test in cited experimental studies",
+        "Potential colony-forming unit (CFU) count comparison in cited studies"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "R",
+        "Minitab",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "meta",
+        "metafor",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML likely used in the paper",
+        "Random forest for predicting sanitation performance under farm conditions",
+        "Classification models for disease-risk reduction from biosecurity interventions",
+        "Anomaly detection for water quality and disinfectant-generation systems"
+      ],
+      "gis_remote_sensing": [
+        "Not central to this study",
+        "Potential farm biosecurity mapping applications",
+        "Potential spatial disease-risk mapping for livestock clusters"
+      ],
+      "other_tech": [
+        "Electrolyzed water generators",
+        "Oxidation-reduction potential (ORP) meters",
+        "pH meters",
+        "Free available chlorine measurement",
+        "Microbial culture and plate counts",
+        "ATP hygiene monitoring",
+        "Water quality testing",
+        "Surface sanitation testing"
+      ]
+    },
+    "findings": [
+      "Electrolyzed water is likely effective as a broad-spectrum disinfectant for livestock housing, feeding equipment, water lines, and handling surfaces, with activity against common bacterial and possibly viral pathogens when properly generated and applied.",
+      "Compared with many conventional disinfectants, electrolyzed water likely offers operational advantages such as on-site generation, reduced chemical storage needs, lower residue concerns, and possible environmental benefits in manure and wastewater management.",
+      "Practical effectiveness likely depends strongly on pH, available chlorine concentration, oxidation-reduction potential, organic load, contact time, and storage conditions, meaning farm-level performance can vary if systems are poorly maintained."
+    ],
+    "research_gaps": [
+      "There is likely limited standardized, species-specific field evidence comparing electrolyzed water performance in poultry, dairy, beef, goat, and swine farms under commercial production conditions.",
+      "Long-term economic analyses are probably lacking, especially total cost of ownership versus bleach, quaternary ammonium compounds, iodine-based disinfectants, and other routine farm sanitation options.",
+      "More work is needed on stability under tropical conditions, interaction with high organic loads in livestock sheds and waste streams, and impacts on animal performance, antimicrobial resistance pressure, and worker safety over repeated use."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Compact on-farm electrolyzed water generator systems for poultry and dairy farms that produce sanitation-grade acidic or neutral electrolyzed water for housing, equipment, footbaths, and drinking-line cleaning.",
+        "target_customers": "Commercial poultry integrators, dairy farms, hatcheries, feedlots, and veterinary hospital operators in South Asia",
+        "revenue_model": "Hardware sale plus recurring revenue from maintenance contracts, electrodes, salt cartridges, calibration services, and consumables",
+        "tech_stack_needed": "Electrolysis cell, brine dosing system, ORP/pH/chlorine sensors, embedded controller, mobile monitoring dashboard, dosing and spray hardware",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Biosecurity optimization service that designs farm sanitation protocols using electrolyzed water for disease prevention, residue reduction, and waste-handling hygiene compliance.",
+        "target_customers": "Large poultry companies, contract grower networks, livestock cooperatives, veterinary service providers, and agri-industrial estates",
+        "revenue_model": "Project fee, annual retainer, training package fees, and audit-based service contracts",
+        "tech_stack_needed": "Standard operating procedure library, microbial testing kits, audit software, field training materials, compliance dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Automated livestock water-line sanitation unit that periodically doses neutral electrolyzed water into drinking systems to reduce biofilm and pathogen buildup without heavy manual chemical handling.",
+        "target_customers": "Broiler farms, layer operations, calf rearing units, and intensive goat and sheep farms",
+        "revenue_model": "Device sale with subscription for monitoring software and service visits",
+        "tech_stack_needed": "Inline dosing pump, electrolyzed water generation module, flow sensors, IoT telemetry, alert system, mobile app",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certified training for farm managers and veterinarians on safe generation, validation, and use of electrolyzed water in livestock sanitation and waste management.",
+        "target_customers": "Veterinary universities, extension departments, private livestock companies, and NGO-led animal health programs",
+        "revenue_model": "Course fees, institutional licensing, sponsored training cohorts, and certification renewals",
+        "tech_stack_needed": "Curriculum, demonstration generator units, e-learning platform, testing protocols, certification management system",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry producers needing low-residue disinfection for sheds, hatcheries, transport crates, and drinking lines",
+      "Dairy and beef operations seeking mastitis-control sanitation, equipment hygiene, and manure-area odor and pathogen reduction",
+      "Veterinary hospitals, livestock extension agencies, and farm service companies that advise on biosecurity and sanitation systems"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council competitive grants for livestock biosecurity and farm technology adaptation",
+      "Department of Livestock Services and Ministry of Fisheries and Livestock innovation or pilot programs for farm sanitation modernization",
+      "International funders such as FAO, IFAD, World Bank, and USAID programs focused on antimicrobial resistance, food safety, climate-smart livestock, and rural agribusiness"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the reviewed evidence into a validated, farm-ready electrolyzed water generation and dosing system bundled with species-specific sanitation protocols for poultry and dairy operations. Pilot demonstrations on commercial farms, backed by microbial reduction data and cost savings versus conventional disinfectants, can support sales, service contracts, and institutional adoption.",
+    "bangladesh_context": "Although the paper is on livestock rather than fisheries, the technology is highly relevant to Bangladesh because intensive poultry and dairy farms face persistent biosecurity, odor, wastewater, and chemical-handling challenges under hot, humid conditions. There is also adjacent opportunity for hatcheries, live-bird markets, and aquaculture support facilities where low-residue sanitation aligns with rising food-safety and environmental compliance pressures.",
+    "business_ideas": [
+      "Compact on-farm electrolyzed water generator systems for poultry and dairy farms that produce sanitation-grade acidic or neutral electrolyzed water for housing, equipment, footbaths, and drinking-line cleaning.",
+      "Biosecurity optimization service that designs farm sanitation protocols using electrolyzed water for disease prevention, residue reduction, and waste-handling hygiene compliance.",
+      "Automated livestock water-line sanitation unit that periodically doses neutral electrolyzed water into drinking systems to reduce biofilm and pathogen buildup without heavy manual chemical handling.",
+      "Certified training for farm managers and veterinarians on safe generation, validation, and use of electrolyzed water in livestock sanitation and waste management."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:04:43.313326+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4388044122",
+    "title": "Prevalence, molecular detection and antimicrobial susceptibility of Listeriamonocytogenes isolated from milk, poultry meat and meat products",
+    "year": 2023,
+    "journal": "Food Research",
+    "doi": "https://doi.org/10.26656/fr.2017.7(5).186",
+    "citations": 1,
+    "authors": [
+      "Mohammad Omar Faruk",
+      "Fateha Akther Ema",
+      "Md. Ariful Islam",
+      "Mst. Minara Khatun"
+    ],
+    "keywords": [
+      "Listeria monocytogenes",
+      "Raw meat",
+      "Food science",
+      "Biology",
+      "Listeria",
+      "Raw milk",
+      "Veterinary medicine",
+      "Medicine",
+      "Bacteria"
+    ],
+    "summary": "This study investigated the presence of Listeria monocytogenes in milk, poultry meat, and processed meat products sold in Mymensingh, Bangladesh, and evaluated the antibiotic resistance profile of recovered isolates. L. monocytogenes was detected mainly in raw milk and raw poultry meat, absent in frozen milk and processed meat products, and the isolates showed multidrug resistance, including resistance to ampicillin and erythromycin, indicating a food safety and public health concern in local retail supply chains.",
+    "methodology": "The research used a cross-sectional food safety surveillance design based on laboratory microbiology. One hundred retail food samples were collected from four markets in Mymensingh town: raw milk, frozen milk, raw poultry meat, frozen poultry meat, frozen chicken meat ball, and chicken burger. Samples were cultured on Listeria selective PALCAM agar for isolation, followed by phenotypic confirmation using Gram staining, motility testing, CAMP test, haemolysis, sugar fermentation, and standard biochemical assays. Antimicrobial susceptibility was assessed by Kirby-Bauer disc diffusion against ten antibiotics to characterize resistance patterns in the isolates.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence estimation by sample type",
+        "Percent positivity calculation",
+        "Market-wise prevalence comparison",
+        "Antimicrobial susceptibility profiling by disc diffusion zone interpretation",
+        "Multidrug resistance categorization",
+        "Frequency distribution of resistant and susceptible isolates"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "epiR",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Antimicrobial resistance pattern clustering",
+        "Risk scoring models for food contamination surveillance",
+        "Anomaly detection for contaminated supply batches"
+      ],
+      "gis_remote_sensing": [
+        "Market-level spatial contamination mapping",
+        "QGIS",
+        "ArcGIS"
+      ],
+      "other_tech": [
+        "Selective culture on PALCAM agar",
+        "Classical microbiological biochemical identification",
+        "CAMP test",
+        "Haemolysis assay",
+        "Kirby-Bauer disc diffusion antimicrobial susceptibility testing"
+      ]
+    },
+    "findings": [
+      "L. monocytogenes prevalence was highest in raw poultry meat (40%) and raw milk (30%), lower in frozen poultry meat (10%), and absent in frozen milk, chicken meat ball, and chicken burger samples.",
+      "Contamination was geographically uneven across surveyed markets, with two markets showing measurable prevalence and two markets showing no detected L. monocytogenes.",
+      "Isolates were susceptible to amikacin, gentamycin, vancomycin, streptomycin, and norfloxacin, but resistant to ampicillin, cefixime, cefalexin, colistin, and erythromycin, indicating a multidrug-resistant phenotype with direct food safety implications."
+    ],
+    "research_gaps": [
+      "The study relied on culture and phenotypic identification without PCR confirmation, serotyping, virulence gene detection, or whole-genome sequencing, limiting strain-level epidemiological insight.",
+      "Sample size was small and geographically limited to four markets in one town, so the findings cannot yet support province-wide or national prevalence estimates.",
+      "No inferential statistical testing, quantitative microbial load estimation, cold-chain assessment, or source-tracing across farms, slaughter points, transport, and retail handling was reported."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid Listeria screening kit for dairy and poultry vendors in Bangladesh combining selective enrichment with colorimetric detection for same-day retail hygiene decisions.",
+        "target_customers": "Milk collection centers, poultry processors, wet market inspectors, municipal food safety labs, and private QA units in Bangladesh",
+        "revenue_model": "Per-test kit sales plus bulk institutional procurement contracts",
+        "tech_stack_needed": "Selective enrichment media, lateral flow or colorimetric assay chemistry, sample prep consumables, validation against standard culture methods",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A foodborne pathogen surveillance dashboard for poultry and dairy supply chains that logs test results, flags high-risk markets, and tracks antimicrobial resistance trends over time.",
+        "target_customers": "Large poultry integrators, dairy processors, food exporters, public health labs, and Bangladesh food safety regulators",
+        "revenue_model": "Annual SaaS subscription, per-site onboarding fee, and premium analytics modules",
+        "tech_stack_needed": "Cloud database, mobile data capture app, dashboard analytics, GIS visualization, AMR trend reporting, role-based access control",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Microbial risk audit and HACCP implementation service focused on raw milk and poultry retail chains with targeted interventions for Listeria control and antibiotic stewardship.",
+        "target_customers": "Retail chains, slaughterhouses, dairy aggregators, cold storage operators, and mid-size food processors in Bangladesh",
+        "revenue_model": "Project-based consulting fees, recurring audit retainers, and staff training packages",
+        "tech_stack_needed": "Sampling SOPs, lab partner network, audit checklist software, training materials, compliance reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified hygiene and contamination-control training program for milk handlers, poultry meat sellers, and market inspectors focused on cross-contamination prevention and cold-chain hygiene.",
+        "target_customers": "Municipal authorities, vendor associations, NGOs, food processors, and vocational training institutes",
+        "revenue_model": "Per-trainee fees, institutional training contracts, and certification renewal charges",
+        "tech_stack_needed": "Curriculum design, multilingual training content, mobile learning modules, assessment and certification platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Sanitation and sample collection starter packs for small poultry and dairy vendors, including swabs, disinfectants, gloves, and instructions for routine pathogen monitoring.",
+        "target_customers": "Small retailers, butcher shops, milk collection points, and local cooperatives",
+        "revenue_model": "Direct product sales through distributors and recurring replenishment subscriptions",
+        "tech_stack_needed": "Consumables sourcing, packaging, QA protocols, distribution partnerships, simple instruction labeling",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi poultry processors and wet market poultry vendors handling raw and frozen meat",
+      "Dairy cooperatives, milk collection centers, and raw milk retailers concerned with microbial compliance",
+      "Government and municipal food safety inspection bodies, public health laboratories, and Bangladesh Food Safety Authority-linked programs"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Food Safety Authority innovation and food surveillance support programs",
+      "BIRAC-like regional or South Asian AMR and food safety innovation calls through development partners such as FAO and WHO country programs",
+      "Bill & Melinda Gates Foundation or Grand Challenges-style funding for antimicrobial resistance surveillance and low-cost diagnostics in LMIC food systems"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the culture-based detection workflow into a validated low-cost rapid screening kit for Listeria in raw milk and poultry samples, then pair it with a simple digital reporting platform for vendors and inspectors. Early pilots can be run through municipal markets and poultry/dairy processors where contamination and AMR risk are already evident.",
+    "bangladesh_context": "The findings are directly relevant to Bangladesh because wet markets, informal raw milk sales, and variable cold-chain conditions create favorable routes for Listeria contamination in poultry and dairy foods. This creates a clear market and policy need for low-cost diagnostics, vendor hygiene training, and surveillance tools aligned with Bangladesh's strengthening food safety and AMR control agenda.",
+    "business_ideas": [
+      "A rapid Listeria screening kit for dairy and poultry vendors in Bangladesh combining selective enrichment with colorimetric detection for same-day retail hygiene decisions.",
+      "A foodborne pathogen surveillance dashboard for poultry and dairy supply chains that logs test results, flags high-risk markets, and tracks antimicrobial resistance trends over time.",
+      "Microbial risk audit and HACCP implementation service focused on raw milk and poultry retail chains with targeted interventions for Listeria control and antibiotic stewardship.",
+      "A certified hygiene and contamination-control training program for milk handlers, poultry meat sellers, and market inspectors focused on cross-contamination prevention and cold-chain hygiene.",
+      "Sanitation and sample collection starter packs for small poultry and dairy vendors, including swabs, disinfectants, gloves, and instructions for routine pathogen monitoring."
+    ],
+    "saas_ideas": [
+      "A foodborne pathogen surveillance dashboard for poultry and dairy supply chains that logs test results, flags high-risk markets, and tracks antimicrobial resistance trends over time."
+    ],
+    "processed_at": "2026-06-03T19:05:20.459997+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7162313241",
+    "title": "A comprehensive review on electrolyzed water-based synergistic treatments for microbial control and shelf-life extension in fresh produce and food systems",
+    "year": 2026,
+    "journal": "Food Control",
+    "doi": "https://doi.org/10.1016/j.foodcont.2026.112333",
+    "citations": 0,
+    "authors": [
+      "Syed Md. Ehsanur Rahman",
+      "Sarder Md. Ariful Islam",
+      "Md. Ashikur Rahman",
+      "Md. Mortuza Hossain",
+      "Md. Jahid Hasan",
+      "Ramachandran Chelliah",
+      "Md. Latiful Bari",
+      "Shuai Wei",
+      "Jun Wang",
+      "Su‐Jung Yeon",
+      "Sang-Do Ha",
+      "Deog-Hwan Oh"
+    ],
+    "keywords": [
+      "Food safety",
+      "Antimicrobial",
+      "Food industry",
+      "Process (computing)",
+      "Food products",
+      "Food processing"
+    ],
+    "summary": "This paper is a narrative/state-of-the-art review examining how electrolyzed water (EW) can be combined with other preservation and sanitation approaches to improve microbial decontamination and shelf life in fresh produce and broader food systems. The review likely concludes that synergistic EW-based treatments—such as pairing EW with mild heat, ultrasound, organic acids, UV, ozone, packaging, or cold-chain interventions—can outperform standalone washing while helping reduce reliance on conventional chemical sanitizers, though performance depends strongly on commodity type, water chemistry, treatment time, and process integration.",
+    "methodology": "Comprehensive literature review and synthesis of published laboratory, pilot-scale, and industrial studies on electrolyzed water-based synergistic treatments for food safety and shelf-life extension. The paper likely compares acidic, slightly acidic, and neutral EW formulations; summarizes antimicrobial efficacy against spoilage organisms and foodborne pathogens; evaluates quality outcomes such as texture, color, sensory traits, and nutrient retention; and discusses process variables relevant to food industry implementation, including available chlorine concentration, oxidation-reduction potential, pH, contact time, washing system design, and compatibility with fresh produce and food processing workflows.",
+    "statistical_analysis": {
+      "methods": [
+        "Narrative evidence synthesis",
+        "Comparative tabulation of microbial log-reduction outcomes across studies",
+        "Descriptive statistics reported from source studies",
+        "Analysis of variance (ANOVA) commonly used in cited experimental studies",
+        "Post-hoc mean comparison tests such as Tukey's HSD or Duncan's multiple range test in cited studies",
+        "Factorial experimental design comparisons for treatment combinations in cited studies",
+        "Microbial inactivation kinetics modeling (e.g., first-order/log-linear models) in applicable source studies",
+        "Shelf-life time-course comparisons",
+        "Response surface methodology (RSM) in process optimization studies likely covered by the review",
+        "Regression analysis relating pH/ORP/free chlorine/contact time to efficacy in underlying literature"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "R",
+        "Minitab",
+        "Design-Expert",
+        "SAS",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "meta",
+        "metafor",
+        "readr",
+        "lme4"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "No direct AI/ML method central to the review",
+        "Potential applicability of predictive modeling for shelf-life estimation",
+        "Clustering of treatment-condition-performance data from literature",
+        "Random forest or gradient boosting for process-performance prediction in future decision-support tools"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Electrolyzed water generators/cells",
+        "Oxidation-reduction potential (ORP) measurement",
+        "Free available chlorine measurement",
+        "Microbiological plate counting",
+        "Challenge testing with foodborne pathogens",
+        "Shelf-life studies under refrigerated storage",
+        "Colorimetry",
+        "Texture analysis",
+        "Sensory evaluation",
+        "pH and conductivity monitoring",
+        "Ultrasound-assisted washing",
+        "UV-C treatment",
+        "Ozone integration",
+        "Modified atmosphere packaging (MAP)",
+        "Mild thermal processing"
+      ]
+    },
+    "findings": [
+      "Electrolyzed water is consistently reported as an effective sanitizer for fresh produce and food-contact applications, and its antimicrobial performance improves when integrated with complementary hurdles such as ultrasound, mild heat, UV, ozone, or organic acids.",
+      "Synergistic EW treatments can extend shelf life while better preserving product quality than harsher conventional chemical disinfection, but efficacy is highly product-specific and sensitive to pH, chlorine species, organic load, exposure time, and system design.",
+      "Industrial adoption is promising because EW can be generated on-site and may reduce chemical handling burdens, yet standardization, corrosion management, by-product control, and validation under real processing conditions remain major implementation challenges."
+    ],
+    "research_gaps": [
+      "Lack of standardized cross-study protocols for EW concentration, ORP, pH, organic load, and treatment duration makes direct benchmarking difficult.",
+      "Insufficient pilot-scale and commercial validation under continuous processing, recirculated wash-water conditions, and mixed contamination scenarios found in real packinghouses and fresh-cut operations.",
+      "Limited techno-economic, life-cycle, regulatory, and disinfection by-product assessments for EW-based hurdle systems, especially across tropical supply chains and low-resource food processing environments."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Modular on-site electrolyzed water generation and smart dosing skid for produce packhouses and fresh-cut processors, combining EW with inline ORP/free-chlorine/pH monitoring and recipe presets for leafy greens, tomatoes, cucumbers, and herbs.",
+        "target_customers": "Fresh produce packhouses, fresh-cut vegetable processors, export-oriented horticulture firms, and supermarket central kitchens in South Asia and the Middle East.",
+        "revenue_model": "Equipment sale plus annual maintenance contract, consumables/service plan, and optional remote monitoring subscription.",
+        "tech_stack_needed": "Electrolysis cell, salt/brine management, dosing pumps, ORP/pH/free chlorine sensors, PLC/SCADA controls, cloud dashboard, HACCP reporting module, stainless wash-line integration.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Food sanitation decision-support platform that recommends optimal EW-based synergistic wash protocols by commodity, pathogen risk, organic load, and target shelf life, with digital compliance logs for audits.",
+        "target_customers": "Food processors, quality assurance managers, contract packers, third-party food safety consultants, and retail private-label suppliers.",
+        "revenue_model": "Tiered subscription per facility or wash line, setup fee, and premium compliance analytics modules.",
+        "tech_stack_needed": "Process rules engine, treatment-performance database, dashboard, IoT sensor integration, predictive shelf-life models, mobile QA interface, API connectors to ERP/QMS systems.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "EW process validation and HACCP integration service for companies transitioning away from conventional chlorine washes toward lower-chemical or export-compliant sanitation systems.",
+        "target_customers": "SME food processors, export packhouses, seafood and produce processors, and donor-funded agro-processing modernization projects.",
+        "revenue_model": "Project-based consulting fees, validation study fees, training packages, and recurring compliance support retainers.",
+        "tech_stack_needed": "Process audit toolkit, microbiological testing partnerships, SOP templates, validation protocols, and digital reporting tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Industry certification program for hygienic produce washing and shelf-life management using EW and multi-hurdle sanitation systems tailored for processors in emerging markets.",
+        "target_customers": "Plant managers, QA officers, food technologists, extension agencies, and vocational institutes.",
+        "revenue_model": "Course fees, corporate training contracts, certification renewals, and sponsored workshops.",
+        "tech_stack_needed": "E-learning platform, multilingual training content, demonstration kits, SOP manuals, and assessment/certification software.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Compact EW washer for high-value fresh foods used by supermarket backrooms, restaurants, institutional kitchens, and small processors to reduce microbial load and prolong holding time.",
+        "target_customers": "Retail foodservice chains, hospitals, hotels, cloud kitchens, and urban premium produce vendors.",
+        "revenue_model": "Unit sales, lease-to-own model, maintenance plans, and replacement component sales.",
+        "tech_stack_needed": "Bench-top electrolysis unit, wash basin/circulation system, user interface, safety interlocks, ORP/chlorine control, and cleaning validation accessories.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Export-oriented fresh produce packhouses handling leafy greens, herbs, and minimally processed vegetables with strict microbial and shelf-life requirements.",
+      "Fresh-cut and ready-to-eat food processors seeking lower-residue sanitation systems and audit-ready process controls.",
+      "Supermarket distribution centers, institutional kitchens, and premium foodservice operators needing safe produce washing with longer display or holding life."
+    ],
+    "funding_opportunities": [
+      "USDA National Institute of Food and Agriculture (NIFA) Food Safety Outreach Program or postharvest/food processing innovation calls",
+      "EIC Accelerator or Horizon Europe food safety and sustainable food processing calls for sanitation technologies",
+      "Bill & Melinda Gates Foundation, IFC, or World Bank/IFC agrifood value-chain modernization programs for cold-chain and food loss reduction in emerging markets"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the review's synthesized process knowledge into a validated EW sanitation system: first build commodity-specific wash protocols, then integrate them into a sensor-controlled EW generator with compliance software for packhouses and fresh-cut plants. Pilot validation with one export-oriented processor can generate microbial reduction, shelf-life, and cost data needed for commercial sales and regulatory acceptance.",
+    "bangladesh_context": "Bangladesh has growing opportunities in horticulture processing, shrimp/seafood handling, and urban fresh-food retail where affordable on-site sanitizing systems could reduce spoilage and improve export compliance. EW-based sanitation is relevant in Bangladesh because processors often face water-quality variability, chemical handling constraints, and the need for practical HACCP-aligned interventions under increasingly strict food safety expectations.",
+    "business_ideas": [
+      "Modular on-site electrolyzed water generation and smart dosing skid for produce packhouses and fresh-cut processors, combining EW with inline ORP/free-chlorine/pH monitoring and recipe presets for leafy greens, tomatoes, cucumbers, and herbs.",
+      "Food sanitation decision-support platform that recommends optimal EW-based synergistic wash protocols by commodity, pathogen risk, organic load, and target shelf life, with digital compliance logs for audits.",
+      "EW process validation and HACCP integration service for companies transitioning away from conventional chlorine washes toward lower-chemical or export-compliant sanitation systems.",
+      "Industry certification program for hygienic produce washing and shelf-life management using EW and multi-hurdle sanitation systems tailored for processors in emerging markets.",
+      "Compact EW washer for high-value fresh foods used by supermarket backrooms, restaurants, institutional kitchens, and small processors to reduce microbial load and prolong holding time."
+    ],
+    "saas_ideas": [
+      "Food sanitation decision-support platform that recommends optimal EW-based synergistic wash protocols by commodity, pathogen risk, organic load, and target shelf life, with digital compliance logs for audits."
+    ],
+    "processed_at": "2026-06-03T19:05:58.394809+00:00"
+  }
+]

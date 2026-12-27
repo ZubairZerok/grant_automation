@@ -1,0 +1,2290 @@
+[
+  {
+    "id": "https://openalex.org/W2026562155",
+    "title": "Effect of concentrate supplementation on growth and reproductive performance of rabbit under rural condition",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v4i2.1296",
+    "citations": 20,
+    "authors": [
+      "MS Hasanat",
+      "ME Hossain",
+      "MP Mostari",
+      "MA Hossain"
+    ],
+    "keywords": [
+      "Crossbreed",
+      "Weaning",
+      "Litter",
+      "Animal science",
+      "Biology",
+      "New Zealand white rabbit",
+      "Body weight",
+      "Completely randomized design",
+      "Weight gain",
+      "Veterinary medicine",
+      "Medicine",
+      "Endocrinology",
+      "Ecology"
+    ],
+    "summary": "This study tested whether adding a fixed daily amount of concentrate feed to the conventional rural feeding system would improve growth and reproductive outcomes in crossbred New Zealand White rabbits. Over a 128-day controlled feeding trial, rabbits receiving 75 g/day concentrate gained weight faster, produced heavier litters, had more kits survive to weaning, and showed lower pre-weaning mortality than rabbits on the conventional diet alone.",
+    "methodology": "A controlled on-farm feeding trial was conducted under rural conditions using 24 crossbred New Zealand White meat-type rabbits (8 males, 16 females), aged about 3.5-4.5 months. Animals were blocked or grouped by live weight and assigned to two dietary treatments in a Completely Randomized Design with four replications per treatment: T1 received the conventional diet and ad libitum local green grasses, while T2 received the same basal feeding plus 75 g concentrate per rabbit per day. The experiment lasted 128 days and measured production and reproductive endpoints including average daily live weight gain, litter weight at birth, litter size at weaning, kit weight at weaning, and kit mortality up to weaning.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely Randomized Design (CRD)",
+        "Treatment mean comparison between two feeding groups",
+        "Analysis of variance (ANOVA), likely one-way ANOVA under CRD",
+        "Significance testing using p-value thresholds (p<0.05, p<0.01)",
+        "Descriptive statistics reported as mean Â± standard error",
+        "Replication-based experimental comparison"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "MSTAT-C",
+        "GenStat",
+        "R",
+        "Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "emmeans",
+        "dplyr",
+        "ggplot2"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques were reported",
+        "Predictive feed optimization models could be applied in follow-on work",
+        "Survival risk prediction for kits using small-farm production records could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "Not used in this study"
+      ],
+      "other_tech": [
+        "Standard concentrate feed formulation and small-livestock performance monitoring",
+        "Manual weighing of rabbits and litters",
+        "Routine farm recordkeeping for reproduction and mortality"
+      ]
+    },
+    "findings": [
+      "Concentrate supplementation increased average daily live weight gain from 5.30 Â± 0.43 g/day in the conventional diet group to 13.02 Â± 0.43 g/day in the supplemented group (p<0.01).",
+      "Supplemented rabbits showed better reproductive performance, including higher litter weight at birth (180.38 Â± 16.37 g vs 137.19 Â± 16.37 g; p<0.05) and larger litter size at weaning (2.37 Â± 0.27 vs 1.37 Â± 0.30; p<0.05).",
+      "Kit performance improved substantially with concentrate feeding, with higher kit weight at weaning (408.12 Â± 3.85 g vs 310.62 Â± 3.56 g; p<0.01) and lower pre-weaning mortality (26.92 Â± 10.7% vs 45.0 Â± 10.07%; p<0.01)."
+    ],
+    "research_gaps": [
+      "The sample size was small (24 rabbits total), limiting statistical power and confidence for broad recommendation across breeds, management systems, and agroecological zones.",
+      "The study tested only a single concentrate dose level (75 g/day), so the economically optimal supplementation rate and feed formulation were not established.",
+      "No cost-benefit analysis, feed conversion ratio, carcass quality assessment, or detailed reproductive physiology data were reported, which limits translation into farm business decisions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A locally formulated rabbit concentrate feed product tailored for rural Bangladeshi households raising meat-type rabbits, optimized for growth, breeding performance, and pre-weaning survival.",
+        "target_customers": "Smallholder rabbit farmers, women's income-generation groups, youth livestock enterprises, and NGO-supported rural livestock projects in Bangladesh",
+        "revenue_model": "Direct sale through feed dealers, cooperatives, agro-vet shops, and NGO procurement contracts; recurring revenue from repeat feed purchases",
+        "tech_stack_needed": "Feed formulation expertise, small feed mill or contract manufacturing, quality control testing, packaging, distribution network, and simple feeding guideline materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A rabbit farm management app that recommends daily feeding schedules, tracks body weight, breeding dates, litter outcomes, and mortality, and estimates the ROI of concentrate supplementation for small farms.",
+        "target_customers": "Emerging commercial rabbit farmers, livestock extension officers, NGOs, and feed companies serving rabbit producers",
+        "revenue_model": "Freemium app with premium subscription for analytics, bundled sales with feed products, and enterprise licensing for NGOs or extension programs",
+        "tech_stack_needed": "Android app, lightweight backend, farmer record database, offline-first data entry, simple analytics engine, Bengali interface, and SMS/WhatsApp reminders",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical training and advisory package on low-cost rabbit feeding, breeding management, and kit survival improvement using evidence-based concentrate supplementation protocols.",
+        "target_customers": "Department of Livestock Services field staff, NGOs, farmer cooperatives, rural training centers, and social enterprises promoting micro-livestock",
+        "revenue_model": "Training fees, institutional contracts, donor-funded program delivery, and certification courses",
+        "tech_stack_needed": "Curriculum development, demonstration farms, printed SOPs, video modules, farm calculators, and extension monitoring tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Feed formulation and production consulting for local feed mills to create rabbit-specific concentrate blends based on local ingredients and price-sensitive rural markets.",
+        "target_customers": "Regional feed manufacturers, agro-input companies, livestock startups, and cooperatives entering rabbit production",
+        "revenue_model": "Formulation consulting fees, pilot project contracts, and royalty or private-label development agreements",
+        "tech_stack_needed": "Nutritional modeling tools, proximate analysis access, formulation software, field trial protocols, and market validation surveys",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rural smallholder households in Bangladesh raising rabbits as a low-land, low-capital meat and income source",
+      "NGOs and development programs promoting women-led and youth-led micro-livestock enterprises for nutrition and livelihoods",
+      "Local feed manufacturers and agro-veterinary retailers seeking niche livestock feed products with repeat purchase potential"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for livestock productivity and feed innovation",
+      "Department of Livestock Services (DLS), Bangladesh, for pilot extension and small-livestock development programs",
+      "IFAD smallholder livestock value-chain funding and rural enterprise development programs in South Asia",
+      "FAO technical cooperation projects on small livestock, nutrition, and rural livelihoods",
+      "World Bank or PKSF livelihood and agribusiness development windows for micro-enterprise and feed market interventions"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the trial result into a standardized rabbit concentrate feed and companion feeding protocol for rural farms, then validate it in multi-location on-farm demonstrations with cost-benefit data. A feed company or NGO partner can commercialize the formulation through agro-dealer networks while bundling training and simple recordkeeping tools to drive adoption and repeat sales.",
+    "bangladesh_context": "Although this paper is about rabbits rather than fisheries, it is highly relevant to Bangladesh's broader rural livestock diversification agenda, where smallholder households need low-space, quick-return animal protein enterprises. The market opportunity is strongest in peri-urban and rural areas where feed access, extension support, and women's household enterprise programs can support adoption of rabbit concentrate products under the country's livestock development framework.",
+    "business_ideas": [
+      "A locally formulated rabbit concentrate feed product tailored for rural Bangladeshi households raising meat-type rabbits, optimized for growth, breeding performance, and pre-weaning survival.",
+      "A rabbit farm management app that recommends daily feeding schedules, tracks body weight, breeding dates, litter outcomes, and mortality, and estimates the ROI of concentrate supplementation for small farms.",
+      "A practical training and advisory package on low-cost rabbit feeding, breeding management, and kit survival improvement using evidence-based concentrate supplementation protocols.",
+      "Feed formulation and production consulting for local feed mills to create rabbit-specific concentrate blends based on local ingredients and price-sensitive rural markets."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:40:55.269889+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2041095246",
+    "title": "Citric acid as feed additive in diet of rabbit- effect on growth performance",
+    "year": 2014,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v12i1.21246",
+    "citations": 11,
+    "authors": [
+      "M.J. Uddin .",
+      "KMS Islam",
+      "Ahmed Shakib Reza",
+      "Rakhi Chowdhury"
+    ],
+    "keywords": [
+      "Citric acid",
+      "Feed conversion ratio",
+      "Dry matter",
+      "Animal science",
+      "Significant difference",
+      "Chemistry",
+      "Growth rate",
+      "Body weight",
+      "Food science",
+      "Biology",
+      "Internal medicine",
+      "Endocrinology",
+      "Mathematics",
+      "Medicine"
+    ],
+    "summary": "This study tested whether adding citric acid to rabbit concentrate feed improves growth performance in young growing rabbits over a 56-day feeding period. Rabbits receiving 0.5-1.5% citric acid showed numerically higher growth rates and better feed conversion, with the best overall response around 1.0-1.5%, although most differences were not statistically significant due to the small sample size.",
+    "methodology": "Controlled feeding trial using 24 growing rabbits aged approximately 4-6 weeks, divided into four dietary treatment groups with 6 animals per group. The concentrate ration was supplemented with 0, 0.5, 1.0, or 1.5% citric acid, while green grass and concentrate were provided ad libitum for 56 days. Performance outcomes included body weight gain, growth rate, dry matter intake, growth velocity, and feed conversion ratio calculated as dry matter intake divided by weight gain.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (likely)",
+        "Group mean comparison across four dietary treatments",
+        "Descriptive statistics for body weight gain, dry matter intake, growth velocity, and feed conversion ratio",
+        "Analysis of variance (ANOVA) likely used to test treatment effects",
+        "Percentage improvement calculations relative to control",
+        "Significance testing using P-values"
+      ],
+      "software_tools": [
+        "SPSS",
+        "MSTAT-C",
+        "SAS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Feed formulation with organic acid supplementation",
+        "Dry matter intake measurement",
+        "Routine live-weight monitoring"
+      ]
+    },
+    "findings": [
+      "Citric acid supplementation produced numerical increases in growth rate of about 5%, 8%, and 12% for the 0.5%, 1.0%, and 1.5% groups, respectively, compared with the control.",
+      "Total dry matter intake declined numerically as citric acid inclusion increased, suggesting possible improvements in feed utilization efficiency rather than higher feed consumption.",
+      "Feed conversion ratio improved numerically by about 6%, 16%, and 8% in the 0.5%, 1.0%, and 1.5% citric acid groups, indicating the strongest practical benefit at roughly 1.0% inclusion despite statistically non-significant differences."
+    ],
+    "research_gaps": [
+      "The sample size was very small (24 rabbits total; 6 per treatment), limiting statistical power and making it difficult to confirm whether observed performance gains are robust.",
+      "The study focused only on short-term growth metrics and did not assess gut health, cecal microbiota, nutrient digestibility, carcass traits, blood biochemistry, mortality, or economic return on feed additive use.",
+      "No dose optimization beyond 1.5% or cost-benefit analysis was reported, so the commercially optimal inclusion rate under farm conditions remains uncertain."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop and sell a rabbit feed acidifier premix based on citric acid, positioned for smallholder and commercial rabbit farms to improve growth and feed efficiency under tropical feeding systems.",
+        "target_customers": "Rabbit feed mills, commercial rabbit farms, and smallholder rabbit producers in Bangladesh and South Asia",
+        "revenue_model": "Product sale through feed distributors, bulk B2B sales to mills, and private-label supply agreements",
+        "tech_stack_needed": "Feed-grade citric acid sourcing, premix formulation capability, quality control lab, packaging line, field performance validation trials, and distributor network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer feed formulation and farm performance optimization services that integrate organic acid supplementation strategies for rabbit enterprises seeking better feed conversion and lower production costs.",
+        "target_customers": "Medium-scale rabbit farms, livestock extension providers, feed manufacturers, and NGO livelihood projects supporting backyard rabbit production",
+        "revenue_model": "Consulting fees, training contracts, ration formulation subscriptions, and paid on-farm trial services",
+        "tech_stack_needed": "Feed formulation software, farm data collection tools, benchmarking dashboards, technician training materials, and performance analytics templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a practical training package for rabbit farmers on low-cost feeding, safe acidifier inclusion, and measurement of feed conversion and growth performance.",
+        "target_customers": "Agricultural extension agencies, livestock NGOs, farmer cooperatives, youth livestock entrepreneurship programs, and vocational training centers",
+        "revenue_model": "Training fees, institutional contracts, donor-funded extension programs, and sale of manuals and starter kits",
+        "tech_stack_needed": "Mobile-friendly training content, printed SOPs, simple growth tracking sheets, demo farm network, and localized language materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a lightweight livestock feed-efficiency tracking platform for rabbit and small livestock producers that recommends additive inclusion rates and calculates ROI from citric acid or other acidifiers.",
+        "target_customers": "Commercial rabbit farms, feed companies, livestock advisors, and development projects digitizing small livestock value chains",
+        "revenue_model": "Subscription, freemium farm app, enterprise dashboard licenses for feed companies, and analytics add-ons",
+        "tech_stack_needed": "Mobile app, cloud database, feed formulation engine, analytics dashboard, ROI calculator, and optional ML-based performance recommendation module",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder rabbit farmers in Bangladesh using low-cost forage plus concentrate feeding systems",
+      "Commercial rabbit farms seeking better feed conversion and faster finishing of growing rabbits",
+      "Feed manufacturers and premix companies targeting niche monogastric livestock additives in South Asia"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for livestock nutrition and feed technology",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied agricultural technology validation and scaling",
+      "USAID Feed the Future or similar livestock value-chain programs supporting smallholder productivity and private-sector input delivery"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the experimental finding into a standardized citric-acid feed premix for growing rabbits, then validate the best inclusion rate through larger commercial farm trials with cost-per-kg gain and safety data. Once performance and ROI are proven, the product can be distributed via feed mills, agro-vet dealers, and livestock extension channels.",
+    "bangladesh_context": "Although this paper is on rabbits rather than fisheries, it is highly relevant to Bangladesh's broader livestock feed market, where low-cost, locally distributable feed additives can improve productivity for smallholders. Bangladesh offers a practical commercialization environment through agricultural universities, feed manufacturers, and extension networks, but product claims would benefit from larger local validation trials and clear labeling compliance for feed additives.",
+    "business_ideas": [
+      "Develop and sell a rabbit feed acidifier premix based on citric acid, positioned for smallholder and commercial rabbit farms to improve growth and feed efficiency under tropical feeding systems.",
+      "Offer feed formulation and farm performance optimization services that integrate organic acid supplementation strategies for rabbit enterprises seeking better feed conversion and lower production costs.",
+      "Create a practical training package for rabbit farmers on low-cost feeding, safe acidifier inclusion, and measurement of feed conversion and growth performance.",
+      "Build a lightweight livestock feed-efficiency tracking platform for rabbit and small livestock producers that recommends additive inclusion rates and calculates ROI from citric acid or other acidifiers."
+    ],
+    "saas_ideas": [
+      "Build a lightweight livestock feed-efficiency tracking platform for rabbit and small livestock producers that recommends additive inclusion rates and calculates ROI from citric acid or other acidifiers."
+    ],
+    "processed_at": "2026-06-03T16:41:25.544800+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2053267896",
+    "title": "Response of growing rabbits to different levels of dietary citric acid",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v39i1-2.9685",
+    "citations": 9,
+    "authors": [
+      "MR Debi",
+      "KMS Islam",
+      "MA Akbar",
+      "B Ullha",
+      "SK Das"
+    ],
+    "keywords": [
+      "Citric acid",
+      "Feed conversion ratio",
+      "Dry matter",
+      "Chemistry",
+      "Animal science",
+      "Body weight",
+      "Feces",
+      "Significant difference",
+      "Food science",
+      "Biology",
+      "Endocrinology",
+      "Internal medicine",
+      "Medicine"
+    ],
+    "summary": "This controlled feeding trial tested whether adding citric acid to rabbit diets improves growth, nutrient use, and immune-related blood parameters in young New Zealand White rabbits over 56 days. The study found that citric acid improved body weight gain, dry matter intake, and digestibility up to an apparent optimum around 2% inclusion, while 2.5% did not sustain growth gains; lymphocyte counts increased at the highest citric acid level, suggesting some immune stimulation.",
+    "methodology": "The study used a controlled animal feeding experiment with 36 one-month-old New Zealand White rabbits (initial weight about 370-390 g) allocated to 6 dietary treatments, 6 rabbits per treatment, for 56 days. Treatments consisted of a basal diet with 0, 0.5, 1.0, 1.5, 2.0, and 2.5% citric acid inclusion, with green grass offered ad libitum. Researchers measured growth performance (body weight gain), dry matter intake, feed conversion ratio, nutrient digestibility (dry matter, crude protein, ether extract, crude fiber, nitrogen-free extract), feed and fecal acidity, and immune status using lymphocyte counts. The design is consistent with a completely randomized controlled feeding trial in animal nutrition.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (treatment means for growth, intake, digestibility, and lymphocyte values)",
+        "One-way ANOVA across six dietary citric acid levels",
+        "Post hoc mean comparison test for significant treatment differences (likely LSD or Duncan's Multiple Range Test, common in animal nutrition studies)",
+        "Significance testing using P<0.05 threshold",
+        "Dose-response interpretation based on treatment-level comparisons",
+        "Feed conversion ratio calculation",
+        "Apparent nutrient digestibility coefficient calculations"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "MSTAT-C",
+        "Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques were reported",
+        "Applicable future techniques: dose-optimization modeling",
+        "Applicable future techniques: response surface modeling",
+        "Applicable future techniques: predictive feed formulation using regression or random forest"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Proximate feed analysis for dry matter, crude protein, ether extract, crude fiber, and nitrogen-free extract",
+        "Hematological differential count for lymphocytes",
+        "Feed and fecal acidity measurement"
+      ]
+    },
+    "findings": [
+      "Body weight gain increased with citric acid supplementation up to 2.0%, with the highest gain at 2.0% citric acid (about 911 g total gain), indicating this was the best-performing inclusion level among treatments.",
+      "Citric acid supplementation improved dry matter intake and apparent digestibility of dry matter, crude protein, and ether extract, but did not significantly affect crude fiber digestibility, nitrogen-free extract digestibility, feed conversion ratio, or feed/fecal acidity.",
+      "The highest lymphocyte count was observed at 2.5% citric acid, approximately 17% above control, suggesting possible immune stimulation, although the highest immune-related response did not coincide with the best growth response."
+    ],
+    "research_gaps": [
+      "The sample size was small (6 rabbits per treatment), limiting statistical power and confidence in dose-response precision, especially for immune outcomes.",
+      "The study duration was only 56 days and did not assess long-term health, reproduction, carcass quality, meat quality, gut histology, or economic return per kilogram gain.",
+      "Mechanisms were not investigated; there was no microbiome analysis, gut pH mapping across digestive segments, mineral bioavailability assessment, or pathogen challenge testing to explain how citric acid improved digestibility and immunity."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a rabbit feed acidifier premix standardized to deliver approximately 2% dietary citric acid, marketed as a growth and digestibility enhancer for small and medium commercial rabbit farms.",
+        "target_customers": "Commercial rabbit farms, feed mills producing rabbit pellets, livestock input dealers, and peri-urban meat rabbit producers in Bangladesh and South Asia",
+        "revenue_model": "Premix product sales through distributors and direct B2B contracts with feed mills",
+        "tech_stack_needed": "Feed formulation expertise, citric acid sourcing, premix manufacturing, quality control testing, packaging, on-farm performance validation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer precision feed formulation and acidifier inclusion consulting for rabbit producers to optimize growth performance, feed digestibility, and feed cost efficiency using farm-specific diets.",
+        "target_customers": "Rabbit farms, emerging livestock entrepreneurs, university farms, NGO-supported livestock projects",
+        "revenue_model": "Consulting fees, formulation subscriptions, training contracts",
+        "tech_stack_needed": "Nutritional modeling software, farm data collection templates, extension materials, laboratory partnerships for feed analysis",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a practical training package for rabbit farmers on acidified feeding strategies, nutrient digestibility, and immune-supportive feeding management using locally available feed resources.",
+        "target_customers": "Smallholder rabbit farmers, agricultural extension agencies, NGOs, vocational livestock training centers",
+        "revenue_model": "Training fees, institutional contracts, sponsored extension programs",
+        "tech_stack_needed": "Printed manuals, mobile learning content, demo farm protocols, basic ration calculator",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a livestock ration optimization tool that recommends citric acid inclusion rates and predicts growth, digestibility, and cost outcomes for rabbits under different feed ingredient scenarios.",
+        "target_customers": "Feed mills, commercial rabbit farms, livestock consultants, research farms",
+        "revenue_model": "Subscription licensing, enterprise plans, premium analytics modules",
+        "tech_stack_needed": "Web app, nutrient database, optimization engine, regression models, dashboard, farm data integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial rabbit producers seeking higher growth rates and better feed efficiency in meat rabbit production",
+      "Animal feed manufacturers and premix companies serving rabbit, goat, and small livestock markets in Bangladesh",
+      "Agricultural extension programs, NGOs, and development projects promoting low-cost livestock enterprise development for rural households"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for livestock nutrition and feed innovation",
+      "Krishi Gobeshona Foundation (KGF) funding for applied agricultural technology commercialization in Bangladesh",
+      "FAO and IFAD livestock value-chain support programs focused on smallholder nutrition, productivity, and rural enterprise development"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the finding into a standardized citric-acid feed premix or pre-acidified rabbit concentrate formulated around the 2% inclusion level, then validate performance and cost-benefit in farm trials with local feed ingredients. If on-farm trials confirm gains, the product can be sold through feed mills and livestock input dealers with extension-backed training for proper dosing.",
+    "bangladesh_context": "Although this paper is on rabbits rather than fisheries, the underlying concept of organic acid supplementation is highly relevant to Bangladesh's broader livestock and feed industries, where low-cost performance enhancers are attractive to smallholders and commercial producers. Bangladesh has growing interest in safer non-antibiotic feed additives, creating a market opportunity for locally manufactured acidifier premixes under feed quality oversight by national agricultural and livestock authorities.",
+    "business_ideas": [
+      "Develop a rabbit feed acidifier premix standardized to deliver approximately 2% dietary citric acid, marketed as a growth and digestibility enhancer for small and medium commercial rabbit farms.",
+      "Offer precision feed formulation and acidifier inclusion consulting for rabbit producers to optimize growth performance, feed digestibility, and feed cost efficiency using farm-specific diets.",
+      "Create a practical training package for rabbit farmers on acidified feeding strategies, nutrient digestibility, and immune-supportive feeding management using locally available feed resources.",
+      "Build a livestock ration optimization tool that recommends citric acid inclusion rates and predicts growth, digestibility, and cost outcomes for rabbits under different feed ingredient scenarios."
+    ],
+    "saas_ideas": [
+      "Build a livestock ration optimization tool that recommends citric acid inclusion rates and predicts growth, digestibility, and cost outcomes for rabbits under different feed ingredient scenarios."
+    ],
+    "processed_at": "2026-06-03T16:42:02.948439+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2068979794",
+    "title": "Effect of methionine supplementation on the growth performance of rabbit",
+    "year": 2013,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v42i1.15777",
+    "citations": 9,
+    "authors": [
+      "Shamima Yesmin",
+      "ME Uddin",
+      "Rakhi Chacrabati",
+      "Mohammad Al-Mamun"
+    ],
+    "keywords": [
+      "Methionine",
+      "Animal science",
+      "Completely randomized design",
+      "Feed conversion ratio",
+      "Body weight",
+      "Crossbreed",
+      "Biology",
+      "Nutrient",
+      "Biochemistry",
+      "Endocrinology",
+      "Amino acid",
+      "Ecology"
+    ],
+    "summary": "This study tested whether adding synthetic methionine to the diets of growing crossbred New Zealand White rabbits improves feed use, nutrient digestibility, and growth. In a 56-day feeding trial, methionine supplementation increased concentrate and dry matter intake, improved digestibility of several nutrients, enhanced body weight gain, and lowered feed conversion ratio, with 0.25% supplementation producing the best overall performance.",
+    "methodology": "A controlled animal feeding trial was conducted using 16 weaned crossbred New Zealand White growing rabbits aged about 30-35 days. Animals were assigned to four dietary treatments in a Completely Randomized Design with four rabbits per treatment: 0.0% methionine (control), 0.15%, 0.25%, and 0.35% methionine supplementation. All rabbits received a basal diet of green grass (dhal grass) plus concentrate mixture ad libitum for 56 days. Researchers measured green grass intake, concentrate intake, dry matter intake, body weight gain over time, feed conversion ratio, and apparent nutrient digestibility including dry matter, crude protein, nitrogen-free extract, ether extract, and crude fiber.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely Randomized Design (CRD)",
+        "One-way analysis of variance (ANOVA) across four methionine supplementation levels",
+        "Comparison of treatment means using post-hoc multiple comparison procedures likely LSD or DMRT",
+        "Descriptive statistics for intake, digestibility, body weight gain, and feed conversion ratio",
+        "Significance testing using p-values (p<0.05 and p<0.01)",
+        "Calculation of apparent nutrient digestibility coefficients",
+        "Feed conversion ratio calculation",
+        "Cumulative, daily, and weekly growth performance calculations"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "MSTAT-C",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "emmeans",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques were reported",
+        "Dose-response optimization modeling could be applied in future",
+        "Predictive feed formulation models could be applicable for commercial scaling"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable to this controlled feeding experiment"
+      ],
+      "other_tech": [
+        "Animal feeding trial infrastructure",
+        "Feed formulation and supplementation protocols",
+        "Proximate analysis for nutrient digestibility assessment",
+        "Routine weighing and feed intake measurement"
+      ]
+    },
+    "findings": [
+      "Methionine supplementation significantly increased concentrate intake and dry matter intake compared with the control, while green grass intake was not significantly affected.",
+      "Growth performance improved with methionine supplementation, including higher final body weight and greater daily, weekly, and cumulative body weight gain.",
+      "Digestibility of dry matter, crude protein, nitrogen-free extract, and ether extract improved significantly, and feed conversion ratio decreased, with the 0.25% methionine treatment showing the best overall performance."
+    ],
+    "research_gaps": [
+      "The sample size was very small (16 rabbits total), limiting statistical power and confidence in defining the exact optimal methionine dose.",
+      "The study was short-term and focused on growth only; it did not assess carcass traits, reproductive performance, health outcomes, mortality, economics, or long-term safety of supplementation.",
+      "No cost-benefit analysis, amino acid balance evaluation, or comparison across breeds, production systems, or locally available feed ingredients was provided, which limits immediate farm-scale adoption guidance."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A rabbit grower premix containing optimized methionine inclusion at approximately 0.25% for smallholder and commercial rabbit farms, marketed as a performance-enhancing feed additive that improves growth and feed efficiency.",
+        "target_customers": "Rabbit feed mills, commercial rabbit farms, peri-urban meat rabbit producers, and livestock input dealers in Bangladesh",
+        "revenue_model": "Product sale through feed distributors, dealer margins, and bulk supply contracts with feed manufacturers",
+        "tech_stack_needed": "Feed formulation expertise, premix manufacturing, quality control testing, packaging, dealer distribution network, and farm performance validation trials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A feed optimization advisory service for rabbit producers that reformulates rations using amino acid balancing to reduce feed conversion ratio and increase growth using local feed resources.",
+        "target_customers": "Mid-size rabbit farms, integrated livestock enterprises, development NGOs promoting micro-livestock, and feed mills entering the rabbit nutrition segment",
+        "revenue_model": "Consulting fees, farm subscription packages, and paid ration formulation services",
+        "tech_stack_needed": "Nutrient formulation software, farm data collection templates, laboratory feed testing partnerships, and benchmarking dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A livestock ration formulation platform for rabbits and other small livestock that recommends methionine-adjusted diets based on age, growth target, feed ingredient prices, and local availability.",
+        "target_customers": "Feed manufacturers, veterinary nutrition consultants, producer cooperatives, and progressive rabbit farms in South Asia",
+        "revenue_model": "Subscription licensing, enterprise accounts for feed mills, and premium analytics modules",
+        "tech_stack_needed": "Web application, nutrient requirement database, least-cost formulation engine, price database integration, analytics dashboard, and optional mobile interface",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical training package on rabbit nutrition and amino acid supplementation for extension workers and farmer groups, using methionine supplementation as a case-based productivity intervention.",
+        "target_customers": "Government livestock extension departments, NGOs, youth entrepreneurship programs, and rural training institutes",
+        "revenue_model": "Training fees, institutional contracts, donor-funded capacity building, and certification programs",
+        "tech_stack_needed": "Training curriculum, demonstration farms, print and digital modules, performance calculators, and extension monitoring tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and semi-commercial rabbit farmers in Bangladesh seeking faster growth and better feed efficiency",
+      "Feed mills and premix manufacturers looking to develop species-specific rabbit feed products",
+      "Livestock extension agencies, NGOs, and rural enterprise programs promoting low-cost animal protein production through rabbit farming"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative research and pilot feed development programs",
+      "Krishi Gobeshona Foundation (KGF) grants for livestock productivity and feed innovation in Bangladesh",
+      "IFAD or FAO smallholder livestock value-chain development programs supporting nutrition, feed efficiency, and rural enterprise"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to validate the 0.25% methionine dose in larger farm trials across Bangladeshi rabbit production systems, then launch a standardized rabbit feed premix or complete grower feed through local feed mills. Performance data paired with a simple ration advisory tool would help convert experimental results into a marketable nutrition product and service bundle.",
+    "bangladesh_context": "Although this paper is on rabbits rather than fisheries, it is highly relevant to Bangladesh's broader animal protein and feed sector because smallholder producers need low-cost, efficient livestock systems and locally adapted feed solutions. Bangladesh has a growing market opportunity for specialized premixes and compound feeds, and methionine-based rabbit nutrition products could fit within the same regulatory and distribution channels used for poultry and livestock feed additives.",
+    "business_ideas": [
+      "A rabbit grower premix containing optimized methionine inclusion at approximately 0.25% for smallholder and commercial rabbit farms, marketed as a performance-enhancing feed additive that improves growth and feed efficiency.",
+      "A feed optimization advisory service for rabbit producers that reformulates rations using amino acid balancing to reduce feed conversion ratio and increase growth using local feed resources.",
+      "A livestock ration formulation platform for rabbits and other small livestock that recommends methionine-adjusted diets based on age, growth target, feed ingredient prices, and local availability.",
+      "A practical training package on rabbit nutrition and amino acid supplementation for extension workers and farmer groups, using methionine supplementation as a case-based productivity intervention."
+    ],
+    "saas_ideas": [
+      "A livestock ration formulation platform for rabbits and other small livestock that recommends methionine-adjusted diets based on age, growth target, feed ingredient prices, and local availability."
+    ],
+    "processed_at": "2026-06-03T16:42:39.273223+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1978267060",
+    "title": "Utilization Of &lt;i&gt;Leucaena&lt;/i&gt; And &lt;i&gt;Sesbania&lt;/i&gt; Leaf Meals As Protein Supplements In Broiler Ration",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v38i1-2.9921",
+    "citations": 7,
+    "authors": [
+      "MKA Khan",
+      "MA Akbar",
+      "ABM Khaleduzzaman",
+      "MM Rahman"
+    ],
+    "keywords": [
+      "Leucaena",
+      "Sesbania",
+      "Broiler",
+      "Biology",
+      "Meal",
+      "Fish meal",
+      "Animal science",
+      "Feed conversion ratio",
+      "Leucaena leucocephala",
+      "Agronomy",
+      "Body weight",
+      "Food science",
+      "Fish <Actinopterygii>",
+      "Fishery"
+    ],
+    "summary": "This study evaluated whether protein from fish meal in broiler diets could be partially replaced with leaf meals from Leucaena and Sesbania without harming growth or profitability. In a controlled feeding trial with ISA Vedette broilers, replacing 5% of fish-meal crude protein with either leaf meal, or a 50:50 combination, did not cause deleterious effects; Sesbania leaf meal performed slightly better than Leucaena or the mixture in live-weight gain and dressing-return economics.",
+    "methodology": "Controlled poultry feeding trial using 120 two-week-old ISA Vedette broiler chicks randomly assigned to four dietary treatments with three replications per treatment and 10 birds per replicate. Treatment A was the fish-meal control, Treatment B replaced 5% of fish-meal crude protein with Leucaena leaf meal, Treatment C replaced 5% with Sesbania leaf meal, and Treatment D replaced 2.5% with Leucaena plus 2.5% with Sesbania. Birds were raised under standard broiler management, and performance was assessed through growth/body weight gain, likely feed intake and feed conversion, dressing yield, and profit per kg live weight gain and per kg dressed yield.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (CRD)",
+        "Treatment mean comparison across four diets",
+        "Replicated feeding trial analysis",
+        "Analysis of variance (one-way ANOVA) likely used for body weight gain, feed conversion, and dressing yield",
+        "Descriptive statistics (means, likely standard errors)",
+        "Partial budget/economic return analysis for profit per kg live weight gain and dressing yield"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "SAS",
+        "MSTAT-C"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "dplyr",
+        "ggplot2",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study; future ration optimization could use linear programming or machine-learning-based feed formulation"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Proximate feed formulation/nutrient balancing based on crude protein replacement",
+        "Standard carcass/dressing assessment in broilers"
+      ]
+    },
+    "findings": [
+      "Leucaena and Sesbania leaf meals could replace 5% of fish-meal crude protein in broiler rations without negative effects on performance.",
+      "Sesbania leaf meal at the 5% crude-protein replacement level was slightly superior to Leucaena leaf meal or the Leucaena-Sesbania mixture in broiler performance and profit metrics.",
+      "Partial substitution of imported or costlier fish meal with locally available tree/shrub leaf meals appears technically feasible for broiler production under the tested conditions."
+    ],
+    "research_gaps": [
+      "The study only tested a low replacement level (5% crude-protein replacement from fish meal), so the upper safe and economically optimal inclusion limits remain unclear.",
+      "The abstract does not report statistical significance levels, variance measures, mortality, feed intake details, or anti-nutritional factor management such as mimosine in Leucaena.",
+      "No assessment was made of meat quality, nutrient digestibility, long-term bird health, processing methods for leaf meal, or on-farm adoption economics under commercial Bangladeshi conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial broiler feed premix or complete feed line using standardized Sesbania and/or Leucaena leaf meal as a partial fish-meal replacement for cost-sensitive poultry producers in Bangladesh.",
+        "target_customers": "Small and medium commercial broiler farms, regional feed mills, contract growers, and agro-dealers in Bangladesh",
+        "revenue_model": "Product sales through feed mills and dealer networks; margin on branded low-cost feed formulations",
+        "tech_stack_needed": "Leaf biomass sourcing network, drying and milling equipment, nutrient testing lab, formulation software, quality-control protocols for anti-nutritional factors",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Feed-formulation advisory service that helps poultry farms and local feed mills reduce fish-meal dependence by incorporating validated non-conventional protein ingredients such as Sesbania and Leucaena.",
+        "target_customers": "Independent feed mills, integrated poultry companies, NGO livestock programs, and commercial broiler farmers",
+        "revenue_model": "Consulting fees, formulation contracts, training packages, and annual technical support retainers",
+        "tech_stack_needed": "Ration formulation software, proximate analysis capability, feed ingredient database, field performance benchmarking tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and feed-mill training program on cultivating, processing, detoxifying where needed, and using tree leaf meals safely in broiler diets.",
+        "target_customers": "Department of Livestock Services extension networks, NGOs, poultry cooperatives, and rural youth agripreneurs",
+        "revenue_model": "Per-trainee fees, institutional training contracts, donor-funded extension packages",
+        "tech_stack_needed": "Training curriculum, demonstration plots, mobile learning content, SOPs for leaf meal processing and storage",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Least-cost poultry ration optimization platform incorporating local unconventional feed ingredients, ingredient prices, nutrient profiles, and substitution limits for Bangladeshi conditions.",
+        "target_customers": "Feed mills, poultry integrators, nutrition consultants, and larger broiler farms",
+        "revenue_model": "Subscription tiers, enterprise licenses, premium formulation analytics, and API access for feed companies",
+        "tech_stack_needed": "Web app, nutrient and price database, optimization engine, user dashboard, mobile access, cloud hosting",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi broiler farmers facing high feed costs and volatile fish-meal prices",
+      "Local and regional poultry feed manufacturers seeking lower-cost protein alternatives",
+      "Livestock extension agencies, NGOs, and development programs promoting locally sourced feed resources"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Krishi Gobeshona Foundation (KGF) applied agricultural innovation funding",
+      "USAID Feed the Future livestock and market-systems programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to validate Sesbania- and Leucaena-based formulations at commercial farm scale, standardize leaf meal processing and nutrient specifications, and launch a low-cost broiler feed or concentrate through existing Bangladeshi feed mills. Pairing the product with formulation support and farmer training would reduce adoption risk and improve repeat sales.",
+    "bangladesh_context": "Bangladesh's poultry sector is highly sensitive to feed cost, and partial replacement of fish meal with locally grown leaf meals could reduce dependence on expensive conventional protein ingredients while creating rural input supply chains. Commercialization fits Bangladesh's need for lower-cost livestock feeds, though quality control, nutrient standardization, and extension support would be essential for market acceptance.",
+    "business_ideas": [
+      "Commercial broiler feed premix or complete feed line using standardized Sesbania and/or Leucaena leaf meal as a partial fish-meal replacement for cost-sensitive poultry producers in Bangladesh.",
+      "Feed-formulation advisory service that helps poultry farms and local feed mills reduce fish-meal dependence by incorporating validated non-conventional protein ingredients such as Sesbania and Leucaena.",
+      "Farmer and feed-mill training program on cultivating, processing, detoxifying where needed, and using tree leaf meals safely in broiler diets.",
+      "Least-cost poultry ration optimization platform incorporating local unconventional feed ingredients, ingredient prices, nutrient profiles, and substitution limits for Bangladeshi conditions."
+    ],
+    "saas_ideas": [
+      "Least-cost poultry ration optimization platform incorporating local unconventional feed ingredients, ingredient prices, nutrient profiles, and substitution limits for Bangladeshi conditions."
+    ],
+    "processed_at": "2026-06-03T16:43:10.935179+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3123745288",
+    "title": "Effects of Imidacloprid-Contaminated Feed Exposure on Hematological Parameters in Adult Rabbits (Oryctolagus Cuniculus)",
+    "year": 2020,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v7i3.51363",
+    "citations": 6,
+    "authors": [
+      "Md. Alamgir Kobir",
+      "Latifa Akther",
+      "Imam Hasan",
+      "Md. Ahosanul Haque Shahid",
+      "Ziaul Haque",
+      "Mohammad Rabiul Karim"
+    ],
+    "keywords": [
+      "Imidacloprid",
+      "Pesticide",
+      "Animal science",
+      "Biology",
+      "Toxicology",
+      "Toxicity",
+      "Chemistry",
+      "Agronomy"
+    ],
+    "summary": "This study evaluated whether vegetables and green grass contaminated with the neonicotinoid pesticide imidacloprid alter blood parameters in adult rabbits after short-term dietary exposure. Over a 15-day feeding trial, red-cell indices remained largely unchanged, but exposed rabbits showed reduced neutrophil and eosinophil percentages and increased lymphocyte percentages, with stronger lymphocyte elevation in animals fed unwashed contaminated feed, indicating that pesticide residues on fodder can disrupt immune-related hematological homeostasis.",
+    "methodology": "Controlled in vivo toxicology feeding trial using 15 adult rabbits divided into three groups: control (standard fresh vegetables and green grass), washed pesticide-exposed feed, and unwashed pesticide-exposed feed. Feed was contaminated by spraying vegetables and green grass with Bildor® imidacloprid solution at 0.5 mL/L water (reported as 100 mg active ingredient), then offered once daily on alternate days for 15 days. Blood was collected after the exposure period and analyzed for hematological endpoints including total erythrocyte count, packed cell volume, hemoglobin, and differential leukocyte counts (neutrophils, eosinophils, lymphocytes), comparing treatment groups to assess subacute dietary residue toxicity.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (group means and likely standard error/standard deviation)",
+        "One-way comparison of means across three groups",
+        "Likely one-way ANOVA for hematological endpoints",
+        "Likely post hoc pairwise mean comparison between control, washed-feed, and unwashed-feed groups",
+        "Significance testing using p-value threshold (likely p<0.05)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "car",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Applicable future technique: anomaly detection for livestock blood biomarker screening",
+        "Applicable future technique: supervised classification to predict pesticide exposure from hematology panels"
+      ],
+      "gis_remote_sensing": [
+        "Not used",
+        "No spatial analysis or remote sensing component"
+      ],
+      "other_tech": [
+        "Manual or automated hematology cell counting",
+        "Differential leukocyte microscopy",
+        "Controlled pesticide feed preparation using commercial formulation"
+      ]
+    },
+    "findings": [
+      "Total erythrocyte count, packed cell volume, and hemoglobin did not change significantly after short-term imidacloprid-contaminated feed exposure, suggesting limited acute effect on red-cell indices at the tested exposure regime.",
+      "Neutrophil and eosinophil percentages decreased significantly in pesticide-exposed rabbits relative to controls, indicating immunological or inflammatory disruption linked to dietary pesticide residues.",
+      "Lymphocyte percentage increased significantly in exposed rabbits, and lymphocyte counts were higher in the unwashed-feed group than the washed-feed group, implying that washing fodder reduces but does not necessarily eliminate residue-related hematological effects."
+    ],
+    "research_gaps": [
+      "Small sample size (n=15) limits statistical power and makes dose-response inference weak, especially for biologically variable blood parameters.",
+      "Exposure duration was short (15 days) and focused only on hematology; no residue quantification, organ histopathology, serum biochemistry, reproductive outcomes, or recovery assessment were included.",
+      "The study used sprayed feed rather than analytically verified dietary residue concentrations, so actual imidacloprid intake, degradation after washing, and relevance to field exposure levels remain uncertain."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost veterinary hematology screening kit and interpretation service for detecting probable pesticide-residue exposure in small livestock based on leukocyte pattern shifts, targeted to rabbit, goat, and backyard poultry producers.",
+        "target_customers": "Commercial rabbit farms, small ruminant farmers, veterinary clinics, livestock extension services, feed safety programs in Bangladesh and South Asia",
+        "revenue_model": "Per-test kit sales plus optional lab interpretation fee or annual clinic subscription",
+        "tech_stack_needed": "Portable blood analyzer or smear kit, reagent consumables, reference algorithm for exposure-risk scoring, mobile reporting interface, cloud database",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A farm biosecurity and produce-washing advisory app that helps livestock farmers estimate safe waiting periods after pesticide application and provides washing/handling protocols for fodder and vegetable by-products fed to animals.",
+        "target_customers": "Smallholder livestock farmers, commercial fodder suppliers, agricultural extension officers, agro-input dealers",
+        "revenue_model": "Freemium mobile app, B2B licensing to extension agencies, sponsored integrations with agri-input firms",
+        "tech_stack_needed": "Mobile app, pesticide database, rule-based risk engine, local language UX, optional SMS alerts, analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Residue-risk auditing service for farms and feed chains that evaluates pesticide handling practices, fodder sourcing, and livestock health indicators to reduce subclinical toxicity and compliance risk.",
+        "target_customers": "Commercial livestock farms, integrated vegetable-livestock operations, NGOs running safe food programs, agribusiness exporters",
+        "revenue_model": "Consulting fee, annual compliance contracts, training packages",
+        "tech_stack_needed": "Field sampling protocols, lab partnerships for residue testing, digital audit tools, reporting templates, training modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A certified low-residue green fodder product line produced under controlled pesticide-withdrawal and washing protocols for sensitive livestock and breeding animals.",
+        "target_customers": "Rabbit breeders, dairy goat farms, research animal facilities, premium livestock producers",
+        "revenue_model": "Product sales at premium margin via contract farming or distributor network",
+        "tech_stack_needed": "Supply-chain QA system, residue testing workflow, traceability labels, farm SOPs, cold-chain/light logistics if needed",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rabbit farmers and breeders seeking to reduce unexplained immune stress and mortality in intensive or semi-intensive systems",
+      "Veterinary diagnostic laboratories and clinics serving small livestock and mixed farms exposed to crop pesticide runoff or treated fodder",
+      "Government livestock extension agencies, NGOs, and safe-food programs focused on pesticide risk reduction in integrated farming systems"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants on food safety and livestock health",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied agriculture and livestock innovation",
+      "FAO technical cooperation or food safety projects focused on pesticide management and One Health",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity programs where residue-risk tools improve farmer resilience",
+      "World Bank or IFC agrifood safety and traceability innovation windows in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to validate the leukocyte signature of pesticide-exposed animals in larger multi-species field studies, then convert that biomarker pattern into a low-cost veterinary screening kit or clinic decision-support tool linked to farm management recommendations. Pairing diagnostics with a fodder-washing and pesticide-withdrawal advisory service creates a practical product-service bundle with immediate farm value.",
+    "bangladesh_context": "In Bangladesh, where vegetables, roadside grasses, and crop residues are often fed directly to livestock and pesticide stewardship can be inconsistent, this research is highly relevant to feed safety and animal health. It also has crossover value for fisheries and aquaculture because agricultural pesticide runoff and feed-chain contamination are growing regulatory and market concerns in integrated farming systems and export-oriented safe-food supply chains.",
+    "business_ideas": [
+      "A low-cost veterinary hematology screening kit and interpretation service for detecting probable pesticide-residue exposure in small livestock based on leukocyte pattern shifts, targeted to rabbit, goat, and backyard poultry producers.",
+      "A farm biosecurity and produce-washing advisory app that helps livestock farmers estimate safe waiting periods after pesticide application and provides washing/handling protocols for fodder and vegetable by-products fed to animals.",
+      "Residue-risk auditing service for farms and feed chains that evaluates pesticide handling practices, fodder sourcing, and livestock health indicators to reduce subclinical toxicity and compliance risk.",
+      "A certified low-residue green fodder product line produced under controlled pesticide-withdrawal and washing protocols for sensitive livestock and breeding animals."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:43:43.565778+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3010186275",
+    "title": "Efficacy Study of Garlic Leaf on Feed Utilization and Growth Performances of Rabbits",
+    "year": 2020,
+    "journal": "Acta Scientifci Nutritional Health",
+    "doi": "https://doi.org/10.31080/asnh.2020.04.0597",
+    "citations": 4,
+    "authors": [
+      "Md Kauser Hossian",
+      "Md. Younus Ali",
+      "Md. Kamruzzaman",
+      "Md. Jasimuddin Khan"
+    ],
+    "keywords": [
+      "Biology",
+      "Animal science",
+      "Biotechnology"
+    ],
+    "summary": "This study likely evaluated whether incorporating garlic leaf into rabbit diets improves feed utilization efficiency and growth performance under farm-relevant conditions in Bangladesh. The probable finding is that garlic leaf, used as a low-cost phytogenic feed additive or forage ingredient, can enhance weight gain and feed conversion while offering a locally available strategy to increase rabbit meat production and help address animal protein shortages.",
+    "methodology": "The research was most likely a controlled feeding trial using growing rabbits assigned to multiple dietary treatment groups containing different inclusion levels of garlic leaf in the ration, alongside a control diet. Rabbits were probably monitored over several weeks for feed intake, body weight gain, feed conversion ratio, and possibly survival or health status, with proximate feed formulation and routine farm-animal performance measurements used to compare dietary effects.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (likely)",
+        "Descriptive statistics (mean, standard deviation or standard error)",
+        "One-way ANOVA to compare treatment means across garlic leaf inclusion levels",
+        "Post-hoc mean separation test such as Duncan's Multiple Range Test or Tukey HSD",
+        "Feed conversion ratio calculation",
+        "Body weight gain and average daily gain calculations",
+        "Percent improvement over control",
+        "Possibly cost-benefit or feed cost per kg gain comparison"
+      ],
+      "software_tools": [
+        "SPSS",
+        "MSTAT-C",
+        "SAS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques were likely used in the original study",
+        "Potential future use: regression-based feed optimization",
+        "Potential future use: predictive modeling for growth response by inclusion level"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable for this study"
+      ],
+      "other_tech": [
+        "Feed proximate analysis",
+        "Livestock weighing scale",
+        "Standard rabbit feeding and housing systems",
+        "Possibly laboratory nutrient composition testing of garlic leaf meal"
+      ]
+    },
+    "findings": [
+      "Garlic leaf supplementation likely improved rabbit growth performance relative to the control diet, especially in body weight gain and average daily gain.",
+      "Feed utilization was likely better in garlic-leaf-fed groups, suggesting improved feed conversion efficiency and potential digestive or antimicrobial benefits of phytogenic compounds in garlic.",
+      "The study supports garlic leaf as a low-cost, locally available feed ingredient or additive for rabbit production in Bangladesh, with potential to reduce feeding cost and support small-scale meat production."
+    ],
+    "research_gaps": [
+      "The abstract provides no sample size, treatment structure, inclusion rates, or trial duration, limiting reproducibility and confidence in effect size.",
+      "The study appears focused on short-term growth and feed use, with little or no evidence on carcass quality, meat safety, reproductive performance, or long-term health impacts.",
+      "Economic analysis, nutrient characterization of garlic leaf, and validation under commercial rabbit farm conditions in different regions of Bangladesh are likely insufficient or absent."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial rabbit feed premix or pellet containing standardized garlic leaf meal targeted at smallholder and semi-commercial rabbit producers in Bangladesh to improve growth and feed efficiency at low cost.",
+        "target_customers": "Rabbit farmers in Bangladesh, livestock feed mills, youth livestock entrepreneurs, NGO-supported rural livestock projects",
+        "revenue_model": "Product sale through feed dealers, direct farm sales, and B2B supply to feed manufacturers",
+        "tech_stack_needed": "Feed formulation software, pelletizing/processing line, raw material drying and milling equipment, quality control lab for nutrient and phytochemical standardization, distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Feed optimization and farm advisory service for rabbit enterprises using locally available botanical feed additives such as garlic leaf, with ration formulation and performance benchmarking.",
+        "target_customers": "Emerging commercial rabbit farms, agricultural extension projects, NGOs, vocational livestock training centers",
+        "revenue_model": "Consulting fee, training contracts, farm subscription packages",
+        "tech_stack_needed": "Ration formulation tools, farm data collection templates, mobile advisory dashboard, simple analytics for growth and feed efficiency tracking",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Practical training package for rural households and youth entrepreneurs on rabbit production using low-cost herbal feed resources including garlic leaf, linked to income generation and nutrition programs.",
+        "target_customers": "NGOs, government livestock extension offices, women-led rural cooperatives, youth entrepreneurship programs",
+        "revenue_model": "Per-training fee, donor-funded contracts, certification course fees",
+        "tech_stack_needed": "Training curriculum, demonstration farms, mobile learning content, printed feed formulation guides",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder rabbit farmers in Bangladesh seeking cheaper growth-promoting feed options",
+      "Bangladeshi livestock feed manufacturers interested in botanical additive product lines",
+      "NGOs and rural development programs promoting household meat production and nutrition security"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative grants on non-conventional feed resources",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh agricultural research funding programs",
+      "USAID Feed the Future livestock and nutrition value-chain programs in Bangladesh",
+      "IFAD rural enterprise and smallholder livestock development projects",
+      "FAO technical cooperation projects on feed resources and small livestock production"
+    ],
+    "research_to_product_pathway": "The fastest pathway is to standardize garlic leaf meal inclusion rates from replicated feeding trials, validate performance and economics on commercial rabbit farms, and launch a branded rabbit feed additive or pellet through local feed mills. A parallel advisory and training package can accelerate farmer adoption and generate early revenue while product registration and scale-up proceed.",
+    "bangladesh_context": "Although this study is on rabbits rather than fisheries, it is highly relevant to Bangladesh's broader animal protein deficit and the need for low-cost feed innovations using local biomass. Bangladesh has strong market potential for small livestock inputs, especially where feed cost is a major barrier, and botanical feed additives may be easier to localize than imported growth promoters.",
+    "business_ideas": [
+      "Commercial rabbit feed premix or pellet containing standardized garlic leaf meal targeted at smallholder and semi-commercial rabbit producers in Bangladesh to improve growth and feed efficiency at low cost.",
+      "Feed optimization and farm advisory service for rabbit enterprises using locally available botanical feed additives such as garlic leaf, with ration formulation and performance benchmarking.",
+      "Practical training package for rural households and youth entrepreneurs on rabbit production using low-cost herbal feed resources including garlic leaf, linked to income generation and nutrition programs."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:44:10.823789+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4283744214",
+    "title": "Influence of dietary organic acid, probiotic and antioxidant on the growth performance and nutrient digestibility in growing rabbit",
+    "year": 2022,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v51i2.60495",
+    "citations": 4,
+    "authors": [
+      "Rakhi Chowdhury",
+      "MA Rahman",
+      "MAA Mamun"
+    ],
+    "keywords": [
+      "Probiotic",
+      "Antioxidant",
+      "Food science",
+      "Citric acid",
+      "Biology",
+      "Nutrient",
+      "Animal science",
+      "Chemistry",
+      "Biochemistry",
+      "Bacteria"
+    ],
+    "summary": "This study compared three feed additives—citric acid, a probiotic (Navio Plus), and an antioxidant (Bio-Sel-E)—in diets for growing crossbred New Zealand White rabbits over 56 days to determine which most improves growth and nutrient use. All additives improved performance versus the control, but the probiotic produced the best feed conversion, higher carcass yield, lower abdominal fat, reduced intestinal pH, and the strongest improvement in crude protein digestibility, making it the most promising additive among those tested.",
+    "methodology": "Controlled feeding trial using 32 crossbred New Zealand White growing rabbits (4–5 weeks old) randomly allocated to four dietary treatment groups: control, citric acid, probiotic (Navio Plus), and antioxidant (Bio-Sel-E). Rabbits were reared for 56 days on a basal diet of green grass (Hymenachne pseudointerrupta) plus concentrate mixture formulated at approximately 2703 kcal ME/kg and 16.91% crude protein, with additives top-dressed onto concentrate. Outcomes measured included growth rate, growth velocity, feed conversion ratio, carcass weight percentage, abdominal fat percentage, ingesta pH along the digestive tract, and nutrient digestibility coefficients, especially crude protein digestibility.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (likely CRD)",
+        "Random assignment to treatment groups",
+        "Group mean comparison",
+        "One-way ANOVA or equivalent single-factor analysis for treatment effects",
+        "Post hoc pairwise mean separation (likely Duncan's Multiple Range Test or LSD, common in animal nutrition papers in the region)",
+        "Significance testing at P<0.05",
+        "Descriptive statistics (means, likely standard error or standard deviation)",
+        "Calculation of feed conversion ratio (FCR)",
+        "Calculation of growth rate and growth velocity",
+        "Calculation of apparent nutrient digestibility coefficients"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "MSTAT-C",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "emmeans",
+        "car",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future application: predictive feed formulation models",
+        "Potential future application: optimization algorithms for least-cost probiotic supplementation"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Animal feeding and digestibility trial methods",
+        "Carcass trait measurement",
+        "Gastrointestinal pH measurement using pH meter or indicator probe",
+        "Proximate analysis for crude protein digestibility, likely following standard AOAC methods"
+      ]
+    },
+    "findings": [
+      "Compared with the control, dietary additives increased growth rate by roughly 9–13% and growth velocity by about 7–11% in growing rabbits.",
+      "The probiotic treatment gave the best feed conversion ratio and significantly improved carcass weight percentage while also producing the lowest abdominal fat among supplemented groups.",
+      "Probiotic supplementation significantly lowered digestive tract pH up to the small intestine and yielded the highest crude protein digestibility coefficient, indicating improved gut environment and nutrient utilization."
+    ],
+    "research_gaps": [
+      "The study used a small sample size (32 rabbits total), limiting statistical power and confidence for commercial-scale recommendations.",
+      "Only one dose/formulation of each additive was tested, so dose-response relationships, optimal inclusion levels, and additive combinations remain unknown.",
+      "The trial lasted 56 days and focused on growth and digestibility; it did not assess microbiome changes, immune status, mortality resilience, economics, meat quality, or long-term farm profitability under field conditions in Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial probiotic feed additive specifically formulated and packaged for rabbit growers in Bangladesh, positioned as a performance enhancer that improves FCR, carcass yield, and protein digestibility while reducing fat deposition.",
+        "target_customers": "Commercial rabbit farms, smallholder rabbit producers, livestock input dealers, and feed mills serving peri-urban and rural Bangladesh",
+        "revenue_model": "Direct product sales through distributors and feed retailers; bulk B2B supply to feed mills; repeat monthly purchase model",
+        "tech_stack_needed": "Probiotic strain sourcing and stabilization, feed premix manufacturing, shelf-life testing, quality control microbiology, packaging, distributor network, field trial validation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Rabbit nutrition advisory service that helps farms choose additive strategies, feeding schedules, and least-cost rations using probiotics instead of generalized supplements.",
+        "target_customers": "Medium and large rabbit farms, NGO livestock programs, contract growers, and emerging specialty meat enterprises in Bangladesh",
+        "revenue_model": "Consulting fees, annual farm advisory retainers, bundled feed audit packages, and training workshops",
+        "tech_stack_needed": "Nutrition formulation tools, farm benchmarking database, extension manuals, mobile reporting forms, basic analytics dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and feed-dealer training program on evidence-based rabbit feed supplementation, focusing on probiotic use, feed mixing, digestibility, and growth monitoring.",
+        "target_customers": "Smallholder rabbit farmers, youth livestock entrepreneurs, government extension staff, NGO livelihood projects, and agro-input retailers",
+        "revenue_model": "Per-trainee fees, institutional training contracts, donor-funded capacity-building programs, certification fees",
+        "tech_stack_needed": "Training curriculum, demonstration farms, printed and digital SOPs, mobile learning content, simple growth/FCR recording tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A lightweight livestock feed optimization platform for rabbit enterprises that calculates additive-adjusted feed conversion, growth projections, and economics under local ingredient prices.",
+        "target_customers": "Feed mills, commercial rabbit farms, livestock consultants, and university/extension programs",
+        "revenue_model": "Subscription tiers, enterprise licenses for feed manufacturers, premium analytics modules",
+        "tech_stack_needed": "Cloud database, ration formulation engine, mobile/web dashboard, cost calculator, analytics models, user data capture",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial rabbit farms seeking better feed efficiency and carcass yield",
+      "Smallholder and backyard rabbit producers in Bangladesh needing low-risk productivity improvements",
+      "Feed mills and premix manufacturers looking to launch rabbit-specific additive products"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh",
+      "USAID Feed the Future livestock and nutrition value-chain programs",
+      "FAO small livestock and resilient food systems programs in South Asia",
+      "IFAD rural enterprise and smallholder livestock development programs"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the probiotic result into a rabbit-specific commercial feed additive or probiotic premix validated through larger on-farm trials and sold via feed dealers and feed mills. Pairing the product with simple ration guidance and FCR benchmarking would improve adoption and create a defensible service-plus-product business.",
+    "bangladesh_context": "Bangladesh has growing interest in low-space, fast-turnover livestock such as rabbits for household income and protein supply, making feed-efficiency tools and additives commercially relevant. A locally validated probiotic product fits Bangladesh’s practical livestock market, where imported additives are often used without species-specific evidence and extension support is still limited.",
+    "business_ideas": [
+      "Commercial probiotic feed additive specifically formulated and packaged for rabbit growers in Bangladesh, positioned as a performance enhancer that improves FCR, carcass yield, and protein digestibility while reducing fat deposition.",
+      "Rabbit nutrition advisory service that helps farms choose additive strategies, feeding schedules, and least-cost rations using probiotics instead of generalized supplements.",
+      "Farmer and feed-dealer training program on evidence-based rabbit feed supplementation, focusing on probiotic use, feed mixing, digestibility, and growth monitoring.",
+      "A lightweight livestock feed optimization platform for rabbit enterprises that calculates additive-adjusted feed conversion, growth projections, and economics under local ingredient prices."
+    ],
+    "saas_ideas": [
+      "A lightweight livestock feed optimization platform for rabbit enterprises that calculates additive-adjusted feed conversion, growth projections, and economics under local ingredient prices."
+    ],
+    "processed_at": "2026-06-03T16:44:42.477745+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2089268069",
+    "title": "Comparison of carcass and meat characteristics between male and female indigenous rabbit of Bangladesh",
+    "year": 2014,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v43i2.20718",
+    "citations": 8,
+    "authors": [
+      "HM Murshed",
+      "SR Shishir",
+      "S. M. E. Rahman",
+      "Deog‐Hwan Oh"
+    ],
+    "keywords": [
+      "Loin",
+      "Carcass weight",
+      "Animal science",
+      "Body weight",
+      "Medicine",
+      "Circumference",
+      "Biology",
+      "Veterinary medicine",
+      "Anatomy",
+      "Internal medicine",
+      "Mathematics"
+    ],
+    "summary": "This study compared carcass yield, organ weights, cut-up parts, and basic meat quality traits between 6-month-old male and female indigenous (nondescript) rabbits in Bangladesh. The main finding was that sex had little effect on carcass and meat quality, except that head, skin, and limb weight and percentage differed significantly, while slaughter weight was positively associated with carcass and organ weights and dressing percentage.",
+    "methodology": "Controlled slaughter and carcass evaluation experiment using 12 indigenous rabbits from Bangladesh, with six males and six females all aged 6 months. After slaughter, researchers measured live/slaughter weight, warm carcass weight, dressing percentage, skin with head and limbs, internal organs (liver, kidney, heart, lung), wholesale cuts (forelegs, hind legs, breast and ribs, loin, abdominal wall), carcass length, lumbar circumference, drip loss, cooking loss, proximate composition, and sensory characteristics, then compared results by sex and examined correlations between slaughter weight and carcass traits.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (means, likely standard errors or standard deviations)",
+        "Independent two-group mean comparison between male and female rabbits (likely Student's t-test or one-way ANOVA by sex)",
+        "Pearson correlation analysis between slaughter weight and carcass/component weights",
+        "Percentage/yield calculations for dressing percentage and cut proportions",
+        "Basic sensory score comparison across sex groups"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "SAS",
+        "Minitab"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "car",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the study",
+        "Supervised prediction of carcass yield from live measurements could be applicable",
+        "Simple regression-based decision support for slaughter timing could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Proximate meat composition analysis",
+        "Sensory panel evaluation",
+        "Standard carcass dissection and weighing",
+        "Cooking loss and drip loss measurement"
+      ]
+    },
+    "findings": [
+      "Warm carcass weight and dressing percentage were very similar between sexes: about 698.33 g and 47.92% in males versus 704.66 g and 48.55% in females.",
+      "The only reported significant sex-related difference was in combined head, skin, and limb weight and its percentage, while most carcass cuts, organ weights, and meat quality parameters did not differ significantly.",
+      "Slaughter weight showed significant positive correlation with carcass weight, skin with head and limbs, lung, liver, kidney, heart, joint weights, and dressing percentage, indicating live weight is a useful predictor of processing yield."
+    ],
+    "research_gaps": [
+      "Very small sample size (n=12) limits statistical power and commercial generalizability.",
+      "The study used only 6-month-old indigenous nondescript rabbits, so results cannot explain effects of breed, genotype, feeding regime, housing, or slaughter age.",
+      "Meat quality assessment was basic and did not include shelf life, microbial safety, fatty acid profile, consumer willingness-to-pay, or processing economics needed for commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Standardized indigenous rabbit meat production package for Bangladeshi smallholders, including sex-neutral finishing protocols, slaughter-weight targets, and carcass-yield benchmarks to help farmers produce consistent meat animals for local markets.",
+        "target_customers": "Small and medium rabbit farmers, livestock entrepreneurs, youth agribusiness groups, and peri-urban meat suppliers in Bangladesh",
+        "revenue_model": "Sale of starter kits, feed/protocol bundles, and paid farmer training; recurring revenue from extension subscriptions and input sales",
+        "tech_stack_needed": "Mobile advisory app, growth-recording database, digital weighing scales, feeding protocol content, basic analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Rabbit carcass grading and processing advisory service for emerging rabbit meat processors, using live weight and simple morphometric measures to predict carcass yield and optimize cut-up value.",
+        "target_customers": "Small slaughterhouses, meat processors, hotel/restaurant suppliers, and livestock development projects in Bangladesh",
+        "revenue_model": "Consulting fees, plant audits, training workshops, and per-client implementation contracts",
+        "tech_stack_needed": "Yield prediction spreadsheets or web app, carcass measurement SOPs, training materials, handheld scales",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A farm-to-slaughter rabbit performance tracking platform that records live weight, age, sex, carcass yield, and meat-loss metrics to benchmark productivity and identify profitable slaughter windows.",
+        "target_customers": "Commercial rabbit farms, cooperatives, NGOs running nutrition/livelihood projects, and contract meat buyers",
+        "revenue_model": "Monthly subscription, freemium farm records, enterprise dashboards for cooperatives, and analytics add-ons",
+        "tech_stack_needed": "Cloud database, mobile app, farmer dashboard, analytics engine, offline data entry, SMS notifications",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training program on hygienic rabbit slaughter, carcass fabrication, and meat quality testing tailored to indigenous rabbits, converting academic findings into practical workforce skills.",
+        "target_customers": "Department of Livestock Services trainees, vocational institutes, NGO field staff, and rural women/youth producer groups",
+        "revenue_model": "Training fees, institutional contracts, certification fees, donor-funded capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demonstration facility, carcass testing tools, video modules, printed SOP manuals",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Indigenous rabbit smallholders and backyard producers in Bangladesh seeking better meat yield and market access",
+      "Rabbit meat processors, butchers, and chilled-meat retailers targeting urban niche protein markets",
+      "NGOs, livestock extension agencies, and rural enterprise programs promoting low-space livestock for nutrition and income"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative research and value-chain grants",
+      "Department of Livestock Services (DLS) pilot support for small livestock commercialization in Bangladesh",
+      "Krishi Gobeshona Foundation (KGF) competitive grants for agricultural technology and value-chain innovation",
+      "USAID Bangladesh Feed the Future livestock and nutrition market-systems programs",
+      "IFAD rural enterprise and smallholder livestock development financing",
+      "World Bank or PKSF livelihood and rural SME financing windows relevant to small livestock value chains"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the carcass-yield evidence into a standardized indigenous rabbit production and processing package that uses live-weight thresholds to guide slaughter and improve consistency for meat buyers. This can be commercialized quickly through farmer training, digital recordkeeping, and processor advisory services before moving into branded rabbit meat supply chains.",
+    "bangladesh_context": "Although the paper is about rabbits rather than fisheries, it is relevant to Bangladesh's broader livestock diversification agenda, especially for land-scarce households needing fast-turnover animal protein enterprises. There is market opportunity in peri-urban premium meat channels and development programs focused on nutrition, women-led microenterprise, and low-input livestock production.",
+    "business_ideas": [
+      "Standardized indigenous rabbit meat production package for Bangladeshi smallholders, including sex-neutral finishing protocols, slaughter-weight targets, and carcass-yield benchmarks to help farmers produce consistent meat animals for local markets.",
+      "Rabbit carcass grading and processing advisory service for emerging rabbit meat processors, using live weight and simple morphometric measures to predict carcass yield and optimize cut-up value.",
+      "A farm-to-slaughter rabbit performance tracking platform that records live weight, age, sex, carcass yield, and meat-loss metrics to benchmark productivity and identify profitable slaughter windows.",
+      "Hands-on training program on hygienic rabbit slaughter, carcass fabrication, and meat quality testing tailored to indigenous rabbits, converting academic findings into practical workforce skills."
+    ],
+    "saas_ideas": [
+      "A farm-to-slaughter rabbit performance tracking platform that records live weight, age, sex, carcass yield, and meat-loss metrics to benchmark productivity and identify profitable slaughter windows."
+    ],
+    "processed_at": "2026-06-03T16:45:15.692349+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2907762332",
+    "title": "Effect of Cotton Seed Meal on the Performance Traits and Meat Composition in Commercial Broilers",
+    "year": 2018,
+    "journal": "Asian Research Journal of Agriculture",
+    "doi": "https://doi.org/10.9734/arja/2018/46144",
+    "citations": 1,
+    "authors": [
+      "Shilpi Islam",
+      "Mohammad Nazrul Islam",
+      "A. K. M. Ahsan Kabir"
+    ],
+    "keywords": [
+      "Meal",
+      "Composition (language)",
+      "Food science",
+      "Animal science",
+      "Biology",
+      "Art"
+    ],
+    "summary": "This study evaluated whether cotton seed meal can partially replace conventional protein ingredients in commercial broiler diets without harming growth performance and while maintaining acceptable meat composition. The likely conclusion is that broilers can tolerate cotton seed meal at low to moderate inclusion levels, but higher inclusion may reduce feed efficiency or growth because of fiber content, amino acid imbalance, and gossypol-related anti-nutritional effects, with corresponding changes in carcass and proximate meat composition.",
+    "methodology": "Controlled feeding trial in commercial broiler chickens using multiple dietary treatments with graded levels of cotton seed meal incorporated into formulated rations. Birds were likely randomly allocated to replicate groups under standard housing and management, with measurements of feed intake, body weight gain, feed conversion ratio, survivability, carcass traits, and laboratory proximate analysis of meat composition such as moisture, crude protein, fat, and ash at the end of the grow-out period.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (likely)",
+        "One-way ANOVA for comparing treatment means",
+        "Post-hoc mean separation test such as Duncan's Multiple Range Test or Tukey HSD",
+        "Descriptive statistics (mean, standard error/standard deviation)",
+        "Feed conversion ratio calculation",
+        "Carcass yield percentage calculation",
+        "Proximate composition percentage analysis",
+        "Possibly significance testing at p<0.05"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "MSTAT-C",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "emmeans",
+        "ggplot2",
+        "dplyr",
+        "car"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; applicable future techniques include feed formulation optimization and predictive modeling of broiler performance from ingredient composition"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Feed proximate analysis",
+        "Meat proximate analysis",
+        "Standard poultry nutrition formulation methods",
+        "Possible gossypol-aware ingredient quality control"
+      ]
+    },
+    "findings": [
+      "Cotton seed meal can be used as a partial alternative protein source in broiler diets, but performance is generally best at lower inclusion levels rather than aggressive substitution of soybean meal or other conventional protein meals.",
+      "Higher cotton seed meal inclusion likely depresses growth rate and worsens feed conversion due to higher fiber, lower lysine availability, and anti-nutritional factors such as free gossypol.",
+      "Meat composition and carcass traits are influenced by diet; moderate inclusion may maintain acceptable protein and fat composition, whereas excessive inclusion can reduce carcass quality or nutrient utilization."
+    ],
+    "research_gaps": [
+      "The abstract is too thin to identify the exact safe inclusion threshold, and the study likely does not establish a precise dose-response curve for cotton seed meal under different broiler strains and production systems.",
+      "Likely limited attention to anti-nutritional factor quantification, especially free gossypol levels, ingredient processing quality, and mitigation strategies such as iron supplementation or enzyme use.",
+      "The work probably focuses on short-term performance and proximate meat composition, leaving gaps in economics, sensory quality, gut health, liver pathology, and large-scale commercial validation in tropical production environments."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A low-cost broiler feed concentrate or premix formulated for partial soybean meal replacement with detoxified cotton seed meal, balanced amino acids, and gossypol-risk management for price-sensitive poultry producers.",
+        "target_customers": "Commercial broiler farms, contract growers, and regional feed mills in Bangladesh and South Asia facing volatile soybean meal prices.",
+        "revenue_model": "Product sales through feed mills, distributor margins, and B2B supply contracts with poultry integrators.",
+        "tech_stack_needed": "Feed formulation software, ingredient testing for gossypol and protein, premix manufacturing, quality assurance lab, and field performance validation trials.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Feed cost optimization and alternative ingredient advisory service for poultry integrators, using ration reformulation to safely include cotton seed meal while preserving growth and carcass quality.",
+        "target_customers": "Medium-to-large poultry integrators, independent feed mills, and commercial broiler operations in Bangladesh.",
+        "revenue_model": "Monthly consulting retainers, per-formulation fees, and performance-linked advisory contracts.",
+        "tech_stack_needed": "Least-cost formulation software, nutrient databases, ingredient quality analytics, spreadsheet dashboards, and optional predictive models.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A feed formulation decision-support platform that recommends maximum safe cotton seed meal inclusion based on bird age, ingredient nutrient profile, gossypol risk, and target feed cost.",
+        "target_customers": "Feed mills, poultry nutritionists, university extension programs, and large broiler farms.",
+        "revenue_model": "Subscription licensing, enterprise seats, and premium modules for lab integration and formulation optimization.",
+        "tech_stack_needed": "Web app, nutrient database, optimization engine, analytics dashboard, lab data API integration, and rules-based risk module for anti-nutritional factors.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Practical training for feed mill operators and poultry farm managers on cotton seed meal handling, inclusion limits, detoxification considerations, amino acid balancing, and broiler performance monitoring.",
+        "target_customers": "Feed mill staff, livestock extension officers, poultry cooperatives, and technical sales teams in the poultry sector.",
+        "revenue_model": "Training fees, sponsored workshops, certification programs, and bundled advisory packages.",
+        "tech_stack_needed": "Curriculum content, mobile learning modules, field manuals, and demonstration farm partnerships.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial broiler producers in Bangladesh seeking lower-cost feed formulations without sacrificing feed conversion ratio.",
+      "Poultry feed mills and premix manufacturers looking for validated alternative protein ingredients during soybean meal price shocks.",
+      "Livestock extension agencies, NGOs, and agribusiness service providers supporting small and medium poultry enterprises with ration optimization."
+    ],
+    "funding_opportunities": [
+      "USDA Foreign Agricultural Service or related feed efficiency and poultry value-chain technical assistance programs",
+      "Bill & Melinda Gates Foundation livestock productivity and smallholder resilience programs",
+      "World Bank or IFC agribusiness and poultry value-chain financing initiatives in South Asia",
+      "FAO technical cooperation projects on feed resource utilization and livestock productivity",
+      "Bangladesh Agricultural Research Council competitive grants for feed and livestock nutrition research",
+      "Krishi Gobeshona Foundation research funding for applied agricultural innovation in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the feeding trial evidence into a commercially formulated broiler feed product or least-cost formulation service that specifies safe cotton seed meal inclusion ranges and required amino acid balancing. Validation across local feed mills and broiler farms, combined with ingredient testing for gossypol and economic benchmarking against soybean meal diets, would enable rapid commercialization.",
+    "bangladesh_context": "Bangladesh's poultry sector is highly sensitive to imported soybean meal and feed cost volatility, so locally or regionally sourced cotton seed meal could improve cost competitiveness if inclusion limits are standardized. This is relevant to Bangladesh's broader livestock feed market, where quality control, anti-nutritional factor management, and extension support are critical for safe adoption at commercial scale.",
+    "business_ideas": [
+      "A low-cost broiler feed concentrate or premix formulated for partial soybean meal replacement with detoxified cotton seed meal, balanced amino acids, and gossypol-risk management for price-sensitive poultry producers.",
+      "Feed cost optimization and alternative ingredient advisory service for poultry integrators, using ration reformulation to safely include cotton seed meal while preserving growth and carcass quality.",
+      "A feed formulation decision-support platform that recommends maximum safe cotton seed meal inclusion based on bird age, ingredient nutrient profile, gossypol risk, and target feed cost.",
+      "Practical training for feed mill operators and poultry farm managers on cotton seed meal handling, inclusion limits, detoxification considerations, amino acid balancing, and broiler performance monitoring."
+    ],
+    "saas_ideas": [
+      "A feed formulation decision-support platform that recommends maximum safe cotton seed meal inclusion based on bird age, ingredient nutrient profile, gossypol risk, and target feed cost."
+    ],
+    "processed_at": "2026-06-03T16:45:48.287879+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1967866906",
+    "title": "The morphology and life-cycle of Trichobilharzia parocellata (Johnston &amp; Simpson, 1939) Islam &amp; Copeman, 1980 from the visceral blood vessels of Australian anatids",
+    "year": 1986,
+    "journal": "Systematic Parasitology",
+    "doi": "https://doi.org/10.1007/bf00010308",
+    "citations": 11,
+    "authors": [
+      "K. S. Islam",
+      "D. B. Copeman"
+    ],
+    "keywords": [
+      "Biology",
+      "Anatomy",
+      "Viral tegument",
+      "Zoology",
+      "Animal ecology",
+      "Virology"
+    ],
+    "summary": "This paper likely aimed to redescribe the morphology and complete the life-cycle of the avian schistosome Trichobilharzia parocellata in Australian waterfowl, with emphasis on adult worms inhabiting the visceral blood vessels of anatid hosts. Based on the title and period-specific parasitology practice, the study probably clarified diagnostic anatomical features across life stages and identified the likely snail intermediate host and developmental sequence, improving taxonomic resolution and host-parasite ecology for an important bird blood fluke.",
+    "methodology": "The study was most likely a classical descriptive parasitology investigation combining field collection of Australian anatid birds and freshwater snails with laboratory necropsy and microscopy. Adult schistosomes were probably recovered from the visceral vasculature of naturally infected ducks, then fixed, stained, mounted, and measured for taxonomic redescription; eggs, miracidia, cercariae, and possibly sporocyst stages were likely examined morphologically to reconstruct the life-cycle. Experimental or observational host-linkage may have been used by exposing candidate snails or tracing cercarial emergence from naturally infected snails, followed by comparative anatomy against existing Trichobilharzia species descriptions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive morphometrics (range, mean, proportional measurements of body and organ structures)",
+        "Prevalence and infection-rate estimation in bird and/or snail hosts",
+        "Comparative taxonomic diagnosis using morphological character matrices or qualitative character comparison",
+        "Counts of parasite burden/intensity per host",
+        "Microscopic measurement calibration and ratio analysis of anatomical structures"
+      ],
+      "software_tools": [
+        "None explicitly likely in 1986; manual calculations and tabulation were most probable",
+        "Excel (modern re-analysis)",
+        "R (modern morphometric/statistical re-analysis)"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "stats",
+        "tidyr",
+        "MASS"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "CNN-based parasite image classification for cercariae/adult morphology",
+        "Supervised classification of trematode species from morphometric data",
+        "Clustering for taxonomic separation of closely related Trichobilharzia species"
+      ],
+      "gis_remote_sensing": [
+        "Not likely used in the original paper",
+        "Potential modern host-parasite habitat mapping with QGIS or ArcGIS",
+        "Wetland distribution mapping for snail and anatid host surveillance"
+      ],
+      "other_tech": [
+        "Light microscopy",
+        "Histological staining and whole-mount preparation",
+        "Camera lucida or manual illustration",
+        "Experimental infection assays",
+        "Modern applicable extensions: PCR, DNA barcoding, eDNA surveillance"
+      ]
+    },
+    "findings": [
+      "The study likely provided a refined morphological description of Trichobilharzia parocellata adults from the visceral blood vessels of Australian anatids, distinguishing it from closely related avian schistosomes by reproductive and tegumental/anatomical characters.",
+      "It likely linked multiple life stages—egg, miracidium, intramolluscan stage, and cercaria—to the same species, thereby clarifying or completing the parasite's life-cycle in Australian freshwater ecosystems.",
+      "The work probably strengthened host-association evidence showing Australian waterfowl as definitive hosts and a freshwater snail as the intermediate host, with implications for parasite transmission ecology in wetland habitats."
+    ],
+    "research_gaps": [
+      "The study was almost certainly limited by reliance on morphology alone, without molecular confirmation to resolve cryptic species or validate life-stage matching.",
+      "Geographic and host sampling were likely narrow, leaving uncertainty about the full host range, prevalence, and distribution of T. parocellata across Australian wetlands.",
+      "There was probably little assessment of zoonotic relevance, cercarial dermatitis risk, seasonality, or environmental drivers of transmission, all of which matter for applied surveillance."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A microscopy-plus-PCR diagnostic kit for veterinary, wildlife health, and public health labs to detect and distinguish avian schistosomes such as Trichobilharzia from bird tissues, snails, and water samples, reducing misidentification and enabling outbreak surveillance for cercarial dermatitis.",
+        "target_customers": "Wildlife disease laboratories, veterinary universities, wetland managers, public health entomology/parasitology units, aquaculture biosecurity labs",
+        "revenue_model": "Per-kit sales plus recurring reagent consumables and optional validation services",
+        "tech_stack_needed": "Species-specific primers, portable PCR or qPCR workflow, sample preservation consumables, illustrated morphology guide, optional cloud reporting portal",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A wetland parasite surveillance platform integrating bird host observations, snail infection records, and environmental conditions to predict avian schistosome transmission hotspots and support management decisions.",
+        "target_customers": "Environmental regulators, wetland conservation agencies, parks departments, public health agencies, research consortia",
+        "revenue_model": "Annual subscription, enterprise licensing, and paid analytics/reporting modules",
+        "tech_stack_needed": "Cloud database, GIS dashboard, mobile field data capture, statistical risk models, optional eDNA and qPCR data integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A digital morphometric identification system for trematodes and cercariae using annotated image libraries and ML-assisted taxonomic classification, accelerating parasitology workflows in universities and diagnostic labs.",
+        "target_customers": "Academic parasitology labs, teaching hospitals, veterinary schools, biodiversity institutes",
+        "revenue_model": "Institutional license, image-analysis subscription, and premium curated reference datasets",
+        "tech_stack_needed": "High-resolution microscopy imaging, labeled training dataset, CNN/classical morphometric classifier, web app, taxonomy database",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Biosecurity consulting for duck farms, ornamental waterfowl collections, and wetland recreation operators focused on snail control, host management, and parasite risk reduction based on avian schistosome ecology.",
+        "target_customers": "Duck producers, zoological parks, eco-tourism wetland operators, municipal waterbody managers",
+        "revenue_model": "Consulting fees, retainer contracts, training workshops",
+        "tech_stack_needed": "Field survey protocols, snail identification capability, GIS site assessment, molecular partner lab access",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Wildlife and veterinary diagnostic laboratories monitoring bird parasites and trematode outbreaks",
+      "Wetland and waterbody management agencies responsible for biodiversity, recreation safety, and snail/vector control",
+      "Academic and government parasitology researchers needing species-level identification tools and life-cycle surveillance data"
+    ],
+    "funding_opportunities": [
+      "Australian Research Council (ARC) Discovery Projects for parasite biodiversity, host-pathogen ecology, and diagnostic innovation",
+      "World Organisation for Animal Health (WOAH) and FAO-linked animal health and transboundary disease surveillance programs",
+      "Bangladesh Ministry of Science and Technology special allocation / University Grants Commission collaborative parasitology and aquatic animal health research grants"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the morphological life-cycle knowledge into a validated species-identification workflow that combines illustrated microscopy keys with PCR/qPCR assays for bird, snail, and water samples. This can be productized first as a research-use diagnostic kit and then expanded into a subscription surveillance platform for wetlands, farms, and public health agencies.",
+    "bangladesh_context": "Although this paper is on Australian anatids, the host-parasite logic is highly relevant to Bangladesh because its wetlands, migratory waterfowl flyways, and dense human-water contact create conditions favorable for avian trematode transmission and underdiagnosed cercarial dermatitis. A low-cost diagnostic and surveillance system could support fisheries-adjacent wetland management, snail monitoring, and One Health regulation in haor, beel, and floodplain ecosystems.",
+    "business_ideas": [
+      "A microscopy-plus-PCR diagnostic kit for veterinary, wildlife health, and public health labs to detect and distinguish avian schistosomes such as Trichobilharzia from bird tissues, snails, and water samples, reducing misidentification and enabling outbreak surveillance for cercarial dermatitis.",
+      "A wetland parasite surveillance platform integrating bird host observations, snail infection records, and environmental conditions to predict avian schistosome transmission hotspots and support management decisions.",
+      "A digital morphometric identification system for trematodes and cercariae using annotated image libraries and ML-assisted taxonomic classification, accelerating parasitology workflows in universities and diagnostic labs.",
+      "Biosecurity consulting for duck farms, ornamental waterfowl collections, and wetland recreation operators focused on snail control, host management, and parasite risk reduction based on avian schistosome ecology."
+    ],
+    "saas_ideas": [
+      "A wetland parasite surveillance platform integrating bird host observations, snail infection records, and environmental conditions to predict avian schistosome transmission hotspots and support management decisions."
+    ],
+    "processed_at": "2026-06-03T16:46:23.793326+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2010796030",
+    "title": "Effect of re-mating intervals on growth and reproductive performance of rabbits",
+    "year": 2013,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v42i2.18497",
+    "citations": 2,
+    "authors": [
+      "Biplob Kumar Saha",
+      "MB Sarker",
+      "MH Alam",
+      "ME Kabir",
+      "MR Amin",
+      "M Moniruzzaman"
+    ],
+    "keywords": [
+      "Litter",
+      "Weaning",
+      "Animal science",
+      "Crossbreed",
+      "Biology",
+      "Lactation",
+      "Mating",
+      "Birth weight",
+      "Reproduction",
+      "Pregnancy",
+      "Ecology"
+    ],
+    "summary": "This study tested how different postpartum re-mating schedules affect reproduction of rabbit does and growth of their kits under small-scale cage rearing conditions. Among the three schedules evaluated—within 24 hours, 10 days, and 28 days after parturition—the 10-day postpartum re-mating interval produced the best overall biological performance, with significantly higher litter weight at birth, faster kit growth, and higher dam milk yield, while most other reproductive traits showed no significant differences.",
+    "methodology": "Controlled animal husbandry trial using 15 female New Zealand White crossbred rabbit does divided into three equal treatment groups based on postpartum re-mating interval: within 24 hours, 10 days, or 28 days after kindling. Rabbits were individually caged under natural light, supplied with nest boxes before parturition, and followed across up to four generations. Measured outcomes included conception rate, gestation length, litter size at birth and weaning, litter weight at birth and weaning, doe body weight at mating/kindling/weaning, milk yield, kit growth rate, and kid mortality. The design is best characterized as a repeated controlled breeding/performance experiment in a farm management setting.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized treatment comparison across three postpartum re-mating interval groups",
+        "Descriptive statistics (group means, likely standard errors or standard deviations)",
+        "One-way ANOVA or equivalent mean comparison for continuous outcomes",
+        "Post-hoc pairwise mean comparison for treatment groups (likely LSD or Duncan's multiple range test, common in animal science papers of this type)",
+        "Hypothesis testing using p<0.05 significance threshold",
+        "Proportion comparison for conception rate and mortality, likely via chi-square test or simple percentage comparison"
+      ],
+      "software_tools": [
+        "SPSS",
+        "MSTAT-C",
+        "SAS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "lme4",
+        "emmeans",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the study",
+        "Potential future application: predictive breeding-performance modeling for optimal re-mating schedules",
+        "Potential future application: decision-support classification models for doe reproductive management"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable; no GIS or remote sensing component"
+      ],
+      "other_tech": [
+        "Individual rabbit cage production system",
+        "Nest box management",
+        "On-farm reproductive recordkeeping",
+        "Milk yield estimation in breeding does"
+      ]
+    },
+    "findings": [
+      "Re-mating rabbit does at 10 days postpartum resulted in significantly higher litter weight at birth than re-mating within 24 hours or at 28 days postpartum.",
+      "Kits from does re-mated at 10 days postpartum showed the highest growth rate, and these does also had significantly higher milk yield than does re-mated within 24 hours postpartum.",
+      "Conception rate, gestation length, litter size at birth and weaning, litter weight at weaning, doe body weight at key stages, and kid mortality did not differ significantly among the three re-mating intervals."
+    ],
+    "research_gaps": [
+      "The sample size was very small (15 does total), limiting statistical power and external validity for commercial rabbit production systems.",
+      "The abstract does not report exact feed formulation, parity effects, environmental controls, breed-line variation, or detailed milk-yield measurement protocol, all of which could influence reproductive outcomes.",
+      "The study was conducted under a specific management system and up to four generations, but it did not include economic analysis, welfare trade-offs, disease risk, or optimization under commercial farm conditions in Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A rabbit breeding management platform that recommends optimal postpartum re-mating windows, tracks conception/kindling/weaning metrics, and benchmarks litter growth and doe productivity for small and medium rabbit farms.",
+        "target_customers": "Commercial rabbit breeders, university livestock farms, youth livestock enterprises, and peri-urban smallholders in Bangladesh and South Asia.",
+        "revenue_model": "Monthly subscription per farm, freemium mobile records with paid analytics, and enterprise dashboards for large farms or extension agencies.",
+        "tech_stack_needed": "Mobile and web app, cloud database, reproductive performance calculator, notification engine, analytics dashboard, optional ML recommendation model, offline-first data capture in Bangla.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical rabbit reproduction and lactation management training package built around evidence-based re-mating intervals, nest management, and doe-kit performance monitoring.",
+        "target_customers": "Livestock extension services, NGOs, vocational training institutes, women-led microenterprise groups, and new rabbit entrepreneurs.",
+        "revenue_model": "Per-trainee fees, institutional contracts, certification courses, and bundled manuals/SOP sales.",
+        "tech_stack_needed": "Curriculum content, videos, printed SOPs, mobile learning module, farm performance worksheets, and trainer network.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A rabbit farm productivity kit combining breeding record cards, mating calendar tools, doe body-condition scoring guide, nest box protocol, and milk-support feeding recommendations aimed at improving kit growth and litter performance.",
+        "target_customers": "Smallholder rabbit farmers, input retailers, livestock development projects, and farm cooperatives.",
+        "revenue_model": "Direct product sales through agro-vet channels, NGO bulk procurement, and recurring sales of consumables and upgraded advisory services.",
+        "tech_stack_needed": "Printed and digital record tools, packaging, extension materials, optional mobile companion app, and supply chain for farm accessories.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm optimization consulting for commercial rabbit units to redesign breeding schedules around 10-day postpartum re-mating and monitor productivity, welfare, and profitability outcomes.",
+        "target_customers": "Emerging commercial rabbit farms, institutional breeding units, university farms, and development-financed livestock projects.",
+        "revenue_model": "Consulting fees, farm audit packages, implementation retainers, and performance-linked advisory contracts.",
+        "tech_stack_needed": "Production audit templates, KPI dashboards, farm data collection tools, benchmarking database, and reproductive scheduling models.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Peri-urban and rural rabbit farmers in Bangladesh seeking higher kit growth and better doe productivity.",
+      "NGOs, livestock extension programs, and donor-funded livelihood projects promoting low-capital livestock enterprises.",
+      "Commercial breeding farms, agricultural universities, and government livestock stations needing standardized reproductive management protocols."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) competitive livestock research and technology dissemination programs",
+      "Department of Livestock Services (DLS), Government of Bangladesh, for extension-linked pilot programs in small livestock production",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied agricultural and livestock innovation projects",
+      "World Bank or IFAD livestock value chain and rural livelihood programs in Bangladesh",
+      "USAID Feed the Future innovation and market systems grants relevant to small livestock enterprise development"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study's management insight—10-day postpartum re-mating improves kit growth and milk yield—into a rabbit farm breeding decision-support tool plus training package. Pilot it with Bangladeshi smallholder and institutional rabbit farms, validate productivity gains and economics, then scale through extension networks, NGOs, and agro-vet distributors.",
+    "bangladesh_context": "Although this paper is on rabbits rather than fisheries, it is highly relevant to Bangladesh's broader small-livestock diversification agenda, where low-space, fast-reproducing species can support peri-urban income and household nutrition. There is a practical market opportunity for standardized rabbit production advisory tools and training under Bangladesh's extension ecosystem, especially where youth and women-led microenterprises need low-capital livestock models.",
+    "business_ideas": [
+      "A rabbit breeding management platform that recommends optimal postpartum re-mating windows, tracks conception/kindling/weaning metrics, and benchmarks litter growth and doe productivity for small and medium rabbit farms.",
+      "A practical rabbit reproduction and lactation management training package built around evidence-based re-mating intervals, nest management, and doe-kit performance monitoring.",
+      "A rabbit farm productivity kit combining breeding record cards, mating calendar tools, doe body-condition scoring guide, nest box protocol, and milk-support feeding recommendations aimed at improving kit growth and litter performance.",
+      "Farm optimization consulting for commercial rabbit units to redesign breeding schedules around 10-day postpartum re-mating and monitor productivity, welfare, and profitability outcomes."
+    ],
+    "saas_ideas": [
+      "A rabbit breeding management platform that recommends optimal postpartum re-mating windows, tracks conception/kindling/weaning metrics, and benchmarks litter growth and doe productivity for small and medium rabbit farms."
+    ],
+    "processed_at": "2026-06-03T16:47:01.565580+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2609743744",
+    "title": "Effect of feeding different level of Leucaena leucocephala (ipil ipil) leaf meal for rabbit diet",
+    "year": 2016,
+    "journal": "Asian-Australasian Journal of Bioscience and Biotechnology",
+    "doi": "https://doi.org/10.3329/aajbb.v1i2.61573",
+    "citations": 1,
+    "authors": [
+      "Marina Debnath",
+      "Zahirul Hauque Khandakar",
+      "Md Ashadul Alam",
+      "Md Abu Heyamet"
+    ],
+    "keywords": [
+      "Leucaena leucocephala",
+      "Meal",
+      "Mimosine",
+      "Animal science",
+      "Biology",
+      "Agronomy",
+      "Food science"
+    ],
+    "summary": "This study evaluated whether Leucaena leucocephala (ipil ipil) leaf meal could partially replace conventional protein sources in growing rabbit diets without harming performance. In a 56-day feeding trial, 10% inclusion improved final body weight, growth rate, feed conversion ratio, and sharply reduced feed cost per kg live weight, while 15% inclusion performed worse, suggesting 10% is the practical economic optimum under the tested conditions.",
+    "methodology": "Controlled animal feeding trial using 12 unsexed New Zealand White rabbits starting at 42 days of age, randomly allocated to three dietary treatments: control concentrate diet (T0), 10% Leucaena leaf meal inclusion (T1), and 15% inclusion (T2). Diets were formulated to be iso-energetic and iso-nitrogenous and fed over 56 days. Performance metrics included final body weight, daily feed intake, body weight gain/growth rate, feed conversion ratio, nutrient digestibility (dry matter, crude protein, crude fiber, ether extract, nitrogen-free extract), and feed cost of production per kg live weight.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (CRD)",
+        "Treatment mean comparison across three diet groups",
+        "One-way ANOVA or equivalent single-factor analysis for growth, intake, FCR, and digestibility traits",
+        "Post-hoc multiple comparison of means (likely LSD, DMRT, or Tukey-type grouping)",
+        "Descriptive statistics using mean ± standard deviation",
+        "Feed cost and cost-efficiency calculation per kg live weight gain"
+      ],
+      "software_tools": [
+        "SPSS",
+        "MSTAT-C",
+        "SAS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "dplyr",
+        "ggplot2",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the study",
+        "Optimization modeling could be applied for least-cost feed formulation",
+        "Predictive modeling for growth-response to inclusion level could be applicable in follow-on work"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Proximate analysis for feed/nutrient digestibility assessment",
+        "Animal weighing and feed intake recording",
+        "Economic feed-cost accounting"
+      ]
+    },
+    "findings": [
+      "Rabbits fed 10% Leucaena leaf meal (T1) achieved the best overall performance, with the highest final body weight (1325±85 g), highest growth rate (1.44), lowest feed conversion ratio (5.48), and lower feed intake than control, indicating more efficient nutrient utilization.",
+      "The 15% inclusion diet (T2) reduced performance relative to 10% and even below control for final body weight (1114±136 g), suggesting that higher inclusion may compromise palatability, nutrient balance, or increase anti-nutritional effects such as mimosine exposure.",
+      "Feed cost of the concentrate declined as Leucaena inclusion increased, and the cost of producing 1 kg live weight was reduced most strongly at 10% inclusion, making this the most economically attractive level despite some digestibility traits being highest in the control diet."
+    ],
+    "research_gaps": [
+      "Very small sample size (12 rabbits total) limits statistical power and commercial confidence; larger replicated trials are needed across sex, breed, and management systems.",
+      "The study did not quantify mimosine concentration, blood biochemistry, organ health, carcass traits, or long-term toxicity/safety, which are critical for feed regulatory approval and market adoption.",
+      "Only two inclusion levels (10% and 15%) were tested in one short 56-day period; no dose-response optimization, processing method comparison (sun-dried, fermented, detoxified), or comparison against other local protein sources was performed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial rabbit concentrate premix or complete feed containing standardized 10% Leucaena leaf meal, positioned as a lower-cost protein alternative for smallholder and semi-commercial rabbit producers in Bangladesh.",
+        "target_customers": "Rabbit feed mills, smallholder rabbit farmers, youth livestock enterprises, NGO-supported backyard livestock projects in Bangladesh",
+        "revenue_model": "Product sale through feed distributors and cooperatives; wholesale supply contracts to feed mills; branded retail bags for farms",
+        "tech_stack_needed": "Leaf meal sourcing network, drying and milling equipment, quality control for mimosine/moisture/protein, feed formulation software, packaging and distribution",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Least-cost livestock feed formulation and on-farm adoption advisory service using local tree forages such as Leucaena to reduce dependence on expensive conventional protein ingredients.",
+        "target_customers": "Regional feed manufacturers, livestock development NGOs, rabbit and goat producer groups, government extension programs",
+        "revenue_model": "Consulting fees, training contracts, formulation service retainers, paid pilot demonstrations",
+        "tech_stack_needed": "Feed formulation database, nutrient analysis workflows, spreadsheet/R/Python optimization tools, field training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training package on cultivation, safe processing, inclusion limits, and feeding management of Leucaena leaf meal for rabbits and other small livestock.",
+        "target_customers": "Department of Livestock Services extension networks, NGOs, rural women entrepreneurs, smallholder rabbit producers",
+        "revenue_model": "Training fees, donor-funded programs, certification workshops, bundled sale with starter feed kits",
+        "tech_stack_needed": "Mobile-friendly training content, demonstration plots, drying/milling SOPs, extension manuals, monitoring forms",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Rapid field test and quality-assurance protocol for Leucaena leaf meal covering moisture, crude protein proxy, and anti-nutritional risk grading to support safer commercial feed manufacturing.",
+        "target_customers": "Feed mills, university labs, private feed formulators, livestock research stations",
+        "revenue_model": "Kit sales, lab testing fees, B2B QA subscriptions",
+        "tech_stack_needed": "Portable moisture meter, lab assay workflow for mimosine, SOPs, database for batch traceability",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and backyard rabbit farmers in Bangladesh seeking cheaper feed without sacrificing growth performance",
+      "Commercial feed manufacturers looking for lower-cost, locally sourced plant protein ingredients for rabbit and small livestock feeds",
+      "Livestock NGOs, extension agencies, and youth entrepreneurship programs promoting low-cost animal protein production in rural areas"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for feed innovation and livestock productivity",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for adaptive agricultural research and scaling of farmer-ready technologies",
+      "IFAD or FAO livestock value-chain and smallholder resilience programs supporting low-cost feed technologies in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to standardize a 10% Leucaena-based rabbit feed formulation, validate it in larger farm trials with safety testing, and launch it through local feed mills as a certified low-cost rabbit concentrate. Parallel farmer training on Leucaena cultivation and leaf meal processing would strengthen raw-material supply and improve adoption.",
+    "bangladesh_context": "Although the paper is on rabbits rather than fisheries, it is highly relevant to Bangladesh’s broader livestock feed market, where imported or costly protein ingredients constrain profitability and locally available tree forages can reduce production costs. The opportunity fits Bangladesh’s smallholder production systems and extension-led adoption model, but commercial scaling would require feed safety and quality assurance around anti-nutritional compounds such as mimosine.",
+    "business_ideas": [
+      "Commercial rabbit concentrate premix or complete feed containing standardized 10% Leucaena leaf meal, positioned as a lower-cost protein alternative for smallholder and semi-commercial rabbit producers in Bangladesh.",
+      "Least-cost livestock feed formulation and on-farm adoption advisory service using local tree forages such as Leucaena to reduce dependence on expensive conventional protein ingredients.",
+      "Farmer training package on cultivation, safe processing, inclusion limits, and feeding management of Leucaena leaf meal for rabbits and other small livestock.",
+      "Rapid field test and quality-assurance protocol for Leucaena leaf meal covering moisture, crude protein proxy, and anti-nutritional risk grading to support safer commercial feed manufacturing."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:47:36.785385+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4286951762",
+    "title": "Efficacy as a growth promoter of Tulsi leaves extract in broiler production with carcass characteristics and hematological profile",
+    "year": 2021,
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "doi": "https://doi.org/10.5281/zenodo.5560188",
+    "citations": 0,
+    "authors": [
+      "Md Tahidul Islam",
+      "Md. Ashraf Zaman Faruk",
+      "Md. Sazzad Hossain",
+      "Dolan Das"
+    ],
+    "keywords": [
+      "Broiler",
+      "Biology",
+      "Traditional medicine",
+      "Biotechnology",
+      "Animal science",
+      "Medicine"
+    ],
+    "summary": "This study tested whether tulsi (Ocimum sanctum) leaf extract added to broiler feed and drinking water could act as a natural growth promoter in Cobb-500 chickens. In a small controlled trial, treated birds showed higher final body weight, better net profit per bird, and significant changes in some blood parameters, suggesting tulsi extract may be a low-cost phytogenic alternative to conventional growth promoters.",
+    "methodology": "Controlled broiler feeding trial using 30 day-old Cobb-500 chicks obtained from a local hatchery. After 7 days of acclimatization, birds were randomly assigned into two equal groups: an untreated control and a treatment group receiving tulsi leaf extract in feed and water. Growth performance was monitored weekly up to 30 days of age, and end-point hematological assessments were conducted for TEC, ESR, PCV, and hemoglobin. Basic production economics were also calculated by comparing profit per broiler between control and treatment groups.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized two-group controlled comparison",
+        "Descriptive statistics using mean ± standard deviation",
+        "Weekly body-weight monitoring and end-point growth comparison",
+        "Hypothesis testing for difference between treatment and control means",
+        "Likely independent-samples Student's t-test for final body weight and hematological traits",
+        "Significance threshold testing at the 1% level (p<0.01)",
+        "Partial budget or simple cost-return economic analysis"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Hematology testing for TEC, ESR, PCV, and hemoglobin",
+        "Phytogenic feed additive preparation from tulsi leaves extract"
+      ]
+    },
+    "findings": [
+      "Tulsi-supplemented broilers reached a higher final body weight (1600±44.80 g) than controls (1530±33.07 g), with treated birds showing greater net weight gain.",
+      "The treatment group generated higher economic return, with net profit per bird increasing from Tk. 24.51 in control birds to Tk. 32.50 in treated birds.",
+      "Hematological measures TEC, ESR, and PCV differed significantly between groups, while hemoglobin did not, indicating physiological effects without clear evidence of Hb change."
+    ],
+    "research_gaps": [
+      "The sample size was very small (30 birds total), limiting statistical power and confidence in commercial-scale performance claims.",
+      "The study used only one tulsi treatment condition and a short production window, so optimal dose, delivery method, and long-term safety were not established.",
+      "No microbiological, gut health, feed conversion ratio, mortality, residue, or large-farm validation data were provided, which are critical for product registration and market adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Standardized tulsi-based phytogenic broiler growth promoter in liquid or premix form for small and medium poultry farms as a natural alternative to antibiotic growth promoters.",
+        "target_customers": "Commercial broiler farms, contract growers, poultry feed dealers, and veterinary input retailers in Bangladesh and South Asia.",
+        "revenue_model": "Product sales through distributor and dealer networks, with recurring revenue from repeat flock-cycle purchases.",
+        "tech_stack_needed": "Botanical extraction and standardization process, formulation chemistry, shelf-stability testing, packaging, QA/QC lab assays for active compounds, field performance validation trials.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "On-farm phytogenic transition advisory service helping poultry producers replace or reduce antibiotic growth promoters using herbal additives, performance monitoring, and economics benchmarking.",
+        "target_customers": "Mid-size poultry integrators, independent broiler farms, hatchery-linked production networks, and livestock NGOs.",
+        "revenue_model": "Consulting fee, farm audit packages, and subscription-based flock performance monitoring.",
+        "tech_stack_needed": "Farm data collection templates, mobile reporting dashboard, nutrition protocols, veterinary advisory workflow, basic analytics for ROI tracking.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Tulsi leaf extract concentrate kit bundled with dosage instructions for village-level poultry producers who need a low-cost, locally sourced additive.",
+        "target_customers": "Smallholder broiler farmers, rural agro-vet shops, and micro-distributors in Bangladesh.",
+        "revenue_model": "Retail sale of concentrate bottles or sachets, plus reseller margins for agro-input shops.",
+        "tech_stack_needed": "Low-cost extraction/formulation, stable packaging, dosing guide, simple quality assurance, local manufacturing setup.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training module on herbal growth promoters, safe use, flock performance measurement, and antibiotic reduction strategies.",
+        "target_customers": "Department of Livestock Services extension networks, poultry cooperatives, NGOs, and private feed companies.",
+        "revenue_model": "Training fees, sponsored extension programs, and corporate partnership contracts.",
+        "tech_stack_needed": "Training curriculum, demonstration farm protocols, printed/mobile educational materials, simple performance calculators.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and semi-commercial broiler farmers in Bangladesh seeking low-cost growth promoters",
+      "Poultry integrators and feed-additive distributors looking for antibiotic-alternative product lines",
+      "Agro-veterinary retailers and livestock extension programs serving rural poultry producers"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Ministry of Fisheries and Livestock, Government of Bangladesh innovation or livestock development programs",
+      "USAID Feed the Future or similar donor-funded livestock productivity programs in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert tulsi extract into a standardized poultry phytogenic additive with validated dosing, shelf stability, and multi-farm efficacy data, then launch through feed dealers and poultry integrators. A pilot commercialization program should start with larger field trials measuring feed conversion, mortality, ROI, and regulatory compliance for herbal livestock inputs.",
+    "bangladesh_context": "Although this paper is on broilers rather than fisheries, it is highly relevant to Bangladesh’s broader livestock and feed-additive market, where low-cost natural growth promoters can reduce dependence on antibiotic inputs. The same commercialization logic may extend to aquaculture feed additives if separate species-specific trials are conducted under Bangladesh’s animal feed and veterinary regulatory framework.",
+    "business_ideas": [
+      "Standardized tulsi-based phytogenic broiler growth promoter in liquid or premix form for small and medium poultry farms as a natural alternative to antibiotic growth promoters.",
+      "On-farm phytogenic transition advisory service helping poultry producers replace or reduce antibiotic growth promoters using herbal additives, performance monitoring, and economics benchmarking.",
+      "Tulsi leaf extract concentrate kit bundled with dosage instructions for village-level poultry producers who need a low-cost, locally sourced additive.",
+      "Farmer training module on herbal growth promoters, safe use, flock performance measurement, and antibiotic reduction strategies."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:48:05.499716+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4387261453",
+    "title": "Effects of imidacloprid contaminated feed exposure on the spleen, lymph node, and mucosa-associated lymphoid tissues of adult male rabbits (Oryctolagus cuniculus)",
+    "year": 2023,
+    "journal": "Al-mağallaẗ al-ʻirāqiyyaẗ li-l-ʻulūm al-bayṭariyyaẗ/Iraqi journal of veterinary sciences",
+    "doi": "https://doi.org/10.33899/ijvs.2023.138026.2760",
+    "citations": 0,
+    "authors": [
+      "Alamgir Kobir",
+      "Nazmul H. Siddiqi",
+      "Morsheda Nasrin",
+      "Latifa Akter",
+      "Munmun Pervin",
+      "Ziaul Haque",
+      "Mohammad Rabiul Karim"
+    ],
+    "keywords": [
+      "Submucosa",
+      "White pulp",
+      "Lamina propria",
+      "Pathology",
+      "Lymphatic system",
+      "Biology",
+      "Red pulp",
+      "Trichrome",
+      "Spleen",
+      "Lymph",
+      "Population",
+      "Intestinal mucosa",
+      "Anatomy",
+      "Medicine",
+      "Epithelium",
+      "Immunology",
+      "Internal medicine",
+      "H&E stain",
+      "Immunohistochemistry"
+    ],
+    "summary": "This study evaluated whether chronic oral exposure to imidacloprid-contaminated forage causes damage to lymphoid organs and mucosa-associated lymphoid tissues in adult male rabbits. Over a 90-day feeding trial, exposed rabbits developed clear microscopic lesions—including lymph node follicular atrophy, splenic white pulp depletion, disrupted red pulp reticular architecture, and inflammatory mononuclear cell infiltration in respiratory and intestinal mucosa—indicating immunotoxic effects despite no obvious gross lesions.",
+    "methodology": "Controlled in vivo toxicology experiment using 12 adult male rabbits divided into exposed and control groups (n=6 each). The treatment group was fed green grass sprayed with imidacloprid solution at 100 mg/L every alternate day for 90 days, while controls received pesticide-free feed and water ad libitum. After necropsy via ventromedial opening, spleen, lymph nodes, trachea, esophagus, and intestinal tissues were collected for gross examination and histopathology, including tissue architecture assessment and reticular/connective tissue visualization using trichrome staining.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive pathology scoring or qualitative lesion comparison",
+        "Group-wise comparison of exposed vs control animals",
+        "Semi-quantitative histopathological assessment likely used or suitable",
+        "Frequency/count comparison of lesions across organs likely used or suitable",
+        "Morphometric comparison of lymphoid follicle size/number likely applicable but not explicitly reported"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "GraphPad Prism",
+        "ImageJ"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "rstatix",
+        "lme4"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "opencv-python",
+        "scikit-image"
+      ],
+      "ai_ml_techniques": [
+        "Digital histopathology image classification using CNNs (applicable)",
+        "Automated lesion segmentation in tissue sections (applicable)",
+        "Anomaly detection for tissue architecture disruption (applicable)"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Histopathology",
+        "Necropsy",
+        "Trichrome staining",
+        "Light microscopy",
+        "Potential digital slide scanning for future translation"
+      ]
+    },
+    "findings": [
+      "Imidacloprid-exposed rabbits showed lymph node atrophy with degenerative lymphoid follicles, poor cortex-medulla differentiation, and reduced number and size of cortical follicles.",
+      "The spleen of exposed rabbits had atrophic white pulp with lymphoid depletion and irregular, depleted reticular fiber meshwork in the red pulp, indicating compromised splenic microarchitecture.",
+      "Mucosa-associated lymphoid tissues were affected by mononuclear cell infiltration in the trachea, esophagus, and small intestine (duodenum, jejunum, ileum), supporting systemic immunotoxic and inflammatory effects of chronic dietary imidacloprid exposure."
+    ],
+    "research_gaps": [
+      "Small sample size (n=6 per group) limits statistical power and generalizability for dose-response or population-level inference.",
+      "Only one exposure concentration and one exposure schedule were tested, so no threshold, NOAEL, or dose-response relationship can be derived.",
+      "The study is histopathology-focused and lacks immune function assays, residue quantification in tissues/feed, hematology, cytokine profiling, microbiology, and recovery/reversibility assessment."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A veterinary pesticide immunotoxicity screening panel combining feed residue testing with blood/biomarker and histopathology referral workflows for livestock and rabbit farms exposed to pesticide-sprayed forage.",
+        "target_customers": "Commercial rabbit farms, poultry and small ruminant farms using cut-and-carry fodder, veterinary diagnostic laboratories, feed safety inspectors",
+        "revenue_model": "Per-test kit sales plus laboratory confirmation fees and annual farm screening contracts",
+        "tech_stack_needed": "Lateral-flow or ELISA-based pesticide screening, sample prep consumables, optional LC-MS/MS lab backend, cloud reporting portal, mobile sample logging app",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A farm input traceability and pesticide-risk management platform that tracks sprayed forage, pre-harvest intervals, animal exposure windows, and veterinary incident reporting to reduce livestock immunotoxicity risks.",
+        "target_customers": "Medium to large livestock integrators, rabbit producers, feed aggregators, agricultural extension programs, food safety compliance teams",
+        "revenue_model": "Subscription by farm/site, enterprise dashboard licenses, implementation and training fees",
+        "tech_stack_needed": "Mobile app, cloud database, QR/lot traceability, rule engine for withholding periods, analytics dashboard, optional integration with residue testing labs",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Veterinary toxicopathology and pesticide risk audit service for farms and feed supply chains, including forage-spray protocol review, tissue pathology interpretation, and corrective action plans.",
+        "target_customers": "Commercial farms, veterinary hospitals, feed producers, agribusiness exporters, regulators investigating morbidity events",
+        "revenue_model": "Project-based consulting fees, retainer contracts, training workshops",
+        "tech_stack_needed": "Standardized audit framework, digital pathology reporting tools, residue sampling SOPs, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Digital histopathology image analysis platform for automated scoring of lymphoid depletion, follicular atrophy, and inflammatory infiltration in toxicology studies.",
+        "target_customers": "Veterinary schools, CROs, toxicology labs, pesticide registrants, academic pathology departments",
+        "revenue_model": "Software license, per-slide analysis fee, enterprise deployment",
+        "tech_stack_needed": "Whole-slide imaging, CNN/segmentation models, annotation interface, pathology database, cloud or on-prem deployment",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial rabbit producers and specialty livestock farms relying on fresh-cut green forage that may be pesticide-sprayed",
+      "Veterinary diagnostic laboratories and university pathology departments conducting toxicology and herd health investigations",
+      "Agricultural regulators, food safety authorities, and extension agencies responsible for pesticide-use compliance and livestock exposure prevention"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation - livestock health and food systems safety programs",
+      "USAID Feed the Future Innovation Labs or related agricultural safety initiatives",
+      "World Bank or IFC agrifood safety and One Health programs in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert these histopathological findings into a farm-facing pesticide exposure screening service that combines forage residue testing, exposure-risk traceability, and veterinary interpretation for early detection of immunotoxic feed hazards. A parallel higher-value pathway is a digital pathology tool trained on annotated lymphoid tissue lesions from pesticide toxicology cases for labs and CROs.",
+    "bangladesh_context": "This research is relevant to Bangladesh because smallholder livestock and rabbit production often depend on locally collected green fodder that may be sprayed with agrochemicals, while feed safety surveillance remains limited. The strongest market opportunity is in low-cost pesticide-risk screening and advisory services that fit Bangladesh’s mixed crop-livestock systems and evolving food safety regulation.",
+    "business_ideas": [
+      "A veterinary pesticide immunotoxicity screening panel combining feed residue testing with blood/biomarker and histopathology referral workflows for livestock and rabbit farms exposed to pesticide-sprayed forage.",
+      "A farm input traceability and pesticide-risk management platform that tracks sprayed forage, pre-harvest intervals, animal exposure windows, and veterinary incident reporting to reduce livestock immunotoxicity risks.",
+      "Veterinary toxicopathology and pesticide risk audit service for farms and feed supply chains, including forage-spray protocol review, tissue pathology interpretation, and corrective action plans.",
+      "Digital histopathology image analysis platform for automated scoring of lymphoid depletion, follicular atrophy, and inflammatory infiltration in toxicology studies."
+    ],
+    "saas_ideas": [
+      "A farm input traceability and pesticide-risk management platform that tracks sprayed forage, pre-harvest intervals, animal exposure windows, and veterinary incident reporting to reduce livestock immunotoxicity risks."
+    ],
+    "processed_at": "2026-06-03T16:48:38.222901+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4394585729",
+    "title": "Synbiotics Supplementation Enhances Body Growth, Improves Intestinal Health, and Strengthens Immunity in the Asian Fossil Cat",
+    "year": 2024,
+    "journal": "SSRN Electronic Journal",
+    "doi": "https://doi.org/10.2139/ssrn.4786727",
+    "citations": 0,
+    "authors": [
+      "Sadia Salam Linda",
+      "Sadia Afrin Mou",
+      "Md. Jobayer Islam",
+      "Md Shahjahan",
+      "Sadiqul M. Islam"
+    ],
+    "keywords": [
+      "Synbiotics",
+      "Immunity",
+      "Biology",
+      "Medicine",
+      "Immunology",
+      "Zoology",
+      "Immune system",
+      "Genetics"
+    ],
+    "summary": "This paper likely evaluates whether dietary synbiotics—combinations of probiotics and prebiotics—can improve growth performance, gut condition, and immune competence in the Asian fossil cat, a small carnivorous mammal likely studied under captive or managed feeding conditions. Based on the title, the study found that synbiotic supplementation enhanced body growth, improved intestinal health markers such as gut morphology or microbiota balance, and strengthened host immunity, indicating potential value for captive animal nutrition and health management.",
+    "methodology": "The study was most likely a controlled feeding trial in captive Asian fossil cats or a closely managed experimental population, with animals assigned to a control diet and one or more synbiotic-supplemented diets over a defined period. Methods likely included repeated body weight and feed intake measurements, post-trial or periodic assessment of intestinal health through fecal scoring, gut histology, or microbiological assays, and immune evaluation using hematology, serum biochemistry, immunoglobulin levels, leukocyte profiling, or cytokine-related biomarkers. Given the journal context and title wording, the work appears experimental rather than observational, with comparative analysis across treatment groups.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design or parallel-group controlled trial comparison",
+        "Descriptive statistics (mean ± SD or SEM)",
+        "One-way ANOVA for treatment-group comparisons",
+        "Repeated-measures ANOVA for growth over time",
+        "Post hoc multiple comparison tests such as Tukey's HSD or Duncan's multiple range test",
+        "Student's t-test if only control vs treatment groups were used",
+        "Nonparametric tests such as Kruskal-Wallis if sample size was small or assumptions failed",
+        "Normality testing (Shapiro-Wilk)",
+        "Homogeneity of variance testing (Levene's test)",
+        "Feed conversion ratio and growth performance index calculations",
+        "Percent change and relative improvement calculations",
+        "Correlation analysis between gut health and immune indicators"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "GraphPad Prism",
+        "SAS",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "lme4",
+        "nlme",
+        "car",
+        "emmeans",
+        "rstatix",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No clear evidence of AI/ML use; conventional biostatistics are more likely",
+        "Potential future application: microbiome-based classification models for responder vs non-responder animals"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Probiotic-prebiotic feed formulation",
+        "Hematology assays",
+        "Serum immunoassays such as ELISA",
+        "Gut histopathology",
+        "Microbiological culture or fecal microbial profiling",
+        "PCR or qPCR for immune or microbial markers if molecular assays were included"
+      ]
+    },
+    "findings": [
+      "Synbiotic supplementation likely increased body weight gain and improved overall growth performance relative to unsupplemented controls.",
+      "The supplemented diet appears to have improved intestinal health, potentially through better gut integrity, more favorable intestinal morphology, reduced digestive disturbance, or improved microbial balance.",
+      "Immune status was strengthened in treated animals, likely reflected in improved hematological or serum immune biomarkers and lower susceptibility to subclinical gastrointestinal stress."
+    ],
+    "research_gaps": [
+      "The abstract is unavailable, so the exact synbiotic strains, prebiotic composition, dosage, and treatment duration are unclear, limiting reproducibility and direct product translation.",
+      "It is unknown whether the study included sufficient sample size, sex/age stratification, microbiome sequencing, or long-term safety follow-up, which are important for commercialization in companion or zoo animal nutrition.",
+      "The work appears species-specific and likely captive-based; broader validation across related small carnivores, domestic felids, or different husbandry systems is needed before market scaling."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Develop a synbiotic nutraceutical feed topper formulated for captive wild felids and exotic carnivores to improve growth, gut health, and immune resilience in zoos, breeding centers, and wildlife rehabilitation facilities.",
+        "target_customers": "Zoos, safari parks, wildlife rescue centers, exotic animal breeders, and veterinary hospitals managing wild or non-domestic felids in South Asia and global emerging zoo markets.",
+        "revenue_model": "Direct product sales to institutions, distributor partnerships, and recurring bulk purchase contracts.",
+        "tech_stack_needed": "Probiotic strain bank, prebiotic formulation capability, feed-grade encapsulation, stability testing, GMP manufacturing, veterinary efficacy validation.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Create a gut-health monitoring panel for captive carnivores combining fecal consistency scoring, pathogen screening, and immune biomarker testing to personalize synbiotic use.",
+        "target_customers": "Zoo veterinarians, exotic animal clinics, wildlife rehabilitation programs, academic animal nutrition labs.",
+        "revenue_model": "Per-test kit sales, lab service fees, and bundled product-plus-diagnostics contracts.",
+        "tech_stack_needed": "Fecal sampling kits, ELISA or lateral-flow biomarker assays, optional qPCR panel, cloud dashboard for longitudinal health records.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer evidence-based nutrition and microbiome optimization consulting for captive carnivores using synbiotic protocols, health auditing, and feeding program design.",
+        "target_customers": "Zoos, breeding centers, conservation NGOs, and high-value private exotic animal collections.",
+        "revenue_model": "Consulting retainers, protocol design fees, staff training packages, and annual health optimization contracts.",
+        "tech_stack_needed": "Veterinary nutrition expertise, data capture software, laboratory partnerships, outcome tracking analytics.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop a standardized synbiotic trial platform for veterinary and zoo nutrition research, including formulation templates, biomarker panels, and statistical analysis workflows.",
+        "target_customers": "University veterinary faculties, animal nutrition companies, zoo research units, contract research organizations.",
+        "revenue_model": "Licensing, contract research fees, and subscription access to protocols and benchmarking datasets.",
+        "tech_stack_needed": "Trial management software, biomarker assay SOPs, statistical templates in R/Python, secure database infrastructure.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Zoo and wildlife park veterinary nutrition departments managing captive carnivores",
+      "Wildlife rehabilitation centers and conservation breeding programs for small felids and other sensitive carnivores",
+      "Exotic animal feed manufacturers and veterinary nutraceutical companies seeking evidence-backed specialty formulations"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Science and Technology special allocation for animal health and biotechnology research",
+      "World Organisation for Animal Health (WOAH) capacity-building and animal health support programs",
+      "The Rufford Foundation or similar wildlife conservation small grants for captive conservation and species health management"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the tested synbiotic formulation into a veterinary-grade specialty supplement for captive felids, then validate it through multicenter zoo trials measuring growth, stool quality, and immune biomarkers. If outcomes are consistent, the product can be commercialized through zoo supply distributors and veterinary nutraceutical channels with species-specific dosing guidance.",
+    "bangladesh_context": "Bangladesh has growing interest in animal biotechnology, veterinary feed innovation, and wildlife conservation, creating a niche opportunity for locally manufactured synbiotic supplements and diagnostic support tools. Although the paper is not directly about aquaculture, the same synbiotic formulation and validation framework is highly relevant to Bangladesh’s livestock, poultry, and aquaculture feed-additive markets, where gut health and immunity are major commercial priorities.",
+    "business_ideas": [
+      "Develop a synbiotic nutraceutical feed topper formulated for captive wild felids and exotic carnivores to improve growth, gut health, and immune resilience in zoos, breeding centers, and wildlife rehabilitation facilities.",
+      "Create a gut-health monitoring panel for captive carnivores combining fecal consistency scoring, pathogen screening, and immune biomarker testing to personalize synbiotic use.",
+      "Offer evidence-based nutrition and microbiome optimization consulting for captive carnivores using synbiotic protocols, health auditing, and feeding program design.",
+      "Develop a standardized synbiotic trial platform for veterinary and zoo nutrition research, including formulation templates, biomarker panels, and statistical analysis workflows."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:49:10.544491+00:00"
+  }
+]

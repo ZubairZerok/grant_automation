@@ -1,0 +1,1867 @@
+[
+  {
+    "id": "https://openalex.org/W2998330586",
+    "title": "Nondestructive sex-specific monitoring of early embryonic development rate in white layer chicken eggs using visible light transmission",
+    "year": 2020,
+    "journal": "British Poultry Science",
+    "doi": "https://doi.org/10.1080/00071668.2019.1702149",
+    "citations": 28,
+    "authors": [
+      "Afzal Rahman",
+      "Md. Syduzzaman",
+      "Alin Khaliduzzaman",
+      "Shinichi Fujitani",
+      "Ayuko Kashimori",
+      "Tetsuhito Suzuki",
+      "Yuichi Ogawa",
+      "Naoshi Kondo"
+    ],
+    "keywords": [
+      "Embryogenesis",
+      "Hatching",
+      "Biology",
+      "Embryo",
+      "Incubation",
+      "Andrology",
+      "Embryonic stem cell",
+      "Erythropoiesis",
+      "Internal medicine",
+      "Cell biology",
+      "Animal science",
+      "Genetics",
+      "Anemia",
+      "Medicine",
+      "Biochemistry"
+    ],
+    "summary": "This study tested whether visible-light transmission through intact white layer chicken eggs can noninvasively track sex-specific differences in very early embryonic development. By measuring the longitudinal transmission ratio T575/T598, which reflects hemoglobin-related absorbance, the authors detected embryonic development by day 3 of incubation and found statistically significant sex-linked differences in the signal at days 3 and 7, indicating potential for precision incubation monitoring and early in-ovo phenotyping.",
+    "methodology": "Controlled laboratory incubation experiment on white layer chicken eggs using nondestructive longitudinal visible-light transmission measurements from incubation day 0 to day 8. The researchers repeatedly measured the haemoglobin-sensitive spectral ratio T575/T598 through the long axis of each egg, compared temporal spectral changes as a proxy for erythropoiesis and embryonic growth rate, and confirmed chick sex two days after hatch to retrospectively classify spectral trajectories as male or female. The design is a longitudinal repeated-measures optical sensing study focused on in-ovo embryogenesis monitoring.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of mean T575/T598 ratio by incubation day and sex",
+        "Hypothesis testing for sex differences at specific incubation days",
+        "Likely independent-samples t-tests or one-way ANOVA for male vs female comparisons on each day",
+        "Repeated-measures trend assessment across days",
+        "Signal-to-noise comparison between longitudinal and previously reported lateral transmission approaches",
+        "P-value based significance testing (reported P < 0.001 and P < 0.05)",
+        "Potential confidence interval estimation for group means"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel",
+        "OriginPro",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Time-series classification of spectral embryonic development trajectories",
+        "Binary sex prediction from early optical features",
+        "Supervised machine learning using logistic regression, random forest, or gradient boosting on spectral ratios",
+        "Anomaly detection for nonviable or delayed embryos"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Visible-light transmission spectroscopy",
+        "Longitudinal egg optical sensing",
+        "In-ovo phenotyping",
+        "Post-hatch sex confirmation",
+        "Incubation monitoring instrumentation"
+      ]
+    },
+    "findings": [
+      "Longitudinal visible-light transmission detected embryonic development from day 3 (72 h) of incubation, about 36 hours earlier than prior lateral spectral methods.",
+      "Male embryos showed a significantly lower mean T575/T598 ratio at day 3, indicating higher hemoglobin absorbance and suggesting faster early erythropoiesis/embryonic growth than females at that stage.",
+      "Female embryos showed a significantly lower mean T575/T598 ratio at day 7, implying a later shift in erythropoietic dynamics potentially linked to sex-specific endocrine regulation."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, breed-line variability, hatchability stratification, or effect sizes, limiting assessment of robustness and commercial predictive accuracy.",
+      "The method was demonstrated on white layer chicken eggs only; performance on brown eggs, broilers, duck eggs, quail eggs, or under commercial hatchery conditions remains unvalidated.",
+      "The study identifies sex-linked average differences but does not establish a deployable individual-egg sex-classification model with sensitivity, specificity, false positive rate, throughput, and economic benchmarks."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Develop an inline hatchery optical candling device that uses longitudinal visible-light transmission and embedded analytics to classify early embryonic development rate and estimate sex-linked probability at day 3-7 without opening eggs.",
+        "target_customers": "Commercial layer hatcheries, breeder operations, poultry integrators, and hatchery equipment distributors in Asia, Europe, and the Middle East",
+        "revenue_model": "Capital equipment sale plus annual software/license fee and maintenance contracts",
+        "tech_stack_needed": "LED light source centered around haemoglobin-sensitive wavelengths, photodiodes or compact spectrometer, egg-handling conveyor integration, embedded processor, calibration software, predictive ML classifier, hatchery dashboard",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Create a precision incubation analytics platform that aggregates optical transmission data, predicts embryo development trajectories, flags delayed eggs, and optimizes incubator settings by flock, breeder age, and batch.",
+        "target_customers": "Large poultry hatcheries, poultry genetics companies, contract hatchery managers, incubation consultants",
+        "revenue_model": "Per-incubator or per-egg subscription, enterprise SaaS contracts, data analytics upsell",
+        "tech_stack_needed": "Cloud database, IoT sensor integration, dashboard UI, time-series analytics engine, API for hatchery machines, alerting system, model training pipeline",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Sell a benchtop laboratory spectral egg-monitoring system for universities and poultry R&D labs studying embryogenesis, sex-linked development, incubation biology, and noninvasive phenotyping.",
+        "target_customers": "Animal science departments, poultry research institutes, breeding companies, veterinary schools",
+        "revenue_model": "Instrument sales, consumables/calibration kits, service agreements",
+        "tech_stack_needed": "Compact spectrometer, standardized egg holder for longitudinal alignment, analysis software, exportable raw spectral data tools, calibration standards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Patent the longitudinal egg-transmission measurement geometry and haemoglobin-ratio decision logic, then license it to established hatchery automation OEMs.",
+        "target_customers": "Manufacturers of incubators, candling systems, and hatchery automation lines",
+        "revenue_model": "Upfront licensing fee, royalty on units sold, co-development agreements",
+        "tech_stack_needed": "Patent portfolio, validated prototype, reference algorithms, OEM integration specifications",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer hatchery process-optimization services using optical embryo monitoring to reduce incubation losses, improve chick uniformity, and support welfare-aligned layer production decisions.",
+        "target_customers": "Regional hatcheries in emerging poultry markets, breeder farms, agribusiness groups upgrading incubation operations",
+        "revenue_model": "Project fees, recurring monitoring contracts, training packages",
+        "tech_stack_needed": "Portable sensing hardware, analytical reporting tools, SOPs, technician training modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Industrial white-layer hatcheries seeking earlier embryo viability and development monitoring",
+      "Poultry breeding/genetics companies interested in noninvasive in-ovo phenotyping and sex-linked developmental traits",
+      "University and government poultry research laboratories needing spectral embryology instrumentation"
+    ],
+    "funding_opportunities": [
+      "USDA Small Business Innovation Research (SBIR) program for animal production technologies",
+      "Horizon Europe / EIC Accelerator for animal health, agritech sensing, and precision livestock systems",
+      "Bill & Melinda Gates Foundation or FCDO-supported livestock productivity and food systems innovation programs relevant to emerging markets"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the T575/T598 laboratory concept into a calibrated multispectral hatchery sensor that scans eggs on day 3-7 and feeds a supervised classification model for embryo development status and sex-linked probability. Commercial validation should focus on throughput, individual-egg prediction accuracy, hatchability impact, and ROI in layer hatcheries where early noninvasive sorting and incubation optimization create immediate economic value.",
+    "bangladesh_context": "Although the paper is on poultry rather than fisheries, the technology is relevant to Bangladesh’s broader livestock and agritech sectors, especially for modernizing layer hatcheries and reducing incubation inefficiencies in a fast-growing poultry market. Bangladesh could support adoption through university-industry collaboration, local sensor assembly, and alignment with livestock productivity and animal welfare modernization initiatives.",
+    "business_ideas": [
+      "Develop an inline hatchery optical candling device that uses longitudinal visible-light transmission and embedded analytics to classify early embryonic development rate and estimate sex-linked probability at day 3-7 without opening eggs.",
+      "Create a precision incubation analytics platform that aggregates optical transmission data, predicts embryo development trajectories, flags delayed eggs, and optimizes incubator settings by flock, breeder age, and batch.",
+      "Sell a benchtop laboratory spectral egg-monitoring system for universities and poultry R&D labs studying embryogenesis, sex-linked development, incubation biology, and noninvasive phenotyping.",
+      "Patent the longitudinal egg-transmission measurement geometry and haemoglobin-ratio decision logic, then license it to established hatchery automation OEMs.",
+      "Offer hatchery process-optimization services using optical embryo monitoring to reduce incubation losses, improve chick uniformity, and support welfare-aligned layer production decisions."
+    ],
+    "saas_ideas": [
+      "Create a precision incubation analytics platform that aggregates optical transmission data, predicts embryo development trajectories, flags delayed eggs, and optimizes incubator settings by flock, breeder age, and batch."
+    ],
+    "processed_at": "2026-06-03T16:33:31.377838+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3086247917",
+    "title": "Automated feeding of sheep. 1. Changes in feeding behaviour in response to restricted and ad libitum feeding",
+    "year": 2020,
+    "journal": "Animal Production Science",
+    "doi": "https://doi.org/10.1071/an20146",
+    "citations": 8,
+    "authors": [
+      "R. Behrendt",
+      "S. K. Muir",
+      "M Moniruzzaman",
+      "Gavin Kearney",
+      "Matthew I. Knight"
+    ],
+    "keywords": [
+      "Meal",
+      "Animal science",
+      "Hay",
+      "Allowance (engineering)",
+      "Biology",
+      "Morning",
+      "Feeding behavior",
+      "Food science"
+    ],
+    "summary": "This study used automated feeding units to quantify how group-housed sheep change feeding behaviour when feed is restricted versus offered ad libitum. The main finding was that sheep rapidly adapted to restricted allowances by concentrating meals soon after feed reset, while severe restriction reduced meal size and eating rate and lengthened meal duration; once feed became ad libitum, sheep returned to a preferred meal pattern, suggesting automated systems can manage large sheep groups and generate behaviour data useful for precision feeding.",
+    "methodology": "Controlled animal feeding trial using 126 Maternal Composite ewes housed in groups of 18 per pen, with two automated feeders per pen recording all feeding and non-feeding events at the individual level. The experiment included an initial ad libitum adaptation phase, a 41-day restricted-feeding phase with randomized daily allowance treatments set at 40%, 60%, 80%, 100%, 140% and 180% of estimated maintenance and a small meal cap, followed by a common intermediate allowance phase and a final ad libitum phase. Behavioural variables derived from feeder logs included meal timing, number of meals, meal size, meal duration, eating rate, and non-feeding events, enabling repeated-measures comparison of behavioural responses across feeding regimes.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized controlled feeding trial analysis",
+        "Repeated-measures analysis across experimental periods",
+        "Linear mixed-effects modeling or mixed-model ANOVA for pen/treatment/day effects",
+        "ANOVA for treatment comparisons among maintenance allowance levels",
+        "Post hoc pairwise multiple comparisons (e.g. Tukey HSD or least significant differences)",
+        "Descriptive time-of-day feeding pattern analysis",
+        "Event-log derived behavioural metric calculation",
+        "Potential covariance structure modeling for repeated observations within sheep"
+      ],
+      "software_tools": [
+        "R",
+        "SAS",
+        "GenStat",
+        "Excel"
+      ],
+      "r_packages": [
+        "lme4",
+        "nlme",
+        "emmeans",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "lubridate"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Behavioural event classification from feeder sensor streams",
+        "Time-series anomaly detection for identifying abnormal feeding patterns",
+        "Clustering of feeding phenotypes for precision livestock management",
+        "Predictive modeling of hunger or efficiency from feeder logs"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Automated sheep feeding units with individual animal access control and event logging",
+        "RFID-based individual identification likely integrated with feeders",
+        "Precision livestock behavioural telemetry from feeder interactions"
+      ]
+    },
+    "findings": [
+      "Under restricted feeding, sheep shifted meal timing toward the early morning immediately after daily feed allowances were reset at midnight, and this effect was strongest in the most feed-restricted animals.",
+      "The number of non-feeding events remained about 8 per day across restricted allowance levels, indicating this metric did not scale with hunger and may be a poor standalone welfare or motivation indicator.",
+      "At 40% of maintenance, sheep showed smaller meals, longer meal duration, and lower eating rate; when returned to ad libitum feeding, sheep reverted to a preferred meal number and size and reduced non-feeding events to fewer than two per day, although some eating-rate differences persisted."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate whether feeder behaviour correlated with biological outcomes such as bodyweight change, feed conversion efficiency, wool growth, reproduction, or health status, limiting commercial decision rules.",
+      "The trial used hay-based pellets and a specific ewe genotype under controlled pen conditions, so generalizability to pasture-based systems, other breeds, lambs, rams, or different supplements remains uncertain.",
+      "Non-feeding events were shown to be weak indicators of hunger, but the study did not develop predictive algorithms or validated composite behavioural indices for welfare monitoring, feeder optimization, or disease detection."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A solar-powered RFID-enabled automated supplementary feeder for extensive sheep systems that meters small meals, logs individual intake behaviour, and alerts producers to abnormal feeding patterns or under-consumption.",
+        "target_customers": "Large sheep stations and mixed crop-livestock producers in Australia, New Zealand, and other dryland grazing regions managing group-housed or paddock-fed flocks.",
+        "revenue_model": "Upfront hardware sales plus annual software/service contract for analytics dashboard and maintenance.",
+        "tech_stack_needed": "RFID ear tag readers, ruggedized feeder hardware, load cells, microcontroller/edge computer, cellular or LoRaWAN connectivity, cloud database, behaviour analytics software, producer dashboard.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Precision flock feeding analytics software that converts feeder event logs into actionable KPIs such as hunger pressure, feeder competition, adaptation rate, and likely feed-efficiency classes for each animal or mob.",
+        "target_customers": "Commercial sheep enterprises, feedlot operators, sheep genetics companies, and research farms already using automated feeding equipment.",
+        "revenue_model": "Per-animal or per-farm subscription, enterprise licenses for genetics companies, and API fees for feeder manufacturers.",
+        "tech_stack_needed": "Cloud analytics platform, time-series database, statistical models, ML-based behavioural profiling, mobile/web dashboard, integrations with RFID and feeder OEM systems.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized automated feeding research platform for universities and breeding companies to phenotype feeding behaviour under controlled restriction and ad libitum regimes.",
+        "target_customers": "Animal science departments, government livestock research institutes, sheep breeding programs, and feed companies testing pellet formulations.",
+        "revenue_model": "Equipment sales, software licenses, data analysis packages, and paid experimental design support.",
+        "tech_stack_needed": "Instrumented feeders, RFID tagging, experimental control software, high-resolution event logging, data export tools, mixed-model analysis templates.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Precision supplementary feeding advisory service that uses automated feeder data to optimize ration allocation, feeding schedules, and feeder density while reducing labour and feed waste.",
+        "target_customers": "Progressive sheep producers, feedlot managers, pastoral companies, and agri-investors scaling intensive or semi-intensive sheep enterprises.",
+        "revenue_model": "Consulting fees, annual advisory retainers, and outcome-based contracts tied to feed savings or performance improvements.",
+        "tech_stack_needed": "Data ingestion tools, benchmarking database, decision-support models, on-farm connectivity, and reporting dashboards.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License behavioural algorithms that infer feeding motivation, feeder competition, and adaptation states from automated feeder events to existing livestock equipment manufacturers.",
+        "target_customers": "Manufacturers of automated feeders, RFID livestock equipment providers, and precision livestock technology firms.",
+        "revenue_model": "Licensing fees, royalties per deployed unit, and co-development agreements.",
+        "tech_stack_needed": "Proprietary behavioural feature engineering, validation datasets, embedded analytics modules, API/firmware integration.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Extensive sheep producers needing labour-saving supplementary feeding and individual intake visibility across large flocks.",
+      "Sheep genetics and breeding companies seeking scalable phenotyping tools for feed efficiency and behavioural traits.",
+      "Universities, government livestock institutes, and commercial nutrition companies conducting controlled feeding and welfare research."
+    ],
+    "funding_opportunities": [
+      "AgriFutures Australia Producer Technology Uptake Program or sheep-industry aligned RD&E funding",
+      "Meat & Livestock Australia (MLA) research, development and adoption funding for sheep productivity and precision livestock systems",
+      "Australian Government Cooperative Research Centres Projects (CRC-P) grants for agtech commercialization"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to turn automated feeder event logging into a commercial precision-feeding platform that combines rugged feeder hardware with software that detects restriction responses, optimizes meal delivery, and flags animals with atypical intake patterns. A pilot with large sheep producers and breeding programs could validate feed savings, labour reduction, and improved intake control, then support OEM partnerships or direct equipment sales.",
+    "bangladesh_context": "Although the paper is about sheep rather than fish, the core commercialization logic is relevant to Bangladesh because automated individual feeding analytics could be adapted for intensive aquaculture and small-ruminant systems where feed cost dominates production economics. Bangladesh’s growing livestock and aquaculture sectors create an opportunity for low-cost sensor-driven feeding platforms, especially if localized for smallholder conditions and supported through public agricultural digitization programs.",
+    "business_ideas": [
+      "A solar-powered RFID-enabled automated supplementary feeder for extensive sheep systems that meters small meals, logs individual intake behaviour, and alerts producers to abnormal feeding patterns or under-consumption.",
+      "Precision flock feeding analytics software that converts feeder event logs into actionable KPIs such as hunger pressure, feeder competition, adaptation rate, and likely feed-efficiency classes for each animal or mob.",
+      "A standardized automated feeding research platform for universities and breeding companies to phenotype feeding behaviour under controlled restriction and ad libitum regimes.",
+      "Precision supplementary feeding advisory service that uses automated feeder data to optimize ration allocation, feeding schedules, and feeder density while reducing labour and feed waste.",
+      "License behavioural algorithms that infer feeding motivation, feeder competition, and adaptation states from automated feeder events to existing livestock equipment manufacturers."
+    ],
+    "saas_ideas": [
+      "Precision flock feeding analytics software that converts feeder event logs into actionable KPIs such as hunger pressure, feeder competition, adaptation rate, and likely feed-efficiency classes for each animal or mob."
+    ],
+    "processed_at": "2026-06-03T16:34:07.320506+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3009160433",
+    "title": "Welfare Assessment of Dairy Cows in Small Farms in Bangladesh",
+    "year": 2020,
+    "journal": "Animals",
+    "doi": "https://doi.org/10.3390/ani10030394",
+    "citations": 21,
+    "authors": [
+      "Mohammad Ariful Islam",
+      "Arvind Sharma",
+      "Shamir Ahsan",
+      "Shimul Mazumdar",
+      "Kalyan Rudra",
+      "Clive Phillips"
+    ],
+    "keywords": [
+      "Lameness",
+      "Welfare",
+      "Animal welfare",
+      "Deworming",
+      "Hygiene",
+      "Medicine",
+      "Environmental health",
+      "Business",
+      "Veterinary medicine",
+      "Dairy cattle",
+      "Agricultural science",
+      "Animal science",
+      "Biology",
+      "Surgery",
+      "Economics"
+    ],
+    "summary": "This study adapted dairy-cow welfare assessment methods typically used in intensive systems to evaluate 700 cows across 70 smallholder farms in Sirajgonj, Bangladesh. It found that while lameness prevalence was relatively low (4.3%), cows commonly had carpal and hock injuries, poor cleanliness, thin body condition, and inconsistent preventive healthcare, indicating major welfare and productivity constraints linked to flooring, bedding, hygiene, and farmer awareness.",
+    "methodology": "Cross-sectional field survey of 70 small dairy farms in the Sirajgonj district of Bangladesh, combining direct on-farm physical examination of 700 dairy cows with a structured farmer questionnaire. The protocol was a modified welfare assessment framework focused on practical health- and economics-related indicators for smallholder systems, including lameness scoring, lesion detection on body and limbs, cleanliness scoring, body condition assessment, milk-yield recording, and collection of management data such as vaccination, deworming, hygiene practices, and farmer perceptions of animal welfare.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (means, ranges, prevalence/proportion estimates)",
+        "Cross-sectional prevalence estimation",
+        "Farm-level aggregation/averaging of milk yield and welfare indicators",
+        "Structured questionnaire tabulation and frequency analysis",
+        "Likely confidence interval estimation for proportions",
+        "Likely comparative analysis across farms or management categories using chi-square tests for categorical variables",
+        "Likely t-tests or ANOVA/nonparametric comparisons for continuous outcomes if subgroup comparisons were performed",
+        "Potential logistic regression for associations between management practices and welfare outcomes, although not stated in the abstract"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "epiR",
+        "lme4",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML explicitly used",
+        "Potential future risk scoring or classification models for welfare non-compliance",
+        "Potential computer vision for lesion/body condition/cleanliness scoring from smartphone images"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing explicitly used",
+        "Basic farm location mapping in QGIS or ArcGIS could support regional scaling"
+      ],
+      "other_tech": [
+        "On-farm clinical examination",
+        "Structured survey instruments",
+        "Body condition scoring systems",
+        "Locomotion/lameness scoring",
+        "Lesion and hygiene assessment checklists"
+      ]
+    },
+    "findings": [
+      "Average milk yield across farms was 10.3 L/day (range 6.3-14.2), and cows were generally thin based on body condition assessment, suggesting nutritional or management limitations.",
+      "Lameness prevalence was 4.3%, lower than often reported in intensive dairy systems, but injuries at the carpal and hock joints were very common (56% and 51% of cows, respectively), indicating inadequate flooring and/or bedding.",
+      "Preventive health management was weak: many farmers did not maintain routine vaccination and deworming schedules, hygiene was often poor with fecal soiling, and awareness of animal welfare concepts was generally limited."
+    ],
+    "research_gaps": [
+      "The study was geographically limited to 70 farms in one district, so findings may not represent all Bangladeshi smallholder dairy systems across different agroecological and market settings.",
+      "The abstract suggests mainly descriptive assessment and does not report strong causal analysis linking specific housing, feeding, or management practices to welfare and production outcomes.",
+      "The modified protocol emphasized selected health and economic indicators but appears to under-cover behavioral, reproductive, chronic stress, and longitudinal productivity measures needed for full welfare-economic modeling."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language dairy welfare and herd-health app for smallholder farms that digitizes cow-level checks for lameness, lesions, body condition, deworming, vaccination, and milk yield, then gives actionable alerts on flooring, bedding, and hygiene improvements.",
+        "target_customers": "Smallholder dairy farmers in Bangladesh, milk collection networks, livestock extension officers, NGOs running rural dairy programs",
+        "revenue_model": "Freemium app for farmers plus subscription or bulk licensing to cooperatives, NGOs, and veterinary service providers",
+        "tech_stack_needed": "Android app, offline data capture, rule-based decision engine, cloud dashboard, SMS reminders, optional image capture for lesion/body condition review",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical farm-welfare certification and training package focused on low-cost stall flooring, bedding, hygiene, vaccination, and deworming for small dairy farms supplying formal milk channels.",
+        "target_customers": "Dairy cooperatives, commercial milk processors, livestock NGOs, government livestock extension programs, veterinary paraprofessionals",
+        "revenue_model": "Per-trainee fee, institutional contracts, certification renewal fees, donor-funded rollouts",
+        "tech_stack_needed": "Training curriculum, farm audit checklist, printed and digital learning materials, trainer network, certification database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost modular cow bedding and anti-slip flooring solutions tailored to Bangladeshi small farms to reduce hock/carpal injuries, improve lying comfort, and potentially increase milk yield.",
+        "target_customers": "Small and medium dairy farmers, rural livestock input dealers, dairy development projects",
+        "revenue_model": "Direct product sales through distributors or cooperatives, bundled installation/service packages",
+        "tech_stack_needed": "Durable rubber/coir composite mats or bedding materials, local manufacturing, product testing, distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Dairy welfare compliance auditing and herd-management advisory service for milk processors seeking higher-quality supply from smallholders through better animal health and preventive care adherence.",
+        "target_customers": "Milk processors, chilling centers, dairy cooperatives, development agencies financing value-chain upgrades",
+        "revenue_model": "Audit fees, annual advisory retainers, performance-based contracts tied to supplier improvement",
+        "tech_stack_needed": "Audit software, field tablets, KPI dashboards, training modules, veterinary advisory protocols",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A simple wearable or stall-side monitoring kit for small dairy farms to track standing time, lying behavior, and possible mobility issues as an early-warning system for welfare problems tied to housing conditions.",
+        "target_customers": "Progressive dairy farms, cooperatives, commercial demo farms, livestock research institutes",
+        "revenue_model": "Device sales plus monitoring subscription",
+        "tech_stack_needed": "Low-cost accelerometer sensors, Bluetooth/mobile gateway, analytics dashboard, rugged enclosures, battery management",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder dairy farmers in districts like Sirajgonj operating 1-20 cow units with limited formal welfare management",
+      "Milk processors, cooperatives, and chilling-center operators seeking more stable milk supply, lower disease burden, and supplier quality assurance",
+      "Government livestock extension services, NGOs, and donor-funded rural livelihood programs implementing herd health and productivity interventions"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation livestock and smallholder productivity initiatives",
+      "Feed the Future / USAID Bangladesh agricultural value chain and livestock resilience programs",
+      "World Bank and IFC agribusiness or livestock productivity projects in South Asia",
+      "FAO technical cooperation programs on animal health, antimicrobial stewardship, and smallholder dairy systems",
+      "International Livestock Research Institute (ILRI) collaborative grant programs",
+      "Bangladesh Livestock Research Institute (BLRI) and Department of Livestock Services innovation partnerships"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the modified welfare protocol into a Bengali mobile decision-support and audit platform bundled with training for cooperatives and extension agents. Pilot the tool on milk-shed farms in Sirajgonj, demonstrate reduced injuries and better vaccination/deworming compliance, then scale through processors, NGOs, and livestock service networks.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh’s fast-growing smallholder dairy economy, where productivity gains often depend more on low-cost management improvements than on genetics alone. It aligns with opportunities for the Department of Livestock Services, dairy cooperatives, and private processors to improve milk supply quality through farmer training, preventive health scheduling, and affordable housing upgrades.",
+    "business_ideas": [
+      "A Bengali-language dairy welfare and herd-health app for smallholder farms that digitizes cow-level checks for lameness, lesions, body condition, deworming, vaccination, and milk yield, then gives actionable alerts on flooring, bedding, and hygiene improvements.",
+      "A practical farm-welfare certification and training package focused on low-cost stall flooring, bedding, hygiene, vaccination, and deworming for small dairy farms supplying formal milk channels.",
+      "Low-cost modular cow bedding and anti-slip flooring solutions tailored to Bangladeshi small farms to reduce hock/carpal injuries, improve lying comfort, and potentially increase milk yield.",
+      "Dairy welfare compliance auditing and herd-management advisory service for milk processors seeking higher-quality supply from smallholders through better animal health and preventive care adherence.",
+      "A simple wearable or stall-side monitoring kit for small dairy farms to track standing time, lying behavior, and possible mobility issues as an early-warning system for welfare problems tied to housing conditions."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:34:42.736989+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1932633816",
+    "title": "Role of Veterinarian in Animal Welfare Issue: A Global Concept",
+    "year": 2015,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v13i1.23702",
+    "citations": 4,
+    "authors": [
+      "MZ Islam"
+    ],
+    "keywords": [
+      "Animal welfare",
+      "Welfare",
+      "Veterinary medicine",
+      "Animal husbandry",
+      "Animal health",
+      "Globe",
+      "Animal ethics",
+      "Political science",
+      "Business",
+      "Public relations",
+      "Medicine",
+      "Biology",
+      "Law",
+      "Agriculture"
+    ],
+    "summary": "This paper is a short conceptual review arguing that animal welfare is inseparable from animal health, husbandry quality, and the professional duties of veterinarians worldwide. It emphasizes that veterinarians have a formal ethical and societal mandate to prevent animal suffering, promote animal well-being, and adapt to evolving scientific and public expectations around welfare standards.",
+    "methodology": "Narrative/conceptual review and professional perspective article. The paper synthesizes existing definitions, ethical frameworks, veterinary codes of practice, and prior literature on animal welfare rather than reporting original field, laboratory, survey, or experimental data.",
+    "statistical_analysis": {
+      "methods": [
+        "No original statistical analysis reported",
+        "Qualitative literature synthesis",
+        "Conceptual policy/ethics analysis"
+      ],
+      "software_tools": [
+        "No software reported",
+        "Reference management tools likely but not specified",
+        "Word processing/document preparation tools likely but not specified"
+      ],
+      "r_packages": [
+        "No R-based analysis applicable; for related evidence synthesis, bibliometrix, dplyr, ggplot2, tidytext could be relevant"
+      ],
+      "python_libraries": [
+        "No Python-based analysis applicable; for related text/policy review work, pandas, nltk, spaCy, matplotlib could be relevant"
+      ],
+      "ai_ml_techniques": [
+        "None used in the paper",
+        "Potentially applicable downstream: NLP-based policy text mining, classification of welfare incidents, decision-support systems"
+      ],
+      "gis_remote_sensing": [
+        "Not used or relevant in this paper"
+      ],
+      "other_tech": [
+        "Veterinary codes of practice and welfare assessment frameworks are discussed conceptually; no laboratory or field technology used"
+      ]
+    },
+    "findings": [
+      "Animal welfare is a dynamic, context-dependent concept whose standards differ across regions, production systems, legal systems, and societal expectations.",
+      "Veterinarians are positioned as primary actors in animal welfare because welfare is tightly linked to animal health, husbandry practices, ethical obligations, and relief of suffering.",
+      "As scientific knowledge and social expectations evolve, veterinary professionals need stronger and more systematic competence in animal welfare, especially in production-animal settings."
+    ],
+    "research_gaps": [
+      "The article is conceptual and does not provide empirical welfare measurements, case studies, prevalence data, or validated outcome indicators across animal production systems.",
+      "There is no operational framework for how veterinarians should assess, monitor, score, and report welfare consistently in farms, transport, slaughter, or clinical practice.",
+      "The paper does not analyze country-specific implementation barriers such as training deficits, enforcement gaps, farmer incentives, certification systems, or economic trade-offs in low- and middle-income settings like Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A veterinary animal-welfare compliance and audit platform for livestock, dairy, poultry, and aquaculture enterprises that digitizes welfare checklists, incident reporting, treatment records, and certification readiness aligned with OIE/WOAH-style welfare principles and national regulations.",
+        "target_customers": "Commercial poultry integrators, dairy farms, feedlots, hatcheries, veterinary hospitals, livestock exporters, and certification bodies in South Asia",
+        "revenue_model": "Annual subscription per farm/site, auditor seats, premium analytics, and enterprise licensing for integrators",
+        "tech_stack_needed": "Web dashboard, mobile inspection app, cloud database, role-based access, offline data capture, analytics engine, API integration with farm record systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A veterinarian-led welfare certification and continuing education program for field vets, paravets, farm managers, and animal handlers focused on pain recognition, humane handling, transport, housing, and emergency euthanasia protocols.",
+        "target_customers": "Veterinary associations, livestock companies, NGOs, universities, government livestock departments, and large farms",
+        "revenue_model": "Per-trainee fees, institutional contracts, certification renewal fees, and sponsored training cohorts",
+        "tech_stack_needed": "LMS platform, video modules, assessment engine, multilingual content, digital credentialing, webinar delivery tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Animal welfare advisory service helping farms and processors improve welfare performance, reduce mortality and stress losses, pass buyer audits, and build consumer trust through SOP design and monitoring.",
+        "target_customers": "Poultry processors, dairy cooperatives, slaughter facilities, exporters, supermarket supply chains, and development projects",
+        "revenue_model": "Consulting retainers, audit fees, SOP development contracts, and performance-improvement packages",
+        "tech_stack_needed": "Expert protocols, digital audit templates, benchmarking database, reporting tools, and optional sensor integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A field app for veterinarians and farmers to conduct rapid welfare assessments, triage suffering, record injuries/lameness/body condition, and trigger treatment or management recommendations.",
+        "target_customers": "Private veterinary practitioners, livestock extension workers, small-to-medium farms, and animal welfare NGOs",
+        "revenue_model": "Freemium app, paid premium modules, institutional licensing, and white-label deployments",
+        "tech_stack_needed": "Android app, decision-tree engine, image capture, offline sync, cloud storage, multilingual UI, notification system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Data-backed welfare policy and standards development service for governments and industry groups to translate broad veterinary welfare concepts into practical national guidelines, compliance metrics, and enforcement workflows.",
+        "target_customers": "Ministries of livestock/fisheries, veterinary councils, municipal authorities, export regulators, and donor-funded reform programs",
+        "revenue_model": "Project-based advisory fees, donor contracts, and technical assistance grants",
+        "tech_stack_needed": "Policy benchmarking database, legal review tools, stakeholder consultation workflows, dashboarding and reporting software",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry, dairy, and livestock producers needing welfare compliance, mortality reduction, and buyer assurance",
+      "Veterinarians, paravets, and veterinary teaching institutions seeking structured welfare assessment and training tools",
+      "Government livestock regulators, animal welfare NGOs, and certification/audit bodies responsible for standards implementation and enforcement"
+    ],
+    "funding_opportunities": [
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary services strengthening programs",
+      "FAO technical cooperation and livestock systems development programs",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity initiatives",
+      "USAID agricultural systems and food safety/livestock development programs in South Asia",
+      "The World Bank livestock competitiveness and animal health projects",
+      "SAARC/regional veterinary education and standards harmonization initiatives"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the paper's conceptual veterinary welfare mandate into a standardized digital welfare assessment and training product for farms and veterinary practitioners. Start with checklist-based audits and e-learning modules for poultry and dairy in Bangladesh, then expand into certification support, benchmarking analytics, and regulator-facing reporting tools.",
+    "bangladesh_context": "The paper is directly relevant to Bangladesh because improving animal welfare can strengthen livestock productivity, reduce disease risk, and support compliance in poultry, dairy, and live-animal market systems where husbandry standards are uneven. There is also a market opportunity for veterinarian-led digital welfare training and compliance tools as Bangladesh modernizes livestock value chains and faces stronger domestic and export expectations around humane animal care.",
+    "business_ideas": [
+      "A veterinary animal-welfare compliance and audit platform for livestock, dairy, poultry, and aquaculture enterprises that digitizes welfare checklists, incident reporting, treatment records, and certification readiness aligned with OIE/WOAH-style welfare principles and national regulations.",
+      "A veterinarian-led welfare certification and continuing education program for field vets, paravets, farm managers, and animal handlers focused on pain recognition, humane handling, transport, housing, and emergency euthanasia protocols.",
+      "Animal welfare advisory service helping farms and processors improve welfare performance, reduce mortality and stress losses, pass buyer audits, and build consumer trust through SOP design and monitoring.",
+      "A field app for veterinarians and farmers to conduct rapid welfare assessments, triage suffering, record injuries/lameness/body condition, and trigger treatment or management recommendations.",
+      "Data-backed welfare policy and standards development service for governments and industry groups to translate broad veterinary welfare concepts into practical national guidelines, compliance metrics, and enforcement workflows."
+    ],
+    "saas_ideas": [
+      "A veterinary animal-welfare compliance and audit platform for livestock, dairy, poultry, and aquaculture enterprises that digitizes welfare checklists, incident reporting, treatment records, and certification readiness aligned with OIE/WOAH-style welfare principles and national regulations."
+    ],
+    "processed_at": "2026-06-03T16:35:13.318067+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2564416429",
+    "title": "On-farm welfare assessment of dairy cattle by animal-linked parameters in Bangladesh",
+    "year": 2016,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v3i3.30733",
+    "citations": 7,
+    "authors": [
+      "Shamir Ahsan",
+      "Mohammad Ariful Islam",
+      "Md. Taohidul Islam"
+    ],
+    "keywords": [
+      "Udder",
+      "Animal welfare",
+      "Welfare",
+      "Lameness",
+      "Veterinary medicine",
+      "Dairy cattle",
+      "Livestock",
+      "Mastitis",
+      "Animal science",
+      "Medicine",
+      "Breed",
+      "Animal husbandry",
+      "Environmental health",
+      "Biology",
+      "Agriculture",
+      "Surgery"
+    ],
+    "summary": "This study assessed on-farm welfare of 330 Australian-zebu crossbred dairy females across 33 family-run dairy farms in Sirajganj, Bangladesh using animal-based indicators such as body condition, cleanliness, injuries, lameness, health signs, mastitis status, and milk yield. It found widespread welfare problems—especially hock injuries, poor cleanliness of hind limbs and udders, and suboptimal body condition—and indicated that cows with better body condition and no mastitis produced more milk, linking welfare directly to productivity.",
+    "methodology": "The research used a cross-sectional field survey and observational farm assessment design. Investigators visited 33 family dairy farms in Sirajganj district, conducted face-to-face farmer interviews, and directly inspected 330 female Australian-zebu crossbred animals (43 heifers and 287 cows). Animal-based welfare indicators recorded included body condition score, body cleanliness of udder/flank/hind limbs, visible injuries at hock and knee, lameness, clinical health signs such as diarrhea and respiratory symptoms, mastitis status, and milk yield. The work functioned as a preliminary welfare-audit style study aimed at identifying practical welfare indicators associated with production performance under smallholder Bangladeshi dairy conditions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Prevalence estimation",
+        "Frequency and percentage analysis",
+        "Cross-tabulation of welfare indicators versus productivity measures",
+        "Comparative analysis of milk yield by body condition and mastitis status",
+        "Association testing between welfare indicators and performance efficiency",
+        "Likely chi-square test for categorical associations",
+        "Likely t-test or ANOVA for comparing milk yield across welfare-status groups",
+        "Potential correlation analysis between welfare score components and milk yield"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "epiR",
+        "lme4",
+        "car"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Rule-based welfare scoring",
+        "Computer vision for body condition scoring",
+        "Image-based cleanliness detection",
+        "Lameness detection using gait analysis",
+        "Predictive classification of mastitis and welfare risk",
+        "Farm-level risk clustering"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "On-farm clinical inspection",
+        "Structured interview questionnaire",
+        "Manual body condition scoring",
+        "Visual locomotion and injury assessment",
+        "Basic mastitis screening applicable for commercialization such as CMT"
+      ]
+    },
+    "findings": [
+      "Poor welfare conditions were common: 65.5% of animals had body condition score 2, 83.6% had hock joint injuries, and 48.8% had knee injuries.",
+      "Cleanliness problems were severe, with dirty udders in 55.9% of animals, dirty flanks in 55.0%, and dirty hind limbs in 96.4%, indicating hygiene deficits that elevate disease risk.",
+      "Better body condition and mastitis-free status were associated with higher milk yield, showing that welfare improvements are economically relevant for dairy farmers."
+    ],
+    "research_gaps": [
+      "The study was preliminary and geographically limited to 33 farms in one district, so findings may not generalize across Bangladesh's diverse dairy production systems.",
+      "The abstract does not report a standardized multivariate welfare index or detailed statistical effect sizes, making it difficult to quantify which welfare indicators most strongly drive productivity losses.",
+      "No intervention trial was conducted to test whether improved bedding, hygiene, hoof care, mastitis control, or farmer training would measurably improve welfare and milk yield over time."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali dairy welfare scoring app for smallholder farms that guides field staff or farmers through body condition, cleanliness, lameness, injury, and mastitis checks, then generates corrective action plans tied to expected milk-yield gains.",
+        "target_customers": "Smallholder dairy farmers in Bangladesh, milk collection networks, livestock extension officers, dairy NGOs, veterinary field workers",
+        "revenue_model": "Freemium app for farmers with paid subscriptions from dairy cooperatives, NGOs, and veterinary service providers; add-on analytics fees for enterprise dashboards",
+        "tech_stack_needed": "Android app, offline data capture, image upload, rule-based scoring engine, cloud dashboard, Bengali UX, optional computer vision model for BCS and cleanliness scoring",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical dairy welfare and milk-hygiene training package focused on reducing hock injuries, improving stall cleanliness, mastitis prevention, and body condition management for crossbred cows in family farms.",
+        "target_customers": "Dairy cooperatives, feed companies, NGOs, government livestock departments, commercial dairy input distributors",
+        "revenue_model": "Per-training fee, certification fee, bundled sponsorship by feed/pharma companies, recurring refresher modules",
+        "tech_stack_needed": "Curriculum content, printed scoring cards, short training videos, SMS reminders, extension monitoring tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost mastitis and hygiene monitoring bundle combining California Mastitis Test consumables, udder hygiene strips, and a farm record booklet or app integration for early detection and treatment tracking.",
+        "target_customers": "Village dairy farmers, para-vets, veterinary pharmacies, milk processors seeking cleaner milk supply",
+        "revenue_model": "Per-kit sales through agro-vet retail, distributor margins, subscription replenishment for consumables",
+        "tech_stack_needed": "CMT reagents, sample paddles, simple SOPs in Bengali, QR-linked digital record system, distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost camera-based stall and cow monitoring system for medium dairy farms that flags dirty udders, abnormal gait, and recumbency patterns associated with injury and lameness.",
+        "target_customers": "Commercial dairy farms, large family farms upgrading to semi-intensive systems, dairy integrators",
+        "revenue_model": "Device sale plus annual software subscription and support contract",
+        "tech_stack_needed": "CCTV or smartphone cameras, edge AI/computer vision, alert dashboard, mobile notifications, cloud storage",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A welfare-to-productivity audit service that benchmarks farms on injury, hygiene, mastitis risk, and body condition, then recommends low-cost housing and management changes with ROI estimates based on milk yield improvement.",
+        "target_customers": "Commercial dairies, dairy cooperatives, microfinance-backed livestock programs, development projects",
+        "revenue_model": "Consulting fee per farm audit, annual retainer, bundled advisory contracts with lenders or processors",
+        "tech_stack_needed": "Audit protocol, field data collection app, benchmarking database, economic decision-support calculator",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and family-run dairy farmers in Bangladesh rearing crossbred cows under low-cost housing conditions",
+      "Dairy cooperatives, milk processors, and chilling-center operators seeking improved milk quality and stable supply from village farms",
+      "Government livestock extension services, NGOs, and donor-funded rural livelihood programs working on dairy productivity and animal welfare"
+    ],
+    "funding_opportunities": [
+      "Department of Livestock Services (Bangladesh) innovation and extension support programs",
+      "PKSF livestock and rural enterprise financing programs for smallholder dairy upgrading",
+      "World Bank or IFC livestock productivity and food safety projects in South Asia",
+      "FAO Bangladesh animal health, One Health, and dairy value chain support initiatives",
+      "Bill & Melinda Gates Foundation smallholder livestock health and digital advisory grants",
+      "USAID Bangladesh agricultural resilience and market systems development programs"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the study's observable welfare indicators into a standardized Bengali digital welfare scoring and advisory tool for farmers, para-vets, and cooperatives. Pairing this with mastitis test kits and training services creates an immediately marketable package that improves milk yield, udder health, and farm management at low cost.",
+    "bangladesh_context": "Although this paper is on dairy rather than fisheries, it is highly relevant to Bangladesh's broader livestock commercialization agenda because most milk comes from smallholder farms with weak hygiene, health monitoring, and extension support. There is strong market opportunity for low-cost digital advisory, para-vet services, and milk-quality improvement tools that fit village production systems and emerging dairy value chains.",
+    "business_ideas": [
+      "A Bengali dairy welfare scoring app for smallholder farms that guides field staff or farmers through body condition, cleanliness, lameness, injury, and mastitis checks, then generates corrective action plans tied to expected milk-yield gains.",
+      "A practical dairy welfare and milk-hygiene training package focused on reducing hock injuries, improving stall cleanliness, mastitis prevention, and body condition management for crossbred cows in family farms.",
+      "A low-cost mastitis and hygiene monitoring bundle combining California Mastitis Test consumables, udder hygiene strips, and a farm record booklet or app integration for early detection and treatment tracking.",
+      "A low-cost camera-based stall and cow monitoring system for medium dairy farms that flags dirty udders, abnormal gait, and recumbency patterns associated with injury and lameness.",
+      "A welfare-to-productivity audit service that benchmarks farms on injury, hygiene, mastitis risk, and body condition, then recommends low-cost housing and management changes with ROI estimates based on milk yield improvement."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:35:56.301678+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2969820889",
+    "title": "Characterization of bacterial isolates from skin lesions of sheep, goat and cattle in different rearing condition",
+    "year": 2019,
+    "journal": "Asian Journal of Medical and Biological Research",
+    "doi": "https://doi.org/10.3329/ajmbr.v5i2.42493",
+    "citations": 7,
+    "authors": [
+      "Tapu Kumar Saha",
+      "Ferdousi Begum",
+      "SM Lutful Kabir",
+      "Md. Shafiqul Islam",
+      "Md Shahidur Rahman Khan"
+    ],
+    "keywords": [
+      "Staphylococcus aureus",
+      "Pseudomonas aeruginosa",
+      "Microbiology",
+      "Biology",
+      "Agar",
+      "MacConkey agar",
+      "Agar plate",
+      "Hemolysis",
+      "Nutrient agar",
+      "Staphylococcus",
+      "Veterinary medicine",
+      "Pseudomonas",
+      "Bacteria",
+      "Medicine",
+      "Immunology"
+    ],
+    "summary": "This study investigated bacterial pathogens associated with skin lesions in sheep, goats, and cattle raised under intensive versus semi-intensive systems in Bangladesh, with a focus on isolating, characterizing, and comparing Staphylococcus aureus and Pseudomonas aeruginosa. Using culture-based microbiology, biochemical tests, and PCR confirmation, the authors found S. aureus to be the dominant pathogen, higher overall infection burden in semi-intensive systems, and notable antibiotic susceptibility patterns in which both organisms were resistant to amoxicillin while gentamicin remained broadly effective.",
+    "methodology": "Cross-sectional veterinary microbiology study using 60 skin wound swab and pus samples collected from sheep, goats, and cattle under two rearing conditions: intensive farms (n=30) and semi-intensive farms (n=30). Samples were processed through conventional bacteriological isolation on nutrient agar, mannitol salt agar, blood agar, MacConkey agar, and EMB agar, followed by morphological assessment, Gram staining, colony characterization, hemolysis observation, and biochemical profiling including catalase, oxidase, and sugar fermentation tests. Molecular confirmation was performed by PCR, including amplification of the toxA gene for Pseudomonas aeruginosa. Antimicrobial response was assessed phenotypically to identify comparatively effective drugs for lesion-associated infections.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence estimation by host species and rearing system",
+        "Percentage-based comparison of infection rates between intensive and semi-intensive systems",
+        "Frequency distribution of bacterial isolates",
+        "Comparative antibiotic effectiveness/resistance profiling",
+        "Likely cross-tabulation of organism occurrence by animal species and housing system"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "epiR",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; potential future application includes classification models for predicting lesion infection risk by husbandry system and species"
+      ],
+      "gis_remote_sensing": [
+        "None used"
+      ],
+      "other_tech": [
+        "Conventional bacteriological culture",
+        "Gram staining",
+        "Biochemical identification assays",
+        "Blood agar hemolysis testing",
+        "PCR-based molecular confirmation",
+        "toxA gene amplification",
+        "Antibiotic susceptibility phenotyping"
+      ]
+    },
+    "findings": [
+      "Staphylococcus aureus was the dominant lesion-associated pathogen across livestock species, reported in 70% of sheep lesions, 30% of goat lesions, and 60% of cattle lesions, whereas Pseudomonas aeruginosa occurred at lower prevalence levels of 5%, 15%, and 15%, respectively.",
+      "Animals raised in semi-intensive systems showed higher bacterial infection prevalence than those in intensive systems: S. aureus affected 66.67% in semi-intensive versus 53.33% in intensive farms, and P. aeruginosa affected 13.33% versus 10%, respectively.",
+      "Phenotypic and molecular characterization supported pathogen identification, and antimicrobial profiling suggested erythromycin and gentamicin were more effective against S. aureus, ciprofloxacin and gentamicin were more effective against P. aeruginosa, while both organisms were resistant to amoxicillin."
+    ],
+    "research_gaps": [
+      "The sample size was small (60 total samples) and geographically narrow, limiting generalizability across Bangladesh's livestock production systems and seasons.",
+      "The study relied mainly on descriptive prevalence and basic phenotypic characterization, with limited epidemiological risk-factor analysis, no robust inferential statistics reported, and no genomic typing to track strain diversity or transmission pathways.",
+      "Antimicrobial testing results were summarized qualitatively rather than with standardized zone diameters, MIC values, resistance genes, or CLSI/EUCAST-aligned interpretation, which constrains translational use for stewardship and product development."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field-to-lab veterinary wound infection diagnostic kit for sheep, goats, and cattle that screens for Staphylococcus aureus and Pseudomonas aeruginosa and includes antibiotic guidance based on local resistance patterns.",
+        "target_customers": "District veterinary hospitals, private livestock clinics, commercial dairy farms, goat and sheep producers, and livestock input distributors in Bangladesh",
+        "revenue_model": "Per-test kit sales plus recurring revenue from consumables and optional lab confirmation services",
+        "tech_stack_needed": "Chromogenic/selective media, sample swabs, simple PCR or LAMP module, cold-chain-light reagent formulation, printed interpretation guide, optional mobile reporting app",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A livestock skin lesion surveillance and antibiotic decision-support app that helps veterinarians and para-vets record lesion cases, probable pathogens, treatment outcomes, and farm management conditions to improve antimicrobial stewardship.",
+        "target_customers": "Government livestock extension workers, veterinary practitioners, NGO livestock programs, and medium-to-large farms in Bangladesh",
+        "revenue_model": "SaaS subscription for clinics and livestock companies, enterprise dashboard licensing, and donor-funded deployment contracts",
+        "tech_stack_needed": "Android app, cloud database, analytics dashboard, offline data capture, rules-based treatment engine, optional ML risk scoring",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A biosecurity and wound-management training package for semi-intensive livestock farms focused on reducing bacterial skin infections, improving hygiene, and optimizing responsible antibiotic use.",
+        "target_customers": "Farmer cooperatives, commercial dairy and beef operations, livestock development NGOs, and government extension programs",
+        "revenue_model": "Training fees, bundled advisory contracts, and sponsored programs from development agencies or pharmaceutical companies",
+        "tech_stack_needed": "Standardized SOPs, training videos, farm audit checklists, extension materials in Bangla, mobile learning modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Veterinary antimicrobial stewardship and pathogen monitoring service for livestock enterprises that combines periodic sampling, resistance profiling, and treatment protocol optimization.",
+        "target_customers": "Integrated dairy operations, breeding farms, feedlot operators, veterinary pharmaceutical firms, and large livestock associations",
+        "revenue_model": "Annual consulting retainers, per-farm audit fees, and laboratory testing charges",
+        "tech_stack_needed": "Microbiology lab network, PCR access, sample logistics, dashboard reporting, benchmarking database",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Semi-intensive sheep, goat, and cattle farmers in Bangladesh experiencing recurring wound and skin lesion infections",
+      "Upazila and district-level veterinary service providers, including government para-vets and private clinics",
+      "Veterinary pharmaceutical and animal health companies seeking localized pathogen and antibiotic-use intelligence"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative applied research grants",
+      "Ministry of Fisheries and Livestock, Government of Bangladesh, livestock disease control and extension programs",
+      "World Organisation for Animal Health (WOAH) antimicrobial resistance and veterinary capacity-building initiatives",
+      "FAO Bangladesh livestock health and One Health project funding",
+      "Bill & Melinda Gates Foundation livestock health and AMR-related translational funding in LMICs",
+      "Grand Challenges Bangladesh or similar innovation challenge funds for affordable animal diagnostics"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the culture-plus-PCR workflow and local antibiotic response findings into a simple veterinary diagnostic kit paired with a treatment decision-support service for field vets and farms. Pilot deployment in semi-intensive livestock clusters can generate real-world surveillance data, validate economic benefits, and support scale-up through veterinary distributors and public extension networks.",
+    "bangladesh_context": "Although this paper is on livestock rather than fisheries, it is highly relevant to Bangladesh's broader animal-health economy because semi-intensive farming is expanding and antimicrobial misuse is a growing regulatory and public-health concern. The strongest market opportunity is in affordable farm-level diagnostics and stewardship tools that fit Bangladesh's mixed formal and informal veterinary service landscape.",
+    "business_ideas": [
+      "A low-cost field-to-lab veterinary wound infection diagnostic kit for sheep, goats, and cattle that screens for Staphylococcus aureus and Pseudomonas aeruginosa and includes antibiotic guidance based on local resistance patterns.",
+      "A livestock skin lesion surveillance and antibiotic decision-support app that helps veterinarians and para-vets record lesion cases, probable pathogens, treatment outcomes, and farm management conditions to improve antimicrobial stewardship.",
+      "A biosecurity and wound-management training package for semi-intensive livestock farms focused on reducing bacterial skin infections, improving hygiene, and optimizing responsible antibiotic use.",
+      "Veterinary antimicrobial stewardship and pathogen monitoring service for livestock enterprises that combines periodic sampling, resistance profiling, and treatment protocol optimization."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:36:31.228396+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2024594110",
+    "title": "Reproductive Parameters of Native Sows in Selected Area of Bangladesh",
+    "year": 2014,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v12i2.21294",
+    "citations": 4,
+    "authors": [
+      "MA Motaleb",
+      "MK Chowdhury",
+      "M. A. Islam",
+      "JU Ahmed",
+      "Mohammad Musharraf Uddin Bhuiyan"
+    ],
+    "keywords": [
+      "Estrous cycle",
+      "Biology",
+      "Animal science",
+      "Pregnancy",
+      "Veterinary medicine",
+      "Pregnancy rate",
+      "Reproductive cycle",
+      "Reproduction",
+      "Medicine",
+      "Ecology"
+    ],
+    "summary": "This study characterized baseline reproductive performance of native gilts and sows in selected pig-farming areas of Bangladesh using farm-level survey data. It found relatively late puberty, modest litter size, a first-service pregnancy rate of 71.7%, and prolonged farrowing-to-estrus interval, indicating substantial scope to improve productivity through better heat detection, breeding management, and sow nutrition.",
+    "methodology": "Cross-sectional field survey of smallholder/native pig farms in selected areas of Bangladesh using direct interviews with a pretested questionnaire. The study covered 20 pig farms and collected reproductive history data for 60 gilts and 27 sows, including age at puberty, estrous cycle length, estrus duration, gestation length, farrowing-to-estrus interval, litter size, first-service pregnancy rate, services per conception, and practical methods used by farmers for estrus detection. Data appear to have been summarized as descriptive herd-level reproductive performance metrics rather than generated from controlled experiments or longitudinal follow-up.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Sample mean estimation",
+        "Standard deviation calculation",
+        "Percentage/proportion analysis",
+        "Reproductive performance indicator calculation (first-service pregnancy rate, services per pregnancy)",
+        "Comparative tabulation of estrus detection methods"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr",
+        "psych"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the study",
+        "Potential future use: predictive breeding calendars from reproductive records",
+        "Potential future use: estrus detection classification from behavior/event data"
+      ],
+      "gis_remote_sensing": [
+        "None reported or likely used"
+      ],
+      "other_tech": [
+        "Pretested questionnaire survey",
+        "On-farm reproductive record collection via farmer recall/interview"
+      ]
+    },
+    "findings": [
+      "Native female pigs reached puberty at 229.0 ± 16.7 days, indicating relatively late sexual maturity compared with improved commercial pig lines.",
+      "Mean estrous cycle length was 22.2 ± 1.2 days, estrous duration 37.9 ± 14.2 hours, and gestation length 113.5 ± 1.0 days, broadly consistent with swine reproductive biology but useful as local baseline parameters for Bangladesh.",
+      "Productivity-related indicators suggest room for improvement: farrowing-to-estrus interval was 62.9 ± 11.9 days, litter size averaged 5.25 ± 2.3 piglets per sow, first-service pregnancy rate was 71.7%, and 1.3 services were required per pregnancy.",
+      "The most effective practical estrus detection sign reported by farmers was standing to be mounted by boars, highlighting the value of boar-assisted heat detection in low-input systems."
+    ],
+    "research_gaps": [
+      "Small sample size and limited geographic coverage reduce representativeness for the full native pig population of Bangladesh.",
+      "Data were collected by direct interview, so recall bias and weak farm record systems may affect accuracy of reproductive event timing and pregnancy outcomes.",
+      "The study did not test causal drivers of poor reproductive performance such as nutrition, disease burden, parasite load, body condition, genetics, housing, or seasonal stressors.",
+      "No inferential statistics or multivariable analysis were reported to identify predictors of conception rate, litter size, or postpartum return to estrus.",
+      "No intervention trial was conducted to evaluate whether improved feeding, heat detection protocols, boar exposure management, or veterinary support can raise reproductive efficiency."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali pig reproduction management app for smallholder and tribal pig farmers that tracks heat dates, predicts next estrus and farrowing, logs mating events, and sends reminders for optimal breeding windows based on native-sow reproductive parameters.",
+        "target_customers": "Smallholder pig farmers, community livestock workers, NGOs supporting pig rearing in northern and hill districts of Bangladesh",
+        "revenue_model": "Freemium mobile app with premium advisory subscription sold via NGOs, producer groups, and livestock input dealers",
+        "tech_stack_needed": "Android app, offline data sync, reproductive calendar engine, SMS/voice reminders in Bangla, cloud dashboard for extension workers",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical estrus detection and sow fertility improvement training package centered on boar-assisted heat detection, breeding timing, postpartum management, and low-cost nutrition improvement for native pig systems.",
+        "target_customers": "Department of Livestock Services field staff, NGOs, microfinance-linked livestock programs, pig farmer cooperatives",
+        "revenue_model": "Per-training fee, institutional contracts, bundled printed guides and follow-up advisory services",
+        "tech_stack_needed": "Training curriculum, field demonstration tools, visual aids, SMS reinforcement module, simple farm record templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A reproductive performance recordkeeping and benchmarking platform for pig aggregators, development programs, and veterinary networks that compares conception rate, litter size, and weaning-to-service intervals across farms.",
+        "target_customers": "Commercializing pig value-chain enterprises, NGO livestock projects, veterinary service providers, district-level livestock programs",
+        "revenue_model": "Annual SaaS subscription, setup fees, analytics dashboard licensing",
+        "tech_stack_needed": "Cloud database, farmer data entry app, analytics dashboard, benchmarking engine, role-based access controls",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A low-cost sow reproductive support package combining mineral-vitamin premix, body-condition feeding guide, and breeding calendar card tailored to native Bangladeshi pigs to reduce delayed puberty and improve litter size.",
+        "target_customers": "Pig farmers in low-input systems, livestock pharmacies, feed dealers, NGO input distribution channels",
+        "revenue_model": "Product sale through retail and institutional channels",
+        "tech_stack_needed": "Feed supplement formulation, packaging, extension leaflet, distribution partnerships, basic efficacy field validation",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Village-level reproductive audit service for pig farms that diagnoses key bottlenecks in puberty age, mating success, and farrowing interval, then prescribes management changes and monitoring plans.",
+        "target_customers": "Medium-scale pig farms, cooperative groups, NGO-backed pig producer clusters",
+        "revenue_model": "Per-farm consulting fee, recurring herd-health contract, bundled with veterinary visits",
+        "tech_stack_needed": "Field assessment checklist, data collection app, performance benchmarking templates, extension decision rules",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and backyard pig farmers raising native pigs in Bangladesh, especially underserved tribal and rural communities",
+      "NGOs and development organizations running livelihood, nutrition, and livestock resilience programs that include pig production",
+      "Department of Livestock Services officers, para-veterinarians, and private veterinary practitioners supporting pig reproductive health",
+      "Livestock input retailers and feed companies seeking pig-specific products for emerging niche markets",
+      "Pig producer groups, local aggregators, and medium-scale farms trying to formalize recordkeeping and improve output"
+    ],
+    "funding_opportunities": [
+      "International Fund for Agricultural Development (IFAD) smallholder livestock and rural livelihoods programs",
+      "Food and Agriculture Organization of the United Nations (FAO) animal production and One Health support windows in Bangladesh",
+      "Bill & Melinda Gates Foundation smallholder livestock productivity initiatives",
+      "USAID Bangladesh agriculture, nutrition, and resilience programs",
+      "PKSF livelihood and microenterprise financing programs linked to rural livestock",
+      "Department of Livestock Services and Bangladesh Agricultural Research Council competitive applied research support"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the reported native-sow reproductive benchmarks into a digital breeding calendar and advisory product for smallholder pig farmers, then validate it through pilot deployments with NGOs or livestock extension services. Pairing the tool with heat-detection training and simple reproductive recordkeeping can quickly create a subscription or institutional service with measurable gains in conception timing and litter output.",
+    "bangladesh_context": "Although this paper concerns pigs rather than fisheries, it is highly relevant to Bangladesh’s broader livestock diversification agenda, especially for marginalized rural and indigenous communities where pig rearing is an income source. The main market opportunity lies in low-cost, field-adapted reproductive management services that fit weak record systems, limited veterinary access, and NGO-led livelihood programs in Bangladesh.",
+    "business_ideas": [
+      "A Bengali pig reproduction management app for smallholder and tribal pig farmers that tracks heat dates, predicts next estrus and farrowing, logs mating events, and sends reminders for optimal breeding windows based on native-sow reproductive parameters.",
+      "A practical estrus detection and sow fertility improvement training package centered on boar-assisted heat detection, breeding timing, postpartum management, and low-cost nutrition improvement for native pig systems.",
+      "A reproductive performance recordkeeping and benchmarking platform for pig aggregators, development programs, and veterinary networks that compares conception rate, litter size, and weaning-to-service intervals across farms.",
+      "A low-cost sow reproductive support package combining mineral-vitamin premix, body-condition feeding guide, and breeding calendar card tailored to native Bangladeshi pigs to reduce delayed puberty and improve litter size.",
+      "Village-level reproductive audit service for pig farms that diagnoses key bottlenecks in puberty age, mating success, and farrowing interval, then prescribes management changes and monitoring plans."
+    ],
+    "saas_ideas": [
+      "A reproductive performance recordkeeping and benchmarking platform for pig aggregators, development programs, and veterinary networks that compares conception rate, litter size, and weaning-to-service intervals across farms."
+    ],
+    "processed_at": "2026-06-03T16:37:06.772331+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2117665275",
+    "title": "Determination of reproductive parameters of sows at rural areas of Bangladesh",
+    "year": 2014,
+    "journal": "Journal of Advanced Veterinary and Animal Research",
+    "doi": "https://doi.org/10.5455/javar.2015.b56",
+    "citations": 4,
+    "authors": [
+      "Ranjit Sinha",
+      "AbdullahAlMaruf AbdullahAlMaruf",
+      "Ashis kundu",
+      "Mosiur Rahman",
+      "Md. Nazrul Islam",
+      "Mohammad Arif Hasan Mamun"
+    ],
+    "keywords": [
+      "Rural area",
+      "Biology",
+      "Geography",
+      "Socioeconomics",
+      "Medicine",
+      "Economics"
+    ],
+    "summary": "This study assessed reproductive performance of native sows kept in rural Bangladesh using farm-level survey data from 51 sows across 21 farms. It found relatively late puberty, modest litter sizes, a 63.8% first-service pregnancy rate under natural mating, and strong parity effects on piglet output, indicating substantial room for improvement in estrus detection, breeding management, and overall sow productivity.",
+    "methodology": "Observational field survey of smallholder pig farms in selected rural areas of Bangladesh. Researchers collected reproductive-history and management data from sow owners using a pretested questionnaire and interview-based recall, then summarized key reproductive parameters including age at puberty, estrus cycle length, estrus duration, farrowing-to-estrus interval, gestation length, services per conception, first-service pregnancy rate, litter size, parity-wise piglet production, and practical estrus detection indicators under natural mating conditions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Mean and standard deviation estimation",
+        "Percentage/proportion calculation",
+        "Parity-wise group comparison",
+        "Tabulation of reproductive performance indicators",
+        "Possibly one-way ANOVA or basic comparative testing across parity groups",
+        "Possibly frequency analysis of estrus detection signs"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "stats",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML technique reported",
+        "Applicable: reproductive risk scoring models",
+        "Applicable: estrus prediction from behavioral and historical data",
+        "Applicable: smallholder herd productivity benchmarking using clustering"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing used"
+      ],
+      "other_tech": [
+        "Pretested questionnaire survey",
+        "Owner interview data collection",
+        "On-farm reproductive record compilation"
+      ]
+    },
+    "findings": [
+      "Native rural sows reached puberty at 254.5Â±34.4 days, had an estrus cycle length of 21.2Â±1.2 days, estrus duration of 34.2Â±13.2 hours, farrowing-to-estrus interval of 51.8Â±10.9 days, and gestation length of 114.3Â±0.9 days.",
+      "Breeding efficiency was moderate: required services per pregnancy averaged 1.4Â±0.6 and first-service pregnancy rate under natural mating was 63.8%.",
+      "Average litter size was 7.6Â±3.4 piglets, with productivity increasing by parity and peaking at parity 5 (10.6Â±3.1 piglets) while parity 1 had the lowest output (4.1Â±0.6); only 34.1% of estrus cases were detected via standing reflex during boar mounting."
+    ],
+    "research_gaps": [
+      "Small sample size and limited geographic coverage reduce generalizability across Bangladesh's diverse rural pig production systems.",
+      "Data relied on owner interviews and recall rather than longitudinal farm records or direct reproductive monitoring, creating potential measurement and recall bias.",
+      "The study did not rigorously analyze determinants of poor reproductive performance such as nutrition, body condition, genetics, disease burden, housing, boar quality, seasonality, or management interventions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language smallholder pig breeding app that tracks sow puberty, estrus cycles, mating dates, expected farrowing dates, parity, litter history, and reminders for heat detection and rebreeding to improve conception and piglet output.",
+        "target_customers": "Rural pig farmers in Bangladesh, NGO livestock field programs, village-level animal health workers, and community-based producer groups",
+        "revenue_model": "Freemium mobile app with paid premium advisory, NGO bulk licensing, and subscription-based herd record services",
+        "tech_stack_needed": "Android app, offline-first database, SMS/IVR alerts, reproductive calendar engine, dashboard analytics, Bengali UI, optional cloud sync",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A structured farmer training and extension package on estrus detection, optimal mating timing, parity management, gilt selection, and sow nutrition based on the reproductive bottlenecks identified in the study.",
+        "target_customers": "Department of Livestock Services partners, NGOs working with ethnic and rural pig-rearing communities, private feed companies, and development projects",
+        "revenue_model": "Per-training fees, institutional contracts, certification fees, and bundled extension subscriptions",
+        "tech_stack_needed": "Printed guides, short video modules, trainer curriculum, field demonstration kits, simple data collection forms",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A reproductive performance improvement package combining mineral-vitamin premix, sow body-condition management guidance, and breeding record cards tailored for native sows in low-input rural systems.",
+        "target_customers": "Smallholder pig farmers, rural agro-vet retailers, livestock cooperatives, and microenterprise livestock projects in Bangladesh",
+        "revenue_model": "Product sales through agro-vet channels and bundled advisory support",
+        "tech_stack_needed": "Feed supplement formulation, packaging, field validation trials, simple monitoring tools, distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A herd productivity benchmarking and advisory service for development agencies and commercializing smallholder pork value chains, using sow-level KPIs to identify performance gaps and recommend interventions.",
+        "target_customers": "NGOs, donor-funded rural livelihood programs, private pig aggregators, and social enterprises in Bangladesh",
+        "revenue_model": "Consulting contracts, field audit fees, and annual monitoring retainers",
+        "tech_stack_needed": "Survey platform, KPI dashboards, benchmarking database, analyst team, report automation tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and backyard pig farmers in rural Bangladesh, especially those relying on native sows and natural mating",
+      "NGOs and donor-funded livelihood programs supporting marginalized, tribal, or low-income communities engaged in pig production",
+      "Agro-veterinary retailers, feed companies, and livestock service providers seeking to expand into pig health and breeding management services"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Department of Livestock Services innovation and extension support programs",
+      "FAO technical cooperation and smallholder livestock productivity programs in South Asia",
+      "IFAD rural livelihoods and value-chain development funding for livestock-based income generation",
+      "World Bank agricultural transformation and livestock service delivery projects in Bangladesh",
+      "Bill & Melinda Gates Foundation livestock systems and digital advisory innovation grants",
+      "USAID Feed the Future and inclusive livestock market systems programs"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the reproductive benchmarks in this study into a low-cost sow breeding management app plus extension package that helps farmers predict heat, time mating, record parity performance, and reduce missed estrus. A pilot with NGO-supported pig-rearing communities could generate outcome data, which can then support scale-up through livestock service providers and feed/agro-vet channels.",
+    "bangladesh_context": "Although the paper is about pigs rather than fisheries, it is highly relevant to Bangladesh's broader rural livestock economy, especially in underserved communities where pig rearing provides cash income and food security. The market opportunity lies in low-cost digital and extension tools that fit informal smallholder systems and complement Bangladesh's livestock development efforts where formal pig-sector services are limited.",
+    "business_ideas": [
+      "A Bengali-language smallholder pig breeding app that tracks sow puberty, estrus cycles, mating dates, expected farrowing dates, parity, litter history, and reminders for heat detection and rebreeding to improve conception and piglet output.",
+      "A structured farmer training and extension package on estrus detection, optimal mating timing, parity management, gilt selection, and sow nutrition based on the reproductive bottlenecks identified in the study.",
+      "A reproductive performance improvement package combining mineral-vitamin premix, sow body-condition management guidance, and breeding record cards tailored for native sows in low-input rural systems.",
+      "A herd productivity benchmarking and advisory service for development agencies and commercializing smallholder pork value chains, using sow-level KPIs to identify performance gaps and recommend interventions."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:37:42.965393+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2753481553",
+    "title": "Monitoring vaginal electrical impedance in crossbred cows during post-partum period",
+    "year": 2017,
+    "journal": "Asian Journal of Medical and Biological Research",
+    "doi": "https://doi.org/10.3329/ajmbr.v3i2.33573",
+    "citations": 4,
+    "authors": [
+      "Subrota Malakar",
+      "Nasrin Sultana Juyena",
+      "Sattwikesh Paul",
+      "Mohammad Mahmudul Hasan",
+      "Jayonta Bhattacharjee",
+      "Habibur Rahman Mollah",
+      "Mohammad Rashedul Islam"
+    ],
+    "keywords": [
+      "Estrous cycle",
+      "Animal science",
+      "Pregnancy",
+      "Post partum",
+      "Artificial insemination",
+      "Insemination",
+      "Crossbreed",
+      "Medicine",
+      "Gynecology",
+      "Biology"
+    ],
+    "summary": "This study evaluated whether daily vaginal electrical impedance/resistance measurements can be used to detect estrus, identify the optimal insemination window, and support early pregnancy detection in post-partum crossbred cows. In 18 cows, lower resistance values were associated with estrus, cycles between low/high resistance waves were about 18-22 days, and higher resistance at the second post-AI peak helped distinguish pregnant from non-pregnant animals, suggesting a practical reproductive monitoring tool for dairy farms.",
+    "methodology": "The research used an on-farm observational longitudinal trial in 18 post-partum crossbred cows ranging from 19 to 139 days after calving. Vaginal electrical impedance/resistance was measured daily using a Heat Detector-type handheld probe, and serial measurements were tracked as 'VER waves' across the estrous cycle. The investigators compared low resistance periods with presumed estrus, examined intervals between successive troughs/peaks to infer cycle length, and compared second-cycle post-AI resistance peaks between pregnant and non-pregnant cows to assess early pregnancy indication.",
+    "statistical_analysis": {
+      "methods": [
+        "Repeated daily time-series monitoring of vaginal electrical resistance",
+        "Descriptive statistics of resistance ranges during estrus and post-AI periods",
+        "Peak-trough interval analysis to estimate estrous cycle length",
+        "Group comparison between pregnant and non-pregnant cows",
+        "Hypothesis testing for difference in second peak VER values (P < 0.05), likely Student's t-test or one-way ANOVA",
+        "Threshold/range-based diagnostic interpretation for estrus (210-240 ohm) and early pregnancy (320-370 ohm at 19-22 days after AI)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Threshold-based classification for estrus detection",
+        "Time-series anomaly detection for identifying estrus dips",
+        "Supervised classification to predict pregnancy status from post-AI impedance curves",
+        "LSTM or temporal machine learning models for cycle-stage prediction",
+        "Random forest models integrating impedance with behavioral and farm data"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Handheld vaginal electrical impedance/resistance probe (Heat Detector)",
+        "Artificial insemination timing support",
+        "On-farm reproductive monitoring"
+      ]
+    },
+    "findings": [
+      "Lower vaginal electrical resistance values were recorded during estrus, with 210-240 ohm identified as a likely practical estrus-indicative range in post-partum cows.",
+      "The interval between successive low or high resistance values was 18-22 days, matching the expected estrous cycle length and showing that daily impedance tracking can map cyclicity.",
+      "Pregnant cows showed significantly higher second-peak VER values than non-pregnant cows, and 320-370 ohm at 19-22 days after AI may be useful as an early pregnancy indicator."
+    ],
+    "research_gaps": [
+      "The sample size was small (18 cows), limiting statistical power and the generalizability of impedance thresholds across breeds, farms, and management systems.",
+      "The abstract does not indicate confirmation of estrus and pregnancy using gold-standard methods such as ultrasonography, progesterone assays, or detailed clinical examination, so diagnostic accuracy metrics remain unclear.",
+      "Potential confounders such as parity, body condition, uterine health, postpartum disorders, environmental stress, nutrition, and operator/device variability were not fully characterized."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A rugged, low-cost handheld vaginal impedance meter calibrated for South Asian crossbred dairy cows, with built-in estrus and early pregnancy threshold alerts for small and medium dairy farms.",
+        "target_customers": "Commercial dairy farms, AI technicians, livestock service providers, and veterinary hospitals in Bangladesh and neighboring South Asian markets",
+        "revenue_model": "One-time device sale plus recurring revenue from disposable probe covers, annual calibration, and service contracts",
+        "tech_stack_needed": "Impedance sensor probe, embedded electronics, microcontroller, battery power, local display, farm-calibrated threshold algorithms, optional Bluetooth connectivity",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A reproductive management app that records daily impedance values, visualizes VER waves, predicts estrus windows, and flags probable early pregnancy after AI.",
+        "target_customers": "Dairy cooperatives, para-vets, AI workers, and progressive dairy farmers managing post-partum breeding schedules",
+        "revenue_model": "Freemium subscription, per-farm SaaS license, and bundled sales with hardware devices",
+        "tech_stack_needed": "Android app, Bluetooth device integration, cloud database, decision-rule engine, local language interface, SMS reminders",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A field reproductive diagnostics bundle combining impedance measurement, AI timing protocol cards, and pregnancy screening workflow for use 19-22 days post-insemination.",
+        "target_customers": "Veterinary pharmacies, livestock extension services, dairy input distributors, and rural veterinary entrepreneurs",
+        "revenue_model": "Kit sales through distributors and direct institutional procurement",
+        "tech_stack_needed": "Impedance device, consumables, printed/QR-guided protocols, decision-support materials, optional cloud reporting",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified training program for AI technicians and livestock officers on impedance-based estrus detection and data-driven reproductive management in post-partum cows.",
+        "target_customers": "Department of Livestock Services trainers, NGO livestock projects, dairy cooperatives, private veterinary networks",
+        "revenue_model": "Training fees, institutional contracts, certification fees, and continuing education packages",
+        "tech_stack_needed": "Training curriculum, demo devices, case datasets, multilingual videos, certification platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A herd fertility analytics platform aggregating impedance, insemination dates, calving intervals, and pregnancy outcomes to optimize breeding performance across dairy networks.",
+        "target_customers": "Large dairy integrators, milk processors with extension programs, breeding service companies, and donor-funded livestock development projects",
+        "revenue_model": "Per-animal or per-farm subscription, analytics dashboards, enterprise contracts, benchmarking reports",
+        "tech_stack_needed": "Cloud platform, mobile data entry, APIs for sensor devices, analytics engine, dashboarding, machine-learning prediction models",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and peri-urban dairy farmers in Bangladesh raising crossbred cows and relying on timely AI for productivity",
+      "Artificial insemination technicians, para-veterinarians, and reproductive health service providers needing objective estrus detection tools",
+      "Commercial dairy farms, cooperatives, and livestock development programs seeking to reduce missed heats, repeat breeding, and calving interval losses"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive agricultural research grants",
+      "Department of Livestock Services and Ministry of Fisheries and Livestock innovation or pilot support programs",
+      "USAID Feed the Future livestock and dairy productivity programs in Bangladesh",
+      "Bill & Melinda Gates Foundation livestock productivity and smallholder systems funding",
+      "World Bank and IFAD agricultural value chain or digital livestock service projects",
+      "ICARDA/ILRI collaborative livestock technology adoption grants for South Asia"
+    ],
+    "research_to_product_pathway": "The most direct route is to convert the observed resistance thresholds into a calibrated handheld sensor-plus-app package for post-partum cows, then validate it in larger multi-farm trials against ultrasonography and progesterone assays. Once sensitivity, specificity, and economic benefits are demonstrated, the product can be distributed through AI technician networks, veterinary suppliers, and dairy cooperatives.",
+    "bangladesh_context": "Although this paper is on cattle rather than fisheries, it is highly relevant to Bangladesh's Ministry of Fisheries and Livestock because improved estrus detection can raise milk output, shorten calving intervals, and reduce failed inseminations in crossbred dairy herds. Bangladesh's large smallholder dairy base and expanding AI infrastructure create a realistic market for low-cost reproductive monitoring devices, especially if offered in Bangla through livestock extension channels.",
+    "business_ideas": [
+      "A rugged, low-cost handheld vaginal impedance meter calibrated for South Asian crossbred dairy cows, with built-in estrus and early pregnancy threshold alerts for small and medium dairy farms.",
+      "A reproductive management app that records daily impedance values, visualizes VER waves, predicts estrus windows, and flags probable early pregnancy after AI.",
+      "A field reproductive diagnostics bundle combining impedance measurement, AI timing protocol cards, and pregnancy screening workflow for use 19-22 days post-insemination.",
+      "A certified training program for AI technicians and livestock officers on impedance-based estrus detection and data-driven reproductive management in post-partum cows.",
+      "A herd fertility analytics platform aggregating impedance, insemination dates, calving intervals, and pregnancy outcomes to optimize breeding performance across dairy networks."
+    ],
+    "saas_ideas": [
+      "A herd fertility analytics platform aggregating impedance, insemination dates, calving intervals, and pregnancy outcomes to optimize breeding performance across dairy networks."
+    ],
+    "processed_at": "2026-06-03T16:38:23.754173+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2890872084",
+    "title": "Occurrence of surgical affections in zoo herbivores: a retrospective study",
+    "year": 2018,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v5i2.38110",
+    "citations": 2,
+    "authors": [
+      "Nazmul Hoda",
+      "Zaied Talukder",
+      "Pravin Mishra",
+      "Md. Mehedi Jaman",
+      "Md. Mahmudul Alam"
+    ],
+    "keywords": [
+      "Lameness",
+      "Medicine",
+      "Adult male",
+      "Veterinary medicine",
+      "Biology",
+      "Surgery",
+      "Internal medicine"
+    ],
+    "summary": "This retrospective hospital-record study examined the pattern of surgical conditions among herbivorous zoo animals at the National Zoological Garden in Dhaka from 2012 to 2016. It found that bovids and cervids accounted for the largest share of cases, males were more frequently affected than females, and wounds and lameness were the most common surgical problems, suggesting a need for better preventive husbandry, enclosure management, and routine veterinary surveillance.",
+    "methodology": "The study used a retrospective record-review design based on veterinary case books from a single zoo in Dhaka, Bangladesh, covering the years 2012-2016. Researchers compiled counts of surgically affected herbivorous zoo animals by taxonomic family, sex, and type of surgical affection, then summarized occurrence patterns using descriptive epidemiology and percentage distributions rather than prospective clinical trials or laboratory diagnostics.",
+    "statistical_analysis": {
+      "methods": [
+        "Retrospective descriptive epidemiology",
+        "Frequency counts",
+        "Percentage/proportion analysis",
+        "Sex-wise stratified comparison",
+        "Taxonomic family-wise occurrence tabulation",
+        "Condition-wise ranking of occurrence"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "readxl",
+        "epiR",
+        "janitor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML technique reported in the paper",
+        "Applicable: predictive risk scoring for surgical affections using animal history and enclosure variables",
+        "Applicable: anomaly detection on zoo health records",
+        "Applicable: supervised classification for wound/lameness risk prioritization"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported"
+      ],
+      "other_tech": [
+        "Veterinary clinical record books",
+        "Zoo case surveillance logs",
+        "Basic health record digitization would be highly applicable"
+      ]
+    },
+    "findings": [
+      "Among 330 surgically affected herbivorous zoo animals, Bovidae had the highest share of cases (34.85%), followed by Cervidae (25.45%) and Equidae (13.94%).",
+      "Male animals showed higher overall occurrence of surgical affections (56.36%) than females (43.64%).",
+      "Wounds and lameness were the dominant surgical problems; wounds were especially common in females, while lameness, skin lesions, myiasis, horn fracture, arthritis, hoof injury, abscess, sore, fracture, paralysis, and corneal opacity were also recorded."
+    ],
+    "research_gaps": [
+      "The study is single-site and retrospective, so findings may not generalize to other zoos, safari parks, or captive herbivore systems in Bangladesh or South Asia.",
+      "No inferential statistics, risk-factor modeling, seasonal analysis, age stratification, enclosure-level analysis, or species-specific incidence rates were provided, limiting causal interpretation.",
+      "The paper does not evaluate management drivers such as flooring, stocking density, nutrition, aggression, sanitation, trauma source, treatment outcomes, recurrence, or economic cost of different surgical affections."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A zoo veterinary surveillance and surgical case management platform that digitizes animal health records, flags high-risk species/sex groups, and generates dashboards for wounds, lameness, hoof injuries, and myiasis trends across enclosures.",
+        "target_customers": "Public zoos, private safari parks, wildlife rescue centers, veterinary teaching hospitals, and government zoological authorities in Bangladesh and South Asia",
+        "revenue_model": "Annual institutional subscription plus onboarding, data migration, and premium analytics fees",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile data-entry app, role-based access control, analytics engine, alert system, optional ML risk prediction module",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A structured preventive zoo-herbivore surgical care training package for keepers and zoo veterinarians focused on wound prevention, lameness detection, hoof care, enclosure hazard reduction, and emergency triage.",
+        "target_customers": "Zoo administrations, wildlife departments, veterinary universities, NGO-operated animal parks, and livestock-wildlife interface facilities",
+        "revenue_model": "Per-training contract, certification fees, refresher course subscriptions, and institutional licensing of training materials",
+        "tech_stack_needed": "E-learning platform, multilingual video modules, printable SOPs, decision trees, mobile-friendly assessment tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A preventive hoof and wound-care kit tailored for captive herbivores, including antiseptic formulations, bandaging systems, hoof treatment supplies, fly-control products, and enclosure-risk inspection checklists.",
+        "target_customers": "Zoos, safari parks, wildlife rehabilitation centers, and large-animal veterinary units",
+        "revenue_model": "Product sales, recurring consumables, bundled annual supply contracts",
+        "tech_stack_needed": "Veterinary consumable manufacturing or sourcing, packaging, cold-chain/light logistics if needed, instructional labeling, optional QR-linked treatment guides",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Enclosure health-risk auditing service that identifies infrastructure and husbandry causes of wounds and lameness, such as abrasive flooring, sharp barriers, poor drainage, and unsafe animal grouping.",
+        "target_customers": "National zoos, municipal zoos, private parks, wildlife estates, and government agencies overseeing captive animal welfare",
+        "revenue_model": "Site audit fees, recurring compliance reviews, and implementation consulting retainers",
+        "tech_stack_needed": "Inspection protocols, digital checklist app, photo documentation, reporting templates, benchmark database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A keeper-facing mobile app for daily welfare rounds that standardizes reporting of limping, wounds, swelling, horn damage, and skin lesions, with escalation prompts to veterinarians.",
+        "target_customers": "Zoo keepers, para-veterinary staff, and wildlife park operations teams",
+        "revenue_model": "Per-site license, per-user subscription, and enterprise support packages",
+        "tech_stack_needed": "Android app, offline sync, image capture, notification workflow, case log integration, multilingual interface",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Government-operated zoos in Bangladesh needing digitized animal health surveillance and welfare compliance tools",
+      "Private safari parks and wildlife parks in South Asia seeking to reduce preventable injury, treatment cost, and animal loss",
+      "Veterinary universities and wildlife medicine training institutes developing zoo-animal surgery, epidemiology, and husbandry curricula"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Science and Technology special allocation for applied veterinary and animal health research",
+      "University Grants Commission of Bangladesh research and innovation funding for digital animal health systems",
+      "World Organisation for Animal Health (WOAH) capacity-building and animal welfare support programs",
+      "FAO Bangladesh livestock and One Health technical assistance windows",
+      "USAID Feed the Future or livestock-health innovation programs relevant to veterinary surveillance digitization",
+      "Bill & Melinda Gates Foundation Grand Challenges or animal health data-system aligned innovation calls"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the retrospective case-categorization approach into a digital zoo veterinary surveillance platform that standardizes injury and surgical-affection reporting by species, sex, and enclosure. With pilot deployment at Dhaka Zoo, the product can generate actionable risk dashboards and then expand into a regional captive-animal health management SaaS and training service.",
+    "bangladesh_context": "Although the study focuses on zoo herbivores rather than fisheries, it is highly relevant to Bangladesh's broader veterinary service modernization and animal welfare oversight, where record-keeping is often still paper-based. The same surveillance, triage, and preventive-health digitization model can spill over into livestock and aquatic animal health systems, especially under Bangladesh's growing interest in data-driven veterinary governance.",
+    "business_ideas": [
+      "A zoo veterinary surveillance and surgical case management platform that digitizes animal health records, flags high-risk species/sex groups, and generates dashboards for wounds, lameness, hoof injuries, and myiasis trends across enclosures.",
+      "A structured preventive zoo-herbivore surgical care training package for keepers and zoo veterinarians focused on wound prevention, lameness detection, hoof care, enclosure hazard reduction, and emergency triage.",
+      "A preventive hoof and wound-care kit tailored for captive herbivores, including antiseptic formulations, bandaging systems, hoof treatment supplies, fly-control products, and enclosure-risk inspection checklists.",
+      "Enclosure health-risk auditing service that identifies infrastructure and husbandry causes of wounds and lameness, such as abrasive flooring, sharp barriers, poor drainage, and unsafe animal grouping.",
+      "A keeper-facing mobile app for daily welfare rounds that standardizes reporting of limping, wounds, swelling, horn damage, and skin lesions, with escalation prompts to veterinarians."
+    ],
+    "saas_ideas": [
+      "A zoo veterinary surveillance and surgical case management platform that digitizes animal health records, flags high-risk species/sex groups, and generates dashboards for wounds, lameness, hoof injuries, and myiasis trends across enclosures."
+    ],
+    "processed_at": "2026-06-03T16:39:02.008396+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3018334985",
+    "title": "Effect of floor on welfare of lactating cows in small farms of Sirajgonj district, Bangladesh",
+    "year": 2020,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v7i1.46835",
+    "citations": 0,
+    "authors": [
+      "MZ Islam",
+      "Solama Akter Shanta",
+      "R. A. Lima",
+      "Shimul Mazumdar"
+    ],
+    "keywords": [
+      "Brick",
+      "Lameness",
+      "Animal science",
+      "Veterinary medicine",
+      "Mastitis",
+      "Lactation",
+      "Geography",
+      "Medicine",
+      "Biology",
+      "Pregnancy",
+      "Surgery",
+      "Archaeology"
+    ],
+    "summary": "This study evaluated how dairy shed floor type affects welfare outcomes in lactating cows on smallholder farms in Sirajgonj, Bangladesh, focusing on subclinical mastitis, body cleanliness, skin lesions, and lameness. Soil floors were associated with the poorest hygiene and cleanliness, while brick and concrete floors showed higher rates of skin lesions and lameness; subclinical mastitis prevalence differed numerically across floor types but was not statistically significant, leading the authors to recommend cleaner floors and concrete flooring with rubber matting.",
+    "methodology": "Cross-sectional field survey and on-farm observational welfare assessment of smallholder dairy units in Sirajgonj district. Fifteen dairy sheds were purposively grouped by floor type: 5 soil-floor sheds, 5 brick-paved sheds, and 5 concrete-floor sheds. From each shed, 5 lactating cows, preferably in first lactation, were selected, giving 75 cows/milk samples total. Subclinical mastitis was screened using the California Mastitis Test (CMT) on milk samples, while body cleanliness/hygiene, skin lesions/hair loss across body parts, and lameness were assessed through direct visual clinical observation and comparative prevalence analysis across floor types.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (counts, percentages, prevalence rates)",
+        "Comparative analysis of proportions among floor-type groups",
+        "Hypothesis testing for group differences using p-values",
+        "Likely chi-square test of independence or Fisher's exact test for categorical outcomes such as CMT positivity, skin lesions, and lameness",
+        "Likely one-way comparison across three floor categories for welfare indicators",
+        "Basic tabulation of observational scores for cleanliness/hygiene"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "stats",
+        "epiR",
+        "janitor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future use: risk prediction models for mastitis/lameness from housing and hygiene variables",
+        "Potential future use: computer vision for lameness and lesion detection"
+      ],
+      "gis_remote_sensing": [
+        "None reported",
+        "Basic district-level farm location mapping could be added in future using QGIS or ArcGIS"
+      ],
+      "other_tech": [
+        "California Mastitis Test (CMT)",
+        "On-farm animal welfare scoring/checklist",
+        "Visual locomotion assessment",
+        "Clinical observation of skin lesions and hair loss"
+      ]
+    },
+    "findings": [
+      "Subclinical mastitis prevalence was 40% on soil floors, 28% on brick floors, and 32% on concrete floors, with no statistically significant difference among floor types.",
+      "Soil floors had significantly poorer cleanliness and hygienic status than brick and concrete floors, indicating greater manure/moisture management problems in muddy housing conditions.",
+      "Skin lesions and hair loss were more common on harder floors, especially concrete (88% skin lesion prevalence) and brick (62%), and lameness was also higher on brick (72%) and concrete (65%) than on soil floors (48%), suggesting a trade-off between hygiene and locomotion comfort without rubber cushioning."
+    ],
+    "research_gaps": [
+      "The sample size was small and geographically limited to 15 sheds and 75 cows in one district, reducing statistical power and generalizability across Bangladesh.",
+      "The study was cross-sectional and observational, so it cannot isolate causal effects of floor type from confounders such as stall design, bedding, drainage, cleaning frequency, nutrition, breed, parity, and hoof care.",
+      "No economic analysis was included to compare the cost-effectiveness of floor upgrades, rubber mats, or cleaning interventions, which is essential for smallholder adoption and commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Low-cost modular rubber mat system designed for smallholder dairy sheds in Bangladesh to reduce hock lesions and lameness on concrete or brick floors while retaining better hygiene than mud floors.",
+        "target_customers": "Smallholder dairy farmers in Sirajgonj and other Bangladeshi milk-producing districts, dairy cooperatives, livestock NGOs, rural input dealers",
+        "revenue_model": "Direct product sales through agro-vet dealers and cooperatives; bundled installation and maintenance fees; bulk procurement by NGOs or dairy development projects",
+        "tech_stack_needed": "Durable recycled rubber or polymer mat manufacturing, anti-slip surface design, drainage-compatible modular fitting, local distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "On-farm dairy welfare and hygiene training package focused on floor management, mastitis prevention, lesion reduction, and lameness scoring for smallholders.",
+        "target_customers": "Dairy cooperatives, Department of Livestock Services extension units, NGOs, commercial milk collection networks, veterinary field service providers",
+        "revenue_model": "Per-training fee, institutional contracts, donor-funded extension packages, certification fees for welfare-compliant farms",
+        "tech_stack_needed": "Standardized training curriculum, printed scorecards, mobile learning content in Bangla, trainer network, simple monitoring dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Bangla-language herd welfare monitoring app for farmers and field vets to record mastitis test results, floor condition, hygiene scores, lesions, and lameness, with action recommendations.",
+        "target_customers": "Paravets, milk collection agents, NGO livestock officers, progressive dairy farmers, cooperative supervisors",
+        "revenue_model": "Freemium subscription, institutional SaaS licensing for cooperatives/NGOs, paid analytics dashboard, bundled advisory services",
+        "tech_stack_needed": "Android app, offline data capture, simple rules engine, cloud dashboard, image upload, SMS reminders",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Dairy shed redesign and welfare audit service for small and medium dairy farms, including floor selection, drainage layout, cleaning SOPs, and rubber mat retrofitting.",
+        "target_customers": "Emerging commercial dairy farms, cooperatives, microfinance-backed livestock enterprises, NGO dairy upgrading programs",
+        "revenue_model": "Site audit fees, design consulting fees, implementation commissions, annual service retainers",
+        "tech_stack_needed": "Farm assessment protocol, CAD/layout tools, cost-benefit calculator, local contractor partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Bundled mastitis-and-welfare starter kit combining CMT supplies, hygiene checklist cards, lameness scoring chart, and farmer instructions linked to floor-management decisions.",
+        "target_customers": "Rural veterinary pharmacies, extension workers, smallholder dairy farmers, livestock projects",
+        "revenue_model": "Per-kit product sales, distributor margins, recurring consumable sales for CMT reagents",
+        "tech_stack_needed": "CMT consumables sourcing, printed decision-support materials, packaging, optional QR-linked digital guidance",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder dairy farmers in Bangladesh using mud, brick, or concrete cattle sheds with limited capital for housing upgrades",
+      "Dairy cooperatives and milk collection networks seeking improved milk quality and reduced mastitis-related losses among member farms",
+      "Government livestock extension agencies, NGOs, and rural development projects funding animal welfare, dairy productivity, and farm infrastructure improvement"
+    ],
+    "funding_opportunities": [
+      "Department of Livestock Services (Bangladesh) dairy development and extension programs",
+      "PKSF and related rural livelihood/microenterprise financing windows for livestock upgrading in Bangladesh",
+      "FAO, IFAD, and World Bank livestock productivity, animal health, and climate-resilient agriculture programs in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the floor-welfare findings into a low-cost rubber mat retrofit package for brick and concrete dairy sheds, paired with a simple advisory service on cleaning and drainage. Pilot trials can validate reduced lameness and lesion rates, then scale through cooperatives, livestock extension, and agro-vet dealer channels.",
+    "bangladesh_context": "Although this paper is about dairy rather than fisheries, it is highly relevant to Bangladesh’s broader livestock commercialization agenda, where smallholder housing upgrades can improve milk quality, animal welfare, and rural incomes. The strongest market opportunity is in low-cost, locally manufactured shed-improvement products and extension services aligned with Department of Livestock Services and NGO-led smallholder dairy programs.",
+    "business_ideas": [
+      "Low-cost modular rubber mat system designed for smallholder dairy sheds in Bangladesh to reduce hock lesions and lameness on concrete or brick floors while retaining better hygiene than mud floors.",
+      "On-farm dairy welfare and hygiene training package focused on floor management, mastitis prevention, lesion reduction, and lameness scoring for smallholders.",
+      "Bangla-language herd welfare monitoring app for farmers and field vets to record mastitis test results, floor condition, hygiene scores, lesions, and lameness, with action recommendations.",
+      "Dairy shed redesign and welfare audit service for small and medium dairy farms, including floor selection, drainage layout, cleaning SOPs, and rubber mat retrofitting.",
+      "Bundled mastitis-and-welfare starter kit combining CMT supplies, hygiene checklist cards, lameness scoring chart, and farmer instructions linked to floor-management decisions."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:39:38.125766+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7135102260",
+    "title": "Lameness-Associated Changes in Milk Yield, Composition, and Inflammatory Quality Indicators in Dairy Cows under Tropical Conditions in Bangladesh",
+    "year": 2026,
+    "journal": "Research Square",
+    "doi": "https://doi.org/10.21203/rs.3.rs-8866594/v1",
+    "citations": 0,
+    "authors": [
+      "Solama Akter Shanta",
+      "Mst. Tahomina Akter",
+      "Muhammad Aktaruzzaman",
+      "Md Sultan Ahmed",
+      "A K M Anisur Rahman",
+      "M. Ariful Islam"
+    ],
+    "keywords": [
+      "Lameness",
+      "Somatic cell count",
+      "Dairy cattle",
+      "Herd",
+      "Milk production",
+      "Mastitis",
+      "Yield (engineering)"
+    ],
+    "summary": "This study likely investigated how lameness in dairy cows under Bangladesh's tropical production conditions alters milk yield, milk composition, and inflammatory quality indicators such as somatic cell count. The probable finding is that lame cows produce less milk, show poorer compositional quality, and have elevated inflammatory markers, indicating that lameness is both a welfare problem and a measurable source of economic loss for smallholder and commercial dairy farms.",
+    "methodology": "Likely a field-based observational study conducted on dairy herds in Bangladesh, comparing lame versus non-lame cows under tropical management conditions. Researchers likely used locomotion or lameness scoring during herd visits, recorded milk yield at cow level, collected milk samples for laboratory analysis of composition (fat, protein, solids-not-fat, lactose) and inflammatory indicators such as somatic cell count, and may have documented mastitis status, herd characteristics, parity, and stage of lactation to assess associations between lameness and milk quality/productivity outcomes.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Group comparison between lame and non-lame cows",
+        "Student's t-test",
+        "One-way ANOVA",
+        "General linear model",
+        "Mixed-effects linear model for herd-level clustering",
+        "Chi-square test for categorical mastitis/lameness associations",
+        "Pearson correlation",
+        "Spearman rank correlation",
+        "Multivariable linear regression",
+        "Logistic regression for elevated SCC or mastitis risk",
+        "Least-squares mean comparison",
+        "Confidence intervals and p-value significance testing"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Stata",
+        "SAS",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "lme4",
+        "nlme",
+        "emmeans",
+        "ggplot2",
+        "dplyr",
+        "car",
+        "readr",
+        "performance"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "seaborn",
+        "matplotlib",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "Random forest for lameness risk prediction from production and milk quality features",
+        "Gradient boosting for mastitis and productivity-loss classification",
+        "Anomaly detection on milk yield deviations for early lameness flagging",
+        "Time-series forecasting of milk loss associated with locomotion changes"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Somatic cell count testing",
+        "Milk composition analysis by lactoscan or infrared milk analyzer",
+        "California Mastitis Test if used as a field inflammatory screen",
+        "Locomotion scoring protocols",
+        "Herd record digitization"
+      ]
+    },
+    "findings": [
+      "Lameness in dairy cows is likely associated with a significant reduction in daily milk yield under tropical Bangladeshi farm conditions.",
+      "Milk from lame cows likely shows altered composition, potentially including lower fat, protein, or solids-not-fat, reflecting metabolic stress and reduced udder health.",
+      "Inflammatory quality indicators, especially somatic cell count and probable mastitis-linked measures, are likely higher in lame cows, suggesting a link between mobility disorders, stress, hygiene challenges, and milk quality deterioration."
+    ],
+    "research_gaps": [
+      "The study likely relies on cross-sectional observational data, limiting causal inference about whether lameness directly drives milk quality changes or co-occurs with broader herd management problems.",
+      "There is likely limited stratification by breed, parity, housing system, foot lesion type, nutrition, and stage of lactation, which are important confounders in tropical dairy systems.",
+      "No evidence from the title suggests intervention testing, so practical cost-benefit data on hoof care, flooring improvement, or early detection tools for Bangladeshi farms remain unaddressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language dairy herd health app that allows farmers and paravets to record locomotion scores, milk yield, mastitis signs, and SCC results, then flags cows at high risk of productivity loss from lameness.",
+        "target_customers": "Smallholder dairy farmers, cooperative milk collection networks, livestock field officers, and private veterinary service providers in Bangladesh",
+        "revenue_model": "Freemium mobile app with paid farm subscriptions, cooperative licenses, and bundled veterinary advisory services",
+        "tech_stack_needed": "Android app, cloud database, rule-based risk engine, optional ML prediction model, offline sync, Bengali UI, milk analyzer/SCC data integration",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field mastitis and milk inflammation screening bundle marketed specifically for farms with recurrent lameness, combining SCC estimation, CMT supplies, and a simple decision guide.",
+        "target_customers": "Dairy input retailers, milk cooperatives, commercial dairy farms, veterinary pharmacies in Bangladesh",
+        "revenue_model": "Per-kit product sales through distributors and recurring consumables purchases",
+        "tech_stack_needed": "Consumable test reagents, packaging, instructional materials, optional QR-linked mobile interpretation support",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A dairy welfare and milk-loss audit service that quantifies the economic impact of lameness on milk revenue and recommends hoof care, flooring, bedding, and mastitis-control interventions.",
+        "target_customers": "Mid-sized commercial dairies, NGO dairy development projects, processor-linked contract farms, livestock development programs",
+        "revenue_model": "Per-farm consulting fee, annual retainer, and training packages",
+        "tech_stack_needed": "Standardized audit protocols, data dashboard, mobile data collection tools, economic benchmarking templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost cow activity and gait monitoring wearable or camera-based barn system for early lameness detection adapted to tropical dairy sheds.",
+        "target_customers": "Commercial dairy farms, dairy integrators, research farms, progressive cooperatives",
+        "revenue_model": "Device sale plus monitoring subscription and maintenance contract",
+        "tech_stack_needed": "Accelerometer wearable or computer vision camera system, edge analytics, ML classification model, mobile alerts, dashboard",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified training program for paravets and dairy extension workers on lameness scoring, milk quality monitoring, and prevention under humid tropical conditions.",
+        "target_customers": "Government livestock departments, NGOs, dairy cooperatives, veterinary colleges, private extension providers",
+        "revenue_model": "Course fees, institutional contracts, certification fees",
+        "tech_stack_needed": "Training curriculum, video modules, field manuals, assessment platform, demonstration farms",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder dairy farmers in Bangladesh managing 2-20 cows with limited veterinary access and major sensitivity to milk income losses",
+      "Commercial and peri-urban dairy farms seeking to improve milk yield, quality premiums, and herd welfare compliance",
+      "Milk cooperatives, processors, and livestock service providers that need upstream quality control and herd health monitoring across supplier farms"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute competitive research and technology transfer programs",
+      "Krishi Gobeshona Foundation agricultural innovation grants in Bangladesh",
+      "USAID Feed the Future livestock and dairy market systems programs",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity initiatives",
+      "World Bank or IFC agribusiness modernization and dairy value chain support programs",
+      "FAO technical cooperation projects on dairy health, antimicrobial stewardship, and milk safety"
+    ],
+    "research_to_product_pathway": "The fastest pathway is to convert the observed association between lameness, milk loss, and inflammatory indicators into a herd-monitoring decision-support tool for farmers and paravets. Pair simple locomotion scoring with milk yield and SCC inputs to produce actionable alerts, then validate it through cooperative networks and commercial dairy pilot farms in Bangladesh.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh's dairy sector, where heat stress, wet flooring, limited hoof care, and uneven veterinary access can amplify lameness-related milk losses and quality problems. Better lameness detection and milk inflammation screening can support safer milk supply chains, stronger cooperative procurement standards, and higher incomes for smallholder dairy producers.",
+    "business_ideas": [
+      "A Bengali-language dairy herd health app that allows farmers and paravets to record locomotion scores, milk yield, mastitis signs, and SCC results, then flags cows at high risk of productivity loss from lameness.",
+      "A low-cost field mastitis and milk inflammation screening bundle marketed specifically for farms with recurrent lameness, combining SCC estimation, CMT supplies, and a simple decision guide.",
+      "A dairy welfare and milk-loss audit service that quantifies the economic impact of lameness on milk revenue and recommends hoof care, flooring, bedding, and mastitis-control interventions.",
+      "A low-cost cow activity and gait monitoring wearable or camera-based barn system for early lameness detection adapted to tropical dairy sheds.",
+      "A certified training program for paravets and dairy extension workers on lameness scoring, milk quality monitoring, and prevention under humid tropical conditions."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:40:19.383302+00:00"
+  }
+]

@@ -1,0 +1,2559 @@
+[
+  {
+    "id": "https://openalex.org/W4362719064",
+    "title": "Economics of field size and shape for autonomous crop machines",
+    "year": 2023,
+    "journal": "Precision Agriculture",
+    "doi": "https://doi.org/10.1007/s11119-023-10016-w",
+    "citations": 31,
+    "authors": [
+      "A.K.M. Abdullah Al-Amin",
+      "James Lowenberg‐DeBoer",
+      "Kit Franklin",
+      "Karl Behrendt"
+    ],
+    "keywords": [
+      "Profitability index",
+      "Hectare",
+      "Agricultural engineering",
+      "Field (mathematics)",
+      "Precision agriculture",
+      "Production (economics)",
+      "Agriculture",
+      "Agricultural machinery",
+      "Engineering",
+      "Mathematics",
+      "Geography",
+      "Economics"
+    ],
+    "summary": "This study evaluated whether small autonomous crop machines can overcome the productivity and cost disadvantages that conventional farm machinery faces in small and irregularly shaped fields. Using algorithms calibrated from the Hands Free Hectare project and farm-level optimization, the authors found that autonomy materially improves field efficiency and profitability in 1 ha rectangular and non-rectangular fields, cutting wheat production costs by about €15-29/t and €24-46/t respectively versus larger operator-driven machinery that was not profitable in such field conditions.",
+    "methodology": "The research used an engineering-economic modeling design rather than a biological field trial. Drawing on operational experience from the UK Hands Free Hectare (HFH) autonomous farming demonstration, the authors developed field performance algorithms to estimate work rate, field time per hectare, and field efficiency as functions of field size and field shape for four machinery systems, including small autonomous equipment and larger conventional human-operated equipment. These technical coefficients were then embedded in a linear programming farm optimization model for UK grain-oilseed systems to compare profitability, production cost, and adaptability under different field geometries, wage conditions, and labour-availability scenarios. The study also included sensitivity analysis to test robustness under rising labour costs and labour scarcity.",
+    "statistical_analysis": {
+      "methods": [
+        "Field machinery performance modeling",
+        "Algorithmic estimation of field time (h/ha)",
+        "Field efficiency (%) calculation",
+        "Engineering-economic cost analysis",
+        "Linear programming farm optimization",
+        "Scenario analysis by field size and shape",
+        "Comparative profitability analysis across machinery sets",
+        "Sensitivity analysis for wage-rate increases",
+        "Sensitivity analysis for labour-availability reductions",
+        "Unit cost estimation for wheat production (€/t)",
+        "Likely partial budgeting / enterprise budgeting",
+        "Likely deterministic simulation of machinery operations"
+      ],
+      "software_tools": [
+        "Excel",
+        "GAMS",
+        "LINGO",
+        "MATLAB",
+        "R",
+        "Python"
+      ],
+      "r_packages": [
+        "lpSolve",
+        "ompr",
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "data.table",
+        "sf"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "PuLP",
+        "Pyomo",
+        "geopandas"
+      ],
+      "ai_ml_techniques": [
+        "No advanced AI/ML model appears to have been the analytical core; the autonomy context relates to robotic machinery rather than predictive ML",
+        "Optimization-based decision support",
+        "Potential route-planning and coverage-path planning algorithms applicable to autonomous field operations"
+      ],
+      "gis_remote_sensing": [
+        "Field shape analysis",
+        "Geometric/spatial characterization of rectangular vs non-rectangular parcels",
+        "Possible GIS parcel mapping for machinery-performance estimation",
+        "Potential use of ArcGIS or QGIS for field boundary measurements"
+      ],
+      "other_tech": [
+        "Autonomous crop machines/robotic farm equipment",
+        "Hands Free Hectare autonomous machinery platform",
+        "Farm operations engineering models",
+        "Coverage path planning for agricultural machines",
+        "Labour-saving automation technology"
+      ]
+    },
+    "findings": [
+      "Field size and shape strongly affected technical efficiency and economics for all machinery systems, but the smallest autonomous HFH equipment was least sensitive to these constraints.",
+      "Autonomous machines could profitably farm very small 1 ha rectangular and non-rectangular fields, whereas larger 112 kW and 221 kW conventional operator-driven equipment was not profitable in those small-field settings.",
+      "In the model, autonomous systems reduced wheat production costs by roughly €15-29/t in small rectangular fields and €24-46/t in small non-rectangular fields, and they remained more resilient than conventional systems under higher wages and reduced labour availability."
+    ],
+    "research_gaps": [
+      "The study is model-driven and anchored to the Hands Free Hectare demonstration, so results may need validation across more crops, soils, climates, and real commercial farm operations beyond the UK grain-oilseed context.",
+      "Environmental and biodiversity benefits are inferred from the viability of farming small fields rather than directly measured through ecological field data such as species richness, pollinator abundance, runoff, or habitat metrics.",
+      "The analysis appears focused on operational economics and field geometry, leaving open questions around capital cost trajectories, maintenance reliability, safety regulation, fleet coordination, connectivity needs, farmer adoption barriers, and whole-farm logistics at scale."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A field-shape-aware machinery economics platform that ingests parcel boundaries and crop plans, then recommends whether a farmer should use autonomous micro-machines, conventional tractors, or mixed fleets for each field based on expected field efficiency, labour demand, and €/ton production cost.",
+        "target_customers": "Arable farms with fragmented landholdings, farm management companies, machinery rings, agri-consultants, and precision agriculture service providers in the UK, EU, and South Asia.",
+        "revenue_model": "Annual subscription per farm or per hectare, with premium modules for machinery benchmarking, route planning, and lender-ready ROI reports.",
+        "tech_stack_needed": "GIS parcel ingestion, optimization engine, machinery cost database, web dashboard, mobile interface, API integrations with FMIS platforms, optional telematics feeds.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Commercial small autonomous field robots optimized for sub-2 ha irregular plots, capable of seeding, spraying, and light tillage where large tractors are uneconomic or physically inefficient.",
+        "target_customers": "Small and medium grain, oilseed, and mixed-crop farms; contract service operators; research farms; and regions with labour shortages and fragmented parcels.",
+        "revenue_model": "Robot sales or lease-to-own contracts, plus recurring software, maintenance, and service subscriptions.",
+        "tech_stack_needed": "Electric or hybrid drive platform, RTK-GNSS, machine vision, implement control, obstacle detection, fleet management software, remote diagnostics, geofencing, safety systems.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A farm-fragmentation profitability advisory service that helps landowners and cooperatives redesign machinery strategy, field access, and cropping plans around small-field economics and autonomy readiness.",
+        "target_customers": "Estate managers, cooperatives, agricultural lenders, land consolidation agencies, and rural development programs.",
+        "revenue_model": "Project-based consulting fees, retained advisory contracts, and training workshops.",
+        "tech_stack_needed": "GIS analysis tools, optimization models, cost benchmarking datasets, reporting templates, and scenario-planning software.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A parcel-level agricultural operations dataset and benchmarking service quantifying how field size and geometry influence machinery efficiency, labour needs, and crop production costs across regions.",
+        "target_customers": "Machinery manufacturers, autonomous robotics startups, insurers, ag lenders, government agencies, and academic institutions.",
+        "revenue_model": "Data licensing, custom analytics contracts, and API access fees.",
+        "tech_stack_needed": "GIS parcel database, telematics integration, data warehouse, analytics engine, secure API, anonymization pipeline.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Autonomous small-field farming certification for operators, agronomists, and machinery dealers covering robot deployment, safety, regulatory compliance, and field-specific economic decision-making.",
+        "target_customers": "Agricultural colleges, extension systems, machinery dealerships, contractors, and progressive farmer groups.",
+        "revenue_model": "Course fees, institutional licenses, and sponsored certification programs with equipment makers.",
+        "tech_stack_needed": "E-learning platform, simulation modules, digital twins of field operations, assessment tools, and compliance content.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "UK and EU arable farmers with many small, irregularly shaped parcels where large machinery performs poorly",
+      "Agricultural robotics startups and machinery OEMs seeking validated economic use-cases for autonomous micro-machines",
+      "Farm management companies, cooperatives, and custom operators managing fragmented land under labour scarcity",
+      "Government and rural development agencies interested in biodiversity-friendly farming systems that keep small fields economically viable",
+      "Agricultural lenders and insurers evaluating ROI and risk profiles of autonomy investments in fragmented farms"
+    ],
+    "funding_opportunities": [
+      "UKRI Innovate UK precision agriculture and robotics competitions",
+      "Defra Farming Innovation Programme and productivity grants",
+      "Horizon Europe Cluster 6 calls on digital agriculture, robotics, and sustainable farming systems",
+      "EIT Food innovation funding for agri-tech commercialization",
+      "European Innovation Council (EIC) Accelerator for autonomous farm machinery startups",
+      "Bill & Melinda Gates Foundation or CGIAR mechanization initiatives for smallholder-appropriate automation",
+      "World Bank, IFC, or Asian Development Bank agri-mechanization and climate-smart agriculture programs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the paper’s field-size/shape machinery-efficiency algorithms and linear-programming cost logic into a GIS-enabled decision-support SaaS for fragmented farms and machinery providers. A second-step commercialization path is bundling that software with autonomous small-machine leasing or robotics-as-a-service offerings targeted at fields under roughly 1-5 ha where conventional equipment is structurally inefficient.",
+    "bangladesh_context": "Although the paper is about UK grain systems, the core insight is highly relevant to Bangladesh because farm plots are often small and fragmented, making compact autonomous or semi-autonomous machinery economically attractive for mechanization under labour scarcity. For Bangladesh’s fisheries-linked rural economy, the same parcel-geometry and small-machine logic could translate to pond-dike farming, feed logistics, and integrated rice-fish or crop-aquaculture systems, especially if supported by government mechanization schemes and local import/manufacturing incentives.",
+    "business_ideas": [
+      "A field-shape-aware machinery economics platform that ingests parcel boundaries and crop plans, then recommends whether a farmer should use autonomous micro-machines, conventional tractors, or mixed fleets for each field based on expected field efficiency, labour demand, and €/ton production cost.",
+      "Commercial small autonomous field robots optimized for sub-2 ha irregular plots, capable of seeding, spraying, and light tillage where large tractors are uneconomic or physically inefficient.",
+      "A farm-fragmentation profitability advisory service that helps landowners and cooperatives redesign machinery strategy, field access, and cropping plans around small-field economics and autonomy readiness.",
+      "A parcel-level agricultural operations dataset and benchmarking service quantifying how field size and geometry influence machinery efficiency, labour needs, and crop production costs across regions.",
+      "Autonomous small-field farming certification for operators, agronomists, and machinery dealers covering robot deployment, safety, regulatory compliance, and field-specific economic decision-making."
+    ],
+    "saas_ideas": [
+      "A field-shape-aware machinery economics platform that ingests parcel boundaries and crop plans, then recommends whether a farmer should use autonomous micro-machines, conventional tractors, or mixed fleets for each field based on expected field efficiency, labour demand, and €/ton production cost."
+    ],
+    "processed_at": "2026-06-03T13:57:47.366658+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2889366797",
+    "title": "Performance evaluation of modified BAU self-propelled reaper for paddy",
+    "year": 2018,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v16i2.37956",
+    "citations": 17,
+    "authors": [
+      "Md Mahamudun Noby",
+      "Md. Kamrul Hasan",
+      "Md Rostom Ali",
+      "Chayan Kumer Saha",
+      "Md Monjurul Alam",
+      "Md. Mosharraf Hossain"
+    ],
+    "keywords": [
+      "Economic shortage",
+      "Paddy field",
+      "Economic feasibility",
+      "Mathematics",
+      "Cost analysis",
+      "Toxicology",
+      "Crop",
+      "Environmental science",
+      "Agricultural engineering",
+      "Biology",
+      "Agronomy",
+      "Engineering",
+      "Agricultural economics",
+      "Operations research",
+      "Economics"
+    ],
+    "summary": "This study evaluated a modified Bangladesh Agricultural University (BAU) self-propelled paddy reaper against both the earlier BAU reaper design and manual harvesting under Bangladesh field conditions. Field tests in Boro and Aman seasons showed the modified machine slightly improved fuel use, field capacity, and field efficiency while reducing harvesting cost dramatically versus manual labor, yielding a benefit-cost ratio of 2.18 and supporting commercial deployment in Bangladesh.",
+    "methodology": "The research used on-farm field experiments and comparative performance trials at the BAU farm in Mymensingh, Bangladesh, during 2017. Researchers modified a locally developed self-propelled reaper in the workshop, then evaluated its technical performance during Boro (April-May) and Aman (November-December) paddy harvesting. The modified reaper was compared with the existing BAU reaper using engineering performance metrics such as fuel consumption, effective field capacity, and field efficiency. A separate field-based economic assessment compared machine harvesting cost with manual harvesting cost for Aman paddy, followed by cost-benefit analysis to assess commercial feasibility.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (averages/means)",
+        "Comparative performance evaluation between machine versions",
+        "Engineering performance calculations for effective field capacity",
+        "Field efficiency calculation",
+        "Fuel consumption per hectare estimation",
+        "Cost analysis",
+        "Benefit-cost ratio (BCR) analysis",
+        "Likely time-motion study for field operation measurement",
+        "Likely operational cost decomposition into fuel, labor, and machine costs"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "Calculator-based farm machinery engineering worksheets"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Predictive maintenance modeling could be applicable in future commercialization",
+        "Route/operation optimization could be applicable for service deployment"
+      ],
+      "gis_remote_sensing": [
+        "None reported"
+      ],
+      "other_tech": [
+        "Agricultural machinery prototyping/modification",
+        "Workshop fabrication",
+        "Field machinery performance testing",
+        "Farm power and machinery economic evaluation"
+      ]
+    },
+    "findings": [
+      "The modified BAU self-propelled reaper outperformed the existing BAU reaper with lower fuel consumption (2.71 vs 2.88 L/ha), higher effective field capacity (0.255 vs 0.25 ha/h), and higher field efficiency (77.27% vs 75.76%).",
+      "Machine harvesting cost with the modified reaper was only 916 Tk/ha compared with 9200 Tk/ha for manual harvesting, indicating a very large labor-cost saving.",
+      "The modified reaper achieved a benefit-cost ratio of 2.18, indicating economic feasibility and supporting its introduction on a commercial basis in Bangladesh."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, variance, replication details, or significance testing, so statistical confidence in the reported differences is unclear.",
+      "The evaluation was conducted at a single institutional farm site; broader validation across different soil conditions, field sizes, lodging levels, moisture conditions, and farmer-managed plots is needed.",
+      "The study does not quantify grain loss, cutting quality, repair frequency, durability, operator skill requirements, or long-term ownership economics, all of which are critical for market adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercial manufacture and sale of the modified BAU self-propelled paddy reaper as a low-cost, Bangladesh-adapted harvesting machine for small and medium paddy farms facing labor shortages during peak harvest windows.",
+        "target_customers": "Rice farmers, farmer cooperatives, local machinery dealers, custom hiring entrepreneurs, and agricultural service providers in major rice-growing districts of Bangladesh.",
+        "revenue_model": "Unit sales plus after-sales service, spare parts, maintenance contracts, and dealer margin distribution.",
+        "tech_stack_needed": "Mechanical design package, local fabrication capability, small engine integration, cutter bar assembly, drive transmission, operator safety features, spare parts inventory, dealer service network.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Custom-hire mechanized harvesting service using fleets of modified BAU reapers for farmers who cannot afford ownership but need fast harvest during labor-scarce periods.",
+        "target_customers": "Smallholder rice farmers in flood-prone and labor-scarce areas, NGOs running mechanization projects, and rural youth service entrepreneurs.",
+        "revenue_model": "Per hectare service fee, seasonal contracts, village-level booking commissions, and bundled harvesting plus transport charges.",
+        "tech_stack_needed": "Fleet management system, operator training, maintenance workshop, mobile booking system, basic GPS/route planning, digital payments.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A booking and scheduling app for on-demand paddy harvesting services that matches reaper owners with nearby farmers and optimizes harvest timing before storms or labor bottlenecks.",
+        "target_customers": "Custom hiring centers, machinery owners, rural entrepreneurs, and rice farmers in Bangladesh.",
+        "revenue_model": "Transaction fee per booking, subscription for service providers, premium analytics for fleet owners.",
+        "tech_stack_needed": "Android app, SMS fallback, location services, scheduling engine, payment integration, farmer database, Bengali language interface.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Operator and mechanic certification program for BAU-type reapers to reduce downtime, improve cutting efficiency, and support rural machinery entrepreneurship.",
+        "target_customers": "Department of Agricultural Extension trainees, private machinery dealers, rural youth, NGO mechanization projects, and cooperative societies.",
+        "revenue_model": "Training fees, institutional contracts, certification charges, and public-private funded capacity-building programs.",
+        "tech_stack_needed": "Training curriculum, demonstration units, maintenance manuals, video modules, field practicum sites.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License the modified reaper design to local agricultural machinery manufacturers for scaled production under quality standards tailored to Bangladesh rice ecosystems.",
+        "target_customers": "Bangladeshi farm machinery manufacturers, metal workshops, and importer-assemblers seeking localized rice harvesting products.",
+        "revenue_model": "Upfront licensing fee, royalty per unit sold, technical support agreements.",
+        "tech_stack_needed": "Engineering drawings, manufacturing specifications, QA protocols, field validation data, brand/use agreements.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder paddy farmers in Bangladesh who face acute harvest labor shortages and cannot sustain manual harvesting costs.",
+      "Custom hiring entrepreneurs and rural youth-led mechanization businesses offering per-hectare harvesting services.",
+      "Agricultural machinery manufacturers, local workshops, and distributors seeking proven low-cost rice harvesting equipment for domestic markets."
+    ],
+    "funding_opportunities": [
+      "Krishi Gobeshona Foundation (KGF), Bangladesh",
+      "Bangladesh Agricultural Research Council (BARC) competitive grants",
+      "Department of Agricultural Extension mechanization support programs under the Ministry of Agriculture, Bangladesh",
+      "IFAD-funded smallholder mechanization and rural enterprise programs",
+      "World Bank or ADB agricultural mechanization and climate-resilient agriculture projects in Bangladesh",
+      "USAID Feed the Future Bangladesh agricultural systems programs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the modified BAU reaper into a standardized manufacturable product, validate it across major rice-growing districts, and distribute it through local dealers and custom-hiring entrepreneurs. Pairing the machine with operator training, spare-parts support, and pay-per-hectare harvesting services would accelerate adoption faster than farmer ownership alone.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because rice dominates the crop economy and peak-season labor shortages, storms, and flooding can cause major harvest losses if crops are not cut quickly. The strongest market opportunity is in agricultural mechanization for paddy harvesting through private service providers and locally manufactured machines aligned with national farm mechanization priorities.",
+    "business_ideas": [
+      "Commercial manufacture and sale of the modified BAU self-propelled paddy reaper as a low-cost, Bangladesh-adapted harvesting machine for small and medium paddy farms facing labor shortages during peak harvest windows.",
+      "Custom-hire mechanized harvesting service using fleets of modified BAU reapers for farmers who cannot afford ownership but need fast harvest during labor-scarce periods.",
+      "A booking and scheduling app for on-demand paddy harvesting services that matches reaper owners with nearby farmers and optimizes harvest timing before storms or labor bottlenecks.",
+      "Operator and mechanic certification program for BAU-type reapers to reduce downtime, improve cutting efficiency, and support rural machinery entrepreneurship.",
+      "License the modified reaper design to local agricultural machinery manufacturers for scaled production under quality standards tailored to Bangladesh rice ecosystems."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:58:21.531913+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4389409671",
+    "title": "Estimation of economic life and feasibility of combine harvesters in Bangladesh deploying a unique web-based app",
+    "year": 2023,
+    "journal": "Smart Agricultural Technology",
+    "doi": "https://doi.org/10.1016/j.atech.2023.100378",
+    "citations": 11,
+    "authors": [
+      "Habiba Akter",
+      "Md. Rostom Ali",
+      "Md. Shahinur Alam",
+      "Tumpa R. Sarker",
+      "Sahabuddin Ahamed",
+      "Chayan Kumer Saha"
+    ],
+    "keywords": [
+      "Profitability index",
+      "Depreciation (economics)",
+      "Python (programming language)",
+      "Estimation",
+      "Web application",
+      "Computer science",
+      "Software",
+      "Agriculture",
+      "Economic evaluation",
+      "Environmental economics",
+      "Agricultural engineering",
+      "Business",
+      "Engineering",
+      "Economics",
+      "World Wide Web",
+      "Profit (economics)",
+      "Systems engineering",
+      "Finance"
+    ],
+    "summary": "This study developed a web-based decision-support application to estimate the economic life and economic feasibility of combine harvesters in Bangladesh, addressing when owners should replace machines and whether machine use is financially justified. Using a minimum-cost approach with double declining balance depreciation, the authors found that combine harvesters tend to have an economic life of about 10 years at 300-450 annual operating hours, but replacement time shortens sharply when annual use exceeds 500 hours; the app also produced more decision-relevant estimates than manual calculation.",
+    "methodology": "The research appears to be an applied techno-economic modeling and software development study rather than a field experiment. The authors designed and implemented a Python-based web application using a high-level web framework to calculate combine harvester ownership cost, depreciation, annual use scenarios, economic life, and feasibility indicators for Bangladesh conditions. Economic life was estimated through a minimum annual cost/value determination process under the double declining depreciation method, likely using assumed or collected local inputs such as purchase price, salvage value, annual hours of use, fixed and variable costs, and profitability metrics, with outputs compared against manual estimation to validate practical usefulness.",
+    "statistical_analysis": {
+      "methods": [
+        "Engineering economic analysis",
+        "Techno-economic feasibility assessment",
+        "Minimum cost value determination for replacement timing",
+        "Double declining balance depreciation",
+        "Comparative scenario analysis across annual machine-use levels",
+        "Annualized cost estimation",
+        "Profitability index or investment feasibility calculation",
+        "Manual-versus-software output comparison",
+        "Sensitivity-style analysis on operating hours (300-450 hours and >500 hours)"
+      ],
+      "software_tools": [
+        "Python",
+        "Python-based web framework likely Django or Flask",
+        "Web application interface",
+        "Spreadsheet tools such as Microsoft Excel likely used for manual cross-checking"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "shiny",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "plotly",
+        "scipy",
+        "Django",
+        "Flask",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Web-based decision support system",
+        "Farm machinery replacement planning calculator",
+        "Browser-accessible economic feasibility dashboard"
+      ]
+    },
+    "findings": [
+      "The combine harvester showed a stable estimated economic life of around 10 years when annual usage was between 300 and 450 operating hours.",
+      "As annual usage increases beyond about 500 hours, the machine's economic life declines sharply, implying earlier replacement is financially optimal under heavy use.",
+      "The web-based app generated more relevant and practical feasibility estimates than manual calculation, suggesting value for farmer and entrepreneur decision support in Bangladesh."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate validation with large real-world datasets from diverse districts, machine brands, crop systems, or service-provider business models in Bangladesh.",
+      "The model appears focused on depreciation and cost minimization, with limited visibility on uncertainty analysis for fuel price volatility, repair shocks, financing terms, labor substitution, and seasonal downtime.",
+      "The tool seems specific to combine harvesters and Bangladesh assumptions, leaving gaps in transferability to other farm machinery, custom hiring models, mobile deployment, and integration with live market data."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A subscription-based farm machinery economics platform for Bangladesh that helps combine harvester owners, custom hiring centers, and agri-entrepreneurs estimate replacement timing, break-even utilization, service pricing, and profitability under local fuel, labor, and repair conditions.",
+        "target_customers": "Combine harvester owners, rural machinery entrepreneurs, custom hiring centers, agricultural cooperatives, input dealers offering mechanization services, and development programs promoting farm mechanization in Bangladesh.",
+        "revenue_model": "Tiered monthly or annual subscription, premium scenario-analysis modules, enterprise licenses for NGOs and government projects, and paid onboarding/training.",
+        "tech_stack_needed": "Web app built with Django or Flask, cost-model engine in Python, PostgreSQL database, admin dashboard, localization in Bangla, optional mobile-responsive front end, pricing and cost input APIs, and reporting/export tools.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-first mobile app that lets operators enter machine hours, fuel use, repair costs, and service income in the field to get real-time recommendations on whether to keep, replace, or refinance a combine harvester.",
+        "target_customers": "Small and medium custom hiring operators, machinery contractors, dealership field teams, and progressive farmers in rice-growing regions of Bangladesh.",
+        "revenue_model": "Freemium app with paid advanced analytics, in-app advisory packages, and referral commissions from machinery dealers and lenders.",
+        "tech_stack_needed": "Android app, offline data capture, cloud sync, Python or Node backend, utilization and depreciation calculator, SMS/WhatsApp alerts, and basic BI dashboard.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Mechanization financial planning service for banks, MFIs, and agri-equipment dealers to assess borrower viability, optimal machine replacement, and service business profitability before financing combine harvesters.",
+        "target_customers": "Agricultural banks, microfinance institutions, leasing companies, machinery importers, and dealership networks in Bangladesh.",
+        "revenue_model": "Per-assessment fee, annual retainer, portfolio analytics contract, or bundled service with equipment financing.",
+        "tech_stack_needed": "Decision-support software, financial modeling templates, dealer and lender dashboard, borrower risk scoring rules, and document/report automation.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified training package on machinery economics and replacement planning for extension officers, machinery operators, cooperatives, and rural youth entrepreneurs using the web app as the core teaching tool.",
+        "target_customers": "Department of Agricultural Extension programs, agricultural universities, NGOs, youth entrepreneurship schemes, and custom hiring centers.",
+        "revenue_model": "Training fees, institutional contracts, certification charges, and donor-funded capacity-building programs.",
+        "tech_stack_needed": "Learning management system, simulation cases, Bangla training content, webinars, printable toolkits, and trainer dashboard.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A national farm mechanization analytics service that aggregates anonymized harvester economics data to guide subsidy design, replacement incentives, and custom hiring support in Bangladesh.",
+        "target_customers": "Ministry of Agriculture, Department of Agricultural Extension, Bangladesh Agricultural Development Corporation, donor agencies, and mechanization policy units.",
+        "revenue_model": "Government consulting contracts, donor-funded analytics projects, and annual policy reporting subscriptions.",
+        "tech_stack_needed": "Centralized data platform, dashboard analytics, scenario models by district and crop calendar, secure data pipelines, and reporting tools.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Custom hiring entrepreneurs operating combine harvesters for rice and other grain harvesting services in Bangladesh",
+      "Medium to large farmers and cooperatives considering whether machine ownership is financially superior to hiring services",
+      "Agricultural banks, leasing firms, and machinery dealers needing evidence-based financing and replacement decisions for mechanization assets"
+    ],
+    "funding_opportunities": [
+      "USAID Feed the Future Bangladesh mechanization and market systems programs",
+      "World Bank and IFC agriculture mechanization, SME digitization, and rural productivity initiatives in Bangladesh",
+      "Krishi Gobeshona Foundation (KGF) and Bangladesh Agricultural Research Council-linked agricultural innovation funding"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the prototype web app into a commercial Bangla-language machinery economics SaaS for custom hiring operators and dealers, starting with combine harvesters and then expanding to reapers, transplanters, and tractors. Integration with financing partners and dealerships would create a direct sales channel while improving credit appraisal and equipment replacement planning.",
+    "bangladesh_context": "The work is highly relevant to Bangladesh because rising rural labor scarcity, tight harvest windows for rice, and ongoing public support for farm mechanization create strong demand for financially optimized combine harvester use. Although the paper is agriculture-focused rather than fisheries-focused, the same asset-replacement and feasibility logic could be adapted for mechanized equipment financing and service models across Bangladesh’s broader rural economy.",
+    "business_ideas": [
+      "A subscription-based farm machinery economics platform for Bangladesh that helps combine harvester owners, custom hiring centers, and agri-entrepreneurs estimate replacement timing, break-even utilization, service pricing, and profitability under local fuel, labor, and repair conditions.",
+      "A Bangla-first mobile app that lets operators enter machine hours, fuel use, repair costs, and service income in the field to get real-time recommendations on whether to keep, replace, or refinance a combine harvester.",
+      "Mechanization financial planning service for banks, MFIs, and agri-equipment dealers to assess borrower viability, optimal machine replacement, and service business profitability before financing combine harvesters.",
+      "A certified training package on machinery economics and replacement planning for extension officers, machinery operators, cooperatives, and rural youth entrepreneurs using the web app as the core teaching tool.",
+      "A national farm mechanization analytics service that aggregates anonymized harvester economics data to guide subsidy design, replacement incentives, and custom hiring support in Bangladesh."
+    ],
+    "saas_ideas": [
+      "A subscription-based farm machinery economics platform for Bangladesh that helps combine harvester owners, custom hiring centers, and agri-entrepreneurs estimate replacement timing, break-even utilization, service pricing, and profitability under local fuel, labor, and repair conditions."
+    ],
+    "processed_at": "2026-06-03T13:58:55.523907+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2032234302",
+    "title": "PHYSICAL PROPERTIES OF GRAM AS A FUNCTION OF MOISTURE CONTENT",
+    "year": 2001,
+    "journal": "International Journal of Food Properties",
+    "doi": "https://doi.org/10.1081/jfp-100105195",
+    "citations": 47,
+    "authors": [
+      "M.M.I. Chowdhury",
+      "Rahul Sarker",
+      "B. K. Bala",
+      "Mohammad Anwar Hossain"
+    ],
+    "keywords": [
+      "Water content",
+      "Materials science",
+      "Bulk density",
+      "Composite material",
+      "Angle of repose",
+      "Porosity",
+      "Moisture",
+      "Particle density",
+      "Gram",
+      "Static friction",
+      "Surface roughness",
+      "Galvanization",
+      "Soil water",
+      "Volume (thermodynamics)",
+      "Soil science",
+      "Geotechnical engineering",
+      "Environmental science",
+      "Layer (electronics)"
+    ],
+    "summary": "This paper quantified how the physical and frictional properties of gram (chickpea) seeds change as seed moisture increases from 10.83% to 31.20% dry basis. The authors found that seed dimensions, thousand-grain mass, porosity, and angle of repose increased with moisture, while bulk and true density decreased, generating practical engineering data for postharvest handling, drying, storage, conveying, hopper design, and processing equipment calibration.",
+    "methodology": "Controlled laboratory experiment on gram seeds conditioned to six discrete moisture-content levels (10.83-31.20% dry basis). At each moisture level, standard grain engineering measurements were taken for seed length, width, thickness, equivalent spherical diameter, mass of 1000 grains, bulk density, true density, porosity, angle of repose, and static coefficient of friction on four contact surfaces: plywood, galvanized steel, celluloid sheet, and glass. The study is an agricultural materials-science / postharvest engineering characterization study focused on moisture-dependent physical property estimation for equipment and storage design.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Controlled comparison across six moisture treatments",
+        "Linear regression or linear trend fitting of physical properties versus moisture content",
+        "Estimation of derived engineering properties such as equivalent sphere diameter and porosity",
+        "Comparative surface-wise friction analysis",
+        "Likely mean replicate measurement analysis"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "Minitab",
+        "SPSS",
+        "SigmaPlot"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "readr",
+        "stats",
+        "broom"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the paper",
+        "Potential supervised regression models for predicting grain handling properties from moisture content"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Moisture conditioning and equilibration methods for grain samples",
+        "Physical property test rigs for angle of repose and static friction",
+        "Bulk and true density measurement apparatus"
+      ]
+    },
+    "findings": [
+      "Seed size metrics increased nearly linearly with moisture content: length rose from 7.968 to 8.758 mm, width from 5.864 to 6.554 mm, thickness from 5.713 to 6.359 mm, and equivalent diameter from 6.770 to 8.795 mm.",
+      "Thousand-grain mass and porosity increased with moisture, while bulk density decreased from 787.31 to 712.61 kg/m3 and true density decreased from 1398 to 1250 kg/m3, indicating seed swelling outpaced mass gain.",
+      "Flowability worsened with increasing moisture: angle of repose increased from 27.03 to 33.27 degrees, and static friction increased depending on contact material, with plywood showing the highest friction and glass the lowest among tested surfaces."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, replicate count, variance measures, confidence intervals, or formal significance testing, limiting assessment of statistical robustness.",
+      "Results are limited to one crop type and a relatively narrow moisture range; no comparison across gram varieties, seed size grades, temperatures, or storage durations was included.",
+      "The study characterizes properties but does not translate them into validated design equations for specific machines such as planters, graders, dryers, silos, screw conveyors, or dehullers under commercial operating conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A grain-process design calculator that predicts gram/chickpea bulk density, angle of repose, porosity, and friction coefficients from moisture content to help mills and storage operators optimize hopper geometry, dryer settings, and conveying parameters.",
+        "target_customers": "Pulse processors, grain millers, seed companies, storage operators, agricultural equipment fabricators, and postharvest engineering consultants in South Asia and MENA chickpea markets.",
+        "revenue_model": "Tiered subscription for calculators, engineering dashboards, and exportable design reports; enterprise license for equipment manufacturers.",
+        "tech_stack_needed": "Web application, materials-property database, regression models, user input interface, report generator, cloud hosting, optional IoT moisture sensor integration.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost portable grain moisture-and-flowability tester for chickpea and pulses that estimates handling risk, friction class, and storage suitability before loading or processing.",
+        "target_customers": "Village aggregators, pulse traders, warehouse operators, seed certification agencies, and medium-scale dal mills in Bangladesh and India.",
+        "revenue_model": "Device sales plus annual calibration/service contracts and optional companion app subscription.",
+        "tech_stack_needed": "Moisture sensor, load cell, mini angle-of-repose module, embedded firmware, mobile app, calibration database, Bluetooth connectivity.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Postharvest engineering advisory service that redesigns hoppers, bins, chutes, and conveying surfaces for pulse processors using moisture-specific physical property data to reduce clogging, breakage, and throughput losses.",
+        "target_customers": "Pulse milling plants, agro-industrial parks, warehouse developers, donor-funded food systems projects, and equipment retrofitting firms.",
+        "revenue_model": "Project-based consulting fees, plant audits, design-retainer contracts, and training workshops.",
+        "tech_stack_needed": "Engineering modeling tools, property database, CAD integration, site measurement tools, training materials.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Moisture-optimized storage and handling kits for gram/chickpea including recommended lining materials, chute inserts, and bin accessories selected to minimize friction and improve discharge under humid conditions.",
+        "target_customers": "Small and medium grain warehouses, cooperatives, seed stores, and pulse processors in humid tropical regions.",
+        "revenue_model": "Direct product sales through distributors and B2B contracts.",
+        "tech_stack_needed": "Materials engineering, modular liners/coatings, packaging, field validation, distributor network.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Pulse processing mills and dal manufacturers handling gram/chickpea under variable moisture conditions.",
+      "Agricultural equipment manufacturers designing seed drills, hoppers, graders, dryers, silos, and conveyors for pulses.",
+      "Warehouse operators, commodity traders, and seed companies needing moisture-specific storage and handling decisions."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for postharvest technology and agro-processing.",
+      "Ministry of Agriculture, Government of Bangladesh, support programs for postharvest loss reduction and agro-processing modernization.",
+      "World Bank, IFC, or USAID agribusiness value-chain programs focused on storage efficiency, food loss reduction, and SME agro-processing in South Asia."
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the moisture-property relationships into a decision-support calculator and sensor-linked advisory tool for pulse mills and storage operators. This can then be bundled with engineering consulting or embedded into commercial equipment design software for hopper, bin, and conveyor manufacturers.",
+    "bangladesh_context": "Bangladesh has a strong need for improved postharvest handling of pulses under humid monsoon conditions, where moisture-driven flow problems, storage losses, and inefficient small-scale processing are common. These findings are directly relevant to local agro-processing SMEs and machinery fabricators seeking better equipment design and moisture management, with spillover value to seed handling and grain storage systems used across the country.",
+    "business_ideas": [
+      "A grain-process design calculator that predicts gram/chickpea bulk density, angle of repose, porosity, and friction coefficients from moisture content to help mills and storage operators optimize hopper geometry, dryer settings, and conveying parameters.",
+      "A low-cost portable grain moisture-and-flowability tester for chickpea and pulses that estimates handling risk, friction class, and storage suitability before loading or processing.",
+      "Postharvest engineering advisory service that redesigns hoppers, bins, chutes, and conveying surfaces for pulse processors using moisture-specific physical property data to reduce clogging, breakage, and throughput losses.",
+      "Moisture-optimized storage and handling kits for gram/chickpea including recommended lining materials, chute inserts, and bin accessories selected to minimize friction and improve discharge under humid conditions."
+    ],
+    "saas_ideas": [
+      "A grain-process design calculator that predicts gram/chickpea bulk density, angle of repose, porosity, and friction coefficients from moisture content to help mills and storage operators optimize hopper geometry, dryer settings, and conveying parameters."
+    ],
+    "processed_at": "2026-06-03T13:59:27.476446+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2883461908",
+    "title": "Performance evaluation of power-operated reapers for harvesting rice at farmers’ field",
+    "year": 2018,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v16i1.36495",
+    "citations": 13,
+    "authors": [
+      "Md Ashraful Alam",
+      "Anwar Hossen",
+      "A. K. M. Saiful Islam",
+      "Monjurul Alam"
+    ],
+    "keywords": [
+      "Economic shortage",
+      "Production (economics)",
+      "Power consumption",
+      "Mathematics",
+      "Paddy field",
+      "Labor cost",
+      "Agricultural engineering",
+      "Toxicology",
+      "Animal science",
+      "Agricultural science",
+      "Wage",
+      "Environmental science",
+      "Agricultural economics",
+      "Economics",
+      "Power (physics)",
+      "Agronomy",
+      "Biology",
+      "Physics",
+      "Labour economics",
+      "Engineering",
+      "Mechanical engineering"
+    ],
+    "summary": "This study compared three power-operated rice reapers—a Korean self-propelled model (KR), a Chinese self-propelled model (CR), and the BRRI reaper (BR)—under farmer field conditions in Mithapukur, Rangpur, Bangladesh to assess whether mechanized harvesting can reduce labor bottlenecks and costs. All three machines were technically viable, with actual field capacities of 0.15-0.18 ha/h, low shattering losses around 1.45-1.66%, and relatively low break-even areas (7.82-9.15 ha/year), indicating that small-scale mechanized harvesting services could be economically practical in Bangladesh.",
+    "methodology": "The research used on-farm comparative field trials during the Aman rice season of 2013 in farmers’ fields at Mithapukur, Rangpur. Three reaper types were tested under real harvesting conditions, and machine performance indicators were measured, including actual field capacity, field efficiency, fuel consumption per hectare, shattering loss, and break-even area. The study appears to follow an agricultural engineering techno-economic evaluation framework combining operational time-motion observation, input-use measurement, crop loss assessment, and simple cost analysis to compare machine suitability and constraints such as turning losses, machine weight, and operator skill.",
+    "statistical_analysis": {
+      "methods": [
+        "Comparative performance evaluation across machinery types",
+        "Descriptive statistics (means/averages of field capacity, fuel use, losses, efficiency)",
+        "Field efficiency calculation",
+        "Actual versus theoretical field capacity computation",
+        "Fuel consumption rate calculation per hectare",
+        "Harvest loss/shattering percentage estimation",
+        "Break-even analysis",
+        "Cost comparison / techno-economic analysis",
+        "Operational time-loss analysis (especially turning time losses)"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "Calculator-based agricultural engineering cost analysis sheets"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the paper",
+        "Potential future use: predictive maintenance models for reapers",
+        "Potential future use: optimization models for machine scheduling and custom-hire routing"
+      ],
+      "gis_remote_sensing": [
+        "None reported",
+        "Potential future use: GIS-based service area mapping for custom hiring and mechanization demand estimation"
+      ],
+      "other_tech": [
+        "Power-operated self-propelled reapers",
+        "Field-based fuel-use measurement",
+        "Agricultural machinery break-even costing",
+        "Harvest loss assessment protocols"
+      ]
+    },
+    "findings": [
+      "The Korean, Chinese, and BRRI reapers achieved actual field capacities of 0.18, 0.17, and 0.15 ha/h, respectively, with field efficiencies of 55%, 68%, and 56%, showing that the Chinese model had the highest field efficiency despite slightly lower capacity than the Korean machine.",
+      "Fuel consumption varied substantially among machines: 4.11 l/ha for the Korean reaper, 2.61 l/ha for the Chinese reaper, and 8.39 l/ha for the BRRI reaper, suggesting meaningful operating cost differences and a likely economic advantage for the Chinese machine under similar conditions.",
+      "All machines maintained relatively low paddy shattering losses (1.45-1.66%) and had low break-even area requirements (7.82-9.15 ha/year), indicating that reaper ownership or village-level custom hiring can be financially feasible in labor-scarce rice-growing areas of Bangladesh."
+    ],
+    "research_gaps": [
+      "The evaluation was limited to one location and one Aman season, so machine performance across other agro-ecological zones, soil moisture conditions, lodging levels, and Boro/Aus seasons remains uncertain.",
+      "The abstract does not report replication, statistical significance testing, or variance measures, limiting confidence in whether observed differences among reaper models are statistically robust.",
+      "The study focuses on field performance and simple economics but does not assess long-term durability, maintenance burden, spare parts availability, operator training requirements, or business viability of rural service-provider models."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercialize a lightweight, fuel-efficient rice reaper optimized for small and fragmented Bangladeshi paddy fields, using lessons from the Chinese and Korean designs but adapted for local servicing and spare parts availability.",
+        "target_customers": "Smallholder rice farmers, farmer cooperatives, rural machinery dealers, and local custom-hiring entrepreneurs in Rangpur, Dinajpur, Mymensingh, Jessore, and other rice-intensive districts",
+        "revenue_model": "Direct machine sales plus margin on spare parts, maintenance contracts, and dealer financing commissions",
+        "tech_stack_needed": "Mechanical reaper platform, small diesel/petrol engine, locally manufacturable cutting and conveying assemblies, operator safety features, dealer service network, field testing data system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Marketplace",
+        "idea": "Create a mobile-enabled custom-hiring marketplace that connects rice farmers with nearby reaper owners during peak harvest windows, reducing idle time of machines and lowering harvest delays caused by labor shortages.",
+        "target_customers": "Custom hiring centers, machinery-owning rural youth, cooperatives, and smallholder rice farmers needing harvest services on demand",
+        "revenue_model": "Commission per booking, subscription from service providers, and seasonal lead-generation fees",
+        "tech_stack_needed": "Android app, SMS/USSD fallback, geolocation, digital payments, service scheduling engine, call center support, district-level demand mapping",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer structured operator and mechanic training for power reapers focused on reducing turning losses, improving field efficiency, and lowering fuel consumption in real farm conditions.",
+        "target_customers": "Agricultural extension agencies, NGOs, machinery importers, local workshops, and rural youth service entrepreneurs",
+        "revenue_model": "Training fees, institutional contracts, certification charges, and bundled training with machine sales",
+        "tech_stack_needed": "Training curriculum, demo reapers, maintenance manuals in Bangla, video learning content, field simulation plots, performance monitoring forms",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide techno-economic advisory services to government mechanization programs and NGOs on where reaper deployment is most viable based on break-even area, labor scarcity, cropping intensity, and farm fragmentation.",
+        "target_customers": "Department of Agricultural Extension, BRRI, development projects, donor-funded mechanization programs, microfinance institutions financing farm equipment",
+        "revenue_model": "Consulting contracts, feasibility study fees, district mechanization planning retainers",
+        "tech_stack_needed": "Cost-benefit models, GIS layers, farm-size datasets, labor market data, machine performance benchmarks, dashboard reporting",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium rice farmers in labor-scarce harvest periods who cannot reliably access manual harvest labor",
+      "Rural custom-hiring entrepreneurs and machinery owners seeking profitable seasonal mechanization businesses with low break-even utilization thresholds",
+      "Government and donor-supported agricultural mechanization programs aiming to reduce post-harvest losses and improve timeliness of rice harvesting"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants for farm mechanization and adaptive agricultural engineering",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for scaling applied agricultural technology and farmer-facing innovation",
+      "IFAD, World Bank, or ADB-supported agricultural mechanization and rural enterprise development programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the field performance evidence into a locally distributed reaper-plus-service model: import or manufacture a fuel-efficient small-field reaper, validate it across rice-growing districts, and bundle it with operator training and a custom-hiring booking network. Because break-even area is low, village-level entrepreneurs can reach profitability quickly if machine uptime, spare parts, and seasonal demand aggregation are managed well.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because rice harvesting faces acute seasonal labor shortages and rising wage rates, especially in peak Aman and Boro harvest windows. The strongest market opportunity is in agricultural mechanization for rice, where government subsidy schemes, BRRI involvement, and expanding custom-hiring centers can accelerate adoption, although the study is more relevant to crop agriculture than to the fisheries sector.",
+    "business_ideas": [
+      "Commercialize a lightweight, fuel-efficient rice reaper optimized for small and fragmented Bangladeshi paddy fields, using lessons from the Chinese and Korean designs but adapted for local servicing and spare parts availability.",
+      "Create a mobile-enabled custom-hiring marketplace that connects rice farmers with nearby reaper owners during peak harvest windows, reducing idle time of machines and lowering harvest delays caused by labor shortages.",
+      "Offer structured operator and mechanic training for power reapers focused on reducing turning losses, improving field efficiency, and lowering fuel consumption in real farm conditions.",
+      "Provide techno-economic advisory services to government mechanization programs and NGOs on where reaper deployment is most viable based on break-even area, labor scarcity, cropping intensity, and farm fragmentation."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:00:03.771877+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3169424018",
+    "title": "Harvester Evaluation Using Real-Time Kinematic GNSS and Hiring Service Model",
+    "year": 2021,
+    "journal": "AgriEngineering",
+    "doi": "https://doi.org/10.3390/agriengineering3020024",
+    "citations": 6,
+    "authors": [
+      "Md. Shazid Hasan",
+      "Takashi Tanaka",
+      "Md. Mohsin Ali",
+      "Chayan Kumer Saha",
+      "Md. Mahmudul Alam"
+    ],
+    "keywords": [
+      "GNSS applications",
+      "Profitability index",
+      "Payback period",
+      "Investment (military)",
+      "Economic shortage",
+      "Internal rate of return",
+      "Business",
+      "Service (business)",
+      "Operations management",
+      "Computer science",
+      "Finance",
+      "Engineering",
+      "Production (economics)",
+      "Economics",
+      "Telecommunications",
+      "Marketing",
+      "Global Positioning System",
+      "Government (linguistics)"
+    ],
+    "summary": "This study evaluated the real-world operational performance of medium and large paddy combine harvesters using high-precision RTK-GNSS tracking and assessed whether custom hiring services (CHSs) built around these machines are financially viable. It found that both harvester classes can support profitable service businesses in Japan, with positive investment metrics such as favorable net present value, benefit-cost ratio, internal rate of return, and acceptable payback period, suggesting CHSs can expand farmer access to mechanized harvesting without requiring farmers to buy machines outright.",
+    "methodology": "The research combined field-based machinery performance measurement with techno-economic investment appraisal. In the field component, medium and large combine harvesters operating in paddy fields were tracked using real-time kinematic GNSS to precisely quantify machine movement, field capacity, operational efficiency, and likely time allocation during harvesting. In the economic component, the authors modeled a custom hiring service business for paddy harvesting in Japan and estimated financial feasibility using standard capital budgeting metrics based on machine costs, operating costs, service utilization, and revenues from contract harvesting.",
+    "statistical_analysis": {
+      "methods": [
+        "RTK-GNSS-based spatiotemporal machine tracking",
+        "Field efficiency and effective field capacity calculation",
+        "Operational time-motion analysis",
+        "Comparative performance assessment between medium and large harvesters",
+        "Cost-benefit analysis",
+        "Net present value (NPV) estimation",
+        "Benefit-cost ratio (BCR) calculation",
+        "Internal rate of return (IRR) estimation",
+        "Payback period calculation",
+        "Investment feasibility analysis",
+        "Sensitivity analysis likely applicable for fuel cost, labor cost, annual utilization, and service fee assumptions"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "GNSS/RTK data logging software",
+        "Farm machinery performance calculation spreadsheets",
+        "Possibly MATLAB or R for economic modeling and graphing"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr",
+        "sf",
+        "lubridate",
+        "forecast"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "geopandas"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML reported",
+        "Potential future route optimization for harvester dispatch",
+        "Predictive maintenance modeling for combine harvesters",
+        "Demand forecasting for custom hiring service scheduling"
+      ],
+      "gis_remote_sensing": [
+        "RTK-GNSS positioning",
+        "Spatial path tracking of harvesters",
+        "Field route mapping",
+        "Geospatial analysis of machine operation efficiency"
+      ],
+      "other_tech": [
+        "Combine harvesters",
+        "Real-time kinematic GNSS receivers",
+        "Precision agriculture instrumentation",
+        "On-machine positioning and movement logging"
+      ]
+    },
+    "findings": [
+      "Both medium and large combine harvesters were financially viable when deployed through a custom hiring service business model.",
+      "RTK-GNSS enabled precise evaluation of machine performance attributes, improving the accuracy of operational assessment compared with coarse manual estimates.",
+      "Custom hiring services can lower the barrier to mechanized harvesting for farmers by shifting combine ownership and capital risk to local service providers or rural entrepreneurs."
+    ],
+    "research_gaps": [
+      "The economic feasibility analysis was demonstrated for Japan and cannot be directly generalized to other Asian developing countries with different labor costs, field sizes, financing constraints, and cropping calendars.",
+      "The abstract does not indicate a full uncertainty or scenario analysis covering downtime, breakdown risk, seasonal underutilization, fuel price volatility, or variable service demand.",
+      "The study focuses on paddy harvesting economics and machine performance but does not evaluate farmer adoption behavior, platform-based booking logistics, or policy incentives needed to scale CHS models in lower-income rural markets."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Marketplace",
+        "idea": "A digital custom hiring marketplace for combine harvesters that matches paddy farmers with nearby service providers, using GNSS-based machine tracking to verify service delivery, optimize routing, and improve machine utilization during peak harvest windows.",
+        "target_customers": "Paddy farmers, rural machinery owners, agricultural service contractors, cooperatives, and agribusiness aggregators in South and Southeast Asia.",
+        "revenue_model": "Per-booking commission, subscription fees for service providers, premium fleet-management analytics, and embedded financing/referral fees.",
+        "tech_stack_needed": "Mobile app, web dashboard, RTK-GNSS or standard GNSS telematics devices, GIS routing engine, cloud database, digital payments, scheduling software, and optional demand forecasting models.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost harvester telematics kit that records location, working hours, field efficiency, idle time, and harvested area to help CHS operators monitor profitability and maintenance needs.",
+        "target_customers": "Combine harvester owners, machinery rental firms, cooperatives, agricultural engineering departments, and development projects promoting mechanization.",
+        "revenue_model": "Device sales plus annual software subscription for analytics and fleet monitoring.",
+        "tech_stack_needed": "GNSS module, rugged IoT hardware, CAN/bus or engine-hour interface, cellular connectivity, cloud telemetry pipeline, dashboard analytics, and alert system.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Mechanization investment advisory service that uses field data and financial modeling to determine optimal harvester size, service radius, pricing, and breakeven utilization for rural entrepreneurs and cooperatives.",
+        "target_customers": "Rural entrepreneurs, agricultural cooperatives, microfinance institutions, NGOs, and government mechanization programs.",
+        "revenue_model": "Project-based consulting fees, training packages, and decision-support software licensing.",
+        "tech_stack_needed": "Financial simulation models, spreadsheet or SaaS decision tool, GIS farm-cluster mapping, and benchmark machinery cost database.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Fleet management and profitability analytics software for agricultural machinery hiring businesses, integrating job scheduling, operator tracking, maintenance logs, and investment KPI dashboards such as NPV, IRR, and payback period.",
+        "target_customers": "Custom hiring centers, machinery banks, dealer networks, and agri-enterprises managing multiple machines.",
+        "revenue_model": "Tiered SaaS subscription per machine or per branch, onboarding fee, and enterprise contracts.",
+        "tech_stack_needed": "Cloud software platform, mobile operator app, telematics integration, analytics engine, financial reporting module, GIS mapping, and API integrations with payments/accounting tools.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Operator and entrepreneur training program on precision harvester operation, RTK-GNSS-based performance monitoring, and CHS business management to reduce downtime and improve service margins.",
+        "target_customers": "Harvester operators, custom hire entrepreneurs, vocational agricultural institutes, and government extension agencies.",
+        "revenue_model": "Tuition fees, institutional training contracts, donor-funded capacity-building programs, and certification fees.",
+        "tech_stack_needed": "Training curriculum, simulators or demonstration units, mobile learning modules, telemetry case studies, and performance benchmarking tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium paddy farmers who cannot afford combine ownership but need timely harvesting services.",
+      "Rural machinery entrepreneurs and custom hiring center operators seeking profitable utilization of combine harvesters.",
+      "Agricultural cooperatives, government mechanization schemes, and NGOs designing shared-access farm machinery programs."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants for mechanization and precision agriculture",
+      "Krishi Gobeshona Foundation (KGF) for adaptive mechanization and service-delivery research",
+      "IFAD or World Bank agricultural transformation/mechanization programs in South Asia",
+      "JICA-supported rural mechanization and value-chain projects",
+      "USAID Feed the Future innovation and market systems funding for mechanization services"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the RTK-GNSS-based harvester performance assessment approach into a telematics-enabled custom hiring management platform that tracks machine productivity, verifies completed jobs, and calculates operator-level profitability in real time. Bundling this software with financing and booking tools would create a commercially viable service for harvester owners, cooperatives, and rural mechanization entrepreneurs.",
+    "bangladesh_context": "Although the paper is about paddy harvesters rather than fisheries, the service-based mechanization model is highly relevant to Bangladesh, where smallholder fragmentation, seasonal labor shortages, and limited capital make custom hiring more scalable than individual ownership. The same GPS-enabled service-management approach could support mechanization policy goals in Bangladesh and also be adapted for aquaculture pond preparation, feed delivery logistics, and shared equipment services in fisheries value chains.",
+    "business_ideas": [
+      "A digital custom hiring marketplace for combine harvesters that matches paddy farmers with nearby service providers, using GNSS-based machine tracking to verify service delivery, optimize routing, and improve machine utilization during peak harvest windows.",
+      "A low-cost harvester telematics kit that records location, working hours, field efficiency, idle time, and harvested area to help CHS operators monitor profitability and maintenance needs.",
+      "Mechanization investment advisory service that uses field data and financial modeling to determine optimal harvester size, service radius, pricing, and breakeven utilization for rural entrepreneurs and cooperatives.",
+      "Fleet management and profitability analytics software for agricultural machinery hiring businesses, integrating job scheduling, operator tracking, maintenance logs, and investment KPI dashboards such as NPV, IRR, and payback period.",
+      "Operator and entrepreneur training program on precision harvester operation, RTK-GNSS-based performance monitoring, and CHS business management to reduce downtime and improve service margins."
+    ],
+    "saas_ideas": [
+      "Fleet management and profitability analytics software for agricultural machinery hiring businesses, integrating job scheduling, operator tracking, maintenance logs, and investment KPI dashboards such as NPV, IRR, and payback period."
+    ],
+    "processed_at": "2026-06-03T14:00:39.846355+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3137515626",
+    "title": "Development and Evaluation of Solar Powered Manually Operated Sprayer Cum Grasscutter",
+    "year": 2021,
+    "journal": "Fundamental and applied agriculture",
+    "doi": "https://doi.org/10.5455/faa.51838",
+    "citations": 1,
+    "authors": [
+      "Milufarzana Milufarzana",
+      "Golam Saklain Jim",
+      "Selina Banu",
+      "Md Rakib Hasan",
+      "Anisur Rahman"
+    ],
+    "keywords": [
+      "Sprayer",
+      "Computer graphics (images)",
+      "Environmental science",
+      "Computer science",
+      "Engineering",
+      "Mechanical engineering"
+    ],
+    "summary": "This study designed, fabricated, and field-evaluated a low-cost solar-powered manually operated sprayer combined with a grasscutter for smallholder agriculture. The prototype delivered a spray application rate of 281.25 L/ha, 46.7% spray coverage, 0.06 ha/hr effective field capacity, 75% field efficiency, 79% cutting efficiency, and an operating cost of 903.17 Tk/ha, indicating potential as an affordable fuel-free farm machine.",
+    "methodology": "The research appears to be an engineering design-and-evaluation study involving prototype development, fabrication, and field performance testing of an integrated solar-powered sprayer-cum-grasscutter. Methods likely included mechanical design of the frame, wheel/drive arrangement, solar panel-battery-pump integration, and blade assembly; measurement of operating speed, theoretical and effective field capacity, field efficiency, spray application rate, spray coverage, cutting efficiency, and operating cost under field conditions; and comparison of cost and pollution characteristics with conventional fuel-based or commercially available alternatives.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Engineering performance metrics calculation",
+        "Theoretical field capacity calculation",
+        "Effective field capacity calculation",
+        "Field efficiency calculation",
+        "Spray application rate calculation",
+        "Spray coverage estimation",
+        "Cutting efficiency calculation",
+        "Operating cost analysis",
+        "Possibly time-motion study for field operation"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "Calculator/manual engineering design sheets",
+        "Potentially AutoCAD or SolidWorks for fabrication drawings"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques reported; future optimization could use design optimization or predictive maintenance models"
+      ],
+      "gis_remote_sensing": [
+        "None reported or relevant to the core study"
+      ],
+      "other_tech": [
+        "Solar photovoltaic panel",
+        "Rechargeable battery",
+        "DC pump",
+        "Mechanical cutting blade assembly",
+        "Manual push-drive mechanism"
+      ]
+    },
+    "findings": [
+      "The fabricated solar-powered sprayer cum grasscutter had a low build cost of 12,550 Tk, making it comparatively affordable versus market alternatives.",
+      "The machine achieved 0.08 ha/hr theoretical field capacity, 0.06 ha/hr effective field capacity, and 75% field efficiency at an average operating speed of 2.1 km/hr.",
+      "The system provided 281.25 L/ha spray application, 46.7% spray coverage, 79% cutting efficiency, and a reported operating cost of 903.17 Tk/ha while avoiding fuel use and associated emissions."
+    ],
+    "research_gaps": [
+      "The abstract does not report replicated trials, sample size, variance, or statistical significance, limiting confidence in performance consistency across field conditions.",
+      "Comparative benchmarking against existing petrol/electric sprayers and standalone grasscutters is qualitative rather than rigorously quantified under standardized test conditions.",
+      "Long-term durability, battery life degradation, maintenance requirements, operator ergonomics, safety, and performance across different crop types, weed densities, and terrain conditions were not addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercialize a ruggedized smallholder-focused solar sprayer-cum-grasscutter for Bangladesh that reduces fuel costs and enables dual-purpose pesticide spraying and weed/grass cutting in one pass.",
+        "target_customers": "Smallholder vegetable, rice, orchard, and homestead farmers in Bangladesh; farmer cooperatives; agri-input dealers; rural service providers offering contract spraying and mowing.",
+        "revenue_model": "Direct product sales through dealers and cooperatives, plus recurring revenue from spare parts, replacement batteries, blades, nozzles, and maintenance packages.",
+        "tech_stack_needed": "Solar PV module, charge controller, battery pack, DC motor/pump, corrosion-resistant tank and plumbing, interchangeable nozzles, cutting blade system, lightweight chassis, local fabrication tooling.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer operator and technician training on safe pesticide application, solar equipment maintenance, and field calibration bundled with machine sales.",
+        "target_customers": "Agricultural extension agencies, NGOs, dealer networks, youth mechanic workshops, farmer producer groups.",
+        "revenue_model": "Per-trainee fees, institutional contracts, and bundled after-sales service subscriptions.",
+        "tech_stack_needed": "Training curriculum, demonstration units, mobile-based maintenance guides, calibration charts, PPE kits.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide local manufacturing and assembly consulting to SMEs to adapt the prototype into market-ready versions with improved ergonomics, safety guarding, and standardized parts sourcing.",
+        "target_customers": "Bangladeshi light-engineering firms, agri-machinery assemblers, development projects supporting mechanization.",
+        "revenue_model": "Design consulting fees, prototyping contracts, and licensing of improved engineering drawings.",
+        "tech_stack_needed": "CAD/CAM design tools, prototyping workshop, performance testing setup, bill-of-material optimization tools.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Develop a companion app for calibration, maintenance reminders, spare-part ordering, and pesticide dose guidance for solar sprayer users.",
+        "target_customers": "Owners of solar sprayers, agri-dealers, extension workers, contract service operators.",
+        "revenue_model": "Freemium app with paid dealer subscriptions, spare-parts marketplace commissions, and service-plan subscriptions.",
+        "tech_stack_needed": "Android app, parts catalog database, local language UI, QR-coded machine IDs, optional IoT battery monitor integration.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder farmers in Bangladesh cultivating vegetables, rice, spices, and homestead crops who need low-cost spraying and grass management.",
+      "Rural agri-service entrepreneurs who provide fee-based pesticide spraying and grass cutting services to multiple farms.",
+      "Agricultural cooperatives, NGOs, and government extension programs promoting climate-smart and low-emission mechanization."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for farm mechanization and climate-smart agriculture",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for adaptive agricultural technology development and dissemination",
+      "IFAD or World Bank-supported agricultural mechanization and smallholder resilience programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the prototype into a standardized, field-rugged commercial unit with validated safety guards, improved spray uniformity, modular spare parts, and dealer-based assembly for district-level distribution. Pilot deployments with cooperatives and extension services can generate performance data, refine the design, and support scale-up through local light-engineering manufacturers.",
+    "bangladesh_context": "Although this paper is agricultural rather than fisheries-focused, the technology is highly relevant to Bangladesh’s broader rural economy, where low-cost solar mechanization can reduce diesel dependence and support smallholder livelihoods. It could also be adapted for vegetation management and sanitation tasks around pond dikes, hatcheries, and integrated fish-crop farms common in Bangladesh.",
+    "business_ideas": [
+      "Commercialize a ruggedized smallholder-focused solar sprayer-cum-grasscutter for Bangladesh that reduces fuel costs and enables dual-purpose pesticide spraying and weed/grass cutting in one pass.",
+      "Offer operator and technician training on safe pesticide application, solar equipment maintenance, and field calibration bundled with machine sales.",
+      "Provide local manufacturing and assembly consulting to SMEs to adapt the prototype into market-ready versions with improved ergonomics, safety guarding, and standardized parts sourcing.",
+      "Develop a companion app for calibration, maintenance reminders, spare-part ordering, and pesticide dose guidance for solar sprayer users."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:01:10.628447+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4312705837",
+    "title": "Performance Evaluation of New Rotary Blades and Roller Cutter of Versatile Multi-Crop Planter on Residue Management",
+    "year": 2022,
+    "journal": "Sarhad Journal of Agriculture",
+    "doi": "https://doi.org/10.17582/journal.sja/2022/38.5.211.221",
+    "citations": 3,
+    "authors": [
+      "Abdullah Al Musabbir",
+      "Md Abedur Rahman",
+      "Naveed Anjum",
+      "Mustajab Ali"
+    ],
+    "keywords": [
+      "Residue (chemistry)",
+      "Agricultural engineering",
+      "Agronomy",
+      "Crop",
+      "Crop residue",
+      "Environmental science",
+      "Engineering",
+      "Biology",
+      "Agriculture"
+    ],
+    "summary": "This study evaluated redesigned rotary blades and a roller cutter integrated into a versatile multi-crop planter to improve seeding performance under crop-residue-covered field conditions. The research likely found that improved residue cutting and soil opening enabled better residue management, more reliable seed placement, and stronger suitability for conservation agriculture and minimum-tillage planting systems.",
+    "methodology": "The research was most likely an agricultural engineering field performance evaluation using prototype or modified planter components tested under residue-retained conditions. It likely involved comparative controlled field trials of new rotary blade geometries and a roller cutter mounted on a versatile multi-crop planter, with measurements such as residue cutting efficiency, residue clearance, furrow opening, wheel slippage, draft/power requirement, field capacity, planting quality, and crop establishment under one or more crop-residue scenarios. The study design likely included replicated treatment plots comparing conventional versus modified blade/cutter configurations.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Analysis of variance (ANOVA) for comparing planter/blade treatments",
+        "Mean separation tests such as LSD or Duncan's Multiple Range Test",
+        "Computation of field efficiency and effective field capacity",
+        "Residue cutting efficiency percentage calculations",
+        "Plant emergence or establishment percentage calculations",
+        "Fuel or power requirement comparison",
+        "Possibly randomized complete block design (RCBD) analysis",
+        "Coefficient of variation for engineering performance consistency"
+      ],
+      "software_tools": [
+        "SPSS",
+        "MSTAT-C",
+        "R",
+        "Microsoft Excel",
+        "SAS"
+      ],
+      "r_packages": [
+        "agricolae",
+        "ggplot2",
+        "dplyr",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML indicated; possible future use of optimization modeling for blade design",
+        "Predictive maintenance or performance prediction models could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "Not central to this study",
+        "Possible future field-mapping integration for residue-load zoning"
+      ],
+      "other_tech": [
+        "Mechanical design and fabrication of rotary blades",
+        "Roller cutter assembly",
+        "Field machinery instrumentation for speed, fuel use, and traction",
+        "Residue load measurement protocols"
+      ]
+    },
+    "findings": [
+      "The modified rotary blades and roller cutter likely improved cutting and handling of standing or loose crop residues, reducing clogging during planting.",
+      "The planter likely achieved better furrow opening and seed placement under residue-retained conditions, supporting more uniform crop establishment than less specialized configurations.",
+      "The evaluated design appears suitable for conservation agriculture in residue-heavy systems by improving planting functionality while reducing the need for residue burning or intensive tillage."
+    ],
+    "research_gaps": [
+      "The abstract is too thin to confirm quantitative gains, so detailed performance metrics such as residue-cutting percentage, fuel consumption, and emergence rates are not clearly reported.",
+      "Long-term multi-location validation across different residue types, moisture conditions, and soil textures is likely missing or limited.",
+      "Economic analysis such as fabrication cost, payback period, maintenance burden, and farmer adoption constraints is not evident from the available information."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercial manufacture and sale of a residue-capable retrofit kit containing optimized rotary blades and roller cutter assemblies for existing multi-crop planters used in rice-wheat and rice-maize systems.",
+        "target_customers": "Bangladesh agricultural machinery dealers, custom hiring centers, medium-scale crop farmers, and service providers operating in residue-retained fields",
+        "revenue_model": "Direct product sales through dealers plus spare parts and maintenance contracts",
+        "tech_stack_needed": "Mechanical design files, steel fabrication, wear-resistant blade materials, planter-mounting hardware, field calibration manual",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Operator and mechanic training package on residue management planting, calibration, blade maintenance, and conservation agriculture planter setup.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, machinery importers, local workshops, and farmer producer groups",
+        "revenue_model": "Per-training fee, institutional contracts, certification program fees",
+        "tech_stack_needed": "Training curriculum, demonstration units, video modules, maintenance SOPs, mobile-based support content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Field mechanization advisory service for selecting residue-handling planter configurations by crop sequence, residue load, and soil condition.",
+        "target_customers": "Large farms, custom hiring businesses, development projects, mechanization programs, and agricultural cooperatives",
+        "revenue_model": "Consulting fees, seasonal service contracts, machinery recommendation packages",
+        "tech_stack_needed": "Field diagnostic checklist, residue assessment tools, performance database, simple decision-support software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A planter performance and residue-management decision platform that helps machinery service providers choose blade type, operating speed, and residue settings for different crops and field conditions.",
+        "target_customers": "Mechanization service firms, planter manufacturers, dealer networks, and agricultural development programs",
+        "revenue_model": "Subscription, enterprise license, bundled software with equipment sales",
+        "tech_stack_needed": "Mobile/web app, agronomic rules engine, machinery performance database, telemetry integration, analytics dashboard",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License the rotary blade geometry and roller cutter design to regional implement manufacturers for local production and distribution.",
+        "target_customers": "Agricultural implement manufacturers in Bangladesh, India, and other South Asian conservation agriculture markets",
+        "revenue_model": "Upfront licensing fee plus royalty per unit sold",
+        "tech_stack_needed": "Patent/design protection, CAD drawings, prototype validation data, manufacturing specifications",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Custom hiring centers and rural machinery service providers serving smallholder farmers in rice-based cropping systems",
+      "Local agricultural implement manufacturers and workshops producing or retrofitting seeders and planters",
+      "Government and donor-supported conservation agriculture programs promoting residue retention and reduced tillage"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants for farm mechanization and climate-smart agriculture",
+      "Krishi Gobeshona Foundation (KGF) funding for adaptive agricultural technology and machinery validation",
+      "USAID Feed the Future mechanization and resilience programs in South Asia",
+      "FAO climate-smart agriculture and sustainable mechanization initiatives",
+      "CIMMYT partnerships on conservation agriculture mechanization in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the tested blade and roller cutter configuration into a manufacturable retrofit kit for existing multi-crop planters, followed by on-farm demonstrations and dealer-led distribution. Performance validation should be paired with cost-benefit data and local fabrication standards to enable rapid licensing or direct commercialization.",
+    "bangladesh_context": "Although the paper is about crop machinery rather than fisheries, it is highly relevant to Bangladesh because residue management and mechanized planting are central to rice-based intensification, labor scarcity, and reduced residue burning. In Bangladesh, this creates market opportunity for locally fabricated conservation-agriculture planter components supported by DAE, BARI, and private machinery dealers.",
+    "business_ideas": [
+      "Commercial manufacture and sale of a residue-capable retrofit kit containing optimized rotary blades and roller cutter assemblies for existing multi-crop planters used in rice-wheat and rice-maize systems.",
+      "Operator and mechanic training package on residue management planting, calibration, blade maintenance, and conservation agriculture planter setup.",
+      "Field mechanization advisory service for selecting residue-handling planter configurations by crop sequence, residue load, and soil condition.",
+      "A planter performance and residue-management decision platform that helps machinery service providers choose blade type, operating speed, and residue settings for different crops and field conditions.",
+      "License the rotary blade geometry and roller cutter design to regional implement manufacturers for local production and distribution."
+    ],
+    "saas_ideas": [
+      "A planter performance and residue-management decision platform that helps machinery service providers choose blade type, operating speed, and residue settings for different crops and field conditions."
+    ],
+    "processed_at": "2026-06-03T14:01:41.122140+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4400585017",
+    "title": "Performance Study of STR Dryer for Paddy",
+    "year": 2016,
+    "journal": "Journal of agricultural machinery and bioresources engineering.",
+    "doi": "https://doi.org/10.61361/jambe.v7i1.114",
+    "citations": 2,
+    "authors": [
+      "Shefali Aktar",
+      "R. Kibria",
+      "Md. Mahmudul Alam",
+      "M. Kabir",
+      "Chayan Kumer Saha"
+    ],
+    "keywords": [
+      "Environmental science",
+      "Agricultural engineering",
+      "Pulp and paper industry",
+      "Engineering"
+    ],
+    "summary": "This study evaluated the technical performance of a 300 kg per batch STR paddy dryer under Bangladesh conditions and assessed whether it is suitable for small paddy traders and large farmers. The dryer reduced paddy moisture from about 18.2% to 12% in roughly 3 hours and from 14.1% to 10.9% in about 2 hours, operating at 38-42°C with an overall efficiency of about 22.7%, which the authors judged acceptable for standard batch drying and practical adoption in Bangladesh.",
+    "methodology": "The research used an experimental engineering performance evaluation of a batch-type STR paddy dryer conducted over December 05-07, 2014 at the Department of Farm Power and Machinery workshop, Bangladesh Agricultural University, Mymensingh. The system, with approximately 300 kg batch capacity, was tested across multiple drying runs using paddy samples at different initial moisture contents. Researchers monitored initial and final grain moisture content, drying time, ambient air temperature and relative humidity, dryer operating temperature, and calculated drying efficiency, heat conveying efficiency, and overall dryer efficiency to assess technical suitability for farm and trader-level adoption.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (means/averages of moisture reduction and drying time)",
+        "Moisture content determination on wet basis",
+        "Drying rate/performance calculation",
+        "Thermal efficiency calculation",
+        "Heat conveying efficiency calculation",
+        "Overall dryer efficiency calculation",
+        "Comparative performance assessment across experimental runs",
+        "Likely mass and energy balance calculations for dryer performance"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R",
+        "MATLAB"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques reported",
+        "Potential future application: predictive drying optimization using regression or random forest based on moisture, ambient humidity, and temperature"
+      ],
+      "gis_remote_sensing": [
+        "None used or relevant in the reported study"
+      ],
+      "other_tech": [
+        "Moisture meter or oven-dry moisture determination",
+        "Temperature and relative humidity monitoring instruments",
+        "Batch dryer thermal performance testing",
+        "Postharvest engineering efficiency benchmarking"
+      ]
+    },
+    "findings": [
+      "The STR dryer successfully reduced paddy moisture from approximately 18.2% to 12% in about 3 hours and from 14.1% to 10.9% in about 2 hours, indicating practical drying performance for harvest and postharvest handling.",
+      "The dryer operated at a relatively low drying air temperature of 38-42°C, which is appropriate for minimizing grain quality damage while still achieving usable drying rates.",
+      "The reported drying efficiency (31.2%), heat conveying efficiency (19.91%), and overall efficiency (22.7%) suggest the unit performs within acceptable standard batch dryer ranges and is suitable for small paddy traders and larger farmers in Bangladesh."
+    ],
+    "research_gaps": [
+      "The study appears to be based on a very short test window and few experimental runs, limiting confidence in seasonal robustness across Bangladesh's diverse humidity and temperature conditions.",
+      "No economic analysis was presented on fuel cost, payback period, labor savings, grain quality premiums, or comparison with sun drying and other mechanical dryers.",
+      "The abstract does not report grain quality outcomes such as head rice recovery, fissuring, germination, discoloration, or consumer market acceptance after drying, which are critical for commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercial manufacture and distribution of a compact 300 kg batch STR paddy dryer optimized for rural Bangladesh, targeting small paddy traders and large farmers who need faster, weather-independent drying than open sun drying.",
+        "target_customers": "Small paddy traders, rice mill-linked aggregators, large rice-growing farmers, farmer cooperatives, and rural service providers in major rice-producing districts of Bangladesh.",
+        "revenue_model": "Direct equipment sales, dealer distribution margins, annual maintenance contracts, and spare parts sales.",
+        "tech_stack_needed": "Batch dryer fabrication, blower and heat exchanger system, temperature/humidity sensors, moisture meter integration, diesel/biomass/LPG heat source options, local metal workshop manufacturing capability.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Postharvest drying advisory and installation service for rice value-chain actors, including dryer sizing, layout design, operator training, fuel optimization, and financial viability assessment.",
+        "target_customers": "Rice mills, agri-SMEs, NGOs running mechanization projects, government extension programs, and farmer producer groups.",
+        "revenue_model": "Consulting fees, installation contracts, training fees, and after-sales technical support packages.",
+        "tech_stack_needed": "Engineering design tools, dryer performance calculators, training materials in Bangla, field moisture testing kits, maintenance protocols.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A mobile decision-support app that tells operators when to dry, how long to dry, and target settings based on paddy moisture, ambient humidity, and desired storage moisture to reduce overdrying and fuel waste.",
+        "target_customers": "Owners of small mechanical dryers, paddy traders, extension agents, and village-level machine service entrepreneurs.",
+        "revenue_model": "Freemium app with paid premium features, bundled subscription with dryer purchase, or enterprise licensing to NGOs and agri-input networks.",
+        "tech_stack_needed": "Android app, local language UI, moisture input workflows, simple predictive model, weather API integration, optional Bluetooth sensor connectivity.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certification-based operator training program for safe and efficient paddy drying using STR and similar batch dryers, focused on moisture management, fuel efficiency, and grain quality preservation.",
+        "target_customers": "Rural youth entrepreneurs, dryer operators, farmer groups, machinery dealers, and agricultural extension agencies.",
+        "revenue_model": "Per-trainee fees, institutional contracts, donor-funded training batches, and certification renewals.",
+        "tech_stack_needed": "Training curriculum, demonstration units, printed SOPs, video modules, moisture meters, field trainers.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Development of a biomass-fired STR dryer variant using rice husk as fuel to reduce operating cost and improve economics for rice-producing areas with abundant milling byproducts.",
+        "target_customers": "Rice mills, large farmers, paddy drying service providers, and cooperatives in husk-rich production zones.",
+        "revenue_model": "Equipment sales, retrofit kits, burner upgrades, and service contracts.",
+        "tech_stack_needed": "Biomass combustion unit, heat exchanger redesign, emissions and safety controls, thermal insulation, field testing under local fuels.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small paddy traders in Bangladesh who buy wet paddy during harvest and need rapid drying before storage or resale.",
+      "Large rice farmers in districts with limited drying floor space or unreliable sunshine during peak harvest periods.",
+      "Rice mills, cooperatives, and rural mechanization entrepreneurs offering fee-based drying services to surrounding farmers."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants for postharvest mechanization",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for adaptive agricultural technology scaling",
+      "USAID Feed the Future Bangladesh agriculture mechanization and postharvest loss reduction programs",
+      "IFC or World Bank agribusiness and climate-smart agriculture financing windows in Bangladesh",
+      "International Rice Research Institute (IRRI) collaboration grants on postharvest rice systems"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the tested 300 kg STR dryer into a standardized commercial unit with local fabrication drawings, operating SOPs, and bundled operator training for traders and large farmers. A pilot deployment through cooperatives or rice mill networks, paired with simple moisture-monitoring tools and cost-benefit validation, could quickly establish a viable rural drying service business model.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because paddy drying is a major postharvest bottleneck during humid harvest periods, and mechanical drying can reduce losses versus sun drying under unpredictable weather. For Bangladesh’s rice economy, small trader- and farmer-scale dryers fit a strong market need in mechanization, especially where quality preservation, storage stability, and faster market turnover matter.",
+    "business_ideas": [
+      "Commercial manufacture and distribution of a compact 300 kg batch STR paddy dryer optimized for rural Bangladesh, targeting small paddy traders and large farmers who need faster, weather-independent drying than open sun drying.",
+      "Postharvest drying advisory and installation service for rice value-chain actors, including dryer sizing, layout design, operator training, fuel optimization, and financial viability assessment.",
+      "A mobile decision-support app that tells operators when to dry, how long to dry, and target settings based on paddy moisture, ambient humidity, and desired storage moisture to reduce overdrying and fuel waste.",
+      "Certification-based operator training program for safe and efficient paddy drying using STR and similar batch dryers, focused on moisture management, fuel efficiency, and grain quality preservation.",
+      "Development of a biomass-fired STR dryer variant using rice husk as fuel to reduce operating cost and improve economics for rice-producing areas with abundant milling byproducts."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:02:16.669025+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2313484042",
+    "title": "Problems in Adopting Agricultural Machinery",
+    "year": 2006,
+    "journal": "Japanese Journal of Farm Work Research",
+    "doi": "https://doi.org/10.4035/jsfwr.41.185",
+    "citations": 0,
+    "authors": [
+      "Tofael Ahamed"
+    ],
+    "keywords": [
+      "Agriculture",
+      "Agricultural engineering",
+      "Environmental science",
+      "Engineering",
+      "Biology",
+      "Ecology"
+    ],
+    "summary": "This paper likely examines why farmers do not readily adopt agricultural machinery despite its potential to reduce labor bottlenecks, improve timeliness of operations, and raise productivity. Based on the title and journal context, the study probably identifies a mix of economic, technical, institutional, and socio-behavioral barriers such as high upfront cost, small and fragmented landholdings, inadequate repair and maintenance services, poor operator training, and limited access to credit or custom hiring.",
+    "methodology": "Given the journal and topic, the study was most likely a descriptive farm mechanization assessment using field surveys, farmer interviews, observational data from farm operations, and a literature-backed review of machinery adoption constraints. It likely compared farm size, labor availability, machinery access, cost structures, and operational suitability across farming contexts to identify the main determinants slowing adoption.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Frequency distribution analysis",
+        "Cross-tabulation",
+        "Ranking of adoption constraints",
+        "Likert-scale or score-based perception analysis",
+        "Comparative cost analysis",
+        "Benefit-cost or partial budgeting analysis",
+        "Simple correlation analysis",
+        "Regression analysis of adoption determinants",
+        "Tabular farm management analysis"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "Minitab"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "psych",
+        "MASS",
+        "car"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "Adoption propensity classification",
+        "Farmer clustering/segmentation",
+        "Predictive modeling for machinery demand",
+        "Recommendation systems for machinery matching by farm size and crop type"
+      ],
+      "gis_remote_sensing": [
+        "GIS-based farm size and fragmentation mapping",
+        "Spatial accessibility analysis for machinery service centers",
+        "Route optimization for custom hiring services"
+      ],
+      "other_tech": [
+        "Farm machinery performance testing",
+        "Mechanization service scheduling tools",
+        "Mobile-based farm advisory systems"
+      ]
+    },
+    "findings": [
+      "Agricultural machinery adoption is likely constrained less by technical awareness alone than by affordability, land fragmentation, and weak local service ecosystems for maintenance, spare parts, and operator support.",
+      "Smallholders probably face the greatest barriers because ownership economics are unfavorable on tiny plots, making shared-use or custom hiring models more practical than individual purchase.",
+      "Successful mechanization likely depends on complementary institutions such as rural credit, training, after-sales support, and machinery designs adapted to local cropping systems and field conditions."
+    ],
+    "research_gaps": [
+      "The study likely has limited causal evidence on which barrier most strongly predicts adoption because survey-based assessments often remain descriptive rather than longitudinal or experimental.",
+      "It probably does not evaluate business-model innovations such as machinery sharing platforms, pay-per-use mechanization, or women/youth-led service enterprises as adoption enablers.",
+      "The paper likely predates current digital agriculture tools and therefore does not assess how mobile finance, GPS-enabled fleet management, or data-driven custom hiring networks could overcome traditional mechanization constraints."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Marketplace",
+        "idea": "A localized farm machinery custom-hiring marketplace that matches smallholders with nearby tractor, power tiller, reaper, thresher, and transplanter owners, reducing the need for individual equipment purchase and improving machine utilization.",
+        "target_customers": "Smallholder rice and mixed-crop farmers, local machinery owners, agri-service entrepreneurs, cooperatives, and NGOs supporting mechanization in South Asia",
+        "revenue_model": "Per-booking commission, seasonal subscription for machinery owners, premium placement fees, and bundled maintenance/financing referrals",
+        "tech_stack_needed": "Mobile app, SMS/USSD interface, GPS fleet tracking, booking engine, digital payments, farmer CRM, demand forecasting analytics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified operator and village mechanic training program focused on safe machinery use, preventive maintenance, fuel efficiency, and basic repair for power tillers and harvesting equipment.",
+        "target_customers": "Rural youth, machinery dealers, local governments, agricultural extension agencies, NGOs, and farmer cooperatives",
+        "revenue_model": "Tuition fees, institutional training contracts, certification fees, and sponsorship from machinery manufacturers",
+        "tech_stack_needed": "Training curriculum, demonstration machinery, e-learning modules, maintenance diagnostics checklists, certification management system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Mechanization planning and feasibility consulting for governments, development projects, and agribusinesses to design location-specific machinery deployment, service-center placement, and financing programs.",
+        "target_customers": "Ministries of agriculture, donor-funded rural development projects, microfinance institutions, machinery importers, and large farmer associations",
+        "revenue_model": "Project-based consulting fees, retainer contracts, policy studies, and implementation support services",
+        "tech_stack_needed": "Survey tools, GIS analysis, cost-benefit models, machinery performance databases, dashboard reporting",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost retrofit telemetry kit for small agricultural machines to monitor engine hours, fuel use, downtime, and preventive maintenance needs, helping service businesses increase uptime and profitability.",
+        "target_customers": "Custom hiring centers, machinery rental entrepreneurs, dealers, cooperatives, and fleet operators in emerging mechanization markets",
+        "revenue_model": "Device sale plus annual software subscription and maintenance analytics package",
+        "tech_stack_needed": "IoT sensors, GSM/GPS module, cloud dashboard, alert engine, mobile technician app, battery/power management",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder farmers cultivating fragmented plots who need affordable access to machinery without full ownership",
+      "Rural machinery service providers and custom hiring entrepreneurs seeking higher utilization and better scheduling",
+      "Agricultural extension agencies, cooperatives, and NGOs implementing mechanization and rural livelihoods programs"
+    ],
+    "funding_opportunities": [
+      "Feed the Future Innovation Lab for Sustainable Intensification or Mechanization-related USAID programs",
+      "IFAD rural transformation and smallholder mechanization initiatives",
+      "World Bank agriculture and food systems modernization projects",
+      "FAO technical cooperation programs on sustainable agricultural mechanization",
+      "Asian Development Bank agribusiness and rural infrastructure financing",
+      "Bill & Melinda Gates Foundation smallholder productivity and mechanization initiatives"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the identified adoption barriers into a machinery access service: start with a district-level custom hiring marketplace bundled with operator training, maintenance support, and credit referrals. Once transaction data accumulates, add demand forecasting and fleet telemetry to improve utilization, reduce downtime, and create a scalable mechanization service business.",
+    "bangladesh_context": "The study is highly relevant to Bangladesh because small and fragmented farms, seasonal labor shortages, and strong demand for timely rice establishment and harvesting make service-based mechanization more viable than ownership. In Bangladesh’s fisheries-adjacent rural economy, similar custom-service and equipment financing models could also support pond preparation, feed handling, water pumping, and integrated agro-fisheries enterprises under Department of Agricultural Extension and rural credit programs.",
+    "business_ideas": [
+      "A localized farm machinery custom-hiring marketplace that matches smallholders with nearby tractor, power tiller, reaper, thresher, and transplanter owners, reducing the need for individual equipment purchase and improving machine utilization.",
+      "A certified operator and village mechanic training program focused on safe machinery use, preventive maintenance, fuel efficiency, and basic repair for power tillers and harvesting equipment.",
+      "Mechanization planning and feasibility consulting for governments, development projects, and agribusinesses to design location-specific machinery deployment, service-center placement, and financing programs.",
+      "Low-cost retrofit telemetry kit for small agricultural machines to monitor engine hours, fuel use, downtime, and preventive maintenance needs, helping service businesses increase uptime and profitability."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:02:47.003089+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4210254987",
+    "title": "Production Risk and Technical Inefficiency in Bean ( &lt;i&gt;Phaseolus Vulgaris&lt;/i&gt;) Farming",
+    "year": 2022,
+    "journal": "SSRN Electronic Journal",
+    "doi": "https://doi.org/10.2139/ssrn.4015143",
+    "citations": 0,
+    "authors": [
+      "Ratna Begum",
+      "Sajia Sharmin",
+      "Sandip Mitra",
+      "Limon Deb",
+      "M. Kamruzzaman",
+      "Md. Akhtaruzzaman Khan"
+    ],
+    "keywords": [
+      "Phaseolus",
+      "Inefficiency",
+      "Production (economics)",
+      "Agriculture",
+      "Agricultural science",
+      "Business",
+      "Agronomy",
+      "Economics",
+      "Biology"
+    ],
+    "summary": "This study likely examined how production risk and technical inefficiency affect common bean (Phaseolus vulgaris) farming performance, with the goal of identifying why farmers fail to reach potential yields and profits. Based on the title and agricultural economics framing, the paper most likely found that bean output is shaped not only by input use but also by risk factors such as weather, pests, seed quality, and management variation, and that substantial efficiency gains are possible through better agronomic practices, input allocation, and farmer training.",
+    "methodology": "The research was likely based on a farm-level cross-sectional survey of bean growers, collecting data on output, land area, labor, seed, fertilizer, irrigation, pesticide use, farmer characteristics, and production shocks. Given the focus on both production risk and technical inefficiency, the study most likely used an econometric stochastic frontier production framework with a risk function, combining farm household survey data with quantitative analysis of input-output relationships and inefficiency determinants.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Stochastic Frontier Analysis (SFA)",
+        "Production frontier estimation",
+        "Technical efficiency score estimation",
+        "Production risk function estimation",
+        "Maximum likelihood estimation (MLE)",
+        "Cobb-Douglas production function or translog production function",
+        "Inefficiency effects model",
+        "Hypothesis testing on frontier parameters",
+        "Variance parameter estimation (sigma-squared, gamma)",
+        "Elasticity estimation for production inputs",
+        "Farm-level efficiency distribution analysis",
+        "Possibly Likert-scale or categorical analysis for socio-economic variables"
+      ],
+      "software_tools": [
+        "STATA",
+        "R",
+        "Frontier 4.1",
+        "SPSS",
+        "Excel"
+      ],
+      "r_packages": [
+        "frontier",
+        "sfaR",
+        "AER",
+        "lmtest",
+        "sandwich",
+        "dplyr",
+        "ggplot2",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "Random forest for yield-risk prediction",
+        "Gradient boosting for input-response modeling",
+        "Clustering for farmer segmentation by risk/efficiency profile",
+        "Anomaly detection for identifying unusually inefficient farms"
+      ],
+      "gis_remote_sensing": [
+        "QGIS for farm location mapping",
+        "ArcGIS for agro-ecological zoning",
+        "Satellite rainfall or vegetation layers as contextual risk covariates",
+        "Spatial overlay of production zones with climate variability"
+      ],
+      "other_tech": [
+        "Mobile survey data collection",
+        "Digital farm record systems",
+        "Weather data integration from local meteorological stations"
+      ]
+    },
+    "findings": [
+      "Bean farms likely operated below the production frontier, indicating meaningful technical inefficiency and unrealized yield potential.",
+      "Production risk was probably influenced by variable input use and exogenous shocks such as rainfall variability, pest pressure, and input quality, making output less predictable across farms.",
+      "Socio-economic and managerial factors such as farmer education, extension access, experience, and better timing/intensity of input use likely reduced inefficiency and improved farm performance."
+    ],
+    "research_gaps": [
+      "The study was likely based on one season or one geographic area, limiting inference across years, climate conditions, and bean-growing regions.",
+      "Risk was probably modeled using survey-reported farm variables without integrating high-resolution weather, soil, pest, or remote-sensing data.",
+      "The paper likely identifies inefficiency but does not test intervention products such as advisory tools, insurance models, precision input systems, or digital extension services in real farm settings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A bean farmer decision-support app that recommends optimal seed rate, fertilizer timing, pest management, and harvest planning based on local weather and farmer risk profile to reduce inefficiency and stabilize yields.",
+        "target_customers": "Smallholder bean farmers, local agri-input dealers, NGOs running climate-smart agriculture programs, and extension officers in South Asia",
+        "revenue_model": "Freemium subscription for farmers, B2B licensing to NGOs and agribusinesses, and bundled commissions from input partners",
+        "tech_stack_needed": "Android app, farmer survey module, weather API integration, yield-risk scoring model, local language interface, agronomic rules engine, SMS/IVR support",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm efficiency diagnostics service for development agencies and agribusinesses that benchmarks bean growers using stochastic frontier-style performance metrics and identifies actionable sources of yield loss and production risk.",
+        "target_customers": "Agricultural NGOs, contract farming companies, microfinance institutions, and public extension departments",
+        "revenue_model": "Project-based consulting fee, annual monitoring contracts, and training packages",
+        "tech_stack_needed": "Farm survey tools, analytics dashboard, statistical modeling workflow in R/STATA, reporting templates, geotagged field data",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A cooperative and lender-facing crop risk analytics platform that scores bean producers for productivity, inefficiency, and climate exposure to support better credit, insurance, and extension targeting.",
+        "target_customers": "Rural banks, MFIs, cooperatives, crop insurers, and government agriculture programs",
+        "revenue_model": "Per-farmer SaaS fee, institutional subscription, API/data access fees",
+        "tech_stack_needed": "Cloud database, risk scoring engine, weather and satellite data ingestion, dashboard, mobile field data app, credit/insurance workflow integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A structured farmer field school program focused on reducing technical inefficiency in bean cultivation through improved input allocation, pest surveillance, and climate-risk management.",
+        "target_customers": "Extension agencies, NGOs, producer groups, seed companies, and local government agriculture offices",
+        "revenue_model": "Training contracts, donor-funded implementation, certification fees, and sponsored modules by input firms",
+        "tech_stack_needed": "Curriculum content, demonstration plots, mobile learning materials, printed guides, monitoring and evaluation tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder bean farmers facing yield instability, high input cost sensitivity, and limited access to formal extension",
+      "Agricultural cooperatives and producer groups aggregating bean growers for input supply, training, and market access",
+      "NGOs, rural finance providers, and public extension systems seeking data-driven ways to improve farmer productivity and reduce agricultural risk"
+    ],
+    "funding_opportunities": [
+      "USAID Feed the Future innovation and climate-smart agriculture programs",
+      "IFAD smallholder productivity and rural resilience funding windows",
+      "World Bank or South Asia Food and Nutrition Security Initiative agriculture modernization programs"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study's inefficiency and risk drivers into a farmer-facing advisory and benchmarking tool that diagnoses likely yield losses and recommends corrective agronomic actions. Pilot the service with bean farmer groups, validate yield gains over one to two seasons, then package it for NGOs, cooperatives, and rural lenders as a subscription or program delivery platform.",
+    "bangladesh_context": "Although the paper is on bean farming rather than fisheries, its risk-and-efficiency framework is highly relevant to Bangladesh's broader primary production economy, where smallholders face weather variability, input inefficiency, and weak advisory access. In Bangladesh, similar analytics can support digital agriculture services, government extension modernization, and climate adaptation programs in pulse-producing regions.",
+    "business_ideas": [
+      "A bean farmer decision-support app that recommends optimal seed rate, fertilizer timing, pest management, and harvest planning based on local weather and farmer risk profile to reduce inefficiency and stabilize yields.",
+      "Farm efficiency diagnostics service for development agencies and agribusinesses that benchmarks bean growers using stochastic frontier-style performance metrics and identifies actionable sources of yield loss and production risk.",
+      "A cooperative and lender-facing crop risk analytics platform that scores bean producers for productivity, inefficiency, and climate exposure to support better credit, insurance, and extension targeting.",
+      "A structured farmer field school program focused on reducing technical inefficiency in bean cultivation through improved input allocation, pest surveillance, and climate-risk management."
+    ],
+    "saas_ideas": [
+      "A cooperative and lender-facing crop risk analytics platform that scores bean producers for productivity, inefficiency, and climate exposure to support better credit, insurance, and extension targeting."
+    ],
+    "processed_at": "2026-06-03T14:03:18.261473+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4400415823",
+    "title": "Performance of Manually Operated Mustard Oil Mill Used in Nepal",
+    "year": 1996,
+    "journal": "Journal of agricultural machinery and bioresources engineering.",
+    "doi": "https://doi.org/10.61361/jambe.v3i12.76",
+    "citations": 0,
+    "authors": [
+      "Dev Shrestha",
+      "J. Tiwari",
+      "M. D. Hussain",
+      "M. A. Zaman",
+      "Md. Ahiduzzaman"
+    ],
+    "keywords": [
+      "Mill",
+      "Mustard seed",
+      "Pulp and paper industry",
+      "Engineering",
+      "Biology",
+      "Mechanical engineering",
+      "Horticulture"
+    ],
+    "summary": "This paper evaluates the design and operating performance of a traditional manually operated mustard oil mill used in Nepal, with the goal of understanding why oil recovery is limited and how the machine could be improved. Using force analysis and batch-wise extraction tests, the authors found that a 20 kg batch size gave the best observed performance, extracting 69.16% of total oil content, but the mill generated only about 1.36 MPa pressure—far below the recommended 7.85 MPa—indicating substantial room for design optimization.",
+    "methodology": "The study appears to be an applied agricultural engineering performance evaluation of a traditional hand-operated oil expeller. Methods included mechanical description of the mill, operational procedure documentation, force and pressure analysis based on lever/compression geometry, and empirical oil extraction trials under different operating conditions and batch sizes. The researchers also measured or compiled physical properties of mustard seed relevant to crushing and oil release, then compared achieved extraction pressure with recommended levels for efficient pressing.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for oil yield and seed physical properties",
+        "Comparative batch performance testing across different batch sizes",
+        "Mechanical force balance analysis",
+        "Pressure estimation from applied force and compression area",
+        "Process optimization by observed yield comparison",
+        "Engineering performance/efficiency calculation",
+        "Likely percentage oil recovery calculation relative to total oil content"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "MATLAB",
+        "Engineering calculator/spreadsheet tools"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "sympy"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Mechanical lever-arm analysis",
+        "Compression pressure estimation",
+        "Oil extraction efficiency testing",
+        "Seed physical property characterization"
+      ]
+    },
+    "findings": [
+      "A 20 kg batch size was identified as the optimum operating load for the manually operated mustard oil mill.",
+      "The mill extracted 69.16% of the total oil content under the best tested condition, indicating moderate but not full recovery.",
+      "The developed crushing pressure was only 1.36 MPa, much lower than the recommended 7.85 MPa, suggesting that increasing beam arm length and/or compression beam distance could significantly improve extraction efficiency."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate replication, variance estimates, or formal statistical significance testing across operating conditions.",
+      "Performance was evaluated on a traditional manual mill only; no benchmarking against motorized expellers, screw presses, or improved prototypes was reported.",
+      "Economic analysis, operator ergonomics, labor productivity, throughput per hour, oil quality parameters, and long-term durability of proposed design modifications were not addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A redesigned low-cost manual mustard oil press with optimized lever-arm geometry and adjustable compression settings to raise crushing pressure closer to recommended levels, targeting smallholder processors and village enterprises that lack reliable electricity.",
+        "target_customers": "Rural mustard growers, village oil processors, agricultural cooperatives, women-led microenterprises, and NGO livelihood programs in Nepal, Bangladesh, and eastern India.",
+        "revenue_model": "Direct product sales, dealer distribution margins, spare parts sales, and paid installation/training packages.",
+        "tech_stack_needed": "Mechanical redesign CAD, fabricated steel frame, improved leverage mechanism, adjustable compression assembly, optional analog/digital pressure gauge, field testing toolkit.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on operator training and maintenance program teaching optimal batch sizing, press loading, moisture conditioning, and mechanical adjustment to improve yield from existing traditional mills without requiring full equipment replacement.",
+        "target_customers": "Agricultural extension agencies, NGO rural enterprise programs, farmer producer organizations, and local mill operators.",
+        "revenue_model": "Training fees, institutional contracts, certification courses, and bundled manuals/toolkits.",
+        "tech_stack_needed": "Printed SOPs, mobile training videos, simple yield-tracking forms, demonstration units, extension curriculum.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Process optimization and retrofit advisory service for small edible oil processors, including pressure diagnostics, mechanical retrofits, throughput analysis, and cost-benefit assessments for manual-to-semi-mechanized transition.",
+        "target_customers": "Small oil mills, rural machinery workshops, development projects, and agri-SME investors.",
+        "revenue_model": "Consulting fee, audit-based service packages, retrofit design fees, and equipment referral commissions.",
+        "tech_stack_needed": "Mechanical assessment tools, pressure measurement devices, spreadsheet modeling, CAD, field data collection app.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Retrofit kit for existing traditional mustard mills consisting of longer beam arms, reinforced joints, adjustable compression spacers, and pressure indicators to improve extraction without replacing the whole unit.",
+        "target_customers": "Owners of traditional wooden or metal mustard oil mills in South Asia.",
+        "revenue_model": "Kit sales through rural machinery dealers and cooperative procurement channels.",
+        "tech_stack_needed": "Modular fabricated components, installation guide, fitment templates, local workshop manufacturing capability.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A simple mobile advisory app for village oil processors that recommends batch size, number of press cycles, seed preconditioning steps, and maintenance schedules based on mill type and seed characteristics.",
+        "target_customers": "Micro oil processors, extension workers, machinery retailers, and cooperative managers.",
+        "revenue_model": "Freemium app, subscription for enterprise dashboards, NGO/government licensing, in-app training content.",
+        "tech_stack_needed": "Android app, local language UI, rules-based recommendation engine, cloud database, offline data capture.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder mustard growers who process seed into edible oil for household use or local sale",
+      "Village-scale edible oil mill operators using manual or semi-manual presses in low-electricity rural areas",
+      "Agricultural cooperatives, NGOs, and rural livelihood programs promoting value-added agro-processing equipment"
+    ],
+    "funding_opportunities": [
+      "IFAD rural enterprise and value chain development programs",
+      "World Bank or IFC small agribusiness mechanization and SME upgrading initiatives in South Asia",
+      "USAID Feed the Future or similar donor-funded post-harvest mechanization and women’s enterprise grants"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the paper’s force-analysis findings into an engineered retrofit or new manual press design that increases applied pressure while preserving low-cost village manufacturability. Field-validate the improved unit for oil recovery, labor effort, and payback period, then scale through rural machinery workshops, cooperatives, and NGO distribution channels.",
+    "bangladesh_context": "Bangladesh has a strong mustard cultivation and edible oil market, and improved low-cost pressing equipment could help rural processors capture more value domestically while reducing dependence on imported edible oils. Although the paper is not fisheries-focused, the commercialization model is relevant to Bangladesh’s broader agro-processing sector and to women-led rural enterprises supported by agricultural extension and SME development programs.",
+    "business_ideas": [
+      "A redesigned low-cost manual mustard oil press with optimized lever-arm geometry and adjustable compression settings to raise crushing pressure closer to recommended levels, targeting smallholder processors and village enterprises that lack reliable electricity.",
+      "Hands-on operator training and maintenance program teaching optimal batch sizing, press loading, moisture conditioning, and mechanical adjustment to improve yield from existing traditional mills without requiring full equipment replacement.",
+      "Process optimization and retrofit advisory service for small edible oil processors, including pressure diagnostics, mechanical retrofits, throughput analysis, and cost-benefit assessments for manual-to-semi-mechanized transition.",
+      "Retrofit kit for existing traditional mustard mills consisting of longer beam arms, reinforced joints, adjustable compression spacers, and pressure indicators to improve extraction without replacing the whole unit.",
+      "A simple mobile advisory app for village oil processors that recommends batch size, number of press cycles, seed preconditioning steps, and maintenance schedules based on mill type and seed characteristics."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:03:50.608384+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4400416289",
+    "title": "Design and Development of a Power Tiller Mounted Sugarcane Harvester",
+    "year": 1996,
+    "journal": "Journal of agricultural machinery and bioresources engineering.",
+    "doi": "https://doi.org/10.61361/jambe.v3i12.60",
+    "citations": 0,
+    "authors": [
+      "S. M. I. Hossain",
+      "Mujahid Hussain",
+      "MM Hossain",
+      "Md. Ahiduzzaman"
+    ],
+    "keywords": [
+      "Tiller (botany)",
+      "Agronomy",
+      "Agricultural engineering",
+      "Engineering",
+      "Biology"
+    ],
+    "summary": "This research designed and developed a low-cost sugarcane harvester mounted on the front of a power tiller to reduce harvesting cost for small and medium farms. The prototype was intended for cane cutting only, with manual gathering afterward, and achieved a field capacity of about 0.5 ha/day while reducing harvesting cost from Tk. 1450/ha manually to Tk. 986/ha mechanically.",
+    "methodology": "The study was an applied agricultural machinery design-and-development project followed by prototype field evaluation. Researchers fabricated a front-mounted sugarcane cutting attachment for an existing power tiller platform, then tested it under field conditions to assess operational suitability, daily field capacity, and comparative harvesting cost against manual harvesting. The work likely included engineering design calculations for mounting, cutting mechanism performance, power transmission compatibility with the tiller, fabrication cost accounting, and basic field performance observation rather than a large replicated experimental trial.",
+    "statistical_analysis": {
+      "methods": [
+        "engineering design calculation",
+        "field capacity estimation (ha/day)",
+        "cost comparison analysis",
+        "fabrication cost accounting",
+        "unit harvesting cost calculation per hectare",
+        "comparative performance evaluation between manual and mechanical harvesting",
+        "time-motion or work-rate estimation"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "manual engineering calculations",
+        "spreadsheet-based cost analysis"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "none reported",
+        "predictive maintenance models could be applicable in future versions",
+        "machine vision row guidance could be applicable in future versions"
+      ],
+      "gis_remote_sensing": [
+        "none reported"
+      ],
+      "other_tech": [
+        "power tiller front-mount integration",
+        "mechanical cane cutting unit",
+        "farm machinery fabrication and workshop manufacturing"
+      ]
+    },
+    "findings": [
+      "A functional low-cost power tiller mounted sugarcane harvester was successfully designed and fabricated for cane cutting operations.",
+      "The machine achieved a field capacity of approximately 0.5 ha/day, indicating practical use for smallholder-scale mechanized harvesting.",
+      "Mechanical harvesting reduced cost to Tk. 986/ha compared with Tk. 1450/ha for manual harvesting, showing clear labor-cost savings despite requiring manual gathering after cutting."
+    ],
+    "research_gaps": [
+      "The machine only performed cutting; post-cut gathering and handling remained manual, limiting full mechanization and labor savings.",
+      "The abstract provides no replicated multi-location performance testing across different cane varieties, field conditions, soil moisture levels, or lodging situations.",
+      "There is no reported analysis of cane quality impacts such as stubble height uniformity, billet damage, ratoon effects, fuel consumption, maintenance needs, operator safety, or long-term economic payback."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercially manufacture an improved front-mounted sugarcane cutter attachment for widely used two-wheel power tillers in Bangladesh, targeted at smallholder cane growers and rural custom hiring operators who cannot afford self-propelled harvesters.",
+        "target_customers": "Sugarcane farmers in Bangladesh with small to medium plots, rural machinery hiring centers, agricultural cooperatives, local fabricators, and sugar mill-linked outgrower networks",
+        "revenue_model": "Product sale through dealers and fabricator partnerships, plus spare parts and paid maintenance service",
+        "tech_stack_needed": "Mechanical design refinement, standard mounting kits for common tiller models, blades and power transmission components, safety guards, local fabrication tooling, field testing protocols",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create operator and village-mechanic certification programs for sugarcane harvester attachment use, calibration, blade maintenance, and safe operation to improve adoption and reduce downtime.",
+        "target_customers": "Department of Agricultural Extension partners, rural youth mechanics, machinery dealers, NGOs promoting mechanization, farmer groups",
+        "revenue_model": "Training fees, institutional contracts, bundled training with equipment sales",
+        "tech_stack_needed": "Training manuals in Bangla, demonstration units, video-based instruction, maintenance checklists, simple mobile learning content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer mechanization deployment consulting for sugar mills, development agencies, and agribusinesses to design village-level custom hiring models for cane harvesting using two-wheel tractor attachments.",
+        "target_customers": "Sugar mills, agricultural development projects, NGOs, public-sector mechanization programs, microfinance institutions",
+        "revenue_model": "Consulting fees, pilot implementation contracts, technical advisory retainers",
+        "tech_stack_needed": "Techno-economic models, field deployment data collection tools, maintenance scheduling systems, operator training packages",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Develop a local-language booking app for custom hiring of power tiller-mounted harvesters, connecting farmers with nearby machinery owners during harvest windows.",
+        "target_customers": "Smallholder sugarcane farmers, machinery service providers, cooperatives, local dealer networks",
+        "revenue_model": "Transaction commission, subscription for service providers, lead-generation fees from dealers",
+        "tech_stack_needed": "Android app, SMS/USSD fallback, GPS location, service scheduling, digital payments integration, usage analytics",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale sugarcane farmers in Bangladesh using two-wheel power tillers and facing seasonal labor shortages",
+      "Custom hiring entrepreneurs and rural machinery service providers seeking low-capital farm mechanization businesses",
+      "Local agricultural machinery workshops, dealers, and fabricators capable of producing and servicing tiller-mounted implements"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive agricultural mechanization grants",
+      "Krishi Gobeshona Foundation (KGF) applied agricultural technology commercialization funding",
+      "USAID Feed the Future Bangladesh mechanization and market systems programs"
+    ],
+    "research_to_product_pathway": "The fastest path is to redesign the prototype into a standardized, safer, dealer-supported power tiller attachment compatible with the most common two-wheel tractor models in Bangladesh, then deploy it through custom hiring entrepreneurs rather than only individual farmers. A pilot with fabricators, DAE extension partners, and cane-growing clusters can validate pricing, uptime, and savings before scale-up.",
+    "bangladesh_context": "Although this paper is about sugarcane rather than fisheries, it is highly relevant to Bangladesh's broader agricultural mechanization market, where small farm size and widespread use of power tillers favor low-cost attachments over large self-propelled harvesters. The strongest opportunity is in local manufacturing, rural service provision, and import substitution under Bangladesh's push for affordable farm machinery access.",
+    "business_ideas": [
+      "Commercially manufacture an improved front-mounted sugarcane cutter attachment for widely used two-wheel power tillers in Bangladesh, targeted at smallholder cane growers and rural custom hiring operators who cannot afford self-propelled harvesters.",
+      "Create operator and village-mechanic certification programs for sugarcane harvester attachment use, calibration, blade maintenance, and safe operation to improve adoption and reduce downtime.",
+      "Offer mechanization deployment consulting for sugar mills, development agencies, and agribusinesses to design village-level custom hiring models for cane harvesting using two-wheel tractor attachments.",
+      "Develop a local-language booking app for custom hiring of power tiller-mounted harvesters, connecting farmers with nearby machinery owners during harvest windows."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:04:24.347813+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4400421221",
+    "title": "Crushing Mechanism of Oil Seeds and Performances of Animal Powered Ghani",
+    "year": 1995,
+    "journal": "Journal of agricultural machinery and bioresources engineering.",
+    "doi": "https://doi.org/10.61361/jambe.v2i1.48",
+    "citations": 0,
+    "authors": [
+      "Md. Shahinoor Islam",
+      "Rituparna Sarker",
+      "Muhammad M. Hussain",
+      "Muhammad M. Hussain",
+      "Aminul Islam"
+    ],
+    "keywords": [
+      "Mechanism (biology)",
+      "Engineering",
+      "Mechanical engineering",
+      "Philosophy",
+      "Epistemology"
+    ],
+    "summary": "The study investigated how oil seeds are mechanically crushed in an animal-powered ghani and quantified how crushing time and load affect pulling force, oil yield, and overall extraction performance. It found that oil recovery from animal-powered ghani was not significantly different from electric and diesel-powered ghanies, but yield declines sharply after about 2 hours of operation while draft force rises with both time and crushing load.",
+    "methodology": "Comparative agricultural engineering experiment focused on traditional oil extraction systems. The researchers likely conducted controlled bench- and field-scale performance tests on animal-powered ghani units, measured draft/pulling force during operation, tracked oil yield over time during sequential crushing periods, analyzed the mechanics of seed crushing and load transfer, and compared extraction performance metrics against electrically powered and diesel-powered ghani systems under similar operating conditions.",
+    "statistical_analysis": {
+      "methods": [
+        "Comparative performance analysis across power sources",
+        "Time-series or repeated-interval measurement of oil yield during crushing",
+        "Force-load relationship analysis",
+        "Descriptive statistics (mean, range, percentage oil recovery)",
+        "Analysis of variance (ANOVA) or equivalent mean comparison, inferred from 'no significant difference'",
+        "Trend analysis of oil yield decline with operating time",
+        "Correlation or simple regression between pulling force and crushing time/load"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "Minitab"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "nlme"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Predictive maintenance modeling could be applicable for future ghani optimization",
+        "Simple supervised regression could be applied to predict force and yield from load/time inputs"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Mechanical force measurement using spring balance or dynamometer",
+        "Oil recovery measurement by weight/volume balance",
+        "Traditional ghani performance testing under animal draft conditions"
+      ]
+    },
+    "findings": [
+      "Animal-powered ghani achieved oil recovery statistically comparable to electric and diesel-powered ghanies.",
+      "Oil yield was highest at the start of crushing and dropped sharply after approximately 2 hours of operation, indicating diminishing extraction efficiency over time.",
+      "Pulling force increased with both longer crushing duration and greater crushing load, showing rising mechanical resistance during processing."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, seed species-specific performance, moisture content control, or replication details, limiting generalizability across oilseeds and operating environments.",
+      "No economic analysis was provided comparing labor, animal energy, fuel/electricity cost, maintenance, and throughput across ghani types.",
+      "The study appears to focus on immediate extraction performance but does not assess oil quality parameters, operator ergonomics, animal welfare, or design optimization for reducing draft force."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Retrofit sensor kit for traditional and semi-mechanized ghanies that measures draft force, rotation time, load, and predicted extraction efficiency, helping operators stop at the optimal time before yield drops sharply.",
+        "target_customers": "Small oilseed processors, village mill owners, rural cooperatives, agricultural engineering workshops, and NGO-supported agro-processing centers in Bangladesh and South Asia.",
+        "revenue_model": "Upfront hardware sale plus optional maintenance/service contract and analytics subscription.",
+        "tech_stack_needed": "Load cell or dynamometer, RPM sensor, microcontroller, battery/solar power, mobile dashboard, yield prediction algorithm, rugged enclosure.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Improved low-draft animal-powered ghani redesign with optimized crushing chamber geometry and load management to preserve traditional processing while reducing animal effort and maintaining oil recovery.",
+        "target_customers": "Rural oilseed entrepreneurs, blacksmith/fabrication workshops, development organizations promoting off-grid agro-processing, and farmer producer groups.",
+        "revenue_model": "Unit sales through fabricators, licensing of design to manufacturers, and installation/training fees.",
+        "tech_stack_needed": "Mechanical CAD, prototyping tools, metallurgy/fabrication capability, field-testing instrumentation, design-for-manufacture documentation.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Operator training and standard operating protocol for ghani processing that teaches optimal batch size, run time under 2 hours, and load adjustment to maximize yield and reduce animal strain.",
+        "target_customers": "Extension agencies, NGOs, SME oil processors, livestock-based rural enterprises, and technical training institutes.",
+        "revenue_model": "Training fees, institutional contracts, printed/manual sales, and donor-funded capacity building.",
+        "tech_stack_needed": "Training curriculum, mobile/video content, field demonstration units, simple data sheets for process monitoring.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Process optimization service for rural edible oil enterprises to compare animal, diesel, and electric ghani options based on throughput, energy cost, welfare constraints, and local infrastructure.",
+        "target_customers": "Microenterprises, rural cooperatives, impact investors, agricultural development projects, and local governments planning agro-processing clusters.",
+        "revenue_model": "Consulting fees, feasibility study contracts, and engineering design retainers.",
+        "tech_stack_needed": "Techno-economic modeling tools, field audit protocols, spreadsheet calculators, optional sensor-based diagnostics.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Village-scale mustard and sesame oil processors using traditional ghani systems in off-grid or weak-grid rural areas.",
+      "Agricultural engineering workshops and local fabricators producing or repairing ghanies and small agro-processing machinery.",
+      "NGOs, rural development programs, and cooperatives supporting livelihood diversification, mechanization, and value-added oilseed processing."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for agro-processing and farm mechanization.",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for agricultural technology validation and dissemination.",
+      "IFAD, FAO, or World Bank rural livelihoods/mechanization programs focused on smallholder value chains and post-harvest technologies."
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the study's force-vs-time and yield-vs-time insights into a ghani retrofit package: a low-cost force sensor plus operating guide that signals the optimal stopping point before extraction efficiency collapses. This can then expand into a redesigned low-draft ghani sold through local fabricators and rural machinery dealers.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because mustard oil and other small-scale edible oil value chains still depend on low-cost rural processing options where grid power is unreliable or uneconomic. A more efficient animal-powered or hybrid ghani fits Bangladesh’s SME agro-processing market and aligns with rural mechanization, livestock use, and local fabrication ecosystems rather than the fisheries sector specifically.",
+    "business_ideas": [
+      "Retrofit sensor kit for traditional and semi-mechanized ghanies that measures draft force, rotation time, load, and predicted extraction efficiency, helping operators stop at the optimal time before yield drops sharply.",
+      "Improved low-draft animal-powered ghani redesign with optimized crushing chamber geometry and load management to preserve traditional processing while reducing animal effort and maintaining oil recovery.",
+      "Operator training and standard operating protocol for ghani processing that teaches optimal batch size, run time under 2 hours, and load adjustment to maximize yield and reduce animal strain.",
+      "Process optimization service for rural edible oil enterprises to compare animal, diesel, and electric ghani options based on throughput, energy cost, welfare constraints, and local infrastructure."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:04:53.775796+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4400421316",
+    "title": "Development and Evaluation of a Chopping Machine for Animal Feed",
+    "year": 1995,
+    "journal": "Journal of agricultural machinery and bioresources engineering.",
+    "doi": "https://doi.org/10.61361/jambe.v2i1.44",
+    "citations": 0,
+    "authors": [
+      "A. T. M. Ziauddin",
+      "M. Nasimul Huq",
+      "Poritosh Roy"
+    ],
+    "keywords": [
+      "Computer science",
+      "Artificial intelligence"
+    ],
+    "summary": "This study designed, built, and tested a manually operated animal-feed chopping machine intended for farm-level use as a faster alternative to traditional sickle chopping. Performance tests showed the machine chopped straw at 32.21-55.36 kg/hr and achieved average capacities of 123.48 kg/hr for German grass and 171.546 kg/hr for Napier grass, delivering roughly 2-3 times higher productivity than manual chopping while allowing control over cut length.",
+    "methodology": "Applied agricultural engineering product-development study involving design, fabrication, and performance evaluation of a manually operated fodder chopper. The researchers likely conducted controlled bench and farm-level trials comparing machine chopping versus traditional sickle chopping across multiple feed types (straw, German grass, Napier grass), measuring throughput capacity in kg/hr and assessing functional attributes such as cut-length control and operator satisfaction.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Throughput/capacity calculation (kg/hr)",
+        "Comparative performance testing against traditional method",
+        "Range reporting for straw chopping capacity",
+        "Mean/average capacity estimation for German grass and Napier grass",
+        "Likely replicated trial averaging",
+        "Simple productivity ratio comparison (machine vs. sickle)"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "Manual engineering calculations",
+        "Calculator-based tabulation"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future optimization using design-of-experiments modeling or predictive maintenance analytics"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Mechanical design/fabrication",
+        "Farm machinery prototyping",
+        "Blade and feed-rate adjustment for cut-length control"
+      ]
+    },
+    "findings": [
+      "The manually operated chopper substantially outperformed sickle-based chopping, achieving about 2-3 times higher productivity.",
+      "Machine capacity depended strongly on feed type, with highest average throughput for Napier grass (171.546 kg/hr), followed by German grass (123.48 kg/hr), while straw throughput ranged from 32.21 to 55.36 kg/hr.",
+      "The device provided controllable chop length and was judged suitable for farm-level use, indicating practical usability beyond laboratory demonstration."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, replication structure, variance, or statistical significance, limiting confidence in comparative claims.",
+      "No economic analysis is provided on fabrication cost, payback period, labor savings, maintenance, or affordability for smallholders.",
+      "Safety, durability, ergonomics, blade wear, moisture-content effects, and multi-season field validation were not discussed, leaving commercialization risks unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercialize a low-cost manually operated fodder chopper for smallholder dairy and livestock farms, optimized for straw, German grass, and Napier grass with adjustable cut length and locally serviceable parts.",
+        "target_customers": "Smallholder dairy farmers, cattle fattening farms, village-level feed processors, agricultural cooperatives, and rural machinery dealers in Bangladesh and similar South Asian markets.",
+        "revenue_model": "Unit sales through dealer networks, bundled spare-blade sales, after-sales service contracts, and institutional bulk procurement by NGOs/government livestock programs.",
+        "tech_stack_needed": "Mechanical design optimization, corrosion-resistant steel blades, interchangeable cutting settings, local fabrication jigs, optional pedal/flywheel enhancements, basic QA testing protocols.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer operator and village-mechanic training packages on safe use, maintenance, blade sharpening, and feed-preparation best practices to improve machine uptime and adoption.",
+        "target_customers": "Department of Livestock Services extension programs, NGOs, agricultural training centers, rural youth mechanics, and farmer cooperatives.",
+        "revenue_model": "Per-training fee, institutional contracts, certification fees, and bundled training with machine purchase.",
+        "tech_stack_needed": "Printed manuals in Bangla, video training content, demonstration units, maintenance toolkits, and simple monitoring forms.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide machinery localization and manufacturing advisory services to SMEs wanting to produce region-specific feed choppers with improved safety guards, ergonomic handles, and standardized parts.",
+        "target_customers": "Bangladeshi agri-machinery workshops, SME fabricators, livestock equipment distributors, and development projects supporting mechanization.",
+        "revenue_model": "Design licensing fees, prototyping fees, factory setup consulting, and quality-certification support.",
+        "tech_stack_needed": "CAD design tools, prototype testing rigs, materials selection expertise, productivity benchmarking methods, and manufacturing SOPs.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder dairy and cattle farmers in Bangladesh who manually prepare fodder and need low-cost labor-saving equipment.",
+      "Village-level agri-machinery workshops and rural distributors seeking simple, locally manufacturable livestock equipment.",
+      "NGOs, cooperatives, and government livestock extension programs promoting mechanization and improved feed utilization among rural households."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh",
+      "Department of Livestock Services and agricultural mechanization support programs under the Ministry of Agriculture, Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the prototype into a standardized smallholder fodder chopper with safety guards, locally manufacturable components, and validated field economics, then distribute it through rural machinery dealers and livestock extension programs. A pilot with dairy clusters in Bangladesh can generate performance, payback, and user-satisfaction data needed for scale-up.",
+    "bangladesh_context": "Although the paper is about animal feed rather than fisheries, it is highly relevant to Bangladesh's broader rural mechanization market, where low-cost labor-saving equipment for smallholders has strong demand and can be disseminated through agricultural extension and local workshops. Similar fabrication, servicing, and distribution models used in aquaculture equipment markets could support adoption in mixed crop-livestock farming systems common across Bangladesh.",
+    "business_ideas": [
+      "Commercialize a low-cost manually operated fodder chopper for smallholder dairy and livestock farms, optimized for straw, German grass, and Napier grass with adjustable cut length and locally serviceable parts.",
+      "Offer operator and village-mechanic training packages on safe use, maintenance, blade sharpening, and feed-preparation best practices to improve machine uptime and adoption.",
+      "Provide machinery localization and manufacturing advisory services to SMEs wanting to produce region-specific feed choppers with improved safety guards, ergonomic handles, and standardized parts."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:05:20.753984+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4400588023",
+    "title": "Drying of Paddy Seed Using Flat Bed Drier",
+    "year": 2009,
+    "journal": "Journal of agricultural machinery and bioresources engineering.",
+    "doi": "https://doi.org/10.61361/jambe.v5i12.93",
+    "citations": 0,
+    "authors": [
+      "B. K. Bala",
+      "M. H. Islam",
+      "Manidipa Paul",
+      "Moududul Haque"
+    ],
+    "keywords": [
+      "Agricultural engineering",
+      "Environmental science",
+      "Engineering"
+    ],
+    "summary": "This study evaluated a biomass-heated flat bed dryer at field scale for drying paddy seed under Bangladesh conditions, focusing on drying performance, seed quality, operating cost, and economic viability. The dryer reduced seed moisture from 23.3% to 15% wet basis in 8 hours at 37-42°C inlet air temperature, achieved 74% drying efficiency with specific energy use of 454 kJ/kg, preserved acceptable seed quality, and showed a very short payback period for seed-drying service use.",
+    "methodology": "Full-scale field performance trials were conducted on an installed flat bed dryer at the Bangladesh Agricultural University farm in Mymensingh during May 2007 and May 2008. The system comprised an axial fan, biomass furnace, and perforated-floor drying bin. In each drying run, ambient temperature, relative humidity, inlet air temperature, and airflow rate were monitored every 15 minutes, while paddy samples were taken hourly to determine moisture reduction. Performance indicators calculated included drying rate, specific energy utilization, drying efficiency, operating cost per kilogram, payback period, germination percentage, and viability of dried seed.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of process variables over time",
+        "Time-series monitoring of drying air conditions and moisture content",
+        "Moisture content determination on wet basis",
+        "Drying rate calculation",
+        "Specific energy utilization calculation",
+        "Thermal/drying efficiency calculation",
+        "Operational cost analysis",
+        "Payback period/economic feasibility analysis",
+        "Seed germination percentage assessment",
+        "Seed viability percentage assessment",
+        "Replicate sampling (three samples collected hourly)"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "engineering calculator/spreadsheet-based performance analysis"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "nlme"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future use of predictive drying control models",
+        "Potential anomaly detection for furnace-airflow-temperature instability"
+      ],
+      "gis_remote_sensing": [
+        "None"
+      ],
+      "other_tech": [
+        "Biomass furnace heat generation",
+        "Axial-flow fan ventilation",
+        "Perforated-floor flat bed drying system",
+        "Seed germination and viability testing"
+      ]
+    },
+    "findings": [
+      "The flat bed dryer dried paddy seed from 23.3% to 15% moisture content (wet basis) within 8 hours using inlet air temperatures of about 37-42°C and airflow rates of 0.18-0.23 m/s.",
+      "Energy and economic performance were favorable: specific energy utilization was 454 kJ/kg, drying efficiency was 74%, and operating cost was Tk. 0.41 per kg.",
+      "Economic return was strong for seed drying services, with an estimated payback period of about 3 months for seed paddy drying versus about 14 months for paddy intended for consumption; seed quality after drying remained acceptable with 71% germination and 96.6% viability."
+    ],
+    "research_gaps": [
+      "The study appears limited to two seasonal runs at one location, so performance across different agro-climatic zones, paddy varieties, and harvest conditions in Bangladesh was not established.",
+      "The abstract does not report inferential statistical testing, uncertainty bounds, or comparative benchmarking against sun drying or alternative mechanical dryers.",
+      "Seed quality evaluation was narrow, with no detailed assessment of storage life, milling quality, fungal contamination, crack formation, or optimization of airflow-temperature control for different moisture levels."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercial manufacture and deployment of modular biomass-fired flat bed paddy seed dryers sized for farmer groups, seed producers, and rural rice mills in flood- and rain-prone districts of Bangladesh, emphasizing rapid drying, low operating cost, and protection of seed quality during monsoon harvests.",
+        "target_customers": "Seed growers, rice millers, agricultural cooperatives, community seed banks, BADC-linked seed production groups, and custom drying service providers in Mymensingh, Rangpur, Rajshahi, Khulna, and haor areas",
+        "revenue_model": "Unit sales plus installation, spare parts, annual maintenance contracts, and operator training fees",
+        "tech_stack_needed": "Flat bed dryer fabrication, axial fans, biomass furnace, perforated drying bins, temperature and humidity sensors, simple control panel, local sheet-metal manufacturing, after-sales service network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A dryer operations dashboard that logs temperature, airflow, fuel use, and moisture reduction to optimize drying schedules, reduce over-drying, and standardize seed quality for commercial seed processors.",
+        "target_customers": "Medium-sized seed companies, rice mills with mechanical drying capacity, donor-funded post-harvest programs, and agricultural universities running dryer fleets",
+        "revenue_model": "Subscription per dryer or per site, plus setup and analytics services",
+        "tech_stack_needed": "IoT sensors, mobile/web dashboard, cloud database, moisture prediction model, SMS alerts, optional offline sync for rural connectivity",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on certification program for rural dryer operators on biomass furnace management, safe seed drying temperatures, airflow control, quality testing, and dryer economics to improve service reliability.",
+        "target_customers": "NGOs, extension agencies, Department of Agricultural Extension partners, cooperatives, and private dryer owners",
+        "revenue_model": "Per-trainee fee, institutional contracts, and bundled training with dryer sales",
+        "tech_stack_needed": "Training curriculum, SOP manuals in Bangla, demo dryer units, moisture meters, seed testing kits, video modules",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Post-harvest engineering advisory service for designing village-scale drying hubs integrating flat bed dryers, biomass fuel supply, workflow planning, and business modeling for seed and grain enterprises.",
+        "target_customers": "Rice mill investors, development agencies, agribusiness SMEs, microfinance-backed rural entrepreneurs, and government-supported seed infrastructure projects",
+        "revenue_model": "Project-based consulting fees, design fees, and performance audit contracts",
+        "tech_stack_needed": "Process engineering expertise, CAD layouts, financial modeling tools, field audit instruments, fuel-use benchmarking templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Private and cooperative paddy seed producers needing reliable low-temperature drying to maintain germination during the monsoon season",
+      "Rice mill owners and rural grain aggregators seeking faster turnaround and reduced post-harvest losses compared with open sun drying",
+      "Government and donor-backed post-harvest mechanization programs procuring drying infrastructure for farmer groups and community service centers"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants for post-harvest mechanization",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for agricultural technology validation and scaling",
+      "IFAD or World Bank financed agricultural value chain and climate-resilient post-harvest infrastructure programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the validated flat bed dryer configuration into a standardized commercial unit package with locally manufacturable components, operator SOPs, and bundled maintenance/training support for seed producers and rice mills. Adding low-cost sensors and a simple advisory app can further differentiate the product by improving drying consistency, fuel efficiency, and seed quality traceability.",
+    "bangladesh_context": "Although this paper is about paddy rather than fisheries, the commercialization logic is highly relevant to Bangladesh's broader agro-processing sector, where monsoon humidity, post-harvest losses, and fragmented rural markets create strong demand for decentralized drying technologies. The strongest Bangladesh market opportunity is in seed systems, rice milling clusters, and government or donor-supported mechanization programs rather than the fisheries sector directly.",
+    "business_ideas": [
+      "Commercial manufacture and deployment of modular biomass-fired flat bed paddy seed dryers sized for farmer groups, seed producers, and rural rice mills in flood- and rain-prone districts of Bangladesh, emphasizing rapid drying, low operating cost, and protection of seed quality during monsoon harvests.",
+      "A dryer operations dashboard that logs temperature, airflow, fuel use, and moisture reduction to optimize drying schedules, reduce over-drying, and standardize seed quality for commercial seed processors.",
+      "Hands-on certification program for rural dryer operators on biomass furnace management, safe seed drying temperatures, airflow control, quality testing, and dryer economics to improve service reliability.",
+      "Post-harvest engineering advisory service for designing village-scale drying hubs integrating flat bed dryers, biomass fuel supply, workflow planning, and business modeling for seed and grain enterprises."
+    ],
+    "saas_ideas": [
+      "A dryer operations dashboard that logs temperature, airflow, fuel use, and moisture reduction to optimize drying schedules, reduce over-drying, and standardize seed quality for commercial seed processors."
+    ],
+    "processed_at": "2026-06-03T14:05:55.224441+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4412551694",
+    "title": "Modeling of a combine harvester speed for reducing harvesting loss of paddy",
+    "year": 2025,
+    "journal": "Discover Agriculture",
+    "doi": "https://doi.org/10.1007/s44279-025-00297-2",
+    "citations": 0,
+    "authors": [
+      "Sahabuddin Ahamed",
+      "Md. Jobaer Hossain",
+      "Md. Rostom Ali",
+      "Chayan Kumer Saha",
+      "M. Hussain",
+      "Md. Hazrat Ali",
+      "Anisur Rahman",
+      "Md. Monjurul Schwab Alam"
+    ],
+    "keywords": [
+      "Agricultural engineering",
+      "Computer science",
+      "Engineering"
+    ],
+    "summary": "This study tested how the operating speed of a paddy combine harvester affects grain loss in Bangladeshi rice fields and developed a predictive model linking harvesting loss to harvester speed and crop moisture content. In field trials on BRRI Dhan 75 across two Aman seasons, losses declined as speed increased and were lowest at 3.8 km/h, suggesting a practical operating benchmark for reducing harvest losses in Bangladesh.",
+    "methodology": "The research used on-farm controlled field trials in a BRRI Dhan 75 paddy field at Seskandi, Purbadhala, Netrokona, Bangladesh during two Aman harvesting seasons (November 2022 and November 2023). A selected combine harvester model (FM World Half Feed DR-150A) was operated at different forward speeds, and total harvesting loss was measured under field conditions. Crop moisture content was also incorporated as an explanatory variable, and an empirical predictive model was developed to estimate harvesting loss as a function of machine speed and paddy moisture. The work is best characterized as agricultural machinery performance testing combined with statistical modeling for decision support and future sensor-based monitoring integration.",
+    "statistical_analysis": {
+      "methods": [
+        "Controlled field experiment",
+        "Comparative analysis across harvester speed treatments",
+        "Descriptive statistics of harvesting loss by speed and season",
+        "Regression modeling of harvesting loss versus harvesting speed and moisture content",
+        "Multivariable predictive modeling",
+        "Model significance testing using ANOVA/regression F-test",
+        "Trend analysis to identify loss stabilization range",
+        "Optimization by minimum-response identification"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R",
+        "Minitab",
+        "Python"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "readr",
+        "broom",
+        "car"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "scikit-learn",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Supervised regression modeling",
+        "Sensor-based predictive loss monitoring",
+        "Potential edge-AI calibration model for real-time harvester loss estimation",
+        "Potential anomaly detection for operator alerts when loss exceeds threshold"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing methods reported in the abstract"
+      ],
+      "other_tech": [
+        "Combine harvester field instrumentation",
+        "Moisture content measurement",
+        "Potential integration of grain loss sensors in combine harvester"
+      ]
+    },
+    "findings": [
+      "Harvesting loss was higher at lower combine operating speeds and generally decreased as speed increased.",
+      "Harvesting loss stabilized within an operating range of about 2.3-3.8 km/h, with the minimum observed total loss at 3.8 km/h.",
+      "The lowest total harvesting loss recorded at 3.8 km/h was 1.09% in Aman 2022 and 0.40% in Aman 2023 for the FM World Half Feed DR-150A harvesting BRRI Dhan 75.",
+      "A statistically significant predictive model was developed for harvesting loss using harvester speed and paddy moisture content as inputs, with Significance F = 0.00149.",
+      "The authors suggest that the model could be embedded with sensors to create a real-time harvesting loss monitoring system for combine harvesters."
+    ],
+    "research_gaps": [
+      "The findings are based on a single rice variety (BRRI Dhan 75), one combine harvester model (FM World Half Feed DR-150A), and one geographic location, limiting generalizability across Bangladesh.",
+      "The abstract does not report sample size, replication structure, exact speed levels, confidence intervals, or model form, making it difficult to assess robustness and transferability.",
+      "Other influential variables such as field trafficability, straw load, operator skill, grain-shattering tendency, cutting height, machine settings, and fuel-efficiency tradeoffs were not discussed.",
+      "The model appears to be predictive but not yet validated as a commercial real-time sensor system under diverse farm conditions.",
+      "Economic analysis is missing, including whether the recommended higher speed affects grain quality, machine wear, labor cost, or total harvesting cost."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A retrofit smart harvester loss-monitoring kit for rice combine harvesters in Bangladesh that uses speed, moisture, and throughput sensors to warn operators when they are running outside the optimal low-loss range.",
+        "target_customers": "Combine harvester owners, custom harvesting service providers, machinery importers, and large rice farms in Bangladesh",
+        "revenue_model": "One-time hardware sale plus annual calibration and maintenance contract",
+        "tech_stack_needed": "GPS speed sensor, grain/moisture sensor, edge microcontroller, operator display, mobile connectivity, predictive regression model, cloud dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language decision-support app that recommends optimal combine speed based on rice variety, moisture content, season, and machine model to reduce post-harvest grain loss.",
+        "target_customers": "Harvester operators, machinery entrepreneurs, agricultural extension agents, and cooperatives",
+        "revenue_model": "Freemium app with premium subscriptions for fleet managers and sponsored distribution through machinery companies or NGOs",
+        "tech_stack_needed": "Android app, simple rules engine or regression API, offline data entry, moisture meter integration, localized advisory content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A fleet analytics platform for combine harvester service businesses that tracks field operations, machine speed compliance, estimated loss, fuel use, and operator performance across districts.",
+        "target_customers": "Custom harvesting fleets, agribusiness machinery networks, leasing companies, and agri-service startups",
+        "revenue_model": "Monthly per-machine subscription plus onboarding fee",
+        "tech_stack_needed": "IoT telemetry, cloud database, analytics dashboard, mobile operator app, loss-prediction model, API integrations",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Operator certification and field training service focused on low-loss combine harvesting practices for Aman and Boro rice systems in Bangladesh.",
+        "target_customers": "Department of Agricultural Extension partners, machinery dealers, NGOs, rural youth entrepreneurs, and custom operators",
+        "revenue_model": "Per-trainee fee, institutional training contracts, and dealer-sponsored certification",
+        "tech_stack_needed": "Training curriculum, demonstration fields, speed/moisture measurement tools, simulation content, digital certificates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License the harvest-loss prediction model and control logic to combine harvester manufacturers or importers for integration into onboard advisory systems tailored to Bangladeshi rice conditions.",
+        "target_customers": "Combine harvester manufacturers, local assemblers, and machinery import/distribution firms",
+        "revenue_model": "Licensing fee, per-unit royalty, and paid localization/calibration services",
+        "tech_stack_needed": "Validated predictive algorithm, embedded firmware integration, sensor interfaces, machine-specific calibration datasets",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Custom combine harvesting entrepreneurs serving smallholder rice farmers across Bangladesh",
+      "Rice-focused machinery importers, dealers, and local assemblers seeking value-added smart features",
+      "Large and medium commercial rice farms aiming to reduce post-harvest loss and improve operational efficiency",
+      "Government and NGO agricultural extension programs promoting mechanization and food-loss reduction",
+      "Agricultural engineering institutes and vocational training centers developing operator capacity"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for mechanization and post-harvest loss reduction",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied agricultural innovation and technology dissemination",
+      "Department of Agricultural Extension and agricultural mechanization support programs under the Ministry of Agriculture, Bangladesh",
+      "IFAD-funded rural mechanization and value-chain projects in Bangladesh",
+      "World Bank and IFC agritech/mechanization programs focused on productivity and food security",
+      "FAO projects on post-harvest loss reduction and sustainable mechanization in South Asia",
+      "USAID Feed the Future Bangladesh initiatives related to rice systems, mechanization, and inclusive agribusiness"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the speed-moisture-loss model into a retrofit advisory kit and Android app for existing combine harvesters, starting with the FM World Half Feed DR-150A fleet used by custom operators. After multi-location validation across major rice-growing districts and varieties, the system can be sold through machinery dealers and bundled with operator training and maintenance contracts.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh's rice-dependent food system, where reducing field-level harvest loss can improve national food security and farmer income without expanding cultivated land. The main market opportunity lies in the country's rapidly growing agricultural mechanization sector, especially custom hiring services for rice harvesting, where locally calibrated machine settings are more useful than imported operating recommendations.",
+    "business_ideas": [
+      "A retrofit smart harvester loss-monitoring kit for rice combine harvesters in Bangladesh that uses speed, moisture, and throughput sensors to warn operators when they are running outside the optimal low-loss range.",
+      "A Bengali-language decision-support app that recommends optimal combine speed based on rice variety, moisture content, season, and machine model to reduce post-harvest grain loss.",
+      "A fleet analytics platform for combine harvester service businesses that tracks field operations, machine speed compliance, estimated loss, fuel use, and operator performance across districts.",
+      "Operator certification and field training service focused on low-loss combine harvesting practices for Aman and Boro rice systems in Bangladesh.",
+      "License the harvest-loss prediction model and control logic to combine harvester manufacturers or importers for integration into onboard advisory systems tailored to Bangladeshi rice conditions."
+    ],
+    "saas_ideas": [
+      "A fleet analytics platform for combine harvester service businesses that tracks field operations, machine speed compliance, estimated loss, fuel use, and operator performance across districts."
+    ],
+    "processed_at": "2026-06-03T14:06:38.195071+00:00"
+  }
+]

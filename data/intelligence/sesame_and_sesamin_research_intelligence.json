@@ -1,0 +1,1663 @@
+[
+  {
+    "id": "https://openalex.org/W3196294473",
+    "title": "Evolution of improved varieties of sesame through induced mutations",
+    "year": 2001,
+    "journal": "",
+    "doi": null,
+    "citations": 5,
+    "authors": [
+      "Ata-Ur Rahman",
+      "Mishan Das"
+    ],
+    "keywords": [
+      "Biology",
+      "Genetics",
+      "Biotechnology"
+    ],
+    "summary": "This research likely focused on developing improved sesame varieties by using induced mutation techniques to create new genetic variation for plant breeding. The expected outcome was the identification of mutant lines with desirable agronomic traits such as higher yield, earlier maturity, improved capsule characteristics, or better adaptation, which could then be advanced into breeding programs.",
+    "methodology": "Based on the title, the study most likely used mutation breeding: sesame seeds or propagules were exposed to induced mutagens, then planted and screened across successive generations to identify stable, improved phenotypes. The work likely involved field or plot-level agronomic evaluation, phenotypic selection, and comparative assessment of mutant lines against existing sesame varieties.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "induced mutations"
+      ]
+    },
+    "findings": [
+      "Induced mutation was likely effective in generating useful genetic variability in sesame for varietal improvement.",
+      "The study likely identified one or more mutant lines with superior agronomic performance compared with baseline material.",
+      "Mutation breeding was likely presented as a practical route for improving sesame where natural variation or conventional breeding options were limited."
+    ],
+    "research_gaps": [
+      "The title does not indicate which mutagen types, treatment doses, or mutation protocols were used, limiting reproducibility and commercial translation.",
+      "There is no explicit evidence of multi-location field validation, trait stability testing, or farmer-level performance assessment.",
+      "The work likely predates widespread molecular marker use, so the genetic basis of improved traits and risks of linked undesirable mutations may remain unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial release and seed multiplication of improved mutant sesame varieties targeted at smallholder oilseed farmers seeking higher yield, earlier maturity, or improved stress tolerance.",
+        "target_customers": "Smallholder sesame farmers, seed companies, public agricultural extension systems, and contract oilseed aggregators in South Asia",
+        "revenue_model": "Certified seed sales through seasonal distribution networks, breeder-to-foundation seed licensing, and royalty arrangements with seed companies",
+        "tech_stack_needed": "Mutation-bred germplasm, field testing network, seed production and certification system, varietal registration pipeline, and agronomic extension materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License elite mutant sesame lines to regional seed producers for localized varietal development and branded seed portfolios.",
+        "target_customers": "Private seed firms, public breeding institutes, and agricultural development programs in sesame-growing regions",
+        "revenue_model": "Upfront licensing fees, milestone payments for varietal release, and ongoing royalties on seed sales",
+        "tech_stack_needed": "Protected breeding lines, trait evaluation datasets, DUS testing support, and licensing/contracts infrastructure",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop a sesame mutation-breeding toolkit combining treated germplasm populations, trait-screening protocols, and breeder training for oilseed improvement programs.",
+        "target_customers": "Agricultural universities, crop research institutes, and government breeding stations",
+        "revenue_model": "Toolkit sales, training fees, collaborative breeding contracts, and donor-funded research support",
+        "tech_stack_needed": "Mutation populations, field phenotyping protocols, seed handling systems, and breeder training modules",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame farmers in drought-prone and rainfed production zones who need stable, higher-yielding varieties",
+      "Regional seed companies looking to expand oilseed portfolios with differentiated sesame cultivars",
+      "Public-sector crop breeding and extension agencies responsible for varietal dissemination and oilseed productivity improvement"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to identify the best-performing mutant sesame lines, validate them through multi-location trials, and move them into national varietal release and certified seed multiplication. Commercial viability depends on converting the breeding output into a reliable seed product supported by extension advice and market linkage to edible oil or export value chains.",
+    "bangladesh_context": "Bangladesh has strong relevance because sesame is an important oilseed crop for smallholders, especially in marginal and coastal or rainfed areas where improved varieties can raise income and domestic edible oil supply. Mutation-derived sesame varieties could fit Bangladesh's need for short-duration, climate-resilient crops if validated through BARI or related national seed and varietal approval systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:48.032705+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4366588665",
+    "title": "Microsatellite marker assisted molecular and morpho-physiological genetic diversity assessment in 38 genotypes of sesame (Sesamum indicum L.)",
+    "year": 2023,
+    "journal": "Journal of Phytology",
+    "doi": "https://doi.org/10.25081/jp.2023.v15.7902",
+    "citations": 2,
+    "authors": [
+      "Reza Mohammad Emon",
+      "Md. Nazmus Sakib",
+      "Mst. K. Khatun",
+      "Md. Abdul Malek",
+      "Md. Sabibul Haque",
+      "Md. Amirul Alam"
+    ],
+    "keywords": [
+      "Sesamum",
+      "UPGMA",
+      "Biology",
+      "Genetic diversity",
+      "Microsatellite",
+      "Genotype",
+      "Locus (genetics)",
+      "Heritability",
+      "Allele",
+      "Genetic variation",
+      "Molecular marker",
+      "Horticulture",
+      "Veterinary medicine",
+      "Genetics",
+      "Botany",
+      "Gene",
+      "Population"
+    ],
+    "summary": "This study assessed genetic diversity among 38 sesame genotypes using both morpho-physiological traits and microsatellite-based molecular markers to identify promising breeding materials. The researchers found substantial variation in key yield-related traits, high heritability for capsule number per plant, and clear molecular differentiation across genotypes, indicating strong potential for selecting diverse parents to develop higher-yielding sesame varieties.",
+    "methodology": "The research used a combined phenotypic and molecular characterization design on 38 sesame genotypes. Morpho-physiological traits such as plant height, maturity, capsules per plant, and seeds per capsule were evaluated to quantify agronomic variation, correlation, and heritability. For molecular analysis, microsatellite/SSR marker screening was conducted, with 7 microsatellite markers and 5 polymorphic SSR primers selected for genotyping. Genetic relationships among genotypes were then analyzed through allele scoring, polymorphism information content estimation, similarity coefficient calculation, and cluster analysis using UPGMA.",
+    "statistical_analysis": {
+      "methods": [
+        "correlation",
+        "heritability",
+        "polymorphism information content (PIC)",
+        "UPGMA clustering",
+        "coefficient of similarity"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "microsatellite markers",
+        "SSR primers"
+      ]
+    },
+    "findings": [
+      "The 38 sesame genotypes showed significant variation in important agronomic traits, especially plant height, maturity, capsules per plant, and seeds per capsule.",
+      "Number of capsules per plant was positively correlated with seeds per capsule and had the highest heritability at 98.67%, making it a strong selection trait for breeding.",
+      "Molecular analysis identified 19 alleles across polymorphic SSR loci, with PIC values from 0.3201 to 0.5934 and UPGMA similarity coefficients from 0.29 to 1.00, confirming broad genetic diversity among the genotypes."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate whether the 38 genotypes were evaluated across multiple environments or seasons, limiting inference on genotype-by-environment stability.",
+      "Only a small marker set was used for molecular characterization, so genome-wide diversity and marker-trait associations remain unresolved.",
+      "The study identifies diverse genotypes and promising clusters but does not validate whether these materials produce superior hybrid combinations or improved released varieties in breeding programs."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A sesame breeding decision-support kit combining SSR marker panels and trait-based selection protocols to help breeders identify genetically diverse parent lines with high capsule number and yield potential.",
+        "target_customers": "Public agricultural research institutes, university plant breeding programs, seed companies, and oilseed crop improvement labs in South Asia",
+        "revenue_model": "Per-kit sales for genotyping panels, recurring revenue from sample testing services, and annual licensing for breeder decision-support databases",
+        "tech_stack_needed": "SSR genotyping workflow, PCR and fragment analysis lab setup, allele-scoring database, clustering and trait-analysis software, breeder-facing reporting dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Breeding analytics service for sesame improvement programs that integrates field trait data and molecular diversity profiles to recommend parent selection and crossing strategies.",
+        "target_customers": "National seed boards, private seed firms, agricultural NGOs, and donor-funded crop improvement projects",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and paid breeding pipeline audits",
+        "tech_stack_needed": "Trait data management platform, statistical analysis workflow, SSR genotyping partnerships, data visualization tools, breeder recommendation engine",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensing genetically diverse, high-performing sesame parental lines or derived breeding populations selected from clusters with superior capsule and seed traits.",
+        "target_customers": "Sesame seed companies, regional varietal developers, contract seed producers, and government breeding agencies",
+        "revenue_model": "Licensing fees, royalties on seed sales, and co-development agreements",
+        "tech_stack_needed": "Breeding nursery infrastructure, marker-assisted selection workflow, seed multiplication system, varietal performance validation trials",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Sesame breeding programs in public agricultural universities and national research institutes",
+      "Private oilseed seed companies developing improved sesame varieties for yield and uniformity",
+      "Development organizations and agricultural extension projects promoting improved oilseed productivity among smallholder farmers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest path is to convert the validated SSR-marker and trait-selection approach into a breeder service or parent-selection kit that identifies high-diversity, high-capsule sesame lines for crossing. After multi-location validation, the most promising parental combinations can feed into commercial variety development and seed licensing.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, where sesame is an important oilseed crop and yield improvement is needed for smallholder profitability and edible oil supply. Marker-assisted parent selection could support Bangladesh Agricultural Research Institute-linked breeding efforts, local seed companies, and climate-resilient variety development for diverse agroecological zones.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:48.442528+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4406083373",
+    "title": "Evaluation of different sesame varieties cultivated under saline conditions in the southwestern coastal region of Bangladesh",
+    "year": 2025,
+    "journal": "Crop Design",
+    "doi": "https://doi.org/10.1016/j.cropd.2024.100093",
+    "citations": 7,
+    "authors": [
+      "Md Shihab Uddine Khan",
+      "Md. Moshiur Rahman",
+      "A. Basak",
+      "Prodipto Bishnu Angon",
+      "Sadia Afroz Ritu",
+      "M. Humayon Kobir",
+      "Md Riazul Islam"
+    ],
+    "keywords": [
+      "Geography",
+      "Biology",
+      "Saline",
+      "Saline water",
+      "Biotechnology",
+      "Salinity",
+      "Ecology"
+    ],
+    "summary": "This study evaluated seven sesame varieties under saline field conditions in Satkhira, southwestern coastal Bangladesh, to identify which variety performs best during the Kharif-1 season. Among the tested lines, the local variety Lal Til produced the highest seed yield under salinity, indicating strong adaptation and potential value both for direct cultivation and as breeding material for salt-tolerant sesame improvement.",
+    "methodology": "A field experiment was conducted during the Kharif-1 season of 2022 at the BINA substation farm in Satkhira under saline conditions. Seven sesame varieties were tested: four BINA varieties (Binatil-1, Binatil-2, Binatil-3, Binatil-4), two BARI varieties (BARI Til-3, BARI Til-4), and one local variety (Lal Til, Batiaghata local). The study used a randomized complete block design with three replications. Agronomic traits measured included plant height, number of branches per plant, number of capsules per plant, number of seeds per capsule, and seed yield to compare varietal performance under salinity stress.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized complete block design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Lal Til achieved the highest seed yield under saline conditions, reaching 1.25 ha -1, while Binatil-1 had the lowest yield.",
+      "BARI Til-3 produced the tallest plants (92.00 cm), indicating strong vegetative growth, but it was not the top yielder.",
+      "Varietal responses differed by trait: BARI Til-4 had the most branches per plant, Binatil-3 had the most capsules per plant, and Lal Til had the highest number of seeds per capsule, suggesting different mechanisms of adaptation to salinity."
+    ],
+    "research_gaps": [
+      "The experiment was conducted in a single location and single season, so varietal stability across years, salinity gradients, and coastal agroecological zones remains unverified.",
+      "The abstract does not report statistical significance levels, variance estimates, or salinity measurements, limiting interpretation of how robust the varietal differences are.",
+      "The study identifies a high-performing local variety but does not investigate physiological, genetic, or seed quality traits needed for breeding, scaling, and product development."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial seed multiplication and branded distribution of Lal Til as a salt-tolerant sesame variety for farmers in saline coastal belts of Bangladesh, positioned as a higher-yielding option for underproductive Kharif-1 land.",
+        "target_customers": "Smallholder farmers in Satkhira, Khulna, Bagerhat, and other saline-prone coastal districts; local agri-input dealers; NGO-led climate adaptation programs",
+        "revenue_model": "Certified seed sales through dealer networks, contract seed production, and institutional bulk sales to development projects",
+        "tech_stack_needed": "Seed multiplication system, varietal purity testing, field demonstration plots, packaging and traceability, agronomic advisory materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Salinity-resilient cropping advisory service that helps coastal farmers and agricultural programs select sesame varieties and crop management packages suited to specific saline field conditions.",
+        "target_customers": "NGOs, agricultural extension programs, climate resilience projects, and commercial farming groups in coastal Bangladesh",
+        "revenue_model": "Consulting fees, training contracts, and seasonal advisory service retainers",
+        "tech_stack_needed": "Field agronomy protocols, salinity assessment tools, farmer training modules, demonstration trial data, simple decision-support interface",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensing or co-development of locally adapted sesame breeding lines using Lal Til as parental material to seed companies and public breeding programs focused on salt tolerance.",
+        "target_customers": "Bangladesh seed companies, public agricultural research institutes, and regional breeding programs in saline-prone South Asia",
+        "revenue_model": "Licensing fees, co-development agreements, and royalties on released varieties",
+        "tech_stack_needed": "Breeding pipeline, germplasm characterization, controlled crossing program, multi-location trials, seed registration support",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder crop farmers in the saline coastal districts of southwestern Bangladesh seeking profitable Kharif-1 crop options",
+      "Public and private seed producers looking for locally adapted sesame varieties for coastal market segments",
+      "Agricultural extension agencies, NGOs, and climate adaptation projects promoting salinity-resilient cropping systems"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest pathway is to validate Lal Til in additional saline coastal locations, multiply breeder/foundation seed, and launch it as a branded salt-tolerant sesame seed product for coastal farmers. In parallel, Lal Til can be incorporated into a structured breeding program to develop improved commercial varieties with higher and more stable yield under salinity.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh's coastal agriculture, where salinity in districts such as Satkhira suppresses cropping intensity and farm income. A salt-tolerant sesame seed product fits national needs for climate-resilient crop diversification and could create a practical market opportunity in underutilized saline lands.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:48.497668+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4403040792",
+    "title": "Effect of row spacing on yield performance of sesame mutants",
+    "year": 2024,
+    "journal": "Bangladesh Journal of Nuclear Agriculture",
+    "doi": "https://doi.org/10.3329/bjnag.v38i1.76572",
+    "citations": 0,
+    "authors": [
+      "Mohammad Sohidul Islam",
+      "MM Rahman",
+      "Tania Sarmin",
+      "Mohammad I. Ali",
+      "Md. Sahadat Hossain",
+      "S M A Chowdhury"
+    ],
+    "keywords": [
+      "Yield (engineering)",
+      "Mutant",
+      "Mathematics",
+      "Statistics",
+      "Biology",
+      "Materials science",
+      "Genetics",
+      "Composite material",
+      "Gene"
+    ],
+    "summary": "This study evaluated how different row spacings affect the yield performance of three advanced sesame mutants and one check variety across two BINA substation farms in Bangladesh. It found that SM-002 had the highest overall seed yield among genotypes, 25 cm row spacing gave the best overall yield, and Chapainawabganj outperformed Ishwardi, with some genotype-specific spacing responses.",
+    "methodology": "A field experiment was conducted in 2019 at two locations, BINA substation farms at Ishwardi and Chapainawabganj. Three advanced sesame mutants (SM-001, SM-002, SM-003) and one check variety (Binatil-2) were evaluated under four row spacing treatments (20 cm, 25 cm, 30 cm, and 35 cm). The trial was laid out in a randomized complete block design (RCBD) with three replications, and yield and yield-contributing characters were compared across genotype, spacing, location, and their interactions.",
+    "statistical_analysis": {
+      "methods": [
+        "RCBD"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Among the tested sesame lines, SM-002 produced the highest overall seed yield at 1.07 t ha-1, followed closely by the check variety Binatil-2 at 1.05 t ha-1.",
+      "Among row spacing treatments, 25 cm produced the highest seed yield at 1.11 t ha-1, followed by 30 cm at 1.02 t ha-1, with the two in the same statistical rank.",
+      "Location and interaction effects were important: Chapainawabganj performed better than Ishwardi, SM-002 reached 1.14 t ha-1 at 25 cm in Chapainawabganj, and SM-003 achieved the maximum reported yield of 1.19 t ha-1 at 30 cm in Chapainawabganj."
+    ],
+    "research_gaps": [
+      "The experiment covered only two locations and one growing year, limiting inference about seasonal stability and broader agroecological adaptability of the mutants.",
+      "The abstract reports yield and yield-contributing characters but does not include economic analysis, so the profit-optimal row spacing for farmers remains unclear.",
+      "Management factors beyond row spacing, such as fertilizer regime, irrigation, pest pressure, and mechanization compatibility, were not evaluated in combination with genotype performance."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial seed multiplication and release pipeline for high-performing sesame mutant lines, especially SM-002, bundled with location-specific spacing recommendations such as 25 cm spacing for higher yield performance. The value proposition is improved farmer productivity through better genetics plus optimized agronomic guidance.",
+        "target_customers": "Sesame farmers in drought-prone and oilseed-growing regions of Bangladesh, seed companies, agricultural input dealers, and public extension programs",
+        "revenue_model": "Certified seed sales through distributors and contract growers, plus premium pricing for agronomy-guided seed packages",
+        "tech_stack_needed": "Breeder and foundation seed production system, field validation plots, seed processing and packaging, printed or mobile agronomy guides, dealer network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farmer training and extension package on optimal sesame plant geometry by genotype and district, translating trial findings into practical recommendations for row spacing and varietal selection. The value proposition is low-cost yield improvement without major input increases.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer cooperatives, and sesame growers in western Bangladesh",
+        "revenue_model": "Training contracts, extension program fees, donor-funded delivery, and paid demonstration plot services",
+        "tech_stack_needed": "Training curriculum, demonstration plots, mobile advisory content, local-language agronomy materials, field staff network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A district-level agronomic recommendation service that combines variety performance and row spacing trial data to produce simple location-specific sesame management advisories for seed suppliers and extension teams. The value proposition is reducing trial-and-error in varietal placement and spacing decisions.",
+        "target_customers": "Seed companies, agri-advisory firms, agricultural NGOs, and government extension agencies in Bangladesh",
+        "revenue_model": "Annual data subscription, institutional licensing, and customized advisory reports",
+        "tech_stack_needed": "Agronomic trial database, rules-based recommendation engine, mobile/web dashboard, geo-tagged district profiles",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame farmers in Chapainawabganj, Ishwardi, and similar oilseed-producing areas of Bangladesh seeking higher yield from improved spacing and varietal choice",
+      "Bangladeshi public and private seed producers looking to commercialize higher-performing sesame mutant lines such as SM-002 and SM-003",
+      "Agricultural extension agencies, NGOs, and development programs delivering crop management recommendations to oilseed farmers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to validate SM-002 and SM-003 across more districts and seasons, then commercialize them as certified sesame seed with a simple spacing recommendation package, especially emphasizing 25 cm and location-specific adjustments. This can be turned into a seed-plus-advisory product sold through seed dealers and extension partnerships in Bangladesh.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because sesame is an important oilseed crop and modest agronomic optimization like row spacing can raise productivity without expensive new inputs. Location-specific recommendations are especially valuable in Bangladesh's diverse agroecological zones, where extension-backed seed and spacing packages could improve farmer income and domestic edible oil production.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:49.978844+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4405951602",
+    "title": "Mutation Breeding for Genetic Improvement and the Development of High Yielding Mutant Variety of Sesame (Binatil-3)",
+    "year": 2024,
+    "journal": "Journal of Advances in Biology & Biotechnology",
+    "doi": "https://doi.org/10.9734/jabb/2024/v27i121823",
+    "citations": 1,
+    "authors": [
+      "Mst. Khadija Khatun",
+      "Md. Abdul Malek",
+      "Reza Mohammad Emon",
+      "Md. Saikat Hossain Bhuiyan",
+      "Shahinur Islam"
+    ],
+    "keywords": [
+      "Mutation",
+      "Mutant",
+      "Biology",
+      "Genetics",
+      "Biotechnology",
+      "Variety (cybernetics)",
+      "Mutation breeding",
+      "Gene",
+      "Mathematics",
+      "Statistics"
+    ],
+    "summary": "This research aimed to improve sesame through gamma ray-induced mutation breeding using the popular variety Binatil-1 as the parent material. Across multi-year field selection and multi-location evaluation in Bangladesh, the mutant SM-10-04 showed superior yield and desirable agronomic traits, leading to its official registration as the commercial variety Binatil-3.",
+    "methodology": "Creamy seed-coat seeds of the sesame variety Binatil-1 were irradiated with gamma rays to induce genetic variability. Field-based selection was carried out at the BINA headquarters farm in Mymensingh from 2002 to 2007, where 47 mutants were initially selected based on seed yield per plant and other agronomic traits. The best-performing mutant, SM-10-04 derived from a 500 Gy treatment, was then evaluated in multi-location trials during the March-May (Kharif-I) season across different sesame-growing areas of Bangladesh. The study also assessed reactions to major disease and insect-pest infestations before submission to the National Seed Board for variety registration.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "gamma rays",
+        "500Gy irradiation"
+      ]
+    },
+    "findings": [
+      "Gamma ray-induced mutation generated useful genetic variability in sesame for earliness, yield, branching habit, and seed coat color.",
+      "Among 47 initially selected mutants, SM-10-04, derived from Binatil-1 with 500 Gy gamma irradiation, was superior to both other mutants and the parent variety.",
+      "The superior mutant was validated across sesame-growing regions of Bangladesh and officially registered by the National Seed Board as Binatil-3 for commercial cultivation."
+    ],
+    "research_gaps": [
+      "The abstract does not report quantified yield advantage, stability metrics, or effect sizes for Binatil-3 relative to Binatil-1 and competing varieties.",
+      "No molecular or genomic characterization is provided to identify the mutations responsible for the improved agronomic traits.",
+      "The study mentions disease and insect-pest reactions but does not provide detailed resistance levels, screening protocols, or long-term performance under diverse agroecological stresses."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial seed production and distribution of Binatil-3 as a high-yielding sesame variety for Bangladeshi farmers, positioned for improved edible oil supply and wider sesame cultivation in Kharif-I season.",
+        "target_customers": "Sesame farmers in Bangladesh, seed dealers, contract growers, and public-private agricultural input distributors",
+        "revenue_model": "Certified seed sales through public and private distribution channels, licensing of breeder/foundation seed multiplication, and seasonal dealer margins",
+        "tech_stack_needed": "Breeder and foundation seed system, seed processing and packaging, field quality assurance, varietal purity testing, and extension materials for agronomic recommendations",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License Binatil-3 germplasm and mutation-breeding know-how to regional seed companies and breeding programs for localized multiplication and trait introgression into new sesame lines.",
+        "target_customers": "Bangladeshi seed companies, public agricultural research institutes, and regional sesame breeding programs in South Asia",
+        "revenue_model": "Upfront licensing fees, royalty on seed sales, and breeder material access agreements",
+        "tech_stack_needed": "Seed IP management, germplasm maintenance, DUS-style varietal identity protocols, and breeder seed supply chain",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Mutation breeding advisory and field-evaluation service for oilseed crop improvement, helping research institutes and seed firms design irradiation, selection, and multi-location validation pipelines.",
+        "target_customers": "Agricultural research institutes, universities, seed companies, and government crop improvement programs in Bangladesh",
+        "revenue_model": "Project-based consulting fees, training contracts, and technical service retainers",
+        "tech_stack_needed": "Irradiation access, field trial design capability, trait scoring protocols, pest and disease screening workflows, and seed performance databases",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale sesame farmers in Bangladesh seeking higher-yielding Kharif-I varieties",
+      "Seed companies and agro-input distributors looking for commercially viable improved oilseed varieties",
+      "Government and public agricultural institutions focused on edible oil deficit reduction and crop diversification"
+    ],
+    "funding_opportunities": [
+      "BINA",
+      "National Seed Board (NSB) of Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct pathway is certified seed commercialization of Binatil-3 through breeder, foundation, and farmer-seed multiplication supported by demonstration plots in sesame-growing districts. A second near-term path is licensing the variety and associated mutation-breeding pipeline to seed firms and public breeding programs to expand market reach and develop next-generation sesame lines.",
+    "bangladesh_context": "The work is highly relevant to Bangladesh because it addresses domestic demand for edible oil and supports expansion of sesame cultivation with a nationally registered improved variety. Its registration by the National Seed Board strengthens regulatory legitimacy and creates a practical route for public-sector seed dissemination and private-sector multiplication in Bangladesh's oilseed market.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:50.700257+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4389140443",
+    "title": "Effects of Vermicompost and Inorganic Fertilizers on Growth and Yield of Sesame",
+    "year": 2023,
+    "journal": "Asian Journal of Advances in Agricultural Research",
+    "doi": "https://doi.org/10.9734/ajaar/2023/v23i4475",
+    "citations": 1,
+    "authors": [
+      "Kamrun Nahar",
+      "Md. Azizul Haque",
+      "Md. Khan Jahan Ali",
+      "Sharmin Ara Jannat"
+    ],
+    "keywords": [
+      "Vermicompost",
+      "Ton",
+      "Fertilizer",
+      "Yield (engineering)",
+      "Manure",
+      "Agronomy",
+      "Field experiment",
+      "Mathematics",
+      "Animal science",
+      "Chemistry",
+      "Horticulture",
+      "Nutrient",
+      "Biology"
+    ],
+    "summary": "This field study evaluated whether combining vermicompost with reduced inorganic fertilizer could improve sesame growth and yield compared with either no inputs, full chemical fertilizer, or vermicompost alone. The key finding was that the integrated treatment of 50% chemical fertilizer plus 2.5 t/ha vermicompost produced the highest seed yield, suggesting sesame production can be increased while reducing chemical fertilizer use.",
+    "methodology": "A field experiment was conducted during 2021-2022 at the BINA substation farm in Ishwardi, Pabna, Bangladesh. The study compared five fertilizer treatments: native soil fertility control, 100% chemical fertilizers, vermicompost alone at 5 t/ha, 50% chemical fertilizers plus 2.5 t/ha vermicompost, and 70% chemical fertilizers plus 1.5 t/ha vermicompost. Growth, yield, and yield-contributing traits of sesame were measured across treatments to assess the combined effects of organic and inorganic nutrient management.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Sesame growth, yield, and yield-contributing characters were significantly affected by fertilizer treatment.",
+      "The best-performing treatment was 50% chemical fertilizer plus 2.5 t/ha vermicompost, which gave the highest seed yield.",
+      "The no-fertilizer, no-manure control produced the lowest seed yield, indicating strong yield response to nutrient management."
+    ],
+    "research_gaps": [
+      "The abstract does not report the statistical methods, replication structure, plot size, or effect sizes, limiting assessment of result robustness and scalability.",
+      "Economic analysis is missing, so it is unclear whether the higher-yield integrated treatment is the most profitable option after accounting for vermicompost cost, labor, and input availability.",
+      "The study appears to be from a single location and season window, leaving uncertainty about performance across different soils, agroecological zones, and weather conditions in Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop and market an integrated sesame nutrient package consisting of calibrated vermicompost plus reduced-rate inorganic fertilizer recommendations tailored to sesame growers, positioning it as a higher-yield, lower-chemical input production package.",
+        "target_customers": "Sesame farmers in Bangladesh, especially growers in Pabna and other oilseed-producing districts; agricultural input dealers; contract farming programs",
+        "revenue_model": "Product sale through bundled input packs and dealer distribution margins",
+        "tech_stack_needed": "Vermicompost production or sourcing, fertilizer blending/packaging, dosage guidelines, printed decision charts, field demonstration network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer agronomy advisory services to NGOs, extension agencies, and commercial farms on integrated nutrient management for sesame using vermicompost-chemical fertilizer combinations validated by field trials.",
+        "target_customers": "Department of Agricultural Extension-linked programs, NGOs promoting sustainable agriculture, commercial sesame farms, seed companies",
+        "revenue_model": "Consulting fee, training contracts, and seasonal advisory retainers",
+        "tech_stack_needed": "Field protocol library, agronomic recommendation database, training materials, demo plot monitoring tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer training program on producing or sourcing quality vermicompost and applying optimized integrated fertilizer schedules for sesame to improve yield while reducing chemical dependence.",
+        "target_customers": "Farmer cooperatives, local extension offices, rural development projects, women's producer groups",
+        "revenue_model": "Per-training fees, institutional sponsorships, and certification fees",
+        "tech_stack_needed": "Curriculum, demonstration plots, vermicompost quality check protocols, extension leaflets, mobile follow-up messaging",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a crop nutrient recommendation platform for oilseed farmers that suggests integrated vermicompost and fertilizer doses for sesame based on soil condition, target yield, and local input availability.",
+        "target_customers": "Agri-input retailers, digital agriculture startups, extension providers, medium-scale sesame farmers",
+        "revenue_model": "Subscription from retailers and advisory organizations, freemium farmer access, enterprise licensing",
+        "tech_stack_needed": "Rule-based recommendation engine, soil and crop input database, mobile/web dashboard, local language interface, analytics backend",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Sesame farmers in Bangladesh seeking higher yield with lower chemical fertilizer use",
+      "Agricultural input retailers and distributors selling organic amendments and blended fertilizer solutions",
+      "Government and NGO agricultural extension programs promoting sustainable nutrient management in oilseed crops"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the validated T4 treatment into a standardized sesame input package and agronomy protocol, then pilot it through local dealers and demonstration plots in sesame-growing districts. If field economics remain favorable across locations, the package can scale as a branded integrated nutrient management product supported by training and advisory services.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because it was conducted in Pabna under local farming conditions and addresses the national need to raise oilseed productivity while reducing overreliance on chemical fertilizers. For Bangladesh's input market and extension system, integrated vermicompost-fertilizer packages could fit well with sustainable intensification goals and smallholder-friendly nutrient management programs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:50.755670+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3013761000",
+    "title": "Varietal Response of Sesame to Different Weed Management",
+    "year": 2020,
+    "journal": "Fundamental and applied agriculture",
+    "doi": "https://doi.org/10.5455/faa.80257",
+    "citations": 2,
+    "authors": [
+      "Md. Shoyeb Hossain",
+      "Afrina Rahman",
+      "Muhammad Salim",
+      "Mozammel Hoque",
+      "Ahmed Khairul Hasan"
+    ],
+    "keywords": [
+      "Weed",
+      "Weed control",
+      "Agronomy",
+      "Biology"
+    ],
+    "summary": "This study evaluated how different weed management practices affect the performance of three sesame varieties under field conditions at Bangladesh Agricultural University. It found that both variety and weed control significantly influenced weed pressure and yield, with BARI Til-4 performing best overall and BARI Til-4 combined with two hand weedings at 15 and 30 days after sowing offering a near-optimal, practical yield strategy.",
+    "methodology": "A field experiment was conducted from February to May 2019 at the Agronomy Field Laboratory of Bangladesh Agricultural University. The study used a two-factor varietal and weed-management trial comparing three sesame varieties (Binatil-2, BARI Til-3, BARI Til-4) and five weed management treatments (no weeding, one hand weeding at 15 DAS, two hand weedings at 15 and 30 DAS, three hand weedings at 15, 30 and 45 DAS, and post-emergence herbicide application at 10 DAE). Researchers measured weed-related parameters, yield-contributing traits, and final seed yield, and assessed interaction effects between variety and weed management.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Sesame variety and weed management practice both significantly affected weed parameters, yield components, and seed yield.",
+      "Among the tested varieties, BARI Til-4 produced the highest seed yield at 1.01 t ha-1.",
+      "Three hand weedings gave the highest overall yield at 1.26 t ha-1, while the highest interaction yield was 1.54 t ha-1 for BARI Til-4 with three hand weedings; however, this was statistically similar to BARI Til-4 with two hand weedings (1.48 t ha-1), making the two-weeding schedule a practical recommendation."
+    ],
+    "research_gaps": [
+      "The abstract does not report the economic comparison between labor-intensive hand weeding and post-emergence herbicide use, limiting direct farm-level profitability assessment.",
+      "Results are based on a single location and single growing season, so varietal and weed-management performance across Bangladesh's diverse agroecological zones remains uncertain.",
+      "The abstract does not identify weed species composition or herbicide product details, which limits translation into precise integrated weed management recommendations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A sesame agronomy advisory service that provides variety-specific weed management packages, recommending BARI Til-4 with optimized weeding schedules for higher yield in Bangladesh.",
+        "target_customers": "Sesame growers, local input dealers, agricultural extension providers, and contract farming aggregators in Bangladesh",
+        "revenue_model": "Consulting fees, seasonal advisory contracts, and bundled extension packages with seed/input suppliers",
+        "tech_stack_needed": "Agronomic decision rules, farmer advisory database, mobile communication tools, field scouting protocols, and simple yield-economics calculators",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A crop-calendar app for sesame farmers that sends timed reminders for hand weeding at 15 and 30 DAS and links these actions to recommended varieties such as BARI Til-4.",
+        "target_customers": "Smallholder sesame farmers, NGO-led farmer groups, and public/private extension networks in Bangladesh",
+        "revenue_model": "Freemium subscription, sponsorship by seed companies, and enterprise licensing to NGOs or extension agencies",
+        "tech_stack_needed": "Android app, SMS/IVR alert system, localized crop calendar engine, farmer registration system, and Bengali-language interface",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A field-based training program on sesame weed management demonstrating the yield advantage of BARI Til-4 with two timely hand weedings versus unmanaged plots.",
+        "target_customers": "Department of Agricultural Extension field staff, farmer cooperatives, NGOs, and seed company field teams",
+        "revenue_model": "Per-training fees, donor-funded training contracts, and institutional service agreements",
+        "tech_stack_needed": "Demonstration plot protocols, training manuals, visual extension materials, and basic data collection tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A bundled sesame production package combining certified BARI Til-4 seed with a recommended weed-management schedule and extension leaflet for higher-yield cultivation.",
+        "target_customers": "Sesame seed distributors, agro-input retailers, and commercial or semi-commercial sesame farmers",
+        "revenue_model": "Product margin on seed bundles and retailer distribution commissions",
+        "tech_stack_needed": "Seed sourcing and packaging, printed or digital agronomy guides, distribution network, and basic traceability systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame farmers in Bangladesh seeking higher yields with manageable labor input",
+      "Agricultural extension agencies and NGOs delivering crop management recommendations to oilseed growers",
+      "Seed companies and agro-input retailers marketing improved sesame varieties and advisory bundles"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the study's recommendation into a variety-specific agronomy package centered on BARI Til-4 and two hand weedings at 15 and 30 DAS, then distribute it through seed sellers, extension agents, and mobile advisory tools. Field validation across multiple districts can quickly support commercial seed bundles, advisory subscriptions, or training services.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because sesame is an important oilseed crop and labor-efficient weed control guidance can directly improve farmer profitability. A practical recommendation like BARI Til-4 with two hand weedings fits Bangladesh's extension-driven agriculture system and can be scaled through public agencies, NGOs, and local agro-input markets.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:50.767801+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4390343545",
+    "title": "Influence of Foliar Application of Boron on the Growth, Yield and Quality of Sesame (cv. BARI Til-4)",
+    "year": 2023,
+    "journal": "Turkish Journal of Agriculture - Food Science and Technology",
+    "doi": "https://doi.org/10.24925/turjaf.v11i12.2355-2363.6364",
+    "citations": 5,
+    "authors": [
+      "Apu Dey",
+      "Mahfuza Begum",
+      "Md. Sojib Kabiraj",
+      "Md Harun Rashid",
+      "Swapan Kumar Paul"
+    ],
+    "keywords": [
+      "Randomized block design",
+      "Boron",
+      "Point of delivery",
+      "Sowing",
+      "Yield (engineering)",
+      "Shoot",
+      "Horticulture",
+      "Dry weight",
+      "Crop",
+      "Micronutrient",
+      "Field experiment",
+      "Agronomy",
+      "Chemistry",
+      "Mathematics",
+      "Biology",
+      "Materials science"
+    ],
+    "summary": "This field study evaluated how different foliar boron concentrations and spraying frequencies affect the growth, seed yield, and oil content of sesame variety BARI Til-4. The results showed that spraying 75 ppm boron three times at 30, 50, and 70 days after sowing produced the best overall performance, including higher plant growth, more yield components, greater seed yield, and higher oil content than no boron application.",
+    "methodology": "A field experiment was conducted on sesame cv. BARI Til-4 using four foliar boron concentrations (0, 25, 50, and 75 ppm) and three application frequencies (once at 30 DAS, twice at 30 and 50 DAS, and three times at 30, 50, and 70 DAS). The study followed a randomized complete block design with three replications and measured vegetative growth traits, yield components, seed yield, harvest index, root and shoot dry weight, and oil content.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized complete block design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The combination of 75 ppm boron with three foliar sprays at 30, 50, and 70 DAS gave the highest plant height, branches per plant, pods per plant, seeds per pod, seed yield, harvest index, and oil content.",
+      "Maximum seed yield reached 609.0 kg/ha under 75 ppm boron applied three times, compared with the lowest yield of 368.7 kg/ha under no boron application.",
+      "At the vegetative stage, 75 ppm boron applied three times produced the highest shoot dry weight, while the highest root dry weight was observed with 75 ppm applied once at 30 DAS."
+    ],
+    "research_gaps": [
+      "The abstract does not report statistical significance testing details, variance measures, or post-hoc comparisons, limiting confidence in treatment separation.",
+      "The study appears limited to a single sesame cultivar (BARI Til-4) and likely one site/season, so broader genotype-by-environment applicability is unclear.",
+      "Economic analysis, boron cost-benefit assessment, and potential risks of over-application or phytotoxicity were not described."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A crop-specific foliar micronutrient spray package for sesame containing boron calibrated to a 75 ppm field-use recommendation, marketed with an application schedule for BARI Til-4 and similar varieties to improve yield and oil content.",
+        "target_customers": "Sesame farmers in Bangladesh, input dealers, contract growers, and agribusinesses sourcing oilseed crops",
+        "revenue_model": "Product sale through agro-dealer networks, bulk sales to cooperatives, and bundled advisory with premium formulations",
+        "tech_stack_needed": "Boron formulation chemistry, stable foliar spray packaging, dosage instructions, field validation data, agronomic extension materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A farm advisory app that generates crop-stage-based micronutrient spray reminders for sesame, including timing at 30, 50, and 70 DAS and concentration guidance for boron application.",
+        "target_customers": "Smallholder sesame farmers, extension officers, NGOs running digital agriculture programs, and input companies offering bundled advisory",
+        "revenue_model": "Freemium subscription, B2B licensing to agritech firms and NGOs, and lead generation for agro-input sales",
+        "tech_stack_needed": "Mobile application, crop calendar engine, localized language interface, notification system, farmer database, optional weather integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Precision micronutrient management advisory for oilseed producers using field protocols to optimize foliar boron schedules for sesame and related crops under local soil fertility conditions.",
+        "target_customers": "Commercial sesame growers, seed companies, agricultural extension projects, and development agencies",
+        "revenue_model": "Consulting fee, seasonal service contracts, and training package fees",
+        "tech_stack_needed": "Agronomy expertise, field scouting protocols, soil and leaf sampling support, recommendation database, extension training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and dealer training modules on safe and effective foliar boron use in sesame, emphasizing timing, concentration, spray frequency, and expected yield/oil quality benefits.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer producer groups, and agro-input retailers",
+        "revenue_model": "Per-training fee, sponsored programs by input companies, and institutional contracts",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed and digital guides, trainer network",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame farmers cultivating BARI Til-4 or similar varieties in Bangladesh",
+      "Agro-input companies and dealers selling foliar fertilizers and micronutrient formulations",
+      "Government and NGO agricultural extension programs promoting oilseed productivity and farmer income"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the study's validated treatment into a commercial boron foliar spray product plus an agronomic protocol specifying 75 ppm application at 30, 50, and 70 DAS for sesame. This can be piloted through demonstration plots and dealer-led extension, then scaled as a bundled input-and-advisory offering for oilseed farmers.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because it uses sesame cv. BARI Til-4, a locally relevant variety, and identifies a practical micronutrient management practice that can raise oilseed productivity. This creates market opportunity for locally adapted foliar fertilizer products and extension services that support crop diversification, edible oil production, and higher farmer returns in Bangladesh.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:50.807595+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4410340824",
+    "title": "BINA til5: a high yielding light brown color sesame mutant variety",
+    "year": 2025,
+    "journal": "Discover Plants.",
+    "doi": "https://doi.org/10.1007/s44372-025-00223-2",
+    "citations": 0,
+    "authors": [
+      "Reza Mohammad Emon",
+      "Most. Asma Khatun"
+    ],
+    "keywords": [
+      "Mutant",
+      "Variety (cybernetics)",
+      "New Variety",
+      "Biology",
+      "Horticulture",
+      "Genetics",
+      "Computer science",
+      "Artificial intelligence",
+      "Cultivar",
+      "Gene"
+    ],
+    "summary": "This study developed and evaluated a gamma ray-induced sesame mutant derived from Binatil-1 to improve earliness, yield, and other agronomic traits under Bangladeshi conditions. Among 18 selected mutants, SM-26 performed best across multi-location trials, showed moderate waterlogging tolerance, and was officially released by the National Seed Board of Bangladesh in 2023 as the variety BINA til5.",
+    "methodology": "Seeds of the sesame variety Binatil-1 were irradiated with gamma rays to induce mutation and generate genetic variability. Field-based selection was conducted over multiple years (2015-2023) at the BINA headquarters farm in Mymensingh, where 18 promising mutants were initially selected for seed yield per plant and related agronomic traits. The superior mutant SM-26, derived from 600 Gy treatment, was then evaluated through multi-location trials in major sesame-growing areas of Bangladesh during the Kharif-I season. Additional screening assessed waterlogging tolerance and field reactions to stem rot and key insect pests including hairy caterpillar, hawk moth, and pod borer. The best-performing line was submitted to the National Seed Board for varietal registration.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "gamma rays",
+        "600 Gy irradiation"
+      ]
+    },
+    "findings": [
+      "Gamma ray mutagenesis of Binatil-1 generated useful variability in seed coat color, branching habit, and yield-related traits.",
+      "Mutant SM-26 was superior to other mutants and the mother variety in field performance and seed yield across locations.",
+      "SM-26 showed moderate waterlogging tolerance and acceptable reactions to stem rot and major insect pests, supporting its release as BINA til5."
+    ],
+    "research_gaps": [
+      "The abstract does not report quantitative yield gains, maturity duration, oil content, or statistical effect sizes for BINA til5 relative to Binatil-1 and competing varieties.",
+      "The genetic basis of the induced traits such as light brown seed coat, branching habit, and yield improvement was not characterized using molecular markers or genomic analysis.",
+      "Waterlogging tolerance and disease-pest responses were only broadly described, leaving uncertainty about stability across stress intensities, soil types, and seasons."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial production and branded sale of certified BINA til5 seed for Kharif-I cultivation, targeting higher-yield sesame growers seeking improved edible oilseed varieties with some waterlogging tolerance.",
+        "target_customers": "Sesame farmers in Bangladesh, seed dealers, farmer cooperatives, and public agricultural input distribution programs",
+        "revenue_model": "Seed sales through licensed multiplication, wholesale distribution, and retail dealer margins",
+        "tech_stack_needed": "Breeder seed, foundation and certified seed multiplication system, quality assurance protocols, seed processing and packaging, varietal traceability",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License BINA til5 seed multiplication rights to private seed companies and regional distributors to accelerate adoption in sesame-growing districts.",
+        "target_customers": "Bangladeshi seed companies, contract seed multipliers, and agro-input distributors",
+        "revenue_model": "Licensing fees, royalty per kilogram of seed sold, and public-private multiplication agreements",
+        "tech_stack_needed": "Variety registration documentation, licensing contracts, seed certification workflow, inventory and traceability systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Mutation breeding and varietal evaluation advisory service for oilseed breeding programs using the BINA til5 development pathway as a replicable model.",
+        "target_customers": "Agricultural research institutes, universities, public breeding programs, and private oilseed developers in South Asia",
+        "revenue_model": "Project-based consulting fees, training contracts, and protocol development services",
+        "tech_stack_needed": "Mutation breeding protocols, trial design templates, phenotyping workflows, data management tools, breeder training materials",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and extension training package on BINA til5 agronomy, seasonal fit, waterlogging management, and pest monitoring to maximize adoption and yield realization.",
+        "target_customers": "Department of Agricultural Extension staff, NGOs, lead farmers, and farmer producer groups in sesame-growing regions",
+        "revenue_model": "Training fees, government or NGO program contracts, and bundled seed-plus-advisory packages",
+        "tech_stack_needed": "Mobile advisory content, printed guides, demo plots, pest scouting protocols, localized agronomic calendars",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale sesame farmers in Bangladesh cultivating during the Kharif-I season",
+      "Private seed companies and agro-input dealers seeking registered improved sesame varieties for multiplication and distribution",
+      "Government extension agencies, NGOs, and development programs promoting domestic edible oilseed production"
+    ],
+    "funding_opportunities": [
+      "BINA",
+      "National Seed Board (NSB) of Bangladesh"
+    ],
+    "research_to_product_pathway": "The clearest path is rapid scale-up of certified BINA til5 seed through breeder-foundation-certified seed multiplication and licensing to seed companies, paired with extension support in Kharif-I sesame zones. Because the variety is already registered, commercialization can move directly into seed production, dealer distribution, and agronomic advisory services rather than needing further proof-of-concept research.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because sesame is an important domestic edible oilseed crop and BINA til5 is already registered by the National Seed Board for Kharif-I cultivation. Its higher yield potential and moderate waterlogging tolerance fit Bangladesh's monsoon-linked production risks and support national efforts to reduce edible oil import dependence while expanding sesame area.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:52.950054+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4206181712",
+    "title": "Effect of sowing methods and weeding regimes on the yield of Sesame (Sesamum indicum L.)",
+    "year": 2022,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v8i3.57399",
+    "citations": 0,
+    "authors": [
+      "Afroza Khanam",
+      "Md. Abdus Salam",
+      "Md. Romij Uddin",
+      "Md. Golam Rabbani",
+      "Shohrab Hoshain"
+    ],
+    "keywords": [
+      "Sesamum",
+      "Sowing",
+      "Stover",
+      "Randomized block design",
+      "Mathematics",
+      "Weed",
+      "Yield (engineering)",
+      "Pendimethalin",
+      "Agronomy",
+      "Weed control",
+      "Field experiment",
+      "Horticulture",
+      "Biology"
+    ],
+    "summary": "This field study evaluated how sesame yield responds to two sowing methods and six weed-management regimes under Bangladesh conditions. Line sowing consistently outperformed broadcasting, and the highest yields came from weed-free plots; however, line sowing combined with Pendimethalin herbicide was identified as the most practical high-yield option for farmers who cannot maintain season-long weed-free fields.",
+    "methodology": "A field experiment was conducted at the Agronomy Field Laboratory of Bangladesh Agricultural University using a two-factor design: sowing method (broadcasting and line sowing) and six weeding regimes (control, weed free, one hand weeding at 15 DAS, two hand weedings at 15 and 30 DAS, three hand weedings at 15, 30 and 45 DAS, and Panida/Pendimethalin herbicide application at 3 DAS). The trial was laid out in a randomized complete block design with three replications, and agronomic yield attributes including plant height, branches per plant, capsules per plant, seeds per capsule, 1000-seed weight, seed yield, stover yield, biological yield, and harvest index were measured.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized complete block design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Panida (Pendimethalin) herbicide"
+      ]
+    },
+    "findings": [
+      "Line sowing produced superior agronomic performance over broadcasting, including higher seed yield (956.90 kg ha–1), stover yield (2167.0 kg ha–1), biological yield (3123.00 kg ha–1), and harvest index (31.45%).",
+      "Among weeding regimes, the weed-free treatment gave the best overall yield attributes and highest seed yield (974.30 kg ha–1), while the unweeded control performed worst.",
+      "The best interaction effects were observed under line sowing combined with weed-free management or herbicide use, with line sowing plus weed-free treatment reaching 1054.0 kg ha–1 seed yield and line sowing plus Pendimethalin highlighted as the most feasible farmer-ready option."
+    ],
+    "research_gaps": [
+      "The study was conducted at a single location and season, limiting confidence in performance across different agroecological zones, rainfall patterns, and soil types in Bangladesh.",
+      "No economic analysis was reported comparing labor costs of repeated hand weeding versus herbicide-based weed management, which is critical for farmer adoption decisions.",
+      "The paper did not assess weed flora composition, herbicide selectivity, residue effects, or long-term sustainability issues such as resistance development and soil/ecosystem impacts."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A sesame production package combining line-sowing guidance, calibrated seed spacing recommendations, and Pendimethalin-based early weed-control protocol tailored for Bangladeshi sesame growers to increase yield with lower labor demand.",
+        "target_customers": "Smallholder sesame farmers in Bangladesh, input dealers, and contract farming programs in oilseed-growing districts",
+        "revenue_model": "Bundled sale of herbicide, seed, and crop management guide through agro-dealers; margin on input package sales",
+        "tech_stack_needed": "Pendimethalin formulation supply, printed and digital agronomy protocol, simple line-marking tools or row openers, extension training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and dealer training service on profitable sesame establishment and weed management, emphasizing line sowing and timing of hand weeding or herbicide application at 3 DAS.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer producer groups, and agro-input retailers",
+        "revenue_model": "Training fees, institutional contracts, sponsored demonstrations by input companies",
+        "tech_stack_needed": "Field demonstration plots, training curriculum, mobile advisory content, local-language videos and leaflets",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost manual or animal-drawn line sowing marker/row seeder optimized for sesame to help farmers shift from broadcasting to line sowing and enable easier weed management.",
+        "target_customers": "Small and medium sesame farmers, rural machinery shops, agricultural cooperatives",
+        "revenue_model": "Unit sales through local agri-machinery dealers and cooperatives",
+        "tech_stack_needed": "Simple mechanical seeder or row marker design, local fabrication, user instructions, optional herbicide-safe row spacing integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Field-level agronomy advisory for sesame-focused commercial farms and development projects to optimize sowing method and weed regime based on labor availability and input cost.",
+        "target_customers": "Commercial oilseed farms, NGOs running livelihood projects, agricultural development agencies, seed companies",
+        "revenue_model": "Per-season consulting fee, project contracts, performance-based advisory agreements",
+        "tech_stack_needed": "Agronomy expertise, field monitoring templates, cost-benefit calculators, demonstration and validation trials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame farmers in Bangladesh who currently use broadcasting and face labor constraints for repeated hand weeding",
+      "Agro-input retailers and herbicide distributors marketing sesame crop packages in oilseed-producing regions",
+      "Government extension agencies, NGOs, and donor-backed agricultural programs promoting oilseed productivity and import substitution"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the findings into a validated sesame agronomy package: line sowing plus early Pendimethalin application, delivered through agro-dealers and extension demonstrations. Pairing this with a simple row-seeding tool or advisory package would create an immediately marketable product-service bundle for sesame farmers.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because sesame is an important edible oilseed crop and farmers often face labor shortages and high weeding costs. A practical line-sowing plus herbicide package fits Bangladesh's smallholder farming systems and could support domestic oilseed productivity if aligned with local extension guidance and pesticide-use regulations.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:53.462009+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2934973995",
+    "title": "Effect of sulphur on the seed yield and oil content of sesame (Sesamum indicum L.)",
+    "year": 2019,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v17i1.40660",
+    "citations": 8,
+    "authors": [
+      "Swapan Kumar Paul",
+      "Mosa Morsheda Khatun",
+      "Md. Abdur Rahman Sarkar"
+    ],
+    "keywords": [
+      "Sesamum",
+      "Stover",
+      "Dry matter",
+      "Randomized block design",
+      "Point of delivery",
+      "Yield (engineering)",
+      "Crop",
+      "Horticulture",
+      "Crop yield",
+      "Agronomy",
+      "Mathematics",
+      "Chemistry",
+      "Biology"
+    ],
+    "summary": "This study evaluated how different sulphur fertilizer rates affect sesame yield and oil content across three sesame varieties under Bangladeshi conditions. It found that both variety and sulphur level significantly influenced growth, seed yield, stover yield, and oil content, with BARI Til-4 supplied with 30 kg S ha–1 delivering the best overall performance.",
+    "methodology": "Field experiment using three sesame varieties (Binatil-2, Binatil-3, and BARI Til-4) and six sulphur application rates (0, 10, 20, 30, 40, and 50 kg S ha–1). The trial was laid out in a randomized complete block design with three replications. Researchers measured dry matter production at 50 DAS, plant height, branches per plant, pods per plant, seeds per pod, seed yield, stover yield, and oil content, and compared main and interaction effects of variety and sulphur level.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized complete block design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "BARI Til-4 outperformed Binatil-2 and Binatil-3 in dry matter production, plant height, branches per plant, pods per plant, seed yield, stover yield, and oil content.",
+      "Sulphur application at 30 kg S ha–1 produced the highest overall agronomic performance, including seed yield of 800.0 kg ha–1 and oil content of 43.97%, while the control treatment gave the lowest values.",
+      "The best treatment combination was BARI Til-4 with 30 kg S ha–1, which achieved 1011.0 kg ha–1 seed yield and 43.97% oil content; 40 kg S ha–1 gave similar oil content but did not surpass the 30 kg S ha–1 treatment overall."
+    ],
+    "research_gaps": [
+      "The study appears to be based on a single-location, single-season field trial, limiting confidence in year-to-year and region-to-region performance stability.",
+      "No economic analysis was reported to determine whether the added yield and oil gains at 30 kg S ha–1 justify input costs for smallholder farmers.",
+      "The paper does not describe soil sulphur status, sulphur source, or broader nutrient interactions, making it harder to generalize recommendations across different Bangladeshi soils and fertilizer regimes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A sesame nutrient package combining BARI Til-4 seed with a calibrated sulphur fertilizer recommendation pack optimized around 30 kg S ha–1 for Bangladeshi sesame growers, marketed as a yield-and-oil enhancement bundle.",
+        "target_customers": "Sesame farmers in Bangladesh, agricultural input retailers, contract growers supplying edible oil processors",
+        "revenue_model": "Product sale through bundled seed and fertilizer packs, dealer margin, and seasonal distributor contracts",
+        "tech_stack_needed": "Certified BARI Til-4 seed supply, sulphur fertilizer formulation or sourcing, printed dose guides, agronomic advisory materials, basic field-demonstration network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A fertilizer advisory app for oilseed farmers that recommends crop- and variety-specific sulphur doses based on sesame variety, land size, and expected yield, using BARI Til-4 and 30 kg S ha–1 as a validated rule set.",
+        "target_customers": "Smallholder sesame farmers, extension agents, agri-input companies running digital advisory programs in Bangladesh",
+        "revenue_model": "Freemium advisory, B2B licensing to fertilizer companies and NGOs, lead generation for input sales",
+        "tech_stack_needed": "Mobile app, agronomic rules engine, local language interface, dose calculator, farmer database, offline functionality",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "On-farm sulphur optimization and demonstration services for sesame-growing clusters, helping producers adopt the most profitable sulphur dose and variety combination for local conditions.",
+        "target_customers": "Farmer cooperatives, NGOs, government extension projects, edible oil processors sourcing sesame",
+        "revenue_model": "Consulting fees, seasonal field-package contracts, donor-funded demonstration programs",
+        "tech_stack_needed": "Field trial protocols, soil sampling support, agronomic decision templates, training materials, data collection tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A region-specific sesame fertility recommendation database that aggregates trial data on sulphur response by variety and soil type for input firms and policymakers.",
+        "target_customers": "Fertilizer companies, agricultural research institutes, extension departments, development organizations",
+        "revenue_model": "Data subscription, custom reporting, institutional licensing",
+        "tech_stack_needed": "Trial database, agronomic analytics dashboard, geotagged field records, API or reporting interface",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale sesame farmers in Bangladesh seeking higher seed yield and oil content",
+      "Agricultural input retailers and fertilizer companies selling sulphur-based nutrient products for oilseed crops",
+      "Government and NGO agricultural extension programs promoting improved oilseed productivity and import substitution"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the result into a bundled sesame production package: certified BARI Til-4 seed plus a sulphur fertilizer recommendation and dosing kit centered on 30 kg S ha–1. This can be piloted through input dealers and extension demonstrations, then scaled into a digital advisory and retail distribution model once multi-location validation is added.",
+    "bangladesh_context": "The findings are directly relevant to Bangladesh because sesame is an important oilseed crop and improving oil yield can support domestic edible oil production. A locally validated recommendation around BARI Til-4 and sulphur management fits well with Bangladesh's extension-led agriculture system and creates a practical market opportunity for seed and balanced fertilizer suppliers.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:53.554196+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2944678128",
+    "title": "Effect of Combined Application of Nitrogen and Boron on Yield Contributing Characters and Yield of Sesame (Sesamum indicum L.)",
+    "year": 2019,
+    "journal": "Annual Research & Review in Biology",
+    "doi": "https://doi.org/10.9734/arrb/2019/v31i530064",
+    "citations": 8,
+    "authors": [
+      "Md. Shamsuzzoha",
+      "Partha Komol Kundu",
+      "M. A. Rouf",
+      "Rashma Afrose",
+      "Maruf Mostofa"
+    ],
+    "keywords": [
+      "Sesamum",
+      "Randomized block design",
+      "Boron",
+      "Nitrogen",
+      "Yield (engineering)",
+      "Sesame oil",
+      "Mathematics",
+      "Phosphorus",
+      "Nutrient",
+      "Crop",
+      "Chemistry",
+      "Horticulture",
+      "Animal science",
+      "Agronomy",
+      "Biology",
+      "Materials science"
+    ],
+    "summary": "This study evaluated how different combinations of nitrogen and boron fertilizer affect sesame yield and yield-related traits. Using a two-factor field experiment, the authors found that the combination of 60 kg N/ha and 3 kg B/ha produced the best overall yield performance and the highest economic return among the tested treatments.",
+    "methodology": "A field experiment was conducted on sesame using two-factor fertilizer treatments with four nitrogen doses (0, 50, 60, and 70 kg N/ha) and three boron doses (0, 2, and 3 kg B/ha). The trial was laid out in a Randomized Complete Block Design (RCBD) with three replications to assess yield-contributing characters and final yield under combined nutrient application.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Combined nitrogen and boron application improved sesame yield and yield-contributing characters relative to control treatments.",
+      "The treatment combination of 60 kg N/ha with 3 kg B/ha gave the best agronomic performance among the tested dose combinations.",
+      "The 60 kg N/ha plus 3 kg B/ha treatment also generated the maximum economic return, indicating it was the most profitable nutrient regime tested."
+    ],
+    "research_gaps": [
+      "The abstract does not specify which individual yield-contributing traits responded most strongly, limiting trait-level optimization for breeders and agronomists.",
+      "The study appears to be based on a single experimental setting, so validation across multiple agroecological zones, seasons, and soil types is needed before broad recommendation.",
+      "No information is provided on fertilizer use efficiency, oil content/quality response, or long-term soil impacts, which are important for commercial nutrient package development."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a sesame-specific blended fertilizer package centered on the validated dose window of 60 kg N/ha and 3 kg B/ha, marketed as a yield-optimization input package for smallholder oilseed farmers.",
+        "target_customers": "Sesame farmers, input dealers, contract farming companies, and oilseed producer groups in Bangladesh and similar South Asian markets",
+        "revenue_model": "Per-bag product sales through agro-dealer networks, with bundled agronomy recommendations and seasonal repeat purchases",
+        "tech_stack_needed": "Granular or soluble nitrogen-boron formulation, soil-test calibration data, crop advisory leaflet, packaging, dealer distribution system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Build a nutrient advisory app for sesame growers that recommends nitrogen and boron doses based on land area, crop stage, and local soil condition, using the study's optimum treatment as a rule-based recommendation baseline.",
+        "target_customers": "Smallholder sesame farmers, agricultural extension agents, NGOs running digital advisory programs",
+        "revenue_model": "Freemium farmer access, B2B licensing to NGOs/agri-input firms, and sponsored input recommendations",
+        "tech_stack_needed": "Mobile app, rule-based recommendation engine, local language interface, fertilizer calculator, farmer database, optional soil testing integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer field-level nutrient management consulting for oilseed producers to optimize sesame fertilization programs and improve profitability using site-adapted nitrogen-boron protocols.",
+        "target_customers": "Commercial farms, agricultural cooperatives, development projects, and seed-to-oil value chain operators",
+        "revenue_model": "Seasonal consulting fees, training contracts, and field trial service charges",
+        "tech_stack_needed": "Agronomy expertise, field trial protocols, soil sampling kits, data collection tools, extension training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create an extension training package for sesame nutrient management focused on balanced nitrogen and boron use to increase yield and farm income.",
+        "target_customers": "Government extension services, NGOs, farmer field schools, agro-input company field teams",
+        "revenue_model": "Training fees, institutional contracts, and donor-funded program delivery",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed guides, local-language audiovisual materials, simple monitoring templates",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame farmers seeking higher yield and better profit from oilseed cultivation",
+      "Agro-input manufacturers and retailers looking to launch crop-specific fertilizer blends for sesame",
+      "Agricultural extension agencies and NGOs delivering fertilizer recommendations to oilseed growers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is a sesame-specific nitrogen-boron fertilizer recommendation package, starting with demonstration plots and dealer-led field validation around the 60 kg N/ha plus 3 kg B/ha treatment. If multi-location trials confirm performance, the recommendation can be converted into a branded blended fertilizer product or digital advisory service for sesame growers.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because sesame is an important oilseed crop with scope for yield improvement through better nutrient management. A validated nitrogen-boron recommendation could help Bangladeshi farmers raise productivity on small plots while supporting domestic edible oil production and input-market innovation.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:53.972116+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2074944749",
+    "title": "Performance of two promising mutants of sesame under some on-station and on-farm environments",
+    "year": 1970,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v7i1.4792",
+    "citations": 0,
+    "authors": [
+      "M. A. Malek",
+      "F. I. Monshi"
+    ],
+    "keywords": [
+      "Kharif crop",
+      "Yield (engineering)",
+      "Biology",
+      "Horticulture",
+      "Field experiment",
+      "Toxicology"
+    ],
+    "summary": "The study evaluated two sesame mutant lines, SM-5 and SM-12, across multiple on-station and on-farm environments in Bangladesh during the kharif-I season to assess agronomic performance and yield stability. SM-12 consistently performed better on key yield-related traits, especially branches per plant, capsules per plant, and seed yield, leading the authors to conclude that it is suitable for registration as a new sesame variety.",
+    "methodology": "The research used a multi-location field experiment conducted in both controlled institutional farm settings and farmer-managed fields. Trials were carried out at BINA sub-stations in Magura and Ishurdi and at farmers' fields in Nachole upazila of Chapai Nowabgonj and Tetulia upazila of Panchagarh during kharif-I. Two sesame mutant lines, SM-5 and SM-12, were compared using agronomic trait measurements including plant height, branches per plant, capsules per plant, seeds per capsule, days to maturity, and yield per hectare, with both location-specific and combined-across-location performance assessment.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Highly significant variation was observed across locations for most measured agronomic traits, indicating strong environmental influence on sesame mutant performance.",
+      "In on-station trials, all traits except capsules per plant showed highly significant variation, while in on-farm and combined-location analyses, all traits except capsules per plant also showed highly significant differences.",
+      "SM-12 outperformed SM-5 in major yield-contributing traits, particularly branches per plant, capsules per plant, and seed yield, making it the stronger candidate for variety release."
+    ],
+    "research_gaps": [
+      "The abstract does not report the magnitude of yield advantage or numerical performance data, limiting economic and agronomic benchmarking against existing commercial sesame varieties.",
+      "The study appears limited to a small number of locations and one seasonal window, so broader genotype-by-environment stability across Bangladesh's major sesame-growing ecologies remains unclear.",
+      "No information is provided on oil content, disease or pest tolerance, seed quality, or farmer-preferred market traits, which are critical for commercial variety adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Release and scale a certified high-yield sesame seed product based on mutant line SM-12 for kharif-I cultivation in Bangladesh, targeting areas where farmers need improved yield and adaptable short-season oilseed varieties.",
+        "target_customers": "Smallholder sesame farmers in western and northern Bangladesh, seed dealers, agricultural cooperatives, and public seed distribution channels",
+        "revenue_model": "Product sale through certified seed packets, bulk seed contracts with dealers, and seasonal institutional procurement",
+        "tech_stack_needed": "Breeder seed maintenance, foundation and certified seed multiplication system, seed processing and packaging infrastructure, field performance validation plots, and extension materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide variety deployment and agronomic advisory services for sesame cultivation using SM-12, including location-specific recommendations on planting windows, input management, and yield optimization.",
+        "target_customers": "NGOs, agricultural extension agencies, contract farming programs, and private seed companies working with oilseed farmers in Bangladesh",
+        "revenue_model": "Consulting fees, training contracts, and paid demonstration plot packages",
+        "tech_stack_needed": "Agronomic trial data, field advisory protocols, mobile-based extension content, demonstration plot network, and basic farm data collection tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Develop a farmer training package around improved sesame mutant adoption, seed production, and best management practices for higher kharif-I yields.",
+        "target_customers": "Department of Agricultural Extension partners, farmer producer groups, rural development projects, and local agri-input networks",
+        "revenue_model": "Per-training fees, donor-supported capacity-building contracts, and bundled seed-plus-training programs",
+        "tech_stack_needed": "Training manuals, demonstration plots, mobile learning content, extension videos, and simple monitoring tools for farmer outcomes",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License SM-12 to private or public seed multipliers for regional production and branded commercialization as a superior sesame variety.",
+        "target_customers": "Bangladeshi seed companies, public seed corporations, and regional seed entrepreneurs",
+        "revenue_model": "Licensing fees, royalty agreements on seed sales, and exclusive territory-based multiplication contracts",
+        "tech_stack_needed": "Variety registration dossier, seed purity protocols, licensing agreements, and quality assurance systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame growers in kharif-I production zones of western and northern Bangladesh seeking higher-yielding oilseed varieties",
+      "Public and private seed companies looking for locally adapted sesame varieties to multiply and market",
+      "Agricultural extension programs, NGOs, and development projects promoting crop diversification and oilseed productivity"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert SM-12 into a formally released and certified sesame variety, followed by seed multiplication, dealer distribution, and farmer demonstration campaigns in target districts. Commercial viability depends on validating multi-location performance against current varieties and packaging the line as a higher-yield, farmer-ready kharif-I seed product.",
+    "bangladesh_context": "Bangladesh imports substantial edible oil and has a strategic need to raise domestic oilseed production, making improved sesame varieties commercially relevant for both farm income and national import substitution. A sesame line like SM-12 is especially relevant in districts such as Chapai Nowabgonj, Panchagarh, Magura, and Ishurdi, where adaptation to local kharif conditions and integration into public variety release systems can accelerate uptake.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:54.176742+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4415148314",
+    "title": "Morphological and Agronomic Characterization of Sesame (Sesamum indicum L.) Germplasm for Breeding Potential and Genetic Diversity Assessment",
+    "year": 2025,
+    "journal": "Asian Plant Research Journal",
+    "doi": "https://doi.org/10.9734/aprj/2025/v13i5338",
+    "citations": 0,
+    "authors": [
+      "Fahmina Yasmine",
+      "Mohammad Ashiqur Rahman",
+      "Mohammad Asad Ullah"
+    ],
+    "keywords": [
+      "Germplasm",
+      "Sesamum",
+      "Genetic diversity",
+      "Crop",
+      "Adaptability",
+      "Agriculture",
+      "Habit"
+    ],
+    "summary": "This study evaluated 30 sesame germplasm accessions in Bangladesh to document morphological and agronomic variation and identify promising breeding materials. Using DUS-based characterization and cluster analysis, the authors found substantial diversity in plant habit, leaf and capsule traits, plant height, and seed yield, with Kalotil, BD-6979, and BD-6981 emerging as especially valuable candidates for high-yield breeding and parent selection.",
+    "methodology": "The research used field-based morphological and agronomic characterization of 30 sesame germplasm accessions at Bangladesh Agricultural University. Germplasm were evaluated with DUS (Distinctness, Uniformity and Stability) descriptors across qualitative traits such as growth habit, leaf color, and capsule shape, and quantitative traits such as plant height, capsule number, seeds per capsule, seed size, and seed yield per plant; the accessions were then grouped through cluster analysis to assess diversity and breeding potential.",
+    "statistical_analysis": {
+      "methods": [
+        "Cluster analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "DUS descriptors"
+      ]
+    },
+    "findings": [
+      "The 30 sesame accessions showed clear morphological diversity, including predominantly indeterminate growth habit (93.33%), mostly green leaves (70%), and mostly narrow-oblong capsules (70%).",
+      "Quantitative traits varied widely, with plant height ranging from 108.00 cm in BD-6995 to 153.33 cm in BD-6990, and seed yield per plant ranging from 2.97 g in BD-6995 to 57.71 g in BD-6979.",
+      "Cluster analysis separated the germplasm into five groups, and Kalotil, BD-6979, and BD-6981 were identified as particularly promising breeding materials due to high yield, large seed size, and favorable capsule traits; Kalotil had the highest capsule number per plant and seeds per capsule."
+    ],
+    "research_gaps": [
+      "The study relies on morphological and agronomic descriptors only, so the observed diversity was not validated with molecular marker analysis.",
+      "The evaluation appears to be from a single research location and season, limiting inference about genotype-by-environment interaction and stability across Bangladesh's sesame-growing regions.",
+      "The paper identifies promising parents for hybridization but does not report crossing experiments, heritability estimates, or marker-trait associations needed to accelerate breeding decisions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A sesame germplasm decision-support platform that digitizes DUS and agronomic trait data to help breeders and seed programs identify optimal parent combinations for high yield, seed size, and capsule traits.",
+        "target_customers": "Public crop breeding institutes in Bangladesh, university plant breeding departments, seed companies, and agricultural research NGOs working on oilseed improvement.",
+        "revenue_model": "Annual software subscription, institutional license, and paid data curation/onboarding services for germplasm collections.",
+        "tech_stack_needed": "Trait database, breeder dashboard, clustering/analytics engine, germplasm search interface, cloud hosting, and optional molecular marker integration module.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A breeder and foundation seed commercialization program centered on elite sesame lines such as Kalotil, BD-6979, and BD-6981 for higher-yield planting material adapted to Bangladesh conditions.",
+        "target_customers": "Sesame farmers, contract seed growers, seed distributors, and agri-input companies in Bangladesh's oilseed-producing districts.",
+        "revenue_model": "Seed sales, royalty agreements, licensing to seed companies, and contract multiplication fees.",
+        "tech_stack_needed": "Seed multiplication system, quality assurance protocol, varietal purity testing, field demonstration network, and extension packaging materials.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Trait-based breeding and germplasm characterization service for institutions needing DUS evaluation, diversity assessment, and parent selection strategies for sesame improvement programs.",
+        "target_customers": "National agricultural research organizations, private seed firms, donor-funded crop improvement projects, and universities in South Asia.",
+        "revenue_model": "Project-based consulting fees, per-accession characterization fees, and training workshops.",
+        "tech_stack_needed": "Field phenotyping protocols, DUS scoring tools, data capture apps, statistical analysis workflows, and breeder reporting templates.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on breeder and seed-system training program on sesame DUS characterization, germplasm evaluation, and selection of elite parents for variety development.",
+        "target_customers": "Agricultural universities, extension agencies, seed certification personnel, and early-stage private seed enterprises in Bangladesh.",
+        "revenue_model": "Training fees, institutional contracts, sponsored capacity-building programs, and certification fees.",
+        "tech_stack_needed": "Training curriculum, field manuals, demo plots, digital scoring forms, and visualization/reporting tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public sesame breeders and germplasm curators in Bangladesh seeking parent lines for crossing programs.",
+      "Private seed companies and seed distributors looking for high-yield sesame varieties and source germplasm.",
+      "Agricultural universities, NGOs, and extension programs supporting oilseed productivity and climate-resilient crop diversification."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is to advance the top-performing accessions—especially Kalotil, BD-6979, and BD-6981—into multi-location validation, seed multiplication, and eventual release or licensing as improved sesame planting material. In parallel, the trait dataset can be productized into a breeder-facing germplasm analytics tool that supports parent selection and future integration of molecular markers.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because sesame is an important oilseed crop with value for smallholder diversification, edible oil supply, and adaptation to varied agroecological zones. The identified elite lines could strengthen local breeding pipelines, support seed-sector development, and reduce productivity gaps if validated across major sesame-growing districts under Bangladesh conditions.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:54.688508+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4317371794",
+    "title": "Yield Comparison of Bina Developed Four Sesame Varieties Under the Agro-Ecological Conditions of Gopalganj District of Bangladesh",
+    "year": 2023,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v9i3.63960",
+    "citations": 3,
+    "authors": [
+      "Md Robiul Islam Akondo",
+      "FM Jamil Uddin",
+      "Md. Mohimenul Islam",
+      "Sourav Adhikary",
+      "Md. Sohel Rana"
+    ],
+    "keywords": [
+      "Kharif crop",
+      "Point of delivery",
+      "Randomized block design",
+      "Yield (engineering)",
+      "Mathematics",
+      "Horticulture",
+      "Biology",
+      "Field experiment"
+    ],
+    "summary": "This field experiment compared four BINA-developed sesame varieties under the agro-ecological conditions of Gopalganj, Bangladesh, to identify the best performer for kharif season cultivation. The study found significant varietal differences across growth and yield traits, with Binatil-2 producing the highest seed yield while other varieties led in specific component traits such as plant height, pod number, and thousand-seed weight.",
+    "methodology": "A field experiment was conducted during the kharif (summer) season of 2021 at the Bangladesh Institute of Nuclear Agriculture (BINA) substation in Gopalganj, Bangladesh. Four sesame varieties—Binatil-1, Binatil-2, Binatil-3, and Binatil-4—were evaluated using a Randomized Complete Block Design (RCBD) with three replications. The study measured yield and yield-contributing agronomic traits including plant height, branches per plant, pods per plant, pod length, pod breadth, seeds per pod, 1000-seed weight, and final seed yield.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Binatil-2 produced the highest seed yield at 1.35 t ha-1, making it the best-performing variety overall under Gopalganj kharif conditions.",
+      "Growth and yield component traits differed significantly among varieties, indicating strong genotype-by-trait variation relevant for varietal selection.",
+      "Different varieties excelled in different traits: Binatil-1 had the tallest plants and most seeds per pod, Binatil-3 had the most pods per plant and highest 1000-seed weight, while Binatil-2 had the most branches per plant and highest overall yield."
+    ],
+    "research_gaps": [
+      "The trial was conducted at a single location and in a single kharif season, limiting inference about stability across years and agro-ecological zones.",
+      "The abstract does not report disease resistance, pest tolerance, oil content, or market-quality traits, which are important for farmer adoption and downstream commercialization.",
+      "The study compares only four BINA varieties without testing management interactions such as fertilizer dose, irrigation, sowing date, or plant density that could further optimize yield."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial scale-up of Binatil-2 certified sesame seed for kharif-season cultivation in southern and central Bangladesh, marketed as a location-tested high-yield variety for farmers seeking better summer oilseed returns.",
+        "target_customers": "Sesame farmers in Gopalganj and similar agro-ecological zones, seed dealers, agricultural cooperatives, and public/private extension-linked input retailers in Bangladesh",
+        "revenue_model": "Seed sales through dealer networks, contract seed multiplication, and premium pricing for certified high-germination seed",
+        "tech_stack_needed": "Breeder and foundation seed pipeline, seed multiplication farms, quality assurance and germination testing, packaging, dealer distribution system, and agronomic advisory materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "An agronomic advisory service for sesame varietal recommendation and seasonal crop planning that helps farmers and extension agencies choose the best BINA sesame variety for local kharif conditions.",
+        "target_customers": "Department of Agricultural Extension field offices, NGOs working with smallholders, commercial input companies, and farmer producer groups in Bangladesh",
+        "revenue_model": "Consulting contracts, training fees, and paid seasonal advisory packages",
+        "tech_stack_needed": "Variety performance database, field decision protocols, mobile/SMS advisory workflows, and localized agronomy content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and dealer training modules focused on kharif sesame production using Binatil-2 and trait-based variety selection, bundled with demonstration plots to accelerate adoption.",
+        "target_customers": "Seed companies, NGOs, extension providers, and farmer organizations in sesame-growing districts",
+        "revenue_model": "Per-training fees, donor-supported capacity-building contracts, and bundled training with seed sales",
+        "tech_stack_needed": "Demonstration plot protocols, printed and digital training materials, trainer network, and basic monitoring tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensing or partnership agreements for multiplication and branded distribution of BINA-developed sesame varieties, especially Binatil-2, through private seed companies.",
+        "target_customers": "Bangladeshi seed companies, contract seed producers, and agri-input distributors",
+        "revenue_model": "Licensing fees, royalty agreements, and revenue-sharing on certified seed sales",
+        "tech_stack_needed": "Variety registration/compliance framework, seed certification systems, legal licensing agreements, and production monitoring",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame farmers in Gopalganj and comparable kharif-season production zones seeking higher-yielding oilseed varieties",
+      "Bangladeshi seed companies and agro-input distributors looking for location-validated sesame varieties to commercialize",
+      "Public extension agencies, NGOs, and farmer cooperatives that run varietal demonstrations and promote climate-resilient crop diversification"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to move Binatil-2 from trial evidence into certified seed multiplication, branded distribution, and extension-backed demonstration campaigns in Gopalganj and similar districts. Parallel on-farm validation across multiple seasons would strengthen market confidence and support broader licensing or seed company partnerships.",
+    "bangladesh_context": "Bangladesh has strong demand for higher-yielding oilseed crops to reduce edible oil import dependence, making improved sesame varieties commercially relevant. For the fisheries-linked rural economy, sesame fits crop diversification in mixed farming systems common in southern Bangladesh, and a BINA-backed variety like Binatil-2 can align well with public extension and seed dissemination channels.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:55.919201+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3168158598",
+    "title": "Response of Sulphur and Zinc on The Growth and Yield Traits of Sesame (Sesamum indicum L.) At Old Himalayan Piedmont Plain Soil",
+    "year": 2019,
+    "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "doi": null,
+    "citations": 4,
+    "authors": [
+      "Mohammad Sohidul Islam",
+      "Mohamed Tawane Ali",
+      "Mahamudul Hasan",
+      "Abdikasim Hashi Wais",
+      "ASM Golam Hafeez",
+      "M. Kaium Chowdhury"
+    ],
+    "keywords": [
+      "Sesamum",
+      "Randomized block design",
+      "Zinc",
+      "Sowing",
+      "Field experiment",
+      "Horticulture",
+      "Sulfur",
+      "Crop",
+      "Dry weight",
+      "Factorial experiment",
+      "Animal science",
+      "Agronomy",
+      "Chemistry",
+      "Biology",
+      "Mathematics"
+    ],
+    "summary": "This field study evaluated how different sulphur and zinc fertilizer doses affect sesame growth and yield in Old Himalayan Piedmont Plain soil in Dinajpur, Bangladesh. The results showed that a combined application of 18 kg sulphur/ha and 1.44 kg zinc/ha produced the best vegetative growth, dry matter accumulation, and yield-related traits, suggesting an agronomically effective micronutrient management package for sesame.",
+    "methodology": "A field experiment was conducted at the Agronomy Research Field of Hajee Mohammad Danesh Science and Technology University, Dinajpur, Bangladesh. The study used a two-factor factorial experiment with three sulphur levels (0, 18, and 24 kg/ha supplied as gypsum) and three zinc levels (0, 1.44, and 2.88 kg/ha supplied as zinc sulphate), generating nine treatment combinations. The trial was arranged in a Randomized Complete Block Design (RCBD) with three replications using sesame cv. BARITil 4. Researchers measured growth traits of leaf, petiole, stem, and root at different days after sowing, as well as dry weight and yield traits including number of capsules and capsule weight.",
+    "statistical_analysis": {
+      "methods": [
+        "Factorial experiment",
+        "Randomized Complete Block Design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Gypsum",
+        "Zinc sulphate"
+      ]
+    },
+    "findings": [
+      "The combined treatment of 18 kg sulphur/ha and 1.44 kg zinc/ha (S2Zn2) gave the strongest improvement in sesame vegetative growth, including leaf, petiole, stem, and root development at different days after sowing.",
+      "S2Zn2 also produced the highest dry weight accumulation across plant parts compared with other nutrient combinations.",
+      "Yield-related traits, particularly number of capsules and capsule weight, were highest under the 18 kg sulphur/ha plus 1.44 kg zinc/ha treatment, indicating this combination as the most effective fertilizer regime among those tested."
+    ],
+    "research_gaps": [
+      "The abstract does not report final seed yield, oil content, or economic return, limiting direct farm-level profitability assessment of the recommended sulphur-zinc combination.",
+      "The experiment was conducted at a single location and season on Old Himalayan Piedmont Plain soil, so the findings may not generalize to other Bangladeshi agroecological zones or variable weather conditions.",
+      "No soil nutrient dynamics, residual effects, or interaction with other fertilizers and management practices were described, leaving uncertainty about long-term nutrient management recommendations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a sesame-specific sulphur-zinc blended fertilizer package calibrated to the study's optimal dose (equivalent to 18 kg S/ha and 1.44 kg Zn/ha), marketed to oilseed growers in northern Bangladesh to improve capsule formation and crop vigor.",
+        "target_customers": "Sesame farmers in Dinajpur and other northern Bangladesh districts, agricultural input dealers, and contract oilseed growers",
+        "revenue_model": "Product sale through agro-dealer networks and distributor margins",
+        "tech_stack_needed": "Fertilizer formulation capability, gypsum and zinc sulphate blending, agronomic dose instructions, field demonstration plots, packaging and distribution system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer micronutrient management advisory services for sesame production, including field diagnosis, fertilizer planning, and plot-level recommendation packages based on sulphur and zinc response evidence from piedmont soils.",
+        "target_customers": "Commercial sesame growers, farmer cooperatives, NGOs running oilseed productivity programs, and extension organizations",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, and bundled training service charges",
+        "tech_stack_needed": "Agronomy expertise, soil testing workflow, recommendation protocols, printed and digital advisory materials, demonstration trials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer training module on balanced sulphur and zinc nutrition for sesame, focused on improving yield traits in low-fertility piedmont soils and reducing under- or over-application of micronutrients.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, agro-input companies, and farmer producer groups in sesame-growing areas",
+        "revenue_model": "Per-training fee, institutional contracts, and sponsored extension programs by input companies",
+        "tech_stack_needed": "Training curriculum, field demonstration kits, dosage charts, local-language materials, facilitator network",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "Build a crop nutrition recommendation database for sesame that aggregates treatment-response data by soil type, starting with Old Himalayan Piedmont Plain soils and expanding into other agroecological zones.",
+        "target_customers": "Fertilizer companies, agri-advisory startups, research institutes, and government extension programs",
+        "revenue_model": "Data license, API access, and custom analytics contracts",
+        "tech_stack_needed": "Agronomic trial database, soil classification layers, recommendation engine, web dashboard, data ingestion tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Sesame farmers cultivating BARITil varieties and other oilseed crops in the Old Himalayan Piedmont Plain region of Bangladesh",
+      "Agricultural input companies and local agro-dealers selling gypsum, zinc sulphate, and blended fertilizers",
+      "Public and NGO agricultural extension programs seeking evidence-based nutrient packages for sesame yield improvement"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified optimum treatment into a sesame-specific sulphur-zinc fertilizer package or recommendation bundle validated through multi-location demonstration trials in northern Bangladesh. If field performance and cost-benefit are confirmed, the package can be commercialized through agro-dealers and extension partnerships with clear dose guidance by hectare.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because it was conducted in Dinajpur on a local agroecological soil type and used a national sesame cultivar, making the findings actionable for domestic oilseed productivity improvement. In Bangladesh's fertilizer-driven smallholder system, a localized sulphur-zinc recommendation can support better input efficiency, higher sesame output, and reduced dependence on imported edible oils.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:57.129589+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4388850372",
+    "title": "Selection of sesame mutants for higher yield and yield contributing traits through gamma ray irradiation",
+    "year": 2023,
+    "journal": "Bangladesh Journal of Nuclear Agriculture",
+    "doi": "https://doi.org/10.3329/bjnag.v37i1.69932",
+    "citations": 0,
+    "authors": [
+      "MK Khatun",
+      "Reza Mohammad Emon",
+      "MSH Bhuiyan",
+      "M. A. Malek",
+      "SA Mahmud"
+    ],
+    "keywords": [
+      "Kharif crop",
+      "Yield (engineering)",
+      "Point of delivery",
+      "Randomized block design",
+      "Biology",
+      "Mutant",
+      "Horticulture",
+      "Animal science",
+      "Agronomy",
+      "Veterinary medicine",
+      "Medicine",
+      "Field experiment",
+      "Genetics"
+    ],
+    "summary": "This study evaluated five gamma ray-induced sesame mutants against their mother variety and a check variety across three growing locations in Bangladesh to identify lines with higher seed yield and shorter maturity. The results showed significant differences among genotypes, with mutant SM-07 performing best for seed yield while also maturing earlier, and SM-06 and SM-04 also showing strong multi-location yield potential.",
+    "methodology": "The research used field-based varietal evaluation of gamma ray-induced sesame mutants under multi-location trials in three sesame-growing areas of Bangladesh during Kharif-I 2017. Five mutant lines, the mother variety, and one check variety were tested using a randomized complete block design with three replications, and agronomic traits including seed yield, maturity duration, plant height, branches per plant, and pods per plant were compared across individual and combined locations.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized complete block design",
+        "Analysis of variance",
+        "Correlation matrix",
+        "Heatmap"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Gamma ray irradiation"
+      ]
+    },
+    "findings": [
+      "Analysis of variance indicated highly significant variation among mutants and check varieties for most measured traits at individual sites and in combined analysis over locations.",
+      "Mutant SM-07 produced the highest seed yield at all locations, averaging 1522 kg ha-1, and combined high yield with taller plants and the shortest maturity period.",
+      "Branches per plant and pods per plant were positively correlated with seed yield, and three mutants—SM-07, SM-06, and SM-04—combined relatively high yields (1522, 1483, and 1461 kg ha-1) with short maturity of 83-85 days."
+    ],
+    "research_gaps": [
+      "The promising mutants were evaluated in only one seasonal window and require further zonal and multi-year testing to confirm yield stability across variable agroecological conditions.",
+      "The abstract does not report seed quality, oil content, disease/pest tolerance, or lodging resistance, which are essential for farmer adoption and commercial release.",
+      "The study identifies superior mutant lines but does not include seed multiplication, farmer participatory trials, or economic analysis needed for varietal commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial release and certified seed production of early-maturing, high-yield sesame mutant lines such as SM-07 for rainfed Kharif sesame growers in Bangladesh, offering higher productivity and faster turnaround between cropping cycles.",
+        "target_customers": "Smallholder sesame farmers, seed companies, contract seed growers, and agricultural cooperatives in Bangladesh's sesame-producing districts",
+        "revenue_model": "Certified seed sales through dealer networks, wholesale seed licensing to seed firms, and royalty-based varietal commercialization",
+        "tech_stack_needed": "Breeder seed maintenance, foundation and certified seed multiplication system, phenotyping protocols, varietal purity testing, extension demonstration plots, and basic seed traceability tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License top-performing mutant germplasm such as SM-07, SM-06, and SM-04 to public and private seed producers for regional variety development and branded sesame seed portfolios.",
+        "target_customers": "Bangladeshi seed companies, public breeding programs, and regional agri-input distributors",
+        "revenue_model": "Upfront licensing fees, milestone payments after release, and per-unit seed royalty",
+        "tech_stack_needed": "Distinctness-stability testing, germplasm documentation, variety registration support, seed quality assurance workflows, and legal licensing framework",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer multi-location varietal evaluation and mutation-breeding advisory services to crop improvement programs seeking faster identification of high-yield, short-duration lines.",
+        "target_customers": "Agricultural research institutes, NGOs working on oilseed productivity, government extension agencies, and private seed developers",
+        "revenue_model": "Project-based consulting fees, contract trials, and breeding program service agreements",
+        "tech_stack_needed": "Field trial design expertise, statistical analysis workflows, trait data management systems, and mutation breeding know-how",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Develop a training package for extension officers and seed entrepreneurs on production and agronomic management of short-duration, high-yield sesame mutants in Kharif systems.",
+        "target_customers": "Department of Agricultural Extension staff, local seed entrepreneurs, NGOs, and farmer producer groups",
+        "revenue_model": "Training fees, institutional contracts, and bundled extension support packages",
+        "tech_stack_needed": "Training curriculum, field demonstration kits, mobile advisory content, and simple yield-monitoring templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder sesame farmers in Bangladesh seeking early-maturing, higher-yielding Kharif varieties for rainfed production systems",
+      "Public and private seed companies looking for commercially viable sesame germplasm with superior yield performance",
+      "Agricultural extension agencies and NGOs promoting oilseed productivity and climate-resilient cropping intensification"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to advance SM-07, SM-06, and SM-04 through additional zonal and multi-season trials, then move the best-performing line into varietal release, certified seed multiplication, and farmer demonstration programs. Once performance stability is confirmed, seed companies or public seed systems can commercialize the line as a short-duration, high-yield sesame seed product for Kharif cultivation.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because sesame is an important Kharif oilseed crop and short-duration, higher-yielding varieties can improve land-use efficiency and fit better into tight crop rotations. Given Bangladesh's strong public-sector role in varietal testing and release, these mutants have clear potential for integration into national seed systems and expansion of domestic edible oil production.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:12:57.663907+00:00"
+  }
+]

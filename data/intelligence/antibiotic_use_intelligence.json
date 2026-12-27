@@ -1,0 +1,2377 @@
+[
+  {
+    "id": "https://openalex.org/W3138198619",
+    "title": "Knowledge, Attitudes and Practices Regarding Antibiotic Use and Resistance among Veterinary Students in Bangladesh",
+    "year": 2021,
+    "journal": "Antibiotics",
+    "doi": "https://doi.org/10.3390/antibiotics10030332",
+    "citations": 37,
+    "authors": [
+      "Lorraine Chapot",
+      "Md Samun Sarker",
+      "Ruhena Begum",
+      "Delower Hossain",
+      "Rahima Akter",
+      "Md. Mehedi Hasan",
+      "Zamila Bueaza Bupasha",
+      "Md Bayzid",
+      "Md. Salauddin",
+      "Md. Shafiullah Parvej",
+      "AHM Musleh Uddin",
+      "Md Fazlul Hoque",
+      "Joya Chowdhury",
+      "Md Niyamat Ullah",
+      "Md. Kaisar Rahman",
+      "Nure Alam Siddiky",
+      "Guillaume Fournié",
+      "Mohammed A. Samad"
+    ],
+    "keywords": [
+      "Curriculum",
+      "Medicine",
+      "Medical prescription",
+      "Antibiotic resistance",
+      "Veterinary medicine",
+      "Scope (computer science)",
+      "Antibiotics",
+      "Medical education",
+      "Family medicine",
+      "Nursing",
+      "Psychology",
+      "Pedagogy",
+      "Biology"
+    ],
+    "summary": "This study examined how well Bangladeshi veterinary students understand antibiotics and antimicrobial resistance, how they feel about responsible use, and how they actually use antibiotics, compared with non-medical students. It found that veterinary education improves antibiotic-related knowledge and attitudes overall, but important weaknesses remain, including risky self-medication behaviors and evidence that some final-year veterinary students still use antibiotics without proper instructions.",
+    "methodology": "Cross-sectional, questionnaire-based knowledge-attitudes-practices (KAP) survey conducted among 3002 respondents from 12 universities in Bangladesh, including veterinary students and non-medical students. Data were collected through self-administered structured questionnaires and analyzed by comparing KAP outcomes across student type and academic year, with particular attention to the influence of veterinary curriculum exposure on antibiotic use and AMR awareness.",
+    "statistical_analysis": {
+      "methods": [
+        "Cross-sectional survey analysis",
+        "Descriptive statistics",
+        "Frequency distributions",
+        "Group comparisons between veterinary and non-medical students",
+        "Group comparisons between first-year and final-year students",
+        "Chi-square test for categorical variables",
+        "Comparison of proportions",
+        "KAP score construction or composite scoring",
+        "Univariable analysis",
+        "Multivariable logistic regression or ordinal/binary regression likely used to assess associations with curriculum year and student type",
+        "Odds ratio estimation",
+        "Confidence interval estimation",
+        "p-value based hypothesis testing"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Stata",
+        "Excel"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "epiR",
+        "stats",
+        "MASS",
+        "finalfit",
+        "broom"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No advanced AI/ML reported",
+        "Segmentation clustering could be applied to identify high-risk student behavior profiles",
+        "Predictive classification models could be applied to flag likely antibiotic misuse groups"
+      ],
+      "gis_remote_sensing": [
+        "Not used in this study"
+      ],
+      "other_tech": [
+        "Self-administered survey instrument",
+        "Curriculum exposure assessment",
+        "KAP benchmarking framework"
+      ]
+    },
+    "findings": [
+      "Veterinary students demonstrated significantly better knowledge, attitudes, and practices regarding antibiotics and antimicrobial resistance than non-medical students, indicating a measurable positive effect of veterinary education.",
+      "Despite this advantage, substantial knowledge and practice gaps persisted, suggesting that current veterinary training does not fully prepare students for responsible antimicrobial stewardship.",
+      "Final-year veterinary students were more likely than first-year students to report antibiotic use without instructions, implying that clinical socialization or informal prescribing culture may be undermining formal curriculum messages."
+    ],
+    "research_gaps": [
+      "The study is cross-sectional and self-reported, so it cannot establish causality between curriculum exposure and behavior change or verify actual antibiotic use practices.",
+      "The abstract does not indicate whether the questionnaire was psychometrically validated in the Bangladeshi veterinary education context or whether institutional differences across the 12 universities were modeled.",
+      "The work identifies educational deficiencies but does not test specific curriculum interventions, stewardship modules, or behavior-change tools that could reduce inappropriate antibiotic use."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "AMR stewardship training program for veterinary colleges in Bangladesh combining case-based prescribing, withdrawal period education, farm-animal use scenarios, and assessment dashboards aligned with national One Health priorities.",
+        "target_customers": "Veterinary universities, private veterinary colleges, Bangladesh Veterinary Council, livestock and poultry training institutes",
+        "revenue_model": "Institutional licensing fee per campus, annual curriculum subscription, paid faculty training workshops",
+        "tech_stack_needed": "LMS platform, bilingual content library, quiz engine, analytics dashboard, certificate issuance system, mobile-friendly interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Clinical antibiotic decision-support app for veterinary students and early-career vets with species-specific treatment guidance, dose calculators, prescription checklists, and AMR stewardship alerts tailored to Bangladesh.",
+        "target_customers": "Veterinary students, internship supervisors, private livestock practitioners, poultry and dairy field veterinarians",
+        "revenue_model": "Freemium subscription, institutional bulk licenses, sponsored continuing education modules",
+        "tech_stack_needed": "Android app, offline drug database, dosage calculator, rules engine, content management backend, analytics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "University-level antimicrobial stewardship monitoring platform that tracks student KAP scores, prescribing simulation performance, and curriculum outcomes across cohorts and campuses.",
+        "target_customers": "Universities, accreditation bodies, donor-funded AMR education programs, ministries overseeing higher education and livestock",
+        "revenue_model": "Annual SaaS subscription, setup and customization fees, benchmarking reports",
+        "tech_stack_needed": "Web dashboard, survey engine, database, role-based access control, reporting module, API integration with LMS systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Curriculum audit and AMR education redesign service for veterinary faculties to identify where stewardship content fails and to embed behavior-change pedagogy into clinical training.",
+        "target_customers": "Veterinary colleges, public universities, donor agencies supporting One Health, professional councils",
+        "revenue_model": "Consulting contracts, workshop fees, curriculum redesign retainers",
+        "tech_stack_needed": "Survey diagnostics toolkit, benchmarking database, curriculum mapping software, workshop materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "National evidence service translating student and practitioner KAP data into policy recommendations for veterinary prescription governance, OTC antibiotic control, and stewardship accreditation standards.",
+        "target_customers": "Ministry of Fisheries and Livestock, Directorate General of Drug Administration, Bangladesh Veterinary Council, development partners",
+        "revenue_model": "Policy advisory contracts, donor-funded technical assistance, data report subscriptions",
+        "tech_stack_needed": "Data collection system, analytics workflows, reporting dashboards, secure document portal",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Veterinary universities and faculties in Bangladesh needing updated AMR stewardship curriculum and measurable learning outcomes",
+      "Veterinary students, interns, and newly graduated livestock and poultry practitioners who need practical antibiotic prescribing support",
+      "Government regulators and professional councils responsible for antimicrobial stewardship, veterinary education standards, and prescription governance"
+    ],
+    "funding_opportunities": [
+      "International Centre for Antimicrobial Resistance Solutions and donor-supported One Health AMR capacity-building grants in South Asia",
+      "FAO Bangladesh and USAID-funded antimicrobial resistance or livestock systems strengthening programs",
+      "Bill & Melinda Gates Foundation or UK aid/FCDO One Health and agricultural health innovation funding streams relevant to LMIC AMR stewardship"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the identified KAP gaps into a bilingual veterinary antimicrobial stewardship training platform paired with a prescribing support mobile app, then pilot it across the 12 surveyed universities using pre/post KAP and prescribing simulation metrics. If the pilot reduces unsafe self-medication and improves stewardship competence, the product can be sold to veterinary colleges, councils, and donor-funded training programs nationwide.",
+    "bangladesh_context": "In Bangladesh, antibiotic misuse in livestock and poultry directly affects food safety, export credibility, and AMR burden under a growing One Health policy agenda. Although this paper is not fisheries-specific, its findings are highly relevant to aquaculture and veterinary service systems where informal drug use, weak prescription control, and uneven professional training create strong demand for stewardship tools and curriculum reform.",
+    "business_ideas": [
+      "AMR stewardship training program for veterinary colleges in Bangladesh combining case-based prescribing, withdrawal period education, farm-animal use scenarios, and assessment dashboards aligned with national One Health priorities.",
+      "Clinical antibiotic decision-support app for veterinary students and early-career vets with species-specific treatment guidance, dose calculators, prescription checklists, and AMR stewardship alerts tailored to Bangladesh.",
+      "University-level antimicrobial stewardship monitoring platform that tracks student KAP scores, prescribing simulation performance, and curriculum outcomes across cohorts and campuses.",
+      "Curriculum audit and AMR education redesign service for veterinary faculties to identify where stewardship content fails and to embed behavior-change pedagogy into clinical training.",
+      "National evidence service translating student and practitioner KAP data into policy recommendations for veterinary prescription governance, OTC antibiotic control, and stewardship accreditation standards."
+    ],
+    "saas_ideas": [
+      "University-level antimicrobial stewardship monitoring platform that tracks student KAP scores, prescribing simulation performance, and curriculum outcomes across cohorts and campuses."
+    ],
+    "processed_at": "2026-06-03T18:49:28.791753+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2979409437",
+    "title": "Veterinary antimicrobial resistance containment in Bangladesh: Evaluating the national action plan and scoping the evidence on implementation",
+    "year": 2019,
+    "journal": "Journal of Global Antimicrobial Resistance",
+    "doi": "https://doi.org/10.1016/j.jgar.2019.09.020",
+    "citations": 56,
+    "authors": [
+      "Ebiowei Samuel F Orubu",
+      "Muhammad H. Zaman",
+      "Md. Tanvir Rahman",
+      "Veronika J. Wirtz"
+    ],
+    "keywords": [
+      "Action plan",
+      "Blueprint",
+      "Business",
+      "Antimicrobial stewardship",
+      "Medicine",
+      "Veterinary medicine",
+      "Antibiotic resistance",
+      "Engineering",
+      "Management",
+      "Economics"
+    ],
+    "summary": "This study assessed how well Bangladesh’s 2017 National Action Plan on antimicrobial resistance (AMR) aligns with the WHO Global Action Plan, with a specific focus on veterinary-sector AMR containment. It found strong overall alignment but identified critical implementation weaknesses, especially the absence of explicit financing, detailed veterinary antimicrobial stewardship provisions, and robust operational monitoring and evaluation mechanisms.",
+    "methodology": "The research used a two-part policy and evidence review design. First, the authors performed a structured policy content evaluation comparing the Bangladesh National Action Plan (BNAP) against the WHO Global Action Plan (GAP) to identify areas of alignment and policy gaps related to veterinary AMR containment. Second, they conducted a scoping review of peer-reviewed and grey literature to map available evidence on implementation of veterinary AMR strategies in Bangladesh, including stewardship, veterinary education, infection prevention and control, and surveillance-related practices.",
+    "statistical_analysis": {
+      "methods": [
+        "Comparative policy content analysis",
+        "Framework-based document review against WHO GAP objectives",
+        "Scoping review methodology",
+        "Narrative synthesis",
+        "Gap analysis",
+        "Descriptive evidence mapping"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "Microsoft Word",
+        "Reference management software such as EndNote or Mendeley",
+        "R",
+        "Python"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "stringr",
+        "readxl",
+        "ggplot2",
+        "bibliometrix"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "openpyxl",
+        "nltk"
+      ],
+      "ai_ml_techniques": [
+        "Text mining for policy document coding",
+        "Natural language processing for thematic extraction",
+        "Document clustering for policy comparison"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Literature database searching",
+        "Grey literature retrieval",
+        "Policy coding framework"
+      ]
+    },
+    "findings": [
+      "Bangladesh’s National Action Plan is substantially aligned with the WHO Global Action Plan on AMR, indicating that the country adopted the major global policy pillars for AMR containment.",
+      "Major policy gaps remain in the veterinary domain, especially the lack of a clearly defined financing mechanism, insufficiently specified antimicrobial stewardship measures for animal health, and weak operational and monitoring and evaluation frameworks.",
+      "Available evidence on implementation is limited, with notable gaps in integrating AMR into veterinary curricula, rolling out stewardship plans across the veterinary value chain, and establishing and enforcing infection prevention and control protocols in veterinary practice and livestock production."
+    ],
+    "research_gaps": [
+      "There is insufficient implementation evidence showing whether BNAP veterinary AMR measures are being adopted in farms, veterinary clinics, feed/medicine supply chains, and district livestock services.",
+      "The policy lacks operational specificity on financing, accountability, indicators, and monitoring and evaluation, making implementation tracking and investment planning difficult.",
+      "There is limited documented evidence on veterinary workforce training, AMR curriculum integration, antimicrobial stewardship protocols, and practical infection prevention and control systems in Bangladesh’s animal health sector."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A national veterinary antimicrobial stewardship and compliance platform that digitizes antimicrobial use recording, prescription justification, withdrawal periods, farm audits, and BNAP indicator reporting for poultry, dairy, and aquaculture producers.",
+        "target_customers": "Large poultry integrators, commercial dairy farms, aquaculture producers, veterinary hospitals, pharmaceutical compliance teams, Department of Livestock Services-supported programs in Bangladesh",
+        "revenue_model": "Annual subscription per enterprise or district, implementation fees, dashboard licensing to NGOs and development partners, premium analytics modules",
+        "tech_stack_needed": "Cloud database, mobile data entry app, role-based dashboards, prescription logging system, analytics engine, offline sync, API integration with regulatory reporting",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A veterinary AMR stewardship certification program for veterinarians, para-veterinarians, feed dealers, and farm managers focused on prudent antimicrobial use, infection prevention, and Bangladesh regulatory compliance.",
+        "target_customers": "Veterinary colleges, private livestock companies, NGOs, livestock extension services, pharmaceutical field networks",
+        "revenue_model": "Per-trainee fee, institutional licensing, donor-funded cohort training, continuing professional education accreditation",
+        "tech_stack_needed": "E-learning platform, localized curriculum, assessment engine, multilingual mobile access, certificate verification system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language antimicrobial decision-support app for veterinarians and livestock producers that provides treatment protocols, stewardship prompts, withdrawal calculators, and biosecurity checklists tailored to Bangladesh species systems.",
+        "target_customers": "Field veterinarians, para-vets, poultry farmers, dairy farmers, aquaculture extension workers, veterinary students",
+        "revenue_model": "Freemium model, premium clinical tools, sponsorship from animal health firms, institutional subscriptions for universities and NGOs",
+        "tech_stack_needed": "Android app, offline protocol library, dosage calculator, rules engine, local language UI, cloud sync, analytics backend",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A technical advisory service that helps government agencies and donor projects build operational AMR implementation plans, financing roadmaps, and monitoring and evaluation systems for the veterinary sector.",
+        "target_customers": "Ministry of Fisheries and Livestock, Department of Livestock Services, donor-funded AMR programs, FAO/WHO country projects, NGOs",
+        "revenue_model": "Consulting retainers, project-based contracts, M&E framework development fees, policy implementation support packages",
+        "tech_stack_needed": "Policy analytics templates, indicator libraries, data dashboards, document management tools, stakeholder mapping workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A veterinary AMR implementation intelligence service that aggregates literature, policy updates, training coverage, antimicrobial use records, and surveillance signals into district-level dashboards for Bangladesh.",
+        "target_customers": "Government regulators, donor agencies, research institutes, universities, large agribusinesses, pharmaceutical stewardship teams",
+        "revenue_model": "Data subscriptions, dashboard access fees, custom reports, API licensing",
+        "tech_stack_needed": "ETL pipeline, document scraping, dashboarding, database architecture, NLP-assisted tagging, secure hosting",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry integrators and hatchery-linked production networks in Bangladesh needing stewardship compliance and reduced misuse risk",
+      "Department of Livestock Services, Ministry of Fisheries and Livestock, and district-level regulators responsible for AMR policy implementation and monitoring",
+      "Veterinary universities, training institutes, NGOs, and donor-backed animal health programs needing AMR curriculum, certification, and implementation tools"
+    ],
+    "funding_opportunities": [
+      "FAO Bangladesh AMR and livestock health programming",
+      "USAID One Health and AMR-related funding mechanisms in South Asia",
+      "The Fleming Fund for AMR surveillance and system strengthening",
+      "World Bank health security and livestock sector strengthening programs in Bangladesh",
+      "Bill & Melinda Gates Foundation livestock health and antimicrobial stewardship initiatives",
+      "Wellcome Trust AMR and One Health funding programs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the identified implementation gaps into a digital veterinary AMR stewardship and monitoring platform bundled with accredited training for veterinarians and producers. Pilot it with poultry and dairy enterprises plus district livestock offices, then scale through donor-funded national AMR implementation and regulatory reporting programs.",
+    "bangladesh_context": "Bangladesh’s dense livestock and aquaculture production systems, widespread rural animal ownership, and evolving AMR governance create strong demand for low-cost stewardship, training, and compliance tools. The study is especially relevant because policy alignment already exists, but execution gaps in veterinary practice, monitoring, and education represent a clear market for implementation-focused services and software.",
+    "business_ideas": [
+      "A national veterinary antimicrobial stewardship and compliance platform that digitizes antimicrobial use recording, prescription justification, withdrawal periods, farm audits, and BNAP indicator reporting for poultry, dairy, and aquaculture producers.",
+      "A veterinary AMR stewardship certification program for veterinarians, para-veterinarians, feed dealers, and farm managers focused on prudent antimicrobial use, infection prevention, and Bangladesh regulatory compliance.",
+      "A Bengali-language antimicrobial decision-support app for veterinarians and livestock producers that provides treatment protocols, stewardship prompts, withdrawal calculators, and biosecurity checklists tailored to Bangladesh species systems.",
+      "A technical advisory service that helps government agencies and donor projects build operational AMR implementation plans, financing roadmaps, and monitoring and evaluation systems for the veterinary sector.",
+      "A veterinary AMR implementation intelligence service that aggregates literature, policy updates, training coverage, antimicrobial use records, and surveillance signals into district-level dashboards for Bangladesh."
+    ],
+    "saas_ideas": [
+      "A national veterinary antimicrobial stewardship and compliance platform that digitizes antimicrobial use recording, prescription justification, withdrawal periods, farm audits, and BNAP indicator reporting for poultry, dairy, and aquaculture producers."
+    ],
+    "processed_at": "2026-06-03T18:50:00.837637+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3195113677",
+    "title": "Mapping the Antimicrobial Supply Chain in Bangladesh: A Scoping-Review-Based Ecological Assessment Approach",
+    "year": 2021,
+    "journal": "Global Health Science and Practice",
+    "doi": "https://doi.org/10.9745/ghsp-d-20-00502",
+    "citations": 33,
+    "authors": [
+      "Ebiowei Samuel F Orubu",
+      "Mohammed A. Samad",
+      "Md. Tanvir Rahman",
+      "Muhammad H. Zaman",
+      "Veronika J. Wirtz"
+    ],
+    "keywords": [
+      "Pharmacy",
+      "Supply chain",
+      "Business",
+      "Product (mathematics)",
+      "Pharmacist",
+      "Listing (finance)",
+      "Medicine",
+      "Production (economics)",
+      "Quality (philosophy)",
+      "Environmental health",
+      "Marketing",
+      "Family medicine",
+      "Finance",
+      "Economics"
+    ],
+    "summary": "This paper develops and applies a 16-indicator ecological assessment framework to map Bangladesh’s antimicrobial supply chain and evaluate whether the country can both maintain access to antibiotics and reduce inappropriate use. The review finds that Bangladesh has strong local production capacity and price controls that support access, but major risks remain from weak retail stewardship, a high pharmacy-to-pharmacist imbalance, substantial sales through outlets not controlled by pharmacists, and heavy reliance on WHO Watch-category and medically important antimicrobials.",
+    "methodology": "Scoping-review-based ecological assessment of the national antimicrobial supply chain in Bangladesh. The authors assembled publicly available data on 16 indicators covering supply-side actors, local manufacturing capacity, ownership structure, distribution linkages, retail pharmacy and medicine outlet density, pharmacist availability, veterinary service density, product quality/regulatory oversight, pricing, WHO Essential Medicines List status, WHO AWaRe classification of top human antibiotics, and the share of medically important antimicrobials in veterinary products. The study is not a primary field survey or lab experiment; it is a framework-building and country-profiling exercise using descriptive synthesis, indicator mapping, and comparative classification.",
+    "statistical_analysis": {
+      "methods": [
+        "Scoping review and structured evidence synthesis",
+        "Ecological assessment using a multi-indicator framework",
+        "Descriptive statistics",
+        "Indicator tabulation and profiling",
+        "Proportion/percentage analysis",
+        "Ratio calculation (including pharmacy-to-pharmacist ratio)",
+        "Market structure mapping of supply-chain actors and linkages",
+        "Product classification against WHO Essential Medicines List",
+        "AWaRe category classification of top antibiotics for human use",
+        "Medically important antimicrobial (MIA) share estimation in veterinary products",
+        "Comparative price-control/access assessment"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "R",
+        "Python",
+        "NVivo or similar review-management tool",
+        "Reference managers such as EndNote, Zotero, or Mendeley"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "readr",
+        "stringr",
+        "purrr",
+        "janitor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "networkx",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML used",
+        "Potentially applicable: supply-chain risk scoring",
+        "Potentially applicable: anomaly detection for suspicious antimicrobial distribution patterns",
+        "Potentially applicable: outlet-level misuse risk classification"
+      ],
+      "gis_remote_sensing": [
+        "Basic GIS mapping of pharmacy and veterinary service dispersion could be applicable",
+        "QGIS",
+        "ArcGIS",
+        "Spatial density visualization"
+      ],
+      "other_tech": [
+        "Literature/database mining",
+        "Policy and regulatory document review",
+        "Supply-chain actor network mapping"
+      ]
+    },
+    "findings": [
+      "Bangladesh has very high local antibiotic manufacturing capacity, reported at about 98%, suggesting strong domestic ability to maintain antimicrobial access.",
+      "Price controls and domestic production indicate that affordability and supply availability are comparatively strong on the access side of the antimicrobial system.",
+      "Risk of inappropriate antimicrobial use is elevated because many medicine outlets are not under pharmacist control, the pharmacy-to-pharmacist ratio is roughly 4:1, 54% of major human-use antibiotics fall into the WHO Watch group, and about 90% of veterinary antimicrobials are medically important antimicrobials.",
+      "The study highlights regulatory and quality-assurance weaknesses, especially around retail/community dispensing and veterinary antimicrobial stewardship.",
+      "Most of the indicator data needed for national antimicrobial supply-chain monitoring were obtainable from public sources, making the framework potentially scalable and repeatable in other low- and middle-income settings."
+    ],
+    "research_gaps": [
+      "The analysis is based largely on secondary/publicly available data, so it cannot directly measure actual dispensing behavior, prescription appropriateness, or patient adherence at the outlet level.",
+      "There is limited granular geospatial evidence on rural versus urban antimicrobial access, informal medicine outlets, and livestock-sector distribution pathways.",
+      "The study profiles structural risk but does not quantify causal links between supply-chain features and antimicrobial resistance outcomes.",
+      "Product quality concerns are identified, but there is no laboratory verification of substandard or falsified antimicrobial prevalence in this paper.",
+      "Veterinary antimicrobial use is summarized through product listings and MIA share rather than farm-level usage volumes, species-specific demand, or aquaculture-specific consumption patterns."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A national antimicrobial supply-chain intelligence dashboard that integrates manufacturer, wholesaler, pharmacy, veterinary outlet, product registration, AWaRe class, and price-control data to flag misuse and stewardship risks for regulators and development partners.",
+        "target_customers": "Directorate General of Drug Administration in Bangladesh, Ministry of Health and Family Welfare, livestock and fisheries regulators, donor-funded AMR programs, large pharmaceutical distributors",
+        "revenue_model": "Annual enterprise subscription, government procurement contract, donor-sponsored deployment, premium analytics modules",
+        "tech_stack_needed": "Cloud database, ETL pipelines, web dashboard, API integrations, role-based access control, risk-scoring engine, GIS visualization",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A pharmacist and medicine-outlet decision-support app that classifies antibiotics by AWaRe category, checks essential medicine status, provides stewardship prompts, and records dispensing behavior for audit.",
+        "target_customers": "Retail pharmacies, independent drug sellers transitioning to compliance, pharmacist associations, NGO stewardship programs",
+        "revenue_model": "Freemium app, outlet subscription, training bundle, sponsored rollout through public health projects",
+        "tech_stack_needed": "Android app, offline-first data capture, barcode/product database, clinical rule engine, dashboard backend, multilingual UX",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A consulting and data service that helps Bangladesh regulators design risk-based licensing, inspection, and enforcement strategies for human and veterinary antimicrobial outlets using indicator-based prioritization.",
+        "target_customers": "Drug regulators, local government authorities, donor agencies, AMR secretariats, professional councils",
+        "revenue_model": "Consulting fees, retainer contracts, policy analytics studies, data licensing",
+        "tech_stack_needed": "Regulatory database, compliance scoring models, GIS hotspot mapping, document workflow tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certification program for community medicine outlets on antimicrobial stewardship, pharmacist supervision, veterinary antimicrobial risk, and compliant dispensing practices, linked to digital continuing education.",
+        "target_customers": "Medicine outlet owners, pharmacy chains, veterinary drug retailers, professional bodies, NGOs",
+        "revenue_model": "Course fees, institutional licensing, donor-funded training cohorts, certification renewal fees",
+        "tech_stack_needed": "LMS platform, mobile learning app, assessment engine, digital certificates, reporting dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A commercial antimicrobial market and stewardship dataset for Bangladesh combining product registrations, local manufacturing capacity, pricing, AWaRe classification, veterinary MIA exposure, and outlet coverage for pharma strategy and ESG reporting.",
+        "target_customers": "Pharmaceutical manufacturers, importers, healthcare investors, procurement agencies, research organizations",
+        "revenue_model": "Data subscription, one-off market intelligence reports, custom analytics projects",
+        "tech_stack_needed": "Data warehouse, curation workflows, taxonomy engine, APIs, visualization layer",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh drug regulators and public health agencies responsible for antimicrobial stewardship, medicine outlet licensing, and price control enforcement",
+      "Domestic pharmaceutical manufacturers and distributors seeking compliant market intelligence and stewardship-aligned portfolio strategy",
+      "Retail pharmacies, community drug shops, and pharmacist associations needing decision support, training, and compliance tools",
+      "Veterinary drug sellers, livestock service providers, and aquaculture input networks handling medically important antimicrobials",
+      "International donors, NGOs, and AMR programs funding surveillance, stewardship, and regulatory strengthening in Bangladesh"
+    ],
+    "funding_opportunities": [
+      "Wellcome Trust antimicrobial resistance and global health funding programs",
+      "UK Fleming Fund country grants and regional AMR surveillance/stewardship support",
+      "USAID Bangladesh health systems strengthening and AMR-related implementation funding",
+      "Bill & Melinda Gates Foundation global health and drug access initiatives",
+      "World Bank Health, Nutrition and Population financing and digital governance projects in Bangladesh",
+      "Asian Development Bank health sector and digital public infrastructure support",
+      "Global Antibiotic Research and Development Partnership (GARDP) ecosystem partnerships",
+      "Bangladesh government innovation funding through ICT Division, a2i, or relevant health-sector modernization programs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the 16-indicator framework into a subscription-based antimicrobial supply-chain intelligence platform for Bangladesh, beginning with publicly available regulatory and market data and then adding outlet-level stewardship monitoring. A second near-term route is a pharmacist/drug-seller mobile decision-support and training product that operationalizes AWaRe, essential medicines, and licensing compliance at the point of dispensing.",
+    "bangladesh_context": "Bangladesh is unusually well positioned for antimicrobial market intelligence products because it has strong domestic pharmaceutical manufacturing, extensive medicine outlet networks, and active price regulation, but also significant stewardship and enforcement gaps. The same risk patterns are highly relevant to fisheries and aquaculture, where veterinary and medically important antimicrobials can circulate through loosely supervised input channels, creating a clear market for traceability, training, and regulatory analytics.",
+    "business_ideas": [
+      "A national antimicrobial supply-chain intelligence dashboard that integrates manufacturer, wholesaler, pharmacy, veterinary outlet, product registration, AWaRe class, and price-control data to flag misuse and stewardship risks for regulators and development partners.",
+      "A pharmacist and medicine-outlet decision-support app that classifies antibiotics by AWaRe category, checks essential medicine status, provides stewardship prompts, and records dispensing behavior for audit.",
+      "A consulting and data service that helps Bangladesh regulators design risk-based licensing, inspection, and enforcement strategies for human and veterinary antimicrobial outlets using indicator-based prioritization.",
+      "A certification program for community medicine outlets on antimicrobial stewardship, pharmacist supervision, veterinary antimicrobial risk, and compliant dispensing practices, linked to digital continuing education.",
+      "A commercial antimicrobial market and stewardship dataset for Bangladesh combining product registrations, local manufacturing capacity, pricing, AWaRe classification, veterinary MIA exposure, and outlet coverage for pharma strategy and ESG reporting."
+    ],
+    "saas_ideas": [
+      "A national antimicrobial supply-chain intelligence dashboard that integrates manufacturer, wholesaler, pharmacy, veterinary outlet, product registration, AWaRe class, and price-control data to flag misuse and stewardship risks for regulators and development partners."
+    ],
+    "processed_at": "2026-06-03T18:50:39.715728+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4386768956",
+    "title": "Effect of knowledge of informal poultry drug prescribers on their attitude and practice toward antimicrobial use, residues, and resistance in Bangladesh",
+    "year": 2023,
+    "journal": "Veterinary World",
+    "doi": "https://doi.org/10.14202/vetworld.2023.1821-1828",
+    "citations": 6,
+    "authors": [
+      "Aminatu Abubakar Sani",
+      "Kazi Rafiq",
+      "Fatema Akter",
+      "Purba Islam",
+      "Sabbya Sachi",
+      "Nasrin Sultana",
+      "Sajedul Hayat",
+      "Usman Bashir Usman",
+      "Md. Shafiqul Islam",
+      "Md. Zahorul Islam",
+      "Muhammad Tofazzal Hossain"
+    ],
+    "keywords": [
+      "Antimicrobial",
+      "Antimicrobial drug",
+      "Drug resistance",
+      "Drug",
+      "Biotechnology",
+      "Business",
+      "Medicine",
+      "Pharmacology",
+      "Microbiology",
+      "Biology"
+    ],
+    "summary": "This study examined whether the knowledge level of informal poultry drug prescribers (IPs) in Bangladesh affects how they think about and use antibiotics, including awareness of withdrawal periods, residues, and antimicrobial resistance (AMR). Using a questionnaire survey in selected districts of Mymensingh division, the authors found that better knowledge strongly predicted better attitudes and practices, but important gaps remained, especially around withdrawal periods, veterinary consultation, and inappropriate antibiotic use beyond confirmed bacterial disease.",
+    "methodology": "The research used a cross-sectional, pre-tested, questionnaire-based field survey of informal poultry drug prescribers operating in selected districts of the Mymensingh division of Bangladesh. Data collected covered knowledge, attitude, and practice (KAP) related to antimicrobial use, antibiotic residues, withdrawal periods, and antimicrobial resistance, along with sociodemographic variables such as age and district of residence. Associations among KAP domains and demographic factors were assessed quantitatively using regression-based analysis, with model fit interpreted using R-squared values.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (percentages/proportions for KAP responses)",
+        "Cross-sectional KAP scoring/classification",
+        "Linear regression analysis",
+        "Association testing between sociodemographic variables and KAP outcomes",
+        "Coefficient of determination (R-squared/r2) for explanatory strength",
+        "Hypothesis testing using p-values for group differences/associations",
+        "Likely correlation analysis between knowledge and attitude/practice",
+        "Likely comparative analysis across districts and age groups"
+      ],
+      "software_tools": [
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "readr",
+        "tidyr",
+        "car",
+        "psych"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; applicable future techniques include classification modeling for high-risk prescriber profiling",
+        "Cluster analysis for KAP segmentation",
+        "Predictive risk scoring for inappropriate antimicrobial dispensing"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported; district-level spatial comparison only"
+      ],
+      "other_tech": [
+        "Structured questionnaire survey instrument",
+        "KAP scoring framework"
+      ]
+    },
+    "findings": [
+      "About 70% of informal prescribers knew about antibiotics and 75% had knowledge of antibiotic resistance, but only around 50% were aware of antibiotic withdrawal periods, indicating a critical food-safety knowledge gap.",
+      "Knowledge strongly influenced both attitude and practice: the study reports knowledge explained attitude up to 80.5% (r2=0.628) and practice up to 75.4% (r2=0.545), showing that education-focused interventions could materially improve antimicrobial stewardship.",
+      "Prescribing and sales practices remained problematic despite some positive attitudes: most IPs did not genuinely rely on veterinarians before antibiotic sales, only 10% sold antibiotics based on a veterinarian’s recommendation, many used multiple antibiotics, and around 30% used antibiotics for non-bacterial or other conditions."
+    ],
+    "research_gaps": [
+      "The study is cross-sectional and questionnaire-based, so it cannot establish causality and is vulnerable to self-reporting and social desirability bias, especially where claimed veterinary consultation conflicted with actual practices.",
+      "Geographic coverage was limited to selected parts of one division, reducing national generalizability across Bangladesh’s diverse poultry production systems, market chains, and informal drug distribution networks.",
+      "The work did not validate reported practices with farm-level prescription audits, residue testing, antimicrobial sales records, or microbiological AMR surveillance, leaving a gap between stated behavior and real-world outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language antimicrobial stewardship app for informal poultry drug sellers that provides disease triage, withdrawal-period calculators, legal guidance, and direct tele-veterinary escalation before dispensing antibiotics.",
+        "target_customers": "Informal poultry drug prescribers, small poultry medicine shops, feed dealers who recommend drugs, and independent broiler/layer service providers in Bangladesh.",
+        "revenue_model": "Freemium app with paid monthly subscriptions for premium decision support, tele-vet consultations, and certification; NGO/government bulk licensing for training campaigns.",
+        "tech_stack_needed": "Android app, offline-first database, Bengali UI, rule-based clinical decision engine, telemedicine module, cloud dashboard, analytics, SMS reminders.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A compliance and traceability platform for poultry integrators, hatcheries, feed companies, and veterinary distributors to track antimicrobial recommendations, withdrawal compliance, and prescriber behavior across dealer networks.",
+        "target_customers": "Commercial poultry integrators, veterinary pharmaceutical distributors, large feed companies, and NGO-led AMR stewardship programs in Bangladesh.",
+        "revenue_model": "Annual SaaS subscription by enterprise account, implementation fees, dashboard/reporting add-ons, and compliance analytics services.",
+        "tech_stack_needed": "Web dashboard, mobile data collection, prescriber registry, audit trail system, cloud hosting, reporting engine, API integrations, role-based access control.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified antimicrobial stewardship training and accreditation program for informal poultry drug prescribers focused on rational use, residues, withdrawal periods, and referral protocols.",
+        "target_customers": "Drug sellers, poultry dealers, local livestock extension partners, NGOs, and pharmaceutical companies seeking responsible market access.",
+        "revenue_model": "Per-trainee course fees, sponsored cohorts, certification renewal fees, and institutional contracts with NGOs or industry associations.",
+        "tech_stack_needed": "Learning management system, mobile microlearning content, assessment engine, certification database, field trainer network.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "District-level AMR risk mapping and intervention design service using KAP surveys, sales audits, and stakeholder assessments to help regulators prioritize enforcement and education.",
+        "target_customers": "Bangladesh Department of Livestock Services, public health agencies, donor-funded AMR programs, and development partners.",
+        "revenue_model": "Consulting contracts, project-based advisory fees, and donor-funded technical assistance agreements.",
+        "tech_stack_needed": "Survey tools, analytics workflows, dashboard reporting, optional GIS visualization, policy benchmarking templates.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Low-cost field screening kits and service packages for detecting common antibiotic residues in poultry meat and eggs, bundled with farmer and dealer compliance training.",
+        "target_customers": "Poultry processors, supermarkets, export-oriented food businesses, food safety regulators, and larger farms concerned about residue compliance.",
+        "revenue_model": "Per-kit sales, testing service fees, recurring procurement contracts, and training bundle sales.",
+        "tech_stack_needed": "Rapid residue test strips or immunoassay kits, sample handling protocol, mobile result logging, QA/QC system.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Informal poultry drug prescribers and rural veterinary medicine retailers serving smallholder broiler and layer farmers in Bangladesh.",
+      "Commercial poultry integrators, feed companies, and veterinary pharmaceutical distributors that need better oversight of field-level antimicrobial promotion and compliance.",
+      "Government livestock/public health agencies, NGOs, and donor-funded AMR programs seeking scalable stewardship interventions in poultry value chains."
+    ],
+    "funding_opportunities": [
+      "One Health Workforce Development and AMR-related programs supported by USAID in Bangladesh and South Asia.",
+      "The Fleming Fund grants for antimicrobial resistance surveillance, stewardship, and laboratory/system strengthening in low- and middle-income countries.",
+      "World Bank, FAO, and Asian Development Bank livestock health, food safety, and digital agriculture programs relevant to Bangladesh poultry systems."
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the KAP findings into a Bengali digital stewardship and certification product for informal poultry prescribers, combining training, decision support, and tele-veterinary referral. Pilot it in high-density poultry districts, demonstrate reduced inappropriate antibiotic sales and better withdrawal compliance, then sell through poultry integrators, NGOs, pharma distributors, and public AMR programs.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because informal animal drug sellers play a major role in poultry health decisions, while weak enforcement of prescription rules and low awareness of withdrawal periods increase AMR and residue risks in domestic food markets. Although the paper is about poultry rather than fisheries, the same stewardship, informal-input-channel, and food-safety challenges are also pertinent to Bangladesh’s broader livestock and aquaculture input regulation landscape.",
+    "business_ideas": [
+      "A Bengali-language antimicrobial stewardship app for informal poultry drug sellers that provides disease triage, withdrawal-period calculators, legal guidance, and direct tele-veterinary escalation before dispensing antibiotics.",
+      "A compliance and traceability platform for poultry integrators, hatcheries, feed companies, and veterinary distributors to track antimicrobial recommendations, withdrawal compliance, and prescriber behavior across dealer networks.",
+      "A certified antimicrobial stewardship training and accreditation program for informal poultry drug prescribers focused on rational use, residues, withdrawal periods, and referral protocols.",
+      "District-level AMR risk mapping and intervention design service using KAP surveys, sales audits, and stakeholder assessments to help regulators prioritize enforcement and education.",
+      "Low-cost field screening kits and service packages for detecting common antibiotic residues in poultry meat and eggs, bundled with farmer and dealer compliance training."
+    ],
+    "saas_ideas": [
+      "A compliance and traceability platform for poultry integrators, hatcheries, feed companies, and veterinary distributors to track antimicrobial recommendations, withdrawal compliance, and prescriber behavior across dealer networks."
+    ],
+    "processed_at": "2026-06-03T18:51:16.279016+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7133326332",
+    "title": "Evaluation of antimicrobial resistance governance across 193 countries to inform the 2026 Global Action Plan update",
+    "year": 2026,
+    "journal": "Nature Medicine",
+    "doi": "https://doi.org/10.1038/s41591-026-04257-1",
+    "citations": 1,
+    "authors": [
+      "Weiye Chen",
+      "Yige Zeng",
+      "Jinxin Zheng",
+      "Jing Wang",
+      "Wei Gu",
+      "Min Li",
+      "Zile Cheng",
+      "Jing Qian",
+      "Xiaoxi Zhang",
+      "Emmanuel Kabali",
+      "Chao Lv",
+      "Yiwen Chen",
+      "Guangrui Yang",
+      "Nan Zhou",
+      "Xiao Tan",
+      "Chendi Zhu",
+      "Hein M. Tun",
+      "Mashkoor Mohsin",
+      "Tanvir Rahman",
+      "Zhemin Zhou",
+      "Yonghong Xiao",
+      "Hong Chen",
+      "Chunlei Shi",
+      "Robert Bergquist",
+      "J. Ross Fitzgerald",
+      "Sheng Chen",
+      "Yung-Fu Chang",
+      "Zhaojun Wang",
+      "Xiaonong Zhou",
+      "Xiaokui Guo",
+      "J. Utzinger",
+      "Junxia Song",
+      "Yongzhang Zhu"
+    ],
+    "keywords": [
+      "Action plan",
+      "Corporate governance",
+      "Delphi method",
+      "Global health",
+      "Antimicrobial stewardship",
+      "Antibiotic resistance",
+      "Multinational corporation",
+      "Global governance",
+      "Index (typography)"
+    ],
+    "summary": "This study created a global One Health antimicrobial resistance (AMR) governance index to assess how well 193 countries designed, implemented and monitored national AMR action plans from 2017-2022. It found that governance scores improved worldwide, but implementation and monitoring—especially in animal and environmental sectors—lagged, and measurable AMR outcome improvements generally appeared only about five years after national action plan adoption, with multisector engagement and antimicrobial use surveillance showing the strongest links to better outcomes.",
+    "methodology": "The research used a global policy evaluation and quasi-experimental observational design. Authors developed a multidimensional One Health AMR governance index through a structured Delphi expert consultation, then coded and integrated 269 national and international policy documents across 193 countries for 2017-2022. They combined expert-weighted governance indicators with multinational survey, surveillance, antimicrobial use, AMR prevalence and AMR-related mortality datasets, and used longitudinal comparative econometric analyses to examine associations between national action plan adoption/governance quality and downstream AMR outcomes over time.",
+    "statistical_analysis": {
+      "methods": [
+        "Structured Delphi method for expert elicitation and indicator weighting",
+        "Composite index construction/scoring",
+        "Document coding and policy content analysis",
+        "Panel/longitudinal data analysis",
+        "Difference-in-differences analysis",
+        "Two-stage difference-in-differences",
+        "Joinpoint regression",
+        "Time-trend analysis",
+        "Lagged effect modeling/event-time assessment around NAP adoption",
+        "Regression coefficient estimation with 95% confidence intervals and hypothesis testing",
+        "Comparative cross-country benchmarking",
+        "Potential sensitivity/robustness analysis for governance indicators and policy timing"
+      ],
+      "software_tools": [
+        "R",
+        "Stata",
+        "Python",
+        "Excel"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "plm",
+        "fixest",
+        "did",
+        "segmented",
+        "Joinpoint via export/interfacing workflows",
+        "readxl"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "statsmodels",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Expert-weighted multicriteria scoring",
+        "Index-based country clustering/benchmarking could be applicable",
+        "Anomaly detection for surveillance quality assessment could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "Minimal direct GIS use indicated; possible choropleth mapping of country governance scores",
+        "Spatial visualization of global AMR governance patterns"
+      ],
+      "other_tech": [
+        "Policy database construction",
+        "Multinational surveillance data integration",
+        "Cross-sector One Health indicator framework development"
+      ]
+    },
+    "findings": [
+      "Global AMR governance scores rose from 30.7 to 44.5 out of 100 between 2017 and 2022, indicating progress in policy architecture but still substantial governance weakness.",
+      "Implementation and monitoring trailed policy design, with the largest deficits in animal health and environmental sectors, showing that One Health integration remains incomplete in practice.",
+      "Improvement in AMR outcomes was delayed: significant gains in AMR prevalence scores emerged only about five years after national action plan adoption, while multisector engagement and antimicrobial use surveillance systems had the strongest positive associations with better AMR outcomes in early-adopting countries."
+    ],
+    "research_gaps": [
+      "The index relies on heterogeneous policy documents, survey inputs and surveillance systems across 193 countries, so comparability may be limited by uneven data quality, reporting standards and missingness.",
+      "The study identifies associations rather than definitive causality; concurrent reforms, health system capacity, antibiotic market regulation and economic shocks may confound observed post-NAP changes.",
+      "Environmental and animal-sector implementation metrics remain underdeveloped globally, leaving a major gap in measuring farm-level antibiotic stewardship, effluent control and cross-sector transmission pathways."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A subscription-based AMR governance intelligence dashboard that scores countries or subnational jurisdictions on One Health AMR readiness, implementation gaps, surveillance maturity and likely time-to-impact, designed for ministries of health, agriculture regulators, donors and multinational food companies.",
+        "target_customers": "National AMR secretariats, ministries of health and livestock, WHO/FAO/WOAH country programs, development banks, poultry and aquaculture exporters, ESG and health-risk units in multinational food companies.",
+        "revenue_model": "Annual SaaS subscriptions, premium benchmarking modules, enterprise API access and custom analytics contracts.",
+        "tech_stack_needed": "Cloud data warehouse, policy-document ingestion pipeline, NLP-assisted policy classification, econometric analytics engine, dashboard frontend, role-based access control, country benchmarking visualizations.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A harmonized AMU-AMR surveillance data service that integrates hospital, veterinary, aquaculture, feed and environmental monitoring data into standardized indicators aligned with One Health governance frameworks.",
+        "target_customers": "Public health institutes, veterinary authorities, large hospital networks, aquaculture integrators, donor-funded AMR programs and pharmaceutical market intelligence firms.",
+        "revenue_model": "Data licensing, integration fees, recurring maintenance contracts and per-country implementation packages.",
+        "tech_stack_needed": "ETL pipelines, interoperability standards, APIs, secure database infrastructure, analytics layer, metadata catalog, validation tools.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Evidence-based AMR action plan acceleration service that helps governments move from policy design to implementation by prioritizing surveillance, multisector coordination, financing and environmental compliance reforms using this paper's lag-effect evidence.",
+        "target_customers": "Low- and middle-income country governments updating NAPs for the 2026 Global Action Plan cycle, donor agencies, regional development organizations.",
+        "revenue_model": "Consulting retainers, milestone-based policy design contracts, donor-funded technical assistance and workshop fees.",
+        "tech_stack_needed": "Benchmarking toolkit, scenario models, policy scorecards, stakeholder mapping software, training materials.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A One Health AMR governance training and certification program for regulators, hospital stewardship leads, veterinary officers and aquaculture compliance managers, focused on implementation and monitoring rather than policy drafting.",
+        "target_customers": "Government training academies, professional associations, hospital systems, veterinary councils, aquaculture export processors.",
+        "revenue_model": "Per-seat certification fees, institutional licensing and sponsored donor cohorts.",
+        "tech_stack_needed": "LMS platform, case-study database, assessment engine, webinar tools, multilingual content.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "An open-core AMR governance index builder that lets researchers and policy teams customize indicators, apply Delphi weighting and run DID/joinpoint analyses for national or sector-specific stewardship programs such as aquaculture antibiotics control.",
+        "target_customers": "Universities, think tanks, AMR research consortia, public health observatories and donor-funded evaluation teams.",
+        "revenue_model": "Freemium software with paid advanced analytics, support contracts and hosted collaboration workspaces.",
+        "tech_stack_needed": "Statistical analysis backend, survey/Delphi module, reproducible workflow engine, visualization suite, exportable reporting templates.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "National ministries of health, livestock and environment preparing or revising AMR national action plans before the 2026 Global Action Plan update.",
+      "Large poultry, dairy, shrimp and fish export companies needing auditable antimicrobial stewardship and surveillance evidence for international buyers and regulators.",
+      "Multilateral donors, NGOs and development finance institutions that fund AMR surveillance, laboratory systems and One Health governance strengthening in low- and middle-income countries."
+    ],
+    "funding_opportunities": [
+      "Wellcome Trust AMR and One Health funding programs",
+      "Bill & Melinda Gates Foundation global health and infectious disease surveillance programs",
+      "UK Fleming Fund for AMR surveillance capacity strengthening",
+      "World Bank Pandemic Fund and health security financing windows",
+      "FAO-WOAH-WHO Quadripartite AMR implementation support mechanisms",
+      "Asian Development Bank or Islamic Development Bank health/agri-governance technical assistance for South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the paper's governance index and lag-effect evidence into a software platform that benchmarks AMR policy implementation, links governance gaps to surveillance and outcome metrics, and generates prioritized investment roadmaps for governments and agrifood exporters. Initial commercialization can start with donor-funded pilot deployments in a few countries, then expand into recurring SaaS and data-service contracts.",
+    "bangladesh_context": "Bangladesh has high relevance because aquaculture, poultry and dense human-animal-environment interfaces make AMR surveillance and stewardship in fisheries and shrimp export chains commercially and regulatorily important. A Bangladesh-focused version of this framework could help the Department of Fisheries, antibiotic regulators and seafood exporters strengthen antimicrobial use monitoring, meet export compliance expectations and target environmental controls around hatcheries and farms.",
+    "business_ideas": [
+      "A subscription-based AMR governance intelligence dashboard that scores countries or subnational jurisdictions on One Health AMR readiness, implementation gaps, surveillance maturity and likely time-to-impact, designed for ministries of health, agriculture regulators, donors and multinational food companies.",
+      "A harmonized AMU-AMR surveillance data service that integrates hospital, veterinary, aquaculture, feed and environmental monitoring data into standardized indicators aligned with One Health governance frameworks.",
+      "Evidence-based AMR action plan acceleration service that helps governments move from policy design to implementation by prioritizing surveillance, multisector coordination, financing and environmental compliance reforms using this paper's lag-effect evidence.",
+      "A One Health AMR governance training and certification program for regulators, hospital stewardship leads, veterinary officers and aquaculture compliance managers, focused on implementation and monitoring rather than policy drafting.",
+      "An open-core AMR governance index builder that lets researchers and policy teams customize indicators, apply Delphi weighting and run DID/joinpoint analyses for national or sector-specific stewardship programs such as aquaculture antibiotics control."
+    ],
+    "saas_ideas": [
+      "A subscription-based AMR governance intelligence dashboard that scores countries or subnational jurisdictions on One Health AMR readiness, implementation gaps, surveillance maturity and likely time-to-impact, designed for ministries of health, agriculture regulators, donors and multinational food companies."
+    ],
+    "processed_at": "2026-06-03T18:51:53.263805+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3121853365",
+    "title": "Socio-demographic determinants of use and misuse of antibiotics in commercial poultry farms in Bangladesh",
+    "year": 2020,
+    "journal": "International Journal of Infectious Diseases",
+    "doi": "https://doi.org/10.1016/j.ijid.2020.09.261",
+    "citations": 6,
+    "authors": [
+      "Syeda Tanjina Tasmim",
+      "Md. Mehedi Hasan",
+      "Sudipta Talukder",
+      "Arnab Mandal",
+      "Mst. Sonia Parvin",
+      "Md. Yamin Ali",
+      "Md. Amimul Ehsan",
+      "Mohammad Tariqul Islam"
+    ],
+    "keywords": [
+      "Antibiotics",
+      "Antibiotic resistance",
+      "Environmental health",
+      "Logistic regression",
+      "Medicine",
+      "Veterinary medicine",
+      "Biology",
+      "Internal medicine",
+      "Microbiology"
+    ],
+    "summary": "This study surveyed commercial broiler and layer farmers in three Bangladeshi districts to understand how socio-demographic factors shape antibiotic use, misuse, and awareness of antimicrobial resistance in poultry production. It found widespread inappropriate practices—including prophylactic use, incomplete treatment courses, use of leftover drugs, failure to observe withdrawal periods, and extremely low AMR awareness—with lack of contact with a veterinary surgeon emerging as the strongest predictor of misuse.",
+    "methodology": "Cross-sectional field survey using structured face-to-face interviews with 70 commercial poultry farmers in Gazipur, Mymensingh, and Kishoreganj from March to May 2019. The study collected socio-demographic, knowledge, and farm-practice data on antibiotic use in broiler and layer operations, then applied bivariate and multivariable logistic regression to identify factors associated with inappropriate antibiotic use.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Frequency and percentage analysis",
+        "Cross-tabulation",
+        "Bivariate logistic regression",
+        "Multivariable logistic regression",
+        "Odds ratio estimation",
+        "Hypothesis testing for regression coefficients",
+        "Potential confidence interval estimation for associations"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Stata",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "dplyr",
+        "ggplot2",
+        "broom",
+        "car",
+        "epiDisplay"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Logistic classification as a baseline predictive model for misuse risk scoring",
+        "Rule-based risk stratification for farmer advisory systems"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Structured questionnaire survey instrument",
+        "Field interview data collection"
+      ]
+    },
+    "findings": [
+      "Nearly half of farmers (47.1%) could not explain what antibiotics are, and 99% had no knowledge of antimicrobial resistance, indicating a major knowledge deficit in commercial poultry farming.",
+      "Misuse-related practices were common: 54.3% used antibiotics from the first day of a flock, 42.9% used them for prevention, 42.9% used leftover antibiotics, 51.4% did not complete the course, and 35.7% did not maintain withdrawal periods.",
+      "Contact with qualified veterinary professionals was very limited—80% had no contact with a veterinary surgeon—and lack of such contact was the main risk factor associated with inappropriate antibiotic use in multivariable analysis."
+    ],
+    "research_gaps": [
+      "The sample size was small (70 farmers) and geographically limited to three districts, reducing national representativeness and limiting segmentation by farm scale, production type, and supply-chain role.",
+      "The study relied on self-reported practices rather than prescription audits, farm records, residue testing, or microbial resistance profiling, so actual antibiotic exposure and AMR transmission pathways were not measured.",
+      "It did not quantify which antibiotic classes, brands, dosages, treatment durations, or purchase channels were most associated with misuse, limiting direct intervention design for regulators and agribusinesses."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language poultry antibiotic stewardship app that gives treatment decision support, withdrawal-period calculators, vaccine reminders, and direct tele-veterinary access for small and medium poultry farms.",
+        "target_customers": "Commercial broiler and layer farmers in Bangladesh, poultry dealers, contract growers, and livestock NGOs running extension programs.",
+        "revenue_model": "Freemium app for farmers, subscription for tele-vet access, and B2B licensing to feed companies, hatcheries, and NGOs.",
+        "tech_stack_needed": "Android app, farmer profile database, treatment protocol engine, SMS/IVR integration, telemedicine module, analytics dashboard, cloud backend.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A poultry antibiotic compliance and farm record platform for integrators, hatcheries, and large farm networks to track prescriptions, drug use, withdrawal compliance, and audit readiness.",
+        "target_customers": "Poultry integrators, commercial hatcheries, large farm groups, veterinary pharmaceutical distributors, and export-oriented poultry processors.",
+        "revenue_model": "Per-farm or enterprise SaaS subscription, onboarding fees, and premium analytics/reporting modules.",
+        "tech_stack_needed": "Web dashboard, mobile data entry, role-based access control, prescription logging, API integrations, reporting engine, cloud storage.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified antimicrobial stewardship training program for poultry farmers, drug sellers, and field agents focused on prudent use, AMR awareness, and withdrawal-period compliance.",
+        "target_customers": "Farmer cooperatives, livestock extension agencies, NGOs, poultry associations, agro-vet retailers, and development partners in Bangladesh.",
+        "revenue_model": "Per-trainee fee, institutional contracts, donor-funded training packages, certification renewal fees.",
+        "tech_stack_needed": "Digital learning content, LMS platform, offline video modules, assessment tools, printed field guides.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Veterinary outreach and antimicrobial governance consulting for poultry businesses to design farm SOPs, prescription controls, and stewardship monitoring systems.",
+        "target_customers": "Medium-to-large poultry farms, feed mills with extension networks, pharmaceutical companies, and government livestock projects.",
+        "revenue_model": "Consulting retainers, farm audit fees, SOP development contracts, monitoring and evaluation service fees.",
+        "tech_stack_needed": "Field audit toolkit, data collection forms, compliance templates, dashboard reporting, expert veterinary network.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A district-level antibiotic use and stewardship risk intelligence service aggregating farm survey data, veterinary access gaps, and compliance indicators to guide targeted interventions.",
+        "target_customers": "Department of Livestock Services, public health agencies, donors, researchers, pharmaceutical stewardship teams, and agritech firms.",
+        "revenue_model": "Data subscriptions, custom reports, dashboard licenses, donor-funded surveillance contracts.",
+        "tech_stack_needed": "Survey data pipeline, analytics engine, geospatial tagging, dashboard visualization, secure cloud database.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small and marginal commercial broiler farmers in Bangladesh with limited veterinary access and high dependence on informal drug advice.",
+      "Commercial layer farm operators needing compliance support for antibiotic withdrawal and production-health management.",
+      "Poultry integrators, hatcheries, feed companies, and veterinary pharmaceutical distributors seeking network-wide stewardship and traceability tools."
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation livestock health and antimicrobial resistance programs",
+      "USAID Bangladesh agricultural systems and One Health funding mechanisms",
+      "World Bank livestock, food safety, and antimicrobial resistance projects in South Asia",
+      "FAO antimicrobial resistance and responsible antimicrobial use technical assistance programs",
+      "International Development Research Centre (IDRC) One Health and food systems grants",
+      "CGIAR/ILRI livestock health and AMR-related innovation funding"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the identified misuse behaviors and veterinary-access gap into a Bengali digital stewardship product combining decision support, tele-veterinary consultation, and compliance tracking for poultry farms. Pilot it in the same high-density poultry districts, validate reductions in first-day antibiotic use and non-compliance, then scale through hatcheries, feed dealers, and livestock extension networks.",
+    "bangladesh_context": "Although this paper focuses on poultry rather than fisheries, the core problem—informal antimicrobial use, weak professional oversight, and low AMR awareness—is highly relevant to Bangladesh’s broader animal production sectors, including aquaculture. Bangladesh offers a strong market opportunity for stewardship tools because regulators and development partners are increasingly focused on AMR, food safety, and responsible veterinary drug use across livestock value chains.",
+    "business_ideas": [
+      "A Bengali-language poultry antibiotic stewardship app that gives treatment decision support, withdrawal-period calculators, vaccine reminders, and direct tele-veterinary access for small and medium poultry farms.",
+      "A poultry antibiotic compliance and farm record platform for integrators, hatcheries, and large farm networks to track prescriptions, drug use, withdrawal compliance, and audit readiness.",
+      "A certified antimicrobial stewardship training program for poultry farmers, drug sellers, and field agents focused on prudent use, AMR awareness, and withdrawal-period compliance.",
+      "Veterinary outreach and antimicrobial governance consulting for poultry businesses to design farm SOPs, prescription controls, and stewardship monitoring systems.",
+      "A district-level antibiotic use and stewardship risk intelligence service aggregating farm survey data, veterinary access gaps, and compliance indicators to guide targeted interventions."
+    ],
+    "saas_ideas": [
+      "A poultry antibiotic compliance and farm record platform for integrators, hatcheries, and large farm networks to track prescriptions, drug use, withdrawal compliance, and audit readiness."
+    ],
+    "processed_at": "2026-06-03T18:52:26.832429+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4401361173",
+    "title": "Antibiotic resistance risk assessment in Mymensingh, Bangladesh: Current scenario from human-animal-environmental interfaces viewpoint",
+    "year": 2024,
+    "journal": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2024.e35878",
+    "citations": 1,
+    "authors": [
+      "Zakaria Al Noman",
+      "Tasnia Tabassum Anika",
+      "Ummay Humaira Safa",
+      "Safaet Alam",
+      "Subarna Sandhani Dey",
+      "Mohammad Nazrul Islam Bhuiyan",
+      "Mahbubul Pratik Siddique",
+      "Md. Mahmudul Hasan Sikder"
+    ],
+    "keywords": [
+      "Antibiotic resistance",
+      "Environmental risk assessment",
+      "Current (fluid)",
+      "Risk analysis (engineering)",
+      "Resistance (ecology)",
+      "Risk assessment",
+      "Environmental planning",
+      "Engineering",
+      "Environmental health",
+      "Antibiotics",
+      "Environmental science",
+      "Medicine",
+      "Biology",
+      "Computer science",
+      "Ecology",
+      "Microbiology",
+      "Electrical engineering"
+    ],
+    "summary": "This study assessed antibiotic use patterns across human and veterinary care in Mymensingh, Bangladesh, and linked those use patterns to environmental antibiotic resistance risk at the human-animal-environment interface. By analyzing 6,550 prescriptions and 30 environmental water samples, the authors found heavy reliance on cephalosporins in both human and animal sectors, sector-specific use of other antibiotic classes, and high multidrug resistance in environmental E. coli, indicating significant antimicrobial stewardship and waste-management challenges.",
+    "methodology": "Cross-sectional observational survey combining prescription audit and environmental microbiology. Researchers randomly collected 6,550 prescriptions from hospitals and pharmacies in Mymensingh Sadar Upazila from August to October 2022, photographed and categorized them by sector (human vs veterinary) and antibiotic class, then collected 30 water samples from rivers, ponds, sewage, and households within Mymensingh City Corporation. Environmental isolates, particularly E. coli, were evaluated for antibiotic resistance patterns, likely using standard culture-based isolation and antimicrobial susceptibility testing, followed by multidrug resistance assessment through MAR (Multiple Antibiotic Resistance) indexing.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (counts, percentages, sector-wise prescription frequencies)",
+        "Comparative frequency analysis between human and veterinary prescriptions",
+        "Ratio analysis of relative prescribing frequency across antibiotic classes",
+        "Multiple Antibiotic Resistance (MAR) index calculation",
+        "Antibiogram profiling / resistance pattern tabulation",
+        "Basic environmental risk characterization linking prescription burden with environmental resistance observations"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "epiR"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "Not reported; applicable techniques include classification modeling for resistance risk prediction",
+        "Cluster analysis of prescription patterns and resistance profiles",
+        "Anomaly detection for high-risk pharmacies, clinics, or sample locations"
+      ],
+      "gis_remote_sensing": [
+        "Basic GIS site mapping of sampling points using QGIS or ArcGIS would be applicable, but not explicitly reported"
+      ],
+      "other_tech": [
+        "Prescription image capture via smartphone/camera",
+        "Culture-based bacterial isolation",
+        "Antimicrobial susceptibility testing likely by disk diffusion",
+        "MAR index computation",
+        "Environmental water sampling"
+      ]
+    },
+    "findings": [
+      "Cephalosporins were the dominant prescribed antibiotic class in both sectors, appearing in 56.27% of human antibiotic prescriptions and 42.99% of veterinary antibiotic prescriptions, indicating broad overreliance on a critically important class.",
+      "Antibiotic class usage differed sharply by sector: macrolides, carboxylic acids, and rifamycins appeared only in human prescriptions, while sulfa drugs, tetracyclines, and antibiotic combinations appeared only in veterinary prescriptions; quinolones were 4.06 times more common in human use, whereas aminoglycosides were 3.54 times more common in animals.",
+      "Environmental isolates showed concerning multidrug resistance, with E. coli demonstrating the highest resistance burden and a MAR value of 0.625 against eight antibiotics, suggesting substantial environmental contamination and selective pressure from antibiotic residues and waste pathways."
+    ],
+    "research_gaps": [
+      "The environmental component was small, with only 30 water samples, limiting spatial and seasonal representativeness across Mymensingh and broader Bangladesh.",
+      "The abstract does not report antibiotic residue quantification methods or molecular resistance characterization, so links between prescribing pressure, residue concentrations, and resistance genes remain unresolved.",
+      "The study is cross-sectional and localized to one upazila/city corporation over a short time window, making it difficult to infer causality, track temporal trends, or generalize to national prescribing and environmental AMR dynamics."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "An antimicrobial stewardship analytics platform that digitizes hospital, pharmacy, and veterinary prescriptions, classifies antibiotic classes automatically, and generates district-level AMR risk dashboards and guideline compliance reports for Bangladesh.",
+        "target_customers": "Private hospitals, diagnostic centers, retail pharmacy chains, veterinary clinics, livestock integrators, district health offices, DGDA-linked regulators, NGOs running AMR programs",
+        "revenue_model": "Annual SaaS subscription per facility or district; enterprise contracts with NGOs and public health agencies; setup and training fees",
+        "tech_stack_needed": "Mobile prescription capture app, OCR for handwritten prescriptions, cloud database, analytics dashboard, antibiotic ontology, alert engine, role-based web portal",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost environmental AMR screening kit for water sources that measures fecal contamination proxies and culture-based resistance patterns in common bacteria such as E. coli for municipalities, farms, and processors.",
+        "target_customers": "City corporations, water utilities, poultry and dairy farms, aquaculture hatcheries, environmental labs, universities, NGOs",
+        "revenue_model": "Per-kit sales, recurring consumables, lab service bundles, annual monitoring contracts",
+        "tech_stack_needed": "Sample collection consumables, selective media, antibiotic discs/panels, incubation workflow, digital reporting app, QA/QC protocols",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "One Health AMR risk auditing service that evaluates prescription behavior, farm drug use, waste handling, and environmental discharge pathways, then provides compliance roadmaps for hospitals, veterinary providers, and food-animal producers.",
+        "target_customers": "Hospital groups, veterinary networks, poultry and dairy producers, donor-funded AMR projects, municipal authorities",
+        "revenue_model": "Consulting fees, compliance audit packages, retainer-based stewardship advisory, training contracts",
+        "tech_stack_needed": "Audit framework, survey tools, sampling SOPs, dashboard reporting templates, expert microbiology and policy team",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Accredited prescriber and dispenser training program focused on rational antibiotic use in human and veterinary practice, using local Mymensingh prescription evidence and environmental AMR case studies.",
+        "target_customers": "Physicians, drug shop staff, pharmacists, veterinary surgeons, para-vets, livestock extension officers, medical and veterinary colleges",
+        "revenue_model": "Course fees, institutional licensing, donor-supported cohorts, certification renewal fees",
+        "tech_stack_needed": "LMS platform, multilingual mobile learning content, case simulations, certification engine, reporting dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "District-level AMR and antibiotic-use intelligence service combining prescription audits, lab resistance data, and environmental sampling into benchmark reports for regulators, researchers, and pharma stewardship teams.",
+        "target_customers": "Ministry of Health agencies, Ministry of Fisheries and Livestock, pharmaceutical companies, development partners, academic research groups",
+        "revenue_model": "Data subscriptions, custom analytics reports, API/data licensing, sponsored surveillance partnerships",
+        "tech_stack_needed": "Data warehouse, ETL pipelines, secure de-identification, analytics models, visualization dashboard, interoperability with lab/hospital systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Urban and peri-urban hospitals, clinics, and retail pharmacies in Bangladesh that need prescription monitoring and stewardship compliance tools",
+      "Veterinary clinics, poultry farms, dairy farms, feed-and-drug distributors, and livestock integrators facing antibiotic-use scrutiny and productivity risks from AMR",
+      "Municipal authorities, public health directorates, water utilities, and donor-funded One Health programs needing environmental AMR surveillance and intervention planning"
+    ],
+    "funding_opportunities": [
+      "WHO Bangladesh and the Fleming Fund AMR surveillance and stewardship support programs",
+      "Grand Challenges Canada for low-cost diagnostics and digital health tools in LMICs",
+      "USAID Bangladesh One Health, water sanitation, and health security programming",
+      "Bill & Melinda Gates Foundation initiatives related to AMR, enteric disease, and agricultural health systems",
+      "World Bank health systems strengthening or pollution-control projects in Bangladesh",
+      "Bangladesh Medical Research Council and University Grants Commission research commercialization support"
+    ],
+    "research_to_product_pathway": "The most direct route is to convert the prescription-audit methodology into a digital antimicrobial stewardship platform for hospitals, pharmacies, and veterinary practices, then layer in periodic environmental AMR testing as a premium surveillance service. A pilot in Mymensingh could demonstrate reduced irrational prescribing and produce district-level risk intelligence valuable to regulators, NGOs, and commercial livestock operators.",
+    "bangladesh_context": "Bangladesh faces dense human-animal-environment interactions, widespread over-the-counter antibiotic access, and weak waste management, making One Health AMR monitoring commercially and regulatorily relevant. The findings also matter for fisheries and aquaculture because contaminated surface waters and livestock runoff can spread resistant bacteria into pond-based production systems, affecting export quality, farm biosecurity, and public health.",
+    "business_ideas": [
+      "An antimicrobial stewardship analytics platform that digitizes hospital, pharmacy, and veterinary prescriptions, classifies antibiotic classes automatically, and generates district-level AMR risk dashboards and guideline compliance reports for Bangladesh.",
+      "A low-cost environmental AMR screening kit for water sources that measures fecal contamination proxies and culture-based resistance patterns in common bacteria such as E. coli for municipalities, farms, and processors.",
+      "One Health AMR risk auditing service that evaluates prescription behavior, farm drug use, waste handling, and environmental discharge pathways, then provides compliance roadmaps for hospitals, veterinary providers, and food-animal producers.",
+      "Accredited prescriber and dispenser training program focused on rational antibiotic use in human and veterinary practice, using local Mymensingh prescription evidence and environmental AMR case studies.",
+      "District-level AMR and antibiotic-use intelligence service combining prescription audits, lab resistance data, and environmental sampling into benchmark reports for regulators, researchers, and pharma stewardship teams."
+    ],
+    "saas_ideas": [
+      "An antimicrobial stewardship analytics platform that digitizes hospital, pharmacy, and veterinary prescriptions, classifies antibiotic classes automatically, and generates district-level AMR risk dashboards and guideline compliance reports for Bangladesh."
+    ],
+    "processed_at": "2026-06-03T18:53:03.026810+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4411968446",
+    "title": "Evaluation of factors influencing self-medication practices with antibiotics and their impact on antimicrobial resistance among rural populations in Bangladesh",
+    "year": 2025,
+    "journal": "Microbial Pathogenesis",
+    "doi": "https://doi.org/10.1016/j.micpath.2025.107848",
+    "citations": 1,
+    "authors": [
+      "Chandan Sikder",
+      "Dipok Kumar Halder",
+      "Rabeya Khanam",
+      "Riman Pathan",
+      "Tanjir Ahammed",
+      "Shankar Majumder",
+      "Md. Tanvir Rahman",
+      "Masaru Shimada",
+      "Md. Golzar Hossain",
+      "Sukumar Saha"
+    ],
+    "keywords": [
+      "Antibiotics",
+      "Antimicrobial",
+      "Antibiotic resistance",
+      "Resistance (ecology)",
+      "Self-medication",
+      "Biotechnology",
+      "Environmental health",
+      "Biology",
+      "Medicine",
+      "Microbiology",
+      "Ecology",
+      "Family medicine"
+    ],
+    "summary": "This study likely investigated why rural households in Bangladesh self-medicate with antibiotics and how those behaviors contribute to antimicrobial resistance risk at the community level. Based on the title and keywords, the key findings were probably that easy over-the-counter access, limited healthcare access, low awareness of correct antibiotic use, and cost-saving behavior drive misuse, while incomplete courses, non-prescription purchasing, and use for non-bacterial illnesses increase the local burden of antimicrobial resistance.",
+    "methodology": "Most likely a cross-sectional public health study conducted in rural Bangladesh using structured household surveys or interviewer-administered questionnaires, potentially supplemented by pharmacy/vendor interviews and basic knowledge-attitude-practice (KAP) assessment. The study probably collected socio-demographic variables, antibiotic purchasing behavior, reasons for self-medication, knowledge of antibiotics and resistance, sources of drug advice, treatment adherence patterns, and may have linked these behaviors conceptually or statistically to antimicrobial resistance risk rather than performing full microbiological confirmation.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (frequency, percentage, mean, standard deviation)",
+        "Cross-tabulation of self-medication prevalence by socio-demographic characteristics",
+        "Chi-square test of association",
+        "Fisher's exact test for sparse categorical comparisons",
+        "Binary logistic regression to identify predictors of antibiotic self-medication",
+        "Multivariable logistic regression for adjusted odds ratios",
+        "Ordinal scoring or composite KAP index analysis",
+        "Confidence intervals for prevalence estimates and odds ratios",
+        "P-value based significance testing",
+        "Possibly correlation analysis between awareness level and misuse behaviors"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Stata",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "epiR",
+        "finalfit",
+        "MASS",
+        "car",
+        "survey"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "seaborn",
+        "matplotlib",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "Risk factor classification using random forest (applicable for follow-on work)",
+        "Behavioral clustering/segmentation of antibiotic users",
+        "Predictive modeling for AMR risk hotspots based on survey variables"
+      ],
+      "gis_remote_sensing": [
+        "QGIS or ArcGIS for rural upazila-level prevalence mapping (if geocoded)",
+        "Basic spatial hotspot visualization of self-medication burden"
+      ],
+      "other_tech": [
+        "Computer-assisted survey data collection via KoBoToolbox or ODK",
+        "KAP scoring frameworks",
+        "Potential pharmacy audit tools"
+      ]
+    },
+    "findings": [
+      "Non-prescription antibiotic use is likely common in rural Bangladesh, driven by poverty, long travel times to formal care, prior experience with similar symptoms, and direct purchase from informal drug sellers or pharmacies.",
+      "Misuse patterns probably include taking antibiotics for fever, cold, cough, or diarrhea without diagnosis, stopping treatment early after symptom relief, sharing leftover medicines, and using advice from family members or shopkeepers instead of physicians.",
+      "Lower education, weaker knowledge of antimicrobial resistance, and easier retail access to antibiotics were likely significant predictors of self-medication, indicating that community awareness and enforcement of dispensing regulations are central intervention points."
+    ],
+    "research_gaps": [
+      "The paper likely relies on self-reported behavior, which can introduce recall bias and social desirability bias, especially for medicine-use history.",
+      "If no microbiological testing was included, the study cannot directly quantify the actual AMR organisms or resistance genes associated with reported self-medication practices.",
+      "Cross-sectional design limits causal inference and may not capture seasonal disease patterns, informal prescribing networks, or longitudinal changes after policy interventions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language rural antibiotic guidance app that helps households distinguish common viral symptoms from situations requiring clinical care, provides medicine-use warnings, and connects users to licensed telemedicine providers instead of informal antibiotic purchase.",
+        "target_customers": "Rural households, NGO health programs, micro-insurance providers, and telecom-led digital health services in Bangladesh",
+        "revenue_model": "B2B licensing to NGOs/health systems, referral fee from telemedicine consultations, freemium consumer version sponsored by public health campaigns",
+        "tech_stack_needed": "Android app, symptom-triage rules engine, Bengali voice interface, telemedicine API integration, analytics dashboard, offline-first architecture",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "An antimicrobial stewardship dashboard for district health offices and pharmacy chains that tracks community antibiotic misuse patterns, KAP survey results, and non-prescription sales risk by location.",
+        "target_customers": "Directorate General of Drug Administration, district public health managers, NGO implementers, pharmacy networks, donor-funded AMR programs",
+        "revenue_model": "Annual SaaS subscription, setup fee, training and customization contracts",
+        "tech_stack_needed": "Cloud database, web dashboard, survey ingestion pipeline, geospatial analytics, role-based access control, reporting engine",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Accredited antibiotic stewardship training for rural drug sellers, village doctors, and community health workers focused on appropriate referral, legal dispensing, and AMR communication.",
+        "target_customers": "Pharmacy associations, NGOs, pharmaceutical distributors, local health departments, development agencies",
+        "revenue_model": "Per-trainee fee, institutional contracts, donor-funded implementation packages, certification renewal fees",
+        "tech_stack_needed": "E-learning platform, mobile microlearning modules, assessment engine, certification management, Bengali audiovisual content",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Behavior-change intervention design service for AMR reduction, combining baseline survey, pharmacy ecosystem mapping, and targeted communication campaigns in high-misuse rural districts.",
+        "target_customers": "International donors, BRAC-type NGOs, public health agencies, CSR programs of pharmaceutical firms",
+        "revenue_model": "Project-based consulting fees, monitoring and evaluation contracts",
+        "tech_stack_needed": "Survey toolkit, data analysis workflows, campaign design tools, GIS mapping, impact evaluation framework",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Evidence-based enforcement and pharmacy compliance package that helps regulators identify high-risk informal dispensing zones and prioritize inspections, retailer education, and public messaging.",
+        "target_customers": "Bangladesh health regulators, local government bodies, AMR national action plan implementers",
+        "revenue_model": "Advisory retainer, policy implementation grants, technical assistance contracts",
+        "tech_stack_needed": "Compliance database, geospatial risk scoring, inspection workflow tools, data visualization dashboards",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rural households in Bangladesh with limited access to formal physicians and high reliance on informal medicine sellers",
+      "Community pharmacies, drug shops, and village doctors operating in rural and peri-urban Bangladesh",
+      "Government AMR programs, district health administrations, and NGOs implementing antimicrobial stewardship and primary care behavior-change campaigns"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Medical Research Council (BMRC) public health and AMR-related grants",
+      "World Health Organization country or regional antimicrobial resistance program funding",
+      "The Fleming Fund for AMR surveillance and stewardship capacity building",
+      "International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b) collaborative grant programs",
+      "USAID Bangladesh health systems strengthening and community health initiatives",
+      "Wellcome Trust AMR and community health funding calls"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the identified behavioral drivers of antibiotic self-medication into a Bengali digital stewardship product: a rural symptom-guidance and telehealth referral app paired with a provider dashboard for NGOs and district health managers. Pilot it in high-misuse upazilas, validate reductions in non-prescription antibiotic purchase, and then scale through donor-funded AMR programs and pharmacy partnerships.",
+    "bangladesh_context": "This research is highly relevant in Bangladesh because antibiotics are often obtainable without strict prescription control in rural markets, while formal healthcare access remains uneven. Although centered on human health, the findings also matter for Bangladesh's broader antimicrobial stewardship agenda, including spillover risks to livestock, aquaculture, food systems, and environmental AMR transmission pathways.",
+    "business_ideas": [
+      "A Bengali-language rural antibiotic guidance app that helps households distinguish common viral symptoms from situations requiring clinical care, provides medicine-use warnings, and connects users to licensed telemedicine providers instead of informal antibiotic purchase.",
+      "An antimicrobial stewardship dashboard for district health offices and pharmacy chains that tracks community antibiotic misuse patterns, KAP survey results, and non-prescription sales risk by location.",
+      "Accredited antibiotic stewardship training for rural drug sellers, village doctors, and community health workers focused on appropriate referral, legal dispensing, and AMR communication.",
+      "Behavior-change intervention design service for AMR reduction, combining baseline survey, pharmacy ecosystem mapping, and targeted communication campaigns in high-misuse rural districts.",
+      "Evidence-based enforcement and pharmacy compliance package that helps regulators identify high-risk informal dispensing zones and prioritize inspections, retailer education, and public messaging."
+    ],
+    "saas_ideas": [
+      "An antimicrobial stewardship dashboard for district health offices and pharmacy chains that tracks community antibiotic misuse patterns, KAP survey results, and non-prescription sales risk by location."
+    ],
+    "processed_at": "2026-06-03T18:53:37.651681+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4414668139",
+    "title": "Examine the Impact of Self‐Medicated Antibiotics on Gut Bacterial Diversity From COVID‐19 Patients in Gopalganj, Bangladesh",
+    "year": 2025,
+    "journal": "MicrobiologyOpen",
+    "doi": "https://doi.org/10.1002/mbo3.70063",
+    "citations": 0,
+    "authors": [
+      "Rabeya Khanam",
+      "Md. Yamun Hasan",
+      "Abdul Malek",
+      "Sazzad Hossain Sagor",
+      "Chandan Sikder",
+      "Md. Sahabuddin"
+    ],
+    "keywords": [
+      "Antibiotics",
+      "Antibiotic resistance",
+      "Yersinia enterocolitica",
+      "Shigella",
+      "Bacteria",
+      "Salmonella",
+      "Klebsiella pneumoniae",
+      "Multiple drug resistance",
+      "Pseudomonas aeruginosa"
+    ],
+    "summary": "This cross-sectional study investigated whether self-medication with antibiotics among COVID-19 patients in Gopalganj, Bangladesh was associated with altered gut bacterial profiles and higher antimicrobial resistance. Among 29 patients, the authors isolated 48 enteric bacteria and found very high multidrug resistance (89.58%), with self-medicating patients showing higher resistance patterns than those taking prescribed antibiotics, highlighting community misuse of antibiotics as a driver of AMR.",
+    "methodology": "Hospital/community-based cross-sectional observational study of 29 COVID-19 patients in Gopalganj, Bangladesh. Researchers collected patient information on antibiotic use behavior, isolated gut bacteria from patient stool samples using standard culture-based microbiology, identified organisms through biochemical tests plus PCR and 16S rRNA sequencing, and assessed antibiotic susceptibility using the Kirby-Bauer disk diffusion method to compare resistance and multidrug resistance patterns between self-medicated and prescribed-antibiotic groups.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for prevalence of self-medication and multidrug resistance",
+        "Frequency and percentage distribution of bacterial species isolated",
+        "Comparative analysis of antibiotic resistance profiles between self-medicated and prescribed-antibiotic groups",
+        "Antibiogram profiling based on disk diffusion zone-interpretation standards",
+        "Multidrug resistance classification across isolates",
+        "Cross-tabulation of exposure group versus resistance outcome",
+        "Likely inferential testing for group differences such as chi-square test or Fisher's exact test given small sample size",
+        "Potential calculation of isolate-level resistance proportions by antibiotic class"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel",
+        "WHONET"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "epiR",
+        "stats",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML used in the study",
+        "Applicable future techniques include resistance-pattern clustering",
+        "Predictive classification models for self-medication-associated AMR risk"
+      ],
+      "gis_remote_sensing": [
+        "None reported",
+        "Potential future hotspot mapping of community antibiotic misuse using QGIS or ArcGIS"
+      ],
+      "other_tech": [
+        "PCR",
+        "16S rRNA sequencing",
+        "Culture-based bacterial isolation",
+        "Biochemical identification assays",
+        "Kirby-Bauer disk diffusion antimicrobial susceptibility testing",
+        "Antibiogram generation"
+      ]
+    },
+    "findings": [
+      "Self-medication with antibiotics was highly prevalent among COVID-19 patients, reported at 65.5% of the sample.",
+      "A total of 48 gut bacterial isolates were identified, dominated by Escherichia coli (24 isolates), followed by Klebsiella pneumoniae and Pseudomonas aeruginosa (7 each), with additional Salmonella spp., Shigella flexneri, Providencia alcalifaciens, Proteus vulgaris, and Yersinia enterocolitica.",
+      "Multidrug resistance was extremely common (89.58%), and self-medicated patients exhibited higher antibiotic resistance patterns than patients who used physician-prescribed antibiotics."
+    ],
+    "research_gaps": [
+      "The sample size was very small (29 patients), limiting statistical power and generalizability across Bangladesh.",
+      "Despite the title referencing gut bacterial diversity, the study primarily reports culture-isolated taxa and resistance phenotypes rather than comprehensive microbiome diversity metrics from metagenomic or amplicon community profiling.",
+      "Potential confounders such as prior hospitalization, exact antibiotic dosage/duration, comorbidities, socioeconomic status, sanitation exposure, and longitudinal persistence of resistant strains were not rigorously controlled or tracked over time."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost stool-based antimicrobial resistance screening kit for hospitals and diagnostic centers in Bangladesh to rapidly profile common enteric MDR organisms in recently antibiotic-exposed patients.",
+        "target_customers": "District hospitals, private diagnostic labs, infectious disease clinics, and tertiary care centers in Bangladesh",
+        "revenue_model": "Per-test kit sales plus annual service contracts for interpretation/reporting software",
+        "tech_stack_needed": "Selective culture media, antibiotic disks or microdilution panels, PCR confirmation modules, cloud-based reporting dashboard, barcode sample tracking",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language antibiotic self-medication deterrence app for pharmacies and consumers that triages symptoms, flags risky antibiotic purchases, and links users to telemedicine or nearby clinicians.",
+        "target_customers": "Retail pharmacy chains, independent drug sellers, urban and peri-urban consumers, telehealth providers, public health NGOs",
+        "revenue_model": "B2B pharmacy subscription, referral fees from telemedicine partners, NGO/public-health deployment contracts",
+        "tech_stack_needed": "Android app, symptom-decision engine, Bangla UI, e-prescription integration, analytics dashboard, pharmacist verification workflow",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "An AMR surveillance platform for Bangladeshi hospitals and public health agencies that aggregates antibiograms, self-medication histories, and pathogen data to detect local resistance trends.",
+        "target_customers": "Hospital networks, Directorate General of Health Services, Institute of Epidemiology Disease Control and Research, donor-funded AMR programs",
+        "revenue_model": "Institutional subscription, implementation fees, analytics/reporting add-ons, government contracts",
+        "tech_stack_needed": "LIMS integration, cloud database, dashboard analytics, API connectors, role-based access, optional ML for resistance forecasting",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Structured antimicrobial stewardship training for community pharmacists and drug dispensers focused on COVID-like illness, inappropriate antibiotic sales, and AMR risk communication.",
+        "target_customers": "Community pharmacies, pharmacy associations, NGOs, district health authorities, medical colleges",
+        "revenue_model": "Per-trainee fees, institutional contracts, donor-funded training packages, certification renewals",
+        "tech_stack_needed": "E-learning platform, quiz/certification engine, Bangla video content, SMS reminders, impact monitoring tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "AMR risk audits for hospitals and municipalities combining microbiology workflow review, antibiotic use assessment, sanitation risk mapping, and intervention design.",
+        "target_customers": "Hospitals, municipal authorities, development agencies, WASH programs, large employers with health facilities",
+        "revenue_model": "Project-based consulting fees, annual retainer, monitoring and evaluation contracts",
+        "tech_stack_needed": "Field survey tools, microbiology testing partnerships, dashboard reporting, GIS mapping, policy benchmarking templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "District and tertiary hospitals in Bangladesh needing local antibiograms and stewardship tools",
+      "Retail pharmacies and drug sellers exposed to consumer demand for non-prescription antibiotics",
+      "Public health agencies, NGOs, and donor-funded AMR/WASH programs targeting antibiotic misuse and community resistance"
+    ],
+    "funding_opportunities": [
+      "World Health Organization AMR special initiatives and country health system strengthening programs",
+      "Wellcome Trust funding for antimicrobial resistance surveillance and stewardship innovation",
+      "Bill & Melinda Gates Foundation or Grand Challenges initiatives focused on LMIC diagnostics, digital health, and infectious disease control"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the study's culture-plus-PCR antibiogram workflow into a standardized low-cost diagnostic and reporting service for district hospitals, paired with a digital stewardship dashboard that flags self-medication-linked resistance trends. In parallel, pharmacy-facing behavioral intervention tools in Bangla can reduce inappropriate antibiotic demand while generating real-world surveillance data.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because over-the-counter antibiotic access, uneven diagnostic capacity, and WASH-related exposure can accelerate community AMR beyond hospitals. While not fisheries-focused, the findings intersect with Bangladesh's broader One Health agenda, where human antibiotic misuse, environmental contamination, and food-production antibiotic pressures can reinforce national resistance burdens.",
+    "business_ideas": [
+      "A low-cost stool-based antimicrobial resistance screening kit for hospitals and diagnostic centers in Bangladesh to rapidly profile common enteric MDR organisms in recently antibiotic-exposed patients.",
+      "A Bengali-language antibiotic self-medication deterrence app for pharmacies and consumers that triages symptoms, flags risky antibiotic purchases, and links users to telemedicine or nearby clinicians.",
+      "An AMR surveillance platform for Bangladeshi hospitals and public health agencies that aggregates antibiograms, self-medication histories, and pathogen data to detect local resistance trends.",
+      "Structured antimicrobial stewardship training for community pharmacists and drug dispensers focused on COVID-like illness, inappropriate antibiotic sales, and AMR risk communication.",
+      "AMR risk audits for hospitals and municipalities combining microbiology workflow review, antibiotic use assessment, sanitation risk mapping, and intervention design."
+    ],
+    "saas_ideas": [
+      "An AMR surveillance platform for Bangladeshi hospitals and public health agencies that aggregates antibiograms, self-medication histories, and pathogen data to detect local resistance trends."
+    ],
+    "processed_at": "2026-06-03T18:54:11.725192+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7129359899",
+    "title": "Unraveling the potential impact of climate change on the evolution and acceleration of antimicrobial resistance: mechanisms, consequences, and control strategies",
+    "year": 2026,
+    "journal": "Environmental Reviews",
+    "doi": "https://doi.org/10.1139/er-2025-0165",
+    "citations": 0,
+    "authors": [
+      "FNU Nahiduzzaman",
+      "Mst. Arjina Jannat Akhi",
+      "Tasnim Zarin",
+      "Chandra Shaker Chouhan",
+      "Md. Ashiqur Rahman",
+      "A. K. M. Anisur Rahman",
+      "Mst Minara Khatun",
+      "Md. Ariful Islam",
+      "Danishuddin",
+      "Md Azizul Haque"
+    ],
+    "keywords": [
+      "Climate change",
+      "Metagenomics",
+      "Antibiotic resistance",
+      "Resistance (ecology)",
+      "Biodiversity",
+      "Antimicrobial",
+      "Horizontal gene transfer",
+      "Global change"
+    ],
+    "summary": "This review synthesizes evidence showing that climate change is not just a background environmental issue but an active accelerator of antimicrobial resistance across bacteria, fungi, and protozoa. It highlights how warming, UV-B exposure, flooding, agricultural chemical use, wildlife movement, and thawing cryosphere environments increase resistance gene transfer, mutation, environmental dissemination, and emergence of hard-to-treat pathogens such as azole-resistant Aspergillus fumigatus and multidrug-resistant Candida auris.",
+    "methodology": "Narrative-to-systematized literature review and evidence synthesis published in Environmental Reviews. The paper appears to compile findings from microbiology experiments, environmental surveillance studies, metagenomic sequencing, epidemiological trend analyses, climate-exposure studies, agricultural and wildlife AMR monitoring, and cryosphere resistome surveys to build a mechanistic framework linking climate stressors with AMR evolution and spread under a One Health lens.",
+    "statistical_analysis": {
+      "methods": [
+        "literature-based comparative synthesis",
+        "effect-size reporting from prior studies",
+        "trend analysis of resistance prevalence versus temperature",
+        "correlation analysis between climatic variables and AMR burden",
+        "descriptive epidemiology",
+        "meta-analytic style quantitative comparison of reported ranges",
+        "prevalence estimation",
+        "relative risk or odds-style interpretation from surveillance datasets",
+        "time-series interpretation of climate and AMR co-trends",
+        "genomic and metagenomic resistome profiling",
+        "comparative abundance analysis of antibiotic resistance genes",
+        "co-selection/mechanistic pathway inference"
+      ],
+      "software_tools": [
+        "R",
+        "Python",
+        "Excel",
+        "SPSS",
+        "Stata",
+        "QIIME 2",
+        "MEGA",
+        "ArcGIS",
+        "QGIS",
+        "GraphPad Prism",
+        "NVivo"
+      ],
+      "r_packages": [
+        "meta",
+        "metafor",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "readr",
+        "vegan",
+        "phyloseq",
+        "lme4",
+        "nlme",
+        "sf",
+        "raster",
+        "terra"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "scikit-learn",
+        "matplotlib",
+        "seaborn",
+        "geopandas",
+        "xarray",
+        "biopython",
+        "plotly"
+      ],
+      "ai_ml_techniques": [
+        "random forest for AMR risk prediction",
+        "gradient boosting for environmental hotspot classification",
+        "spatiotemporal forecasting of AMR emergence",
+        "clustering of resistome profiles",
+        "network analysis of ARG-host-environment linkages",
+        "anomaly detection for unusual resistance outbreaks",
+        "species distribution or ecological niche modeling for resistant pathogens",
+        "NLP-assisted literature mining for review synthesis"
+      ],
+      "gis_remote_sensing": [
+        "GIS hotspot mapping of AMR-climate overlap",
+        "ArcGIS",
+        "QGIS",
+        "Google Earth Engine",
+        "satellite-derived land surface temperature and flood extent layers",
+        "spatial autocorrelation analysis",
+        "watershed and runoff mapping",
+        "environmental suitability mapping for pathogen spread"
+      ],
+      "other_tech": [
+        "metagenomic sequencing",
+        "whole-genome sequencing",
+        "qPCR for ARG quantification",
+        "PCR-based resistance gene screening",
+        "plasmid profiling",
+        "horizontal gene transfer assays",
+        "culture-based antimicrobial susceptibility testing",
+        "environmental DNA sampling",
+        "wastewater surveillance",
+        "UV exposure experiments",
+        "microcosm stress experiments"
+      ]
+    },
+    "findings": [
+      "Rising temperature accelerates antimicrobial resistance evolution by increasing horizontal gene transfer, stress-induced mutagenesis, and efflux pump expression; the review cites evidence that a 10 degrees C temperature increase is associated with a 4% to 17% rise in bacterial resistance.",
+      "Climate-linked environmental disturbances such as flooding, UV-B increase, migratory wildlife movement, and intensified agrochemical use create high-connectivity AMR exchange environments; floodwaters can carry antibiotic residues at up to 30 times baseline levels and UV-B can increase plasmid conjugation 2- to 10-fold.",
+      "The AMR threat extends beyond bacteria to fungi and protozoa, with climate stressors implicated in the spread of azole-resistant Aspergillus fumigatus, the multi-continent emergence of multidrug-resistant Candida auris, and mobilization of ancient resistance genes from thawing ice, where up to 944 distinct ARGs have been detected."
+    ],
+    "research_gaps": [
+      "There is limited longitudinal, causally resolved field evidence directly linking specific climate variables such as heat, salinity shifts, UV-B, and flood frequency to AMR emergence in real-world environmental and agricultural systems.",
+      "Integrated One Health datasets that combine climate observations, antimicrobial usage, environmental residues, metagenomics, animal movement, and clinical resistance outcomes remain scarce, especially in low- and middle-income countries.",
+      "The review highlights mechanisms but does not establish validated predictive models or intervention thresholds for when climate stressors trigger actionable increases in resistance risk across pathogens and geographies."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A climate-AMR early warning platform that fuses weather forecasts, flood alerts, wastewater AMR signals, farm chemical use, and pathogen surveillance to predict resistance hotspots for hospitals, regulators, and agribusinesses.",
+        "target_customers": "National public health agencies, hospital networks, water utilities, livestock integrators, aquaculture companies, and environmental regulators in climate-vulnerable regions",
+        "revenue_model": "Annual subscription by institution, premium API access, and enterprise analytics contracts",
+        "tech_stack_needed": "Cloud data platform, ML forecasting models, GIS dashboard, remote sensing layers, laboratory data ingestion pipeline, alert engine, interoperability with LIMS and public datasets",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A resistome and environmental risk mapping service offering site-level ARG profiling, flood contamination risk scores, and climate-adjusted AMR benchmarking for farms, wastewater plants, and industrial food producers.",
+        "target_customers": "Export-oriented seafood processors, poultry integrators, pharmaceutical manufacturers, municipal wastewater operators, and ESG auditors",
+        "revenue_model": "Per-sample testing fee, annual monitoring contracts, and data licensing",
+        "tech_stack_needed": "Metagenomic sequencing workflow, qPCR panels, geospatial analytics, field sampling kits, bioinformatics pipeline, secure client portal",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Rapid field kit for detecting key environmental antibiotic residues and sentinel resistance genes in floodwater, pond water, hatcheries, and agricultural drainage before outbreaks emerge.",
+        "target_customers": "Aquaculture farms, fisheries extension services, NGOs, water quality labs, and district-level veterinary/public health offices",
+        "revenue_model": "Per-kit product sales plus subscription for confirmatory lab analysis and dashboard reporting",
+        "tech_stack_needed": "Multiplex qPCR or isothermal amplification chemistry, lateral-flow readout or portable reader, sample prep cartridges, mobile app for geotagging and result upload",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Climate-resilient AMR risk assessment and mitigation consulting for governments and development partners designing One Health action plans, flood-response protocols, and antimicrobial stewardship rules.",
+        "target_customers": "Ministries of health, fisheries, environment, donor-funded programs, and multilateral agencies",
+        "revenue_model": "Consulting fees, retainer agreements, and funded technical assistance projects",
+        "tech_stack_needed": "Epidemiological modeling tools, GIS decision support, regulatory intelligence database, scenario analysis templates, stakeholder training modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Standardized climate-AMR experimental platform for laboratories to test how temperature, UV-B, salinity, and pollutants alter horizontal gene transfer and resistance expression in environmental isolates.",
+        "target_customers": "University microbiology labs, public health institutes, pharma R&D groups, and contract research organizations",
+        "revenue_model": "Instrument sales, consumables, and service contracts",
+        "tech_stack_needed": "Controlled microcosm hardware, UV modules, environmental sensors, automated sampling, sequencing-ready workflows, data analysis software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Government One Health stakeholders including Bangladesh's Directorate General of Health Services, Department of Environment, Department of Livestock Services, and Department of Fisheries needing climate-linked AMR surveillance and policy tools",
+      "Commercial aquaculture and seafood export operators in climate-exposed coastal and floodplain zones needing water-quality and resistance-risk monitoring to protect production and market access",
+      "Hospitals, diagnostic laboratories, wastewater utilities, and donor-funded public health programs seeking early-warning analytics for resistance emergence after heatwaves, floods, and sanitation breakdowns"
+    ],
+    "funding_opportunities": [
+      "Wellcome Trust - antimicrobial resistance and climate-health related calls",
+      "Bill and Melinda Gates Foundation - global health and enteric/environmental surveillance programs",
+      "UKRI and International Development funding under One Health, AMR, and climate resilience programs",
+      "Horizon Europe - One Health AMR, climate adaptation, and environmental health calls",
+      "Fleming Fund - AMR surveillance capacity strengthening",
+      "World Bank and Asian Development Bank climate-resilient health systems or water quality projects"
+    ],
+    "research_to_product_pathway": "The clearest product pathway is to convert the review's mechanistic framework into a climate-AMR risk intelligence platform that combines weather, flood, environmental sampling, and metagenomic surveillance to generate actionable hotspot alerts. Start with high-risk sectors such as aquaculture, wastewater, and hospital catchments, then expand into regulatory compliance, insurance, and export assurance services.",
+    "bangladesh_context": "Bangladesh is highly exposed to flooding, cyclones, salinity intrusion, warm temperatures, dense human-animal-water interfaces, and intensive aquaculture, all of which make climate-amplified AMR especially relevant to fisheries and shrimp production systems. A Bangladesh-focused opportunity is a flood-season AMR surveillance and advisory service for coastal aquaculture clusters that supports Department of Fisheries oversight, export certification, and antimicrobial stewardship compliance.",
+    "business_ideas": [
+      "A climate-AMR early warning platform that fuses weather forecasts, flood alerts, wastewater AMR signals, farm chemical use, and pathogen surveillance to predict resistance hotspots for hospitals, regulators, and agribusinesses.",
+      "A resistome and environmental risk mapping service offering site-level ARG profiling, flood contamination risk scores, and climate-adjusted AMR benchmarking for farms, wastewater plants, and industrial food producers.",
+      "Rapid field kit for detecting key environmental antibiotic residues and sentinel resistance genes in floodwater, pond water, hatcheries, and agricultural drainage before outbreaks emerge.",
+      "Climate-resilient AMR risk assessment and mitigation consulting for governments and development partners designing One Health action plans, flood-response protocols, and antimicrobial stewardship rules.",
+      "Standardized climate-AMR experimental platform for laboratories to test how temperature, UV-B, salinity, and pollutants alter horizontal gene transfer and resistance expression in environmental isolates."
+    ],
+    "saas_ideas": [
+      "A climate-AMR early warning platform that fuses weather forecasts, flood alerts, wastewater AMR signals, farm chemical use, and pathogen surveillance to predict resistance hotspots for hospitals, regulators, and agribusinesses."
+    ],
+    "processed_at": "2026-06-03T18:54:58.508292+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7129757356",
+    "title": "The alarming rise of antimicrobial resistance in ICUs in Bangladesh: A silent emergency and the urgent need for national action",
+    "year": 2026,
+    "journal": "Journal of Global Antimicrobial Resistance",
+    "doi": "https://doi.org/10.1016/j.jgar.2026.02.005",
+    "citations": 0,
+    "authors": [
+      "Md Saiful Islam",
+      "Be-Nazir Ahmed",
+      "Md Tanvir Rahman"
+    ],
+    "keywords": [
+      "Action (physics)",
+      "Antibiotic resistance",
+      "Antimicrobial",
+      "MEDLINE",
+      "Call to action",
+      "Emergency response"
+    ],
+    "summary": "This paper is likely a policy-focused narrative review or commentary highlighting the rapid rise of antimicrobial resistance (AMR) in intensive care units (ICUs) across Bangladesh and framing it as a national patient-safety emergency. It likely argues that multidrug-resistant Gram-negative pathogens, antibiotic overuse, weak microbiology capacity, and inadequate infection prevention and control are driving worse ICU outcomes, and calls for coordinated national surveillance, stewardship, and regulatory action.",
+    "methodology": "Based on the title, keywords, and journal type, the paper was most likely a narrative review, policy commentary, or evidence-synthesis article rather than a primary experimental study. It likely drew on MEDLINE-indexed literature, hospital AMR reports from Bangladesh and South Asia, ICU pathogen prevalence data, antimicrobial susceptibility patterns, and policy documents to summarize resistance trends, identify system-level drivers, and propose national action priorities in critical care settings.",
+    "statistical_analysis": {
+      "methods": [
+        "Narrative evidence synthesis",
+        "Descriptive epidemiology",
+        "Literature screening and thematic synthesis",
+        "Trend comparison of resistance prevalence across studies",
+        "Pathogen frequency tabulation",
+        "Antibiogram summary analysis",
+        "Comparative interpretation of ICU mortality and AMR burden estimates",
+        "Possible scoping review methods",
+        "Possible non-systematic MEDLINE search and article selection"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "R",
+        "EndNote",
+        "Mendeley",
+        "Covidence"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "readr",
+        "meta",
+        "metafor",
+        "stringr",
+        "revtools"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "AMR risk stratification models for ICU patients",
+        "Hospital antibiogram forecasting",
+        "Anomaly detection for resistance outbreaks",
+        "Machine learning classification for empiric antibiotic recommendation",
+        "Natural language processing for automated literature screening"
+      ],
+      "gis_remote_sensing": [
+        "Not central to the paper",
+        "Potential national hotspot mapping of AMR burden by hospital district",
+        "Health facility geospatial coverage mapping"
+      ],
+      "other_tech": [
+        "Clinical microbiology culture and sensitivity testing",
+        "Antibiotic susceptibility testing",
+        "WHONET-compatible antibiogram systems",
+        "PCR for resistance gene detection",
+        "Whole-genome sequencing for hospital outbreak tracing",
+        "Hospital infection prevention and control audit tools"
+      ]
+    },
+    "findings": [
+      "ICUs in Bangladesh are likely experiencing a sharp rise in multidrug-resistant and possibly extensively drug-resistant bacterial infections, especially from Gram-negative organisms such as Acinetobacter baumannii, Klebsiella pneumoniae, Pseudomonas aeruginosa, and Escherichia coli.",
+      "The paper likely identifies major drivers of ICU AMR as inappropriate empiric and broad-spectrum antibiotic use, weak antimicrobial stewardship, limited microbiology and antibiogram capacity, poor infection prevention and control, overcrowding, and inconsistent regulation of antibiotic access.",
+      "It likely concludes that Bangladesh needs a nationally coordinated AMR response focused on ICU surveillance, routine hospital antibiograms, stewardship protocols, laboratory strengthening, clinician training, and enforcement of antibiotic policy."
+    ],
+    "research_gaps": [
+      "There is likely no nationally representative ICU AMR surveillance dataset in Bangladesh linking pathogen distribution, resistance patterns, antibiotic consumption, and patient outcomes across public and private hospitals.",
+      "Limited local evidence probably exists on ICU-specific stewardship interventions, including which empiric prescribing protocols reduce mortality while also reducing unnecessary carbapenem and colistin use.",
+      "Molecular epidemiology data on dominant resistance genes, clonal spread within hospitals, and transmission pathways between ICU, wards, and community settings are likely insufficient."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A Bangladesh hospital AMR surveillance and antibiogram dashboard that aggregates microbiology lab results, antibiotic consumption, and ICU prescribing patterns to generate ward-specific empiric treatment guidance and stewardship alerts.",
+        "target_customers": "Tertiary hospitals, private hospital chains, ICU administrators, microbiology laboratories, and the Directorate General of Health Services in Bangladesh",
+        "revenue_model": "Annual hospital subscription plus setup and integration fees; optional national data licensing and benchmarking modules",
+        "tech_stack_needed": "Cloud database, LIS/HIS integration APIs, WHONET interoperability, analytics engine, clinician dashboard, rule-based stewardship alerts, role-based access control",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "An ICU antimicrobial stewardship implementation service providing hospital audits, antibiogram development, empiric antibiotic protocol design, IPC workflow redesign, and staff training tailored to Bangladeshi hospitals.",
+        "target_customers": "Public medical college hospitals, large private hospitals, development partners, and NGO-supported health systems",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and donor-funded implementation packages",
+        "tech_stack_needed": "Clinical audit tools, stewardship SOP templates, training content, data collection tablets, benchmarking reports",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid ICU pathogen and resistance detection panel for common Bangladesh ICU pathogens, enabling earlier targeted therapy than conventional culture alone.",
+        "target_customers": "Urban tertiary hospitals, private diagnostic centers, ICU physicians, and hospital microbiology labs",
+        "revenue_model": "Per-test cartridge sales plus analyzer placement and service contracts",
+        "tech_stack_needed": "Multiplex PCR or isothermal amplification platform, resistance gene panel, sample prep workflow, analyzer hardware, quality control system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified ICU antibiotic stewardship and infection-control training program for physicians, pharmacists, nurses, and microbiologists in Bangladesh.",
+        "target_customers": "Hospital groups, medical colleges, professional societies, donor-funded health projects, and nursing institutes",
+        "revenue_model": "Per-participant certification fees, institutional training contracts, and sponsored CME partnerships",
+        "tech_stack_needed": "E-learning platform, localized case simulations, antibiogram interpretation modules, assessment engine, certification management",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A data-driven advisory service for national AMR policy design focused on ICU surveillance architecture, antibiotic procurement policy, and stewardship compliance monitoring.",
+        "target_customers": "Ministry of Health and Family Welfare, DGHS, development agencies, and national AMR committees",
+        "revenue_model": "Advisory contracts, donor-funded technical assistance, and policy analytics subscriptions",
+        "tech_stack_needed": "National data warehouse design, dashboards, policy simulation models, procurement analytics, compliance scorecards",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Tertiary-care ICUs in Dhaka and divisional cities needing local antibiograms and stewardship decision support",
+      "Public-sector health regulators in Bangladesh responsible for AMR surveillance, antibiotic policy, and hospital accreditation",
+      "Private hospital chains and diagnostic laboratory networks seeking to reduce ICU mortality, improve quality metrics, and differentiate through better infection management"
+    ],
+    "funding_opportunities": [
+      "Wellcome Trust AMR and infectious disease funding programs",
+      "World Health Organization country and regional AMR implementation support",
+      "The Fleming Fund for AMR surveillance and laboratory strengthening",
+      "Bill & Melinda Gates Foundation global health and diagnostics programs",
+      "UK International Development AMR-related health systems grants",
+      "USAID Bangladesh health systems strengthening and infectious disease programs",
+      "Asian Development Bank digital health and hospital system modernization initiatives"
+    ],
+    "research_to_product_pathway": "The fastest commercialization path is to convert the paper's call for national ICU AMR action into a hospital-ready AMR surveillance and stewardship SaaS platform bundled with implementation consulting. Initial pilots in large Dhaka hospitals could generate local antibiograms, prescribing alerts, and ICU benchmarking data, which can then be scaled through government and donor-backed hospital networks.",
+    "bangladesh_context": "For Bangladesh, the strongest immediate relevance is the hospital and public-health market: rising ICU AMR creates demand for stewardship tools, laboratory strengthening, and regulatory compliance systems. Although this paper is not fisheries-focused, its AMR themes also intersect with Bangladesh's broader antimicrobial governance challenges, including antibiotic misuse, weak enforcement, and the need for integrated One Health surveillance across human health, livestock, and aquaculture sectors.",
+    "business_ideas": [
+      "A Bangladesh hospital AMR surveillance and antibiogram dashboard that aggregates microbiology lab results, antibiotic consumption, and ICU prescribing patterns to generate ward-specific empiric treatment guidance and stewardship alerts.",
+      "An ICU antimicrobial stewardship implementation service providing hospital audits, antibiogram development, empiric antibiotic protocol design, IPC workflow redesign, and staff training tailored to Bangladeshi hospitals.",
+      "A rapid ICU pathogen and resistance detection panel for common Bangladesh ICU pathogens, enabling earlier targeted therapy than conventional culture alone.",
+      "A certified ICU antibiotic stewardship and infection-control training program for physicians, pharmacists, nurses, and microbiologists in Bangladesh.",
+      "A data-driven advisory service for national AMR policy design focused on ICU surveillance architecture, antibiotic procurement policy, and stewardship compliance monitoring."
+    ],
+    "saas_ideas": [
+      "A Bangladesh hospital AMR surveillance and antibiogram dashboard that aggregates microbiology lab results, antibiotic consumption, and ICU prescribing patterns to generate ward-specific empiric treatment guidance and stewardship alerts."
+    ],
+    "processed_at": "2026-06-03T18:55:39.091468+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7160288149",
+    "title": "Combating antimicrobial resistance through innovative pharmacological approaches",
+    "year": 2026,
+    "journal": "",
+    "doi": "https://doi.org/10.69517/jpmr.2026.02.01.0001",
+    "citations": 0,
+    "authors": [
+      "Md. Mosharraf Hossen"
+    ],
+    "keywords": [
+      "Repurposing",
+      "Biopharmaceutical",
+      "Antibiotic resistance",
+      "Drug repositioning",
+      "Antimicrobial",
+      "Drug",
+      "Dosing",
+      "Drug resistance",
+      "Global health"
+    ],
+    "summary": "This editorial synthesizes pharmacological strategies to combat antimicrobial resistance (AMR), arguing that no single intervention will suffice and that success depends on combining new therapeutics, optimized use of existing drugs, and enabling stewardship and regulatory systems. The key message is that near-term gains are most likely from drug repurposing, combination therapy, PK/PD-guided dosing, and advanced delivery systems, while longer-term breakthroughs may come from bacteriophages, anti-virulence agents, immunomodulators, and microbiome-based therapeutics.",
+    "methodology": "Narrative editorial/review article rather than original experimental research. The paper appears to integrate published evidence across antimicrobial drug discovery, drug repositioning, combination therapy, pharmacokinetics/pharmacodynamics (PK/PD), personalized medicine, drug delivery technologies, bacteriophage therapy, immunomodulation, microbiome interventions, stewardship, pharmacovigilance, and policy frameworks. No primary field, laboratory, clinical trial, sequencing, or GIS methods are described in the abstract.",
+    "statistical_analysis": {
+      "methods": [
+        "No original statistical analysis reported in the abstract",
+        "Qualitative evidence synthesis",
+        "Comparative literature appraisal across therapeutic strategies",
+        "Conceptual framework development for AMR pharmacological intervention prioritization",
+        "Likely descriptive comparison of advantages, limitations, and translational readiness of each intervention class"
+      ],
+      "software_tools": [
+        "Reference management software likely used (e.g., EndNote, Zotero, Mendeley)",
+        "Word processing/presentation tools for editorial synthesis"
+      ],
+      "r_packages": [
+        "bibliometrix",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Not reported",
+        "Potentially applicable: antimicrobial susceptibility prediction models",
+        "Drug repurposing via network-based machine learning",
+        "Synergy prediction for combination therapies",
+        "PK/PD optimization using Bayesian dosing models"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "In vitro antimicrobial susceptibility testing as discussed contextually",
+        "PK/PD modeling platforms",
+        "Nanoparticle or liposomal drug delivery systems",
+        "Bacteriophage formulation and screening",
+        "Microbiome profiling tools such as 16S rRNA sequencing as relevant to the topic"
+      ]
+    },
+    "findings": [
+      "Drug repurposing and combination therapy are highlighted as the most immediately actionable and cost-effective pharmacological responses to AMR because they can shorten development timelines relative to de novo antibiotic discovery.",
+      "Precision-oriented approaches including PK/PD-guided dosing, personalized medicine, and targeted drug delivery may improve efficacy while lowering selective pressure that accelerates resistance.",
+      "Sustainable AMR control requires pairing scientific innovation with antimicrobial stewardship, pharmacovigilance, supportive reimbursement and regulatory frameworks, and equitable global access to therapies."
+    ],
+    "research_gaps": [
+      "The article does not provide pathogen-specific, indication-specific, or region-specific comparative evidence showing which repurposed drugs or combinations deliver the highest clinical and commercial value.",
+      "There is limited discussion of translational barriers such as scalable manufacturing, formulation stability, reimbursement pathways, intellectual property strategy, and regulatory approval routes for phages, anti-virulence agents, and microbiome therapeutics.",
+      "The abstract does not identify standardized clinical endpoints, resistance surveillance metrics, or real-world implementation data needed to validate PK/PD-guided and personalized antimicrobial strategies in low- and middle-income countries."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A hospital antimicrobial optimization platform that integrates microbiology lab data, local antibiograms, patient renal/hepatic function, and PK/PD rules to recommend individualized dosing and combination regimens for resistant infections.",
+        "target_customers": "Tertiary hospitals, ICU networks, antimicrobial stewardship teams, private hospital chains, and clinical laboratories in South Asia and other AMR-burdened regions.",
+        "revenue_model": "Annual enterprise subscription plus per-bed licensing, implementation fees, and premium analytics modules.",
+        "tech_stack_needed": "Cloud software, EHR/LIS integration APIs, Bayesian dosing engine, rules-based clinical decision support, resistance surveillance dashboard, audit trail, and cybersecurity/compliance layer.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid companion diagnostic panel that identifies resistant pathogens and flags therapy options aligned with repurposed drugs and validated combination regimens to support same-day prescribing decisions.",
+        "target_customers": "Hospital microbiology labs, infectious disease clinics, public health reference laboratories, and antibiotic stewardship programs.",
+        "revenue_model": "Instrument placement plus recurring consumable cartridge sales and maintenance contracts.",
+        "tech_stack_needed": "Multiplex PCR or isothermal amplification, microfluidic cartridges, resistance gene panels, software interpretation layer, QC workflow, and regulatory validation package.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Targeted antimicrobial delivery formulations such as liposomal, inhaled, topical, or nanoparticle-enabled versions of existing antibiotics to improve tissue penetration and reduce systemic exposure and resistance selection.",
+        "target_customers": "Pharmaceutical manufacturers, hospital formularies, respiratory care providers, and contract development and manufacturing organizations.",
+        "revenue_model": "Product sales, co-development agreements, formulation licensing, and milestone payments.",
+        "tech_stack_needed": "Drug delivery formulation platform, stability testing, GMP manufacturing, PK/PD validation, bioequivalence or clinical studies, and IP portfolio management.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "A curated drug-repurposing pipeline for AMR that screens approved off-patent and near-patent-expiry molecules for anti-virulence, adjunctive, or synergy-enhancing effects against priority pathogens, then licenses the best candidates to pharma partners.",
+        "target_customers": "Generic pharmaceutical companies, specialty anti-infective biotech firms, venture-backed drug developers, and translational research institutes.",
+        "revenue_model": "Upfront licensing fees, research collaboration payments, milestones, and royalties.",
+        "tech_stack_needed": "Phenotypic screening assays, computational drug-repositioning engine, synergy testing platform, medicinal chemistry support, translational biomarker strategy, and patent landscaping.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "AMR commercialization and stewardship advisory service that helps governments, hospital systems, and pharma companies design market access, pharmacovigilance, stewardship, and regulatory pathways for novel anti-infectives and phage-based therapies.",
+        "target_customers": "Health ministries, donor-funded AMR programs, hospital groups, local pharmaceutical companies, and NGOs.",
+        "revenue_model": "Project-based consulting fees, retainer contracts, training workshops, and policy implementation grants.",
+        "tech_stack_needed": "Health economics models, regulatory intelligence databases, stewardship benchmarking tools, training content platform, and surveillance analytics templates.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Large public and private hospitals managing multidrug-resistant infections and under pressure to improve antimicrobial stewardship outcomes.",
+      "Pharmaceutical and biopharmaceutical companies seeking lower-risk AMR pipelines through reformulation, repurposing, and combination products.",
+      "Government health agencies, donor programs, and public health laboratories needing AMR surveillance, stewardship tools, and evidence-based policy support."
+    ],
+    "funding_opportunities": [
+      "Combating Antibiotic-Resistant Bacteria Biopharmaceutical Accelerator (CARB-X)",
+      "Global Antibiotic Research and Development Partnership (GARDP)",
+      "Wellcome Trust AMR funding programs",
+      "Novo Nordisk Foundation Interdisciplinary Synergy Programme on AMR",
+      "Bill & Melinda Gates Foundation global health and infectious disease programs",
+      "Horizon Europe calls related to antimicrobial resistance and novel therapeutics"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the paper's emphasis on repurposing, combination therapy, and PK/PD optimization into a clinical decision-support SaaS platform validated in hospital stewardship programs using retrospective microbiology and prescribing data, then expanded with prospective outcome studies. A parallel medium-term route is to prioritize one repurposed or reformulated antimicrobial candidate for a specific resistant infection and advance it through formulation, PK/PD validation, and regional regulatory approval.",
+    "bangladesh_context": "Bangladesh faces heavy antimicrobial misuse in human health, livestock, and aquaculture, making stewardship software, rapid diagnostics, and optimized dosing tools directly relevant to both hospitals and fish/shrimp production systems. There is also market opportunity for locally manufactured repurposed antimicrobials, diagnostics, and stewardship services aligned with Bangladesh's growing pharmaceutical sector and national AMR action priorities.",
+    "business_ideas": [
+      "A hospital antimicrobial optimization platform that integrates microbiology lab data, local antibiograms, patient renal/hepatic function, and PK/PD rules to recommend individualized dosing and combination regimens for resistant infections.",
+      "A rapid companion diagnostic panel that identifies resistant pathogens and flags therapy options aligned with repurposed drugs and validated combination regimens to support same-day prescribing decisions.",
+      "Targeted antimicrobial delivery formulations such as liposomal, inhaled, topical, or nanoparticle-enabled versions of existing antibiotics to improve tissue penetration and reduce systemic exposure and resistance selection.",
+      "A curated drug-repurposing pipeline for AMR that screens approved off-patent and near-patent-expiry molecules for anti-virulence, adjunctive, or synergy-enhancing effects against priority pathogens, then licenses the best candidates to pharma partners.",
+      "AMR commercialization and stewardship advisory service that helps governments, hospital systems, and pharma companies design market access, pharmacovigilance, stewardship, and regulatory pathways for novel anti-infectives and phage-based therapies."
+    ],
+    "saas_ideas": [
+      "A hospital antimicrobial optimization platform that integrates microbiology lab data, local antibiograms, patient renal/hepatic function, and PK/PD rules to recommend individualized dosing and combination regimens for resistant infections."
+    ],
+    "processed_at": "2026-06-03T18:56:15.183642+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7160497575",
+    "title": "Understanding Responsible Antimicrobial Practices and Antimicrobial Resistance: A Cross‐Sectional Study of Farmers in Rangpur, Bangladesh",
+    "year": 2026,
+    "journal": "MicrobiologyOpen",
+    "doi": "https://doi.org/10.1002/mbo3.70308",
+    "citations": 0,
+    "authors": [
+      "Anju Man Ara",
+      "Farjana Boby",
+      "Mohsin Taluckder",
+      "M Shahiduzzaman"
+    ],
+    "keywords": [
+      "Antimicrobial stewardship",
+      "Antibiotic resistance",
+      "Public health",
+      "Psychological intervention",
+      "Colistin",
+      "Antimicrobial",
+      "One Health"
+    ],
+    "summary": "This cross-sectional study surveyed 537 livestock and poultry farmers in Rangpur, Bangladesh to understand what drives unsafe antimicrobial use and whether farmers’ knowledge, attitudes, and training translate into responsible practices. It found that 42.9% of antibiotic use was high-risk, with common use of colistin and ciprofloxacin for routine poultry diseases and multiple misuse pathways, while AMR training improved practice more than knowledge alone and prescribers such as paravets and veterinarians strongly shaped farmer behavior.",
+    "methodology": "Cross-sectional field survey using structured KAP questionnaires administered to 537 farmers in Rangpur, Bangladesh, combined with collection of demographic and farm-level variables and disease-treatment histories. Reported antimicrobial use was classified against WHO AWaRe categories to identify high-risk use patterns, misuse pathways were mapped by disease type and antimicrobial class, and multivariable logistic regression was used to identify predictors of responsible antimicrobial practices. The study also used descriptive summaries and data visualization to examine prescribing influences, treatment choices, and gaps between knowledge, attitudes, and observed practices.",
+    "statistical_analysis": {
+      "methods": [
+        "Cross-sectional survey analysis",
+        "KAP scoring and composite index construction",
+        "Descriptive statistics",
+        "Frequency and proportion analysis",
+        "Cross-tabulation/contingency analysis",
+        "WHO AWaRe classification mapping",
+        "Binary or ordinal categorization of responsible vs less-responsible practices",
+        "Logistic regression for predictors of responsible practices",
+        "Odds ratio estimation with confidence intervals",
+        "Likely chi-square tests for association between categorical variables",
+        "Likely univariate screening before multivariable modeling",
+        "Data visualization of antimicrobial use pathways and prescriber influence"
+      ],
+      "software_tools": [
+        "R",
+        "SPSS",
+        "Stata",
+        "Excel"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "forcats",
+        "broom",
+        "car",
+        "MASS",
+        "epiDisplay",
+        "finalfit"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "No advanced AI/ML reported",
+        "Potential future risk scoring using classification models such as random forest or gradient boosting for predicting high-risk antimicrobial use",
+        "Potential clustering/segmentation of farmer behavior profiles"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported",
+        "Potential district-level hotspot mapping of high-risk antimicrobial use with QGIS or ArcGIS"
+      ],
+      "other_tech": [
+        "Structured digital survey tools such as KoboToolbox or ODK are plausible but not stated",
+        "WHO AWaRe framework application",
+        "One Health stewardship analysis framework"
+      ]
+    },
+    "findings": [
+      "High-risk antimicrobial use accounted for 42.9% of reported antibiotic use, with nearly half of treated diseases receiving Critically Important Antimicrobials from the WHO Watch or Reserve groups.",
+      "Colistin and ciprofloxacin, both critically important for human medicine, were commonly used for routine poultry diseases, indicating severe stewardship failures and substantial AMR risk.",
+      "Three distinct misuse pathways were identified: antibiotics used for viral diseases, use of Watch/Reserve antibiotics for bacterial infections where safer options may exist, and antibiotic use for parasitic diseases; additionally, paravets and veterinarians influenced 76.2% of prescribing decisions, making them pivotal intervention points."
+    ],
+    "research_gaps": [
+      "The study is cross-sectional and self-reported, so it cannot establish causality or verify actual antimicrobial dosing, frequency, withdrawal compliance, or on-farm inventories.",
+      "No microbiological sampling or residue testing was performed, leaving uncertainty about how reported misuse translates into farm-level resistance profiles, food residues, or environmental contamination.",
+      "The work is geographically limited to Rangpur and does not evaluate intervention effectiveness, diagnostic availability, veterinary supply-chain incentives, or species-specific differences across Bangladesh’s broader livestock, poultry, and aquaculture sectors."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "An antimicrobial stewardship decision-support platform for veterinary drug sellers, paravets, and farm advisors in Bangladesh that classifies treatments by disease indication and WHO AWaRe risk, flags colistin/ciprofloxacin misuse, and generates compliant alternatives plus digital treatment records.",
+        "target_customers": "Veterinary pharmacies, paravets, poultry integrators, livestock service providers, NGOs running AMR programs, and district livestock offices in Bangladesh.",
+        "revenue_model": "Tiered subscription per outlet or advisor seat, enterprise licensing for poultry integrators and NGOs, and analytics dashboards sold to development partners and regulators.",
+        "tech_stack_needed": "Cloud database, Bengali mobile/web interface, rules engine using WHO AWaRe and national treatment guidelines, user authentication, offline data sync, dashboard analytics, and API integration with e-prescription or pharmacy inventory systems.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language farmer mobile app that provides symptom triage, differentiates likely viral/parasitic/bacterial conditions, warns against inappropriate antibiotic use, and routes users to approved veterinarians or diagnostic services.",
+        "target_customers": "Smallholder poultry and livestock farmers in Rangpur and other high-density farming districts, producer cooperatives, extension programs, and agri-input networks.",
+        "revenue_model": "Freemium app, referral fees for tele-veterinary consultations, sponsored distribution through NGOs and integrators, and bundled subscription with training programs.",
+        "tech_stack_needed": "Android app, offline-first architecture, localized disease decision trees, teleconsultation module, SMS/IVR support for low-literacy users, and analytics backend.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Low-cost point-of-care farm diagnostic kits or service bundles for common poultry and livestock syndromes to reduce empirical antibiotic use for viral and parasitic diseases.",
+        "target_customers": "Poultry farms, livestock farms, veterinary field services, paravet networks, and commercial hatchery/integrator operations in Bangladesh.",
+        "revenue_model": "Per-test kit sales, distributor margins, and subscription contracts for routine testing packages with farm health support.",
+        "tech_stack_needed": "Rapid antigen or lateral-flow assays, sample collection consumables, field validation pipeline, optional smartphone-assisted result logging, and quality control system.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Accredited AMR stewardship training and certification for paravets, veterinarians, and veterinary drug retailers focused on AWaRe-compliant prescribing, withdrawal periods, and disease-specific treatment pathways.",
+        "target_customers": "Paravets, private veterinarians, drug shop owners, poultry company field staff, and public livestock extension personnel.",
+        "revenue_model": "Per-trainee certification fees, institutional contracts with NGOs and poultry companies, and continuing education sponsorships by development agencies.",
+        "tech_stack_needed": "LMS platform, Bengali training content, case-based modules, assessment engine, digital certificates, and field mentoring tools.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A data-driven AMU surveillance and stewardship advisory service that aggregates prescription and farm-use data to identify hotspots of Watch/Reserve antibiotic misuse and support enforcement planning.",
+        "target_customers": "Department of Livestock Services, Ministry of Fisheries and Livestock, donor-funded AMR projects, public health agencies, and One Health coordination platforms in Bangladesh.",
+        "revenue_model": "Consulting contracts, annual monitoring retainers, and donor-funded technical assistance agreements.",
+        "tech_stack_needed": "Data ingestion pipelines, dashboarding, statistical reporting tools, district-level mapping, stewardship KPI framework, and secure data governance processes.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder poultry farmers in northern Bangladesh who rely on paravets and informal treatment advice for common flock diseases.",
+      "Veterinary drug retailers, paravets, and private veterinarians who influence most antimicrobial purchasing and prescribing decisions.",
+      "Poultry integrators, NGOs, and government livestock agencies seeking scalable AMR stewardship, surveillance, and farmer training solutions."
+    ],
+    "funding_opportunities": [
+      "International Centre for Antimicrobial Resistance Solutions (ICARS) implementation grants for AMR interventions in LMIC livestock systems.",
+      "FAO antimicrobial resistance and One Health program funding in Bangladesh and South Asia.",
+      "UK Fleming Fund country and regional grants for AMR surveillance, stewardship, and laboratory strengthening.",
+      "Bill & Melinda Gates Foundation programs related to livestock health, diagnostics, and smallholder productivity in South Asia.",
+      "World Bank or IFC agrifood health/security initiatives supporting safer livestock value chains in Bangladesh.",
+      "USAID One Health and global health security funding windows relevant to AMR behavior-change and surveillance systems."
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study’s identified misuse pathways and AWaRe risk mapping into a Bengali digital prescribing and farmer-advisory tool for paravets, veterinarians, and drug sellers, since these actors influence most treatment decisions. Pilot it in Rangpur with training plus decision support, validate reductions in colistin/ciprofloxacin misuse, then scale via poultry integrators, NGOs, and district livestock services.",
+    "bangladesh_context": "Bangladesh has dense poultry and livestock production, widespread informal antimicrobial access, and growing One Health attention to AMR, making stewardship tools commercially relevant and policy-aligned. Although this study is not fisheries-focused, the same weak prescription controls and input-distribution dynamics seen in livestock also create spillover opportunity for responsible antimicrobial-use products across aquaculture and broader animal production systems.",
+    "business_ideas": [
+      "An antimicrobial stewardship decision-support platform for veterinary drug sellers, paravets, and farm advisors in Bangladesh that classifies treatments by disease indication and WHO AWaRe risk, flags colistin/ciprofloxacin misuse, and generates compliant alternatives plus digital treatment records.",
+      "A Bengali-language farmer mobile app that provides symptom triage, differentiates likely viral/parasitic/bacterial conditions, warns against inappropriate antibiotic use, and routes users to approved veterinarians or diagnostic services.",
+      "Low-cost point-of-care farm diagnostic kits or service bundles for common poultry and livestock syndromes to reduce empirical antibiotic use for viral and parasitic diseases.",
+      "Accredited AMR stewardship training and certification for paravets, veterinarians, and veterinary drug retailers focused on AWaRe-compliant prescribing, withdrawal periods, and disease-specific treatment pathways.",
+      "A data-driven AMU surveillance and stewardship advisory service that aggregates prescription and farm-use data to identify hotspots of Watch/Reserve antibiotic misuse and support enforcement planning."
+    ],
+    "saas_ideas": [
+      "An antimicrobial stewardship decision-support platform for veterinary drug sellers, paravets, and farm advisors in Bangladesh that classifies treatments by disease indication and WHO AWaRe risk, flags colistin/ciprofloxacin misuse, and generates compliant alternatives plus digital treatment records."
+    ],
+    "processed_at": "2026-06-03T18:56:53.915261+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7161174616",
+    "title": "Antibiotic practices and AMR trends in livestock farms of Mymensingh region in Bangladesh",
+    "year": 2026,
+    "journal": "Journal of Global Antimicrobial Resistance",
+    "doi": "https://doi.org/10.1016/j.jgar.2026.05.003",
+    "citations": 0,
+    "authors": [
+      "Mohammad Sohan",
+      "Md. Ashikuzzaman",
+      "Mahmudul Hasan",
+      "Sara Taifunnahar",
+      "Mohsin Taluckder",
+      "Folorunso O. Fasina",
+      "M Shahiduzzaman"
+    ],
+    "keywords": [
+      "Livestock",
+      "Amoxicillin",
+      "Antibiotic resistance",
+      "Descriptive statistics",
+      "Antimicrobial stewardship",
+      "Antibiotics",
+      "Pharmacy"
+    ],
+    "summary": "This study examined how livestock farmers, retail veterinary drug sellers, and veterinary hospitals in the Mymensingh region of Bangladesh use antibiotics, and which factors drive risky antimicrobial practices linked to antimicrobial resistance. It found highly fragmented and often irrational antibiotic use, with seller/provider qualification and knowledge of withdrawal periods strongly shaping dispensing behavior; Amoxicillin and Tetracycline emerged as dominant and central antibiotics in cross-sector use and co-prescription networks.",
+    "methodology": "The research used a cross-sectional, multi-sector field study design combining primary surveys and secondary prescription review. Data were collected from livestock farmers (n=101), retail pharmacy sellers (n=104), and veterinary hospital prescription records (n=330) in Mymensingh. The study assessed antibiotic awareness, dispensing and prescribing patterns, and risk factors influencing antibiotic selection. Analytical workflow included descriptive statistics, regression-based predictor analysis, Principal Component Analysis (PCA) to reduce dimensionality in antibiotic-use variables, Hierarchical Clustering to identify sector-specific usage profiles across 27 antibiotic compounds, and network analysis to map co-use/co-prescription structures and central antibiotics.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Cross-sectional survey analysis",
+        "Regression analysis for determinants of antibiotic choice",
+        "Multivariable predictor modeling",
+        "Principal Component Analysis (PCA)",
+        "Hierarchical clustering",
+        "Cluster dendrogram/profile analysis",
+        "Network analysis of antibiotic co-use/co-prescription",
+        "Centrality analysis in usage networks",
+        "Variance explained/component loading analysis",
+        "Comparative sector-wise frequency analysis",
+        "Likely contingency table analysis for categorical responses",
+        "Likely significance testing of associations between qualification/withdrawal knowledge and practices"
+      ],
+      "software_tools": [
+        "Python",
+        "Excel"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "factoextra",
+        "FactoMineR",
+        "cluster",
+        "pheatmap",
+        "igraph",
+        "caret"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "scikit-learn",
+        "statsmodels",
+        "networkx",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Unsupervised clustering",
+        "Dimensionality reduction with PCA",
+        "Network centrality analysis",
+        "Pattern discovery in multivariate antibiotic-use data"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Prescription record digitization",
+        "Survey questionnaire data collection",
+        "Pharmacy and farm practice profiling"
+      ]
+    },
+    "findings": [
+      "Antibiotic use in the livestock value chain of Mymensingh is irregular, weakly regulated, and varies markedly across farms, pharmacies, and veterinary hospitals.",
+      "Provider/seller qualification and knowledge of antibiotic withdrawal periods were significant determinants of dispensing and antibiotic selection behavior, indicating that human capacity gaps are major AMR risk drivers.",
+      "Amoxicillin dominated farm-level antibiotic use, tetracycline-class drugs were especially common in hospital prescriptions, and both Amoxicillin and Tetracycline acted as central hub antibiotics in co-prescription/usage networks."
+    ],
+    "research_gaps": [
+      "The study is geographically limited to the Mymensingh region, so findings may not generalize to other livestock-intensive districts or national livestock systems in Bangladesh.",
+      "The work relies on survey responses and prescription records rather than microbiological confirmation of resistant pathogens, residue testing, or farm-level antimicrobial consumption quantification in standardized dose metrics.",
+      "Because the design is cross-sectional, it cannot establish causal effects of training, regulation, or awareness interventions on subsequent antibiotic use behavior or AMR outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A veterinary antimicrobial stewardship platform for Bangladesh that digitizes livestock prescriptions, flags irrational antibiotic combinations, tracks withdrawal periods, and benchmarks usage across farms, pharmacies, and veterinary hospitals.",
+        "target_customers": "District livestock offices, veterinary hospitals, large poultry and dairy integrators, commercial feed-and-medicine distributors, and NGO livestock health programs in Bangladesh.",
+        "revenue_model": "Annual SaaS subscription per institution, setup fees, premium analytics dashboard, and regulator reporting modules.",
+        "tech_stack_needed": "Cloud database, web dashboard, Android app, prescription rule engine, analytics pipeline in Python, role-based access control, offline sync, and reporting APIs.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language decision-support and compliance app for livestock drug sellers and farmers that recommends first-line antibiotic choices, dosage reminders, withdrawal period calculators, and red-flag warnings for non-qualified dispensing.",
+        "target_customers": "Rural veterinary pharmacy sellers, para-vets, poultry farmers, dairy farmers, and extension workers in Bangladesh.",
+        "revenue_model": "Freemium app, paid pro subscriptions for pharmacy sellers, sponsored training content, and enterprise licensing to NGOs or agribusinesses.",
+        "tech_stack_needed": "Android app, local language UI, decision trees/rule-based engine, notification system, offline content storage, and simple ML-based recommendation logs.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Accredited antimicrobial stewardship training and certification for veterinary drug sellers focused on withdrawal periods, prudent use, record-keeping, and legal compliance.",
+        "target_customers": "Retail veterinary pharmacies, livestock medicine distributors, private para-veterinary providers, and government livestock extension systems.",
+        "revenue_model": "Per-trainee certification fees, institutional contracts, refresher course subscriptions, and donor-funded cohort training.",
+        "tech_stack_needed": "Learning management system, assessment platform, digital certificates, mobile learning content, and training analytics.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A district-level antibiotic use intelligence service aggregating farm, pharmacy, and hospital prescribing trends to identify high-risk compounds and stewardship intervention hotspots.",
+        "target_customers": "Government regulators, development agencies, pharmaceutical stewardship teams, research institutes, and One Health programs.",
+        "revenue_model": "Data subscription, custom analytical reports, policy dashboards, and consulting retainers.",
+        "tech_stack_needed": "Data warehouse, ETL pipeline, dashboarding, statistical modeling, secure data-sharing protocols, and network-analysis modules.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Evidence-based pharmacy regulation and AMR compliance advisory service that helps district authorities design targeted inspections, seller licensing standards, and stewardship campaigns using local antibiotic-use data.",
+        "target_customers": "Department of Livestock Services, local government units, donor-funded AMR projects, and public health regulators in Bangladesh.",
+        "revenue_model": "Consulting fees, project-based contracts, and retainer-based policy support.",
+        "tech_stack_needed": "Regulatory analytics toolkit, field audit templates, dashboard reporting, geotagged compliance data collection, and legal/policy expertise.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry farmers and dairy farmers in Mymensingh and other intensive livestock belts of Bangladesh who routinely purchase veterinary antibiotics.",
+      "Retail veterinary drug sellers and agro-vet pharmacies operating in semi-urban and rural Bangladesh with limited formal stewardship training.",
+      "Government livestock services, veterinary hospitals, NGOs, and donor-backed One Health/AMR programs seeking tractable monitoring and behavior-change tools."
+    ],
+    "funding_opportunities": [
+      "Bangladesh AMR Response Alliance and Department of Livestock Services-supported stewardship initiatives",
+      "World Bank Program-for-Results or health/agriculture system strengthening windows relevant to AMR and food safety in Bangladesh",
+      "FAO Emergency Centre for Transboundary Animal Diseases (ECTAD) and One Health AMR grant programs in South Asia",
+      "International Development Research Centre (IDRC) antimicrobial resistance and food systems calls",
+      "USAID-funded Feed the Future livestock and private-sector digital agriculture programs in Bangladesh",
+      "Bill & Melinda Gates Foundation animal health, food systems, and antimicrobial stewardship funding streams"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study’s identified predictors of misuse and its antibiotic network patterns into a Bengali digital stewardship platform for pharmacies and livestock producers, starting with withdrawal-period guidance and antibiotic choice alerts for Amoxicillin- and Tetracycline-heavy workflows. Pilot deployment through veterinary hospitals and district livestock offices in Mymensingh could generate validated usage data, then scale as a compliance and analytics subscription service.",
+    "bangladesh_context": "Although the paper focuses on livestock rather than fisheries, the findings are highly relevant to Bangladesh’s broader animal production and antimicrobial governance landscape, where informal medicine sales, weak enforcement, and low withdrawal awareness also affect aquaculture and food safety. The market opportunity is strong for low-cost Bengali digital compliance tools and seller training products that align with Bangladesh’s AMR National Action Plan and rising scrutiny of veterinary antibiotic misuse.",
+    "business_ideas": [
+      "A veterinary antimicrobial stewardship platform for Bangladesh that digitizes livestock prescriptions, flags irrational antibiotic combinations, tracks withdrawal periods, and benchmarks usage across farms, pharmacies, and veterinary hospitals.",
+      "A Bengali-language decision-support and compliance app for livestock drug sellers and farmers that recommends first-line antibiotic choices, dosage reminders, withdrawal period calculators, and red-flag warnings for non-qualified dispensing.",
+      "Accredited antimicrobial stewardship training and certification for veterinary drug sellers focused on withdrawal periods, prudent use, record-keeping, and legal compliance.",
+      "A district-level antibiotic use intelligence service aggregating farm, pharmacy, and hospital prescribing trends to identify high-risk compounds and stewardship intervention hotspots.",
+      "Evidence-based pharmacy regulation and AMR compliance advisory service that helps district authorities design targeted inspections, seller licensing standards, and stewardship campaigns using local antibiotic-use data."
+    ],
+    "saas_ideas": [
+      "A veterinary antimicrobial stewardship platform for Bangladesh that digitizes livestock prescriptions, flags irrational antibiotic combinations, tracks withdrawal periods, and benchmarks usage across farms, pharmacies, and veterinary hospitals."
+    ],
+    "processed_at": "2026-06-03T18:57:29.344135+00:00"
+  }
+]

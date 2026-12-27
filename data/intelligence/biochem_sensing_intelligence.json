@@ -1,0 +1,2214 @@
+[
+  {
+    "id": "https://openalex.org/W2790659853",
+    "title": "Short-chain fatty acids suppress food intake by activating vagal afferent neurons",
+    "year": 2018,
+    "journal": "The Journal of Nutritional Biochemistry",
+    "doi": "https://doi.org/10.1016/j.jnutbio.2018.03.009",
+    "citations": 214,
+    "authors": [
+      "Chayon Goswami",
+      "Yusaku Iwasaki",
+      "Toshihiko Yada"
+    ],
+    "keywords": [
+      "Butyrate",
+      "Propionate",
+      "Nodose Ganglion",
+      "Vagus nerve",
+      "Capsaicin",
+      "Internal medicine",
+      "Chemistry",
+      "Endocrinology",
+      "Vagotomy",
+      "Extracellular",
+      "Biology",
+      "Cell biology",
+      "Biochemistry",
+      "Receptor",
+      "Fermentation",
+      "Medicine",
+      "Stimulation"
+    ],
+    "summary": "This study likely investigated whether short-chain fatty acids produced by gut fermentation, especially butyrate and propionate, reduce feeding by directly activating vagal afferent sensory neurons in the nodose ganglion. Based on the title and keywords, the key finding is that SCFAs suppress food intake through a gut-brain signaling mechanism involving vagal nerve activation, with pharmacologic or surgical interruption of vagal pathways reducing this anorexigenic effect.",
+    "methodology": "The research was most likely a controlled laboratory physiology study using rodents, combining feeding assays with ex vivo and/or in vitro neurophysiology of vagal afferent neurons from nodose ganglia. Typical methods for this paper type would include administration of short-chain fatty acids such as butyrate and propionate, measurement of subsequent food intake, calcium imaging or electrophysiological recording of nodose ganglion neurons, capsaicin treatment to probe capsaicin-sensitive afferents, and vagotomy or vagal denervation to test whether the vagus nerve is required for the observed appetite-suppressing effects.",
+    "statistical_analysis": {
+      "methods": [
+        "Student's t-test",
+        "one-way ANOVA",
+        "two-way ANOVA",
+        "repeated-measures ANOVA for food intake over time",
+        "post hoc multiple-comparison tests such as Tukey's or Bonferroni",
+        "dose-response analysis",
+        "comparison of responder vs non-responder neuron proportions",
+        "mean ± SEM reporting",
+        "possibly nonparametric tests if sample sizes were small"
+      ],
+      "software_tools": [
+        "GraphPad Prism",
+        "SigmaPlot",
+        "SPSS",
+        "Excel"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "nlme",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No clear AI/ML method indicated",
+        "potential future use of clustering for neuronal response phenotyping",
+        "potential future dose-response predictive modeling"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "calcium imaging of nodose ganglion neurons",
+        "patch-clamp or extracellular electrophysiology",
+        "vagotomy",
+        "capsaicin-mediated sensory neuron ablation or functional testing",
+        "oral or intraperitoneal SCFA administration",
+        "feeding behavior monitoring"
+      ]
+    },
+    "findings": [
+      "Short-chain fatty acids, particularly butyrate and propionate, likely reduced acute food intake in experimental animals.",
+      "These fatty acids likely activated vagal afferent neurons in the nodose ganglion, indicating a direct gut-brain sensory pathway for appetite regulation.",
+      "The appetite-suppressing effect was likely attenuated by capsaicin-sensitive afferent disruption or vagotomy, supporting a mechanistic role for the vagus nerve."
+    ],
+    "research_gaps": [
+      "The exact receptor mechanisms on vagal afferent neurons were likely not fully resolved, including the relative roles of FFAR2, FFAR3, GPR109A, or indirect enteroendocrine signaling.",
+      "Findings from acute rodent experiments may not translate directly to chronic human appetite regulation, obesity treatment, or long-term safety outcomes.",
+      "The study likely focused on neuronal activation and short-term feeding suppression without fully characterizing optimal dosing, formulation, microbiome dependence, or metabolic side effects."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A targeted prebiotic or SCFA-releasing nutraceutical formulation designed to increase colonic propionate/butyrate production and activate vagal satiety signaling for weight management and glycemic control.",
+        "target_customers": "Adults with overweight, obesity, prediabetes, and metabolic syndrome; hospital nutrition programs; preventive health clinics",
+        "revenue_model": "Direct product sales through pharmacies, e-commerce, and clinician channels; recurring subscription for monthly supply",
+        "tech_stack_needed": "Encapsulated SCFA delivery system or fermentable fiber blend, formulation science, stability testing, small clinical validation trials, digital adherence app",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A companion gut-metabolite and satiety-response test measuring fecal SCFA profile and dietary response to personalize appetite-control nutrition plans.",
+        "target_customers": "Weight-management clinics, gastroenterologists, endocrinologists, personalized nutrition companies",
+        "revenue_model": "Per-test kit sales plus interpretation service fees and clinic partnerships",
+        "tech_stack_needed": "SCFA assay platform, stool sample logistics, biomarker analytics, reporting software, clinical database",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized in vitro vagal afferent screening platform for testing food ingredients, probiotics, postbiotics, and gut metabolites that modulate satiety signaling.",
+        "target_customers": "Nutraceutical companies, food manufacturers, academic physiology labs, pharma companies developing obesity therapeutics",
+        "revenue_model": "Contract research fees, screening service packages, assay licensing",
+        "tech_stack_needed": "Primary nodose neuron assay or cell-based receptor platform, calcium imaging hardware, automated analysis software, validated reference compounds",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Patentable controlled-release colon-targeted SCFA compositions or combination therapies that enhance vagal satiety signaling without upper GI intolerance.",
+        "target_customers": "Pharmaceutical companies, medical nutrition firms, consumer health companies",
+        "revenue_model": "Upfront licensing fees, milestone payments, royalties",
+        "tech_stack_needed": "Formulation IP, preclinical efficacy package, receptor/mechanism validation, freedom-to-operate review",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Nutraceutical and functional food companies developing appetite-control, fiber, prebiotic, or postbiotic products",
+      "Obesity, diabetes, and gastroenterology clinics seeking noninvasive adjuncts for appetite and metabolic management",
+      "Pharmaceutical and biotech firms working on gut-brain axis therapeutics and vagal signaling modulators"
+    ],
+    "funding_opportunities": [
+      "NIH National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) grants on obesity, appetite regulation, and gut-brain axis biology",
+      "Small Business Innovation Research (SBIR/STTR) programs for microbiome, nutrition, and metabolic health products",
+      "Horizon Europe or equivalent translational funding for microbiome-based therapeutics and medical nutrition"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the mechanistic finding into a colon-targeted SCFA or prebiotic formulation that reliably elevates propionate/butyrate and demonstrates reduced caloric intake in human pilot trials. A parallel B2B path is to commercialize a screening assay for identifying ingredients that activate vagal satiety pathways, then license validated formulations to medical nutrition or consumer health companies.",
+    "bangladesh_context": "In Bangladesh, this research is relevant as urban obesity and diabetes are rising alongside continued interest in affordable food-based interventions; fiber-enriched and fermentation-supporting functional foods could be developed using local agricultural inputs. For the fisheries sector, there is indirect opportunity to integrate gut-health and metabolic-wellness positioning into value-added nutrition products, especially if combined with fish-derived protein or omega-3 formulations under Bangladesh's growing food processing market.",
+    "business_ideas": [
+      "A targeted prebiotic or SCFA-releasing nutraceutical formulation designed to increase colonic propionate/butyrate production and activate vagal satiety signaling for weight management and glycemic control.",
+      "A companion gut-metabolite and satiety-response test measuring fecal SCFA profile and dietary response to personalize appetite-control nutrition plans.",
+      "A standardized in vitro vagal afferent screening platform for testing food ingredients, probiotics, postbiotics, and gut metabolites that modulate satiety signaling.",
+      "Patentable controlled-release colon-targeted SCFA compositions or combination therapies that enhance vagal satiety signaling without upper GI intolerance."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:49:05.183658+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2944252001",
+    "title": "Adaptation capacity of Boer goats to saline drinking water",
+    "year": 2019,
+    "journal": "animal",
+    "doi": "https://doi.org/10.1017/s1751731119000764",
+    "citations": 24,
+    "authors": [
+      "Rukhsana Amin Runa",
+      "Lea Brinkmann",
+      "Martína Gerken",
+      "Alexander Riek"
+    ],
+    "keywords": [
+      "Animal science",
+      "Saline water",
+      "Saline",
+      "Tap water",
+      "Sodium",
+      "Licking",
+      "Preference test",
+      "Dry matter",
+      "Salinity",
+      "Chemistry",
+      "Biology",
+      "Environmental science",
+      "Ecology",
+      "Environmental engineering",
+      "Mathematics",
+      "Preference"
+    ],
+    "summary": "This study tested whether Boer goats can adapt to drinking saline water and how prior exposure changes their salt preference. In a controlled preference trial with stepwise habituation up to 1.5% NaCl, goats maintained body weight but showed reduced feed intake and body condition score over time; after prolonged exposure they became more sensitive to salinity and rejected saline water at lower concentrations than before adaptation.",
+    "methodology": "Controlled animal nutrition and behavior experiment using 12 non-pregnant Boer goats housed individually. The study used a four-phase two-choice drinking-water preference design: control with fresh water in both containers, initial sensitivity test offering tap water versus saline water at graded NaCl concentrations (0.25-1.5%), an adaptation phase with stepwise exposure to increasing saline water concentrations in both containers, and a post-adaptation sensitivity re-test. Daily individual measurements included water intake, saline versus fresh water choice, dry matter intake, and mineral lick access; body weight and body condition score were recorded every two weeks to assess physiological effects of salinity exposure.",
+    "statistical_analysis": {
+      "methods": [
+        "Repeated-measures analysis across experimental phases",
+        "Two-choice preference test analysis",
+        "Mixed-effects modeling or repeated-measures ANOVA likely used for intake outcomes",
+        "Post hoc pairwise comparisons among phases and salinity levels",
+        "Significance testing using P-values",
+        "Descriptive statistics (means ± SD)",
+        "Threshold/discrimination analysis for salt rejection preference"
+      ],
+      "software_tools": [
+        "R",
+        "SPSS",
+        "SAS",
+        "GenStat",
+        "Excel"
+      ],
+      "r_packages": [
+        "lme4",
+        "nlme",
+        "emmeans",
+        "ggplot2",
+        "dplyr",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future use: predictive modeling of livestock salinity tolerance using random forest or mixed-model forecasting"
+      ],
+      "gis_remote_sensing": [
+        "None used in this study"
+      ],
+      "other_tech": [
+        "Individual pen-based intake monitoring",
+        "Saline solution preparation with controlled NaCl concentrations",
+        "Body condition scoring",
+        "Live weight monitoring"
+      ]
+    },
+    "findings": [
+      "Goats increased water intake and sodium intake during the initial saline exposure and adaptation phases relative to the fresh-water control and post-adaptation re-test.",
+      "Body weight was maintained despite saline water exposure up to 1.5% NaCl, but dry matter intake and body condition score declined significantly over the course of the experiment.",
+      "Before habituation goats still consumed high amounts of saline water even at higher concentrations, but after prolonged exposure they rejected salinity earlier, lowering the discrimination/rejection threshold from 1.5% to 1.25%, indicating flexible sodium-balance regulation rather than simple desensitization."
+    ],
+    "research_gaps": [
+      "The sample size was small (12 animals) and limited to non-pregnant Boer goats, reducing confidence in extrapolation to other breeds, ages, sexes, physiological states, and production systems.",
+      "The experiment was short-term and pen-based, so long-term impacts on reproduction, milk yield, immune status, kidney function, and field performance under heat stress or variable forage quality were not resolved.",
+      "Only NaCl-based salinity in drinking water was tested; real-world saline water often includes mixed ions (sulfates, bicarbonates, magnesium, calcium) and variable total dissolved solids that may alter palatability and physiological risk."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Agriculture product",
+        "idea": "A saline-water adaptation protocol package for small ruminant farms combining mineral balancing supplements, dosing guidelines, and management SOPs to safely transition goats and sheep onto moderately saline water sources in drought- and coastal-prone areas.",
+        "target_customers": "Goat and sheep farmers in coastal and arid regions, commercial small-ruminant integrators, livestock development NGOs, and government extension services",
+        "revenue_model": "Product sales for supplement packs plus paid advisory bundles and distributor partnerships through feed/vet supply chains",
+        "tech_stack_needed": "Electrolyte/mineral formulation, printed and mobile dosing guides, basic on-farm salinity meters, optional farm management app for intake tracking",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost livestock water salinity monitoring kit with handheld EC/TDS sensor, species-specific threshold dashboard, and alerting for goat, sheep, and cattle operations using brackish groundwater.",
+        "target_customers": "Livestock farmers in salinity-affected coastal belts, borewell-dependent farms, dairy cooperatives, and veterinary field officers",
+        "revenue_model": "Device sales, replacement probes, calibration solutions, and premium analytics subscription",
+        "tech_stack_needed": "EC/TDS sensor hardware, Bluetooth connectivity, mobile app, threshold database, cloud dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Decision-support software that integrates water salinity, ambient heat stress, feed composition, and animal class to recommend safe adaptation schedules and estimate productivity risk from saline drinking water.",
+        "target_customers": "Commercial livestock farms, feed companies, animal health consultants, insurers, and public livestock extension programs",
+        "revenue_model": "Tiered subscription, enterprise licensing, and API/data integration fees",
+        "tech_stack_needed": "Cloud platform, rules engine or predictive model, mobile/web interface, sensor integrations, data analytics backend",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Salinity resilience audits for livestock enterprises that assess water sources, animal tolerance, feed-mineral balance, and adaptation protocols, then deliver mitigation plans for climate-stressed operations.",
+        "target_customers": "Large goat and dairy farms, development agencies, climate adaptation projects, and agri-finance institutions assessing farm resilience",
+        "revenue_model": "Consulting fees, training contracts, and recurring monitoring retainers",
+        "tech_stack_needed": "Field testing kits, farm survey tools, water chemistry analysis, benchmarking database, reporting software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Extension training modules for veterinarians and farmers on saline-water management, including animal behavior signs, intake monitoring, mineral supplementation, and species-specific salinity thresholds.",
+        "target_customers": "Government livestock departments, NGOs, vocational agricultural institutes, producer cooperatives, and microenterprise trainers",
+        "revenue_model": "Per-trainee fees, institutional licensing, donor-funded training contracts, and certification programs",
+        "tech_stack_needed": "Curriculum content, multilingual mobile learning platform, videos, printable field protocols, trainer network",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Coastal and drought-prone goat farmers relying on brackish groundwater or saline surface water",
+      "Livestock extension departments, NGOs, and climate adaptation programs supporting smallholder ruminant production",
+      "Commercial feed, animal health, and precision livestock companies developing salinity-management products and advisory services"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation - livestock resilience and smallholder adaptation initiatives",
+      "CGIAR programs on climate resilience, livestock, and water systems",
+      "USAID Feed the Future and climate adaptation livestock value-chain grants"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the adaptation findings into a validated on-farm salinity management package: handheld salinity testing, species-specific threshold guidance, and a stepwise adaptation supplement/protocol sold through veterinary and feed distribution channels. A follow-on digital advisory tool can scale recommendations by animal class, water chemistry, and local climate stress.",
+    "bangladesh_context": "Bangladesh's saline coastal zones face expanding groundwater and surface-water salinity, creating a practical market for goat and cattle drinking-water salinity monitoring and adaptation services. Although the paper is on goats rather than fish, the underlying salinity-management logic is relevant to integrated coastal farming systems where livestock compete for scarce freshwater and where extension-led climate adaptation products can be deployed quickly.",
+    "business_ideas": [
+      "A saline-water adaptation protocol package for small ruminant farms combining mineral balancing supplements, dosing guidelines, and management SOPs to safely transition goats and sheep onto moderately saline water sources in drought- and coastal-prone areas.",
+      "A low-cost livestock water salinity monitoring kit with handheld EC/TDS sensor, species-specific threshold dashboard, and alerting for goat, sheep, and cattle operations using brackish groundwater.",
+      "Decision-support software that integrates water salinity, ambient heat stress, feed composition, and animal class to recommend safe adaptation schedules and estimate productivity risk from saline drinking water.",
+      "Salinity resilience audits for livestock enterprises that assess water sources, animal tolerance, feed-mineral balance, and adaptation protocols, then deliver mitigation plans for climate-stressed operations.",
+      "Extension training modules for veterinarians and farmers on saline-water management, including animal behavior signs, intake monitoring, mineral supplementation, and species-specific salinity thresholds."
+    ],
+    "saas_ideas": [
+      "Decision-support software that integrates water salinity, ambient heat stress, feed composition, and animal class to recommend safe adaptation schedules and estimate productivity risk from saline drinking water."
+    ],
+    "processed_at": "2026-06-03T13:49:38.640453+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2378528238",
+    "title": "Biochemical and phytochemical evaluation of Stevia rebaudiana",
+    "year": 2016,
+    "journal": "Asian Journal of Medical and Biological Research",
+    "doi": "https://doi.org/10.3329/ajmbr.v2i1.27577",
+    "citations": 15,
+    "authors": [
+      "Md Moniruzzaman Sohag Howlader",
+      "Sheikh Rashel Ahmed",
+      "Khadizatul Kubra",
+      "Md Khairul Hassan Bhuiyan"
+    ],
+    "keywords": [
+      "Stevia rebaudiana",
+      "Phytochemical",
+      "Chemistry",
+      "Sugar",
+      "Stevia",
+      "Glycoside",
+      "Reducing sugar",
+      "Extraction (chemistry)",
+      "Saponin",
+      "Dry weight",
+      "Food science",
+      "Traditional medicine",
+      "Botany",
+      "Chromatography",
+      "Biology",
+      "Biochemistry",
+      "Organic chemistry",
+      "Medicine"
+    ],
+    "summary": "This study evaluated the biochemical composition and phytochemical constituents of dried Stevia rebaudiana leaves using multiple extraction methods and solvents. The authors found that Stevia leaves contain substantial carbohydrate and reducing sugar, with extraction method C yielding the highest total soluble sugar among lab-prepared extracts, extraction D yielding the highest reducing sugar among extracts, and methanol extracting the highest level of total phenolic compounds; commercial Stevia powder outperformed all lab extracts for both total soluble and reducing sugars.",
+    "methodology": "Laboratory-based biochemical and phytochemical evaluation of dried Stevia rebaudiana leaves. The study prepared four dry extracts (A, B, C, D) using different extraction procedures, then quantified total soluble sugar and reducing sugar in each extract and compared them with commercial Stevia powder. Phytochemical screening of crude extracts was conducted using standard qualitative assays for alkaloids, phenolics, steroids, tannins, flavonoids, cardiac glycosides, and saponins. Total phenolic content was also measured across solvent extracts, with methanol, ethanol, and likely other common solvents compared to identify the most effective solvent for phenolic recovery.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of biochemical composition",
+        "Comparative quantification of total soluble sugar across extraction treatments",
+        "Comparative quantification of reducing sugar across extraction treatments",
+        "Qualitative phytochemical screening by presence/absence assays",
+        "Spectrophotometric estimation of total phenolic content",
+        "Likely replicate mean comparison across extracts and solvents",
+        "Possibly standard curve-based concentration estimation for sugars and phenolics"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "OriginLab",
+        "SigmaPlot"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "readr",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the reported study",
+        "Potential future optimization using response surface modeling or supervised prediction of extraction yield"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Solvent extraction",
+        "Dry leaf processing",
+        "Colorimetric sugar assays",
+        "Spectrophotometry for total phenolic content",
+        "Classical phytochemical reagent tests"
+      ]
+    },
+    "findings": [
+      "Stevia rebaudiana dry leaves were confirmed as a notable source of carbohydrate and reducing sugar, supporting their use as a natural sweetener raw material.",
+      "Among the laboratory extracts, extract C produced the highest total soluble sugar yield at 477 mg sugar per g dry extract, while extract D produced the highest reducing sugar yield at 82 mg per g dry extract.",
+      "Commercial Stevia powder showed superior sugar metrics versus all prepared extracts, with 754 mg total soluble sugar per g dry powder and 98 mg reducing sugar per g; methanolic extract from extraction B produced the highest total phenolic compounds at 92 mg, indicating methanol as the most effective solvent for phenolic recovery in this study."
+    ],
+    "research_gaps": [
+      "The abstract does not identify the exact extraction parameters for A-D in enough detail to support process scale-up, techno-economic analysis, or reproducibility across facilities.",
+      "No advanced analytical profiling such as HPLC, LC-MS, or quantification of specific steviol glycosides (e.g., stevioside, rebaudioside A) was reported, limiting product-grade standardization.",
+      "The study does not assess toxicity, sensory profile, storage stability, cultivar variation, agronomic performance, or industrial extraction efficiency, all of which are critical for commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Standardized Stevia leaf extract powder optimized for high total soluble sugar or high phenolic content, sold to Bangladeshi food, beverage, and herbal supplement manufacturers as a natural sweetener and functional ingredient.",
+        "target_customers": "Local beverage companies, diabetic-friendly food brands, nutraceutical manufacturers, herbal product companies, and contract ingredient formulators in Bangladesh",
+        "revenue_model": "B2B ingredient sales by kilogram or ton, private-label manufacturing, and premium pricing for standardized phytochemical profiles",
+        "tech_stack_needed": "Pilot-scale solvent extraction system, drying and powdering line, QC lab with spectrophotometer and preferably HPLC, batch traceability software, packaging line",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Extraction process optimization and quality-standardization service for SMEs wanting to produce Stevia-based sweeteners or botanical extracts, using lab testing to select solvent systems and extraction conditions.",
+        "target_customers": "Food SMEs, herbal medicine producers, university incubators, and agro-processors entering natural sweetener markets",
+        "revenue_model": "Project-based consulting fees, retainer agreements, and paid analytical testing packages",
+        "tech_stack_needed": "Analytical lab capability, SOP library, formulation expertise, process modeling spreadsheets, optional LIMS system",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A bench-scale Stevia extraction and assay kit for universities and agri-innovation labs to compare sugar and phenolic yields from different cultivars, solvents, and drying conditions.",
+        "target_customers": "Agricultural universities, food science departments, vocational institutes, and R&D labs in South Asia",
+        "revenue_model": "Kit sales, consumable refills, training workshops, and institutional procurement contracts",
+        "tech_stack_needed": "Pre-measured reagents, assay protocols, portable spectrophotometer compatibility, digital reporting templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Stevia cultivation package for contract farmers including planting material, post-harvest drying protocols, and buy-back linkage to extract manufacturers, creating a domestic raw material supply chain.",
+        "target_customers": "Smallholder farmers, contract farming aggregators, agri-cooperatives, and agro-processing companies in Bangladesh",
+        "revenue_model": "Sale of seedlings/cuttings, extension service fees, input bundles, and margin on contract procurement",
+        "tech_stack_needed": "Nursery system, agronomy extension app or SMS support, drying infrastructure, procurement logistics, quality grading protocols",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi food and beverage manufacturers developing low-calorie or diabetic-friendly product lines",
+      "Nutraceutical and herbal supplement companies seeking phenolic-rich botanical extracts with local sourcing potential",
+      "Agricultural entrepreneurs and contract farmers interested in high-value medicinal and sweetener crops for domestic processing markets"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Council of Scientific and Industrial Research (BCSIR) innovation and agro-processing support programs",
+      "SME Foundation Bangladesh support schemes for food processing and agro-based enterprises",
+      "Ministry of Science and Technology, Government of Bangladesh, special allocation and commercialization grants for applied research",
+      "BIRAC-style regional biotech partnerships or South Asian innovation challenge funds focused on nutraceuticals and plant-based ingredients",
+      "Islamic Development Bank or IFAD-supported agribusiness value-chain financing programs relevant to medicinal and specialty crops"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the extraction findings into a standardized Stevia ingredient line: first optimize methanol-alternative food-grade solvent extraction for phenolics and water/ethanol extraction for sweet glycosides, then validate batches with HPLC and launch B2B sweetener powder or functional extract for local food and nutraceutical manufacturers. Pairing contract farming with centralized extraction and QC would reduce import dependence and create a viable domestic value chain.",
+    "bangladesh_context": "Bangladesh has rising demand for diabetic-friendly foods and affordable natural sweeteners, making Stevia a relevant crop-to-ingredient opportunity for domestic agro-processing. Although this paper is not fisheries-focused, the methodology and commercialization model align with Bangladesh’s broader food-processing and botanical value-add sectors, where local standardization, food safety compliance, and SME-scale extraction capacity are key market enablers.",
+    "business_ideas": [
+      "Standardized Stevia leaf extract powder optimized for high total soluble sugar or high phenolic content, sold to Bangladeshi food, beverage, and herbal supplement manufacturers as a natural sweetener and functional ingredient.",
+      "Extraction process optimization and quality-standardization service for SMEs wanting to produce Stevia-based sweeteners or botanical extracts, using lab testing to select solvent systems and extraction conditions.",
+      "A bench-scale Stevia extraction and assay kit for universities and agri-innovation labs to compare sugar and phenolic yields from different cultivars, solvents, and drying conditions.",
+      "Stevia cultivation package for contract farmers including planting material, post-harvest drying protocols, and buy-back linkage to extract manufacturers, creating a domestic raw material supply chain."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:50:16.592316+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4408656752",
+    "title": "A comprehensive in silico investigation unravels the structural and functional consequences of non-synonymous single-nucleotide polymorphisms in human OXTR gene",
+    "year": 2025,
+    "journal": "Egyptian Journal of Medical Human Genetics",
+    "doi": "https://doi.org/10.1186/s43042-025-00680-0",
+    "citations": 1,
+    "authors": [
+      "Puja Mazumder",
+      "Shuvo Chandra Das",
+      "Sobuj Mondol",
+      "Ibrahim Khalil Afif",
+      "Mithu Howlader",
+      "Shipan Das Gupta",
+      "Md. Murad Hossain",
+      "Md. Mijanur Rahman"
+    ],
+    "keywords": [
+      "In silico",
+      "Single-nucleotide polymorphism",
+      "Genetics",
+      "Gene",
+      "Biology",
+      "Computational biology",
+      "Nucleotide",
+      "Evolutionary biology",
+      "Genotype"
+    ],
+    "summary": "This study used a large in silico pipeline to identify which missense variants in the human OXTR gene are most likely to damage oxytocin receptor structure and function. Across 20 sequence- and structure-based bioinformatics tools, the authors prioritized seven highly pathogenic nsSNPs—P95L, Q119H, P170Q, P212Q, R272C, W288R, and C323G—and found that three of them (P95L, P170Q, R272C) may weaken oxytocin binding, suggesting potential relevance to psychiatric and neurological disease mechanisms.",
+    "methodology": "Computational genomics and structural bioinformatics study. The authors screened non-synonymous SNPs in the human OXTR gene using a multi-tool in silico workflow combining sequence-based pathogenicity prediction, structure/function impact assessment, protein stability prediction, evolutionary conservation analysis, domain localization within the GPCR rhodopsin-like 7TM region, and molecular docking of mutant OXTR variants with the oxytocin ligand to estimate altered binding affinity.",
+    "statistical_analysis": {
+      "methods": [
+        "Consensus deleteriousness scoring across multiple nsSNP prediction algorithms",
+        "Sequence-based functional impact prediction",
+        "Structure-based pathogenicity prediction",
+        "Protein stability change estimation (delta-delta-G style mutation stability prediction)",
+        "Evolutionary conservation scoring of amino acid residues",
+        "Domain mapping to the GPCR rhodopsin 7-transmembrane region",
+        "Molecular docking and binding affinity comparison between wild-type and mutant receptor models",
+        "Structural validation/ranking of mutant models",
+        "Qualitative prioritization/risk stratification of candidate pathogenic variants"
+      ],
+      "software_tools": [
+        "SIFT",
+        "PolyPhen-2",
+        "PROVEAN",
+        "PhD-SNP",
+        "SNPs&GO",
+        "PANTHER",
+        "MutPred",
+        "I-Mutant",
+        "MUpro",
+        "ConSurf",
+        "Project HOPE",
+        "SWISS-MODEL",
+        "AlphaFold structural reference or PDB-derived GPCR templates",
+        "PyMOL",
+        "UCSF Chimera",
+        "AutoDock Vina",
+        "RCSB PDB",
+        "NCBI dbSNP",
+        "UniProt",
+        "ExPASy"
+      ],
+      "r_packages": [
+        "bio3d",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "Biostrings",
+        "seqinr"
+      ],
+      "python_libraries": [
+        "biopython",
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "mdtraj",
+        "py3Dmol"
+      ],
+      "ai_ml_techniques": [
+        "Ensemble/consensus variant effect prediction",
+        "Supervised pathogenicity prediction models embedded in tools such as PolyPhen-2 and MutPred",
+        "Protein structure prediction/model ranking",
+        "Computational prioritization of disease-associated variants"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "In silico SNP annotation",
+        "Protein homology modeling",
+        "Ligand-receptor docking",
+        "Conservation-guided functional residue mapping",
+        "GPCR structural analysis"
+      ]
+    },
+    "findings": [
+      "Seven OXTR missense variants—P95L, Q119H, P170Q, P212Q, R272C, W288R, and C323G—were consistently prioritized as the most pathogenic nsSNPs across the computational pipeline.",
+      "All seven prioritized variants were located in highly conserved regions of the GPCR rhodopsin-class 7TM domain, indicating likely disruption of receptor integrity or signaling.",
+      "Docking analysis suggested that P95L, P170Q, and R272C reduce oxytocin binding affinity relative to the reference receptor, providing a plausible mechanistic link to aberrant OXTR signaling and neuropsychiatric disease susceptibility."
+    ],
+    "research_gaps": [
+      "The work is entirely computational and lacks wet-lab validation such as receptor expression assays, ligand-binding experiments, calcium signaling assays, beta-arrestin recruitment, or membrane trafficking studies.",
+      "No human cohort, case-control, or population-frequency analysis was reported, so the clinical prevalence, penetrance, and disease association strength of the prioritized variants remain uncertain.",
+      "Docking-based affinity estimates do not capture full GPCR dynamics, membrane effects, biased signaling, receptor dimerization, or downstream pathway perturbation, which are critical for OXTR biology."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A neurogenetics variant interpretation platform focused on GPCR and psychiatric-risk genes that automatically ranks OXTR and related receptor variants for pathogenicity, structural disruption, and ligand-binding impact for clinical genomics labs and translational researchers.",
+        "target_customers": "Clinical genomics laboratories, hospital molecular diagnostics units, psychiatric genetics research groups, and precision medicine startups",
+        "revenue_model": "Annual SaaS subscription, per-sample analysis fees, and enterprise licensing for laboratory information systems integration",
+        "tech_stack_needed": "Cloud bioinformatics pipeline, variant annotation engine, protein structure modeling workflow, docking pipeline, curated GPCR knowledgebase, dashboard UI, API integration with VCF/LIMS systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A targeted genotyping panel or companion interpretation service for high-priority OXTR variants and related neurobehavioral genes to support research-use-only psychiatric pharmacogenomics and patient stratification studies.",
+        "target_customers": "Academic medical centers, psychiatric hospitals running research protocols, CROs, and biotech firms studying oxytocin-based therapeutics",
+        "revenue_model": "Per-kit sales, per-sample testing fees, and bundled interpretation reports",
+        "tech_stack_needed": "PCR/qPCR or amplicon sequencing assay design, primer/probe sets for prioritized nsSNPs, cloud interpretation software, secure reporting portal, regulatory documentation for RUO deployment",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A curated OXTR mutant structural library with ready-to-use 3D models, docking benchmarks, and functional risk annotations to accelerate drug discovery and receptor biology studies.",
+        "target_customers": "Pharma companies working on CNS drugs, academic GPCR laboratories, computational biology groups, and CROs",
+        "revenue_model": "Database subscription, data licensing, custom modeling contracts, and premium API access",
+        "tech_stack_needed": "Protein modeling infrastructure, docking compute cluster, searchable mutation database, visualization frontend, versioned data API",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Specialized variant-to-function consulting for biotech and pharma teams evaluating whether OXTR mutations may affect patient selection, mechanism-of-action, or ligand efficacy in oxytocin-related therapeutic programs.",
+        "target_customers": "CNS biotech companies, pharmacogenomics startups, venture-backed therapeutics firms, and translational medicine programs",
+        "revenue_model": "Project-based consulting fees, retainer agreements, and milestone-based translational support",
+        "tech_stack_needed": "Expert bioinformatics workflows, structural biology software, literature curation system, secure client reporting environment",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Clinical molecular diagnostics laboratories interpreting rare missense variants in neurodevelopmental and psychiatric gene panels",
+      "Pharmaceutical and biotech companies developing oxytocin-pathway therapeutics, CNS drugs, or GPCR-targeted compounds",
+      "Academic and hospital-based psychiatric genetics researchers studying genotype-phenotype links in autism spectrum, schizophrenia, and related disorders"
+    ],
+    "funding_opportunities": [
+      "NIH National Institute of Mental Health (NIMH) grants for psychiatric genetics, functional genomics, and biomarker development",
+      "Horizon Europe or European Research Council funding for translational genomics, rare variant interpretation, and AI-enabled biomedical discovery",
+      "Wellcome Trust funding for human genetics, mental health research, and open biological data resources"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the variant-prioritization workflow into a clinically oriented interpretation engine for OXTR and other GPCR genes, then validate the top variants with cell-based functional assays to support premium decision-support reports for genomics labs and drug developers. A second near-term route is a research-use-only targeted genotyping panel bundled with structural and functional interpretation for psychiatric and neurodevelopmental studies.",
+    "bangladesh_context": "This paper has limited direct relevance to Bangladesh's fisheries sector, but it is relevant to Bangladesh's growing genomics, biomedical informatics, and university research ecosystem as a low-cost entry point into precision medicine tools. A Bangladesh-based bioinformatics startup or academic center could commercialize variant interpretation services for local diagnostic labs without heavy wet-lab infrastructure, leveraging computational expertise and lower operating costs.",
+    "business_ideas": [
+      "A neurogenetics variant interpretation platform focused on GPCR and psychiatric-risk genes that automatically ranks OXTR and related receptor variants for pathogenicity, structural disruption, and ligand-binding impact for clinical genomics labs and translational researchers.",
+      "A targeted genotyping panel or companion interpretation service for high-priority OXTR variants and related neurobehavioral genes to support research-use-only psychiatric pharmacogenomics and patient stratification studies.",
+      "A curated OXTR mutant structural library with ready-to-use 3D models, docking benchmarks, and functional risk annotations to accelerate drug discovery and receptor biology studies.",
+      "Specialized variant-to-function consulting for biotech and pharma teams evaluating whether OXTR mutations may affect patient selection, mechanism-of-action, or ligand efficacy in oxytocin-related therapeutic programs."
+    ],
+    "saas_ideas": [
+      "A neurogenetics variant interpretation platform focused on GPCR and psychiatric-risk genes that automatically ranks OXTR and related receptor variants for pathogenicity, structural disruption, and ligand-binding impact for clinical genomics labs and translational researchers."
+    ],
+    "processed_at": "2026-06-03T13:50:58.063533+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2161810128",
+    "title": "Comparative efficacy of powdered form of stevia (&lt;i&gt;Stevia rebaudiana&lt;/i&gt; Bertoni) leaves and glimepiride in induced diabetic rats",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v6i2.2338",
+    "citations": 20,
+    "authors": [
+      "MH Sumon",
+      "M Mostofa",
+      "MS Jahan",
+      "MEH Kayesh",
+      "MA Haque"
+    ],
+    "keywords": [
+      "Glimepiride",
+      "Stevia rebaudiana",
+      "Stevia",
+      "Streptozotocin",
+      "Traditional medicine",
+      "Diabetes mellitus",
+      "Body weight",
+      "Medicine",
+      "Pharmacology",
+      "Chemistry",
+      "Food science",
+      "Endocrinology",
+      "Type 2 diabetes"
+    ],
+    "summary": "This study evaluated whether powdered Stevia rebaudiana leaves could lower blood glucose and affect body weight in streptozotocin-induced diabetic rats, and compared its performance with the antidiabetic drug glimepiride. Over a 3-week oral dosing period, stevia leaf powder at 150, 200, and 250 mg/kg showed statistically significant hypoglycemic effects, and the highest dose also significantly reduced body weight, suggesting potential antidiabetic and weight-management activity in this animal model.",
+    "methodology": "Controlled in vivo laboratory experiment using streptozotocin-induced diabetic rat models. Diabetes was induced by a single intraperitoneal STZ injection (55 mg/kg body weight), after which rats received daily oral administration of powdered Stevia rebaudiana leaves at 150, 200, or 250 mg/kg for 3 weeks; outcomes measured were blood glucose concentration and body weight, with efficacy benchmarked against a glimepiride-treated standard-drug group and assessed statistically between groups.",
+    "statistical_analysis": {
+      "methods": [
+        "Student's unpaired t-test",
+        "Between-group comparison of treatment means",
+        "Dose-wise comparative efficacy assessment",
+        "Descriptive statistics (likely mean and standard error or standard deviation)",
+        "Significance testing using p-value thresholds (p < 0.05, p < 0.01)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Streptozotocin-induced diabetic rodent model",
+        "Oral gavage or equivalent oral dosing",
+        "Blood glucose measurement using glucometer or biochemical assay",
+        "Body weight monitoring using laboratory balance"
+      ]
+    },
+    "findings": [
+      "Powdered Stevia rebaudiana leaves produced significant hypoglycemic effects in streptozotocin-induced diabetic rats compared with the glimepiride reference treatment context reported in the study.",
+      "The antidiabetic effect was observed across all tested stevia powder dose levels: 150, 200, and 250 mg/kg body weight administered once daily for 3 weeks.",
+      "The highest stevia dose tested (250 mg/kg) significantly reduced body weight, indicating a possible dual glucose-lowering and weight-reducing effect."
+    ],
+    "research_gaps": [
+      "The study used a small-animal preclinical model and did not establish translational efficacy, safety, or dosing equivalence in humans.",
+      "Mechanistic biomarkers such as insulin levels, HbA1c, lipid profile, oxidative stress markers, pancreatic histopathology, and hepatic/renal safety markers were not reported in the abstract.",
+      "The intervention tested crude powdered leaves rather than a standardized extract, leaving uncertainty around active compound content, batch variability, formulation stability, and regulatory readiness for commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Standardized stevia leaf powder or extract-based nutraceutical for blood-glucose support and weight management, positioned as an evidence-backed herbal adjunct for prediabetic and type 2 diabetic consumers in South Asia.",
+        "target_customers": "Prediabetic adults, type 2 diabetes patients seeking adjunct herbal products, diabetic clinics, pharmacies, and nutraceutical distributors in Bangladesh and neighboring markets.",
+        "revenue_model": "Direct product sales through pharmacies, e-commerce, clinic channels, and distributor partnerships; premium pricing for standardized extract formulations.",
+        "tech_stack_needed": "Botanical raw material sourcing, extraction or standardized powder processing, HPLC/LC quality control for steviol glycosides, GMP manufacturing, packaging, stability testing, and regulatory documentation.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Preclinical botanical-screening service for universities and nutraceutical companies to test antidiabetic efficacy of medicinal plant powders/extracts in STZ rodent models using a standardized protocol benchmarked against glimepiride.",
+        "target_customers": "Academic pharmacology labs, herbal medicine companies, CROs, and public research institutes in Bangladesh and South Asia.",
+        "revenue_model": "Fee-for-service animal studies, protocol licensing, data reporting packages, and long-term contract research agreements.",
+        "tech_stack_needed": "Animal facility, biochemical assay capability, laboratory information management, standardized dosing and measurement SOPs, statistical reporting templates.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Formulation and regulatory consulting service to help Bangladeshi herbal product manufacturers convert traditional stevia products into clinically positioned nutraceuticals with proper standardization, claims strategy, and trial design.",
+        "target_customers": "Herbal medicine manufacturers, nutraceutical startups, pharmaceutical firms entering botanical therapeutics, and agricultural processors of stevia.",
+        "revenue_model": "Project-based consulting fees, retainer contracts, regulatory dossier preparation, and pilot-study design services.",
+        "tech_stack_needed": "Regulatory expertise, formulation science, analytical chemistry partnerships, clinical protocol development, quality documentation systems.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Stevia contract-farming and processing value chain for medicinal-grade leaves, supplying standardized raw material to nutraceutical and herbal pharmaceutical manufacturers.",
+        "target_customers": "Medicinal plant growers, agri-entrepreneurs, nutraceutical processors, and contract manufacturers in Bangladesh.",
+        "revenue_model": "Sale of certified raw leaves, processed powder, and standardized extract ingredients under B2B supply agreements.",
+        "tech_stack_needed": "Improved cultivation practices, drying and milling infrastructure, traceability systems, phytochemical quality testing, farmer training modules.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi nutraceutical and herbal medicine companies developing diabetes-support products",
+      "Endocrinology clinics, diabetic hospitals, and pharmacy chains serving patients interested in adjunct non-sugar sweetener and herbal metabolic products",
+      "Medicinal plant growers and agri-processors seeking higher-value crop diversification through stevia cultivation and processing"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Medical Research Council (BMRC) competitive health research grants",
+      "Ministry of Science and Technology, Bangladesh special allocation for biotech/phytopharmaceutical R&D",
+      "Small Business Innovation Research-style translational funding via international donors such as USAID Feed the Future, Grand Challenges, or the Bill & Melinda Gates Foundation programs related to metabolic health and agricultural value chains"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert crude stevia leaf powder into a standardized, GMP-manufactured nutraceutical or botanical extract with quantified steviol glycosides, followed by dose-finding toxicology, small human pilot trials in prediabetic or type 2 diabetic adults, and pharmacy/e-commerce launch as an adjunct metabolic health product. A parallel B2B pathway is contract cultivation and supply of medicinal-grade stevia raw material to regional herbal product manufacturers.",
+    "bangladesh_context": "Bangladesh has a high and growing diabetes burden and strong consumer acceptance of plant-based remedies, creating a local market for stevia-derived nutraceuticals and functional ingredients. Commercial relevance is primarily in herbal pharmaceuticals, nutraceuticals, and medicinal-crop farming rather than fisheries, though regulatory alignment with Bangladesh standards for herbal products and food supplements will be essential.",
+    "business_ideas": [
+      "Standardized stevia leaf powder or extract-based nutraceutical for blood-glucose support and weight management, positioned as an evidence-backed herbal adjunct for prediabetic and type 2 diabetic consumers in South Asia.",
+      "Preclinical botanical-screening service for universities and nutraceutical companies to test antidiabetic efficacy of medicinal plant powders/extracts in STZ rodent models using a standardized protocol benchmarked against glimepiride.",
+      "Formulation and regulatory consulting service to help Bangladeshi herbal product manufacturers convert traditional stevia products into clinically positioned nutraceuticals with proper standardization, claims strategy, and trial design.",
+      "Stevia contract-farming and processing value chain for medicinal-grade leaves, supplying standardized raw material to nutraceutical and herbal pharmaceutical manufacturers."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:51:30.656954+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2145956731",
+    "title": "COMPARATIVE EFFICACY OF STEVIA LEAF (STEVIA REBAUDIANA BERTON), METHI SEEDS (TRIGONELLA FOENUM-GRAECUM) AND GLIMEPIRIDE IN STREPTPZOTOCIN INDUCED DIABETEIC RATS",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v8i1.8351",
+    "citations": 10,
+    "authors": [
+      "M Mostofa",
+      "Kazi Rafiq",
+      "Akira Nishiyama",
+      "B.K. Barman",
+      "Shamshad J. Sherajee"
+    ],
+    "keywords": [
+      "Stevia rebaudiana",
+      "Trigonella",
+      "Stevia",
+      "Glimepiride",
+      "Traditional medicine",
+      "Biology",
+      "Medicine",
+      "Diabetes mellitus",
+      "Endocrinology",
+      "Horticulture",
+      "Type 2 diabetes"
+    ],
+    "summary": "This study used a streptozotocin-induced diabetic rat model to compare the glucose-lowering effects of Stevia rebaudiana leaf extract, Trigonella foenum-graecum (methi/fenugreek) seed extract, their combination, and the standard antidiabetic drug glimepiride. Over 60 days of oral treatment, the combined stevia-methi extract produced stronger hypoglycemic effects than either plant extract alone, and most treatments improved diabetes-associated weight loss except stevia alone.",
+    "methodology": "Controlled in vivo laboratory experiment using streptozotocin (55 mg/kg, intraperitoneal) to induce diabetes in rats, followed by oral daily dosing after a 15-day post-induction period. Experimental treatment arms included stevia leaf extract (100 mg/kg), methi seed extract (500 mg/kg), a stevia-methi combination extract (500 mg/kg as reported), and glimepiride/Amaryl (800 micrograms/kg) for 60 days. Primary outcome measures were serial blood glucose levels and body weight changes, with group-wise statistical comparison of treatment effects against the diabetic condition and between interventions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (group mean blood glucose and body weight)",
+        "Pre-post comparison of treatment response over time",
+        "Between-group mean comparison",
+        "One-way ANOVA or repeated-measures ANOVA (likely for multiple treatment groups across time)",
+        "Student's t-test or paired t-test (possibly used for specific group comparisons)",
+        "Percent change analysis for glucose reduction and body weight recovery",
+        "Post hoc multiple comparison testing (likely, though not stated)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Dose-response modeling could be applied in follow-up studies",
+        "Predictive modeling of phytochemical efficacy from formulation data could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Streptozotocin-induced rodent diabetes model",
+        "Oral phytochemical extract administration",
+        "Blood glucose assay",
+        "Body weight monitoring",
+        "Comparative pharmacology against glimepiride"
+      ]
+    },
+    "findings": [
+      "The combined stevia-methi extract showed stronger hypoglycemic activity than stevia or methi used alone in streptozotocin-induced diabetic rats.",
+      "Glimepiride served as an effective pharmaceutical comparator, indicating that the plant-based interventions had measurable antidiabetic activity in a standard experimental model.",
+      "Diabetes-associated body weight loss improved in all treated groups except the stevia-only group, suggesting methi or combination therapy may better support metabolic recovery."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, variance estimates, p-values, or exact glucose and weight outcomes, limiting assessment of statistical robustness and effect size.",
+      "No phytochemical standardization or active compound profiling was provided, making reproducibility and product development difficult.",
+      "The study is preclinical only; it does not address safety, chronic toxicity, mechanism of action, formulation stability, or efficacy in human type 2 diabetes patients."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Standardized stevia-fenugreek nutraceutical capsule or tea-mix positioned as an adjunct metabolic support product for adults with prediabetes or early type 2 diabetes, emphasizing botanical combination efficacy over single-ingredient products.",
+        "target_customers": "Bangladeshi nutraceutical companies, diabetes-focused pharmacies, urban adults with impaired glucose tolerance, and clinicians recommending adjunct herbal support",
+        "revenue_model": "Product sales through pharmacies, e-commerce, clinic channels, and private-label manufacturing partnerships",
+        "tech_stack_needed": "Botanical sourcing and traceability, extraction and drying systems, phytochemical standardization assays, GMP manufacturing, packaging, stability testing, and basic clinical evidence generation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a validated polyherbal formulation containing standardized stevia and fenugreek extracts to regional pharmaceutical or herbal medicine manufacturers for metabolic health products.",
+        "target_customers": "Phytopharma firms in Bangladesh, India, and Southeast Asia seeking differentiated diabetes-support formulations",
+        "revenue_model": "Upfront licensing fee, milestone payments, and royalty on net sales",
+        "tech_stack_needed": "Formulation optimization, compositional fingerprinting (HPLC/LC-MS), preclinical validation package, trademarking, and regulatory dossier preparation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A preclinical screening service for antidiabetic herbal formulations using standardized STZ rodent models and comparative benchmarking against glimepiride or metformin.",
+        "target_customers": "University labs, herbal drug startups, CRO clients, and academic pharmacology groups in South Asia",
+        "revenue_model": "Fee-for-service study contracts and long-term validation partnerships",
+        "tech_stack_needed": "Animal facility, glucose monitoring systems, standardized SOPs, biostatistics workflows, histopathology access, and formulation testing capability",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi nutraceutical and herbal medicine manufacturers seeking evidence-backed antidiabetic botanical formulations",
+      "Adults with prediabetes or early-stage type 2 diabetes looking for adjunct plant-based glucose-management products under physician supervision",
+      "Clinical researchers, universities, and contract research organizations developing or testing polyherbal metabolic health formulations"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Medical Research Council (BMRC) research grants for translational health and herbal medicine studies",
+      "Ministry of Science and Technology, Government of Bangladesh, Special Allocation for Science and Technology R&D grants",
+      "ICDDR,B collaborative translational research funding or regional partnerships on non-communicable disease interventions"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the stevia-fenugreek combination into a standardized, GMP-manufactured botanical formulation with quantified active markers, then validate it in phase-appropriate human studies for prediabetes or adjunct type 2 diabetes management. If safety, consistency, and modest glycemic benefit are demonstrated, the product can enter Bangladesh's nutraceutical and herbal therapeutic market through pharmacy and clinic channels.",
+    "bangladesh_context": "Bangladesh has a large and growing diabetes burden and strong consumer familiarity with plant-based remedies such as methi, creating a favorable market for evidence-backed botanical metabolic products. While this paper is not fisheries-related, the commercialization opportunity fits Bangladesh's herbal medicine, pharmacy retail, and low-cost chronic disease management landscape, provided regulatory positioning avoids unsupported therapeutic claims.",
+    "business_ideas": [
+      "Standardized stevia-fenugreek nutraceutical capsule or tea-mix positioned as an adjunct metabolic support product for adults with prediabetes or early type 2 diabetes, emphasizing botanical combination efficacy over single-ingredient products.",
+      "License a validated polyherbal formulation containing standardized stevia and fenugreek extracts to regional pharmaceutical or herbal medicine manufacturers for metabolic health products.",
+      "A preclinical screening service for antidiabetic herbal formulations using standardized STZ rodent models and comparative benchmarking against glimepiride or metformin."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:52:04.123767+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2097458623",
+    "title": "Micropropagation of Stevia Plant from Nodal Segments",
+    "year": 2013,
+    "journal": "Progressive Agriculture",
+    "doi": "https://doi.org/10.3329/pa.v19i2.16914",
+    "citations": 8,
+    "authors": [
+      "M. J. Karim",
+      "Rowzatun Jannat",
+      "MS Rahman",
+      "MS Haque"
+    ],
+    "keywords": [
+      "Shoot",
+      "Cutting",
+      "Explant culture",
+      "Plantlet",
+      "Butyric acid",
+      "Micropropagation",
+      "Murashige and Skoog medium",
+      "Horticulture",
+      "Biology",
+      "Callus",
+      "Stevia rebaudiana",
+      "Botany",
+      "Chemistry",
+      "In vitro",
+      "Food science"
+    ],
+    "summary": "This study aimed to develop a reliable in vitro micropropagation protocol for Stevia rebaudiana using nodal segment explants cultured on Murashige and Skoog medium with different plant growth regulator combinations. The best response was obtained with 1.0 mg/L NAA plus 1.0 mg/L BAP for 100% callus initiation and strong shoot regeneration, while 0.1 mg/L IBA produced the best rooting within 8 days, indicating a practical pathway for rapid clonal multiplication of stevia planting material.",
+    "methodology": "Controlled plant tissue culture laboratory experiment using nodal cutting explants of Stevia rebaudiana. Explants were surface sterilized and cultured aseptically on Murashige and Skoog (MS) medium supplemented with different concentrations and combinations of auxin (NAA) and cytokinin (BAP) to evaluate callus induction, shoot regeneration, and shoot development. Regenerated shoots were subsequently transferred to rooting medium containing indole-3-butyric acid (IBA), and response variables likely included percentage callus initiation, shoot regeneration frequency, shoot growth performance, rooting response, and time to root initiation.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive comparison of treatment means",
+        "Percentage response analysis for callus initiation and shoot regeneration",
+        "Treatment-wise comparison in a completely randomized design likely used in tissue culture experiments",
+        "Analysis of variance (ANOVA) likely used to compare hormone treatments",
+        "Mean separation test likely used (e.g. LSD or DMRT) if multiple treatments were compared",
+        "Recording of days to rooting as a quantitative response variable"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "MSTAT-C",
+        "SAS"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Not used in the reported study",
+        "Optimization modeling could be applied to predict ideal plant growth regulator combinations",
+        "Design of experiments response-surface optimization could be applied in follow-up work"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable for this laboratory tissue culture study"
+      ],
+      "other_tech": [
+        "Plant tissue culture",
+        "Aseptic explant culture",
+        "Murashige and Skoog medium preparation",
+        "Hormone-based organogenesis",
+        "In vitro rooting",
+        "Clonal propagation"
+      ]
+    },
+    "findings": [
+      "MS medium supplemented with 1.0 mg/L NAA and 1.0 mg/L BAP produced the highest callus initiation rate, reported as 100%.",
+      "The same NAA-BAP combination also gave the best shoot regeneration and shoot development from nodal explants, indicating it is the most effective multiplication medium among the tested treatments.",
+      "Transfer of regenerated shoots to MS medium containing 0.1 mg/L IBA resulted in the best rooting response within 8 days, supporting an efficient full regeneration protocol."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, replication level, variance measures, or statistical significance, limiting confidence in treatment superiority.",
+      "No assessment was reported for genetic fidelity or clonal uniformity of regenerated plants, which is critical for commercial stevia propagation because somaclonal variation can affect glycoside yield and plant performance.",
+      "The protocol was optimized only for regeneration efficiency and not linked to downstream agronomic performance, survival after acclimatization, stevioside/rebaudioside content, contamination control, or cost per plantlet under nursery-scale production."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial production and sale of disease-free, uniform stevia plantlets using the optimized micropropagation protocol for nurseries and contract growers seeking consistent leaf yield and sweetener quality.",
+        "target_customers": "Stevia growers, medicinal plant nurseries, commercial horticulture farms, contract farming companies, and agro-input dealers in Bangladesh and South Asia.",
+        "revenue_model": "Per-plantlet sales, bulk nursery contracts, and recurring seasonal supply agreements.",
+        "tech_stack_needed": "Tissue culture lab, laminar airflow units, autoclaves, growth room, MS media production, mother stock management, acclimatization greenhouse, nursery logistics system.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training and certification program for university labs, nursery operators, and agri-entrepreneurs on stevia micropropagation, rooting, acclimatization, and contamination management based on the published protocol.",
+        "target_customers": "Agricultural universities, vocational training centers, NGO livelihood programs, private nursery owners, and youth agripreneurs in Bangladesh.",
+        "revenue_model": "Course fees, institutional training contracts, and sponsored capacity-building programs.",
+        "tech_stack_needed": "Training curriculum, demonstration tissue culture facility, SOP manuals, video modules, QA checklists, LMS or webinar platform.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Set up turnkey tissue-culture-based propagation systems for high-value medicinal and sweetener crops, beginning with stevia, including SOP development, facility design, production planning, and quality assurance.",
+        "target_customers": "Commercial nurseries, agribusiness investors, research institutes, and government horticulture development projects.",
+        "revenue_model": "Consulting fees, implementation retainers, and annual technical support contracts.",
+        "tech_stack_needed": "Tissue culture expertise, lab design tools, standard operating procedures, contamination audit system, production forecasting spreadsheets.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A low-cost hormone optimization kit for academic and commercial plant tissue culture labs that bundles pre-calculated media recipes, growth regulator combinations, and decision sheets for stevia and related species.",
+        "target_customers": "Plant biotechnology labs, colleges, agri-research stations, and startup tissue culture facilities.",
+        "revenue_model": "Kit sales, refill packs, and premium protocol subscriptions.",
+        "tech_stack_needed": "Prepared chemical kits, sterile consumables, printed or digital protocol library, optional companion app for recording response data.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial stevia growers and contract farming networks needing uniform planting material for leaf production.",
+      "Private plant nurseries and tissue culture enterprises in Bangladesh seeking new high-value propagation lines.",
+      "Agricultural universities, biotech departments, and public research institutes running plant tissue culture teaching and multiplication programs."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for crop biotechnology and high-value agriculture.",
+      "Ministry of Agriculture, Government of Bangladesh, horticulture and medicinal plant development schemes.",
+      "World Bank, IFAD, or USAID-supported agribusiness and climate-resilient agriculture programs that fund nursery modernization and value-chain development."
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the regeneration protocol into a standardized commercial micropropagation SOP for stevia, validate acclimatization survival and leaf glycoside quality, and then scale production through a tissue culture nursery selling uniform plantlets to growers. Pairing plantlet sales with technical support on field establishment would improve customer outcomes and create repeat demand.",
+    "bangladesh_context": "Although this paper is not related to fisheries, it is relevant to Bangladesh’s broader agri-biotech and high-value crop diversification agenda, especially for reducing dependence on imported sweetener crops and creating nursery-based rural enterprises. Bangladesh has growing opportunity in controlled propagation businesses, but commercialization would require compliance with plant quarantine, nursery certification, and quality-control practices rather than fisheries regulation.",
+    "business_ideas": [
+      "Commercial production and sale of disease-free, uniform stevia plantlets using the optimized micropropagation protocol for nurseries and contract growers seeking consistent leaf yield and sweetener quality.",
+      "Hands-on training and certification program for university labs, nursery operators, and agri-entrepreneurs on stevia micropropagation, rooting, acclimatization, and contamination management based on the published protocol.",
+      "Set up turnkey tissue-culture-based propagation systems for high-value medicinal and sweetener crops, beginning with stevia, including SOP development, facility design, production planning, and quality assurance.",
+      "A low-cost hormone optimization kit for academic and commercial plant tissue culture labs that bundles pre-calculated media recipes, growth regulator combinations, and decision sheets for stevia and related species."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:52:39.396144+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2330865070",
+    "title": "Antibacterial characteristics of fish protamines. I. Antibacterial spectra and minimum inhibition concentration of clupeine and salmine.",
+    "year": 1984,
+    "journal": "NIPPON SUISAN GAKKAISHI",
+    "doi": "https://doi.org/10.2331/suisan.50.1705",
+    "citations": 45,
+    "authors": [
+      "Nazrul MD. LSLAM",
+      "Takao Itakura",
+      "Terushige Motohiro"
+    ],
+    "keywords": [
+      "Protamine",
+      "Bacillus megaterium",
+      "Bacillus licheniformis",
+      "Antibacterial activity",
+      "Microbiology",
+      "Bacillus coagulans",
+      "Chemistry",
+      "Biology",
+      "Food science",
+      "Bacteria",
+      "Biochemistry",
+      "Bacillus subtilis",
+      "Heparin",
+      "Fermentation"
+    ],
+    "summary": "This study evaluated two fish-derived protamines, clupeine sulfate and salmine sulfate, as antibacterial agents against multiple bacterial strains to determine their activity spectrum and minimum inhibitory concentrations. Both protamines showed very similar activity, with clear effectiveness against Gram-positive bacteria—especially Bacillus coagulans and Bacillus megaterium—but little to no effect against Gram-negative organisms; most tested Bacillus species were killed, although Bacillus licheniformis resisted full bactericidal action.",
+    "methodology": "Controlled laboratory microbiology experiments were used to test purified fish protamines (clupeine sulfate and salmine sulfate) against a panel of bacterial strains. The study likely employed in vitro culture-based antibacterial screening, determination of minimum inhibitory concentration (MIC) using broth or agar dilution methods, and bactericidal assessment via growth inhibition and viability/subculture tests across Gram-positive and Gram-negative organisms, with particular emphasis on Bacillus species.",
+    "statistical_analysis": {
+      "methods": [
+        "Minimum inhibitory concentration (MIC) determination",
+        "Comparative antibacterial spectrum screening across bacterial taxa",
+        "Qualitative Gram-positive vs Gram-negative susceptibility comparison",
+        "Bactericidal versus bacteriostatic classification based on viability after exposure",
+        "Descriptive comparison of sensitivity among Bacillus species"
+      ],
+      "software_tools": [
+        "None reported in the abstract",
+        "Likely manual tabulation or spreadsheet-based analysis such as Excel for MIC summaries"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Applicable later: antimicrobial peptide activity prediction models",
+        "Applicable later: peptide property clustering and QSAR modeling"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "In vitro bacterial culture",
+        "Agar or broth dilution MIC testing",
+        "Subculture-based bactericidal activity assay",
+        "Purified fish protamine compounds (clupeine sulfate, salmine sulfate)"
+      ]
+    },
+    "findings": [
+      "Clupeine sulfate and salmine sulfate had nearly identical antibacterial profiles, suggesting similar antimicrobial functionality across the tested strains.",
+      "Gram-positive bacteria were generally susceptible, whereas Gram-negative bacteria showed little or no sensitivity, indicating a narrow but potentially useful antibacterial spectrum.",
+      "Bacillus coagulans and Bacillus megaterium were the most sensitive organisms by MIC, and five of six Bacillus species were subject to bactericidal action; Bacillus licheniformis showed relative resistance to killing."
+    ],
+    "research_gaps": [
+      "The abstract does not report exact MIC values, replicate structure, statistical variability, or strain numbers, limiting quantitative interpretation and reproducibility.",
+      "Mechanism of action was not explored; membrane disruption, electrostatic binding, and interaction with cell wall components in Gram-positive bacteria remain unverified.",
+      "No application testing was done in food matrices, aquaculture systems, animal feeds, or toxicity/stability conditions such as pH, salinity, heat, and protease exposure."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Fish-protamine-based natural antimicrobial preservative for high-value seafood and surimi products, targeting control of Gram-positive spoilage and Bacillus contamination in processed fish foods.",
+        "target_customers": "Seafood processors, surimi manufacturers, ready-to-eat fish product companies, food ingredient distributors in Asia",
+        "revenue_model": "Ingredient sales to processors, private-label formulation contracts, licensing to food additive manufacturers",
+        "tech_stack_needed": "Protamine extraction/purification process, formulation chemistry, shelf-life validation, food safety testing, pilot-scale manufacturing",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Feed or hatchery water additive based on fish protamines for targeted suppression of Gram-positive Bacillus-related contamination in aquaculture larval systems and feed handling environments.",
+        "target_customers": "Fish hatcheries, shrimp hatcheries, aquafeed mills, aquaculture biosecurity suppliers",
+        "revenue_model": "Product sale through aquaculture distributors, recurring bulk supply contracts, B2B farm service bundles",
+        "tech_stack_needed": "Stable soluble formulation, compatibility testing in saline/freshwater, efficacy trials in hatcheries, regulatory dossier development",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Standardized protamine susceptibility assay kit for microbiology and food science labs studying natural antimicrobial peptides and Gram-positive bacterial inhibition.",
+        "target_customers": "University microbiology labs, food safety R&D centers, antimicrobial peptide researchers, contract testing laboratories",
+        "revenue_model": "Per-kit sales, recurring reagent subscriptions, custom testing services",
+        "tech_stack_needed": "Purified reference compounds, assay plates/media, QC protocols, technical documentation, optional data analysis software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License optimized fish-protamine formulations or derivative antimicrobial peptide blends for use in food preservation, packaging coatings, or biomedical surface treatments.",
+        "target_customers": "Food ingredient companies, active packaging manufacturers, biomaterials firms, pharmaceutical excipient developers",
+        "revenue_model": "Upfront licensing fees, milestone payments, royalties on product sales",
+        "tech_stack_needed": "Peptide optimization, formulation IP, patent filing, efficacy/safety package, scale-up process know-how",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Processed seafood manufacturers needing natural preservatives against Gram-positive spoilage or Bacillus contamination",
+      "Aquaculture hatcheries and feed producers seeking non-antibiotic biosecurity additives",
+      "Food safety and microbiology laboratories developing or screening antimicrobial peptide solutions"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Fisheries Research Institute (BFRI) collaborative applied research grants on fish value addition and post-harvest technology",
+      "Ministry of Science and Technology, Bangladesh special allocation grants for biotechnology, food safety, and industrial R&D",
+      "BIRAC-style international partnership opportunities or Innovate UK/Global Alliance for antimicrobial and food preservation technologies with LMIC manufacturing partners"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert fish-processing byproducts rich in protamines into a purified natural antimicrobial ingredient for seafood preservation, followed by validation against Bacillus contamination in real food systems and regulatory approval as a functional preservative. A parallel pathway is formulation into antimicrobial coatings or hatchery sanitation additives where Gram-positive selectivity is commercially acceptable.",
+    "bangladesh_context": "Bangladesh’s large fish-processing and aquaculture sectors create a practical opportunity to valorize fish byproducts into antimicrobial ingredients, especially for post-harvest preservation and hatchery biosecurity. Local relevance is strongest if protamines can be produced cost-effectively from indigenous processing waste streams and shown to meet Bangladesh food safety and feed additive regulatory requirements.",
+    "business_ideas": [
+      "Fish-protamine-based natural antimicrobial preservative for high-value seafood and surimi products, targeting control of Gram-positive spoilage and Bacillus contamination in processed fish foods.",
+      "Feed or hatchery water additive based on fish protamines for targeted suppression of Gram-positive Bacillus-related contamination in aquaculture larval systems and feed handling environments.",
+      "Standardized protamine susceptibility assay kit for microbiology and food science labs studying natural antimicrobial peptides and Gram-positive bacterial inhibition.",
+      "License optimized fish-protamine formulations or derivative antimicrobial peptide blends for use in food preservation, packaging coatings, or biomedical surface treatments."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:53:08.583691+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2995363394",
+    "title": "Effects of Crystal Derived from Stevia rebaudiana Leaves on Alloxan Induced Type-1 Diabetic Mice",
+    "year": 2017,
+    "journal": "British Journal of Pharmaceutical Research",
+    "doi": "https://doi.org/10.9734/bjpr/2017/33740",
+    "citations": 8,
+    "authors": [
+      "S Das",
+      "Ahmad Istiak",
+      "Partha Hazra",
+      "Umma Habiba",
+      "Mohiuddin Ahmed Bhuiyan",
+      "Kazi Rafiq"
+    ],
+    "keywords": [
+      "Pharmacy",
+      "Pharmacogenomics",
+      "Pharmacology",
+      "Medicine",
+      "Pharmaceutics",
+      "Stevia rebaudiana",
+      "Clinical pharmacy",
+      "Traditional medicine",
+      "Family medicine",
+      "Chemistry"
+    ],
+    "summary": "This study likely evaluated whether a purified crystal extract derived from Stevia rebaudiana leaves can reduce hyperglycemia in alloxan-induced type 1 diabetic mice, a standard preclinical model of insulin-deficient diabetes. The probable key finding is that stevia-derived crystals showed antihyperglycemic activity, potentially lowering blood glucose and improving diabetes-related physiological parameters compared with untreated diabetic controls, supporting stevia's potential as a functional antidiabetic ingredient rather than only a sweetener.",
+    "methodology": "Preclinical laboratory animal experiment using alloxan-induced diabetic mice. Mice were likely divided into normal control, diabetic control, and one or more treatment groups receiving stevia leaf-derived crystal preparation at defined oral doses, possibly alongside a standard antidiabetic comparator. Diabetes was induced chemically with alloxan, followed by repeated treatment over days to weeks. Outcomes likely included fasting blood glucose, body weight, survival/clinical condition, and possibly serum biochemical markers or pancreatic effects. The study design is consistent with pharmacological efficacy screening of a plant-derived bioactive fraction.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean ± SEM or mean ± SD)",
+        "Group-wise comparison of blood glucose levels",
+        "One-way ANOVA for multiple group comparisons",
+        "Student's t-test for pairwise comparisons",
+        "Percentage reduction in blood glucose relative to diabetic control",
+        "Dose-response comparison if multiple stevia crystal doses were tested",
+        "Repeated measurements over time if glucose was tracked longitudinally"
+      ],
+      "software_tools": [
+        "SPSS",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; future dose-response modeling or biomarker classification could be applied"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Alloxan-induced diabetes model",
+        "Oral gavage dosing",
+        "Blood glucose measurement via glucometer or biochemical assay",
+        "Plant extraction/purification to obtain stevia crystal fraction"
+      ]
+    },
+    "findings": [
+      "Stevia rebaudiana leaf-derived crystal preparation likely reduced blood glucose in alloxan-induced diabetic mice compared with untreated diabetic controls.",
+      "The study supports the possibility that purified stevia fractions may have pharmacological antidiabetic effects beyond their use as non-caloric sweeteners.",
+      "Results are preclinical and suggest potential for nutraceutical or phytopharmaceutical development, but are insufficient to establish efficacy in human type 1 diabetes without mechanistic and clinical follow-up."
+    ],
+    "research_gaps": [
+      "The abstract provided is non-informative and does not report dose, sample size, treatment duration, effect size, or exact outcome measures, limiting reproducibility and assessment of robustness.",
+      "The alloxan mouse model reflects beta-cell destruction, but the mechanism of action of stevia crystals—insulin secretion, beta-cell protection, antioxidant effect, or insulin sensitization—was likely not fully resolved.",
+      "No human clinical validation, toxicology package, pharmacokinetics, or standardization data for the crystal composition are evident, which are essential for commercialization and regulatory approval."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Standardized stevia-derived nutraceutical capsules or sachets positioned for blood-glucose-support in prediabetes and type 2 diabetes wellness markets, using a quantified bioactive crystal fraction rather than generic stevia powder.",
+        "target_customers": "Nutraceutical companies, diabetes-focused wellness brands, pharmacies, and consumers seeking plant-based metabolic support products in South Asia and export markets.",
+        "revenue_model": "Direct product sales, private-label manufacturing, and B2B ingredient supply contracts.",
+        "tech_stack_needed": "Botanical extraction and purification process, HPLC-based standardization, GMP manufacturing, stability testing, packaging, and regulatory dossier preparation.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a standardized extraction/purification protocol for antidiabetic stevia crystal fractions to food-tech and phytopharma firms developing functional sweeteners with added metabolic claims.",
+        "target_customers": "Functional food manufacturers, botanical ingredient suppliers, pharmaceutical companies working on plant-derived metabolic products.",
+        "revenue_model": "Patent licensing fees, milestone payments, and royalties on ingredient sales.",
+        "tech_stack_needed": "Process IP, analytical chemistry validation, composition-of-matter or process claims where patentable, pilot-scale extraction infrastructure.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Preclinical screening platform service for testing Bangladeshi medicinal plant fractions in diabetic rodent models, using stevia as a lead case to attract academia-industry partnerships.",
+        "target_customers": "Universities, herbal medicine companies, biotech startups, and contract research clients in South Asia.",
+        "revenue_model": "Fee-for-service study contracts, assay packages, and collaborative grant-funded research.",
+        "tech_stack_needed": "Animal facility, biochemical assay lab, histology capability, study design and biostatistics workflows, LIMS for data handling.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi and South Asian nutraceutical manufacturers seeking standardized antidiabetic botanical ingredients",
+      "Pharmaceutical and herbal medicine companies developing adjunct metabolic health products",
+      "Academic laboratories and CRO clients needing diabetes-model efficacy testing for plant-derived compounds"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Council of Scientific and Industrial Research (BCSIR) translational research support",
+      "Ministry of Science and Technology, Government of Bangladesh research and commercialization grants",
+      "World Bank/IFC or development-partner backed SME financing for nutraceutical and agro-processing innovation"
+    ],
+    "research_to_product_pathway": "The most direct path is to standardize the stevia crystal extract chemically, replicate efficacy in well-powered diabetic animal studies, then position it as a GMP-grade nutraceutical or functional food ingredient for glucose management rather than a prescription drug. Parallel toxicology, stability, and small human pilot studies would enable market entry through dietary supplement or functional food channels faster than pharmaceutical approval.",
+    "bangladesh_context": "Bangladesh has strong market relevance because diabetes prevalence is high and stevia can be cultivated or processed locally, creating value-added agro-industrial opportunities beyond conventional sweetener use. While not directly tied to fisheries, the regulatory and commercialization pathway would likely run through Bangladesh's food, herbal, and pharmaceutical oversight systems, with potential for domestic manufacturing and export of standardized plant-based health products.",
+    "business_ideas": [
+      "Standardized stevia-derived nutraceutical capsules or sachets positioned for blood-glucose-support in prediabetes and type 2 diabetes wellness markets, using a quantified bioactive crystal fraction rather than generic stevia powder.",
+      "License a standardized extraction/purification protocol for antidiabetic stevia crystal fractions to food-tech and phytopharma firms developing functional sweeteners with added metabolic claims.",
+      "Preclinical screening platform service for testing Bangladeshi medicinal plant fractions in diabetic rodent models, using stevia as a lead case to attract academia-industry partnerships."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:53:36.657556+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2032195509",
+    "title": "Development of turbidity index as field method to detect mixing of heated milk with raw milk",
+    "year": 2014,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v43i2.20708",
+    "citations": 4,
+    "authors": [
+      "Md Rezaul Hai Rakib",
+      "Raihan Habib",
+      "MN Hassan",
+      "M. F. Imam",
+      "MN Hassan"
+    ],
+    "keywords": [
+      "Raw milk",
+      "Turbidity",
+      "Food science",
+      "Dry matter",
+      "Chemistry",
+      "Significant difference",
+      "Milk fat",
+      "Raw material",
+      "Animal science",
+      "Mathematics",
+      "Biology"
+    ],
+    "summary": "This study developed a simple turbidity-based field method to detect adulteration of raw milk with previously heated milk by measuring precipitate formation in milk plasma. In controlled mixtures ranging from 0% to 100% heated milk, precipitate amount showed a strong relationship with heated milk proportion (R2=0.819), while fat, protein, and ash changed significantly, supporting turbidity index development as a rapid screening tool for milk quality control.",
+    "methodology": "Controlled laboratory experiment using five predefined milk treatments representing different proportions of heated and raw milk: 100% heated, 75:25 heated:raw, 50:50, 25:75, and 100% raw. Each sample underwent standard dairy chemistry analyses for fat, protein, dry matter, ash, pH, and acidity, along with turbidity testing and quantification of precipitate formed in milk plasma. The core objective was to relate visible/measureable turbidity and plasma precipitate to the proportion of heated milk added, enabling a practical field detection index.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of compositional traits across treatment groups",
+        "One-way analysis of variance (ANOVA) or equivalent mean-comparison testing across five treatment levels",
+        "Significance testing using p-values with thresholds reported at p<0.001 and p<0.05",
+        "Correlation analysis between precipitate amount and proportion of heated milk",
+        "Simple linear regression or calibration modeling for turbidity/precipitate versus heated milk proportion",
+        "Potential post-hoc multiple comparison testing for treatment mean separation, likely LSD or Duncan's Multiple Range Test in animal science journals of the region"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "agricolae",
+        "car"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "Supervised calibration modeling for adulteration prediction",
+        "Anomaly detection for screening suspicious milk lots",
+        "Regression-based decision support for classifying heated versus raw milk mixtures"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Basic dairy chemistry wet-lab testing",
+        "Turbidity/precipitate field assay development",
+        "Milk plasma precipitation measurement"
+      ]
+    },
+    "findings": [
+      "Precipitate content in milk plasma increased systematically with the proportion of heated milk, and this relationship was strong enough to support a practical turbidity index (R2=0.819).",
+      "Fat, protein, and plasma precipitate differed highly significantly among mixture treatments (p<0.001), while ash also varied significantly (p<0.05), indicating that heating/mixing alters measurable milk composition.",
+      "Dry matter, pH, and acidity did not differ significantly across treatments, suggesting these conventional parameters are poor standalone indicators for detecting heated-milk adulteration compared with turbidity/precipitation responses."
+    ],
+    "research_gaps": [
+      "The study appears limited to a small number of controlled treatment groups and does not report validation on large, real-world milk supply samples from farms, collection centers, or retail chains.",
+      "No explicit diagnostic performance metrics were provided, such as sensitivity, specificity, detection threshold, repeatability, inter-operator variability, or robustness under different breeds, seasons, storage times, and heating intensities.",
+      "The method was developed as a field concept but was not translated into a standardized portable device, color scale, kit format, or digital calibration workflow for routine commercial or regulatory use."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost milk adulteration field kit using reagent tubes and a printed/colorimetric turbidity index to estimate the proportion of heated milk mixed into raw milk at collection points.",
+        "target_customers": "Milk collection centers, dairy cooperatives, small and medium dairy processors, food safety inspectors, and veterinary extension services in Bangladesh.",
+        "revenue_model": "Per-kit product sales with recurring reagent refills and bulk institutional procurement contracts.",
+        "tech_stack_needed": "Premeasured reagent consumables, sample tubes, visual turbidity chart, SOP booklet, optional handheld turbidity meter for semi-quantitative reading.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A portable digital turbidity meter calibrated specifically for dairy adulteration screening that converts optical readings into estimated heated-milk percentage.",
+        "target_customers": "Industrial dairy plants, quality assurance labs, milk chilling centers, government testing labs, and large dairy aggregators.",
+        "revenue_model": "Device sales plus annual calibration, maintenance, and consumable revenue.",
+        "tech_stack_needed": "Optical sensor, LED-photodiode assembly, embedded firmware, calibration algorithm, rechargeable battery, mobile/USB data export.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A smartphone-assisted milk testing app that uses image capture of test tubes against a standardized background to estimate turbidity class and flag suspect milk lots.",
+        "target_customers": "Field procurement agents, cooperative supervisors, NGO dairy projects, and informal-market dairy traders needing low-cost screening.",
+        "revenue_model": "Freemium app, enterprise subscriptions for dairy networks, and per-user licensing for quality control teams.",
+        "tech_stack_needed": "Mobile app, computer vision model, image standardization card, cloud dashboard, offline data capture, QA analytics.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Dairy quality assurance implementation service that helps processors deploy turbidity-based adulteration screening protocols, train staff, and integrate results into HACCP workflows.",
+        "target_customers": "Bangladeshi dairy processors, cooperatives, institutional milk buyers, and food safety compliance programs.",
+        "revenue_model": "Consulting fees, training contracts, SOP development fees, and annual audit retainers.",
+        "tech_stack_needed": "Training materials, SOPs, validation datasets, audit templates, digital reporting tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized laboratory calibration package for universities and dairy R&D labs to validate turbidity-adulteration relationships across breeds, heat treatments, and storage conditions.",
+        "target_customers": "Agricultural universities, livestock research institutes, dairy science departments, and product development teams.",
+        "revenue_model": "Sale of calibration standards, protocol licenses, and sponsored validation studies.",
+        "tech_stack_needed": "Reference sample sets, benchtop turbidity instrumentation, statistical calibration software, reporting templates.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Milk collection centers and chilling hubs that need rapid incoming raw-milk authenticity screening before aggregation.",
+      "Small and medium dairy processors in Bangladesh that face losses from adulterated milk and need cheap quality-control tools.",
+      "Government food safety regulators, BSTI-linked testing bodies, and local livestock extension programs conducting market surveillance."
+    ],
+    "funding_opportunities": [
+      "Ministry of Science and Technology, Government of Bangladesh research commercialization grants",
+      "Bangladesh Agricultural Research Council (BARC) competitive research funding",
+      "Krishi Gobeshona Foundation (KGF) for agriculture and livestock innovation",
+      "IFC/World Bank agribusiness and dairy value-chain quality improvement programs in South Asia",
+      "FAO technical cooperation projects on dairy safety and food quality",
+      "USAID Feed the Future or agriculture market systems programs relevant to dairy quality assurance"
+    ],
+    "research_to_product_pathway": "The fastest pathway is to convert the turbidity index into a standardized reagent-based field kit with a calibrated visual scorecard, then validate it across milk collection networks in Bangladesh to generate trust and procurement demand. A second-stage upgrade is a portable digital turbidity reader or smartphone app that quantifies results and stores traceable quality data for processors and regulators.",
+    "bangladesh_context": "Bangladesh has a large informal and semi-formal milk market where rapid authenticity testing at village collection points could reduce quality fraud and improve processor confidence. A low-cost field assay aligns well with local infrastructure constraints and can support dairy quality oversight by cooperatives, processors, and national standards enforcement bodies.",
+    "business_ideas": [
+      "A low-cost milk adulteration field kit using reagent tubes and a printed/colorimetric turbidity index to estimate the proportion of heated milk mixed into raw milk at collection points.",
+      "A portable digital turbidity meter calibrated specifically for dairy adulteration screening that converts optical readings into estimated heated-milk percentage.",
+      "A smartphone-assisted milk testing app that uses image capture of test tubes against a standardized background to estimate turbidity class and flag suspect milk lots.",
+      "Dairy quality assurance implementation service that helps processors deploy turbidity-based adulteration screening protocols, train staff, and integrate results into HACCP workflows.",
+      "A standardized laboratory calibration package for universities and dairy R&D labs to validate turbidity-adulteration relationships across breeds, heat treatments, and storage conditions."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:54:11.666692+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2343557390",
+    "title": "Preparation of dahi from skim milk with different level of carrot juice",
+    "year": 2016,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v45i1.27486",
+    "citations": 4,
+    "authors": [
+      "Md. Monirul Islam",
+      "AAM Muzahid",
+      "Raihan Habib",
+      "M. A. Mazed",
+      "M.A. Salam"
+    ],
+    "keywords": [
+      "Skimmed milk",
+      "Carrot juice",
+      "Food science",
+      "Taste",
+      "Chemistry",
+      "Total dissolved solids",
+      "Organoleptic",
+      "Daucus carota",
+      "Whole milk",
+      "Biology",
+      "Botany",
+      "Environmental science"
+    ],
+    "summary": "This study tested whether carrot juice can be incorporated into skim-milk dahi to improve product quality while reducing reliance on whole milk. In a controlled dairy-processing experiment, dahi made with 5% carrot juice showed the best sensory performance, while increasing carrot juice generally raised total solids and acidity, lowered protein, fat, ash, and pH, and increased bacterial counts relative to the control.",
+    "methodology": "The research used a controlled laboratory food-processing experiment with four treatment formulations of skim-milk dahi containing 0%, 5%, 10%, and 15% carrot juice. Prepared dahi samples were evaluated through physical/organoleptic assessment (smell and taste, body and consistency, colour and texture), chemical analysis (total solids, acidity, protein, fat, ash, pH), and microbiological testing (total bacterial count), followed by comparative analysis across treatments.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized comparative treatment design",
+        "Descriptive statistics",
+        "Treatment mean comparison across four formulation groups",
+        "Analysis of variance (likely one-way ANOVA)",
+        "Post-hoc multiple comparison testing (likely LSD or DMRT, common in Bangladesh agricultural journals)",
+        "Microbial count quantification",
+        "Sensory score aggregation using panel-based organoleptic evaluation"
+      ],
+      "software_tools": [
+        "SPSS",
+        "MSTAT-C",
+        "SAS",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr",
+        "readxl"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported in the study",
+        "Potential applicability: formulation optimization using response surface modeling",
+        "Potential applicability: sensory prediction models from composition data"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Standard dairy fermentation/incubation",
+        "Proximate composition analysis",
+        "Titratable acidity measurement",
+        "pH measurement",
+        "Plate count microbiology",
+        "Sensory panel evaluation"
+      ]
+    },
+    "findings": [
+      "Dahi can be successfully manufactured from skim milk with added carrot juice, demonstrating technical feasibility for value-added low-fat fermented dairy products.",
+      "The 5% carrot juice treatment produced the best organoleptic quality, outperforming control and higher-carrot formulations in smell and taste, body and consistency, and colour and texture.",
+      "Increasing carrot juice increased total solids and acidity and reduced protein, fat, ash, and pH, while also elevating total bacterial count compared with control dahi."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, replication level, statistical significance values, or exact sensory and compositional data, limiting confidence in effect size and reproducibility.",
+      "Shelf life, yeast/mold growth, pathogen safety, cold-chain stability, and packaging performance were not evaluated, which are critical for commercial launch.",
+      "No consumer market testing, cost-of-production analysis, nutrient retention profiling (e.g., beta-carotene/vitamin A), or optimization of starter culture-carrot interactions was reported."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Launch a low-fat functional carrot dahi using approximately 5% carrot juice as a differentiated fermented dairy product targeting health-conscious urban consumers seeking affordable probiotic-style snacks with vegetable-derived nutrients and attractive color.",
+        "target_customers": "Urban dairy consumers in Bangladesh, supermarket chains, school snack programs, hospitals, and health-focused retail outlets",
+        "revenue_model": "Per-unit product sale through retail, institutional supply contracts, and distributor margins",
+        "tech_stack_needed": "Dairy processing line, carrot juice extraction and standardization equipment, fermentation tanks, pH and microbiology QA systems, cold-chain packaging, shelf-life testing capability",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide formulation and process-optimization services to small and medium dairy processors to help them convert skim milk into value-added carrot dahi and related cultured products.",
+        "target_customers": "SME dairy processors, cooperative milk plants, entrepreneur-led sweet and yogurt manufacturers in Bangladesh",
+        "revenue_model": "Consulting fee, pilot trial fee, training workshop fee, and QA protocol package sales",
+        "tech_stack_needed": "Pilot dairy lab, SOP library, sensory evaluation toolkit, statistical formulation software, microbiology testing access",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Develop a practical training program for rural dairy entrepreneurs on producing skim-milk vegetable-fortified fermented dairy products with safe microbial handling and consistent sensory quality.",
+        "target_customers": "Rural women entrepreneurs, dairy cooperatives, livestock extension agencies, NGO livelihood programs, technical training institutes",
+        "revenue_model": "Training fees, donor-funded capacity-building contracts, certification fees, and training-manual sales",
+        "tech_stack_needed": "Training curriculum, demonstration dairy unit, simple QA instruments, printed and mobile learning materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a formulation decision-support tool for fermented dairy products that predicts sensory quality and composition changes as fruit/vegetable inclusions are adjusted, starting with carrot dahi applications.",
+        "target_customers": "Food R&D teams, university dairy technology labs, contract manufacturers, incubated food startups",
+        "revenue_model": "Subscription, institutional license, and custom formulation module fees",
+        "tech_stack_needed": "Web app, formulation database, statistical optimization engine, sensory-composition models, user dashboard",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi dairy processors seeking value-added products from skim milk or surplus low-fat milk streams",
+      "Urban middle-income consumers and families looking for affordable healthy fermented dairy snacks with improved taste and color",
+      "NGOs, livestock extension bodies, and rural enterprise programs supporting women-led dairy microbusinesses and nutrition-focused food products"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for agro-food innovation",
+      "Ministry of Science and Technology, Bangladesh special allocation for applied food technology and SME innovation",
+      "SME Foundation Bangladesh or PKSF enterprise development funding for dairy value-added product commercialization"
+    ],
+    "research_to_product_pathway": "The most direct path is to standardize a 5% carrot-juice skim-milk dahi formulation, validate shelf life and food safety under commercial refrigeration, and pilot it with local dairy processors as a low-fat functional yogurt alternative. If consumer acceptance and microbial stability are confirmed, the product can be scaled through cooperative dairies and modern retail under a nutrition-forward brand.",
+    "bangladesh_context": "For Bangladesh, this work is relevant to dairy value addition because skim milk is often less profitable than whole milk, and carrot is locally available as a low-cost ingredient for product differentiation. Commercial success would depend on BSTI-compliant labeling, microbiological safety, cold-chain management, and positioning the product in growing urban markets for affordable nutritious dairy foods.",
+    "business_ideas": [
+      "Launch a low-fat functional carrot dahi using approximately 5% carrot juice as a differentiated fermented dairy product targeting health-conscious urban consumers seeking affordable probiotic-style snacks with vegetable-derived nutrients and attractive color.",
+      "Provide formulation and process-optimization services to small and medium dairy processors to help them convert skim milk into value-added carrot dahi and related cultured products.",
+      "Develop a practical training program for rural dairy entrepreneurs on producing skim-milk vegetable-fortified fermented dairy products with safe microbial handling and consistent sensory quality.",
+      "Create a formulation decision-support tool for fermented dairy products that predicts sensory quality and composition changes as fruit/vegetable inclusions are adjusted, starting with carrot dahi applications."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:54:49.316081+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2762772233",
+    "title": "Potassium requirement for leaf biomass yield and K nutrition of stevia",
+    "year": 2017,
+    "journal": "Fundamental and applied agriculture",
+    "doi": "https://doi.org/10.5455/faa.276431",
+    "citations": 5,
+    "authors": [
+      "Md. Maniruzzaman",
+      "Tanzin Chowdhury",
+      "Md. Arifur Rahman",
+      "Md. Akhter Hossain Chowdhury"
+    ],
+    "keywords": [
+      "Stevia",
+      "Yield (engineering)",
+      "Biomass (ecology)",
+      "Potassium",
+      "Agronomy",
+      "Stevia rebaudiana",
+      "Environmental science",
+      "Agroforestry",
+      "Biology",
+      "Horticulture",
+      "Chemistry",
+      "Medicine",
+      "Physics"
+    ],
+    "summary": "This study evaluated how different potassium fertilizer rates affect stevia growth, leaf biomass, and plant potassium nutrition in two Bangladeshi soil types: acid and non-calcareous soils. In a controlled pot experiment, stevia achieved the highest growth and leaf dry biomass at 200 kg K ha-1, while critical leaf K concentration was estimated at about 1.75% and 1.71% and the minimum K needed for 80% maximum biomass was about 220 and 199 kg ha-1 in acid and non-calcareous soils, respectively.",
+    "methodology": "The research used a controlled pot experiment conducted in a net house at Bangladesh Agricultural University. Six potassium application rates (0, 50, 100, 150, 200, and 250 kg ha-1) were tested on stevia grown in two contrasting soils, acid and non-calcareous. Plants were harvested 60 days after planting, and growth attributes, leaf dry weight, potassium content, potassium uptake, and leaf critical K concentration were measured to determine optimum fertilization and minimum K requirement for high biomass production.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized or factorial pot trial comparison across six K dose treatments and two soil types",
+        "Analysis of variance (ANOVA) for treatment effects on growth, yield, K content, and uptake",
+        "Mean separation/significance testing likely using LSD or Duncan's Multiple Range Test, based on agronomy journal conventions",
+        "Dose-response assessment of biomass response to K fertilization",
+        "Critical nutrient concentration estimation using yield response/critical level approach",
+        "Calculation of minimum K requirement for 80% of maximum biomass yield",
+        "Descriptive statistics for treatment means and percent increase over control"
+      ],
+      "software_tools": [
+        "MSTAT-C",
+        "SPSS",
+        "SAS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "agricolae",
+        "drc",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; future applicability includes fertilizer response prediction using random forest or gradient boosting"
+      ],
+      "gis_remote_sensing": [
+        "None"
+      ],
+      "other_tech": [
+        "Soil chemical characterization",
+        "Plant tissue potassium analysis via standard agricultural chemistry methods such as wet digestion and flame photometry/atomic absorption, likely though not specified"
+      ]
+    },
+    "findings": [
+      "Potassium fertilization significantly improved stevia growth, leaf yield, and most measured agronomic traits in both acid and non-calcareous soils.",
+      "The best overall performance occurred at 200 kg K ha-1, with leaf dry weight increasing from 0.77 to 7.41 g pot-1 in acid soil and from 0.99 to 7.74 g pot-1 in non-calcareous soil over the control treatment range reported.",
+      "Leaf K concentration increased with higher K application, but K uptake did not increase monotonically; critical leaf K concentrations were about 1.75% in acid soil and 1.71% in non-calcareous soil, and estimated K required for 80% maximum biomass was about 220 and 199 kg ha-1, respectively."
+    ],
+    "research_gaps": [
+      "The experiment was conducted in pots under net house conditions, so field-scale validation across seasons, varieties, and farmer-managed conditions is still needed.",
+      "The study only assessed harvest at 60 days after planting and did not evaluate multi-harvest stevia systems, long-term soil fertility effects, or economic return on fertilizer investment.",
+      "Interactions of potassium with nitrogen, phosphorus, irrigation, salinity, organic amendments, and steviol glycoside quality were not examined, limiting immediate precision-fertilizer recommendations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A stevia-specific fertilizer package calibrated for acid and non-calcareous Bangladeshi soils, offering optimized potassium rates near the 200 kg ha-1 performance zone with usage instructions and optional soil-test add-ons.",
+        "target_customers": "Stevia growers in Bangladesh, contract medicinal plant producers, agri-input dealers, and commercial horticulture farms diversifying into high-value sweetener crops.",
+        "revenue_model": "Product sales through distributors and dealers, bundled advisory upsell, and repeat seasonal purchases.",
+        "tech_stack_needed": "Granulated fertilizer formulation, soil classification guide, printed or mobile dosage calculator, dealer network, agronomic validation trials.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A nutrient recommendation app for specialty crops that converts soil type, field area, and target stevia biomass into potassium application guidance and deficiency alerts.",
+        "target_customers": "Small and medium stevia farmers, extension agents, agri-retailers, and NGO-led contract farming programs in Bangladesh.",
+        "revenue_model": "Freemium app, input-company sponsorships, premium advisory subscription, and lead generation for fertilizer sales.",
+        "tech_stack_needed": "Android app, farmer database, rules-based recommendation engine, local language interface, optional image-based deficiency diagnostics.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A precision nutrient management advisory service for medicinal and high-value crops, using soil tests and tissue analysis to optimize K rates and improve leaf biomass quality.",
+        "target_customers": "Commercial stevia estates, agricultural cooperatives, exporters of herbal raw materials, and development projects promoting crop diversification.",
+        "revenue_model": "Per-farm consulting fee, seasonal advisory contracts, and laboratory testing charges.",
+        "tech_stack_needed": "Soil and plant tissue testing workflow, agronomy decision protocols, spreadsheet or dashboard tools, field technician network.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A dose-response decision support platform for universities and agri-input firms to model nutrient response curves and estimate critical nutrient concentrations for under-studied crops.",
+        "target_customers": "Agricultural universities, fertilizer companies, crop nutrition researchers, and extension research stations in South Asia.",
+        "revenue_model": "Institutional software license, customization fees, and training workshops.",
+        "tech_stack_needed": "Statistical modeling engine, response curve fitting, report generator, web dashboard, cloud database.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi farmers cultivating stevia or considering medicinal/high-value crop diversification on acid or non-calcareous soils.",
+      "Fertilizer manufacturers and agri-input distributors seeking crop-specific nutrient products for emerging specialty crops.",
+      "Agricultural extension services, NGOs, and university outreach programs supporting improved nutrient management for commercial herb production."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants on crop nutrition and diversification",
+      "Ministry of Agriculture, Government of Bangladesh, support programs for high-value crops and sustainable fertilizer use",
+      "USAID Feed the Future Bangladesh agricultural innovation and market systems programs",
+      "International Fertilizer Development Center (IFDC) programs on balanced nutrient management in South Asia",
+      "CGIAR/Alliance of Bioversity International and CIAT or related food systems innovation grants for nutrient-efficient crop intensification"
+    ],
+    "research_to_product_pathway": "The fastest path is to validate the 200 kg K ha-1 recommendation and critical leaf K thresholds in multi-location field trials, then convert the results into a stevia-specific fertilizer package plus a simple advisory app for growers and dealers. Pairing product sales with soil/tissue testing services would create recurring revenue and improve recommendation accuracy.",
+    "bangladesh_context": "Although this paper is about stevia rather than fisheries, it is highly relevant to Bangladesh's broader agri-food diversification agenda by supporting profitable cultivation of a high-value natural sweetener crop on local soil types. The main market opportunity is in fertilizer optimization, extension services, and medicinal crop value chains rather than the fisheries sector directly.",
+    "business_ideas": [
+      "A stevia-specific fertilizer package calibrated for acid and non-calcareous Bangladeshi soils, offering optimized potassium rates near the 200 kg ha-1 performance zone with usage instructions and optional soil-test add-ons.",
+      "A nutrient recommendation app for specialty crops that converts soil type, field area, and target stevia biomass into potassium application guidance and deficiency alerts.",
+      "A precision nutrient management advisory service for medicinal and high-value crops, using soil tests and tissue analysis to optimize K rates and improve leaf biomass quality.",
+      "A dose-response decision support platform for universities and agri-input firms to model nutrient response curves and estimate critical nutrient concentrations for under-studied crops."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:55:22.656740+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3141937395",
+    "title": "Nitrogen requirement and critical N content of stevia grown in two contrasting soils of Bangladesh",
+    "year": 2016,
+    "journal": "Greater South Information System",
+    "doi": "https://doi.org/10.60692/b9gqp-jfx71",
+    "citations": 0,
+    "authors": [
+      "Md. Maniruzzaman",
+      "Milon Chowdhury",
+      "K. M. Mohiuddin",
+      "Tanzin Chowdhury"
+    ],
+    "keywords": [
+      "Stevia",
+      "Soil water",
+      "Environmental science",
+      "Nitrogen",
+      "Agronomy",
+      "Biology",
+      "Chemistry",
+      "Soil science"
+    ],
+    "summary": "This study quantified how much nitrogen fertilizer stevia needs to maximize leaf biomass when grown in two common Bangladeshi soil types: acid soil and non-calcareous soil. In a controlled net-house pot experiment, stevia responded strongly to nitrogen, with near-optimal leaf yield around 257-273 kg N/ha and critical leaf nitrogen concentrations of about 1.43-1.50% needed to achieve 80% of maximum production.",
+    "methodology": "Controlled agronomic pot/net-house experiment conducted at Bangladesh Agricultural University from March to July 2012 using stevia grown in two contrasting soils (acid and non-calcareous). Six nitrogen fertilizer rates (0, 100, 150, 200, 250, and 300 kg N/ha, likely as urea) were applied, and plants were destructively sampled at 15, 30, 45, and 60 days after planting to measure growth traits (plant height, branch number, leaf number, leaf area), fresh and dry leaf biomass, and leaf nitrogen concentration; response curves were then used to estimate minimum nitrogen requirement for maximum yield and critical tissue nitrogen concentration.",
+    "statistical_analysis": {
+      "methods": [
+        "Treatment comparison by analysis of variance (ANOVA) across nitrogen rates",
+        "Likely factorial ANOVA considering soil type × nitrogen rate and possibly sampling time effects",
+        "Mean separation/post-hoc comparison, likely LSD or DMRT as commonly used in Bangladeshi agronomy studies",
+        "Percent increase over control calculations for yield response",
+        "Dose-response/response curve estimation to derive agronomic optimum nitrogen requirement",
+        "Critical nutrient concentration estimation based on 80% of maximum yield criterion",
+        "Descriptive statistics for repeated harvest intervals"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "MSTAT-C",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "agricolae",
+        "ggplot2",
+        "drc",
+        "nlme",
+        "lme4",
+        "emmeans",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Potential future application: yield response prediction using random forest or gradient boosting from soil and fertilizer inputs"
+      ],
+      "gis_remote_sensing": [
+        "None used; study was controlled pot/net-house based rather than spatial"
+      ],
+      "other_tech": [
+        "Leaf nitrogen analysis via standard plant tissue chemistry methods, likely Kjeldahl digestion/distillation",
+        "Soil characterization for acid and non-calcareous conditions",
+        "Controlled irrigation/net-house cultivation"
+      ]
+    },
+    "findings": [
+      "Nitrogen significantly improved stevia growth, leaf area, branching, leaf number, and fresh and dry leaf biomass in both acid and non-calcareous soils compared with the no-nitrogen control.",
+      "The strongest biomass response was observed around 250 kg N/ha, while leaf nitrogen concentration continued to rise up to the highest tested rate of 300 kg N/ha, indicating luxury uptake beyond the agronomic optimum.",
+      "Estimated minimum nitrogen requirement for maximum leaf biomass was approximately 273 kg N/ha in acid soil and 257 kg N/ha in non-calcareous soil, while critical leaf nitrogen concentration for achieving 80% of maximum yield was about 1.43% and 1.50%, respectively."
+    ],
+    "research_gaps": [
+      "The study was conducted in a net-house rather than farmer field conditions, so results may not fully capture open-field variability, rainfall effects, pest pressure, and nutrient losses typical of Bangladesh.",
+      "Only nitrogen response was evaluated; interactions with phosphorus, potassium, sulfur, organic amendments, irrigation, and soil microbiology were not tested, limiting development of a full nutrient management package for stevia.",
+      "No economic analysis, stevioside/rebaudioside quality assessment, or nitrogen use efficiency/environmental loss measurements were included, which are essential for commercialization and regulatory recommendations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Agriculture product",
+        "idea": "A stevia-specific fertilizer recommendation package for Bangladesh combining soil-type-based nitrogen schedules, urea application timing, and extension-ready cultivation protocols for acid and non-calcareous soils.",
+        "target_customers": "Commercial stevia growers, contract farming companies, nursery operators, and agri-input distributors in Bangladesh",
+        "revenue_model": "Sale of bundled input packages, dealer margins on fertilizer/adjuvant products, and paid agronomy support",
+        "tech_stack_needed": "Soil classification guide, printed and digital dose charts, mobile advisory content, basic farm record tools, demonstration plots",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-language nutrient advisory app that recommends stevia nitrogen doses based on soil type, crop stage, and target yield, with alerts for split application timing and deficiency monitoring.",
+        "target_customers": "Small and medium horticulture farmers, agri-retailers, NGO extension programs, and private contract growers",
+        "revenue_model": "Freemium subscription, B2B licensing to agribusinesses/NGOs, lead generation for fertilizer sales",
+        "tech_stack_needed": "Android app, farmer database, rule-based recommendation engine, optional image capture for crop monitoring, cloud dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Commercial agronomy advisory service to help new stevia ventures establish profitable production systems, including soil testing, fertilizer plans, and standard operating procedures for leaf biomass optimization.",
+        "target_customers": "Food ingredient companies, herbal product manufacturers, export-oriented growers, and development projects promoting high-value crops",
+        "revenue_model": "Per-acre consulting fee, seasonal retainers, training contracts, and bundled soil/tissue testing services",
+        "tech_stack_needed": "Agronomist network, soil/tissue lab access, decision-support templates, field data collection tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Rapid leaf/tissue nitrogen diagnostic service or portable kit calibrated for stevia to verify whether crops are near the critical 1.43-1.50% leaf N threshold during production.",
+        "target_customers": "Large stevia farms, agri-consultants, research stations, and precision agriculture service providers",
+        "revenue_model": "Per-test fee, equipment sales, annual calibration/service contracts",
+        "tech_stack_needed": "Portable leaf/tissue testing hardware or lab assay workflow, calibration curves, farmer-facing reporting interface",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Specialized stevia cultivation training for extension officers and progressive farmers focused on nitrogen management, soil-specific recommendations, and commercial leaf production.",
+        "target_customers": "Department of Agricultural Extension staff, NGOs, private input companies, farmer producer groups",
+        "revenue_model": "Training fees, sponsored programs, curriculum licensing, certification courses",
+        "tech_stack_needed": "Training materials in Bangla, demo farms, simple nutrient budgeting tools, video modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi farmers in high-value medicinal and sweetener crops seeking alternatives to sugar-linked crops",
+      "Agri-input companies and fertilizer distributors looking to create crop-specific recommendation packages for emerging specialty crops",
+      "Food, nutraceutical, and herbal product manufacturers interested in local sourcing of stevia leaves or extracts"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants for crop production and soil fertility research",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied agricultural innovation and farmer-oriented technology validation",
+      "USAID Feed the Future or similar donor-supported agribusiness/agricultural value chain programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the soil-specific nitrogen response data into a validated stevia production package: field-test the 257-273 kg N/ha recommendations across major growing zones, add an economic optimum dose, and commercialize it through fertilizer dealers, contract farming models, and a mobile advisory service. A parallel premium offering is stevia tissue testing calibrated to the 1.43-1.50% critical leaf N thresholds for real-time nutrient management.",
+    "bangladesh_context": "Although this paper is crop-focused rather than fisheries-focused, it is highly relevant to Bangladesh’s broader agri-food diversification strategy because stevia can support import substitution in sweetener and nutraceutical markets while improving returns from limited land. In Bangladesh’s fertilizer-regulated market, evidence-based crop-specific nitrogen recommendations can help extension agencies and private input firms reduce overuse of urea and improve nutrient-use efficiency.",
+    "business_ideas": [
+      "A stevia-specific fertilizer recommendation package for Bangladesh combining soil-type-based nitrogen schedules, urea application timing, and extension-ready cultivation protocols for acid and non-calcareous soils.",
+      "A Bangla-language nutrient advisory app that recommends stevia nitrogen doses based on soil type, crop stage, and target yield, with alerts for split application timing and deficiency monitoring.",
+      "Commercial agronomy advisory service to help new stevia ventures establish profitable production systems, including soil testing, fertilizer plans, and standard operating procedures for leaf biomass optimization.",
+      "Rapid leaf/tissue nitrogen diagnostic service or portable kit calibrated for stevia to verify whether crops are near the critical 1.43-1.50% leaf N threshold during production.",
+      "Specialized stevia cultivation training for extension officers and progressive farmers focused on nitrogen management, soil-specific recommendations, and commercial leaf production."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:55:58.710866+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4405026996",
+    "title": "Development of a Protocol for In-vitro Regeneration of Stevia rebaudiana Bertoni",
+    "year": 2024,
+    "journal": "Asian Journal of Biotechnology and Bioresource Technology",
+    "doi": "https://doi.org/10.9734/ajb2t/2024/v10i4226",
+    "citations": 0,
+    "authors": [
+      "Md. Shadman Sakib Mim",
+      "Hassan Jamal",
+      "Sadia Jafrin",
+      "Sabina Yasmin",
+      "K. M. Nasiruddin",
+      "Fahmida Khatun"
+    ],
+    "keywords": [
+      "Stevia rebaudiana",
+      "Regeneration (biology)",
+      "Traditional medicine",
+      "Protocol (science)",
+      "Stevia",
+      "Biology",
+      "Medicine",
+      "Horticulture",
+      "Cell biology"
+    ],
+    "summary": "This study developed an in vitro micropropagation protocol for Stevia rebaudiana using shoot tip explants to identify hormone combinations that maximize shoot regeneration and rooting. The best shoot induction occurred on MS medium with 1.0 mg/L BAP + 2.0 mg/L NAA (83.33%), and the best rooting occurred on MS medium containing 6.0 mg/L IBA together with the same shoot-regeneration hormone combination, supporting a practical pathway for commercial mass production of stevia plantlets.",
+    "methodology": "The research used a controlled plant tissue culture laboratory experiment focused on protocol optimization for micropropagation of Stevia rebaudiana. Shoot tip explants were cultured on Murashige and Skoog (MS) basal medium supplemented with different concentrations and combinations of the plant growth regulators BAP and NAA to evaluate shoot regeneration performance. Regenerated shoots were then transferred to rooting media containing IBA at different concentrations, while retaining prior BAP and NAA treatment combinations, to assess root initiation success. Outcomes were measured as regeneration and rooting percentages, with qualitative assessment of shootlet vigor and phenotype normality for suitability in clonal propagation and commercial nursery production.",
+    "statistical_analysis": {
+      "methods": [
+        "Treatment-wise comparison of regeneration percentages",
+        "Treatment-wise comparison of rooting percentages",
+        "Descriptive statistics (percentages/proportions)",
+        "Likely completely randomized design (CRD) for in vitro culture treatments",
+        "Likely analysis of variance (ANOVA) for mean/treatment comparison",
+        "Likely post-hoc multiple comparison test such as DMRT or LSD, common in plant tissue culture studies"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R",
+        "Minitab"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Response surface optimization could be applied in future to optimize hormone combinations",
+        "Predictive modeling for media formulation success could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Plant tissue culture",
+        "Aseptic micropropagation",
+        "Murashige and Skoog medium formulation",
+        "Plant growth regulator optimization using BAP, NAA, and IBA"
+      ]
+    },
+    "findings": [
+      "MS medium supplemented with 1.0 mg/L BAP + 2.0 mg/L NAA produced the highest shoot regeneration percentage at 83.33%, making it the best treatment for shoot multiplication.",
+      "For root initiation, the highest rooting percentage (75%) was achieved on MS medium containing 6.0 mg/L IBA combined with 1.0 mg/L BAP + 2.0 mg/L NAA, indicating that auxin enrichment improved rooting after shoot proliferation.",
+      "The optimized protocol produced healthy, vigorous, phenotypically normal plantlets, suggesting suitability for clonal mass propagation of stevia for medicinal, sweetener, and horticultural applications."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, replication level, variance estimates, or statistical significance testing details, limiting confidence in treatment ranking robustness.",
+      "The study stops at in vitro shoot and root formation and does not describe acclimatization, greenhouse hardening, field survival, stevioside/rebaudioside content, or agronomic performance of regenerated plants.",
+      "Only a narrow range of plant growth regulator combinations was tested; no cost optimization, genotype comparison, contamination control strategy, or long-term clonal fidelity assessment was included."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial tissue-cultured Stevia rebaudiana planting material produced via the optimized MS+BAP+NAA+IBA protocol and sold as disease-minimized, uniform starter plantlets to stevia growers, herbal farms, and contract cultivation networks.",
+        "target_customers": "Commercial stevia farmers in Bangladesh, medicinal plant nurseries, agro-input distributors, contract growers supplying sweetener processors",
+        "revenue_model": "Per-plantlet sale, bulk nursery contracts, recurring seasonal supply agreements",
+        "tech_stack_needed": "Plant tissue culture lab, laminar airflow units, autoclave, growth room, media preparation system, quality-control SOPs, nursery hardening infrastructure",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on micropropagation training and SOP certification program for university labs, private nurseries, and agri-entrepreneurs on stevia tissue culture and acclimatization.",
+        "target_customers": "Agricultural universities, biotech training centers, private nurseries, youth agripreneurs, NGO livelihood programs",
+        "revenue_model": "Course fees, institutional training contracts, certification fees, SOP manual sales",
+        "tech_stack_needed": "Training curriculum, demonstration lab, video modules, SOP documentation, LMS platform for hybrid delivery",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Turnkey consulting for setting up low- to mid-scale medicinal plant tissue culture facilities focused on stevia propagation, including media optimization, contamination control, and nursery transition protocols.",
+        "target_customers": "Medicinal plant companies, agro-processing firms, social enterprises, government horticulture stations, private biotech labs",
+        "revenue_model": "Project-based consulting fee, retainer, commissioning fee, process validation packages",
+        "tech_stack_needed": "Protocol library, facility design templates, QA/QC system, production planning tools, technical support staff",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Standardized stevia micropropagation kit containing pre-formulated media recipes, hormone schedules, and production SOPs for academic and applied plant biotech laboratories.",
+        "target_customers": "University plant biotechnology departments, vocational biotech institutes, research stations, startup tissue culture labs",
+        "revenue_model": "Kit sales, subscription for consumables replenishment, premium protocol updates",
+        "tech_stack_needed": "Reagent sourcing, packaging, cold-chain or stable formulation strategy, printed/digital SOPs, e-commerce ordering",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a validated, scaled stevia propagation protocol with downstream acclimatization and nursery performance data to nurseries or sweetener ingredient companies seeking rapid plantation expansion.",
+        "target_customers": "Large nurseries, phytopharma companies, natural sweetener brands, contract farming integrators",
+        "revenue_model": "License fee, royalty on plantlet volume, technical transfer agreements",
+        "tech_stack_needed": "Validated proprietary SOP package, performance datasets, legal/IP support, partner onboarding toolkit",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi commercial growers seeking high-value alternative crops with demand in diabetic-friendly and natural sweetener markets",
+      "Medicinal plant nurseries and horticulture enterprises that need uniform clonal stevia planting materials for reliable field establishment",
+      "Food, herbal, and nutraceutical companies interested in securing upstream stevia biomass supply through contract farming or vertically integrated propagation"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Science and Technology special allocation grants for biotechnology and agricultural innovation",
+      "BIRAC-style international biotech partnership or South Asian agribiotech innovation funds via regional collaboration programs",
+      "USAID Feed the Future or IFAD agricultural value-chain grants for high-value crop diversification and rural enterprise development"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the optimized hormone protocol into a standardized commercial micropropagation SOP, validate acclimatization and field survival, and scale production through a tissue culture nursery selling uniform stevia plantlets to growers and processors. Adding quality assurance for clonal fidelity and leaf sweetener content would strengthen premium positioning and contract-farming adoption.",
+    "bangladesh_context": "For Bangladesh, this work is relevant to crop diversification, medicinal plant cultivation, and import substitution in the natural sweetener market rather than fisheries directly. Tissue-cultured stevia plantlets could support smallholder income generation, agro-processing, and diabetic-friendly food product development under the country’s expanding horticulture and biotech entrepreneurship landscape.",
+    "business_ideas": [
+      "Commercial tissue-cultured Stevia rebaudiana planting material produced via the optimized MS+BAP+NAA+IBA protocol and sold as disease-minimized, uniform starter plantlets to stevia growers, herbal farms, and contract cultivation networks.",
+      "Hands-on micropropagation training and SOP certification program for university labs, private nurseries, and agri-entrepreneurs on stevia tissue culture and acclimatization.",
+      "Turnkey consulting for setting up low- to mid-scale medicinal plant tissue culture facilities focused on stevia propagation, including media optimization, contamination control, and nursery transition protocols.",
+      "Standardized stevia micropropagation kit containing pre-formulated media recipes, hormone schedules, and production SOPs for academic and applied plant biotech laboratories.",
+      "License a validated, scaled stevia propagation protocol with downstream acclimatization and nursery performance data to nurseries or sweetener ingredient companies seeking rapid plantation expansion."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:56:35.182599+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4414120958",
+    "title": "Extraction optimization and evaluation of an alternative charcoal-based clarification for bioactive natural sweetener production from Stevia",
+    "year": 2025,
+    "journal": "Applied Food Research",
+    "doi": "https://doi.org/10.1016/j.afres.2025.101337",
+    "citations": 0,
+    "authors": [
+      "Himadri Prosad Roy",
+      "Sheikh Faruk Ahmed",
+      "Md. Abdul Azim",
+      "M Ali",
+      "Mohammed Mohi-Ud-Din"
+    ],
+    "keywords": [
+      "Stevia",
+      "Stevia rebaudiana",
+      "Stevioside",
+      "Extraction (chemistry)",
+      "Steviol",
+      "Rebaudioside A"
+    ],
+    "summary": "This study optimized a low-temperature aqueous extraction and food-grade activated charcoal clarification process to produce a clearer stevia-derived natural sweetener while retaining key glycosides and bioactive compounds. The best extraction condition was 40 g/L stevia leaf powder at 30 °C, and clarification with 40-50 g/L food-grade activated charcoal delivered a strong clarity-yield-retention tradeoff, preserving substantial stevioside and rebaudioside A while improving product appearance and process simplicity.",
+    "methodology": "The research used a two-stage laboratory optimization design focused on stevia leaf extraction and downstream clarification. In Experiment 1, the authors conducted a two-factor controlled extraction trial using multiple dry leaf powder concentrations (including 20, 40, 60, and 80 g/L as reported) and four extraction temperatures (25, 30, 35, and 40 °C) to identify conditions that balanced clarity, total dissolved solids, density, and bioactive properties such as total phenolics, flavonoids, and antioxidant activity. In Experiment 2, crude extract produced under the selected extraction condition was clarified using graded doses of food-grade activated charcoal (0, 30, 40, 50, and 60 g/L), followed by evaluation of optical clarity, physicochemical attributes, retention of stevioside and rebaudioside A, and dry sweetener yield. The work is best characterized as bench-scale food process optimization using controlled lab experiments and comparative treatment analysis rather than field research.",
+    "statistical_analysis": {
+      "methods": [
+        "Factorial experimental design",
+        "Treatment-control comparison",
+        "Descriptive statistics for process responses",
+        "Response comparison across dose and temperature levels",
+        "Likely two-way ANOVA for extraction experiment",
+        "Likely one-way ANOVA for charcoal clarification experiment",
+        "Mean separation/post-hoc multiple comparison likely used to identify best-performing treatments",
+        "Percent improvement and retention calculations",
+        "Multi-criteria process optimization by balancing clarity, solids, density, glycoside retention, and bioactivity"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Minitab",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML used",
+        "Applicable future methods: response surface modeling",
+        "Applicable future methods: Bayesian optimization for process tuning",
+        "Applicable future methods: multi-objective optimization"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Food-grade activated charcoal clarification",
+        "Soluble solids measurement by refractometry (°Brix)",
+        "Density measurement",
+        "Phytochemical assays for total phenolics and flavonoids",
+        "Antioxidant activity assay",
+        "Stevioside and rebaudioside A quantification, likely by HPLC or equivalent chromatographic method",
+        "Dry sweetener yield determination"
+      ]
+    },
+    "findings": [
+      "Extraction at 40 g/L stevia leaf powder and 30 °C produced the most balanced crude extract, with 61% clarity, 4.3 °Brix, density of 1.024, and higher phenolic, flavonoid, and antioxidant values than the control.",
+      "Food-grade activated charcoal was effective for clarification, but the highest dose tested (60 g/L) over-clarified the extract and degraded other desirable quality parameters, showing that maximum clarity was not the optimal industrial condition.",
+      "Clarification with 40-50 g/L activated charcoal provided the best processing compromise, achieving 84-92% clarity while retaining about half of stevioside and rebaudioside A and producing measurable dry sweetener yields suitable for a simplified natural sweetener production workflow."
+    ],
+    "research_gaps": [
+      "The study appears limited to bench-scale processing and does not report pilot-scale validation, process economics, throughput, or continuous manufacturing feasibility.",
+      "Long-term product stability, sensory profile, off-flavor removal, microbiological safety, and shelf-life of the clarified sweetener were not described, which are critical for commercialization.",
+      "The work optimized only a narrow process window and does not compare this charcoal-based approach against membrane filtration, ion exchange, resin adsorption, enzymatic treatment, or advanced extraction methods on purity, cost, and regulatory readiness."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A small-scale stevia extraction and clarification kit for food processors that includes validated operating parameters, food-grade activated charcoal dosing guidance, filtration consumables, and SOPs to produce clearer stevia extract with retained sweetness compounds.",
+        "target_customers": "Stevia processors, herbal extract manufacturers, functional beverage producers, and SME food ingredient companies in South Asia",
+        "revenue_model": "Equipment and consumables sales plus recurring revenue from charcoal, filters, and technical support",
+        "tech_stack_needed": "Bench-top extractor tanks, temperature control, filtration unit, turbidity/clarity testing tools, refractometer, SOP documentation, optional HPLC access for QA",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Process optimization and scale-up consulting service for natural sweetener manufacturers to retrofit low-temperature stevia extraction and charcoal clarification into existing production lines at lower capex than advanced purification systems.",
+        "target_customers": "Regional nutraceutical manufacturers, tea/beverage processors, contract extract manufacturers, and agri-processing startups",
+        "revenue_model": "Project-based consulting fees, pilot trials, validation packages, and ongoing QA contracts",
+        "tech_stack_needed": "Process modeling tools, pilot-scale extraction rigs, lab analytics, QA/QC workflows, regulatory documentation templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A value-added stevia ingredient line for livestock and aquaculture feed additive formulators, leveraging retained antioxidant and phytochemical properties in clarified stevia fractions for palatability or functional additive applications.",
+        "target_customers": "Feed manufacturers, premix producers, aquaculture nutrition companies, and integrators seeking plant-based functional additives",
+        "revenue_model": "Bulk ingredient sales, private-label supply agreements, and formulation partnerships",
+        "tech_stack_needed": "Drying system, blending and packaging line, compositional analytics, stability testing, feed formulation validation",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a standardized low-temperature extraction plus FGAC clarification protocol, including parameter windows and quality specifications, to ingredient companies wanting a simple natural sweetener process without expensive purification infrastructure.",
+        "target_customers": "Ingredient manufacturers, stevia plantation-linked processors, and contract manufacturing organizations",
+        "revenue_model": "Licensing fees, royalties, technical transfer payments, and co-development milestones",
+        "tech_stack_needed": "Process documentation, validation datasets, QA standards, legal IP packaging, training modules",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small and mid-sized stevia processors needing lower-cost clarification methods than resin or membrane-heavy systems",
+      "Functional food and beverage manufacturers seeking cleaner-label natural sweetener ingredients with simple processing claims",
+      "Bangladesh and South Asian agri-processing SMEs looking to diversify into high-value plant extracts from imported or locally cultivated stevia"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for agro-processing and value addition",
+      "Ministry of Science and Technology, Bangladesh special allocation for applied food technology and industrial research",
+      "SME Foundation Bangladesh or Bangladesh Bank refinance/support schemes for agro-processing SMEs",
+      "World Bank or IFC agribusiness value-chain development programs in South Asia",
+      "USAID Feed the Future or similar food systems innovation grants relevant to natural ingredient processing"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the optimized 40 g/L, 30 °C extraction and 40-50 g/L FGAC clarification protocol into a pilot-scale standard operating package for SME stevia processors, then validate sweetness quality, shelf-life, and unit economics for B2B sale of clarified stevia concentrate or powder. Commercial success will depend on demonstrating that this simpler process delivers acceptable taste, glycoside retention, and lower purification cost than conventional refining routes.",
+    "bangladesh_context": "For Bangladesh, this work is relevant as a low-complexity agro-processing technology that could help local food manufacturers substitute imported high-intensity sweeteners with plant-based alternatives and build SME ingredient-processing capacity. It also aligns with demand for lower-sugar foods and could support diversification of agricultural value chains, although commercialization would need compliance with Bangladesh food safety and additive regulations under BFSA and BSTI quality standards.",
+    "business_ideas": [
+      "A small-scale stevia extraction and clarification kit for food processors that includes validated operating parameters, food-grade activated charcoal dosing guidance, filtration consumables, and SOPs to produce clearer stevia extract with retained sweetness compounds.",
+      "Process optimization and scale-up consulting service for natural sweetener manufacturers to retrofit low-temperature stevia extraction and charcoal clarification into existing production lines at lower capex than advanced purification systems.",
+      "A value-added stevia ingredient line for livestock and aquaculture feed additive formulators, leveraging retained antioxidant and phytochemical properties in clarified stevia fractions for palatability or functional additive applications.",
+      "License a standardized low-temperature extraction plus FGAC clarification protocol, including parameter windows and quality specifications, to ingredient companies wanting a simple natural sweetener process without expensive purification infrastructure."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T13:57:11.602590+00:00"
+  }
+]

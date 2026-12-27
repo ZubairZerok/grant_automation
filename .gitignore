@@ -10,14 +10,14 @@ __pycache__/
 *.so
 .pytest_cache/
 
-# Large Raw Datasets (1.89GB raw files kept separate to avoid GitHub 2GB free LFS quota)
-data/raw/
-data/processed/
-data/intelligence/
-data/*.docx
-data/*.zip
-data/*.tar.gz
-data/exports/*.tmp
+# Large Raw Datasets (tracked by user request; files >=100 MB use Git LFS via .gitattributes)
+# data/raw/
+# data/processed/
+# data/intelligence/
+# data/*.docx
+# data/*.zip
+# data/*.tar.gz
+# data/exports/*.tmp
 
 # SQLite Database Journal & Temporary Files
 database/*.db-wal

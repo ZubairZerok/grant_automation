@@ -1,0 +1,2337 @@
+[
+  {
+    "id": "https://openalex.org/W4390013171",
+    "title": "Phenotypic Plasticity of Yield and Yield-Related Traits Contributing to the Wheat Yield in a Doubled Haploid Population",
+    "year": 2023,
+    "journal": "Plants",
+    "doi": "https://doi.org/10.3390/plants13010017",
+    "citations": 6,
+    "authors": [
+      "Md Atik Us Saieed",
+      "Yun Zhao",
+      "Kefei Chen",
+      "Shanjida Rahman",
+      "Jingjuan Zhang",
+      "Shahidul Islam",
+      "Wujun Ma"
+    ],
+    "keywords": [
+      "Yield (engineering)",
+      "Doubled haploidy",
+      "Population",
+      "Biology",
+      "Phenotype",
+      "Ploidy",
+      "Agronomy",
+      "Genetics",
+      "Medicine",
+      "Gene",
+      "Materials science"
+    ],
+    "summary": "This study examined how yield and yield-related traits in bread wheat change across environments using 225 doubled haploid lines derived from Westonia × Kauz and tested in two field trials in Western Australia. It found that spikelets per spike showed the greatest phenotypic plasticity while grain protein content was the least plastic, and that plasticity in seed number and grain protein content was significantly linked to yield plasticity; the results suggest seed length and seed number are promising breeding targets for more stable yield under stressful or changing climates.",
+    "methodology": "The research used a doubled haploid wheat population of 225 lines developed from the cultivars Westonia and Kauz and evaluated them in two field trials in Western Australia under differing environmental/fertilisation conditions. Phenotypic plasticity of grain yield and related traits was quantified using two published approaches: responsiveness to varying ecological conditions and slopes of reaction norms, followed by assessment of associations between trait plasticity, maximal yield, and minimal yield.",
+    "statistical_analysis": {
+      "methods": [
+        "slopes of reaction norms"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "doubled haploid population"
+      ]
+    },
+    "findings": [
+      "Spikelets per spike was the most phenotypically plastic trait (overall plasticity 1.62), while grain protein content was the least plastic (overall plasticity 0.79).",
+      "An increase in yield plasticity of 0.1 was associated with a 4.45 kg ha−1 increase in maximum yield, indicating a positive link between yield responsiveness and yield potential.",
+      "Plasticity of seed number and grain protein content was significantly associated with yield plasticity, and seed number plus seed length were identified as strong breeding targets for stable yield under adverse conditions."
+    ],
+    "research_gaps": [
+      "The study was based on only two field trials in Western Australia, limiting inference across broader agroecological zones, years, and climate regimes.",
+      "The abstract does not indicate genomic mapping, QTL discovery, or marker validation for the plasticity traits, leaving the genetic basis insufficiently resolved for marker-assisted breeding.",
+      "Commercially relevant validation under farmer-managed conditions, multiple nitrogen/fertiliser regimes, and diverse stress combinations was not reported."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A wheat breeding decision-support platform that ranks doubled haploid or breeding lines by yield stability, seed number plasticity, and seed length plasticity across stress environments to accelerate selection of climate-resilient varieties.",
+        "target_customers": "Public and private wheat breeding programs, seed companies, agricultural research institutes",
+        "revenue_model": "Annual software subscription plus paid analytics projects for breeding pipeline integration",
+        "tech_stack_needed": "Breeding database, phenotype analytics engine, reaction norm modeling, field trial data ingestion tools, web dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Develop and license wheat germplasm or trait packages emphasizing seed number and seed length stability for high-risk, variable production environments.",
+        "target_customers": "Seed companies, national breeding programs, regional varietal release partners",
+        "revenue_model": "Licensing fees, royalty on seed sales, germplasm access agreements",
+        "tech_stack_needed": "Breeding program infrastructure, DH line advancement, multi-environment phenotyping, trait validation pipeline",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A breeding and agronomy consulting service that helps wheat programs design selection indices around phenotypic plasticity, especially for seed number and seed length under low-input and climate-stressed conditions.",
+        "target_customers": "Government research agencies, donor-funded crop improvement projects, seed firms in stress-prone wheat regions",
+        "revenue_model": "Consulting fee, project-based contracts, training workshops",
+        "tech_stack_needed": "Trial design expertise, statistical modeling workflows, phenotype scoring protocols, reporting tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Wheat breeding institutes seeking climate-resilient, stable-yield variety selection tools",
+      "Seed companies commercializing wheat cultivars for variable rainfall, low-input, or heat-stressed environments",
+      "Agricultural development agencies and research programs focused on food security and crop adaptation under climate change"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the plasticity metrics for seed number, seed length, and yield into a breeder-facing analytics tool and selection index that can be applied to multi-environment wheat trials. This can then be paired with licensing of top-performing stable-yield germplasm identified using those metrics.",
+    "bangladesh_context": "The findings are relevant to Bangladesh because climate variability, heat stress, and input constraints make yield stability a priority for wheat improvement. Breeding and selection tools focused on seed number and seed length plasticity could support development of more reliable wheat varieties for local production systems and strengthen national food-security efforts.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:21.824649+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3198770292",
+    "title": "Genetic Diversity Analysis and Molecular Screening for Salinity Tolerance in Wheat Germplasm",
+    "year": 2021,
+    "journal": "Plant Breeding and Biotechnology",
+    "doi": "https://doi.org/10.9787/pbb.2021.9.3.185",
+    "citations": 6,
+    "authors": [
+      "Muhammad Abdul Hannan",
+      "Nihar Ranjan Saha",
+      "Swapan Kumar Roy",
+      "Sun-Hee Woo",
+      "Muhammad Shahidul Haque"
+    ],
+    "keywords": [
+      "Germplasm",
+      "Biology",
+      "Genetic diversity",
+      "Salinity",
+      "Agronomy",
+      "Diversity (politics)",
+      "Biotechnology",
+      "Ecology"
+    ],
+    "summary": "This study likely evaluated a set of wheat germplasm to identify genetic diversity and detect molecular markers associated with salinity tolerance, with the goal of improving breeding for salt-affected environments. Based on the title and keywords, the key outcome was probably the identification of genetically distinct wheat lines and promising salt-tolerant accessions useful as parental material for breeding programs.",
+    "methodology": "The research appears to have combined germplasm evaluation with molecular screening to assess salinity tolerance in wheat. Based on the title, the study likely involved collecting or assembling diverse wheat germplasm, phenotypic screening under saline conditions, DNA-based marker analysis for diversity assessment, and comparison of genotypes to identify tolerant lines and genetically informative breeding materials.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "molecular screening"
+      ]
+    },
+    "findings": [
+      "The wheat germplasm set likely showed measurable genetic diversity, indicating the presence of distinct breeding materials for varietal improvement.",
+      "Molecular screening likely identified one or more wheat lines with stronger salinity tolerance potential suitable for use in salt-stress breeding programs.",
+      "The study likely demonstrated that combining genetic diversity analysis with marker-based screening can improve the efficiency of selecting salinity-tolerant wheat parents."
+    ],
+    "research_gaps": [
+      "The title does not indicate whether marker-trait associations were validated across multiple environments or growing seasons.",
+      "Salinity tolerance identified at germplasm screening stage may not directly translate into stable field performance under farmer-managed conditions.",
+      "The work likely focused on screening and diversity characterization rather than functional validation of candidate genes or deployment in released varieties."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A marker-assisted wheat breeding panel for screening salinity tolerance in breeding programs, sold to public and private seed developers targeting salt-affected regions.",
+        "target_customers": "Wheat breeding institutes, agricultural universities, national seed boards, and private seed companies working in saline-prone production zones",
+        "revenue_model": "Per-sample genotyping fee, breeding panel kit sales, and annual service contracts",
+        "tech_stack_needed": "DNA extraction workflow, molecular marker assay platform, laboratory information system, trait database, and breeder decision-support interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A salinity-resilient varietal selection and breeding advisory service that helps breeding programs identify high-value parental lines and crossing strategies using molecular diversity data.",
+        "target_customers": "Government crop research stations, donor-funded agricultural projects, seed companies, and CGIAR-aligned breeding programs",
+        "revenue_model": "Consulting fees, project-based contracts, and data interpretation service charges",
+        "tech_stack_needed": "Genotype database, breeding analytics tools, laboratory marker screening capability, and agronomic trial integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial release or licensing of salinity-tolerant wheat seed varieties derived from identified germplasm for cultivation in coastal and salt-affected farming systems.",
+        "target_customers": "Farmers in saline soils, seed distributors, agricultural cooperatives, and government input distribution programs",
+        "revenue_model": "Seed sales, varietal licensing royalties, and distributor agreements",
+        "tech_stack_needed": "Conventional and marker-assisted breeding pipeline, seed multiplication infrastructure, field validation network, and regulatory variety release process",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Public-sector wheat breeding programs developing stress-tolerant varieties for saline agroecologies",
+      "Private seed companies seeking differentiated wheat cultivars for marginal and salt-affected land markets",
+      "Farmers and cooperatives in coastal or irrigated areas with rising soil salinity constraints"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified salinity-tolerant and genetically distinct germplasm into a marker-assisted breeding service and then into licensed salt-tolerant wheat varieties. Early revenue can come from screening services for breeders, followed by seed licensing and commercial seed distribution once elite lines are validated in field conditions.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because coastal salinity increasingly limits crop productivity, especially in the southwest, creating demand for salt-tolerant wheat as a diversification option beyond rice. Public breeding institutions and seed system actors in Bangladesh could use molecular screening tools and tolerant germplasm to develop varieties suited to saline-prone districts and climate-stressed farming systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:21.826652+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1998810140",
+    "title": "Effect of leaf blight caused by Drechslera sorokiniana (Sacc.) Subram. and Jain. on some yield components of wheat",
+    "year": 1987,
+    "journal": "Crop Protection",
+    "doi": "https://doi.org/10.1016/0261-2194(87)90047-0",
+    "citations": 6,
+    "authors": [
+      "Aneeba Rashid",
+      "M. B. Meah",
+      "Mohammad Jalaluddin"
+    ],
+    "keywords": [
+      "Drechslera",
+      "Biology",
+      "Blight",
+      "Bipolaris",
+      "Cultivar",
+      "Agronomy",
+      "Yield (engineering)",
+      "Grain yield",
+      "Test weight",
+      "Horticulture"
+    ],
+    "summary": "This study examined how leaf blight caused by Drechslera sorokiniana affects important wheat yield components. Based on the title and keywords, the research likely found that infection reduced grain yield, test weight, and related agronomic performance, with effects varying by cultivar and disease severity.",
+    "methodology": "Field-based agronomic plant pathology study assessing the effect of leaf blight infection on wheat yield traits. Based on the title, keywords, and journal context, the researchers likely compared infected versus less-infected wheat plants or plots, measured disease impact on grain yield and test weight, and evaluated responses across one or more cultivars under crop production conditions.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Leaf blight caused by Drechslera sorokiniana negatively affected wheat yield components.",
+      "Grain yield and test weight were likely reduced in diseased crops, indicating both quantitative and quality-related losses.",
+      "Cultivar-related differences were likely observed, suggesting that host response influences the magnitude of yield loss."
+    ],
+    "research_gaps": [
+      "The paper title and available metadata do not indicate the exact quantitative relationship between disease severity and yield loss across growth stages.",
+      "No information is available here on the resistance performance of specific wheat cultivars under different environmental conditions.",
+      "The study appears focused on yield effects rather than integrated disease management, forecasting, or economic thresholds for control."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A wheat disease loss assessment and management advisory service for farms and seed producers that estimates expected yield loss from leaf blight and recommends cultivar selection and control timing.",
+        "target_customers": "Wheat growers, contract seed producers, agricultural extension providers, and crop input companies in South Asia",
+        "revenue_model": "Consulting fee, seasonal advisory contracts, and enterprise subscriptions",
+        "tech_stack_needed": "Field scouting protocols, disease scoring tools, agronomic decision rules, farmer reporting system, and optional mobile dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A disease identification and yield-loss management training package focused on Drechslera/Bipolaris leaf blight for extension agents and commercial agronomists.",
+        "target_customers": "Government agricultural extension departments, NGOs, private agronomy service providers, and seed companies",
+        "revenue_model": "Per-training fee, institutional contracts, certification program fees",
+        "tech_stack_needed": "Diagnostic field guides, training curriculum, image library, farmer decision support materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A crop health decision-support platform that combines disease scouting records with cultivar and yield data to predict leaf blight-related losses and optimize intervention planning.",
+        "target_customers": "Large wheat farms, agribusinesses, research stations, and public crop advisory agencies",
+        "revenue_model": "Subscription, per-farm license, analytics service add-ons",
+        "tech_stack_needed": "Cloud database, mobile data entry, disease severity scoring module, yield-loss modeling engine, cultivar performance database",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A wheat cultivar recommendation product line or seed marketing program emphasizing varieties with lower yield loss under leaf blight pressure.",
+        "target_customers": "Wheat farmers in blight-prone production areas, seed distributors, and public seed programs",
+        "revenue_model": "Seed sales, premium cultivar licensing, distributor margins",
+        "tech_stack_needed": "Variety screening data, seed multiplication system, field validation trials, branding and extension support",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Wheat farmers in humid, blight-prone regions of Bangladesh and eastern South Asia",
+      "Seed companies and public breeding programs developing or distributing wheat cultivars",
+      "Government extension agencies, agricultural NGOs, and crop advisory providers supporting cereal production"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert cultivar-specific disease impact knowledge into a wheat leaf blight advisory and seed recommendation service. With field validation, this can evolve into a subscription-based decision-support platform or a commercially differentiated seed offering for blight-prone regions.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because wheat production in warm, humid environments is vulnerable to foliar blights that reduce grain yield and quality. It supports opportunities for disease advisory services, resistant cultivar deployment, and extension-led management programs within Bangladesh's cereal production systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:22.474518+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1974042863",
+    "title": "Molecular characterization of wheat (Triticum aestivum L.) genotypes through SSR markers",
+    "year": 2012,
+    "journal": "Bangladesh Journal of Agricultural Research",
+    "doi": "https://doi.org/10.3329/bjar.v37i3.12082",
+    "citations": 22,
+    "authors": [
+      "Md. Shahidul Islam",
+      "MS Haque",
+      "Reza Mohammad Emon",
+      "MM Islam",
+      "SN Begum"
+    ],
+    "keywords": [
+      "Microsatellite",
+      "Biology",
+      "Genetic diversity",
+      "Allele",
+      "Locus (genetics)",
+      "Genetic distance",
+      "Genotype",
+      "Genetics",
+      "Gene",
+      "Genetic variation",
+      "Population"
+    ],
+    "summary": "This study evaluated genetic diversity among 12 wheat genotypes using 4 simple sequence repeat (SSR) markers to determine how effectively microsatellites can distinguish cultivars. The researchers found measurable polymorphism across loci, identified the most and least genetically distant variety pairs, and showed that SSR markers were sufficient to discriminate all tested genotypes, although additional primers were recommended for broader genome coverage.",
+    "methodology": "The research used molecular marker-based genotyping of 12 wheat (Triticum aestivum L.) varieties with 4 SSR (microsatellite) markers. Alleles were scored per locus, polymorphic information content and gene diversity were estimated, pairwise genetic distance was assessed among genotypes, and cluster analysis was performed to group varieties based on microsatellite allelic diversity.",
+    "statistical_analysis": {
+      "methods": [
+        "Polymorphic information content (PIC)",
+        "gene diversity",
+        "cluster analysis",
+        "genetic distance",
+        "correlation"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "simple sequence repeats (SSRs)",
+        "microsatellite markers",
+        "primers"
+      ]
+    },
+    "findings": [
+      "Across 4 SSR loci, 10 total alleles were detected, with 2 to 4 alleles per locus and an average of 2.5 alleles, indicating moderate polymorphism among the 12 wheat genotypes.",
+      "PIC values ranged from 0.2755 to 0.5411 (average 0.3839), while average gene diversity across loci was 0.4688, showing that the SSR markers had useful discriminatory power for varietal characterization.",
+      "Cluster analysis successfully separated the wheat genotypes into different groups; the highest genetic distance was observed between Gourab and Akbar and between Gourab and BAW-1064 (0.4697), while Balaka and Aghrani and Triticale and BAW-1036 were the most similar pairs."
+    ],
+    "research_gaps": [
+      "Only 4 SSR primers/loci were used, limiting genome coverage and reducing resolution for finer-scale diversity assessment.",
+      "The sample size was restricted to 12 genotypes, which may not capture the full diversity of Bangladeshi wheat breeding materials.",
+      "The study focused on molecular diversity only and did not link SSR-based variation to agronomic traits such as yield, disease resistance, heat tolerance, or grain quality."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop an SSR-based varietal authentication kit for wheat breeding programs and seed certification agencies to verify cultivar identity, detect varietal mix-ups, and support quality assurance in seed supply chains.",
+        "target_customers": "Public wheat breeding institutes, seed certification agencies, agricultural universities, private seed companies, and contract seed producers in Bangladesh",
+        "revenue_model": "Per-test kit sales, laboratory service fees, and annual procurement contracts with seed agencies and breeding programs",
+        "tech_stack_needed": "SSR primer panels, PCR reagents, DNA extraction kits, gel or capillary electrophoresis workflow, reference allele database, and reporting software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Build a wheat germplasm fingerprinting database that stores SSR profiles and genetic distance matrices for released varieties and breeding lines, enabling parent selection, duplication checks, and IP/variety protection support.",
+        "target_customers": "National agricultural research systems, plant breeders, seed companies, germplasm banks, and plant variety protection authorities",
+        "revenue_model": "Database subscription, data access licensing, and custom genetic analysis service contracts",
+        "tech_stack_needed": "Genotype database, web portal, allele scoring pipeline, bioinformatics storage, variety comparison tools, and secure user access controls",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer molecular breeding support services that use SSR diversity profiling to select genetically distant parents for crossing programs and to monitor genetic purity in advanced breeding lines.",
+        "target_customers": "Wheat breeding programs, private seed firms, donor-funded crop improvement projects, and agricultural research labs in South Asia",
+        "revenue_model": "Project-based consulting fees, retainer agreements, and fee-for-service genotyping packages",
+        "tech_stack_needed": "PCR-based SSR genotyping lab, trained molecular geneticists, breeding analytics workflows, and genetic distance/cluster analysis tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh Agricultural Research Institute and other public wheat breeding and varietal development programs",
+      "Private seed companies and certified seed producers needing varietal purity and identity verification",
+      "Agricultural universities, molecular genetics laboratories, and germplasm conservation centers managing wheat collections"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the SSR marker set and associated allele profiles into a commercial wheat variety identification and purity-testing service for breeders and seed certifiers. Expanding the primer panel and building a validated reference library of major Bangladeshi wheat varieties would enable a scalable diagnostic and data service offering.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because wheat is an important secondary staple crop and varietal purity, breeding efficiency, and adaptation to local stresses are critical for national food security. A local molecular fingerprinting service could strengthen seed regulation, reduce varietal misidentification, and improve the performance of Bangladesh’s wheat improvement programs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:22.883974+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2109215921",
+    "title": "Molecular Analysis of Hexaploid Wheat (Triticum aestivum L.) Cultivars by RAPD Markers",
+    "year": 1970,
+    "journal": "Plant Tissue Culture and Biotechnology",
+    "doi": "https://doi.org/10.3329/ptcb.v19i1.4915",
+    "citations": 3,
+    "authors": [
+      "Sevanthi Venkata Amitha Charu Rama Mitra",
+      "K. M. Nasiruddin",
+      "E. H. Chowdhury"
+    ],
+    "keywords": [
+      "RAPD",
+      "Biology",
+      "UPGMA",
+      "Dendrogram",
+      "Cultivar",
+      "Genetic diversity",
+      "Genetic distance",
+      "Genetic variation",
+      "Cluster (spacecraft)",
+      "Genetic divergence",
+      "Genetics",
+      "Botany",
+      "Gene",
+      "Population"
+    ],
+    "summary": "This study used RAPD DNA markers to assess genetic variation and relatedness among six hexaploid wheat cultivars: Kanchan, Sourav, Gourab, Shatabdi, Pavon, and BAW-1006. Of 12 random primers tested, 3 produced clear polymorphic bands, generating 23 markers in total, 14 of which were polymorphic. The results showed measurable genetic divergence among cultivars, with UPGMA clustering separating them into two main groups and identifying the closest pair as Sourav and Gourab.",
+    "methodology": "Genomic DNA from six wheat cultivars was amplified using RAPD assay with 12 decamer random primers to detect DNA polymorphism. Amplified bands were scored as markers, and cultivar-wise genetic variability was evaluated using proportion of polymorphic loci, gene diversity, coefficient of gene differentiation, gene flow, and Nei’s genetic distance. A UPGMA dendrogram was constructed to determine genetic relatedness and cluster structure among the cultivars.",
+    "statistical_analysis": {
+      "methods": [
+        "UPGMA",
+        "Nei’s genetic distance",
+        "gene diversity",
+        "coefficient of gene differentiation (Gst)",
+        "gene flow (Nm)",
+        "proportion of polymorphic loci"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "RAPD assay",
+        "decamer random primers",
+        "genomic DNA amplification",
+        "dendrogram"
+      ]
+    },
+    "findings": [
+      "Three of the 12 decamer primers produced distinctly polymorphic RAPD bands, yielding 23 total markers, of which 14 were polymorphic.",
+      "BAW-1006 showed the highest proportion of polymorphic loci (34.78%) and the highest gene diversity value (0.153), while Sourav showed the lowest gene diversity (0.098).",
+      "UPGMA clustering based on Nei’s genetic distance divided the six cultivars into two main clusters, with Sourav and Gourab being the most closely related pair at a genetic distance of 0.035."
+    ],
+    "research_gaps": [
+      "The analysis covered only six cultivars, limiting the breadth of inference for broader wheat breeding populations or national germplasm collections.",
+      "Only three useful polymorphic RAPD primers were obtained from 12 tested, suggesting limited marker coverage and lower genomic resolution than more advanced marker systems.",
+      "The study focused on molecular relatedness only and did not connect marker variation to agronomic traits such as yield, disease resistance, stress tolerance, or grain quality."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost wheat cultivar fingerprinting kit based on validated RAPD-derived marker panels for rapid identity verification of released cultivars and seed lots in breeding and seed distribution systems.",
+        "target_customers": "Public wheat breeding institutes, seed certification agencies, private seed companies, agricultural universities, and germplasm banks",
+        "revenue_model": "Per-kit product sale plus fee-based lab validation services",
+        "tech_stack_needed": "PCR setup, validated primer sets, DNA extraction consumables, gel electrophoresis workflow, reference banding database, standard operating protocols",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A cultivar genetic identity and diversity database service for wheat breeders that stores molecular fingerprints, cluster relationships, and parent-selection support for crossing programs.",
+        "target_customers": "National agricultural research systems, wheat breeders, seed companies, crop genetic resource centers",
+        "revenue_model": "Annual data subscription, institutional license, and custom diversity analysis contracts",
+        "tech_stack_needed": "Molecular marker database, web dashboard, cultivar metadata system, analysis pipeline for genetic distance and clustering, secure cloud hosting",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Marker-assisted varietal purity and breeding advisory service that uses molecular diversity profiling to help breeding programs select genetically distinct parents and verify cultivar integrity.",
+        "target_customers": "Government breeding stations, donor-funded crop improvement projects, private seed multipliers, seed regulators",
+        "revenue_model": "Project-based consulting fees, sample testing fees, and annual retainers",
+        "tech_stack_needed": "Molecular biology lab workflow, marker scoring expertise, clustering and distance analysis capability, reporting platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public-sector wheat breeding programs developing new cultivars for South Asian production systems",
+      "Seed certification and regulatory bodies needing varietal identity and purity verification",
+      "Private seed companies marketing wheat seed and requiring cultivar differentiation and quality assurance"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the RAPD-based cultivar discrimination approach into a standardized wheat varietal fingerprinting service or kit for seed purity testing and breeding support. This would require validating the most informative markers across a larger panel of locally important cultivars and building a reference identity database for routine commercial use.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because wheat breeding and seed system performance depend on accurate cultivar identification, maintenance of varietal purity, and selection of diverse parents suited to local agro-climatic stress conditions. A locally adapted molecular fingerprinting service could support Bangladesh agricultural research institutes, seed certification processes, and private seed suppliers working to improve wheat productivity and resilience.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:22.915087+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4296450957",
+    "title": "Assessment of Genetic Diversity of Bread Wheat Genotypes for Drought Tolerance Using Canopy Reflectance-Based Phenotyping and SSR Marker-Based Genotyping",
+    "year": 2022,
+    "journal": "Sustainability",
+    "doi": "https://doi.org/10.3390/su14169818",
+    "citations": 20,
+    "authors": [
+      "Mohammed Mohi-Ud-Din",
+      "Md. Alamgir Hossain",
+      "Md. Motiar Rohman",
+      "Md. Nesar Uddin",
+      "Md. Sabibul Haque",
+      "Eldessoky S. Dessoky",
+      "Mohammed Alqurashi",
+      "Salman Aloufi"
+    ],
+    "keywords": [
+      "Biology",
+      "Genetic diversity",
+      "Genotyping",
+      "Genotype",
+      "Drought tolerance",
+      "Allele",
+      "Locus (genetics)",
+      "Microsatellite",
+      "Phenotypic trait",
+      "Genetics",
+      "Canopy",
+      "Phenotype",
+      "Agronomy",
+      "Botany",
+      "Gene",
+      "Population"
+    ],
+    "summary": "This study evaluated drought tolerance and genetic diversity in 56 bread wheat genotypes by combining canopy reflectance-based phenotyping with SSR marker-based genotyping across irrigated and drought-stressed conditions over two growing seasons. The results showed that one phenotypic cluster had superior drought tolerance and yield stability, while SSR analysis revealed high polymorphism and substantial allelic diversity, supporting the use of integrated phenotyping-genotyping approaches for wheat drought-breeding programs.",
+    "methodology": "The researchers assessed 56 bread wheat genotypes using a combined phenotypic and molecular approach. Phenotyping involved canopy reflectance-based vegetation indices together with yield-related traits, with trait data averaged over two growing seasons under both irrigated and drought-stressed environments. Genotyping was conducted using 30 simple sequence repeat (SSR) markers, and the resulting phenotypic and molecular diversity patterns were compared using hierarchical clustering, unweighted neighbor-joining tree analysis, and model-based population structure comparison.",
+    "statistical_analysis": {
+      "methods": [
+        "hierarchical clustering",
+        "unweighted neighbor-joining tree",
+        "model-based populations",
+        "polymorphism information content"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "canopy reflectance-based phenotyping",
+        "vegetation indices",
+        "simple sequence repeat markers",
+        "SSR marker-based genotyping"
+      ]
+    },
+    "findings": [
+      "Hierarchical clustering separated the 56 wheat genotypes into three drought-tolerant groups, with cluster 1 showing the least phenotypic change under drought and the best yield stability.",
+      "SSR genotyping with 30 markers detected 458 alleles, averaging 18.32 alleles per locus, and revealed high marker informativeness with polymorphism information content values ranging from 0.434 to 0.932.",
+      "Phenotypic cluster 1 had the highest genetic diversity (0.879) and 47% unique alleles, while SSR-based clusters and model-based populations showed strong co-linearity (86.7%), indicating robust structure in the molecular data."
+    ],
+    "research_gaps": [
+      "The study demonstrates diversity assessment but does not validate whether the identified drought-tolerant genotypes consistently outperform across broader agroecological zones or more years.",
+      "The abstract does not report marker-trait association analysis linking specific SSR loci to drought-response or yield components, limiting direct use in marker-assisted selection.",
+      "Canopy reflectance phenotyping was shown to be useful, but operational details for field-scale deployment, sensor standardization, and cost-effectiveness were not provided."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "An integrated wheat breeding decision-support platform that combines canopy reflectance vegetation index phenotyping with SSR genotype profiles to rank breeding lines for drought tolerance and yield stability.",
+        "target_customers": "Public wheat breeding institutes, university crop genetics labs, CGIAR breeding programs, and private seed companies developing drought-tolerant wheat varieties",
+        "revenue_model": "Annual software subscription plus paid genotyping/phenotyping analysis packages",
+        "tech_stack_needed": "Field spectroradiometer or multispectral sensors, trait database, SSR genotyping workflow, clustering analytics, breeding dashboard, cloud storage",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A contract breeding analytics service that screens wheat germplasm for drought resilience using multi-season reflectance phenotyping and SSR diversity profiling.",
+        "target_customers": "Seed companies, agricultural research organizations, and government varietal development programs in drought-prone wheat-growing regions",
+        "revenue_model": "Per-project consulting fee and per-sample testing charges",
+        "tech_stack_needed": "Phenotyping protocols, SSR lab capability, data analysis pipeline, clustering and diversity interpretation expertise",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A breeder-oriented SSR marker kit focused on highly polymorphic wheat loci such as wmc177 and wms292 for rapid diversity screening of parental lines in drought-tolerance breeding.",
+        "target_customers": "Plant breeding labs, seed certification and germplasm centers, and agricultural biotechnology service providers",
+        "revenue_model": "Kit sales, reagent replenishment, and optional lab service contracts",
+        "tech_stack_needed": "Validated SSR primers, PCR reagents, fragment analysis workflow, interpretation manual, optional digital scoring software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "National and regional wheat breeding programs seeking drought-tolerant parental lines and selection tools",
+      "Private seed companies developing climate-resilient wheat varieties for water-limited environments",
+      "Agricultural research institutes and university genetics laboratories conducting germplasm characterization and marker-assisted breeding"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the combined canopy reflectance plus SSR workflow into a breeder-facing screening service or software platform that ranks wheat genotypes for drought tolerance and genetic diversity. This can then evolve into a standardized commercial package for varietal development programs, combining field phenotyping protocols, genotyping assays, and decision-support analytics.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because drought stress affects wheat production in water-limited and climate-vulnerable regions, creating demand for resilient varieties. A local breeding support service or marker-assisted selection tool could help Bangladeshi research institutes and seed companies accelerate development of wheat varieties suited to changing rainfall patterns and irrigation constraints.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:23.219056+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4225002590",
+    "title": "Screening of Different Fungicides in Controlling Wheat Blast in Bangladesh",
+    "year": 2022,
+    "journal": "Journal of Agroforestry and Environment",
+    "doi": "https://doi.org/10.55706/jae1404",
+    "citations": 0,
+    "authors": [
+      "J. Farthouse",
+      "M. A. Kashem",
+      "M. K. Hasan",
+      "M. I. Khalil",
+      "M. M. Haque",
+      "K. M. E. Nabi"
+    ],
+    "keywords": [
+      "Fungicide",
+      "Tebuconazole",
+      "Propiconazole",
+      "Hexaconazole",
+      "Azoxystrobin",
+      "Chlorothalonil",
+      "Biology",
+      "Iprodione",
+      "Blast disease",
+      "Carbendazim",
+      "Horticulture",
+      "Agronomy",
+      "Toxicology"
+    ],
+    "summary": "This study tested five commercially available fungicides under controlled pot conditions to identify effective preventive sprays against wheat blast caused by Magnaporthe oryzae pathotype Triticum in Bangladesh. Using the susceptible wheat variety BARI Gom 26, the researchers found that Nativo 75WG performed best, followed by Trooper 75 WP, and recommended two sprays at 10-day intervals at the pre-heading stage for better blast control.",
+    "methodology": "A controlled pot experiment was conducted using the wheat blast-susceptible variety BARI Gom 26 under a completely randomized design (CRD) with three replications. Plants were artificially inoculated at 52 days after sowing with a spore suspension from 7-day-old MoT cultures grown on oat meal agar at 25°C, and five fungicides were applied 48 hours after inoculation at the pre-heading stage. Disease incidence and severity were then scored seven times after the first appearance of symptoms to compare fungicide efficacy.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely Randomized Design (CRD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "oat meal agar",
+        "spore suspension inoculation"
+      ]
+    },
+    "findings": [
+      "Nativo 75WG (Tebuconazole 50% + Trifloxystrobin 25%) showed the best performance against wheat blast among the five tested fungicides.",
+      "Trooper 75 WP (Tricyclazole) was the second most effective treatment, providing lower disease incidence than the remaining three fungicides.",
+      "Nativo and Trooper reduced blast by 52.88% and 44.35%, respectively, leading to a practical recommendation of two sprays at 10-day intervals during the pre-heading stage."
+    ],
+    "research_gaps": [
+      "The study was conducted only under pot conditions, so field-level efficacy under Bangladesh's diverse agroecological and weather conditions remains unverified.",
+      "Only one susceptible variety, BARI Gom 26, was evaluated, limiting understanding of fungicide performance across different wheat genotypes.",
+      "The work focused on short-term disease suppression and did not assess yield response, residue risk, fungicide resistance development, or cost-effectiveness for farmers."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A wheat blast management spray package centered on Nativo- or triazole/strobilurin-based preventive application schedules, bundled with dosage guidance and stage-specific use instructions for wheat growers in blast-prone districts of Bangladesh.",
+        "target_customers": "Wheat farmers in blast-affected areas of Bangladesh, agricultural input dealers, and contract crop advisors",
+        "revenue_model": "Product sale through agro-input retail channels, distributor margins, and bundled advisory upsell",
+        "tech_stack_needed": "Registered fungicide formulations, printed or digital decision guides, field demonstration plots, agronomic extension support",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A disease-spray timing advisory app for wheat growers that recommends preventive fungicide windows at pre-heading stage and repeat intervals based on crop age, local weather, and blast risk.",
+        "target_customers": "Commercial wheat farmers, farmer cooperatives, agri-retail networks, and extension officers in Bangladesh",
+        "revenue_model": "Subscription from agribusinesses, freemium farmer access, sponsored input recommendations, and enterprise licensing",
+        "tech_stack_needed": "Mobile app, weather API integration, crop-stage tracking, blast risk rules engine, Bengali-language advisory interface",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A wheat blast control advisory service for seed companies, NGOs, and government extension programs that translates fungicide efficacy evidence into localized spray protocols and training packages.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs working with cereal farmers, wheat seed companies, and donor-funded agriculture projects",
+        "revenue_model": "Consulting fees, training contracts, and seasonal technical service retainers",
+        "tech_stack_needed": "Agronomy expertise, protocol manuals, training materials, field monitoring templates, demonstration trial support",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale wheat farmers in blast-prone districts of Bangladesh growing susceptible or moderately susceptible varieties",
+      "Agrochemical distributors and local input retailers supplying fungicides for cereal disease management",
+      "Public and NGO agricultural extension programs needing evidence-based wheat blast control recommendations"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to convert the efficacy results into a validated wheat blast spray protocol product, starting with larger field trials of Nativo and Trooper in blast-prone districts and then distributing a branded fungicide-plus-advisory package through agro-input dealers and extension networks. A parallel digital advisory tool could improve adoption by guiding farmers on pre-heading application timing and 10-day repeat sprays.",
+    "bangladesh_context": "Wheat blast is a major threat to Bangladesh's wheat production, especially where resistant varieties are limited, so fungicide-based management has immediate market relevance. Commercial opportunities are strongest in districts vulnerable to blast outbreaks, where growers, extension services, and input suppliers need practical and locally validated disease-control solutions.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:23.252294+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3019076772",
+    "title": "Screening for drought tolerance in wheat genotypes by morphological and SSR markers",
+    "year": 2020,
+    "journal": "Journal of Crop Science and Biotechnology",
+    "doi": "https://doi.org/10.1007/s12892-020-00036-7",
+    "citations": 59,
+    "authors": [
+      "M. S. Haque",
+      "Nihar Ranjan Saha",
+      "Muhammad Tariqul Islam",
+      "Muhammad Monirul Islam",
+      "Soo-Jeong Kwon",
+      "Swapan Kumar Roy",
+      "Sun-Hee Woo"
+    ],
+    "keywords": [
+      "Biology",
+      "Drought tolerance",
+      "Genotype",
+      "Plant physiology",
+      "Plant biochemistry",
+      "Genetics",
+      "Evolutionary biology",
+      "Botany",
+      "Gene"
+    ],
+    "summary": "This study likely aimed to identify drought-tolerant wheat genotypes by combining field- or pot-based morphological screening with SSR (simple sequence repeat) molecular markers. The core finding implied by the title is that some wheat genotypes showed superior drought tolerance traits and that SSR markers helped differentiate genetic variation associated with drought-response potential, improving selection efficiency for breeding.",
+    "methodology": "The research appears to have used comparative screening of multiple wheat genotypes under drought stress using morphological and likely physiological/biochemical observations, alongside molecular characterization with SSR markers. Based on the title and keywords, the design most likely included drought-stress evaluation of plant growth and agronomic traits, DNA extraction, PCR-based SSR amplification, and genotype comparison to identify drought-tolerant lines and marker-supported diversity patterns.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "SSR markers",
+        "PCR"
+      ]
+    },
+    "findings": [
+      "The study likely identified wheat genotypes with relatively stronger drought tolerance based on morphological performance under water-stress conditions.",
+      "SSR marker profiling likely revealed genetic polymorphism among the tested genotypes, enabling discrimination between drought-tolerant and susceptible materials.",
+      "Combining phenotypic screening with molecular markers likely provided a more reliable basis for selecting breeding parents than morphology alone."
+    ],
+    "research_gaps": [
+      "No abstract details are available on sample size, stress treatment intensity, or whether the screening was conducted in field versus controlled conditions, limiting interpretation of real-world robustness.",
+      "Morphological and SSR-based screening does not by itself confirm causative drought-tolerance genes or performance stability across multiple environments and seasons.",
+      "The study title does not indicate validation of marker-trait associations for marker-assisted selection in advanced breeding populations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A drought-tolerance wheat screening service that combines SSR genotyping and phenotypic scoring for public and private wheat breeding programs seeking faster identification of promising parental lines.",
+        "target_customers": "Wheat breeding institutes, seed companies, agricultural universities, and government crop research programs in South Asia",
+        "revenue_model": "Per-sample genotyping and screening fee; annual contract research agreements",
+        "tech_stack_needed": "DNA extraction workflow, PCR and fragment analysis setup, SSR marker panels, trait scoring database, breeding analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License drought-tolerant wheat lines or marker-informed breeding selections to seed companies for varietal development targeting water-scarce wheat-growing regions.",
+        "target_customers": "Regional seed companies, public seed corporations, and wheat variety developers",
+        "revenue_model": "Licensing fees, royalties on seed sales, co-development agreements",
+        "tech_stack_needed": "Elite germplasm, varietal evaluation pipelines, SSR-assisted selection protocols, seed multiplication infrastructure",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Marker-assisted breeding advisory service for drought resilience in wheat, helping breeding programs design screening pipelines and parental selection strategies.",
+        "target_customers": "National agricultural research systems, NGOs supporting climate-resilient agriculture, and private breeding firms",
+        "revenue_model": "Consulting fee, training package, project-based implementation contracts",
+        "tech_stack_needed": "Breeding decision-support tools, SSR marker expertise, drought screening protocols, laboratory SOPs, data management platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training modules for researchers and seed-sector professionals on drought phenotyping and SSR-based wheat genotype screening.",
+        "target_customers": "Agricultural universities, research institutes, extension agencies, and seed company technical staff",
+        "revenue_model": "Course fees, institutional training contracts, sponsored workshops",
+        "tech_stack_needed": "Training curriculum, demonstration plots or controlled stress facilities, PCR lab access, digital learning content",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public wheat breeding programs developing climate-resilient varieties for drought-prone regions",
+      "Private seed companies seeking drought-tolerant wheat parental lines and faster selection tools",
+      "Agricultural research institutes and universities needing genotyping and phenotyping services for cereal improvement"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the SSR-plus-phenotyping approach into a commercial breeding support service that screens wheat germplasm for drought tolerance and ranks candidate parent lines for crossing programs. If specific tolerant genotypes are validated across environments, they can progress into licensed varieties or proprietary seed products for drought-prone markets.",
+    "bangladesh_context": "This research is relevant to Bangladesh because wheat production faces increasing moisture stress, erratic rainfall, and climate variability, especially in drought-prone regions such as the northwest. Marker-assisted identification of drought-tolerant wheat lines could support Bangladesh's need for climate-resilient crop varieties, reduce yield instability, and strengthen domestic seed-sector competitiveness.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:23.702434+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4361005277",
+    "title": "Characterizing Agronomic and Shoot Morphological Diversity across 263 Wild Emmer Wheat Accessions",
+    "year": 2023,
+    "journal": "Agriculture",
+    "doi": "https://doi.org/10.3390/agriculture13040759",
+    "citations": 4,
+    "authors": [
+      "Shanjida Rahman",
+      "Shahidul Islam",
+      "Eviatar Nevo",
+      "Md Atik Us Saieed",
+      "Qier Liu",
+      "Rajeev K. Varshney",
+      "Wujun Ma"
+    ],
+    "keywords": [
+      "Biology",
+      "Heritability",
+      "Tiller (botany)",
+      "Abiotic component",
+      "Cultivar",
+      "Agronomy",
+      "Shoot",
+      "Diversity index",
+      "Genetic diversity",
+      "Population",
+      "Ecology",
+      "Species richness"
+    ],
+    "summary": "This study evaluated 263 wild emmer wheat accessions from Israel, Turkey, Lebanon, and Syria to quantify diversity in 19 agronomic and shoot morphological traits under field conditions in Western Australia. The researchers found broad phenotypic variation, high heritability for many traits, and meaningful trait associations linked to yield, indicating that wild emmer is a valuable genetic resource for improving bread and durum wheat.",
+    "methodology": "The research used comparative field-based phenotypic characterization of 263 wild emmer accessions across three trials in Western Australia. Researchers measured 19 agronomic and shoot morphological traits, grouped accessions by geographic origin into eight populations, and used diversity, correlation, principal component, and cluster analyses to assess variation, trait relationships, and accession grouping.",
+    "statistical_analysis": {
+      "methods": [
+        "Shannon’s diversity index",
+        "Correlation analysis",
+        "Principal component analysis (PCA)",
+        "Cluster analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The 263 wild emmer accessions showed large variation across 19 agronomic and shoot morphological traits, with an average phenotypic diversity (H’) of 0.91.",
+      "Most traits exhibited high heritability, with biomass per plant and yield per plant identified as especially promising traits for selection.",
+      "Yield was significantly positively correlated with tiller number, first leaf area, spike length, and biomass per plant, and cluster analysis grouped the accessions into five clusters while population comparisons showed notable differences in plant height, spike length, and flag leaf area."
+    ],
+    "research_gaps": [
+      "The study focused on phenotypic characterization and did not identify underlying genes, markers, or causal genomic regions controlling the observed agronomic and morphological variation.",
+      "Trials were conducted only in Western Australia, limiting understanding of genotype-by-environment performance across other wheat-growing environments, including South Asia.",
+      "Although promising accessions were identified, the work did not advance to breeding validation, crossing programs, or cultivar development to confirm transferability of favorable traits into elite wheat backgrounds."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "IP licensing",
+        "idea": "Develop and license pre-breeding germplasm packages from high-performing wild emmer accessions carrying favorable combinations of yield-related shoot traits for use in bread and durum wheat improvement programs.",
+        "target_customers": "Commercial wheat breeding companies, public wheat improvement institutes, and CGIAR-linked cereal breeding programs",
+        "revenue_model": "Germplasm licensing fees, milestone payments, and royalties on derived varieties",
+        "tech_stack_needed": "Field phenotyping pipelines, germplasm management system, breeding database, marker development platform, and multi-environment trial capability",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a curated trait-diversity decision-support database that ranks wild emmer accessions by agronomic and shoot morphology profiles for breeders seeking donor lines for tillering, biomass, spike traits, and adaptation breeding.",
+        "target_customers": "Plant breeders, university crop science labs, genebanks, and agricultural research organizations",
+        "revenue_model": "Subscription access, institutional licenses, and custom data analysis services",
+        "tech_stack_needed": "Cloud database, breeder-facing web interface, trait analytics engine, accession metadata management, and visualization dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer trait-based pre-breeding and donor-selection consulting for wheat improvement programs using wild emmer diversity to improve yield components and biomass under stress-prone environments.",
+        "target_customers": "National agricultural research systems, seed companies, donor-funded breeding projects, and cereal improvement consortia",
+        "revenue_model": "Consulting fees, breeding program contracts, and retainer-based advisory services",
+        "tech_stack_needed": "Phenotypic evaluation protocols, statistical analysis workflows, breeding decision frameworks, and germplasm screening capacity",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop stress-resilient wheat breeding lines or specialty cultivars derived from wild emmer accessions with superior shoot architecture and biomass traits for low-input or marginal environments.",
+        "target_customers": "Seed companies, dryland wheat farmers, government seed distribution agencies, and climate adaptation programs",
+        "revenue_model": "Seed sales, variety licensing, and public-private seed multiplication agreements",
+        "tech_stack_needed": "Crossing and backcrossing pipelines, seed multiplication, field validation network, trait selection protocols, and regulatory variety release support",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial bread and durum wheat breeding companies seeking novel donor germplasm for yield-component improvement",
+      "Public-sector cereal research institutes and universities conducting pre-breeding and trait introgression work",
+      "Seed companies and climate-resilient agriculture programs targeting low-input or stress-prone wheat production zones"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified high-performing wild emmer accessions into pre-breeding donor lines, then validate their yield-related traits in crossing programs with elite bread and durum wheat. Those validated lines can be licensed to breeding companies or released through public-private seed development partnerships.",
+    "bangladesh_context": "Although the accessions were evaluated outside Bangladesh, the identified diversity in yield-related shoot traits is relevant for Bangladesh's efforts to strengthen wheat productivity and resilience under heat, variable rainfall, and land constraints. Bangladesh's public breeding programs and seed sector could use such wild emmer-derived donor material to develop improved wheat varieties adapted to local agroecological conditions.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:24.426558+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3175131922",
+    "title": "Evaluation of the Tolerance Ability of Wheat Genotypes to Drought Stress: Dissection through Culm-Reserves Contribution and Grain Filling Physiology",
+    "year": 2021,
+    "journal": "Agronomy",
+    "doi": "https://doi.org/10.3390/agronomy11061252",
+    "citations": 27,
+    "authors": [
+      "Md. Amirul Islam",
+      "Rajib De",
+      "Md. Alamgir Hossain",
+      "Md. Sabibul Haque",
+      "Md. Nesar Uddin",
+      "Md. Solaiman Ali Fakir",
+      "Md. Abdul Kader",
+      "Eldessoky S. Dessoky",
+      "Attia O. Attia",
+      "Ehab I. El‐Hallous",
+      "Akbar Hossain"
+    ],
+    "keywords": [
+      "Agronomy",
+      "Anthesis",
+      "Irrigation",
+      "Grain yield",
+      "Cultivar",
+      "Dry matter",
+      "Biology",
+      "Drought stress"
+    ],
+    "summary": "This study evaluated how eight wheat cultivars tolerate drought imposed during grain filling, with a focus on whether grain yield is sustained by remobilizing culm reserves, especially water-soluble carbohydrates (WSCs), when current photosynthesis is limited. The results showed that drought shortened grain filling, accelerated leaf senescence, reduced dry matter production and grain yield, and lowered culm WSC accumulation and contribution to grains; among the tested cultivars, BARI Gom 24 performed best under water deficit.",
+    "methodology": "A controlled pot experiment was conducted with eight wheat cultivars in a pot house. Drought stress was imposed by restricting irrigation during the grain-filling period, with comparison against a control treatment. Tillers/plants were harvested at anthesis, milk-ripe stage, and maturity, and organ-wise dry weights of leaves, culm with sheath, spikes, and grains were measured. The study quantified grain filling behavior, dry matter changes, culm reserve accumulation and remobilization, and the contribution of culm water-soluble carbohydrates to grain yield under drought.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Drought stress reduced grain filling duration by 15-24% and grain yield by 11-34% across the wheat cultivars.",
+      "Water deficit induced early leaf senescence and lower total dry matter production, indicating reduced contribution of current assimilation to final grain yield during grain filling.",
+      "Drought reduced culm water-soluble carbohydrate accumulation and remobilization to grains; BARI Gom 24 showed the highest contribution of culm WSCs to grain yield under stress, while Kanchan showed the lowest, identifying BARI Gom 24 as the most drought-tolerant among the tested cultivars."
+    ],
+    "research_gaps": [
+      "The experiment was conducted in pots rather than multi-location field conditions, limiting validation of cultivar performance under real farm-level drought variability.",
+      "Only eight cultivars were evaluated, so the genetic basis and broader breeding relevance of culm-reserve remobilization traits remain insufficiently resolved.",
+      "The study identifies physiological differences in WSC accumulation and remobilization but does not link them to molecular markers, biochemical pathways, or breeding tools for rapid selection."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial multiplication and distribution of drought-tolerant wheat seed based on BARI Gom 24 positioning, targeted at farmers in water-scarce wheat-growing regions who need more stable grain yield under terminal drought.",
+        "target_customers": "Wheat farmers in drought-prone areas of Bangladesh, seed dealers, agricultural cooperatives, and public-private seed distribution networks",
+        "revenue_model": "Certified seed sales through retail dealers and institutional procurement; possible premium pricing for drought-tolerant seed",
+        "tech_stack_needed": "Seed production system, varietal quality control, agronomic performance data, extension materials, and distribution logistics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A drought-adaptive wheat agronomy advisory service that helps farmers optimize irrigation timing during grain filling and select cultivars with stronger culm-reserve remobilization under water stress.",
+        "target_customers": "Commercial wheat growers, NGO-led climate adaptation programs, agricultural extension agencies, and contract farming organizations",
+        "revenue_model": "Consulting fees, seasonal advisory contracts, and institutional service agreements",
+        "tech_stack_needed": "Field advisory protocols, cultivar recommendation engine, weather and irrigation scheduling data, mobile communication tools, and agronomy expertise",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A phenotyping toolkit or screening service for breeders to evaluate wheat lines for culm WSC accumulation, remobilization efficiency, and grain filling resilience under terminal drought.",
+        "target_customers": "Wheat breeding programs, agricultural universities, crop research institutes, and private seed companies",
+        "revenue_model": "Per-sample testing fees, breeding support contracts, and lab service agreements",
+        "tech_stack_needed": "Standardized drought screening protocol, laboratory assays for WSC measurement, dry matter analysis workflow, controlled growth facilities, and data management system",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale wheat farmers in drought-prone and irrigation-constrained regions",
+      "Public and private seed companies seeking marketable drought-tolerant wheat varieties",
+      "Agricultural research institutes, wheat breeders, and extension services focused on climate-resilient cereal production"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to translate the identified drought-tolerant cultivar advantage of BARI Gom 24 into a certified seed product bundled with irrigation and grain-filling-stage management guidance for drought-prone wheat areas. A parallel product pathway is to convert the culm-WSC remobilization trait into a breeder screening service for selecting superior drought-resilient wheat lines.",
+    "bangladesh_context": "The findings are highly relevant to Bangladesh, where wheat production can be constrained by terminal drought and irrigation limitations, especially in northwestern and water-stressed zones. A cultivar such as BARI Gom 24 with better grain filling performance under water deficit aligns with Bangladesh's need for climate-resilient cereal varieties and stronger seed system dissemination.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:24.426723+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4236066291",
+    "title": "Determining an effective and economic fungicide spray schedule for reducing blast of wheat",
+    "year": 2021,
+    "journal": "International Journal of Agricultural Research Innovation and Technology",
+    "doi": "https://doi.org/10.3329/ijarit.v11i1.54461",
+    "citations": 9,
+    "authors": [
+      "M. Kabir",
+      "FS Tisha",
+      "HR Nayan",
+      "MA Islam",
+      "MA Kashem",
+      "MI Uddin",
+      "Md. Rafiqul Islam",
+      "MB Meah"
+    ],
+    "keywords": [
+      "Fungicide",
+      "Propiconazole",
+      "Tebuconazole",
+      "Horticulture",
+      "Biology",
+      "Agronomy",
+      "Spore",
+      "Botany"
+    ],
+    "summary": "This study evaluated fungicide spray schedules to identify an effective and economical way to control wheat blast in Bangladesh, where resistant wheat varieties were not available. Across two cropping seasons, a three-spray schedule spanning booting, pre-heading, and heading showed that a mixture involving tebuconazole, tricyclazole, and pyraclostrobin delivered the strongest control, reducing blast by 97% with a benefit-cost ratio of 1.45.",
+    "methodology": "Field-based fungicide efficacy trials were conducted over two consecutive cropping seasons (2018-2019 and 2019-2020) using the blast-susceptible wheat cultivar BARI Gom 26. Plants were artificially inoculated at the pre-heading stage (52 days old) with Magnaporthe oryzae pathotype Triticum spores at 10^7 spores ml-1. Ten fungicides were tested, with applications made both prophylactically before inoculation and curatively after symptom appearance, in three sprays at 7-day intervals covering booting, pre-heading, and heading stages. Disease incidence, severity, blast reduction, and economic performance were compared across treatments.",
+    "statistical_analysis": {
+      "methods": [
+        "Benefit-cost ratio (BCR)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The combination of Filia (tricyclazole 40% + propiconazole 12.5%) and Seltima (pyraclostrobin 10%) produced the lowest blast incidence and severity, at 1.23% and 3.33%, respectively, compared with untreated plants.",
+      "A fungicide cocktail involving tebuconazole, tricyclazole, and pyraclostrobin achieved about 97% blast reduction and was more effective than single-compound applications.",
+      "The optimized three-spray schedule at booting, pre-heading, and heading was economically favorable, with a reported benefit-cost ratio of 1.45."
+    ],
+    "research_gaps": [
+      "The abstract does not report plot layout, replication, or detailed statistical testing, limiting confidence in the robustness of treatment comparisons.",
+      "Results are based on a single susceptible cultivar (BARI Gom 26), so performance across diverse wheat genotypes and resistance backgrounds remains unclear.",
+      "The study focuses on short-term efficacy over two seasons and does not address fungicide resistance risk, residue considerations, or region-specific performance under different agroecological conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercialize a pre-formulated wheat blast management spray package combining compatible triazole, strobilurin, and tricyclazole-based products with a stage-specific application protocol for wheat growers in Bangladesh. The value proposition is higher disease control and better return on fungicide spending versus ad hoc single-product spraying.",
+        "target_customers": "Wheat farmers in blast-prone districts of Bangladesh, agricultural input dealers, contract growers, and seed-to-grain production farms",
+        "revenue_model": "Product sale through agro-dealer networks, bundled seasonal spray kits, and margin-sharing with distributors",
+        "tech_stack_needed": "Fungicide formulation and compatibility testing, packaging, field protocol labeling, extension materials, and dealer distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer agronomic advisory services that translate the research into district-specific wheat blast spray schedules, including timing guidance for booting, pre-heading, and heading stages and fungicide rotation plans.",
+        "target_customers": "Commercial wheat farms, farmer cooperatives, NGOs running crop support programs, and agricultural extension agencies",
+        "revenue_model": "Consulting fees, seasonal service contracts, and institutional training packages",
+        "tech_stack_needed": "Agronomy expertise, disease scouting protocols, farmer training content, and optional digital advisory platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Develop a mobile decision-support app for wheat blast management that reminds farmers of optimal spray windows and recommends validated fungicide combinations based on crop stage and disease observations.",
+        "target_customers": "Smallholder and medium-scale wheat farmers in Bangladesh, extension officers, and input retailers",
+        "revenue_model": "Freemium advisory model, subscription from agribusiness partners, lead generation for agro-input sales, and sponsored product listings",
+        "tech_stack_needed": "Mobile app, crop-stage calendar engine, localized weather integration, advisory database, Bengali language interface, and notification system",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Blast-prone wheat farmers in Bangladesh cultivating susceptible varieties such as BARI Gom 26 or similar cultivars",
+      "Agrochemical companies and local input distributors seeking validated wheat blast control programs for the Bangladesh market",
+      "Government and NGO agricultural extension programs supporting disease management and wheat productivity improvement"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest route to market is to convert the validated three-stage spray schedule into a branded fungicide program or seasonal spray kit for wheat blast-prone regions, supported by extension training and dealer-led farmer demonstrations. A complementary mobile advisory tool can increase adoption by helping farmers apply the right combination at booting, pre-heading, and heading.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because wheat blast is a major barrier to expanding domestic wheat production, especially where resistant varieties are lacking. A cost-effective spray schedule fits Bangladesh's input-constrained farming systems and could be deployed through existing agricultural extension and agro-dealer networks.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:24.429291+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2954440581",
+    "title": "Characterization of blast resistance related protein domains in wheat for molecular marker development",
+    "year": 2019,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v17i2.41939",
+    "citations": 0,
+    "authors": [
+      "M. Thoihidul Islam",
+      "Mohammad Rashid Arif",
+      "Arif Hasan Khan Robin"
+    ],
+    "keywords": [
+      "Biology",
+      "Genetics",
+      "Leucine-rich repeat",
+      "Plant disease resistance",
+      "Indel",
+      "Single-nucleotide polymorphism",
+      "Gene",
+      "Protein domain",
+      "Genotype"
+    ],
+    "summary": "This study aimed to identify wheat blast resistance-related protein domains and use them to develop molecular markers for distinguishing wheat genotypes resistant to Magnaporthe oryzae. Using genome browsing, in silico sequence analysis, phylogenetic comparison, and marker design, the authors found several candidate resistance-related accessions across multiple chromosomes, but the 19 markers tested could not reliably separate resistant from susceptible genotypes.",
+    "methodology": "The research used genome browse analysis to locate candidate blast resistance genes across wheat chromosomes, followed by in silico analysis of 50 accessions encoding nucleotide-binding site leucine-rich repeat (NBS-LRR), leucine-rich repeat (LRR), pathogenesis-related, and resistance protein domains selected from prior resistance reports. Phylogenetic tree analysis was conducted to compare putative resistance accessions with known resistant sources such as the Brazilian cultivar Thatcher and the rice blast resistance gene Pita. Based on these candidate sequences, 18 microsatellite markers were designed from putative NBS-LRR protein-encoding accessions and evaluated together with the Piz3 marker for their ability to distinguish resistant and susceptible wheat genotypes through banding pattern differences.",
+    "statistical_analysis": {
+      "methods": [
+        "phylogenetic tree analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "genome browse analysis",
+        "in silico analysis",
+        "microsatellite markers",
+        "Piz3 marker",
+        "InDel",
+        "SNP"
+      ]
+    },
+    "findings": [
+      "Candidate wheat blast resistance genes were inferred to be distributed across several different chromosomes based on genome browse analysis.",
+      "An NBS-LRR accession, JP957107.1, showed 67% similarity to a disease resistance protein domain accession from the Brazilian resistant cultivar Thatcher, while the rice blast resistance gene Pita showed 72% similarity with 18 pathogenesis protein domain-encoding accessions.",
+      "Nineteen tested markers, including 18 newly designed microsatellite markers and the Piz3 marker, failed to clearly differentiate resistant and susceptible wheat genotypes, although banding differences suggested possible InDel or SNP variation."
+    ],
+    "research_gaps": [
+      "The developed markers were not sufficiently diagnostic to separate resistant and susceptible wheat genotypes, limiting immediate breeding utility.",
+      "The observed diffused versus conspicuous bands were only suggestive of InDel or SNP variation, and these sequence polymorphisms were not validated.",
+      "Additional marker development is needed from broader resistance-related gene classes, including new NBS-LRR, pathogenesis-related, coiled-coil (CC), and translocated intimin receptor (TIR) accessions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A wheat blast molecular marker discovery and validation kit that helps breeding programs screen candidate resistance loci and convert putative markers into validated breeder-friendly assays.",
+        "target_customers": "Public wheat breeding institutes, agricultural universities, CGIAR-linked breeding programs, and seed companies working on blast-prone wheat varieties",
+        "revenue_model": "Kit sales plus fee-for-service marker validation and custom assay development",
+        "tech_stack_needed": "Sequence database of resistance genes, primer design pipeline, PCR or genotyping assay platform, bioinformatics workflow for SNP/InDel validation, reference resistant and susceptible germplasm panels",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A curated resistance-gene intelligence database for wheat blast that maps NBS-LRR, LRR, pathogenesis-related, CC, and TIR candidate loci to chromosomes and links them to marker performance and cultivar resistance evidence.",
+        "target_customers": "Wheat breeders, crop genetics labs, agricultural biotech firms, and national crop research systems",
+        "revenue_model": "Annual subscription, institutional license, and custom data reports",
+        "tech_stack_needed": "Genomic database infrastructure, sequence alignment tools, phylogenetic analysis workflow, web dashboard, searchable marker-performance metadata",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensable validated SNP/InDel markers for wheat blast resistance that can be incorporated into marker-assisted selection pipelines for elite variety development in South Asia.",
+        "target_customers": "Seed companies, varietal development programs, and agricultural biotechnology firms focused on wheat improvement",
+        "revenue_model": "Licensing fees, royalties on commercial breeding use, and assay deployment contracts",
+        "tech_stack_needed": "Fine-mapped resistance loci, validated SNP/InDel assays, genotyping platform integration, protected marker panel IP, multi-location phenotype validation dataset",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Wheat breeding programs in blast-prone regions seeking marker-assisted selection tools for resistant cultivar development",
+      "Seed companies developing and commercializing improved wheat varieties for South Asian markets",
+      "Agricultural research institutes and university genomics labs requiring curated resistance-gene and marker datasets for disease resistance studies"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the candidate resistance-related accessions identified here into validated SNP and InDel assays using resistant and susceptible wheat panels, then package the best-performing markers into a breeder-ready screening kit or service. Commercial value will come from reducing time and cost in selecting blast-resistant lines for variety development.",
+    "bangladesh_context": "Wheat blast is a major threat to Bangladesh, where rapid identification of resistant wheat lines is crucial for national food security and for breeding programs serving blast-affected districts. Marker-based resistance screening would fit well with Bangladesh's public agricultural research and seed system by accelerating release of locally adapted blast-resistant varieties.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:24.480115+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2026371163",
+    "title": "Effect of Seed Category as Affected by Bipolaris sorokiniana on the Germination of Wheat Seeds",
+    "year": 2012,
+    "journal": "Journal of Environmental Science and Natural Resources",
+    "doi": "https://doi.org/10.3329/jesnr.v5i1.11563",
+    "citations": 2,
+    "authors": [
+      "Afroza Sultana",
+      "AQMB Rashid"
+    ],
+    "keywords": [
+      "Bipolaris",
+      "Germination",
+      "Sowing",
+      "Biology",
+      "Agronomy",
+      "Seed testing",
+      "Horticulture"
+    ],
+    "summary": "This study evaluated how visually distinct wheat seed categories—healthy-looking, blackpointed, and shriveled—differ in infection by Bipolaris sorokiniana and how that infection affects germination under laboratory conditions. Shriveled seeds had the highest pathogen prevalence and the greatest germination failure, followed by blackpointed seeds, indicating that visibly damaged seed lots should be rejected and only healthy-looking seeds should be considered for sowing after seed health testing and treatment.",
+    "methodology": "An in-vitro laboratory experiment was conducted at the Seed Pathology Center, Bangladesh Agricultural University, Mymensingh during 2010-11. Wheat seeds were classified into three visual categories—healthy-looking, blackpointed, and shriveled—and assessed for association with Bipolaris sorokiniana and resulting germination failure, essentially a seed pathology and germination screening study based on categorical seed sorting and laboratory germination assessment.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "in-vitro experiment",
+        "seed health test",
+        "seed treatment"
+      ]
+    },
+    "findings": [
+      "Bipolaris sorokiniana prevalence was highest in shriveled wheat seeds (65%), compared with blackpointed seeds (42%) and healthy-looking seeds (30%).",
+      "Germination failure was greatest in shriveled seeds (87%), followed by blackpointed seeds (35%) and healthy-looking seeds (24%).",
+      "Visual seed category is a practical indicator of disease risk, and shriveled and blackpointed seeds should be rejected from sowing lots unless rigorous seed health management is applied."
+    ],
+    "research_gaps": [
+      "The study was conducted only under in-vitro laboratory conditions, so field-level effects on emergence, plant vigor, and yield were not validated.",
+      "No seed treatment compounds, dosages, or comparative control strategies were tested to determine how infected but visually healthy seeds could be salvaged.",
+      "The work did not report varietal differences, sample size, or statistical significance testing, limiting generalization across wheat genotypes and production environments."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid wheat seed health screening kit and service for detecting Bipolaris sorokiniana risk in farmer-saved and trader-supplied seed lots using visual grading plus low-cost pathology screening.",
+        "target_customers": "Wheat seed producers, local seed dealers, agricultural input retailers, farmer cooperatives, and public seed certification bodies in Bangladesh",
+        "revenue_model": "Per-test kit sales, laboratory testing fees, and bulk institutional procurement contracts",
+        "tech_stack_needed": "Seed sampling tools, visual grading protocol, low-cost pathogen detection workflow, germination assay materials, reporting software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified training and extension program teaching seed graders, dealers, and farmers how to identify shriveled and blackpointed wheat seeds, perform basic seed health checks, and apply proper seed treatment before sowing.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, seed companies, rural agro-dealers, and wheat-growing farmer groups",
+        "revenue_model": "Training fees, institutional contracts, donor-funded extension packages, and certification charges",
+        "tech_stack_needed": "Training curriculum, image-based reference materials, mobile learning content, demonstration kits for seed pathology and treatment",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A bundled pre-sowing wheat seed sanitation product combining seed grading guidance with recommended seed treatment inputs specifically marketed for reducing germination loss from Bipolaris-associated seed infection.",
+        "target_customers": "Commercial wheat growers, contract seed multipliers, and agro-input distributors in major wheat zones",
+        "revenue_model": "Product sales through agro-dealer networks and bundled seed treatment packages",
+        "tech_stack_needed": "Seed treatment formulation, packaging, application instructions, quality assurance testing, dealer distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A digital seed lot quality management platform for seed companies and certification agencies to log visual seed categories, germination outcomes, and pathogen screening results for batch-level acceptance or rejection decisions.",
+        "target_customers": "Seed companies, seed certification agencies, agricultural research stations, and institutional seed storage facilities",
+        "revenue_model": "Subscription licensing, enterprise deployment fees, and support contracts",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile inspection interface, batch traceability module, analytics and reporting tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Wheat seed producers and certified seed companies needing batch-level quality screening before sale",
+      "Smallholder and medium-scale wheat farmers in Bangladesh using saved seed or purchasing seed from informal markets",
+      "Government and university seed pathology laboratories, seed certification agencies, and agricultural extension organizations"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to turn the visual seed-category findings into a standardized seed screening and rejection protocol, then commercialize it as a low-cost diagnostic and advisory service for wheat seed lots. This can be bundled with seed treatment recommendations and lab verification to reduce poor germination and improve stand establishment for growers.",
+    "bangladesh_context": "The study is highly relevant to Bangladesh because it was conducted at Bangladesh Agricultural University and addresses seed-borne disease risk in wheat, a crop where poor seed quality directly reduces field establishment. A practical seed health screening and treatment service could fit Bangladesh's seed system by supporting extension agencies, seed dealers, and farmers in separating unsafe seed lots before sowing.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:24.509954+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4389991686",
+    "title": "Identifying and Characterizing Candidate Genes Contributing to a Grain Yield QTL in Wheat",
+    "year": 2023,
+    "journal": "Plants",
+    "doi": "https://doi.org/10.3390/plants13010026",
+    "citations": 2,
+    "authors": [
+      "Md Atik Us Saieed",
+      "Yun Zhao",
+      "Shahidul Islam",
+      "Wujun Ma"
+    ],
+    "keywords": [
+      "Biology",
+      "Gene",
+      "Genetics",
+      "Candidate gene",
+      "Quantitative trait locus",
+      "Doubled haploidy",
+      "Genome",
+      "Population"
+    ],
+    "summary": "This study aimed to identify the specific genes underlying a wheat grain-yield quantitative trait locus (QTL) in a doubled haploid Westonia × Kauz population. Using genome annotation, bioinformatics screening, sequencing, and qPCR expression analysis, the researchers narrowed the QTL to two likely contributing genes: a ferredoxin-like protein gene and a tetratricopeptide-repeat (TPR) protein gene, both of which showed polymorphisms and higher expression in high-yielding lines.",
+    "methodology": "The research used a QTL-to-gene discovery approach in a doubled haploid wheat population derived from Westonia × Kauz. The target QTL interval was defined on the IWGSC whole-genome sequence using flanking 90K SNP markers across a 20 Mbp region. Candidate genes within the interval were identified through IWGSC gene annotation, followed by bioinformatic analyses including functional annotation, gene ontology investigation, pathway exploration, and gene network analysis using publicly available gene expression datasets. Four shortlisted genes were then fully sequenced in the parental cultivars, and polymorphic genes were further evaluated by qPCR-based gene expression analysis in high-yielding and low-yielding doubled haploid lines and parents.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "IWGSC whole-genome sequence",
+        "90K SNP markers",
+        "qPCR"
+      ]
+    },
+    "findings": [
+      "The grain-yield QTL region spanned approximately 20 Mbp and contained 16 high-confidence genes and 41 low-confidence genes based on IWGSC annotation.",
+      "Bioinformatic prioritization shortlisted four candidate genes, but complete sequencing showed that only the ferredoxin-like protein gene and the tetratricopeptide-repeat (TPR) protein gene were polymorphic between Westonia and Kauz.",
+      "Both candidate genes contained exon SNPs, including one amino-acid-changing SNP, and both were more highly expressed in high-yielding doubled haploid lines and in Westonia than in low-yielding lines and the alternate parent, supporting their role in the yield QTL."
+    ],
+    "research_gaps": [
+      "The study identified candidate contributing genes but did not report functional validation through transgenic, gene-editing, or knock-out/overexpression experiments to prove causality.",
+      "The QTL interval remained relatively broad at 20 Mbp, leaving open the possibility of additional linked regulatory elements or genes influencing grain yield.",
+      "Expression evidence was based on qPCR in selected lines, but the abstract does not indicate multilocation, multiseason, or broader germplasm validation of the markers and gene effects."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "Develop SNP-based molecular marker assays targeting the polymorphisms in the ferredoxin-like protein and TPR genes for marker-assisted selection of high-yield wheat lines in breeding programs.",
+        "target_customers": "Wheat breeding companies, public wheat improvement institutes, national agricultural research systems, and university breeding labs",
+        "revenue_model": "Per-kit product sale, contract genotyping service, and annual licensing of validated breeder markers",
+        "tech_stack_needed": "Allele-specific SNP assay design, PCR/qPCR or KASP-style genotyping workflow, reference sequence database, breeding data management platform",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Create a breeder decision-support service that integrates QTL interval annotation, candidate gene prioritization, expression evidence, and marker data to accelerate wheat trait introgression pipelines.",
+        "target_customers": "Commercial seed companies, CGIAR-linked crop improvement programs, cereal breeding consultancies",
+        "revenue_model": "Subscription, enterprise data license, and custom analytics contracts",
+        "tech_stack_needed": "Genomic database, bioinformatics pipelines, candidate gene scoring engine, web dashboard, secure breeding data integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License validated trait-linked markers or gene-based selection IP associated with the yield QTL for use in elite wheat breeding and seed product development.",
+        "target_customers": "Seed companies developing high-yield wheat cultivars for drought-prone and yield-focused markets",
+        "revenue_model": "Upfront licensing fee, milestone payments, and royalty on commercial seed sales",
+        "tech_stack_needed": "Marker validation datasets, freedom-to-operate review, IP protection strategy, breeding validation across germplasm backgrounds",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial wheat seed companies seeking faster marker-assisted breeding for grain yield improvement",
+      "Public-sector wheat breeding programs and agricultural research institutes working on high-yield cultivar development",
+      "Genotyping and agricultural biotechnology service providers offering molecular breeding support to cereal breeders"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the identified exon SNPs in the ferredoxin-like and TPR genes into breeder-friendly diagnostic markers and validate them across diverse wheat germplasm and environments. Once trait-marker robustness is confirmed, the markers can be sold as genotyping kits or integrated into marker-assisted selection services for wheat breeding programs.",
+    "bangladesh_context": "Although the paper is on wheat rather than fisheries, it is relevant to Bangladesh's broader agri-food security agenda because higher-yield wheat varieties can reduce import dependence and strengthen climate-resilient cereal production. Bangladesh agricultural research institutes and seed companies could use such gene-based markers to accelerate locally adapted wheat breeding for heat- and yield-stressed environments.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:24.544301+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3005511292",
+    "title": "Morpho-molecular screening of wheat genotypes for heat tolerance",
+    "year": 2020,
+    "journal": "AFRICAN JOURNAL OF BIOTECHNOLOGY",
+    "doi": "https://doi.org/10.5897/ajb2019.17017",
+    "citations": 7,
+    "authors": [
+      "Ranjan Saha Nihar",
+      "Islam Md. Tariqul",
+      "Monirul Islam Md.",
+      "Shahidul Haque Muhammad"
+    ],
+    "keywords": [
+      "Morpho",
+      "Genotype",
+      "Biology",
+      "Agronomy",
+      "Botany",
+      "Genetics",
+      "Gene"
+    ],
+    "summary": "This study evaluated wheat genotypes commonly cultivated in Bangladesh to identify heat-tolerant lines using both morpho-physiological traits and molecular markers. Heat stress imposed after anthesis reduced yield-related traits across all tested genotypes, but BARI gom-29, BARI gom-30, and BARI gom-28 showed superior tolerance, while SSR marker analysis supported the genetic distinctiveness of tolerant materials and highlighted BARI gom-29, BARI gom-30, and BARI gom-22 as promising candidates for heat-prone regions.",
+    "methodology": "The research combined a controlled pot experiment and molecular screening. Ten locally cultivated wheat genotypes were exposed to post-anthesis heat stress in a plant growth chamber at 35°C and 70% relative humidity for 3 days beginning 5 days after anthesis, and their yield-contributing morpho-physiological responses were assessed using heat susceptibility index and tolerance efficiency. In parallel, 26 wheat genotypes were genotyped using seven linked SSR markers to assess allelic diversity, polymorphism, genetic similarity, and cluster relationships among genotypes.",
+    "statistical_analysis": {
+      "methods": [
+        "heat susceptibility index",
+        "tolerance efficiency",
+        "polymorphism information content (PIC)",
+        "Nei's gene diversity",
+        "similarity indices",
+        "unweighted pair group method with arithmetic mean (UPGMA)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "plant growth chamber",
+        "SSR markers"
+      ]
+    },
+    "findings": [
+      "Heat stress applied after anthesis reduced all yield-contributing characters and caused an overall decline in grain yield across tested wheat genotypes.",
+      "BARI gom-29, BARI gom-30, and BARI gom-28 were identified as heat tolerant based on susceptibility index and tolerance efficiency, whereas Shatabdi, BARI gom-23, BARI gom-26, and BARI gom-24 were heat susceptible.",
+      "Seven linked SSR markers produced 44 alleles among 26 genotypes, with high polymorphism (PIC 0.68) and gene diversity (0.72), and UPGMA clustering grouped tolerant genotypes BARI gom-29 and BARI gom-30 with moderately tolerant BARI gom-22 in the same cluster."
+    ],
+    "research_gaps": [
+      "The controlled pot experiment used only ten genotypes for phenotypic heat-stress validation, limiting field-level generalizability across Bangladesh's diverse agro-ecological zones.",
+      "Heat treatment was short-term and imposed under chamber conditions, so the study does not establish performance under natural, multi-stress field environments where heat may interact with drought or soil constraints.",
+      "The molecular screening used only seven linked SSR markers, which is useful for diversity assessment but insufficient for fine-mapping causal loci or enabling high-resolution marker-assisted selection pipelines."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial seed multiplication and regional marketing of heat-tolerant wheat varieties such as BARI gom-29 and BARI gom-30 for farmers in Bangladesh's north-western heat-prone wheat belt, emphasizing yield stability under terminal heat stress.",
+        "target_customers": "Wheat farmers in Rajshahi, Rangpur, Dinajpur, and other north-western districts of Bangladesh; seed dealers; contract growers; agricultural cooperatives",
+        "revenue_model": "Certified seed sales through distributor networks and seasonal bulk supply contracts",
+        "tech_stack_needed": "Seed production and certification system, varietal purity testing, demonstration plots, agronomic advisory materials, distribution logistics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A wheat heat-tolerance screening service using SSR marker panels plus controlled chamber phenotyping for breeders and public research institutes to rapidly identify promising parent lines.",
+        "target_customers": "Wheat breeding programs, agricultural universities, public crop research institutes, private seed companies in South Asia",
+        "revenue_model": "Per-sample testing fees, breeding support contracts, and institutional service agreements",
+        "tech_stack_needed": "Molecular genotyping lab, SSR assay workflow, growth chamber infrastructure, data analysis pipeline for PIC/diversity/cluster outputs",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Climate-resilient wheat varietal deployment advisory for NGOs, government extension programs, and seed companies, using genotype-specific heat tolerance evidence to match varieties to heat-vulnerable districts.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs working on climate adaptation, seed companies, development agencies funding resilient agriculture",
+        "revenue_model": "Consulting retainers, project-based advisory fees, and training contracts",
+        "tech_stack_needed": "Variety performance database, district-level climate risk maps, agronomic decision-support templates, training modules",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Heat-prone wheat farmers in north-western Bangladesh seeking varieties with better grain retention under terminal heat stress",
+      "Public and private wheat breeders needing validated tolerant parent materials and marker-assisted screening support",
+      "Seed companies and agricultural input distributors looking to expand climate-resilient wheat seed portfolios in Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to multiply and certify the best-performing heat-tolerant varieties, especially BARI gom-29 and BARI gom-30, and commercialize them through seed distribution channels in north-western Bangladesh. A parallel higher-value pathway is to convert the SSR-based screening approach into a breeder service for rapid identification and promotion of heat-tolerant wheat lines.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because terminal heat stress is a major constraint to wheat productivity, especially in the north-western region where wheat is widely grown. Commercializing heat-tolerant varieties can improve domestic wheat output, support climate adaptation, and align with Bangladesh's need for resilient cereal production under rising temperatures.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:25.433275+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2533752071",
+    "title": "MORPHO-PHYSIOLOGICAL AND BIOCHEMICAL TRAIT BASED SELECTION OF WHEAT GENOTYPES FOR DROUGHT TOLERANCE",
+    "year": 2015,
+    "journal": "Bangladesh Journal of Plant Breeding and Genetics",
+    "doi": "https://doi.org/10.3329/bjpbg.v28i2.29961",
+    "citations": 1,
+    "authors": [
+      "Sharif-Ar Raffi",
+      "M Asaduzzaman"
+    ],
+    "keywords": [
+      "Drought tolerance",
+      "Biology",
+      "Agronomy",
+      "Abiotic stress",
+      "Abiotic component",
+      "Plant breeding",
+      "Gene"
+    ],
+    "summary": "This study evaluated ten local and exotic wheat genotypes under well-watered and drought conditions to identify useful morpho-physiological and biochemical traits associated with drought tolerance in Bangladesh. The researchers found that different genotypes expressed different drought-tolerance mechanisms, indicating that multiple trait-based donor lines can be used as genetic sources for breeding improved drought-tolerant wheat varieties.",
+    "methodology": "A controlled net-house experiment was conducted at the Field Laboratory of the Department of Genetics and Plant Breeding, Bangladesh Agricultural University, Mymensingh. Ten wheat genotypes, including locally cultivated and exotic materials, were grown under two soil moisture regimes: control at 100% field capacity and drought at 30% field capacity. The trial used seven replications in a randomized complete block design (RCBD). Genotypes were evaluated using morpho-physiological and biochemical drought-related traits, including earliness, grain weight, spike and grain number, proline biosynthesis, leaf chlorophyll content, relative water content, membrane thermostability, and stress tolerance index.",
+    "statistical_analysis": {
+      "methods": [
+        "RCBD"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "net house",
+        "field capacity"
+      ]
+    },
+    "findings": [
+      "Substantial trait-based variation for drought tolerance was identified among the ten wheat genotypes under 30% field capacity stress.",
+      "Specific genotypes were associated with distinct drought-adaptive traits: Berkut for earliness and enhanced proline biosynthesis, Shatabdi for grain weight, BARI Gom 26 for spike and grain number, Sokoll for maintaining leaf chlorophyll content and relative water content, and Sakha8, Gaurav, Sonalika, and Shatabdi for membrane thermostability.",
+      "The screened genotypes represent useful donor parents or gene sources for future wheat breeding programs targeting drought-prone environments in Bangladesh."
+    ],
+    "research_gaps": [
+      "The abstract does not report grain yield performance across environments, so the field-level agronomic value of the identified trait donors remains uncertain.",
+      "The study was conducted in a net-house under controlled moisture treatments, limiting direct inference to farmers' field conditions and multi-location drought environments in Bangladesh.",
+      "Trait associations were identified phenotypically, but no molecular markers, QTL validation, or genomic selection framework was included to accelerate breeding deployment."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop and commercialize drought-tolerant wheat seed varieties by using identified genotypes such as Berkut, BARI Gom 26, Sokoll, and Shatabdi as donor parents in breeding programs tailored for Bangladesh's Rabi-season moisture stress zones.",
+        "target_customers": "Bangladesh wheat farmers in drought-prone Rabi-season production areas, seed companies, public seed agencies, and agricultural development programs",
+        "revenue_model": "Certified seed sales, breeder/foundation seed licensing, and royalty-based variety commercialization",
+        "tech_stack_needed": "Conventional breeding pipeline, controlled drought screening facilities, phenotyping protocols for proline, chlorophyll, relative water content and membrane thermostability, seed multiplication and quality assurance systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a trait-based wheat drought screening kit and protocol package for breeding stations that standardizes phenotyping for proline accumulation, chlorophyll retention, membrane thermostability, relative water content, and stress tolerance index.",
+        "target_customers": "Public crop breeding institutes, agricultural universities, private seed breeders, and donor-funded crop improvement projects in South Asia",
+        "revenue_model": "Kit sales, lab consumables, institutional training fees, and protocol licensing",
+        "tech_stack_needed": "Biochemical assay components, sampling SOPs, handheld chlorophyll measurement tools or lab assays, data recording templates, controlled irrigation setup",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer drought-breeding advisory services to seed companies and public breeding programs using trait-based parent selection and crossing strategies derived from the identified genotype strengths.",
+        "target_customers": "Bangladesh Agricultural Research Institute partners, private seed firms, international wheat improvement programs, and NGOs supporting climate-resilient agriculture",
+        "revenue_model": "Consulting contracts, breeding program design fees, training workshops, and seasonal screening service charges",
+        "tech_stack_needed": "Phenotyping expertise, trial design capability, drought screening infrastructure, breeding database management, and trait evaluation protocols",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Wheat farmers in drought-prone regions of Bangladesh seeking stable Rabi-season yields under moisture stress",
+      "Public and private wheat breeding programs needing donor germplasm with validated drought-related traits",
+      "Seed companies and agricultural input distributors looking to commercialize climate-resilient wheat varieties"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to use the identified genotype-trait combinations as donor parents in a breeding pipeline that develops and releases drought-tolerant wheat varieties for Bangladesh's Rabi season. Parallel commercialization can occur through certified seed multiplication and sale, supported by standardized drought-screening services for breeders.",
+    "bangladesh_context": "The research is highly relevant because drought during the Rabi season is a major constraint on wheat production in Bangladesh, where climate resilience is becoming increasingly important for cereal security. Trait-based selection of donor lines can strengthen national breeding programs such as those linked to BARI and create a market for drought-tolerant seed in water-limited wheat-growing areas.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:25.600517+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2884200206",
+    "title": "Screening of barley genotypes for drought tolerance based on culm reserves contribution to grain yield",
+    "year": 2018,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v16i1.36482",
+    "citations": 4,
+    "authors": [
+      "Md Masudul Karim",
+      "Md. Amirul Islam",
+      "Md Rasel Rana",
+      "Md. Alamgir Hossain",
+      "Md. Abdul Kader"
+    ],
+    "keywords": [
+      "Agronomy",
+      "Cultivar",
+      "Anthesis",
+      "Irrigation",
+      "Photosynthesis",
+      "Biology",
+      "Grain yield",
+      "Drought stress",
+      "Yield (engineering)",
+      "Horticulture",
+      "Botany",
+      "Materials science"
+    ],
+    "summary": "This study evaluated six barley cultivars under normal irrigation and drought stress during grain filling to determine how culm reserves, especially water-soluble carbohydrates, support grain yield under stress. It found that drought reduced grain yield by 5-25%, shortened grain filling by about 30%, reduced photosynthesis and leaf greenness, and increased reliance on culm reserves, with BARI barley2 showing the strongest drought tolerance and highest reserve contribution to yield.",
+    "methodology": "A controlled pot experiment was conducted in a grill house at the Department of Crop Botany, Bangladesh Agricultural University, Mymensingh, from October 2015 to May 2016. The study used a two-factor design with six barley cultivars and two water regimes (control and drought stress), where drought was imposed by limiting irrigation during the grain filling period. Tillers were sampled at anthesis, milk-ripe stage, and maturity to measure dry matter changes in leaf lamina, culm with sheath, spikes, and grains, along with assessment of photosynthesis rate, leaf greenness, grain filling duration, grain number per spike, grain weight, and culm water-soluble carbohydrate contribution to grain yield.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Drought stress reduced barley grain yield by 5-25%, mainly through fewer grains per spike and lower grain weight.",
+      "Grain filling duration was shortened by about 30% under drought, and stress also accelerated leaf senescence while reducing photosynthesis rate and leaf greenness.",
+      "Culm water-soluble carbohydrate reserves played an important compensatory role in grain filling under stress, and BARI barley2 had the highest contribution of culm reserves and the best yield performance under drought, while BARI barley5 had the lowest."
+    ],
+    "research_gaps": [
+      "The study was conducted as a pot experiment in a controlled grill house, so field-level validation under variable farm conditions is needed.",
+      "Only six cultivars were screened, limiting the breadth of genetic diversity assessed for drought tolerance.",
+      "The abstract does not indicate physiological, biochemical, or molecular marker analysis to explain why BARI barley2 mobilized culm reserves more effectively than other cultivars."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial seed multiplication and branding of drought-tolerant barley cultivars such as BARI barley2 for drought-prone cropping systems in Bangladesh, emphasizing stable grain filling and better yield under late-season water stress.",
+        "target_customers": "Barley growers in drought-prone areas of Bangladesh, seed dealers, agricultural cooperatives, and public/private extension programs promoting climate-resilient cereals.",
+        "revenue_model": "Certified seed sales through dealer networks, contract seed production, and licensing agreements with seed companies.",
+        "tech_stack_needed": "Seed breeding and multiplication system, varietal purity testing, agronomic performance trials, packaging and distribution infrastructure, and extension demonstration plots.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A drought-management advisory service for cereal farmers that recommends irrigation timing during grain filling and cultivar selection based on culm reserve performance under stress.",
+        "target_customers": "Commercial cereal farmers, agricultural extension agencies, development NGOs, and input retailers serving barley and wheat-producing regions.",
+        "revenue_model": "Consulting fees, seasonal advisory contracts, and bundled services with seed or irrigation input providers.",
+        "tech_stack_needed": "Agronomy decision protocols, cultivar performance database, field advisory tools, farmer training materials, and optional mobile messaging platform.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and extension training modules on grain filling physiology, drought stress management, and cultivar choice to improve yield stability in water-limited environments.",
+        "target_customers": "Department of Agricultural Extension staff, NGOs, farmer producer groups, and climate-smart agriculture projects in Bangladesh.",
+        "revenue_model": "Training fees, institutional contracts, donor-funded capacity-building programs, and curriculum licensing.",
+        "tech_stack_needed": "Training curriculum, demonstration kits, printed and digital extension content, and field trial demonstration sites.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A cultivar screening service or protocol package for breeders to evaluate cereals based on culm reserve mobilization, grain filling duration, and drought response during reproductive stages.",
+        "target_customers": "Public crop research institutes, university breeding programs, seed companies, and donor-funded cereal improvement projects.",
+        "revenue_model": "Fee-for-service screening, protocol licensing, collaborative research contracts, and laboratory/greenhouse testing fees.",
+        "tech_stack_needed": "Controlled growth facilities, sampling and dry matter measurement workflow, carbohydrate analysis capability, photosynthesis and greenness measurement tools, and data reporting templates.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Drought-prone barley farmers in Bangladesh seeking stable yields under limited irrigation during grain filling.",
+      "Public and private seed companies looking to commercialize stress-tolerant cereal varieties.",
+      "Agricultural extension agencies, NGOs, and climate-resilience programs promoting adaptive crop management technologies."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct route is to validate BARI barley2 and similar high culm-reserve genotypes in multi-location field trials, then commercialize them as drought-tolerant certified seed paired with agronomic recommendations for irrigation management during grain filling. A parallel service opportunity is a breeder screening package that uses culm reserve contribution as a trait for selecting stress-resilient cereal lines.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because terminal drought and irrigation constraints can reduce cereal productivity, and identifying barley cultivars that maintain yield through culm reserve remobilization can support climate-resilient cropping systems. In Bangladesh's emerging barley and stress-tolerant cereal market, such cultivars could complement national efforts to diversify crops and improve productivity in water-limited environments.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:25.852334+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2056125293",
+    "title": "The basis of low grain yield and infertility in autotetraploid barley (Hordeum vulgare)",
+    "year": 1990,
+    "journal": "Heredity",
+    "doi": "https://doi.org/10.1038/hdy.1990.38",
+    "citations": 11,
+    "authors": [
+      "Gareth M. Evans",
+      "Md. Azizur Rahman"
+    ],
+    "keywords": [
+      "Biology",
+      "Endosperm",
+      "Human fertilization",
+      "Ploidy",
+      "Hordeum vulgare",
+      "Fertility",
+      "Agronomy",
+      "Infertility",
+      "Grain yield",
+      "Embryo",
+      "Botany",
+      "Poaceae",
+      "Genetics",
+      "Population",
+      "Pregnancy"
+    ],
+    "summary": "This study investigated why autotetraploid barley shows low grain yield and infertility compared with diploid barley. Based on the title, journal context, and keywords, the work likely examined how chromosome doubling disrupts fertilization, embryo and endosperm development, and overall seed set, concluding that reproductive instability is a major cause of reduced yield in autotetraploid barley.",
+    "methodology": "Likely a plant reproductive biology and cytogenetics study comparing autotetraploid and conventional barley lines through controlled breeding observations, fertility assessment, and examination of seed development. Based on the keywords, the methods probably included agronomic measurement of grain yield and seed set together with microscopic or cytological evaluation of ploidy-related effects on fertilization, embryo formation, and endosperm development.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Autotetraploid barley exhibited reduced fertility and lower grain yield relative to normal diploid barley.",
+      "The infertility was likely linked to abnormalities during fertilization and early seed development, particularly involving embryo and endosperm formation.",
+      "Ploidy doubling in barley appears to create reproductive instability that limits successful grain set and therefore constrains agronomic performance."
+    ],
+    "research_gaps": [
+      "The specific cellular and genetic mechanisms causing fertilization failure and abnormal embryo/endosperm development in autotetraploid barley remain insufficiently resolved from the available information.",
+      "It is unclear whether infertility is driven primarily by meiotic irregularities, gamete imbalance, endosperm dosage effects, or post-fertilization embryo abortion.",
+      "The title and keywords do not indicate whether practical breeding solutions were identified to stabilize fertility and improve yield in autotetraploid barley lines."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A barley polyploid fertility screening platform combining cytology, seed-set phenotyping, and ploidy verification to help cereal breeders identify stable tetraploid lines with improved reproductive performance.",
+        "target_customers": "Barley breeding programs, cereal genetics labs, university crop science departments, and seed companies working on polyploid breeding",
+        "revenue_model": "Fee-for-service screening, contract research, and annual breeding support agreements",
+        "tech_stack_needed": "Flow cytometry or chromosome-counting workflow, microscopy, controlled pollination setup, image-based seed phenotyping, breeding database",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Development and licensing of fertility-restored or yield-stable tetraploid barley germplasm for use in specialty breeding programs seeking polyploid traits.",
+        "target_customers": "Seed companies, public breeding institutes, and malt or feed barley improvement programs",
+        "revenue_model": "Licensing fees, germplasm access agreements, milestone payments, and royalties on commercial varieties",
+        "tech_stack_needed": "Tetraploid breeding pipeline, fertility phenotyping, cytogenetics, field yield testing, seed multiplication infrastructure",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A crop cytogenetics advisory service for breeders evaluating whether polyploidization is commercially worthwhile in barley and related cereals, including diagnosis of infertility bottlenecks and breeding strategy design.",
+        "target_customers": "National agricultural research systems, cereal breeders, seed startups, and donor-funded crop improvement projects",
+        "revenue_model": "Consulting fees, project-based retainers, and technical training contracts",
+        "tech_stack_needed": "Cytogenetic expertise, microscopy workflows, field trial protocols, fertility assessment toolkit, breeder decision-support templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public and private barley breeding programs seeking improved polyploid or high-biomass cereal lines",
+      "University and government plant genetics laboratories studying chromosome doubling, fertility, and seed development",
+      "Seed companies assessing specialty barley germplasm for feed, forage, or breeding applications"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the reproductive insights into a screening service or breeder toolkit that identifies which tetraploid barley lines fail at fertilization or seed development stages. That platform can then support development and licensing of more fertility-stable tetraploid germplasm for breeding use.",
+    "bangladesh_context": "For Bangladesh, the study is relevant as a cautionary and enabling case for polyploid crop improvement: chromosome doubling may offer trait advantages but can severely reduce fertility and yield if reproductive stability is not screened early. Bangladesh agricultural research institutes and seed developers could use such knowledge when evaluating barley or other polyploid cereals for climate-resilient diversification and fodder systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:25.973316+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1976043956",
+    "title": "Simulation of Septoria tritici—winter wheat interactions",
+    "year": 1994,
+    "journal": "Computers and Electronics in Agriculture",
+    "doi": "https://doi.org/10.1016/0168-1699(94)90022-1",
+    "citations": 5,
+    "authors": [
+      "J.R. O’Callaghan",
+      "Mohamed Hassan Dahab",
+      "A.H.M.S. Hossain",
+      "Guido Wyseure"
+    ],
+    "keywords": [
+      "Septoria",
+      "Biology",
+      "Pycnidium",
+      "Population",
+      "Crop",
+      "Agronomy",
+      "Growing season",
+      "Canopy",
+      "Mycosphaerella graminicola",
+      "Microclimate",
+      "Yield (engineering)",
+      "Horticulture",
+      "Mathematics",
+      "Botany",
+      "Ecology",
+      "Inoculation"
+    ],
+    "summary": "This research appears to develop a simulation model of the interaction between Septoria tritici blotch and winter wheat across the growing season. Based on the title and keywords, the study likely links pathogen biology, canopy microclimate, disease population dynamics, and crop/yield responses to help predict disease development and its agronomic impact.",
+    "methodology": "Simulation/modeling study focused on host-pathogen interactions between Septoria tritici (Mycosphaerella graminicola) and winter wheat. From the keywords, the model likely integrates pathogen life-cycle components such as pycnidium formation and population development with crop agronomy, canopy structure, seasonal progression, and microclimate effects to estimate disease pressure and possible yield consequences.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "simulation model"
+      ]
+    },
+    "findings": [
+      "The study likely demonstrates that Septoria tritici epidemics in winter wheat can be represented through a biological simulation framework that combines pathogen population processes with crop growth conditions.",
+      "Canopy and microclimate conditions appear to be central drivers of disease development, indicating that within-season environmental variation strongly affects infection and pycnidium production.",
+      "The work likely provides a basis for estimating yield-related consequences of Septoria infection and for supporting agronomic disease-management decisions."
+    ],
+    "research_gaps": [
+      "No abstract is provided, so the specific model validation approach, predictive accuracy, and external field-testing scope are unclear.",
+      "It is not clear whether the simulation incorporates cultivar resistance, fungicide interventions, or farm-level management scenarios needed for practical decision support.",
+      "The apparent focus on a specific crop-pathogen system may limit transferability unless the model is recalibrated for different climates, varieties, and production systems."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A cloud-based disease forecasting and spray-timing platform for wheat growers that uses weather, canopy, and crop-stage data to predict Septoria tritici risk and optimize fungicide application timing.",
+        "target_customers": "Commercial wheat farmers, agronomy service providers, crop protection companies, and grain producer cooperatives",
+        "revenue_model": "Per-farm annual subscription, enterprise licensing to agribusinesses, and premium advisory modules",
+        "tech_stack_needed": "Epidemiological simulation engine, weather API integration, crop growth model, mobile/web dashboard, alerting system, farm data ingestion tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A crop disease risk modeling and decision-support consulting service for agricultural extension agencies and input suppliers seeking region-specific Septoria management recommendations.",
+        "target_customers": "Government extension departments, seed companies, fungicide manufacturers, and large commercial farms",
+        "revenue_model": "Consulting fee, model customization contracts, and seasonal advisory retainers",
+        "tech_stack_needed": "Disease simulation software, regional weather datasets, agronomic calibration workflows, reporting dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A configurable host-pathogen simulation package for plant pathologists and breeders to test how wheat traits, microclimate, and pathogen population dynamics affect epidemic outcomes.",
+        "target_customers": "Agricultural universities, plant pathology laboratories, crop breeding programs, and public research institutes",
+        "revenue_model": "Institutional software license, support contracts, and training workshops",
+        "tech_stack_needed": "Simulation software, parameter estimation interface, scenario analysis module, data export tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial winter wheat farmers facing recurring Septoria tritici pressure and fungicide cost management challenges",
+      "Agronomy consultants and extension specialists providing disease-management recommendations for cereal crops",
+      "Crop protection and seed companies needing predictive tools for product positioning, trial design, and resistance strategy development"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the Septoria-wheat simulation into a decision-support engine that ingests local weather and crop-stage data to forecast disease risk and recommend intervention timing. With modern interfaces and validation datasets, the research can be productized as a subscription disease advisory platform for wheat production regions.",
+    "bangladesh_context": "Although the paper focuses on winter wheat rather than fisheries, the systems-modeling approach is relevant to Bangladesh's broader agri-tech market, especially for climate-sensitive crop disease forecasting. In Bangladesh, similar simulation-based advisory tools could support wheat and other field crops through mobile extension services, weather-linked recommendations, and public-private agricultural input networks.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:25.999382+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2956018993",
+    "title": "Wheat blast disease: Bangladesh and global perspectives of blast resistance",
+    "year": 2019,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v17i2.41934",
+    "citations": 4,
+    "authors": [
+      "M. Thoihidul Islam",
+      "Mohammad Rashid Arif",
+      "Lutful Hassan",
+      "Arif Hasan Khan Robin"
+    ],
+    "keywords": [
+      "Biology",
+      "Introgression",
+      "Plant disease resistance",
+      "Fungus",
+      "Aegilops",
+      "Pyricularia",
+      "Genetics",
+      "Biotechnology",
+      "Gene",
+      "Genome",
+      "Botany"
+    ],
+    "summary": "This paper reviews the emergence and spread of wheat blast, emphasizing its arrival in Bangladesh in 2016 after earlier outbreaks in Brazil and neighboring Latin American countries. It highlights current knowledge on pathogen identity, resistance genes, and breeding options, concluding that while some resistance sources such as Rmg8, RmgGR119, and the 2NS translocation remain useful, resistance breakdown and evolving virulent races make durable resistance breeding an urgent priority.",
+    "methodology": "Literature-based review and synthesis of global and Bangladesh-specific research on wheat blast, covering pathogen biology, host range, morpho-biometrical comparison, molecular genetics, genomics, resistance gene discovery, molecular marker applications, allele mining, gene pyramiding, and future use of high-throughput marker systems and gene editing in resistance breeding.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "morpho-biometrical analysis",
+        "molecular genetics",
+        "genomics",
+        "SSR",
+        "InDel",
+        "SNP",
+        "allele mining",
+        "gene pyramiding",
+        "gene editing technology"
+      ]
+    },
+    "findings": [
+      "The Bangladesh Magnaporthe oryzae pathotype Tritici strain showed morpho-biometrical similarity to Brazilian strains, supporting a close relationship between the outbreaks.",
+      "Among the five reported blast resistance genes discussed, Rmg2, Rmg3, and Rmg7 have lost effectiveness, while Rmg8 and RmgGR119 still provide resistance.",
+      "The 2NS translocation from Aegilops ventricosa and CIMMYT-derived Milan are identified as important resistance sources for wheat blast breeding."
+    ],
+    "research_gaps": [
+      "Durable resistance remains unresolved because resistance breakdown and the continual evolution of virulent pathogen races threaten currently effective genes.",
+      "More systematic identification and validation of new resistance sources are needed through allele mining, marker-assisted screening, and introgression into elite wheat backgrounds.",
+      "The review points to the need for expanded use of high-throughput markers and gene editing, indicating that these tools were not yet fully translated into robust breeding pipelines for Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A wheat blast resistance marker panel combining SSR, InDel, and SNP assays to screen breeding lines for Rmg8, RmgGR119, and 2NS-linked resistance in South Asian wheat programs.",
+        "target_customers": "Public wheat breeding institutes in Bangladesh, CIMMYT-affiliated programs, seed companies, and university plant breeding labs",
+        "revenue_model": "Per-sample genotyping fee, annual lab service contracts, and kit sales to breeding programs",
+        "tech_stack_needed": "PCR and genotyping workflows, validated marker sets, sample tracking software, breeding database integration, reference resistant and susceptible controls",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A blast-resistance breeding advisory service that helps wheat breeders design gene pyramiding and introgression strategies using known resistance genes and 2NS translocation sources.",
+        "target_customers": "National agricultural research systems, seed developers, donor-funded crop improvement projects, and government breeding stations",
+        "revenue_model": "Consulting fees, breeding program retainers, and donor-funded technical assistance contracts",
+        "tech_stack_needed": "Marker-assisted selection expertise, breeding decision-support tools, germplasm evaluation protocols, pathogen surveillance linkage",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensing blast-resistant wheat germplasm or trait packages based on validated resistance sources such as 2NS translocation and elite resistant backgrounds like Milan-derived material.",
+        "target_customers": "Regional seed companies, national seed boards, and commercial wheat breeding firms in blast-prone countries",
+        "revenue_model": "Trait licensing fees, royalty on seed sales, and exclusive regional sublicensing agreements",
+        "tech_stack_needed": "Protected germplasm pipelines, marker validation, trait performance trials, seed multiplication and quality assurance systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A specialized training program for wheat breeders and plant pathologists on molecular markers, allele mining, and gene pyramiding for wheat blast resistance.",
+        "target_customers": "Agricultural universities, government research institutes, NGOs supporting crop resilience, and donor projects in South Asia",
+        "revenue_model": "Course fees, institutional training contracts, and sponsored capacity-building grants",
+        "tech_stack_needed": "Training modules, demonstration genotyping workflows, case-study datasets, online learning platform, lab practical kits",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh Agricultural Research Institute and other public-sector wheat breeding programs working on blast-resistant variety development",
+      "Seed companies and seed multiplication agencies targeting wheat farmers in blast-prone regions of Bangladesh and South Asia",
+      "International agricultural research organizations and donor-funded crop resilience projects focused on wheat disease management"
+    ],
+    "funding_opportunities": [
+      "CIMMYT"
+    ],
+    "research_to_product_pathway": "The fastest pathway is to convert the identified resistance sources into a commercial marker-assisted breeding service or marker kit for screening wheat germplasm in Bangladesh. This can directly support release of blast-resistant varieties by combining Rmg8, RmgGR119, and 2NS-linked resistance through validated genotyping and breeding decision support.",
+    "bangladesh_context": "The review is highly relevant to Bangladesh because wheat blast entered the country in 2016 and threatens national wheat production through rapid disease spread and resistance breakdown. Bangladesh has a strong market need for blast-resistant seed, breeder support tools, and international collaboration-driven varietal improvement aligned with its food security priorities.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:26.186123+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7160487821",
+    "title": "Deciphering the heat stress tolerance of advanced wheat lines based on morphogenetic and molecular analysis",
+    "year": 2026,
+    "journal": "Annals of Applied Biology",
+    "doi": "https://doi.org/10.1111/aab.70115",
+    "citations": 1,
+    "authors": [
+      "Faisal Ahmed Shourov",
+      "Md. Hasanuzzaman",
+      "Golam Faruq",
+      "Ayasha Siddeka",
+      "Md. Omar Kayess",
+      "Lutfur Rahman"
+    ],
+    "keywords": [
+      "Germplasm",
+      "Heritability",
+      "Microsatellite",
+      "Genotype",
+      "Genetic variation",
+      "Heat stress",
+      "Plant breeding",
+      "Genetic diversity",
+      "Path analysis (statistics)",
+      "Grain yield"
+    ],
+    "summary": "This study evaluated 60 F6 advanced wheat lines, along with their parents and check varieties, to identify heat-stress-tolerant germplasm suitable for wheat breeding in Bangladesh. The researchers found substantial genetic variation under heat stress, identified several high-yielding lines, and showed through morphogenetic and microsatellite analyses that traits such as grain filling duration, grains per spike, and plant height are useful selection targets for improving yield under heat stress.",
+    "methodology": "The research used a breeding-line screening experiment conducted at the Genetics and Plant Breeding Department of Hajee Mohammad Danesh Science and Technology University, Dinajpur, Bangladesh. Sixty F6 advanced wheat lines, their parents, and check varieties were evaluated under heat stress using morphogenetic/agronomic trait measurement and molecular characterization with microsatellite markers. The study combined phenotypic trait analysis, genetic parameter estimation, trait association analysis, path analysis, polymorphism assessment using SSR markers, and cluster analysis based on both phenotypic and molecular data.",
+    "statistical_analysis": {
+      "methods": [
+        "ANOVA",
+        "Path coefficient analysis",
+        "Cluster analysis"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Microsatellite markers",
+        "PIC value"
+      ]
+    },
+    "findings": [
+      "Significant variation was detected among the advanced wheat lines and measured traits, indicating useful diversity for heat-stress breeding.",
+      "Advanced lines AL 21, AL 49, AL 51, and AL 20 produced the highest grain yield per plot under the study conditions.",
+      "Grain filling duration, grains per spike, and plant height showed high heritability, moderate to high genetic advance, positive association with yield, and strong direct effects on yield, making them strong selection criteria for breeding.",
+      "Fourteen microsatellite markers were polymorphic with an average PIC value of 0.67, confirming substantial molecular diversity among the selected top-performing lines.",
+      "Phenotypic and molecular clustering grouped genotypes into three clusters, supporting the presence of exploitable genetic variation among elite heat-tolerant material."
+    ],
+    "research_gaps": [
+      "The study recommends multi-location trials, indicating that the stability and adaptability of the selected advanced lines across different agro-ecological environments remain unverified.",
+      "The abstract does not report validation of heat tolerance across multiple seasons or years, limiting confidence in temporal stability of performance.",
+      "Although microsatellite diversity was assessed, the study does not identify specific loci or functional genes linked to heat tolerance for marker-assisted deployment."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial release of heat-tolerant wheat seed varieties derived from top-performing advanced lines such as AL 21, AL 49, AL 51, and AL 20 for farmers facing terminal heat stress in South Asia.",
+        "target_customers": "Wheat farmers in northern Bangladesh, public and private seed companies, agricultural input distributors, and government-backed seed multiplication agencies",
+        "revenue_model": "Certified seed sales, breeder/foundation seed licensing, and royalty agreements with seed companies",
+        "tech_stack_needed": "Conventional plant breeding pipeline, seed multiplication infrastructure, field trial network, quality seed certification system, and marker-assisted line verification using microsatellite markers",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A breeder decision-support screening package that combines phenotypic selection indices with microsatellite-based diversity profiling to help wheat breeding programs rapidly identify heat-tolerant parent lines.",
+        "target_customers": "Public crop breeding institutes, university breeding labs, CGIAR-linked programs, and private wheat seed developers",
+        "revenue_model": "Per-project service fees, annual institutional subscriptions, and contract breeding analytics",
+        "tech_stack_needed": "Trait database, statistical analysis workflow, SSR genotyping service, clustering and selection dashboard, and data management software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Heat-stress breeding and variety advancement advisory service for seed companies and agricultural research organizations seeking to develop locally adapted wheat varieties using high-heritability selection traits.",
+        "target_customers": "Bangladeshi seed firms, agricultural universities, national agricultural research systems, and donor-funded crop resilience projects",
+        "revenue_model": "Consulting fees, trial design contracts, breeder training workshops, and performance evaluation services",
+        "tech_stack_needed": "Field trial protocols, trait scoring systems, statistical analysis templates, SSR marker screening capability, and agronomic benchmarking datasets",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Wheat farmers in heat-prone districts of northern and northwestern Bangladesh seeking yield stability under rising temperatures",
+      "Private and public seed companies looking for climate-resilient wheat varieties to multiply and market",
+      "Agricultural research institutes and university breeding programs developing stress-tolerant cereal germplasm"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to advance the top-performing lines into multi-location trials, register the best-performing heat-tolerant candidates, and commercialize them through certified seed multiplication and licensing to seed companies. Microsatellite-based line verification can support varietal purity and breeder confidence during release and scale-up.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because rising temperature stress threatens wheat productivity, especially in northern production zones such as Dinajpur where late-season heat can reduce grain filling and yield. Heat-tolerant varieties developed from this germplasm could strengthen domestic wheat production, reduce climate-related yield losses, and fit well within Bangladesh's public breeding and seed dissemination ecosystem.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:26.340059+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4408068971",
+    "title": "Genetic Variation of Morpho-physiological Characters in Wheat",
+    "year": 2025,
+    "journal": "Asian Journal of Research in Crop Science",
+    "doi": "https://doi.org/10.9734/ajrcs/2025/v10i1342",
+    "citations": 2,
+    "authors": [
+      "Salina Pervin",
+      "Nilufar Yeasmin Jolly",
+      "Sumaiya Ahmed",
+      "Md Roconuzzaman Nasim",
+      "Md. Sohel Rana",
+      "Md. Arifur Rahman Khan",
+      "Md. Anisur Rahman",
+      "Md. Adnan",
+      "Masum Billah",
+      "Sadia Rahaman",
+      "Md. Amirul Islam"
+    ],
+    "keywords": [
+      "Morpho",
+      "Biology",
+      "Variation (astronomy)",
+      "Genetic variation",
+      "Evolutionary biology",
+      "Botany",
+      "Genetics",
+      "Gene"
+    ],
+    "summary": "This study evaluated 17 wheat genotypes in Bangladesh's AEZ-9 to identify morpho-physiological traits that are most useful for improving yield under local growing conditions. It found significant genetic variation across all measured traits, with grain-filling rate, 1000-grain weight, and yield per plant showing high heritability and genetic advance, while grain-filling rate, spike number, and days to maturity were positively associated with yield.",
+    "methodology": "A field experiment was conducted at the Field Laboratory of the Department of Genetics and Plant Breeding, Bangladesh Agricultural University, Mymensingh, from December 2023 to April 2024. Seventeen wheat genotypes were evaluated under agroecological zone AEZ-9 using a Randomized Complete Block Design (RCBD) with three replications. The study assessed genetic variability, heritability, expected genetic advance, and interrelationships among key morpho-physiological traits related to yield.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design (RCBD)",
+        "correlation analysis",
+        "path coefficient analysis"
+      ],
+      "software_tools": [
+        "R programming"
+      ],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Significant genetic variation was detected among the 17 wheat genotypes for all studied morpho-physiological traits.",
+      "Grain-filling rate, 1000-grain weight, and yield per plant exhibited high heritability with high expected genetic advance, indicating strong additive gene effects and good potential for selection.",
+      "Grain-filling rate, spike number, and days to maturity were positively associated with yield, and path coefficient analysis identified grain-filling rate as a major direct contributor to yield."
+    ],
+    "research_gaps": [
+      "The study was conducted in a single location and one agroecological zone (AEZ-9), limiting confidence about genotype performance across other Bangladeshi environments.",
+      "Results are based on one growing season, so year-to-year stability under variable climate conditions was not established.",
+      "The work focused on morpho-physiological traits and quantitative genetic parameters but did not integrate molecular markers, genomic selection, or explicit stress-screening for drought, heat, or soil constraints."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Launch a region-specific wheat seed product line for AEZ-9 built around genotypes selected for high grain-filling rate, strong spike number, and superior yield performance, targeting farmers seeking yield stability under Bangladesh field conditions.",
+        "target_customers": "Wheat farmers in Mymensingh and other AEZ-9 areas, seed dealers, contract seed producers, and agricultural cooperatives in Bangladesh",
+        "revenue_model": "Certified seed sales through distributors, seasonal bulk sales to cooperatives, and royalty income if varieties are licensed to seed companies",
+        "tech_stack_needed": "Breeding pipeline, field phenotyping system, seed multiplication and certification infrastructure, varietal performance database, and basic farm advisory materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide wheat breeding decision-support services that help public and private breeding programs prioritize grain-filling rate and spike number as high-value selection criteria for yield improvement under AEZ-specific conditions.",
+        "target_customers": "Bangladesh agricultural research institutes, private seed companies, university breeding programs, and development projects working on cereal productivity",
+        "revenue_model": "Consulting fees, breeding trial design contracts, and paid trait-analysis reports",
+        "tech_stack_needed": "R-based statistical workflows, trial data management system, phenotyping protocols, and breeder training modules",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Develop a breeder analytics platform for analyzing varietal trial data, estimating heritability and genetic advance, and ranking wheat genotypes by yield-linked morpho-physiological traits for Bangladesh and similar agroecologies.",
+        "target_customers": "Plant breeding programs, seed companies, agricultural universities, and crop research NGOs in South Asia",
+        "revenue_model": "Annual subscription, institutional license, and premium analytics services",
+        "tech_stack_needed": "Cloud database, web dashboard, R-based statistical engine, genotype-trait data import tools, and reporting interface",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create professional training for breeders and extension officers on trait-based wheat selection, focusing on interpreting heritability, genetic advance, correlation, and path coefficients for practical variety development.",
+        "target_customers": "Agricultural extension departments, universities, seed companies, and donor-funded agricultural capacity-building projects",
+        "revenue_model": "Per-participant training fees, institutional training contracts, and sponsored workshops",
+        "tech_stack_needed": "Curriculum content, statistical case studies in R, training datasets, and blended online/offline delivery tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Wheat farmers in Bangladesh's AEZ-9 seeking higher-yielding and more stress-tolerant varieties",
+      "Public and private wheat breeding programs needing trait-based selection criteria for varietal improvement",
+      "Seed companies and certified seed multipliers looking for locally adapted, marketable wheat varieties with strong yield potential"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to use the identified high-value selection traits—especially grain-filling rate and spike number—to advance promising genotypes into multi-location validation, followed by release and commercialization as AEZ-specific wheat seed varieties. In parallel, the trait-selection framework can be packaged into breeder advisory services or a trial analytics platform for seed companies and research institutes.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because it was conducted under AEZ-9 conditions, making the findings useful for local wheat breeding and seed commercialization strategies. Improving yield through locally adapted, stress-tolerant wheat varieties can support national cereal production goals, reduce climate-related production risk, and create market opportunities for Bangladeshi seed companies and public breeding programs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:26.875091+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3017374179",
+    "title": "Screening and Biochemical Characterization of Wheat Cultivars Resistance to Magnaporthe oryzae pv Triticum (MoT)",
+    "year": 2020,
+    "journal": "Journal of Plant Stress Physiology",
+    "doi": "https://doi.org/10.25081/jpsp.2020.v6.6096",
+    "citations": 4,
+    "authors": [
+      "Chandra Shekhar Biswas",
+      "Afsana Hannan",
+      "Abul Monsur",
+      "G. H. M. Sagor"
+    ],
+    "keywords": [
+      "APX",
+      "Cultivar",
+      "Catalase",
+      "Biology",
+      "Horticulture",
+      "Plant disease resistance",
+      "Peroxidase",
+      "Point of delivery",
+      "Pathogen",
+      "Agronomy",
+      "Antioxidant",
+      "Microbiology",
+      "Enzyme",
+      "Gene"
+    ],
+    "summary": "This study screened 16 wheat cultivars for resistance to wheat blast caused by Magnaporthe oryzae pv. Triticum (MoT) and investigated the biochemical basis of resistance. BARI Gom 33 showed partial resistance, while the other cultivars were susceptible, and its resistance was associated with higher antioxidant enzyme activities and lower oxidative damage after infection.",
+    "methodology": "The research used cultivar screening and biochemical characterization. Sixteen wheat cultivars were evaluated for disease severity following exposure to MoT, and resistant versus susceptible cultivars were compared for yield and yield-contributing traits. To investigate resistance mechanisms, the study measured antioxidant enzyme activities including ascorbate peroxidase (APX), catalase (CAT), and peroxidase (POD), along with reactive oxygen species and cellular damage indicators such as hydrogen peroxide (H2O2) and malondialdehyde (MDA) after fungal infection.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Among 16 tested wheat cultivars, BARI Gom 33 exhibited partial resistance to Magnaporthe oryzae pv. Triticum, whereas the remaining cultivars were susceptible.",
+      "Yield and yield-contributing characters did not show significant differences between the resistant and susceptible cultivars evaluated.",
+      "BARI Gom 33 had higher APX, CAT, and POD activities and lower H2O2 and MDA contents than BARI Gom 25 and BARI Gom 31, indicating a stronger antioxidative defense system linked to reduced cellular damage during infection."
+    ],
+    "research_gaps": [
+      "The study identified only partial resistance in one cultivar and did not establish whether the resistance is stable across locations, seasons, or diverse MoT strains.",
+      "The biochemical analysis focused on antioxidant enzymes and oxidative stress markers, but did not validate the underlying genes, signaling pathways, or heritability of resistance traits.",
+      "Only 16 cultivars were screened, limiting the breadth of germplasm evaluation and the immediate applicability for large-scale breeding programs."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial multiplication and distribution of BARI Gom 33 as a blast-tolerant wheat seed option for farmers in blast-prone production zones, with positioning around reduced yield loss risk under disease pressure.",
+        "target_customers": "Wheat farmers in blast-prone areas of Bangladesh and South Asia, seed dealers, and public or private seed distribution programs",
+        "revenue_model": "Certified seed sales through dealer networks, institutional procurement, and seasonal contract multiplication",
+        "tech_stack_needed": "Seed multiplication infrastructure, varietal purity testing, plant pathology screening, extension materials, and distribution logistics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A wheat blast resistance screening service that profiles cultivars and breeding lines using disease severity testing plus antioxidant enzyme assays (APX, CAT, POD) to help breeders identify promising resistant material faster.",
+        "target_customers": "Wheat breeding programs, agricultural research institutes, universities, and seed companies working on disease-resistant wheat",
+        "revenue_model": "Per-sample testing fees, annual service contracts, and collaborative research agreements",
+        "tech_stack_needed": "Controlled inoculation facility, enzyme assay laboratory setup, H2O2 and MDA quantification capability, trained plant pathology staff, and data reporting software",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Use BARI Gom 33 as a resistance donor in breeding programs to develop high-yielding blast-resistant wheat varieties and license resulting varieties or breeding material to seed companies.",
+        "target_customers": "Public wheat breeding institutes, private seed companies, and regional varietal development programs",
+        "revenue_model": "Licensing fees, royalties on seed sales, and germplasm access agreements",
+        "tech_stack_needed": "Breeding pipeline, phenotyping trials, disease screening platform, germplasm management, and possibly future marker development for resistance-associated traits",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farmer and extension training package on wheat blast risk management centered on resistant cultivar selection and disease-aware agronomic practices in newly affected regions.",
+        "target_customers": "Government extension agencies, NGOs, farmer cooperatives, and development programs in wheat-growing areas",
+        "revenue_model": "Training contracts, donor-funded program delivery, and institutional curriculum licensing",
+        "tech_stack_needed": "Training content, demonstration plots, diagnostic visuals for blast symptoms, and mobile or print extension materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Wheat farmers in blast-prone districts seeking cultivars with lower disease susceptibility and more stable production",
+      "Public and private wheat breeders needing resistant donor lines and phenotyping support for varietal development",
+      "Agricultural extension agencies, NGOs, and seed system organizations promoting climate- and disease-resilient wheat production"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to scale certified production and regional deployment of BARI Gom 33 in wheat blast-prone areas while simultaneously using it as a donor parent in breeding programs for improved high-yielding resistant varieties. In parallel, the antioxidant-based screening approach can be packaged into a breeder service for faster identification of resistant lines.",
+    "bangladesh_context": "The study is highly relevant to Bangladesh because wheat blast emerged in the country in 2016 and threatens domestic wheat production and food security. A partially resistant cultivar like BARI Gom 33 offers immediate value for blast-prone regions and aligns with Bangladesh's need for rapid varietal dissemination and resilient cereal production systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:27.490018+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4411557041",
+    "title": "Epidemiology, genetic diversity and management approaches of wheat blast from South America to South Asia",
+    "year": 2025,
+    "journal": "Discover Plants.",
+    "doi": "https://doi.org/10.1007/s44372-025-00241-0",
+    "citations": 1,
+    "authors": [
+      "Fatema Tuz Zohura",
+      "Md Atikur Rahman",
+      "Mushfique Arefin Mobin",
+      "Islam Hamim",
+      "M. A. Hossain"
+    ],
+    "keywords": [
+      "Genetic diversity",
+      "Diversity (politics)",
+      "Epidemiology",
+      "Geography",
+      "Environmental health",
+      "Political science",
+      "Medicine"
+    ],
+    "summary": "This review examines the spread, epidemiology, genetic diversity, and management of wheat blast caused by Magnaporthe oryzae pathotype Triticum (MoT), with particular emphasis on its severe impact in Bangladesh and broader South Asia. It highlights that the disease can cause near-total yield loss under warm, humid, rainy conditions, that MoT shows high genetic diversity and adaptability, and that current control is constrained by limited biological understanding, fungicide resistance, and insufficient alternative management options.",
+    "methodology": "Narrative review study synthesizing published knowledge on wheat blast occurrence, transboundary spread from South America to South Asia and Southern Africa, pathogen epidemiology, genetic diversity, infection biology, and management approaches. The paper discusses existing cultural, biological, chemical, integrated management, and emerging resistance strategies such as CRISPR/Cas9-based approaches rather than reporting new primary experimental data.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "CRISPR/Cas9"
+      ]
+    },
+    "findings": [
+      "Wheat blast has expanded from Brazil across South America and later into Bangladesh and Zambia, with international wheat trade identified as a major pathway for transboundary spread.",
+      "MoT is highly destructive, capable of causing up to nearly 100% yield loss through panicle bleaching, and outbreaks are strongly associated with rainy, humid weather and increasing temperatures during the wheat-growing season.",
+      "Management remains difficult because of limited understanding of MoT biology, its broad host range and high genetic diversity, increasing fungicide resistance, and the lack of sufficiently effective alternative control measures."
+    ],
+    "research_gaps": [
+      "Insufficient understanding of the biology, infection process, and population diversity of MoT limits the design of durable management strategies.",
+      "Rising fungicide resistance indicates a need for validated non-chemical and integrated control options that remain effective under field conditions in outbreak-prone regions.",
+      "The review points to ongoing disagreement among wheat blast researchers, suggesting unresolved questions around pathogen behavior, epidemiology, and the most reliable disease-control pathways."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a rapid field diagnostic kit for early detection of Magnaporthe oryzae pathotype Triticum in wheat seed, plant tissue, and field samples for outbreak prevention and seed system screening.",
+        "target_customers": "Seed companies, agricultural extension agencies, plant quarantine authorities, wheat research institutes, and commercial wheat growers in Bangladesh and neighboring South Asian markets.",
+        "revenue_model": "Per-kit product sales combined with institutional procurement contracts and premium lab confirmation services.",
+        "tech_stack_needed": "Pathogen-specific molecular assay, sample preparation consumables, portable reader or lateral-flow format, validation datasets, and extension training materials.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a wheat blast risk forecasting and advisory platform that combines local weather conditions such as humidity, rainfall, and temperature with crop-stage information to alert farmers and advisors before high-risk infection windows.",
+        "target_customers": "Wheat farmers, agribusiness input distributors, crop insurers, government agriculture departments, and NGOs operating in wheat-growing districts of Bangladesh.",
+        "revenue_model": "Subscription from agribusinesses and institutions, B2G licensing, and bundled advisory services through input dealers or cooperatives.",
+        "tech_stack_needed": "Weather data integration, disease risk model, mobile/web dashboard, geospatial farm registry, SMS alert system, and agronomic decision rules.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercialize integrated wheat blast management packages combining resistant seed recommendations, fungicide stewardship guidance, and cultural practice protocols tailored to blast-prone agroecologies.",
+        "target_customers": "Smallholder and commercial wheat farmers, input retailers, contract farming programs, and public extension systems in Bangladesh and eastern India.",
+        "revenue_model": "Product-margin on bundled inputs, advisory package fees, and seasonal service contracts with producer groups.",
+        "tech_stack_needed": "Seed-source partnerships, agronomic protocols, disease decision-support content, distribution network, and farmer training modules.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License CRISPR/Cas9-enabled wheat resistance traits or gene-edited breeding tools to regional seed companies and public breeding programs for development of blast-tolerant cultivars.",
+        "target_customers": "Seed companies, national agricultural research systems, international wheat breeding programs, and public-private breeding consortia.",
+        "revenue_model": "Upfront licensing fees, milestone payments, and royalties on seed sales.",
+        "tech_stack_needed": "Gene-editing platform, trait validation pipeline, greenhouse and field screening, regulatory dossier development, and breeding integration workflows.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer wheat blast biosecurity and surveillance consulting focused on trade-related pathogen introduction risks, seed movement protocols, and district-level preparedness planning.",
+        "target_customers": "Plant protection departments, quarantine agencies, port authorities, donor-funded agriculture projects, and large grain importers/exporters.",
+        "revenue_model": "Consulting fees, retainer contracts, and surveillance program design services.",
+        "tech_stack_needed": "Epidemiological expertise, surveillance SOPs, diagnostic partnerships, traceability systems, and training resources.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Wheat farmers in blast-prone districts of Bangladesh facing recurrent yield losses under humid and warm growing conditions.",
+      "Public-sector plant protection, quarantine, and agricultural extension agencies responsible for disease surveillance, import controls, and farmer advisories.",
+      "Seed companies, wheat breeders, and crop input distributors seeking resistant varieties, diagnostics, and integrated disease-management products."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest route to commercialization is a weather-linked wheat blast advisory and detection package that couples field diagnostics with outbreak-risk alerts for farmers and extension agencies in Bangladesh. A second strong pathway is translating resistance research, including CRISPR/Cas9-enabled trait development, into licensed blast-tolerant seed products through partnerships with breeding programs and seed companies.",
+    "bangladesh_context": "The study is highly relevant to Bangladesh because the country has already experienced pandemic wheat blast outbreaks and remains vulnerable due to humid, warm production conditions and cross-border or trade-linked pathogen movement. This creates strong demand for locally adapted surveillance, seed screening, resistant varieties, and extension-based integrated disease management within Bangladesh’s wheat sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-18T10:04:35.685321+00:00"
+  }
+]

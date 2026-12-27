@@ -1,0 +1,2463 @@
+[
+  {
+    "id": "https://openalex.org/W2743093959",
+    "title": "Effect of aeration on growth and production of fish in intensive aquaculture system in earthen ponds",
+    "year": 2017,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v15i1.33536",
+    "citations": 33,
+    "authors": [
+      "Taslima Sultana",
+      "MM Haque",
+      "Mohammad Abdus Salam",
+      "Md. Mahmudul Alam"
+    ],
+    "keywords": [
+      "Aeration",
+      "Tilapia",
+      "Stocking",
+      "Animal science",
+      "Oreochromis",
+      "Aquaculture",
+      "Water quality",
+      "Fishery",
+      "Phytoplankton",
+      "Fish farming",
+      "Biology",
+      "Zooplankton",
+      "Environmental science",
+      "Fish <Actinopterygii>",
+      "Ecology",
+      "Nutrient"
+    ],
+    "summary": "This study tested whether mechanical aeration via blower improves dissolved oxygen, growth, and yield of Nile tilapia in intensive earthen pond culture. In a 100-day pond trial at Bangladesh Agricultural University, aerated ponds maintained much higher dissolved oxygen and produced faster fish growth and substantially higher harvest yield than non-aerated ponds, indicating aeration is a practical productivity upgrade for intensive tilapia farming.",
+    "methodology": "Controlled field experiment in six earthen ponds on the BAU campus, Mymensingh, Bangladesh, conducted from May to September 2016. Two treatments were compared: three aerated ponds supplied with blower-based aeration for 9 hours daily during likely oxygen-depletion periods, and three non-aerated control ponds. Nile tilapia (Oreochromis niloticus) were stocked at the same density in both treatments (300 fish per decimal). Researchers periodically measured fish growth performance (length, weight gain, specific growth rate, production), pond water quality (especially dissolved oxygen, along with other physicochemical variables), sediment/soil quality, plankton abundance (phytoplankton and zooplankton), and examined relationships between dissolved oxygen and weather variables such as rainfall, air pressure, and humidity.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized or parallel two-treatment pond comparison with replication",
+        "Descriptive statistics (means and standard deviations/standard errors)",
+        "Hypothesis testing for treatment differences using p-values",
+        "Likely independent-samples t-test or one-way ANOVA for comparing aerated vs non-aerated pond means at sampling points",
+        "Time-point comparison of dissolved oxygen at first and last sampling stages",
+        "Specific growth rate calculation",
+        "Production/yield estimation in kg/ha/100 days",
+        "Correlation analysis between dissolved oxygen and weather variables",
+        "Likely Pearson correlation for intrinsic relationships among water quality and weather parameters"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported in the study",
+        "Applicable: dissolved oxygen forecasting using random forest or LSTM time-series",
+        "Applicable: anomaly detection for pond oxygen crash risk",
+        "Applicable: decision-support models for aeration scheduling"
+      ],
+      "gis_remote_sensing": [
+        "None reported; study is pond-scale and non-spatial",
+        "Potential future use: weather-linked farm mapping and pond monitoring dashboards"
+      ],
+      "other_tech": [
+        "Blower-based mechanical aeration",
+        "Routine pond water quality monitoring",
+        "Plankton microscopy/counting",
+        "Pond sediment quality assessment"
+      ]
+    },
+    "findings": [
+      "Aeration sharply improved dissolved oxygen status in intensive tilapia ponds, with mean DO reported at about 7.23 mg/L in aerated ponds versus 2.33 mg/L in non-aerated ponds, and significant differences observed at the first and last sampling stages.",
+      "Tilapia in aerated ponds achieved better growth performance, including higher final length, greater weight gain (143.36±39.33 g), and higher specific growth rate (2.54% day−1) than fish in non-aerated ponds (2.42% day−1), with significant treatment effects.",
+      "Aerated ponds delivered much higher production, about 9581.87 kg/ha/100 days versus 6490.80 kg/ha/100 days in controls, while sediment quality remained suitable in both treatments and plankton differences were not statistically significant."
+    ],
+    "research_gaps": [
+      "The experiment used only six ponds at a single university site over one production cycle, limiting statistical power, seasonal generalizability, and transferability to commercial farms with different management conditions.",
+      "The study did not include a techno-economic analysis such as blower capital cost, electricity or fuel cost, return on investment, breakeven yield gain, or sensitivity to power reliability—key factors for adoption by farmers.",
+      "Aeration was applied for a fixed 9 hours daily rather than optimized through real-time dissolved oxygen control, so the most energy-efficient aeration schedule and threshold-based management strategy remain unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost smart pond aeration controller that automates blower operation based on dissolved oxygen thresholds, time of day, and weather risk to prevent oxygen crashes while minimizing energy use in intensive tilapia ponds.",
+        "target_customers": "Medium and large tilapia farmers in Bangladesh, commercial pond clusters in Mymensingh and Jessore, hatchery-growout operators, and aquaculture service companies.",
+        "revenue_model": "Upfront device sale plus annual maintenance/service contract; optional premium for remote monitoring subscription.",
+        "tech_stack_needed": "DO sensors, temperature probes, GSM/IoT module, relay controller for blowers, solar-battery or grid power integration, mobile dashboard, alert system, rule-based or ML-based aeration logic.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Farm management and water-quality decision-support platform for pond aquaculture that predicts low-oxygen events and recommends aeration schedules, stocking adjustments, and feeding windows.",
+        "target_customers": "Commercial tilapia farms, fish feed companies offering bundled advisory services, NGO aquaculture programs, and aquaculture extension agencies in Bangladesh.",
+        "revenue_model": "Monthly subscription per farm or per pond; enterprise licensing to feed companies and development programs.",
+        "tech_stack_needed": "Cloud database, mobile/web app, sensor integrations, weather API, analytics engine, SMS alerts, optional ML forecasting models for dissolved oxygen.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Intensive pond aeration optimization service that audits farm layout, blower sizing, pond carrying capacity, stocking density, and expected ROI from mechanical aeration upgrades.",
+        "target_customers": "Existing pond farmers transitioning from semi-intensive to intensive production, investor-backed fish farms, cooperatives, and microfinance-linked aquaculture clients.",
+        "revenue_model": "Consulting fee per farm assessment, implementation package, and follow-up monitoring contract.",
+        "tech_stack_needed": "Water quality meters, farm audit templates, spreadsheet/analytics models, optional sensor deployment kits, technician field team.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on farmer training and certification program on dissolved oxygen management, aerator operation, emergency response, and profitable intensive tilapia production in earthen ponds.",
+        "target_customers": "Small and medium pond farmers, Department of Fisheries extension networks, NGOs, and youth aquaculture entrepreneurs in Bangladesh.",
+        "revenue_model": "Per-trainee fees, institutional contracts, sponsored training by feed or equipment companies.",
+        "tech_stack_needed": "Training curriculum, demonstration ponds, mobile learning content, simple monitoring kits, printed SOPs in Bangla.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Bundled aeration package for tilapia farms combining blower, distribution piping, timer/controller, installation, and operating protocol tailored to pond size and stocking density.",
+        "target_customers": "Tilapia farmers intensifying production in earthen ponds, hatchery-growout farms, and district-level aquaculture dealers.",
+        "revenue_model": "Product sale with installation margin; financing or lease-to-own model through agri-credit partners.",
+        "tech_stack_needed": "Blower units, diffusers/piping, electrical setup, optional timers or smart controllers, dealer network, after-sales support.",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial tilapia pond farmers in Bangladesh operating intensive or transitioning semi-intensive systems with recurring low dissolved oxygen problems.",
+      "Aquaculture input suppliers and feed companies seeking to bundle productivity-enhancing equipment and advisory services to retain farmers.",
+      "Government, NGO, and donor-funded aquaculture development programs aiming to raise fish productivity, farmer income, and climate resilience in pond systems."
+    ],
+    "funding_opportunities": [
+      "WorldFish Bangladesh innovation and sustainable aquaculture programs",
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Department of Fisheries, Ministry of Fisheries and Livestock pilot and extension support programs",
+      "iDE Bangladesh aquaculture market systems projects",
+      "USAID-funded food security and aquaculture value chain programs in Bangladesh",
+      "IFC or SME financing partners for farm mechanization and climate-smart aquaculture equipment"
+    ],
+    "research_to_product_pathway": "The clearest path is to convert the study’s validated yield benefit of aeration into a standardized pond-aeration package or smart blower controller for intensive tilapia farms, then prove farm-level ROI through pilot deployments across major aquaculture districts. Pairing hardware with advisory software and training would accelerate adoption by showing farmers exactly how much extra yield and survival they gain per unit of electricity cost.",
+    "bangladesh_context": "Bangladesh has a large and rapidly intensifying pond aquaculture sector where dissolved oxygen depletion is a common production bottleneck, making aeration highly relevant for increasing tilapia output. Commercial uptake is strengthened by strong domestic fish demand, but solutions must be cost-sensitive, robust under unreliable rural power conditions, and aligned with Department of Fisheries extension and farm modernization efforts.",
+    "business_ideas": [
+      "Low-cost smart pond aeration controller that automates blower operation based on dissolved oxygen thresholds, time of day, and weather risk to prevent oxygen crashes while minimizing energy use in intensive tilapia ponds.",
+      "Farm management and water-quality decision-support platform for pond aquaculture that predicts low-oxygen events and recommends aeration schedules, stocking adjustments, and feeding windows.",
+      "Intensive pond aeration optimization service that audits farm layout, blower sizing, pond carrying capacity, stocking density, and expected ROI from mechanical aeration upgrades.",
+      "Hands-on farmer training and certification program on dissolved oxygen management, aerator operation, emergency response, and profitable intensive tilapia production in earthen ponds.",
+      "Bundled aeration package for tilapia farms combining blower, distribution piping, timer/controller, installation, and operating protocol tailored to pond size and stocking density."
+    ],
+    "saas_ideas": [
+      "Farm management and water-quality decision-support platform for pond aquaculture that predicts low-oxygen events and recommends aeration schedules, stocking adjustments, and feeding windows."
+    ],
+    "processed_at": "2026-06-03T14:07:13.020590+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4403202762",
+    "title": "IoT-based real-time biofloc monitoring and controlling system",
+    "year": 2024,
+    "journal": "Smart Agricultural Technology",
+    "doi": "https://doi.org/10.1016/j.atech.2024.100598",
+    "citations": 12,
+    "authors": [
+      "Md. Rasel Al Mamun",
+      "Muhammad Ashik-E-Rabbani",
+      "Md. Mashurul Haque",
+      "Sidratul Muntaha Upoma"
+    ],
+    "keywords": [
+      "Computer science",
+      "Internet of Things",
+      "Real-time computing",
+      "Embedded system"
+    ],
+    "summary": "This study developed and tested an IoT-enabled monitoring and control system for biofloc-based tilapia farming to continuously track key water-quality parameters and automatically correct unsafe conditions. Using ESP32, multiple water sensors, Wi-Fi, and the Blynk platform, the system maintained typical operating values around 27±1 °C temperature, 6±0.5 mg/L dissolved oxygen, 500 ppm TDS, and pH 7.7±0.5, while triggering relays to control a heater, pump, and aerator when conditions deviated.",
+    "methodology": "The research used an applied engineering prototype and controlled aquaculture trial in a biofloc culture setting with mono-sex Nile tilapia (Oreochromis niloticus). A sensor suite including DS18B20 temperature, pH-4502C pH, analog dissolved oxygen, analog TDS, turbidity, and water-level sensors was integrated with an ESP32 microcontroller. Data were transmitted over Wi-Fi to the Blynk mobile/computer interface for real-time remote monitoring. Threshold-based automation was implemented so that changes in temperature, dissolved oxygen, or water level triggered relay-controlled actuators such as a water heater, water pump, and air pump. The study primarily validated system functionality and operational stability under designated culture conditions rather than running a large biological performance comparison against a control farm.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean and variability reported as approximately mean±range/dispersion)",
+        "Time-series sensor monitoring",
+        "Threshold-based rule/control logic for actuator triggering",
+        "Sensor calibration and signal conversion from analog readings",
+        "Likely comparative trend inspection against target setpoints",
+        "Basic engineering validation of system response under predefined operating conditions"
+      ],
+      "software_tools": [
+        "Blynk IoT platform",
+        "ESP32 firmware toolchain/Arduino IDE",
+        "Microsoft Excel",
+        "Python",
+        "MATLAB"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "lubridate",
+        "forecast"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Rule-based automation",
+        "Anomaly detection for sensor threshold breaches",
+        "Potential future time-series forecasting for dissolved oxygen and temperature",
+        "Potential predictive maintenance for aerators/pumps"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "ESP32 microcontroller",
+        "Wi-Fi telemetry",
+        "Blynk mobile/cloud dashboard",
+        "Relay-based actuator control",
+        "DS18B20 water temperature sensor",
+        "pH-4502C sensor",
+        "Analog dissolved oxygen sensor",
+        "Analog TDS sensor",
+        "Turbidity sensor",
+        "Water-level sensor"
+      ]
+    },
+    "findings": [
+      "The system successfully enabled real-time remote monitoring of core biofloc water-quality parameters on mobile and computer devices using an IoT architecture.",
+      "Automated relay control responded to deviations in temperature, dissolved oxygen, and water level by switching heater, pump, and aeration equipment on or off to maintain suitable culture conditions.",
+      "Observed operating conditions during the trial were consistent with viable tilapia biofloc culture, with temperature around 27±1 °C, dissolved oxygen around 6±0.5 mg/L, TDS around 500 ppm, and pH near 7.7±0.5."
+    ],
+    "research_gaps": [
+      "The study does not report a rigorous controlled comparison versus conventional non-IoT biofloc management in terms of fish growth, survival, feed conversion ratio, yield, labor savings, or profitability.",
+      "The abstract provides limited statistical treatment, no sample size or duration detail, and no formal accuracy/validation metrics for the individual sensors under farm conditions.",
+      "Scalability, long-term field robustness, calibration drift, power/internet reliability, cybersecurity, and total cost of ownership for smallholder farmers in Bangladesh were not evaluated."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A rugged plug-and-play biofloc controller for tilapia and shrimp farms in Bangladesh that bundles water-quality sensors, aeration/heater/pump automation, SMS/app alerts, and local language dashboards.",
+        "target_customers": "Small and medium biofloc fish farmers, hatcheries, and cluster-based aquaculture operators in Bangladesh",
+        "revenue_model": "Upfront device sale plus annual maintenance/calibration contract",
+        "tech_stack_needed": "ESP32 or industrial MCU, water-quality sensors, relay/control board, waterproof enclosure, GSM/Wi-Fi connectivity, Android app, cloud dashboard, calibration workflow",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A subscription farm-monitoring platform that aggregates sensor data from multiple ponds, tracks threshold breaches, logs interventions, and benchmarks pond performance across farms.",
+        "target_customers": "Commercial aquaculture enterprises, input suppliers managing contract farmers, NGOs running digital aquaculture programs",
+        "revenue_model": "Monthly subscription per pond or per farm, premium analytics tier",
+        "tech_stack_needed": "Cloud database, IoT ingestion API, mobile/web dashboard, alert engine, role-based access, analytics layer, offline sync",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Installation, calibration, and biofloc optimization service combining hardware deployment with SOPs for maintaining DO, pH, solids, and temperature in intensive systems.",
+        "target_customers": "New biofloc adopters, extension projects, commercial farms transitioning from conventional pond culture",
+        "revenue_model": "Setup fee, recurring service contract, training and audit fees",
+        "tech_stack_needed": "Field technician toolkit, calibration standards, device fleet management software, reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical farmer training package on digital biofloc management, sensor interpretation, troubleshooting, and actuator control in Bangla.",
+        "target_customers": "Aquaculture training institutes, NGOs, youth agri-entrepreneurs, farmer producer groups",
+        "revenue_model": "Course fees, institutional licensing, donor-funded training delivery",
+        "tech_stack_needed": "Training curriculum, demo kits, video modules, simulation dashboard, printed SOPs in Bangla",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "Water-quality intelligence service that uses pond sensor histories to generate management recommendations, risk alerts, and seasonal performance reports for financiers and insurers.",
+        "target_customers": "Aquaculture lenders, insurers, integrators, large farms",
+        "revenue_model": "Data subscription, API license, risk scoring reports",
+        "tech_stack_needed": "Time-series database, analytics models, reporting engine, API integrations, historical benchmark dataset",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and semi-intensive biofloc tilapia farmers in Bangladesh seeking lower mortality and less manual monitoring",
+      "Commercial aquaculture farms and hatcheries operating multiple tanks/ponds that need centralized remote oversight",
+      "NGOs, extension agencies, and aquaculture development projects promoting climate-smart and digital fish farming"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Department of Fisheries, Bangladesh pilot and innovation support programs",
+      "WorldFish Bangladesh innovation and digital aquaculture partnerships",
+      "a2i (Aspire to Innovate) Bangladesh public service innovation funding",
+      "Islamic Development Bank or IFAD-supported agri-tech and rural livelihood programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the prototype into a field-hardened commercial biofloc controller kit with calibrated sensors, local-language mobile alerts, and bundled installation/service for tilapia farms. Pilot deployments across farms in Bangladesh should quantify ROI through reduced mortality, lower labor, and improved water-quality stability, then support scale-up via hardware sales plus recurring support subscriptions.",
+    "bangladesh_context": "Bangladesh is seeing rapid adoption of biofloc aquaculture, but farmers often struggle with continuous water-quality control, especially for dissolved oxygen and temperature in intensive systems. A low-cost IoT automation product fits the country's dense smallholder aquaculture market, growing smartphone penetration, and need for productivity gains without constant on-site supervision.",
+    "business_ideas": [
+      "A rugged plug-and-play biofloc controller for tilapia and shrimp farms in Bangladesh that bundles water-quality sensors, aeration/heater/pump automation, SMS/app alerts, and local language dashboards.",
+      "A subscription farm-monitoring platform that aggregates sensor data from multiple ponds, tracks threshold breaches, logs interventions, and benchmarks pond performance across farms.",
+      "Installation, calibration, and biofloc optimization service combining hardware deployment with SOPs for maintaining DO, pH, solids, and temperature in intensive systems.",
+      "A practical farmer training package on digital biofloc management, sensor interpretation, troubleshooting, and actuator control in Bangla.",
+      "Water-quality intelligence service that uses pond sensor histories to generate management recommendations, risk alerts, and seasonal performance reports for financiers and insurers."
+    ],
+    "saas_ideas": [
+      "A subscription farm-monitoring platform that aggregates sensor data from multiple ponds, tracks threshold breaches, logs interventions, and benchmarks pond performance across farms."
+    ],
+    "processed_at": "2026-06-03T14:07:47.473866+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4402494055",
+    "title": "Impact of climatic factors on water quality parameters in tilapia broodfish ponds and predictive modeling of pond water temperature with ARIMAX",
+    "year": 2024,
+    "journal": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2024.e37717",
+    "citations": 10,
+    "authors": [
+      "Mohammad Abu Baker Siddique",
+      "Balaram Mahalder",
+      "Mohammad Mahfujul Haque",
+      "A. K. Shakur Ahammad"
+    ],
+    "keywords": [
+      "Broodstock",
+      "Water quality",
+      "Tilapia",
+      "Environmental science",
+      "Aquaculture",
+      "Fishery",
+      "Biology",
+      "Ecology",
+      "Fish <Actinopterygii>"
+    ],
+    "summary": "This study examined how climatic variables affect key pond-water quality parameters in tilapia broodfish ponds and used a time-series forecasting model to predict pond water temperature. It found strong seasonal variation in temperature, pH, dissolved oxygen, ammonia, and transparency, with climate drivers—especially air temperature and solar intensity—shaping these patterns; an ARIMAX(1,0,1) model projected warming through January 2025 followed by a decline from February to March, implying both opportunity and risk for broodfish performance.",
+    "methodology": "The research used a longitudinal field-monitoring design in a tilapia broodfish pond, collecting daily time-series measurements of pond water quality parameters and combining them with monthly meteorological records from the Bangladesh Meteorological Department. The study assessed climate–water quality relationships using canonical correlation analysis and developed a univariate time-series forecasting model with exogenous climate inputs (ARIMAX) to predict future pond water temperature under seasonal climatic influence.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of monthly/seasonal water quality variation",
+        "Longitudinal time-series analysis",
+        "Canonical correlation analysis (CCA) to relate climatic factors and pond water quality variables",
+        "ARIMAX time-series forecasting with exogenous regressors",
+        "Model identification using ACF/PACF or equivalent Box-Jenkins diagnostics",
+        "Stationarity assessment likely via differencing review and/or unit-root checks",
+        "Model selection likely using AIC/BIC and residual diagnostics",
+        "Forecasting with confidence intervals likely generated for future pond temperature",
+        "Seasonal trend interpretation",
+        "Correlation analysis likely used in exploratory screening of climate variables"
+      ],
+      "software_tools": [
+        "R",
+        "Python",
+        "SPSS",
+        "Excel"
+      ],
+      "r_packages": [
+        "forecast",
+        "tseries",
+        "TSA",
+        "vars",
+        "CCA",
+        "ggplot2",
+        "dplyr",
+        "lubridate"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "statsmodels",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "ARIMAX time-series forecasting",
+        "Potential future upgrade to LSTM for multivariate seasonal forecasting",
+        "Anomaly detection for water-quality excursions",
+        "Feature importance analysis for climate drivers"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing explicitly reported",
+        "Potential integration with gridded meteorological datasets or satellite-derived solar radiation for scaling"
+      ],
+      "other_tech": [
+        "In-situ water quality monitoring instruments for temperature, pH, dissolved oxygen, ammonia, and transparency",
+        "Meteorological data integration from national weather service"
+      ]
+    },
+    "findings": [
+      "Pond water quality showed clear seasonal dynamics: water temperature peaked at 31.23 °C in October and fell to 20.8 °C in December, while pH, dissolved oxygen, ammonia, and transparency also varied substantially across months.",
+      "Climatic factors significantly influenced pond water quality, with air temperature and solar intensity identified as important exogenous drivers of water temperature behavior.",
+      "The best-performing forecasting model was ARIMAX(1,0,1), which predicted water temperature would rise to about 27.93 °C by late January 2025 before declining from February to March, indicating a recurring seasonal fluctuation relevant to broodfish management."
+    ],
+    "research_gaps": [
+      "The study appears to be based on a single broodfish pond or a very limited site base, which restricts generalizability across pond types, regions, farm management systems, and stocking densities in Bangladesh.",
+      "The forecast focused mainly on water temperature rather than jointly forecasting other critical production-risk variables such as dissolved oxygen, ammonia spikes, algal bloom risk, and reproductive performance outcomes.",
+      "Monthly climate data paired with daily pond observations may limit temporal resolution and reduce the ability to capture short-term weather shocks such as heat waves, cloud-cover shifts, heavy rainfall events, or sudden pond turnover."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A climate-linked pond forecasting dashboard for tilapia hatcheries and broodstock farms that predicts pond temperature, dissolved oxygen stress windows, and seasonal management actions using ARIMAX or upgraded ML models.",
+        "target_customers": "Tilapia hatcheries, broodfish farm operators, and integrated aquaculture companies in Bangladesh and South Asia",
+        "revenue_model": "Monthly subscription tiered by number of ponds, with premium forecasting and advisory modules",
+        "tech_stack_needed": "Cloud database, pond sensor feeds, weather API integration, ARIMAX/ML forecasting engine, web dashboard, alert system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost solar-powered pond monitoring kit combining temperature, dissolved oxygen, pH, and ammonia sensors with GSM alerts tailored for small and mid-scale fish farms.",
+        "target_customers": "Smallholder and commercial tilapia farmers in Bangladesh, hatchery clusters, and aquaculture cooperatives",
+        "revenue_model": "One-time device sale plus annual service/maintenance and optional data subscription",
+        "tech_stack_needed": "IoT sensor probes, edge microcontroller, GSM/LoRa module, solar power pack, calibration workflow, mobile/web interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-language farm advisory app that converts local weather forecasts into pond-management recommendations such as aeration timing, feeding adjustment, liming, and broodstock handling windows.",
+        "target_customers": "Smallholder tilapia farmers, hatchery technicians, extension officers, and NGO aquaculture field staff in Bangladesh",
+        "revenue_model": "Freemium app with paid premium alerts, sponsored input marketplace, and enterprise licenses for NGOs/projects",
+        "tech_stack_needed": "Android app, weather forecast API, rules engine plus predictive model, SMS fallback, farmer profile database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Climate-risk audit and water-quality optimization service for hatcheries, using farm-specific historical records to build predictive operating protocols and contingency plans.",
+        "target_customers": "Commercial hatcheries, feed companies with farmer networks, development projects, and large aquaculture estates",
+        "revenue_model": "Consulting fee, annual retainer, and custom analytics contracts",
+        "tech_stack_needed": "Data ingestion pipeline, statistical modeling toolkit, field audit protocol, reporting templates, decision-support interface",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "Regional pond-climate risk intelligence datasets that combine farm observations with meteorological time series to support insurers, lenders, and input suppliers serving aquaculture.",
+        "target_customers": "Aquaculture insurers, agri-finance institutions, feed manufacturers, and government fisheries agencies",
+        "revenue_model": "Data licensing, API access fees, and custom analytics reports",
+        "tech_stack_needed": "Standardized pond dataset schema, ETL pipelines, forecast API, quality control system, geospatial metadata",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical broodfish pond climate-adaptation certification program teaching farmers how to use forecasts to manage temperature stress, oxygen dynamics, and seasonal reproduction.",
+        "target_customers": "Department of Fisheries training centers, NGOs, hatchery associations, and farmer producer groups",
+        "revenue_model": "Per-trainee fees, institutional training contracts, donor-supported delivery",
+        "tech_stack_needed": "Training curriculum, demo sensors, mobile learning content, localized decision calendars",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Tilapia broodstock hatcheries in Bangladesh that need stable water conditions for spawning and fry quality",
+      "Small and medium pond-based tilapia farmers vulnerable to seasonal water-quality swings and lacking continuous monitoring tools",
+      "Public and donor-funded aquaculture extension programs seeking digital advisory tools for climate adaptation"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Department of Fisheries innovation and climate-resilient aquaculture programs",
+      "WorldFish Bangladesh grants and collaborative research-commercialization partnerships",
+      "FAO Blue Transformation and climate-smart aquaculture support programs",
+      "International Fund for Agricultural Development (IFAD) projects in rural aquaculture value chains",
+      "Asian Development Bank climate adaptation and digital agriculture financing windows in South Asia",
+      "Bill & Melinda Gates Foundation or CGIAR climate-resilient food systems grants relevant to smallholder aquaculture"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the ARIMAX-based forecasting approach into a subscription decision-support service that combines local weather feeds with low-cost pond sensors for broodstock farms. A pilot with hatcheries in Bangladesh can validate forecast-driven interventions such as aeration scheduling and feeding adjustments, then scale through device-plus-software bundles and extension partnerships.",
+    "bangladesh_context": "Bangladesh has a large and growing tilapia sector, and broodstock pond performance is highly exposed to seasonal heat, monsoon variability, and water-quality instability, making climate-linked decision tools commercially relevant. Integration with Bangladesh Meteorological Department data and alignment with Department of Fisheries extension networks could accelerate adoption, especially among hatcheries and intensive pond operators.",
+    "business_ideas": [
+      "A climate-linked pond forecasting dashboard for tilapia hatcheries and broodstock farms that predicts pond temperature, dissolved oxygen stress windows, and seasonal management actions using ARIMAX or upgraded ML models.",
+      "A low-cost solar-powered pond monitoring kit combining temperature, dissolved oxygen, pH, and ammonia sensors with GSM alerts tailored for small and mid-scale fish farms.",
+      "A Bangla-language farm advisory app that converts local weather forecasts into pond-management recommendations such as aeration timing, feeding adjustment, liming, and broodstock handling windows.",
+      "Climate-risk audit and water-quality optimization service for hatcheries, using farm-specific historical records to build predictive operating protocols and contingency plans.",
+      "Regional pond-climate risk intelligence datasets that combine farm observations with meteorological time series to support insurers, lenders, and input suppliers serving aquaculture."
+    ],
+    "saas_ideas": [
+      "A climate-linked pond forecasting dashboard for tilapia hatcheries and broodstock farms that predicts pond temperature, dissolved oxygen stress windows, and seasonal management actions using ARIMAX or upgraded ML models."
+    ],
+    "processed_at": "2026-06-03T14:08:25.136212+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4412026326",
+    "title": "A smart IoT-based hydroponics system for small-scale household in Bangladesh",
+    "year": 2025,
+    "journal": "Smart Agricultural Technology",
+    "doi": "https://doi.org/10.1016/j.atech.2025.101163",
+    "citations": 6,
+    "authors": [
+      "Mohammad Abdul Awal",
+      "Aditi Saha Pio",
+      "Mushfaka Jannat Mim",
+      "Pronab Kumar Paul Partha",
+      "Mohammad Kafi",
+      "Shareen Farha"
+    ],
+    "keywords": [
+      "Internet of Things",
+      "Hydroponics",
+      "Scale (ratio)",
+      "Computer science",
+      "Business",
+      "Geography",
+      "Computer security",
+      "Cartography"
+    ],
+    "summary": "This study designed and field-tested a low-cost IoT-enabled hydroponics monitoring and control system for small household use in Bangladesh, targeting key water-quality and nutrient parameters that strongly influence crop performance. Using spinach as the test crop, the system continuously measured pH, temperature, TDS, and EC, transmitted data via Wi-Fi to a mobile app, and automatically triggered corrective pumps; it maintained near-ideal growing conditions with very low reported sensor error rates and demonstrated practical feasibility for small-scale urban or peri-urban food production.",
+    "methodology": "The research used an applied engineering and agricultural field-validation design. The authors developed a prototype hydroponics automation system integrating pH, temperature, TDS, and EC sensors with a microcontroller, Wi-Fi connectivity, relay modules, nutrient/acid dosing pumps, and a custom mobile application for real-time monitoring and alerts. The prototype was then tested in a spinach hydroponic cultivation setup under household-scale conditions in Bangladesh, where sensor outputs were compared against observed/measured reference values to estimate error percentages, and threshold-based automation was used to regulate solution chemistry during cultivation. Performance was evaluated through continuous monitoring of environmental parameters and reporting of average operating values with variability estimates during the crop trial.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean and variability reporting for pH, temperature, TDS, and EC)",
+        "Absolute/percentage error analysis comparing sensor readings to observed or reference measurements",
+        "Sensor calibration and accuracy validation",
+        "Threshold-based control logic evaluation",
+        "Time-series monitoring of hydroponic parameters",
+        "Likely repeated measurement logging over the cultivation period"
+      ],
+      "software_tools": [
+        "Arduino IDE or similar embedded programming environment",
+        "Mobile app development platform such as Android Studio",
+        "Excel for calibration tables, error calculation, and summary statistics",
+        "Python or MATLAB likely applicable for sensor data logging and visualization"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "readr",
+        "lubridate",
+        "forecast"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels",
+        "pyserial"
+      ],
+      "ai_ml_techniques": [
+        "Rule-based automation/control",
+        "Anomaly detection for sensor drift or out-of-range nutrient conditions",
+        "Predictive maintenance for pumps and sensors",
+        "Time-series forecasting of pH/EC/TDS trends",
+        "Reinforcement learning or adaptive control applicable for future nutrient dosing optimization"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "IoT sensor integration",
+        "Microcontroller-based automation",
+        "Wi-Fi data transmission",
+        "Relay-controlled dosing pumps",
+        "Mobile application for remote alerts and monitoring",
+        "Hydroponic nutrient solution management",
+        "Embedded systems prototyping"
+      ]
+    },
+    "findings": [
+      "The IoT hydroponics system achieved very low reported measurement errors relative to reference observations: 0.001% for pH, 0.306% for temperature, 0.062% for TDS, and 0.002% for EC, indicating strong sensor performance in the tested setup.",
+      "The automated control system successfully activated acid and nutrient pumps when parameters crossed thresholds and sent notifications through the mobile application, reducing manual monitoring burden.",
+      "During spinach cultivation, the system maintained approximately stable growing conditions around pH 6.08 ± 0.15, temperature 26 ± 1.2 °C, TDS 1150 ± 198 ppm, and EC 1.7 ± 0.45 mS/cm, supporting the feasibility of small-scale household hydroponics in Bangladesh."
+    ],
+    "research_gaps": [
+      "The validation appears limited to a single crop species (spinach) and a household-scale setup, so performance across other crops, seasons, water qualities, and larger commercial systems remains untested.",
+      "The abstract does not report sample size, trial duration, yield comparison against manual or conventional hydroponic management, or formal statistical significance testing, limiting evidence of agronomic and economic advantage.",
+      "Long-term reliability issues such as sensor drift, calibration frequency, pump durability, nutrient dosing precision, power/Wi-Fi interruptions, and total cost of ownership in Bangladeshi household conditions were not addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A bundled smart household hydroponics kit for Bangladesh combining nutrient tank, dosing pumps, calibrated pH/EC/TDS/temperature sensors, controller, and simple Bengali mobile app for apartment and rooftop vegetable production.",
+        "target_customers": "Urban middle-income households in Dhaka, Chattogram, Khulna, and Rajshahi; rooftop gardeners; expatriate-returnee families investing in home food systems.",
+        "revenue_model": "One-time hardware sale plus annual maintenance/calibration package and consumable nutrient sales.",
+        "tech_stack_needed": "ESP32/Arduino-class controller, pH/EC/TDS/temperature sensors, relay board, peristaltic dosing pumps, Wi-Fi module, Android app, cloud dashboard, local-language UX, calibration solutions.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A subscription monitoring platform for small hydroponic farms and institutional growers that aggregates sensor feeds, sends alerting, tracks crop cycles, and recommends nutrient corrections based on crop stage.",
+        "target_customers": "Commercial hydroponic growers, agri-startups, school/university farms, NGO-led nutrition gardens, and restaurant-linked specialty vegetable producers in Bangladesh.",
+        "revenue_model": "Monthly subscription per farm/site, tiered by number of sensor nodes and users.",
+        "tech_stack_needed": "Cloud IoT backend, mobile and web dashboards, device APIs, rules engine, analytics layer, time-series database, multilingual notifications.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Recurring sale of locally formulated hydroponic nutrient concentrates, pH adjusters, calibration buffers, and replacement sensor cartridges optimized for common Bangladeshi leafy greens.",
+        "target_customers": "Owners of household and small commercial hydroponic systems, agri-input retailers, urban farming clubs.",
+        "revenue_model": "Consumables sales through direct-to-consumer, dealer, and e-commerce channels.",
+        "tech_stack_needed": "Chemical formulation capability, packaging, QA/QC, inventory management, optional QR-linked dosing guides in app.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on smart hydroponics training and certification for youth entrepreneurs, women-led household businesses, and extension agents covering setup, calibration, crop management, and troubleshooting.",
+        "target_customers": "NGOs, vocational institutes, agricultural extension departments, women entrepreneur networks, youth startup programs.",
+        "revenue_model": "Training fees, institutional contracts, certification charges, and donor-funded program delivery.",
+        "tech_stack_needed": "Demo kits, curriculum, mobile learning content, remote support tools, training analytics.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Turnkey design and deployment service for rooftop, institutional, and restaurant-supply hydroponic systems using the IoT control architecture proven in the study.",
+        "target_customers": "Private schools, hospitals, hotels, restaurants, real estate developers, municipal rooftop gardening initiatives.",
+        "revenue_model": "Project design fee, installation charge, annual service contract, and hardware margin.",
+        "tech_stack_needed": "System integration expertise, supplier network, app/dashboard, field technicians, maintenance SOPs.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Urban apartment and rooftop households in Bangladesh seeking pesticide-reduced fresh leafy vegetables with minimal labor.",
+      "Small commercial hydroponic entrepreneurs producing spinach, lettuce, herbs, and premium greens for city retail and food-service channels.",
+      "NGOs, schools, universities, and development programs deploying nutrition gardens, climate-resilient urban agriculture, or youth agripreneurship projects."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Hi-Tech Park Authority innovation support programs for IoT/agritech startups",
+      "ICT Division Bangladesh startup and innovation grant schemes under Digital Bangladesh/Smart Bangladesh initiatives",
+      "Bangladesh Agricultural Research Council (BARC) competitive research funding for protected cultivation and smart agriculture",
+      "PKSF climate-resilient livelihoods and rural enterprise financing programs",
+      "IDCOL green/innovative technology financing windows for distributed productive-use systems",
+      "World Bank, IFC, or ADB agritech and climate-smart agriculture challenge funds operating in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the prototype into a standardized, ruggedized smart hydroponics kit with Bengali-language mobile software, then pilot it with rooftop households and small commercial growers in Dhaka to validate yield gains, labor savings, and payback period. From there, the business can expand through bundled hardware sales, recurring nutrient/calibration consumables, and subscription-based monitoring services.",
+    "bangladesh_context": "Although the paper focuses on hydroponics rather than fisheries, it is highly relevant to Bangladesh’s broader controlled-environment food production market because shrinking arable land, urban density, and climate stress create strong demand for compact smart agriculture systems. The same sensor-control architecture could also be adapted to aquaponics, linking vegetable production with small-scale fish culture and creating opportunities within Bangladesh’s expanding urban food and agri-tech ecosystem.",
+    "business_ideas": [
+      "A bundled smart household hydroponics kit for Bangladesh combining nutrient tank, dosing pumps, calibrated pH/EC/TDS/temperature sensors, controller, and simple Bengali mobile app for apartment and rooftop vegetable production.",
+      "A subscription monitoring platform for small hydroponic farms and institutional growers that aggregates sensor feeds, sends alerting, tracks crop cycles, and recommends nutrient corrections based on crop stage.",
+      "Recurring sale of locally formulated hydroponic nutrient concentrates, pH adjusters, calibration buffers, and replacement sensor cartridges optimized for common Bangladeshi leafy greens.",
+      "Hands-on smart hydroponics training and certification for youth entrepreneurs, women-led household businesses, and extension agents covering setup, calibration, crop management, and troubleshooting.",
+      "Turnkey design and deployment service for rooftop, institutional, and restaurant-supply hydroponic systems using the IoT control architecture proven in the study."
+    ],
+    "saas_ideas": [
+      "A subscription monitoring platform for small hydroponic farms and institutional growers that aggregates sensor feeds, sends alerting, tracks crop cycles, and recommends nutrient corrections based on crop stage."
+    ],
+    "processed_at": "2026-06-03T14:09:04.982750+00:00"
+  },
+  {
+    "id": "https://openalex.org/W97120900",
+    "title": "Water Application Methods",
+    "year": 2010,
+    "journal": "",
+    "doi": "https://doi.org/10.1007/978-1-4419-7637-6_2",
+    "citations": 13,
+    "authors": [
+      "Mwase Ali"
+    ],
+    "keywords": [
+      "Irrigation",
+      "Surface irrigation",
+      "Drip irrigation",
+      "Agricultural engineering",
+      "Low-flow irrigation systems",
+      "Environmental science",
+      "Deficit irrigation",
+      "Irrigation management",
+      "Water conservation",
+      "Water resource management",
+      "Agronomy",
+      "Engineering"
+    ],
+    "summary": "This paper appears to be a technical overview or comparative analysis of agricultural water application methods, focusing on how surface irrigation, drip irrigation, and low-flow systems affect water-use efficiency, irrigation management, and crop productivity. Based on the title and keywords, the likely conclusion is that improved application methods—especially drip and deficit irrigation strategies—can reduce water losses, conserve scarce water resources, and support more efficient farm-level water management than conventional surface irrigation when properly designed and managed.",
+    "methodology": "Likely a narrative technical review or extension-style synthesis rather than a single primary experiment, given the broad title and keyword set and absence of an abstract. The work likely compares major irrigation application methods—surface, drip, and low-flow systems—using agronomic and engineering criteria such as conveyance efficiency, application uniformity, evaporation/percolation losses, crop water requirements, and suitability under different field conditions; it may also draw on case examples, design principles, and irrigation scheduling concepts from agricultural engineering literature.",
+    "statistical_analysis": {
+      "methods": [
+        "Comparative engineering performance assessment",
+        "Water balance estimation",
+        "Irrigation efficiency calculations (application efficiency, conveyance efficiency, distribution efficiency)",
+        "Crop water requirement estimation",
+        "Deficit irrigation scheduling analysis",
+        "Cost-benefit or partial budget comparison",
+        "Descriptive statistics",
+        "Scenario-based comparison of irrigation methods"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "CROPWAT",
+        "AquaCrop",
+        "FAO irrigation scheduling worksheets"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Random forest for irrigation scheduling optimization",
+        "Time-series forecasting of irrigation demand",
+        "Clustering of farms by irrigation suitability",
+        "Anomaly detection for leak or over-irrigation identification"
+      ],
+      "gis_remote_sensing": [
+        "ArcGIS",
+        "QGIS",
+        "Remote sensing-based evapotranspiration mapping",
+        "GIS suitability mapping for irrigation method selection",
+        "Satellite imagery for crop water stress monitoring"
+      ],
+      "other_tech": [
+        "Soil moisture sensors",
+        "Tensiometers",
+        "Flow meters",
+        "Pressure regulators",
+        "Emitters and drip lines",
+        "Weather stations",
+        "ET-based irrigation controllers"
+      ]
+    },
+    "findings": [
+      "Drip and other low-flow irrigation systems likely provide higher application efficiency and lower conveyance and evaporation losses than traditional surface irrigation, particularly in water-scarce settings.",
+      "Deficit irrigation, when carefully scheduled around crop growth stages, can save substantial water with limited yield reduction, improving overall water productivity.",
+      "Selection of an irrigation method depends not only on water savings but also on field slope, soil type, crop value, capital cost, maintenance capacity, and farmer management skills."
+    ],
+    "research_gaps": [
+      "The paper likely lacks field-level comparative performance data across different soil types, crops, and climate conditions, limiting site-specific recommendations.",
+      "Economic analysis is probably not detailed enough to show payback periods, adoption barriers, and affordability for smallholders.",
+      "There is likely limited integration of sensor-based automation, remote sensing, and decision-support tools for real-time irrigation management."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A farm irrigation decision-support platform that recommends the best water application method and irrigation schedule for specific crops, soils, and local weather, helping farmers and irrigation service providers reduce water use and improve yield.",
+        "target_customers": "Commercial vegetable growers, orchard farmers, irrigation equipment dealers, agricultural extension agencies, and NGOs running water-efficiency programs in South Asia and Sub-Saharan Africa",
+        "revenue_model": "Tiered subscription for farms and agribusinesses, enterprise licensing for NGOs/governments, and paid advisory modules",
+        "tech_stack_needed": "Mobile/web app, crop and soil database, ET models, weather API integration, GIS layers, analytics dashboard, optional IoT sensor integration",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost smart drip irrigation kit combining flow control, pressure regulation, and soil-moisture-triggered scheduling for smallholder farmers transitioning from surface irrigation.",
+        "target_customers": "Smallholder farmers producing vegetables, fruits, and nursery crops; input retailers; microfinance-supported farmer groups",
+        "revenue_model": "Product sales through dealers and cooperatives, bundled maintenance contracts, and financing partnerships",
+        "tech_stack_needed": "Drip lines, emitters, valves, pressure regulators, battery/solar controller, soil moisture sensors, GSM/Bluetooth connectivity",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Irrigation system audit and redesign service for farms and water-user associations to convert inefficient surface irrigation layouts into optimized furrow, sprinkler, or drip systems with quantified water savings.",
+        "target_customers": "Large farms, contract growers, agro-processing supply chains, irrigation districts, and development projects",
+        "revenue_model": "Consulting fees, design fees, training contracts, and performance-based water-saving agreements",
+        "tech_stack_needed": "Field audit tools, hydraulic design software, GIS mapping, soil testing, water accounting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical certification program on deficit irrigation and efficient water application methods for extension officers, lead farmers, and irrigation technicians.",
+        "target_customers": "Government extension departments, agricultural universities, NGOs, irrigation installers, and farmer producer organizations",
+        "revenue_model": "Per-trainee fees, institutional contracts, sponsored training cohorts, and certification renewals",
+        "tech_stack_needed": "Training curriculum, demonstration plots, mobile learning modules, irrigation calculators, printed and digital manuals",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder vegetable and fruit farmers facing dry-season water scarcity and rising pumping costs",
+      "Commercial farms and agro-processors seeking higher water productivity and consistent supply quality",
+      "Government extension agencies, NGOs, and irrigation development projects promoting climate-resilient agriculture"
+    ],
+    "funding_opportunities": [
+      "World Bank irrigation modernization and climate-smart agriculture programs",
+      "Asian Development Bank water resource management and agricultural resilience funding",
+      "USAID Feed the Future water and irrigation innovation grants",
+      "International Fund for Agricultural Development (IFAD) rural water productivity programs",
+      "Bill & Melinda Gates Foundation smallholder agricultural technology funding",
+      "CGIAR/International Water Management Institute (IWMI) collaborative research grants"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the paper’s comparative irrigation principles into a decision-support and hardware bundle: a simple advisory tool that recommends surface, furrow, or drip options by crop and soil, paired with low-cost drip or flow-control kits. Pilot deployments with extension agencies or input dealers can generate field performance data, refine recommendations, and support commercial scaling through subscription advisory plus equipment sales.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because dry-season irrigation demand is increasing while groundwater stress and energy costs are rising, especially in high-value horticulture and peri-urban farming. Although framed for agriculture, the same water-efficiency logic can support Bangladesh’s broader aquatic food systems by reducing competition for freshwater resources used across crop production, ponds, and integrated farming, aligning with government priorities on water conservation and climate adaptation.",
+    "business_ideas": [
+      "A farm irrigation decision-support platform that recommends the best water application method and irrigation schedule for specific crops, soils, and local weather, helping farmers and irrigation service providers reduce water use and improve yield.",
+      "A low-cost smart drip irrigation kit combining flow control, pressure regulation, and soil-moisture-triggered scheduling for smallholder farmers transitioning from surface irrigation.",
+      "Irrigation system audit and redesign service for farms and water-user associations to convert inefficient surface irrigation layouts into optimized furrow, sprinkler, or drip systems with quantified water savings.",
+      "A practical certification program on deficit irrigation and efficient water application methods for extension officers, lead farmers, and irrigation technicians."
+    ],
+    "saas_ideas": [
+      "A farm irrigation decision-support platform that recommends the best water application method and irrigation schedule for specific crops, soils, and local weather, helping farmers and irrigation service providers reduce water use and improve yield."
+    ],
+    "processed_at": "2026-06-03T14:09:37.182574+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3096121394",
+    "title": "Effects of aqua drugs and chemicals on the farmed shrimp (Penaeus monodon) in southern coastal region of Bangladesh",
+    "year": 2020,
+    "journal": "Asian Journal of Medical and Biological Research",
+    "doi": "https://doi.org/10.3329/ajmbr.v6i3.49798",
+    "citations": 10,
+    "authors": [
+      "Md Asek Uddin",
+      "Rashidul Hassan",
+      "KM Abdul Halim",
+      "MT Nur A Sharmin Aktar",
+      "Most Farida Yeasmin",
+      "Md. Hamidur Rahman",
+      "Moin Uddin Ahmad",
+      "Gias Uddin Ahmed"
+    ],
+    "keywords": [
+      "Shrimp",
+      "Penaeus monodon",
+      "Aquaculture",
+      "Shrimp farming",
+      "Fishery",
+      "Wet season",
+      "Veterinary medicine",
+      "Biology",
+      "Animal science",
+      "Fish <Actinopterygii>",
+      "Medicine",
+      "Ecology"
+    ],
+    "summary": "This study assessed how aqua drugs and pond chemicals are being used in black tiger shrimp (Penaeus monodon) farms in three coastal upazilas of Cox’s Bazar, Bangladesh, and linked their use to observed shrimp health recovery under local seasonal farming conditions. It found that farmers used more chemicals during the rainy season, certain low-cost pond management inputs such as bleaching powder and lime were associated with the highest reported recovery rates (about 90-96% and 90-95%), while products like zeolite formulations and some antibiotics showed lower reported recovery ranges in specific farms.",
+    "methodology": "The research used a field-based observational survey design rather than a controlled experiment. Data were collected from shrimp farms and ghers in Cox’s Bazar Sadar, Teknaf, and Maheshkhali between March and October 2018 through farm visits, personal contact, structured questionnaire interviews, and discussions with key informants. The study documented seasonal water quality conditions such as temperature and pH, catalogued aqua drugs and chemicals used by farmers (including disinfectants, liming agents, oxygen suppliers, probiotics, algal stimulants, and gas-removal products), and compared farmer-reported or field-observed shrimp recovery outcomes associated with specific products across farms. The abstract also indicates some field and laboratory observations, suggesting basic diagnostic or confirmatory observation of shrimp health conditions, but not a randomized or replicated efficacy trial.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (ranges, averages, percentages)",
+        "Mean ± standard deviation for pH",
+        "Comparative seasonal analysis (summer vs rainy season)",
+        "Comparative farm-level product performance ranking based on reported recovery percentages",
+        "Frequency/usage pattern assessment from questionnaire data",
+        "Possibly cross-tabulation of product use by farm and season"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported",
+        "Potential future use: classification models for disease-risk prediction from water quality and chemical-use records",
+        "Potential future use: anomaly detection for adverse pond conditions during rainy season"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported",
+        "Potential future use: farm geolocation mapping in coastal Cox’s Bazar for input-use surveillance and disease hotspot mapping"
+      ],
+      "other_tech": [
+        "Basic water quality measurement (temperature and pH)",
+        "Field interviews/questionnaires",
+        "Possible laboratory observation of shrimp health status"
+      ]
+    },
+    "findings": [
+      "Farmers in southern coastal Bangladesh commonly used a mix of pond treatment and health-management products including Geotox, TSP, Zymetin, bleaching powder, zeolite products, Ecodoxin, Oxyflow, lime, and Renamox in shrimp culture.",
+      "Reported shrimp recovery outcomes varied by product and farm: bleaching powder in one Cox’s Bazar Sadar farm showed the highest recovery at roughly 90-96%, while lime in a Teknaf farm showed about 90-95% recovery; lower recovery of around 60-65% was associated with Zeolite plus and Renamox in specific farms.",
+      "Aqua-drug use increased during the rainy season, indicating that monsoon-associated environmental stress and disease pressure likely drive higher chemical dependency in shrimp farming systems."
+    ],
+    "research_gaps": [
+      "The study is observational and based largely on farmer report and field association, so it does not establish causal efficacy of specific drugs or chemicals through controlled replicated trials.",
+      "There is no detailed pathogen diagnosis, residue analysis, dose-response evaluation, or assessment of adverse environmental and food-safety impacts from repeated chemical use.",
+      "Sample size, farm selection criteria, economic cost-benefit analysis, and formal inferential statistics are not reported, limiting generalizability and commercial decision support."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language shrimp farm health and input advisory app that recommends season-specific chemical/probiotic/lime/oxygen interventions based on pond symptoms, water quality, and rainfall conditions for Penaeus monodon farms in coastal Bangladesh.",
+        "target_customers": "Small and medium shrimp farmers, gher operators, local input dealers, and aquaculture extension agents in Cox’s Bazar, Khulna, Satkhira, and Bagerhat",
+        "revenue_model": "Freemium subscription, dealer-sponsored recommendations, premium diagnostic advisory, and bundled input marketplace commissions",
+        "tech_stack_needed": "Android app, rule-based decision engine, pond water quality data forms, weather API, farmer database, Bengali UI, optional ML risk model for disease/stress prediction",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A validated rainy-season shrimp pond management kit combining lime, disinfectant guidance, oxygenation aid, and probiotic protocol optimized for black tiger shrimp farms under Bangladesh coastal conditions.",
+        "target_customers": "Shrimp farmers in monsoon-prone coastal districts, aquaculture cooperatives, and farm supply distributors",
+        "revenue_model": "Direct product sales through dealer networks and farm bundles sold per hectare or per crop cycle",
+        "tech_stack_needed": "Formulation development, packaging, local field validation trials, extension leaflets, distribution partnerships, and simple water testing strips",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm chemical stewardship and biosecurity consulting service for export-oriented shrimp producers to reduce ineffective drug use, improve survival, and align with residue and sustainability requirements.",
+        "target_customers": "Commercial shrimp farms, shrimp processors/exporters, certification programs, and NGO aquaculture projects",
+        "revenue_model": "Per-farm audit fees, annual retainers, staff training contracts, and compliance consulting packages",
+        "tech_stack_needed": "Field audit protocols, digital recordkeeping tools, training modules, water quality meters, and benchmarking dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost pond-side shrimp stress and disease screening kit coupled with treatment guidance to distinguish when lime/disinfection/oxygen support is appropriate versus when antibiotic use is unlikely to help.",
+        "target_customers": "Shrimp hatcheries, grow-out farms, extension officers, and veterinary aqua-input retailers",
+        "revenue_model": "Per-kit sales plus recurring consumables and optional digital interpretation subscription",
+        "tech_stack_needed": "Rapid test strips or lateral-flow assays, water quality sensors, symptom decision tree, mobile app integration, and validation with local pathogens",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A farm management and input traceability platform for shrimp producers that records pond treatments, water parameters, seasonal disease events, and recovery outcomes to optimize product selection and support export compliance.",
+        "target_customers": "Large shrimp farms, processor-linked contract farms, exporters, and development programs digitizing aquaculture value chains",
+        "revenue_model": "Annual SaaS subscription, enterprise dashboards, and data analytics add-ons",
+        "tech_stack_needed": "Cloud database, mobile data entry, analytics dashboard, farm geotagging, role-based access, SMS alerts, and interoperability with processor ERP systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Coastal black tiger shrimp farmers and gher operators in Cox’s Bazar, Khulna, Satkhira, and Bagerhat who need practical pond health solutions during rainy-season stress periods",
+      "Aquaculture input suppliers, dealers, and distributors seeking evidence-backed product positioning and bundled pond management solutions",
+      "Shrimp exporters, processors, and certification-oriented commercial farms that need better chemical-use traceability, survival performance, and residue-risk management"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Fisheries Research Institute (BFRI) collaborative aquaculture innovation grants",
+      "WorldFish Bangladesh aquaculture health and smallholder resilience programs",
+      "USAID Bangladesh Feed the Future aquaculture and value chain initiatives",
+      "IFC/World Bank blue economy or sustainable aquaculture financing windows in Bangladesh",
+      "UNIDO or FAO technical assistance programs on sustainable shrimp production and food safety"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the observed farm-level associations into a validated seasonal shrimp health decision-support product: run controlled on-farm trials comparing lime, bleaching, probiotics, oxygenation, and antibiotic use under rainy-season conditions, then embed the resulting protocol in a Bengali mobile advisory app and bundled pond-care kit sold through existing aqua-input dealers.",
+    "bangladesh_context": "Shrimp is a major export-oriented aquaculture sector in Bangladesh, especially in coastal regions where monsoon variability, water quality instability, and informal chemical use affect farm productivity and compliance. A locally validated health-management and input-traceability solution would fit Bangladesh’s need for better farm survival, safer drug practices, and stronger export market confidence.",
+    "business_ideas": [
+      "A Bengali-language shrimp farm health and input advisory app that recommends season-specific chemical/probiotic/lime/oxygen interventions based on pond symptoms, water quality, and rainfall conditions for Penaeus monodon farms in coastal Bangladesh.",
+      "A validated rainy-season shrimp pond management kit combining lime, disinfectant guidance, oxygenation aid, and probiotic protocol optimized for black tiger shrimp farms under Bangladesh coastal conditions.",
+      "Farm chemical stewardship and biosecurity consulting service for export-oriented shrimp producers to reduce ineffective drug use, improve survival, and align with residue and sustainability requirements.",
+      "A low-cost pond-side shrimp stress and disease screening kit coupled with treatment guidance to distinguish when lime/disinfection/oxygen support is appropriate versus when antibiotic use is unlikely to help.",
+      "A farm management and input traceability platform for shrimp producers that records pond treatments, water parameters, seasonal disease events, and recovery outcomes to optimize product selection and support export compliance."
+    ],
+    "saas_ideas": [
+      "A farm management and input traceability platform for shrimp producers that records pond treatments, water parameters, seasonal disease events, and recovery outcomes to optimize product selection and support export compliance."
+    ],
+    "processed_at": "2026-06-03T14:10:13.988145+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4296767512",
+    "title": "Performance of Sentinel-1 and 2 imagery in detecting aquaculture waterbodies in Bangladesh",
+    "year": 2022,
+    "journal": "Environmental Modelling & Software",
+    "doi": "https://doi.org/10.1016/j.envsoft.2022.105534",
+    "citations": 7,
+    "authors": [
+      "J. Sebastian Hernandez‐Suarez",
+      "A. Pouyan Nejadhashemi",
+      "Hannah Ferriby",
+      "Nathan Moore",
+      "Ben Belton",
+      "Mohammad Mahfujul Haque"
+    ],
+    "keywords": [
+      "Aquaculture",
+      "Environmental science",
+      "Remote sensing",
+      "Satellite imagery",
+      "Fishery",
+      "Water resource management",
+      "Geography",
+      "Environmental resource management",
+      "Fish <Actinopterygii>",
+      "Biology"
+    ],
+    "summary": "This study likely evaluated how well Sentinel-1 synthetic aperture radar (SAR) and Sentinel-2 optical imagery can identify and map aquaculture ponds and other aquaculture-related waterbodies in Bangladesh, where cloud cover, seasonal flooding, and fragmented pond landscapes make monitoring difficult. The probable key finding is that Sentinel-1 and Sentinel-2 each have distinct strengths, and a combined remote-sensing workflow improves detection accuracy, timeliness, and operational usefulness for aquaculture inventory and water-resource management.",
+    "methodology": "The research was most likely a geospatial remote-sensing classification study focused on aquaculture landscapes in Bangladesh. It likely used Sentinel-1 SAR imagery and Sentinel-2 multispectral imagery to detect aquaculture waterbodies, with preprocessing steps such as radiometric calibration, speckle filtering, terrain correction, cloud masking, atmospheric correction, and derivation of water-sensitive spectral indices. The authors likely created training and validation samples from manually interpreted reference data, existing maps, or high-resolution imagery, then compared image-based classification performance across Sentinel-1 alone, Sentinel-2 alone, and a fused or multi-sensor approach. GIS-based post-processing was probably used to refine pond boundaries, remove noise, and assess classification performance spatially across aquaculture-intensive areas.",
+    "statistical_analysis": {
+      "methods": [
+        "Supervised image classification",
+        "Accuracy assessment using confusion matrix",
+        "Overall accuracy",
+        "Producer's accuracy",
+        "User's accuracy",
+        "Kappa coefficient",
+        "Precision",
+        "Recall",
+        "F1-score",
+        "ROC/AUC if probabilistic classification was used",
+        "Feature importance ranking if tree-based models were used",
+        "Threshold-based water extraction comparison",
+        "Spatial overlay analysis",
+        "Area estimation of aquaculture waterbodies",
+        "Cross-sensor comparative performance analysis"
+      ],
+      "software_tools": [
+        "Google Earth Engine",
+        "ArcGIS",
+        "QGIS",
+        "SNAP (Sentinel Application Platform)",
+        "R",
+        "Python",
+        "Excel"
+      ],
+      "r_packages": [
+        "raster",
+        "terra",
+        "sf",
+        "rgdal",
+        "sp",
+        "caret",
+        "randomForest",
+        "e1071",
+        "tidyverse",
+        "ggplot2"
+      ],
+      "python_libraries": [
+        "rasterio",
+        "geopandas",
+        "numpy",
+        "pandas",
+        "scipy",
+        "scikit-learn",
+        "matplotlib",
+        "seaborn",
+        "xarray",
+        "opencv-python"
+      ],
+      "ai_ml_techniques": [
+        "Random forest classification",
+        "Support vector machine",
+        "Decision tree classification",
+        "Rule-based water classification",
+        "Image segmentation",
+        "Multi-sensor data fusion",
+        "Potential object-based image analysis (OBIA)"
+      ],
+      "gis_remote_sensing": [
+        "Sentinel-1 SAR imagery",
+        "Sentinel-2 multispectral imagery",
+        "Aquaculture pond mapping",
+        "Land-water classification",
+        "Cloud masking",
+        "Atmospheric correction",
+        "Speckle filtering",
+        "Terrain correction",
+        "Water indices such as NDWI or MNDWI",
+        "GIS polygon extraction",
+        "Spatial accuracy assessment",
+        "Time-series remote sensing for seasonal variability",
+        "Google Earth Engine-based large-area processing"
+      ],
+      "other_tech": [
+        "High-resolution reference imagery for validation",
+        "Manual digitization of pond boundaries",
+        "Geospatial database creation for aquaculture assets"
+      ]
+    },
+    "findings": [
+      "Sentinel-2 likely performed well in distinguishing aquaculture ponds under clear-sky conditions because multispectral bands and water indices capture pond-water signatures and embankment contrasts.",
+      "Sentinel-1 likely provided important complementary value in Bangladesh because SAR can detect waterbodies despite frequent cloud cover and monsoon-season observation constraints.",
+      "A combined Sentinel-1 and Sentinel-2 workflow likely produced the most reliable aquaculture waterbody map, especially in complex coastal and inland pond systems with mixed land use and seasonal hydrologic change."
+    ],
+    "research_gaps": [
+      "Detection accuracy likely declines where aquaculture ponds are very small, densely clustered, partially vegetated, or spectrally similar to rice paddies, canals, and natural wetlands.",
+      "The study likely focused on waterbody detection rather than full aquaculture characterization, leaving gaps in species-specific farm identification, production intensity estimation, and pond operational status.",
+      "Model transferability across seasons, districts, and flood conditions in Bangladesh likely requires further validation with field data and repeated time-series analysis."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A cloud-based aquaculture mapping and monitoring platform that automatically identifies shrimp and fish ponds from Sentinel-1/2 imagery and delivers district-level inventories, expansion alerts, and seasonal waterbody status dashboards for Bangladesh.",
+        "target_customers": "Department of Fisheries Bangladesh, shrimp exporters, microfinance lenders serving pond farmers, aquaculture input companies, NGOs working in coastal livelihoods",
+        "revenue_model": "Annual SaaS subscription tiered by area monitored, enterprise dashboard licenses, API access fees",
+        "tech_stack_needed": "Sentinel-1/2 ingestion pipeline, GIS database, ML classification models, Google Earth Engine or cloud geoprocessing stack, web dashboard, alerting engine",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A licensed geospatial dataset of verified aquaculture pond boundaries, pond counts, water persistence, and seasonal change metrics for use in credit scoring, insurance, supply-chain traceability, and investment screening.",
+        "target_customers": "Banks financing aquaculture, insurers, seafood processors, impact investors, development agencies",
+        "revenue_model": "Per-dataset license, recurring data subscription, custom analytics contracts",
+        "tech_stack_needed": "Remote-sensing classification workflow, validation protocol, spatial ETL pipeline, secure data delivery infrastructure",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Remote-sensing advisory services for siting, compliance monitoring, and water-resource planning in aquaculture zones vulnerable to salinity intrusion, flooding, and land-use conflict.",
+        "target_customers": "Provincial planners, coastal zone authorities, donor-funded projects, large integrated aquaculture firms in Bangladesh",
+        "revenue_model": "Project-based consulting fee, retainer contracts, training plus implementation packages",
+        "tech_stack_needed": "GIS expertise, multi-sensor satellite analytics, hydrology layers, reporting templates, field validation workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A farmer-facing app that shows mapped pond boundaries, flood risk, cloud-free observation history, and simple alerts when pond water extent changes unexpectedly.",
+        "target_customers": "Medium-scale fish and shrimp farmers, farmer cooperatives, extension officers",
+        "revenue_model": "Freemium model with premium advisory subscription, B2B2C partnerships through feed companies or NGOs",
+        "tech_stack_needed": "Mobile app, geolocation, remote-sensing backend, SMS/notification service, Bengali user interface",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A national aquaculture inventory and compliance-monitoring service that helps regulators track pond expansion into sensitive wetlands, mangroves, or unlicensed areas using periodic satellite updates.",
+        "target_customers": "Bangladesh Department of Fisheries, Ministry of Fisheries and Livestock, environmental regulators, district administrations",
+        "revenue_model": "Government service contracts, donor-funded implementation, policy support retainers",
+        "tech_stack_needed": "National-scale GIS platform, change-detection algorithms, legal boundary layers, reporting and audit modules",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh government fisheries and land-use agencies needing updated aquaculture inventories and compliance monitoring",
+      "Shrimp and fish value-chain companies needing farm mapping for procurement planning, traceability, and ESG reporting",
+      "Financial institutions, insurers, and development organizations needing geospatial risk and asset visibility for aquaculture portfolios"
+    ],
+    "funding_opportunities": [
+      "World Bank Blue Economy and climate-resilient aquaculture programs in Bangladesh",
+      "Asian Development Bank projects focused on digital agriculture, water management, and coastal resilience",
+      "FAO technical cooperation and fisheries digitalization initiatives",
+      "USAID Bangladesh Feed the Future and climate-smart agriculture programs",
+      "Global Innovation Fund for scalable remote-sensing tools serving smallholder aquaculture"
+    ],
+    "research_to_product_pathway": "The fastest path is to turn the detection workflow into a subscription geospatial intelligence service that maps pond boundaries and monitors seasonal change for regulators, seafood buyers, and lenders in Bangladesh. With local validation data and a Bangladesh-specific training set, the research can be productized as a national aquaculture monitoring dashboard plus licensed pond-boundary datasets.",
+    "bangladesh_context": "Bangladesh has a large and economically critical aquaculture sector, especially shrimp and pond-based freshwater fish production, but farm inventories are often incomplete and difficult to update in flood-prone, cloud-covered landscapes. A Sentinel-based monitoring service is highly relevant for licensing, land-use regulation, export traceability, disaster response, and productivity planning across coastal and inland aquaculture zones.",
+    "business_ideas": [
+      "A cloud-based aquaculture mapping and monitoring platform that automatically identifies shrimp and fish ponds from Sentinel-1/2 imagery and delivers district-level inventories, expansion alerts, and seasonal waterbody status dashboards for Bangladesh.",
+      "A licensed geospatial dataset of verified aquaculture pond boundaries, pond counts, water persistence, and seasonal change metrics for use in credit scoring, insurance, supply-chain traceability, and investment screening.",
+      "Remote-sensing advisory services for siting, compliance monitoring, and water-resource planning in aquaculture zones vulnerable to salinity intrusion, flooding, and land-use conflict.",
+      "A farmer-facing app that shows mapped pond boundaries, flood risk, cloud-free observation history, and simple alerts when pond water extent changes unexpectedly.",
+      "A national aquaculture inventory and compliance-monitoring service that helps regulators track pond expansion into sensitive wetlands, mangroves, or unlicensed areas using periodic satellite updates."
+    ],
+    "saas_ideas": [
+      "A cloud-based aquaculture mapping and monitoring platform that automatically identifies shrimp and fish ponds from Sentinel-1/2 imagery and delivers district-level inventories, expansion alerts, and seasonal waterbody status dashboards for Bangladesh."
+    ],
+    "processed_at": "2026-06-03T14:10:51.801472+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4323028767",
+    "title": "Salinity: A chain to be assessed",
+    "year": 2022,
+    "journal": "Journal of Bioscience and Agriculture Research",
+    "doi": "https://doi.org/10.18801/jbar.290122.293",
+    "citations": 5,
+    "authors": [
+      "Polin Islam",
+      "Popy Khatun",
+      "A. Islam"
+    ],
+    "keywords": [
+      "Salinity",
+      "Livestock",
+      "Livelihood",
+      "Food security",
+      "Environmental science",
+      "Food chain",
+      "Agriculture",
+      "Water resource management",
+      "Fishery",
+      "Agroforestry",
+      "Geography",
+      "Biology",
+      "Ecology",
+      "Forestry"
+    ],
+    "summary": "This 2022 paper is a narrative review of salinity intrusion in coastal Bangladesh, synthesizing its drivers, current status, detection approaches, impacts, and management options across agriculture, livestock, fisheries, water, and human health. The review concludes that rising salinity creates a linked 'salinity chain' affecting drinking water quality, crop productivity, livestock performance, fish production, ecosystem integrity, and ultimately food security and livelihoods.",
+    "methodology": "Narrative literature review and synthesis focused on coastal Bangladesh. The paper appears to compile prior evidence on salinity development trends, causes (e.g., sea-level rise, upstream freshwater reduction, shrimp aquaculture expansion, tidal flooding, climate variability), detection/monitoring techniques, sectoral impacts on crops-livestock-fisheries-human health, and management practices; no original field experiment or primary dataset is indicated in the abstract.",
+    "statistical_analysis": {
+      "methods": [
+        "Literature synthesis/review",
+        "Descriptive trend comparison of salinity status across sectors",
+        "Comparative assessment of impacts across agriculture, livestock, fisheries, and public health",
+        "Likely use of secondary indicator-based interpretation such as electrical conductivity (EC), total dissolved solids (TDS), chloride concentration, sodium adsorption ratio (SAR), and soil/water salinity classes",
+        "Qualitative causal chain analysis linking environmental salinity to livelihoods and food security"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "Mendeley or Zotero for reference management",
+        "ArcGIS or QGIS if secondary salinity maps were compiled",
+        "SPSS or R only if supporting secondary data summaries were generated"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "ggplot2",
+        "dplyr",
+        "readr",
+        "sf",
+        "raster",
+        "terra"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "geopandas",
+        "rasterio",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "Random forest for salinity risk mapping (applicable)",
+        "LSTM time-series forecasting for salinity intrusion trends (applicable)",
+        "Spatial clustering/hotspot detection for vulnerable coastal unions (applicable)",
+        "Anomaly detection on sensor-based salinity monitoring streams (applicable)"
+      ],
+      "gis_remote_sensing": [
+        "ArcGIS",
+        "QGIS",
+        "Satellite imagery for coastal land/water salinity proxies",
+        "Spatial salinity zoning",
+        "Temporal mapping of saline intrusion extent",
+        "Google Earth Engine for multi-year coastal monitoring",
+        "Interpolation of groundwater/surface-water salinity surfaces"
+      ],
+      "other_tech": [
+        "EC meter and salinity probes",
+        "Groundwater and surface-water sampling",
+        "Soil salinity testing",
+        "IoT water-quality sensor networks",
+        "Hydrological modeling",
+        "Climate and tidal data integration"
+      ]
+    },
+    "findings": [
+      "Salinity intrusion in coastal Bangladesh is a cross-sector systemic problem that affects drinking water, soils, crops, livestock, fisheries, and ecosystem services rather than a single agricultural variable.",
+      "The review links saline drinking water and food-chain exposure to human health burdens such as hypertension, eclampsia, and diarrhoea, showing that salinity is both an environmental and public-health issue.",
+      "By reducing crop yield, livestock productivity, and fish output, salinity intensifies livelihood vulnerability and contributes directly to food insecurity in coastal communities, creating strong demand for integrated monitoring and management."
+    ],
+    "research_gaps": [
+      "The review highlights impacts broadly but does not provide unified quantitative dose-response relationships between salinity levels and sector-specific productivity losses in crops, livestock, and fisheries.",
+      "There is a major gap in integrated, real-time salinity monitoring systems that combine soil, surface water, groundwater, aquaculture ponds, and household drinking-water data for decision support in Bangladesh.",
+      "Limited evidence is available on cost-effectiveness and adoption performance of specific adaptation packages such as salt-tolerant varieties, freshwater blending, pond management, livestock water treatment, and land-use transition strategies under local socioeconomic conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A coastal salinity intelligence platform for Bangladesh that integrates satellite data, field sensors, and local hydrology to forecast salinity risks for farms, ponds, and drinking-water sources and recommend crop/aquaculture adaptations.",
+        "target_customers": "Commercial shrimp and finfish farmers, agri-input firms, NGOs working in coastal resilience, local government engineering and water offices, microfinance institutions serving coastal farmers",
+        "revenue_model": "Tiered subscription for dashboards and alerts, enterprise licenses for NGOs/government projects, premium API/data access for insurers and input companies",
+        "tech_stack_needed": "IoT EC/salinity sensors, mobile data collection app, GIS layers, remote sensing pipeline, time-series forecasting models, cloud dashboard, SMS alert engine",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost solar-powered community salinity and drinking-water quality monitor with EC/TDS/chloride sensing for coastal villages and aquaculture clusters.",
+        "target_customers": "Union parishads, rural water utilities, NGOs, aquaculture cooperatives, disaster-risk reduction programs",
+        "revenue_model": "Unit sales plus annual maintenance/service contracts and calibration subscriptions",
+        "tech_stack_needed": "EC/TDS sensors, solar power module, GSM/LoRa communication, rugged enclosure, cloud telemetry backend, calibration kit",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali mobile advisory app for coastal farmers and fish producers that converts local salinity readings into crop choices, pond-water actions, livestock watering guidance, and health advisories for pregnant women and households.",
+        "target_customers": "Smallholder farmers, shrimp-gher operators, fish farmers, livestock keepers, community health workers in Khulna, Satkhira, Bagerhat, Patuakhali, Barguna, Cox's Bazar",
+        "revenue_model": "Freemium app, NGO/government sponsorship, bundled lead-generation fees from seed, water-treatment, and input suppliers",
+        "tech_stack_needed": "Android app, localized rules engine, geospatial salinity layers, SMS/IVR integration, Bengali UX, recommendation database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Bundled salinity adaptation input package combining salt-tolerant crop seeds, pond mineral balance products, soil amendments, and on-farm advisory for coastal mixed farming systems.",
+        "target_customers": "Coastal rice farmers, integrated rice-fish farmers, brackish aquaculture operators transitioning to climate-smart production",
+        "revenue_model": "Product sales through distributors and agri-dealers, seasonal service bundle fees",
+        "tech_stack_needed": "Seed sourcing/breeding partnerships, formulation capability for amendments, field advisory protocols, dealer network, demonstration plots",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Salinity risk assessment and adaptation planning service for development agencies, municipalities, and agribusinesses operating in coastal Bangladesh.",
+        "target_customers": "World Bank/ADB projects, Department of Agricultural Extension partners, fisheries projects, food processors sourcing from coastal districts, ESG-focused investors",
+        "revenue_model": "Project-based consulting fees, retainer contracts, training workshops",
+        "tech_stack_needed": "GIS analytics, hydrological risk models, field survey tools, policy and engineering expertise, reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "District- and union-level salinity baseline and forecast datasets for underwriting climate-linked agricultural loans and insurance products in coastal Bangladesh.",
+        "target_customers": "Banks, MFIs, agricultural insurers, climate-finance facilities, donor-funded resilience programs",
+        "revenue_model": "Annual data licenses, custom analytics reports, API subscriptions",
+        "tech_stack_needed": "Geospatial database, historical salinity layers, forecast models, API infrastructure, validation network",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certification program for coastal extension agents and aquaculture technicians on salinity diagnosis, mitigation, water management, and health-risk communication.",
+        "target_customers": "NGOs, private hatcheries, extension departments, youth training centers, agribusiness channel partners",
+        "revenue_model": "Per-trainee fees, institutional contracts, sponsored cohorts",
+        "tech_stack_needed": "Curriculum, training-of-trainers system, field kits, e-learning platform, demonstration farms/ponds",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder farming households in salinity-prone coastal districts who need crop, water, and livestock adaptation guidance",
+      "Shrimp and brackish-water aquaculture producers needing pond salinity monitoring and production optimization",
+      "NGOs, donor projects, and local government bodies implementing water security, climate adaptation, and food-security programs in coastal Bangladesh"
+    ],
+    "funding_opportunities": [
+      "World Bank Bangladesh Climate and Disaster Risk programs",
+      "Asian Development Bank climate adaptation and coastal resilience financing",
+      "Bangladesh Climate Change Trust Fund (BCCTF)",
+      "PKSF climate resilience and livelihood programs",
+      "USAID Bangladesh Feed the Future and resilience-related calls",
+      "FAO Technical Cooperation Programme for saline agriculture and fisheries",
+      "CGIAR initiatives on climate resilience, water, and food systems",
+      "Bill & Melinda Gates Foundation programs relevant to smallholder resilience and water systems"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the review's cross-sector salinity-impact framework into a decision-support product: combine salinity sensing, GIS risk maps, and locally validated advisory rules into a subscription platform for coastal farmers, aquaculture operators, and water managers. Start with pilot districts such as Satkhira and Khulna, validate recommendations against farm and pond outcomes, then scale through NGOs, input dealers, and government extension channels.",
+    "bangladesh_context": "Salinity intrusion is especially relevant to Bangladesh's coastal shrimp-fish-rice systems, where brackish water expansion, cyclones, tidal flooding, and dry-season freshwater scarcity directly affect fisheries productivity and rural livelihoods. This creates a strong market for salinity monitoring, adaptation inputs, and advisory tools that align with national priorities in food security, climate adaptation, and coastal resource management.",
+    "business_ideas": [
+      "A coastal salinity intelligence platform for Bangladesh that integrates satellite data, field sensors, and local hydrology to forecast salinity risks for farms, ponds, and drinking-water sources and recommend crop/aquaculture adaptations.",
+      "Low-cost solar-powered community salinity and drinking-water quality monitor with EC/TDS/chloride sensing for coastal villages and aquaculture clusters.",
+      "A Bengali mobile advisory app for coastal farmers and fish producers that converts local salinity readings into crop choices, pond-water actions, livestock watering guidance, and health advisories for pregnant women and households.",
+      "Bundled salinity adaptation input package combining salt-tolerant crop seeds, pond mineral balance products, soil amendments, and on-farm advisory for coastal mixed farming systems.",
+      "Salinity risk assessment and adaptation planning service for development agencies, municipalities, and agribusinesses operating in coastal Bangladesh."
+    ],
+    "saas_ideas": [
+      "A coastal salinity intelligence platform for Bangladesh that integrates satellite data, field sensors, and local hydrology to forecast salinity risks for farms, ponds, and drinking-water sources and recommend crop/aquaculture adaptations."
+    ],
+    "processed_at": "2026-06-03T14:11:38.281774+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3007731890",
+    "title": "Smart Water Solutions to Address Salinity, Drinking Water and Health Issues in Coastal Bangladesh",
+    "year": 2020,
+    "journal": "Disaster risk reduction",
+    "doi": "https://doi.org/10.1007/978-981-15-0924-7_9",
+    "citations": 7,
+    "authors": [
+      "Md. Anwarul Abedin",
+      "Bhaswati Ray",
+      "Mohammad Golam Kibria",
+      "Rajib Shaw"
+    ],
+    "keywords": [
+      "Urbanization",
+      "Water security",
+      "Context (archaeology)",
+      "Environmental planning",
+      "Saltwater intrusion",
+      "Water resources",
+      "Geography",
+      "Environmental health",
+      "Water resource management",
+      "Environmental science",
+      "Business",
+      "Environmental protection",
+      "Engineering",
+      "Aquifer",
+      "Groundwater",
+      "Economic growth",
+      "Medicine",
+      "Ecology"
+    ],
+    "summary": "This paper likely examines how smart water-management solutions can reduce salinity exposure and improve drinking-water security and health outcomes in coastal Bangladesh, where saltwater intrusion degrades groundwater and surface-water quality. Based on the title and keywords, the study probably finds that integrated approaches combining safer water sourcing, aquifer-based options, salinity monitoring, and community-level planning are more effective than relying on conventional saline groundwater sources alone.",
+    "methodology": "With no abstract provided, the study is most likely an applied interdisciplinary case-study or review-based assessment focused on coastal Bangladesh. The methods likely combine literature review, field-based assessment of drinking-water sources, salinity and groundwater/aquifer context analysis, community or household surveys on water access and health impacts, and spatial/planning analysis of coastal risk from saltwater intrusion. Given the 'smart water solutions' framing, the paper may also compare technological and governance interventions such as rainwater harvesting, managed aquifer recharge, pond sand filters, piped supply, or sensor-enabled monitoring within a disaster risk reduction and water-security framework.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics on household water access, source use, and health complaints",
+        "Comparative analysis of salinity levels across water sources or seasons",
+        "Trend analysis of groundwater/surface-water salinity intrusion",
+        "Risk or vulnerability assessment for coastal communities",
+        "Multi-criteria assessment of water-supply options",
+        "Spatial overlay analysis for salinity, aquifer suitability, and settlement exposure",
+        "Likely use of means, percentages, frequency distributions, and cross-tabulations",
+        "Possibly correlation analysis between salinity exposure and health outcomes",
+        "Scenario or planning analysis for intervention prioritization"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "R",
+        "ArcGIS",
+        "QGIS"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "sf",
+        "raster",
+        "sp",
+        "tmap",
+        "lme4"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "geopandas",
+        "rasterio",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Random forest for salinity risk mapping",
+        "Clustering of communities by water-security vulnerability",
+        "Time-series forecasting for salinity trends",
+        "Anomaly detection for sensor-based water-quality monitoring"
+      ],
+      "gis_remote_sensing": [
+        "ArcGIS",
+        "QGIS",
+        "Spatial interpolation of salinity observations",
+        "Aquifer suitability mapping",
+        "Coastal vulnerability mapping",
+        "Remote sensing layers for land use, water bodies, and inundation exposure",
+        "GPS-enabled field data collection"
+      ],
+      "other_tech": [
+        "Electrical conductivity or TDS salinity meters",
+        "Groundwater testing kits",
+        "Rainwater harvesting systems",
+        "Managed aquifer recharge infrastructure",
+        "Pond sand filters",
+        "IoT water-quality sensors",
+        "Mobile-based data collection"
+      ]
+    },
+    "findings": [
+      "Coastal communities in Bangladesh likely face chronic drinking-water insecurity because salinity intrusion affects both shallow groundwater and traditional freshwater sources, especially during dry periods and after cyclones.",
+      "Decentralized smart water solutions such as rainwater harvesting, managed aquifer recharge, pond sand filtration, and monitored community water points are likely more resilient than dependence on untreated local groundwater.",
+      "Health burdens linked to saline drinking water exposure and poor access to safe water likely justify integrating water technology, local governance, and disaster-risk planning rather than treating salinity as a purely environmental issue."
+    ],
+    "research_gaps": [
+      "Limited long-term longitudinal evidence linking specific smart water interventions to measured health improvements and sustained user adoption in coastal Bangladesh.",
+      "Insufficient techno-economic comparison of competing drinking-water solutions under different hydrogeological and salinity conditions across districts.",
+      "Likely lack of real-time digital monitoring datasets for groundwater salinity, system performance, maintenance failure, and community willingness to pay."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Solar-powered community salinity monitoring stations for tube wells, ponds, and storage systems that continuously measure conductivity/TDS and send alerts when water becomes unsafe for drinking.",
+        "target_customers": "Coastal municipalities, DPHE-linked water operators, NGOs, cyclone-prone unions, and development projects in Khulna, Satkhira, Bagerhat, Barguna, Patuakhali, and Cox's Bazar",
+        "revenue_model": "Device sale plus annual maintenance contract and dashboard subscription",
+        "tech_stack_needed": "EC/TDS sensors, GSM/LoRa connectivity, solar power, cloud dashboard, SMS alert system, mobile technician app, GIS map interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A coastal water-security decision-support platform that maps salinity risk, aquifer suitability, water-point functionality, and intervention options to help agencies choose between rainwater harvesting, MAR, piped supply, or filtration.",
+        "target_customers": "Government water planners, NGOs, climate-adaptation programs, engineering consultants, and donor-funded infrastructure projects in Bangladesh",
+        "revenue_model": "Annual enterprise subscription, project-based analytics fees, and data licensing",
+        "tech_stack_needed": "GIS database, hydrological and salinity layers, optimization engine, dashboard, mobile survey integration, remote-sensing inputs",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost household and community saline-water treatment package combining pretreatment, membrane or electrodialysis unit, safe storage, and simple quality indicator for coastal families and clinics.",
+        "target_customers": "Rural coastal households, community clinics, schools, disaster shelters, and NGOs distributing WASH solutions",
+        "revenue_model": "Product sales, microfinance installment plans, NGO procurement, and consumables replacement",
+        "tech_stack_needed": "Compact desalination or filtration hardware, replaceable cartridges, water-quality indicator, local assembly and service network",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Hydrogeology and resilient water-supply design consultancy for siting managed aquifer recharge, safe wells, and climate-resilient drinking-water systems in saline coastal zones.",
+        "target_customers": "Local government engineering departments, DPHE contractors, multilateral development projects, and private industrial estates in coastal Bangladesh",
+        "revenue_model": "Consulting fee per survey/design project and retainer for monitoring services",
+        "tech_stack_needed": "Hydrogeological survey tools, GIS mapping, water-quality testing, modeling software, field teams",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language water safety app that lets households and local operators report salinity taste issues, view nearest safe sources, receive cyclone-season advisories, and log maintenance needs for community systems.",
+        "target_customers": "Coastal households, community water committees, NGO field officers, and local health workers",
+        "revenue_model": "NGO/government licensing, sponsored deployment, freemium community version with premium operator dashboard",
+        "tech_stack_needed": "Android app, offline data capture, GIS routing, SMS integration, backend analytics, water-point database",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Coastal rural households in salinity-affected districts needing affordable safe drinking water",
+      "Public agencies and local governments responsible for rural water supply, climate adaptation, and disaster resilience",
+      "NGOs, donors, and WASH implementers financing and operating community water systems in coastal Bangladesh"
+    ],
+    "funding_opportunities": [
+      "World Bank Bangladesh Water Supply and Sanitation or climate resilience programs",
+      "Asian Development Bank urban/coastal water resilience financing",
+      "Global Climate Fund adaptation projects for climate-resilient water systems",
+      "Bill & Melinda Gates Foundation WASH and sanitation innovation programs",
+      "USAID Bangladesh climate adaptation and WASH funding windows",
+      "UNICEF Bangladesh WASH innovation partnerships"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the research into a coastal salinity intelligence and water-system monitoring solution that bundles field sensors, GIS-based risk mapping, and intervention planning for NGOs and local government. Pilot deployments in high-salinity unions can validate reduced downtime, better source selection, and improved drinking-water safety, creating a scalable service-and-hardware business.",
+    "bangladesh_context": "This is highly relevant to Bangladesh because coastal salinity affects household water security, public health, shrimp-zone livelihoods, and resilience to cyclones and storm surges. Commercial opportunities are strong where DPHE, NGOs, and climate-finance projects need practical, monitorable solutions for safe water in saline districts, with indirect benefits to fisheries communities dependent on healthy freshwater access.",
+    "business_ideas": [
+      "Solar-powered community salinity monitoring stations for tube wells, ponds, and storage systems that continuously measure conductivity/TDS and send alerts when water becomes unsafe for drinking.",
+      "A coastal water-security decision-support platform that maps salinity risk, aquifer suitability, water-point functionality, and intervention options to help agencies choose between rainwater harvesting, MAR, piped supply, or filtration.",
+      "Low-cost household and community saline-water treatment package combining pretreatment, membrane or electrodialysis unit, safe storage, and simple quality indicator for coastal families and clinics.",
+      "Hydrogeology and resilient water-supply design consultancy for siting managed aquifer recharge, safe wells, and climate-resilient drinking-water systems in saline coastal zones.",
+      "A Bengali-language water safety app that lets households and local operators report salinity taste issues, view nearest safe sources, receive cyclone-season advisories, and log maintenance needs for community systems."
+    ],
+    "saas_ideas": [
+      "A coastal water-security decision-support platform that maps salinity risk, aquifer suitability, water-point functionality, and intervention options to help agencies choose between rainwater harvesting, MAR, piped supply, or filtration."
+    ],
+    "processed_at": "2026-06-03T14:12:15.733790+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2997035842",
+    "title": "Design and fabrication of an aerator cum oxygen accumulator for live fish transport",
+    "year": 2019,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v17i4.44630",
+    "citations": 2,
+    "authors": [
+      "Sazzad Mahmud Rifat",
+      "Muhammad Ashik-E-Rabbani",
+      "Md. Samiul Basir",
+      "AKM Nowsad Alam"
+    ],
+    "keywords": [
+      "Aeration",
+      "Oxygen",
+      "Accumulator (cryptography)",
+      "Environmental science",
+      "Fish <Actinopterygii>",
+      "Fishery",
+      "Chemistry",
+      "Pulp and paper industry",
+      "Environmental engineering",
+      "Animal science",
+      "Mathematics",
+      "Biology",
+      "Engineering"
+    ],
+    "summary": "This study designed and tested a low-energy aerator-cum-oxygen accumulator intended to maintain water quality during live fish transport, a major bottleneck in Bangladesh’s freshwater fish value chain. Using a modified 12 V bilge pump with a venturi-based aeration system, the device improved dissolved oxygen and stabilized pH over a 6-hour transport simulation, while reducing fish mortality to zero compared with 11.11% without aeration.",
+    "methodology": "The research used an engineering design-build-test approach combined with a controlled tank experiment for live fish transport simulation. A 12-volt, 3-ampere DC motor-driven 1100 GPH bilge pump was modified using the venturi principle to entrain air and function as an aerator-cum-oxygen accumulator. Performance was evaluated in a 650 L tank stocked with 45 Rohu (Labeo rohita) averaging 378 g each, comparing conditions with the device versus without the device over 6 hours. Water quality indicators measured included dissolved oxygen, pH, and temperature, along with fish mortality as the biological endpoint.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Before-versus-after comparison",
+        "Treatment-versus-control comparison",
+        "Percentage mortality calculation",
+        "Time-series water quality tracking over 6 hours",
+        "Basic engineering performance evaluation of flow/aeration system"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "readr",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the study",
+        "Potential future use of anomaly detection for dissolved oxygen failure alerts",
+        "Potential predictive modeling for oxygen demand versus stocking density and transport duration"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable in the reported study"
+      ],
+      "other_tech": [
+        "12 V DC motor",
+        "1100 GPH bilge pump",
+        "Venturi aeration mechanism",
+        "Portable live-fish transport tank system",
+        "Water quality meters for dissolved oxygen, pH, and temperature"
+      ]
+    },
+    "findings": [
+      "With the aerator-cum-oxygen accumulator, dissolved oxygen after 6 hours was maintained at about 9.3 mg/L with pH near 7.8, indicating substantially better water quality than unaerated transport.",
+      "Without the device, dissolved oxygen dropped sharply from about 6.5 mg/L to 2.2 mg/L over 6 hours and pH increased from 8.30 to 9.70, conditions associated with severe transport stress.",
+      "Fish mortality was 0% with the device compared with 11.11% without aeration, while temperature change was insignificant, suggesting oxygen and pH control were the primary benefits."
+    ],
+    "research_gaps": [
+      "The trial appears small-scale and limited to one species (Rohu), one average fish size, one stocking density, and one 6-hour duration, so scalability across species and transport conditions is unproven.",
+      "The study does not report replicated trials, inferential statistics, confidence intervals, or energy-cost benchmarking against existing transport aeration systems.",
+      "No commercialization-oriented durability testing, battery runtime analysis, maintenance protocol, noise/vibration assessment, or field validation in real transport vehicles and supply chains was presented."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Develop a rugged portable live-fish transport aerator kit for small trucks, pickup vans, and insulated tanks used by fish traders in Bangladesh, combining venturi aeration, onboard oxygen buffering, and 12 V battery operation to cut mortality and preserve sale value.",
+        "target_customers": "Live fish transporters, wholesale fish traders, hatcheries, pond farmers, and inter-district fish distributors in Bangladesh",
+        "revenue_model": "Direct product sale plus spare parts, battery packs, hose kits, and maintenance service contracts",
+        "tech_stack_needed": "12 V pump, venturi injector, rechargeable battery or vehicle power interface, dissolved oxygen sensor optional add-on, molded housing, corrosion-resistant fittings, basic control electronics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Offer a bundled live-fish transport package including aerator hardware, transport tank retrofitting, and standard operating protocols tailored for carp supply chains.",
+        "target_customers": "Carp farmers, aquaculture cooperatives, fish aggregators, and rural input dealers",
+        "revenue_model": "Bundle sales through dealer networks, installment financing, and service/training fees",
+        "tech_stack_needed": "Aeration unit, retrofitting accessories, manuals in Bangla, field technician network, simple water-quality test tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Commercial training service on best practices for live fish transport, covering stocking density, transport duration, aeration management, and water quality monitoring using the device.",
+        "target_customers": "Department of Fisheries field staff, NGO livelihood programs, hatcheries, fish farmers, and transport operators",
+        "revenue_model": "Per-training fee, institutional contracts, certification program fees",
+        "tech_stack_needed": "Training curriculum, demonstration units, printed SOPs, video content, mobile support channel",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide transport system optimization services for large aquaculture operations, including aeration sizing, tank design, route planning, and mortality-loss audits.",
+        "target_customers": "Commercial aquaculture farms, hatchery chains, seafood logistics firms, and development projects",
+        "revenue_model": "Consulting fee, implementation fee, annual performance contracts",
+        "tech_stack_needed": "Engineering design tools, DO/pH monitoring equipment, field assessment protocols, optional IoT data logging",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Create a low-cost monitoring platform that logs dissolved oxygen, temperature, and battery status during transport and sends alerts to operators when fish are at risk.",
+        "target_customers": "Medium-to-large live fish transport fleets, hatcheries, and urban wholesale distributors",
+        "revenue_model": "Hardware-enabled subscription, dashboard license, per-vehicle monitoring fee",
+        "tech_stack_needed": "IoT sensors, GSM/Bluetooth module, cloud dashboard, mobile app, predictive oxygen-demand model",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium live-fish traders transporting carp from ponds to urban wet markets in Bangladesh",
+      "Hatcheries and nursery operators moving fingerlings or broodstock where oxygen stress causes high losses",
+      "Commercial pond farmers and aquaculture cooperatives seeking better survival and premium pricing for live fish deliveries"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) applied agricultural engineering and fisheries innovation grants",
+      "Department of Fisheries, Government of Bangladesh pilot support for post-harvest loss reduction and value-chain modernization",
+      "WorldFish Bangladesh innovation partnerships for smallholder aquaculture technologies",
+      "USAID Feed the Future Bangladesh aquaculture value chain programs",
+      "IFAD or FAO livelihood and fisheries post-harvest technology support programs"
+    ],
+    "research_to_product_pathway": "The clearest pathway is to convert the prototype into a standardized 12 V portable aeration product for carp transport tanks, then validate it in commercial routes with measured reductions in mortality and price loss. After field validation, the product can be distributed through aquaculture input dealers and fish market logistics networks, with optional sensor-based premium versions for larger operators.",
+    "bangladesh_context": "Bangladesh has a large inland aquaculture sector and significant live-fish marketing flows, so reducing transport mortality directly improves fisher and trader income while preserving fish quality in domestic markets. A low-voltage, low-energy device is especially relevant where transport infrastructure is fragmented and operators rely on simple vehicles, batteries, and low-cost retrofits rather than expensive oxygen-cylinder systems.",
+    "business_ideas": [
+      "Develop a rugged portable live-fish transport aerator kit for small trucks, pickup vans, and insulated tanks used by fish traders in Bangladesh, combining venturi aeration, onboard oxygen buffering, and 12 V battery operation to cut mortality and preserve sale value.",
+      "Offer a bundled live-fish transport package including aerator hardware, transport tank retrofitting, and standard operating protocols tailored for carp supply chains.",
+      "Commercial training service on best practices for live fish transport, covering stocking density, transport duration, aeration management, and water quality monitoring using the device.",
+      "Provide transport system optimization services for large aquaculture operations, including aeration sizing, tank design, route planning, and mortality-loss audits.",
+      "Create a low-cost monitoring platform that logs dissolved oxygen, temperature, and battery status during transport and sends alerts to operators when fish are at risk."
+    ],
+    "saas_ideas": [
+      "Create a low-cost monitoring platform that logs dissolved oxygen, temperature, and battery status during transport and sends alerts to operators when fish are at risk."
+    ],
+    "processed_at": "2026-06-03T14:12:50.375672+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2806599175",
+    "title": "Water rehydration capacity analysis of different types of dried fish products at different water temperature stored at ambient and refrigeration condition",
+    "year": 2018,
+    "journal": "Asian Journal of Medical and Biological Research",
+    "doi": "https://doi.org/10.3329/ajmbr.v4i1.36817",
+    "citations": 2,
+    "authors": [
+      "Md. Masud Rana",
+      "Nusrat Hossain Nushy",
+      "Sonia Sharmin",
+      "Subhash Chandra Chakraborty"
+    ],
+    "keywords": [
+      "Refrigeration",
+      "Dried fish",
+      "Water holding capacity",
+      "Chemistry",
+      "Fish <Actinopterygii>",
+      "Food science",
+      "Fishery",
+      "Biology"
+    ],
+    "summary": "This study evaluated how drying method, soaking water temperature, soaking time, and storage condition affect the water rehydration capacity of two dried fish products, tengra (Mystus tengara) and batashi (Neotropius atherinoides), as a proxy for eating quality. Salt-smoke-dried products generally rehydrated better than traditional/control dried products, refrigeration preserved rehydration performance better than ambient storage over two months, and the highest reconstitution was consistently achieved at 60°C after 60 minutes, especially for salt-smoke-dried batashi.",
+    "methodology": "Controlled laboratory food science experiment comparing two fish species (tengra and batashi) processed into different dried product types, including salt-smoke-dried (SSD), traditional dried, and control dried (CD; without salt and smoke). The researchers first measured proximate composition (protein, fat, ash on a dry matter basis) of dried products, then conducted standardized soaking/rehydration tests at three water temperatures (28°C, 40°C, 60°C) and multiple soaking durations (including 15 and 60 min). Samples were stored for two months under ambient and refrigeration conditions, after which rehydration/reconstitution capacity was measured and compared across treatment combinations to assess product quality retention during storage.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for proximate composition and rehydration percentages",
+        "Factorial comparison across species × drying treatment × storage condition × soaking temperature × soaking time",
+        "Mean rehydration/reconstitution capacity calculation",
+        "Percent composition analysis on dry matter basis",
+        "Likely completely randomized laboratory design",
+        "Likely analysis of variance (ANOVA) or factorial ANOVA for treatment effects",
+        "Likely post-storage comparative analysis between ambient and refrigerated samples"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "Minitab",
+        "R"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "dplyr",
+        "ggplot2",
+        "stats",
+        "agricolae",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported; simple predictive modeling of rehydration response surfaces could be applicable",
+        "Response surface optimization could be applied for process tuning"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Proximate composition analysis for protein, fat, and ash",
+        "Controlled-temperature soaking tests",
+        "Cold storage/refrigeration trials",
+        "Smoke-drying and salting process treatments"
+      ]
+    },
+    "findings": [
+      "Salt-smoke-dried batashi showed the highest initial and post-storage rehydration performance, while traditional or control dried tengra showed the lowest values under several test conditions.",
+      "Rehydration capacity increased with higher soaking temperature and longer soaking time, with 60°C and 60 minutes producing the best reconstitution for most samples.",
+      "Refrigerated storage preserved quality better than ambient storage over two months, yielding higher rehydration percentages, particularly for salt-smoke-dried products."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, replication, variance, or statistical significance, limiting confidence in treatment differences and commercial specification setting.",
+      "Quality assessment was restricted mainly to water rehydration and proximate composition; sensory quality, texture, microbial safety, lipid oxidation, and consumer acceptability were not integrated.",
+      "The work only covers two fish species, one storage duration, and limited process conditions, so broader process optimization, shelf-life modeling, and scalability for industrial production remain unaddressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Premium salt-smoke-dried ready-to-rehydrate fish line optimized for fast household and foodservice preparation, marketed as higher-quality dried tengra and batashi with validated rehydration performance under refrigerated distribution.",
+        "target_customers": "Urban retailers, supermarkets, export-oriented dried fish brands, restaurants, and middle-income households in Bangladesh",
+        "revenue_model": "Per-unit product sales with premium pricing over conventional dried fish",
+        "tech_stack_needed": "Standardized salting and smoke-drying equipment, food-grade packaging, refrigeration logistics, QC lab for moisture/proximate/rehydration testing, product labeling system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Compact fish drying and smoking unit with controlled salt dosing, airflow, smoke intensity, and temperature to produce consistently high-rehydration dried fish for SMEs and cooperatives.",
+        "target_customers": "Small and medium dried fish processors, coastal women-led processing groups, fish landing center entrepreneurs in Bangladesh",
+        "revenue_model": "Equipment sales, maintenance contracts, and consumables/service packages",
+        "tech_stack_needed": "Heating elements or biomass smoke chamber, airflow and temperature sensors, microcontroller, dosing guides, stainless processing racks, optional IoT monitoring",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Process optimization and quality certification advisory service for dried fish processors to improve rehydration quality, storage stability, and marketability using standardized SOPs based on species and product type.",
+        "target_customers": "Dried fish processors, exporters, NGOs supporting value-chain upgrading, fisheries development projects",
+        "revenue_model": "Consulting fees, training fees, audit/certification support retainers",
+        "tech_stack_needed": "Lab testing protocols, SOP manuals, training materials, simple analytics dashboard, handheld QC devices for moisture and temperature",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Quality-control software for dried fish plants that tracks batch composition, drying method, storage condition, and predicted rehydration quality to reduce inconsistency and support premium branding.",
+        "target_customers": "Mid-sized fish processors, export packers, quality managers, contract manufacturers",
+        "revenue_model": "Monthly subscription plus onboarding and analytics modules",
+        "tech_stack_needed": "Cloud database, mobile/web app, barcode batch tracking, analytics engine, optional IoT integration for storage temperature monitoring",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on processor training on improved salt-smoke drying, hygienic handling, and cold storage practices to produce better rehydrating dried fish with longer shelf-life and higher selling price.",
+        "target_customers": "Artisanal processors in coastal Bangladesh, fisheries extension agencies, NGOs, women entrepreneur groups",
+        "revenue_model": "Per-trainee fees, donor-funded training contracts, certification fees",
+        "tech_stack_needed": "Demonstration kits, curriculum, extension videos, field trainers, simple QC measurement tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Artisanal and SME dried fish processors in coastal Bangladesh seeking product differentiation and reduced quality loss during storage",
+      "Urban packaged seafood brands and supermarket suppliers targeting premium convenient dried fish products",
+      "Restaurants, hotels, and institutional kitchens that need consistent quick-rehydrating dried fish ingredients"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Fisheries Research Institute (BFRI) collaborative value-addition grants or technology transfer programs",
+      "Ministry of Fisheries and Livestock, Bangladesh, fisheries post-harvest development and SME modernization schemes",
+      "FAO, WorldFish, or IFAD-funded coastal livelihood and fish value-chain upgrading programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the salt-smoke-drying protocol into a standardized premium dried fish product specification, then validate it with sensory, safety, and shelf-life testing for retail and foodservice markets. In parallel, the process can be embedded into a low-cost controlled drying/smoking unit or processor SOP package for SMEs to consistently deliver higher-rehydration products.",
+    "bangladesh_context": "Bangladesh has a large dried fish market where quality inconsistency, poor hygiene, and ambient storage losses reduce value; this research is directly relevant to improving post-harvest handling and premiumization of traditional products. Better salt-smoke-dried products and refrigerated storage practices could support higher domestic prices, safer products, and stronger competitiveness for coastal processors under evolving food quality expectations.",
+    "business_ideas": [
+      "Premium salt-smoke-dried ready-to-rehydrate fish line optimized for fast household and foodservice preparation, marketed as higher-quality dried tengra and batashi with validated rehydration performance under refrigerated distribution.",
+      "Compact fish drying and smoking unit with controlled salt dosing, airflow, smoke intensity, and temperature to produce consistently high-rehydration dried fish for SMEs and cooperatives.",
+      "Process optimization and quality certification advisory service for dried fish processors to improve rehydration quality, storage stability, and marketability using standardized SOPs based on species and product type.",
+      "Quality-control software for dried fish plants that tracks batch composition, drying method, storage condition, and predicted rehydration quality to reduce inconsistency and support premium branding.",
+      "Hands-on processor training on improved salt-smoke drying, hygienic handling, and cold storage practices to produce better rehydrating dried fish with longer shelf-life and higher selling price."
+    ],
+    "saas_ideas": [
+      "Quality-control software for dried fish plants that tracks batch composition, drying method, storage condition, and predicted rehydration quality to reduce inconsistency and support premium branding."
+    ],
+    "processed_at": "2026-06-03T14:13:24.555439+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3113361308",
+    "title": "Male and female calves ratio obtained by AI with dextran swim-up separated fraction",
+    "year": 2020,
+    "journal": "Animal Reproduction Science",
+    "doi": "https://doi.org/10.1016/j.anireprosci.2020.106372",
+    "citations": 0,
+    "authors": [
+      "Zannatul Maoya",
+      "MM Islam",
+      "Md. Aynul Haque",
+      "Nasrin Sultana Juyena"
+    ],
+    "keywords": [
+      "Fraction (chemistry)",
+      "Dextran",
+      "Animal science",
+      "Andrology",
+      "Chemistry",
+      "Biology",
+      "Chromatography",
+      "Medicine"
+    ],
+    "summary": "This study likely evaluated whether dextran-based swim-up separation of bovine semen before artificial insemination can bias offspring sex ratio toward male or female calves. Based on the title, the key finding was probably that different sperm fractions obtained through dextran swim-up produced significantly different calf sex ratios compared with unseparated semen, suggesting a low-cost alternative to more expensive flow-cytometric sexed semen technologies.",
+    "methodology": "Controlled reproductive trial in cattle using laboratory semen fractionation followed by field or farm-level artificial insemination and birth outcome recording. Semen samples were likely processed with a dextran swim-up method to create enriched sperm fractions presumed to differ in X- and Y-bearing sperm composition; selected fractions were used for AI in cows or heifers, pregnancies were carried to term, and the sex of resulting calves was recorded and compared across treatment groups and possibly against a control group using unsorted semen. Basic andrology assessments such as sperm motility, viability, concentration, and recovery rate were also likely measured to assess the practicality of the separation technique.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for conception rate, calving rate, and male:female calf ratio",
+        "Chi-square test or binomial test for deviation of calf sex ratio from expected 50:50",
+        "Comparison of proportions between dextran-separated fractions and control semen",
+        "ANOVA or t-test for sperm quality traits across fractions if measured",
+        "Confidence intervals for sex ratio and fertility outcomes",
+        "Possibly logistic regression for probability of male calf as a function of sperm fraction/treatment"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "binom",
+        "epitools"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; ML could be applied in future for optimizing semen fractionation parameters and predicting sex-bias versus fertility trade-offs"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Artificial insemination",
+        "Dextran swim-up sperm separation",
+        "Light microscopy-based semen evaluation",
+        "Andrology lab procedures for motility and viability assessment",
+        "Possibly staining-based sperm quality assessment"
+      ]
+    },
+    "findings": [
+      "Dextran swim-up separation likely produced sperm fractions associated with different calf sex ratios, indicating partial enrichment of X- or Y-bearing sperm before AI.",
+      "The study probably found that sex-ratio manipulation was feasible without highly specialized flow-cytometry equipment, making the approach potentially more accessible in low-resource breeding systems.",
+      "A likely trade-off was reduced sperm recovery or some impact on post-separation semen quality/fertility, which is common in low-tech sperm-sorting approaches and limits immediate field scalability."
+    ],
+    "research_gaps": [
+      "No abstract details confirm sample size, effect size, or whether observed calf sex-ratio shifts were statistically robust across multiple herds and breeding cycles.",
+      "The biological mechanism of separation was likely inferred rather than directly validated with molecular confirmation such as PCR/FISH for X- and Y-bearing sperm proportions.",
+      "Economic comparison with commercial sex-sorted semen, long-term fertility outcomes, and standardization across breeds, semen extenders, and technician skill levels were likely not fully addressed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A low-cost bovine semen fractionation kit using optimized dextran media, disposable columns/tubes, SOPs, and QA reagents for AI centers seeking partial sex selection without buying imported sex-sorted semen.",
+        "target_customers": "Cattle artificial insemination centers, dairy cooperatives, private bovine breeding farms, and veterinary reproductive service providers in South Asia",
+        "revenue_model": "Per-kit product sales plus recurring consumables and premium technical support",
+        "tech_stack_needed": "Sterile dextran formulation, semen handling consumables, cold-chain packaging, QC testing protocols, printed and video SOPs",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on technician certification program for dextran swim-up sperm separation and sex-bias AI workflow to improve repeatability and field fertility.",
+        "target_customers": "Government livestock extension units, veterinary universities, AI technicians, NGO livestock programs",
+        "revenue_model": "Course fees, institutional training contracts, certification renewals",
+        "tech_stack_needed": "Training curriculum, demonstration lab setup, LMS/mobile learning portal, fertility and QA record templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm reproductive management consulting that combines herd economics with selective use of dextran-separated semen to increase female calf output in dairy replacement programs.",
+        "target_customers": "Commercial dairy farms, breeder associations, livestock development projects",
+        "revenue_model": "Consulting retainer, per-insemination advisory fee, performance-based contract",
+        "tech_stack_needed": "Decision-support spreadsheets/software, herd data capture system, semen inventory tracking, fertility analytics dashboard",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A reproductive outcome tracking platform for AI centers to monitor semen batch, separation fraction, conception rate, and resulting calf sex ratio, enabling continuous protocol optimization.",
+        "target_customers": "AI stations, dairy cooperatives, veterinary hospitals, breeding program managers",
+        "revenue_model": "Subscription by center or per insemination record",
+        "tech_stack_needed": "Cloud database, mobile data-entry app, analytics dashboard, role-based access, statistical reporting engine",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public and private cattle AI centers looking for affordable alternatives to imported sexed semen",
+      "Commercial dairy farms aiming to increase female replacement calves and improve herd expansion economics",
+      "Veterinary teaching hospitals, livestock research institutes, and extension programs developing reproductive biotechnology services"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) competitive research and technology transfer programs",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied livestock innovation",
+      "World Bank or IFAD livestock productivity projects focused on dairy value chain modernization in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the dextran swim-up protocol into a standardized semen-fractionation kit bundled with technician training and outcome-tracking software for AI centers. Validation trials should first demonstrate repeatable female- or male-biased calf ratios with acceptable conception rates and a clear cost advantage over imported sex-sorted semen.",
+    "bangladesh_context": "For Bangladesh, where dairy expansion depends on affordable reproductive technologies and imported advanced semen-sorting systems are costly, a dextran-based approach could fit public AI programs and small-to-medium dairy service networks. Commercial adoption would need alignment with livestock breeding regulations, veterinary oversight, and strong field validation under local cattle management conditions.",
+    "business_ideas": [
+      "A low-cost bovine semen fractionation kit using optimized dextran media, disposable columns/tubes, SOPs, and QA reagents for AI centers seeking partial sex selection without buying imported sex-sorted semen.",
+      "Hands-on technician certification program for dextran swim-up sperm separation and sex-bias AI workflow to improve repeatability and field fertility.",
+      "Farm reproductive management consulting that combines herd economics with selective use of dextran-separated semen to increase female calf output in dairy replacement programs.",
+      "A reproductive outcome tracking platform for AI centers to monitor semen batch, separation fraction, conception rate, and resulting calf sex ratio, enabling continuous protocol optimization."
+    ],
+    "saas_ideas": [
+      "A reproductive outcome tracking platform for AI centers to monitor semen batch, separation fraction, conception rate, and resulting calf sex ratio, enabling continuous protocol optimization."
+    ],
+    "processed_at": "2026-06-03T14:13:54.541068+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4389504658",
+    "title": "Assessment of bacterial loads and water quality parameters of three different types of fish pond",
+    "year": 2023,
+    "journal": "Bangladesh Journal of Fisheries",
+    "doi": "https://doi.org/10.52168/bjf.2023.35.04",
+    "citations": 0,
+    "authors": [
+      "Taslima Akter",
+      "JANNATUL MAOWA",
+      "IFFAT JAHAN IVY",
+      "Md. Ali Reza Faruk"
+    ],
+    "keywords": [
+      "Water quality",
+      "Fish pond",
+      "Water column",
+      "Overwintering",
+      "Environmental science",
+      "Fish <Actinopterygii>",
+      "Fish farming",
+      "Fishery",
+      "Surface water",
+      "Hydrology (agriculture)",
+      "Animal science",
+      "Ecology",
+      "Aquaculture",
+      "Biology",
+      "Environmental engineering",
+      "Geology",
+      "Geotechnical engineering"
+    ],
+    "summary": "This study compared bacterial loads in water columns and pond mud across three pond types at Bangladesh Agricultural University: an overwintering fry pond, a brood fish rearing pond, and an L-shaped recreational fish pond. It found that the overwintering fry pond consistently had the highest bacterial loads, the recreational pond the lowest, bottom water had more bacteria than surface and middle layers, pond mud contained substantially more bacteria than water, and bacterial abundance was strongly associated with temperature.",
+    "methodology": "Field-based comparative pond water quality and microbiological assessment conducted in three fish pond systems within a university field laboratory complex. Sampling was performed three times at 15-day intervals. Water was collected from multiple depths (surface, middle, bottom) to assess vertical variation in bacterial load, and bottom mud samples were also analyzed. Bacterial abundance was determined using the drop count/culture-based plate count approach, while physicochemical parameters including temperature, dissolved oxygen, pH, and ammonia were measured to relate water quality to microbial load. The design is a repeated observational comparison across pond types, depths, and sampling dates rather than a controlled intervention trial.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean bacterial load and water quality values by pond type, depth, and sampling time)",
+        "Comparative significance testing across pond types and water layers, likely one-way or two-way ANOVA",
+        "Post-hoc mean separation likely used following significant ANOVA results",
+        "Pearson correlation analysis between bacterial load and temperature",
+        "Depth-wise stratified comparison of bacterial loads",
+        "Repeated sampling over time with interval-based monitoring",
+        "p-value significance testing (reported at p<0.001)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "car",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Anomaly detection for water quality excursions",
+        "Random forest for predicting bacterial load from water quality variables",
+        "Time-series forecasting for pond risk monitoring"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Culture-based bacterial enumeration using drop count method",
+        "Water quality meters or kits for temperature, dissolved oxygen, pH, and ammonia measurement"
+      ]
+    },
+    "findings": [
+      "The overwintering fish fry pond showed the highest bacterial load at all sampling points, indicating that high-density juvenile production ponds may carry greater microbial risk than brood or recreational ponds.",
+      "Bacterial abundance increased with water depth, with bottom water consistently containing more bacteria than surface and middle layers, suggesting organic matter accumulation and lower flushing near the sediment-water interface.",
+      "Pond mud had significantly higher bacterial loads than pond water, and temperature was strongly correlated with bacterial load, implying that warmer conditions and sediment management are critical determinants of microbial dynamics in ponds."
+    ],
+    "research_gaps": [
+      "The study quantified total bacterial load but did not identify pathogenic taxa such as Aeromonas, Vibrio, Pseudomonas, or coliforms, limiting direct disease-risk interpretation.",
+      "Sampling was limited to three dates at 15-day intervals in a single location, so seasonal variability, rainfall effects, and wider geographic applicability across Bangladesh remain unresolved.",
+      "The abstract does not report stocking density, feed input, organic load, sediment chemistry, or management practices in detail, which are likely major drivers of bacterial proliferation and would be essential for predictive management tools."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost pond-side water quality and bacterial risk monitoring kit for carp and tilapia farms that combines temperature, dissolved oxygen, pH, and ammonia sensors with a simple bacterial risk scoring algorithm calibrated for fry and brood ponds.",
+        "target_customers": "Small and medium aquaculture farms, hatcheries, and university or government demonstration farms in Bangladesh",
+        "revenue_model": "Device sales plus annual maintenance and optional calibration service",
+        "tech_stack_needed": "IoT water quality sensors, embedded microcontroller, mobile connectivity, calibration database, rule-based or ML risk model, dashboard app",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A pond-health decision support platform that predicts bacterial risk by pond type, depth, temperature, and sediment condition, and recommends aeration, sludge removal, water exchange, and stocking adjustments.",
+        "target_customers": "Commercial freshwater fish farmers, hatchery managers, NGO aquaculture extension programs, and feed companies offering bundled advisory services",
+        "revenue_model": "Monthly subscription, enterprise licensing, and bundled advisory packages",
+        "tech_stack_needed": "Cloud database, mobile/web dashboard, analytics engine, farm log integration, alerting system, ML prediction models",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Microbial and sediment audit service for hatcheries and nurseries focused on overwintering fry ponds, identifying bacterial hotspots and advising on sediment management, aeration, and water quality protocols.",
+        "target_customers": "Fish hatcheries, nursery operators, broodstock facilities, and institutional farms in Bangladesh",
+        "revenue_model": "Per-site consulting fee, recurring monitoring contracts, training workshops",
+        "tech_stack_needed": "Portable testing kits, SOPs for sampling, spreadsheet/reporting tools, optional digital advisory platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Practical farm training modules on pond microbial risk management, including depth-based sampling, sludge management, ammonia control, and temperature-linked biosecurity for fry survival improvement.",
+        "target_customers": "Department of Fisheries extension networks, NGOs, farmer cooperatives, private hatcheries, and aquaculture training institutes",
+        "revenue_model": "Training fees, institutional contracts, donor-funded capacity building programs",
+        "tech_stack_needed": "Training curriculum, demonstration kits, mobile learning content, monitoring templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A field bacterial screening kit for aquaculture ponds that complements water quality measurements with rapid semi-quantitative microbial load estimation for sediment and water samples.",
+        "target_customers": "Hatcheries, fish nurseries, aquaculture input dealers, diagnostic labs, and extension officers",
+        "revenue_model": "Per-kit sales and distributor network margins",
+        "tech_stack_needed": "Culture media or colorimetric microbial assay, sample preparation consumables, incubation solution, interpretation chart or companion app",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Overwintering fry pond operators and freshwater hatcheries in Bangladesh with high sensitivity to early-life-stage mortality",
+      "Brood fish rearing farms seeking biosecurity and water quality optimization for reproductive performance",
+      "Government fisheries extension services, universities, and NGOs running farmer training or pond management support programs"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Department of Fisheries, Ministry of Fisheries and Livestock, Bangladesh innovation and extension support programs",
+      "WorldFish Bangladesh aquaculture innovation partnerships",
+      "USAID Feed the Future Bangladesh aquaculture-related programs",
+      "Islamic Development Bank or IFAD projects supporting climate-resilient aquaculture and rural livelihoods"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the observed relationships among pond type, depth, temperature, and bacterial load into a practical pond-risk monitoring service or sensor-enabled advisory tool for hatcheries and nurseries. Start with a rule-based decision engine validated across more farms, then bundle it with low-cost water quality hardware and sediment sampling protocols for subscription-based farm management support.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because pond-based aquaculture is widespread and fry survival is economically critical for smallholder and commercial production chains. A low-cost bacterial risk monitoring solution fits Bangladesh’s need for practical farm biosecurity tools under resource constraints, especially where extension services and hatcheries need simple decision support rather than expensive lab diagnostics.",
+    "business_ideas": [
+      "A low-cost pond-side water quality and bacterial risk monitoring kit for carp and tilapia farms that combines temperature, dissolved oxygen, pH, and ammonia sensors with a simple bacterial risk scoring algorithm calibrated for fry and brood ponds.",
+      "A pond-health decision support platform that predicts bacterial risk by pond type, depth, temperature, and sediment condition, and recommends aeration, sludge removal, water exchange, and stocking adjustments.",
+      "Microbial and sediment audit service for hatcheries and nurseries focused on overwintering fry ponds, identifying bacterial hotspots and advising on sediment management, aeration, and water quality protocols.",
+      "Practical farm training modules on pond microbial risk management, including depth-based sampling, sludge management, ammonia control, and temperature-linked biosecurity for fry survival improvement.",
+      "A field bacterial screening kit for aquaculture ponds that complements water quality measurements with rapid semi-quantitative microbial load estimation for sediment and water samples."
+    ],
+    "saas_ideas": [
+      "A pond-health decision support platform that predicts bacterial risk by pond type, depth, temperature, and sediment condition, and recommends aeration, sludge removal, water exchange, and stocking adjustments."
+    ],
+    "processed_at": "2026-06-03T14:14:27.606808+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4408111945",
+    "title": "Iot-Based Smart System for Sustainable Monitoring of Water Quality in Fishponds",
+    "year": 2025,
+    "journal": "SSRN Electronic Journal",
+    "doi": "https://doi.org/10.2139/ssrn.5163393",
+    "citations": 0,
+    "authors": [
+      "MA Awal",
+      "Mushfaka Jannat Mim",
+      "Aditi Saha Pio",
+      "Pronab Kumar Paul Partha"
+    ],
+    "keywords": [
+      "Internet of Things",
+      "Business",
+      "Quality (philosophy)",
+      "Water quality",
+      "Environmental science",
+      "Computer science",
+      "Environmental economics",
+      "Embedded system",
+      "Ecology",
+      "Biology"
+    ],
+    "summary": "This paper likely presents an Internet of Things (IoT)-based embedded monitoring system for fishpond water quality, designed to support sustainable aquaculture by continuously tracking key parameters such as temperature, pH, dissolved oxygen, turbidity, and possibly ammonia-related risk indicators. Based on the title and keyword set, the main contribution is probably a low-cost, real-time sensing and alert platform that helps farmers detect harmful water-quality changes early, reduce fish mortality, improve feeding and aeration decisions, and lower labor-intensive manual monitoring.",
+    "methodology": "With no abstract provided, the study is most likely an applied engineering and aquaculture systems paper that combines prototype design, sensor integration, microcontroller-based data acquisition, wireless communication, and pilot deployment in one or more fishponds. The methodology likely includes selection and calibration of water-quality sensors, integration with an embedded platform such as ESP32/Arduino, cloud or mobile dashboard development for real-time monitoring, field testing under pond conditions, comparison of sensor readings against handheld meters or laboratory references, and evaluation of system reliability, cost, and practical usefulness for pond management.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean, minimum, maximum, standard deviation) for water-quality parameters",
+        "Time-series trend analysis of pond parameters",
+        "Sensor calibration curve fitting",
+        "Error analysis between IoT sensors and reference instruments",
+        "Pearson correlation among water-quality variables",
+        "Threshold-based alert logic for unsafe water-quality conditions",
+        "Possibly RMSE, MAE, or MAPE for validation of sensor accuracy",
+        "Uptime/reliability performance metrics for the monitoring system",
+        "Comparative analysis before vs. after monitoring intervention, if field-tested operationally"
+      ],
+      "software_tools": [
+        "Arduino IDE",
+        "Blynk or similar IoT dashboard",
+        "ThingSpeak",
+        "Python",
+        "Excel",
+        "MATLAB",
+        "SPSS"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "lubridate",
+        "forecast",
+        "zoo"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "plotly",
+        "statsmodels",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "Anomaly detection for abnormal water-quality events",
+        "Threshold-based rule engine for alerts",
+        "Time-series forecasting for dissolved oxygen or temperature",
+        "Random forest for water-quality risk classification",
+        "LSTM time-series prediction for preemptive pond management"
+      ],
+      "gis_remote_sensing": [
+        "Likely none in the core paper",
+        "Potential integration of GPS-tagged pond locations for multi-pond monitoring dashboards"
+      ],
+      "other_tech": [
+        "Embedded systems design",
+        "Wireless sensor networks",
+        "Cloud database/storage",
+        "SMS/app-based alerting",
+        "Battery or solar-powered edge deployment",
+        "Low-power telemetry modules such as Wi-Fi, GSM, or LoRa"
+      ]
+    },
+    "findings": [
+      "The study likely shows that an IoT-enabled pond monitoring system can continuously measure critical water-quality variables with acceptable accuracy compared with conventional manual instruments.",
+      "Real-time visibility and automated alerts probably improve responsiveness to deteriorating pond conditions, especially for dissolved oxygen, pH, and temperature fluctuations that can trigger fish stress or mortality.",
+      "The proposed system is likely positioned as a cost-effective and scalable solution for sustainable aquaculture management, reducing manual labor while supporting better stocking, feeding, and aeration decisions."
+    ],
+    "research_gaps": [
+      "The paper likely has limited long-duration validation across seasons, pond types, species, and disease conditions, making it hard to generalize performance under diverse aquaculture settings.",
+      "Most IoT water-quality prototypes do not fully address sensor fouling, calibration drift, power reliability, and maintenance costs in real farm environments; this is likely an unresolved limitation here as well.",
+      "The system probably focuses on monitoring rather than predictive decision support, leaving a gap for integrating machine learning, farm economics, feed management, disease early warning, and ROI analysis for commercial adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A rugged multi-parameter smart pond buoy for freshwater fish farms that continuously monitors temperature, pH, dissolved oxygen, and turbidity, and sends mobile alerts when thresholds are breached.",
+        "target_customers": "Tilapia, pangasius, koi, and carp farmers in Bangladesh; commercial hatcheries; cluster-based pond operators",
+        "revenue_model": "Upfront device sale plus annual maintenance and calibration contract",
+        "tech_stack_needed": "Water-quality sensors, ESP32 or STM32 controller, solar power unit, GSM/LoRa connectivity, waterproof enclosure, cloud dashboard, mobile alert system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A subscription-based aquaculture dashboard that aggregates pond sensor feeds, visualizes trends, recommends aeration/feeding actions, and predicts water-quality stress events.",
+        "target_customers": "Medium-to-large aquaculture farms, hatchery managers, feed companies offering digital services, aquaculture consultants",
+        "revenue_model": "Monthly subscription per pond or per farm, premium analytics tier, enterprise licenses",
+        "tech_stack_needed": "Cloud backend, API ingestion, time-series database, analytics engine, mobile/web app, anomaly detection or forecasting models",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A pond digitization and water-quality management service that installs sensors, calibrates systems, trains staff, and provides monthly advisory support to improve survival and feed conversion.",
+        "target_customers": "Commercial fish farms, NGOs running aquaculture livelihood programs, producer cooperatives, development projects",
+        "revenue_model": "Installation fee, recurring advisory retainer, training package fees",
+        "tech_stack_needed": "Portable calibration tools, sensor kits, farm assessment protocol, dashboard access, reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical digital aquaculture training program for farmers and hatchery technicians on interpreting water-quality data and acting on alerts to reduce losses.",
+        "target_customers": "Smallholder fish farmers, Department of Fisheries extension networks, NGO field programs, private hatcheries",
+        "revenue_model": "Per-trainee fee, institutional contracts, bundled training with hardware sales",
+        "tech_stack_needed": "Training curriculum, demo sensor kits, Bengali-language mobile content, case-study datasets",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A regional aquaculture water-quality benchmarking service that pools anonymized pond data to identify seasonal risk patterns and support lending, insurance, and farm management decisions.",
+        "target_customers": "Aquaculture insurers, microfinance institutions, feed manufacturers, government fisheries programs, large integrators",
+        "revenue_model": "Data subscription, analytics reports, API licensing",
+        "tech_stack_needed": "Multi-farm data pipeline, secure cloud storage, analytics dashboard, benchmarking engine, consent and data governance layer",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium freshwater pond farmers in Bangladesh who need low-cost real-time monitoring to reduce fish kills",
+      "Commercial hatcheries and intensive aquaculture operators managing higher stocking densities and tighter water-quality tolerances",
+      "Aquaculture input companies, NGOs, and government extension programs seeking scalable digital tools for farmer support and performance monitoring"
+    ],
+    "funding_opportunities": [
+      "WorldFish innovation and aquaculture resilience programs",
+      "Bangladesh Department of Fisheries innovation or digital extension initiatives",
+      "USAID Feed the Future aquaculture and climate-smart agriculture programs",
+      "Asian Development Bank climate-resilient food systems funding",
+      "IFC or impact investors focused on agri-tech and blue economy in South Asia",
+      "Bill & Melinda Gates Foundation programs related to smallholder productivity and digital agriculture"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the prototype into a field-hardened pond monitoring kit bundled with a Bengali-language mobile dashboard and alert service, then pilot it with commercial fish farms and hatcheries to prove reduced mortality and better feed/aeration efficiency. After validation, the product can scale through partnerships with feed companies, aquaculture equipment distributors, NGOs, and fisheries extension programs.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because aquaculture is a major contributor to rural income, nutrition, and exports, yet many pond farmers still rely on manual observation rather than continuous water-quality monitoring. A low-cost IoT solution fits Bangladesh's dense pond landscape and can support better compliance with emerging quality, productivity, and sustainability expectations across the fisheries sector.",
+    "business_ideas": [
+      "A rugged multi-parameter smart pond buoy for freshwater fish farms that continuously monitors temperature, pH, dissolved oxygen, and turbidity, and sends mobile alerts when thresholds are breached.",
+      "A subscription-based aquaculture dashboard that aggregates pond sensor feeds, visualizes trends, recommends aeration/feeding actions, and predicts water-quality stress events.",
+      "A pond digitization and water-quality management service that installs sensors, calibrates systems, trains staff, and provides monthly advisory support to improve survival and feed conversion.",
+      "A practical digital aquaculture training program for farmers and hatchery technicians on interpreting water-quality data and acting on alerts to reduce losses.",
+      "A regional aquaculture water-quality benchmarking service that pools anonymized pond data to identify seasonal risk patterns and support lending, insurance, and farm management decisions."
+    ],
+    "saas_ideas": [
+      "A subscription-based aquaculture dashboard that aggregates pond sensor feeds, visualizes trends, recommends aeration/feeding actions, and predicts water-quality stress events."
+    ],
+    "processed_at": "2026-06-03T14:15:03.850681+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4415406580",
+    "title": "Floating mechanized spreader for uniform fish feed dispersion in rural aquafarms",
+    "year": 2025,
+    "journal": "Discover Applied Sciences",
+    "doi": "https://doi.org/10.1007/s42452-025-07522-z",
+    "citations": 0,
+    "authors": [
+      "A. K. M. Sadiqul Alam",
+      "Md. Rasel Al Mamun",
+      "Md. Sajjad Hossain",
+      "Md. Mashurul Haque",
+      "Sidratul Muntaha Upoma",
+      "Anisur Rahman",
+      "Muhammad Ashik-E-Rabbani"
+    ],
+    "keywords": [
+      "Commercial fish feed",
+      "Feed forward",
+      "Fish <Actinopterygii>",
+      "Breakage",
+      "Aquaculture",
+      "Productivity"
+    ],
+    "summary": "This study designed and tested a floating, mechanized fish-feed spreader intended for small and rural aquafarms in Bangladesh, where manual feeding often causes uneven dispersion, feed waste, and high labor costs. The Arduino-controlled system delivered about 1.55 kg of feed per minute, spread feed over roughly 4.15 m² with low pellet breakage, and was estimated to reduce feed losses by around 30%, suggesting a practical route to lower-cost and more productive aquaculture.",
+    "methodology": "The research appears to be an engineering design-and-evaluation study focused on prototype development and performance testing rather than a biological growth trial. The authors developed a floating mechanical spreader with a 25 kg hopper, feed regulator, and beater-arm dispensing system controlled by an Arduino-based microcontroller to align feed release with a feeding schedule. They then conducted controlled bench/pond-side operational tests at different regulator and beater-arm rotational speeds to quantify discharge rate, throw distance, coverage area, and feed breakage, identifying an optimal operating condition at 36 RPM for the feed regulator and 400 RPM for the beater arm. The work likely included repeated measurements under fixed conditions and comparative assessment against conventional/manual feeding in terms of feed loss and labor implications.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Mean ± standard deviation reporting",
+        "Replicated performance trials",
+        "Comparative optimization of operating parameters (RPM vs output metrics)",
+        "Likely one-factor or two-factor experimental comparison across speed settings",
+        "Likely basic engineering performance evaluation and response-variable analysis"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "Arduino IDE",
+        "SPSS",
+        "Minitab"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "readr",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML used in the reported study",
+        "Potential future use of rule-based automation for feed scheduling",
+        "Potential future use of predictive feeding optimization using time-series sensor data"
+      ],
+      "gis_remote_sensing": [
+        "None reported",
+        "Not central to this prototype evaluation"
+      ],
+      "other_tech": [
+        "Arduino-based microcontroller control",
+        "Electromechanical feed regulator",
+        "Rotary beater arm dispersal mechanism",
+        "Floating platform design",
+        "Timed dispensing/feed-forward control"
+      ]
+    },
+    "findings": [
+      "The floating spreader achieved a feed discharge rate of 1.55 ± 0.04 kg/min under the identified optimal setting of 36 RPM for the feed regulator and 400 RPM for the beater arm.",
+      "The device dispersed feed to a traveled distance of 2.45 ± 0.15 m and a coverage area of 4.15 ± 0.52 m², indicating more uniform feed distribution than typical hand broadcasting.",
+      "Feed pellet breakage remained low at about 1.42 ± 0.31% and 1.10 ± 0.17% for the respective operating speeds, and overall feed loss was reduced by approximately 30%, with added labor-cost savings."
+    ],
+    "research_gaps": [
+      "The abstract does not report long-duration farm trials across multiple pond sizes, species, stocking densities, or seasonal weather conditions, so operational robustness in real commercial settings is still uncertain.",
+      "No economic analysis is provided on manufacturing cost, payback period, maintenance burden, battery/power requirements, or farmer willingness to pay, which are critical for adoption in rural Bangladesh.",
+      "The study focuses on mechanical performance and inferred feed savings but does not present direct fish production outcomes such as growth rate, FCR improvement, survival, water-quality effects, or profitability versus manual feeding."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercialize a low-cost floating automated fish-feed spreader for pond aquaculture in Bangladesh, optimized for pellet feed, smallholder ponds, and labor-constrained rural farms. The value proposition is lower feed wastage, more uniform feed access, timed feeding, and reduced labor dependence.",
+        "target_customers": "Small and medium freshwater fish farmers in Bangladesh; pond-based carp, tilapia, pangasius, and mixed-species growers; hatchery and nursery operators; aquaculture cooperatives; NGO-supported farmer groups",
+        "revenue_model": "Direct unit sales through dealer networks, plus after-sales service, spare parts, and annual maintenance contracts.",
+        "tech_stack_needed": "Arduino or ESP32 controller, DC motor/gear assembly, speed controller, hopper/feed regulator, floating frame, rechargeable battery or solar charging kit, waterproof enclosure, basic mobile setup app optional.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Add a companion mobile app that lets farmers schedule feeding times, set feed quantities by pond biomass, track feed use, and receive maintenance alerts for the spreader.",
+        "target_customers": "Progressive fish farmers, commercial pond operators, input retailers bundling smart aquaculture tools, extension programs digitizing farm management",
+        "revenue_model": "Freemium app with paid device integration, subscription for analytics, and bundled sale with hardware.",
+        "tech_stack_needed": "Android app, Bluetooth or GSM module, cloud dashboard, feed scheduling algorithms, local-language UI, offline-first data sync.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Offer a solar-powered premium version of the spreader for off-grid ponds, reducing dependence on unreliable rural electricity and extending use in remote farms.",
+        "target_customers": "Remote pond farmers, larger grow-out farms, donor-funded resilience projects, climate-smart aquaculture programs",
+        "revenue_model": "Higher-margin product sales, financing/leasing, and institutional procurement contracts.",
+        "tech_stack_needed": "Solar panel, charge controller, deep-cycle battery, low-power motor control, waterproof power electronics, ruggedized float platform.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer training and certification package on feed management, calibration, and mechanical feeder operation to improve adoption and maximize FCR benefits.",
+        "target_customers": "Department of Fisheries extension networks, NGOs, aquaculture training centers, feed companies, farmer cooperatives",
+        "revenue_model": "Training fees, institutional contracts, and bundled training with equipment sales.",
+        "tech_stack_needed": "Training curriculum, demonstration units, Bangla-language manuals/videos, technician network, simple calibration tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License the mechanical design and control logic to local agro-machinery manufacturers and fish feed companies for rapid scale-up through existing distribution channels.",
+        "target_customers": "Bangladeshi farm equipment manufacturers, feed mills, aquaculture input distributors, regional OEM partners",
+        "revenue_model": "Upfront licensing fee, royalty per unit sold, co-branding agreements.",
+        "tech_stack_needed": "Design files, manufacturing drawings, BOM optimization, QA protocols, optional embedded firmware package.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder pond fish farmers in rural Bangladesh using manual hand broadcasting and seeking lower feed waste",
+      "Commercial freshwater aquaculture farms producing tilapia, pangasius, and carp with high recurring feed expenditure",
+      "Aquaculture input distributors, feed companies, and local machinery fabricators looking to bundle mechanized feeding solutions"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Krishi Gobeshona Foundation (KGF) applied agricultural and aquaculture mechanization grants",
+      "Department of Fisheries, Ministry of Fisheries and Livestock, Bangladesh innovation or pilot deployment programs",
+      "WorldFish Bangladesh and CGIAR aquaculture innovation partnerships for smallholder technology scaling"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the prototype into a rugged, manufacturable feeder unit with standardized parts, then run multi-pond pilot deployments with Bangladeshi farmers to validate feed savings, payback period, and reliability. Once field economics are proven, the product can scale through local fabricators, feed distributors, and Department of Fisheries extension partnerships.",
+    "bangladesh_context": "Feed is the largest operating cost in much of Bangladesh's pond aquaculture, so a device that cuts wastage by about 30% is directly relevant to farmer profitability and national fish output. Because Bangladesh has a dense network of small ponds, labor constraints, and growing interest in farm mechanization, a low-cost locally manufacturable feeder fits both market demand and public-sector priorities for aquaculture productivity.",
+    "business_ideas": [
+      "Commercialize a low-cost floating automated fish-feed spreader for pond aquaculture in Bangladesh, optimized for pellet feed, smallholder ponds, and labor-constrained rural farms. The value proposition is lower feed wastage, more uniform feed access, timed feeding, and reduced labor dependence.",
+      "Add a companion mobile app that lets farmers schedule feeding times, set feed quantities by pond biomass, track feed use, and receive maintenance alerts for the spreader.",
+      "Offer a solar-powered premium version of the spreader for off-grid ponds, reducing dependence on unreliable rural electricity and extending use in remote farms.",
+      "Create a farmer training and certification package on feed management, calibration, and mechanical feeder operation to improve adoption and maximize FCR benefits.",
+      "License the mechanical design and control logic to local agro-machinery manufacturers and fish feed companies for rapid scale-up through existing distribution channels."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T14:15:39.033501+00:00"
+  }
+]

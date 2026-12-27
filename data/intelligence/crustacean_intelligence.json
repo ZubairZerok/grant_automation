@@ -1,0 +1,2006 @@
+[
+  {
+    "id": "https://openalex.org/W2135963380",
+    "title": "Freshwater prawn farming in Bangladesh: history, present status and future prospects",
+    "year": 2008,
+    "journal": "Aquaculture Research",
+    "doi": "https://doi.org/10.1111/j.1365-2109.2008.01931.x",
+    "citations": 129,
+    "authors": [
+      "Nesar Ahmed",
+      "Harvey Demaine",
+      "James Muir"
+    ],
+    "keywords": [
+      "Biology",
+      "Prawn",
+      "Fishery",
+      "Agriculture",
+      "Aquaculture",
+      "Biotechnology",
+      "Ecology",
+      "Fish <Actinopterygii>"
+    ],
+    "summary": "This paper synthesizes the development of freshwater prawn farming in Bangladesh, focusing on how Macrobrachium rosenbergii aquaculture became a major export-oriented rural industry over roughly two decades. It concludes that the sector has strong economic and livelihood potential but faces sustainability constraints related to seed supply, farming practices, environmental management, market structure, and the need for targeted research and development.",
+    "methodology": "Narrative sector review and synthesis paper. The authors likely used secondary data analysis from government fisheries statistics, export records, prior academic studies, development reports, and sectoral observations to reconstruct the history, production systems, socioeconomic importance, and future prospects of freshwater prawn farming in Bangladesh. The study appears descriptive rather than experimental, with emphasis on value chain structure, farming practices, rural livelihoods, and policy/research needs.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics on production volume, area under cultivation, export earnings, and growth trends",
+        "Time-series trend comparison using national aquaculture and export data",
+        "Comparative sectoral analysis across production stages and regions",
+        "Value-chain/economic characterization of input supply, farming, and export linkages",
+        "Likely use of percentages, averages, growth rates, and tabular summaries rather than inferential statistics"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "Stata",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr",
+        "forecast"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Time-series forecasting for prawn production and export demand",
+        "Farm clustering/segmentation for extension targeting",
+        "Price forecasting models for export-oriented aquaculture value chains",
+        "Risk scoring for disease, input shortage, and crop failure"
+      ],
+      "gis_remote_sensing": [
+        "GIS mapping of prawn farming districts",
+        "Land-use mapping of gher systems",
+        "Remote sensing for waterbody and pond expansion tracking",
+        "Spatial suitability mapping for freshwater prawn aquaculture"
+      ],
+      "other_tech": [
+        "Hatchery technology for post-larvae production",
+        "Water quality testing kits",
+        "Cold-chain and traceability systems for export compliance",
+        "Feed formulation and farm management tools"
+      ]
+    },
+    "findings": [
+      "Freshwater prawn farming emerged as one of Bangladesh’s most important aquaculture subsectors because of its export earnings and integration with rural agro-based livelihoods, especially through gher-based farming systems.",
+      "The sector creates broad livelihood opportunities for rural households, including farmers, fry collectors, hatchery operators, feed/input suppliers, laborers, traders, processors, and exporters.",
+      "Despite positive long-term prospects, sustained growth depends on improvements in seed quality and availability, better farm management, stronger extension and research support, environmental safeguards, and more resilient market and value-chain systems."
+    ],
+    "research_gaps": [
+      "Limited farm-level quantitative evidence on productivity drivers, profitability variation, disease loss, and input-use efficiency across different prawn farming systems in Bangladesh.",
+      "Insufficient applied research on sustainable hatchery seed production, domestication/broodstock improvement, feed optimization, and water-quality management tailored to smallholder gher systems.",
+      "Weak evidence base on environmental externalities, climate vulnerability, traceability requirements for export markets, and scalable digital extension models for dispersed rural prawn farmers."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language prawn farm advisory app for gher farmers that provides stocking calendars, water-quality checklists, feed scheduling, disease symptom triage, and local market price alerts for Macrobrachium rosenbergii production.",
+        "target_customers": "Small and medium freshwater prawn farmers in Khulna, Bagerhat, Satkhira, Jessore, and other southwest Bangladesh aquaculture clusters; NGOs and extension projects serving them.",
+        "revenue_model": "Freemium subscription for farmers, B2B licensing to NGOs/input companies, and commission from embedded input and seed marketplace referrals.",
+        "tech_stack_needed": "Android app, SMS/IVR fallback, farmer database, local language UI, rule-based advisory engine, optional ML-based yield and disease-risk scoring, cloud dashboard for extension agents.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Certified high-quality freshwater prawn seed and nursery package combining hatchery post-larvae, acclimation protocols, and survival-guarantee technical support for smallholders.",
+        "target_customers": "Bangladeshi hatcheries, nursery operators, and grow-out prawn farmers seeking more reliable stocking material than wild or inconsistent seed sources.",
+        "revenue_model": "Sale of seed batches, bundled nursery kits, premium technical service contracts, and recurring seasonal supply agreements.",
+        "tech_stack_needed": "Hatchery QA protocols, broodstock management, larval rearing systems, transport oxygenation, simple traceability software, and field survival monitoring.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A traceability and compliance platform for prawn exporters and processors that tracks farm origin, input records, harvest batches, and quality checks to satisfy international seafood buyers.",
+        "target_customers": "Seafood processors, exporters, export associations, and large aggregators in Bangladesh supplying EU, US, and Asian markets.",
+        "revenue_model": "Annual SaaS subscription, per-batch traceability fees, onboarding and compliance consulting, and enterprise reporting modules.",
+        "tech_stack_needed": "Cloud database, QR/batch tracking, mobile data collection, exporter dashboard, audit logs, API integrations, and optional GIS farm registry.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on prawn farming certification program for rural farmers covering gher design, polyculture management, feed use, water quality, survival optimization, and export-quality handling.",
+        "target_customers": "Smallholder prawn farmers, youth entrepreneurs, NGO livelihood projects, microfinance-linked producer groups, and government extension programs.",
+        "revenue_model": "Per-trainee fees, donor-funded cohorts, institutional contracts with NGOs/government, and sale of printed/digital training materials.",
+        "tech_stack_needed": "Curriculum development, demonstration farms, digital learning content, trainer network, assessment tools, and mobile follow-up support.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Commercial farm optimization and cluster development consulting for investors and cooperatives entering freshwater prawn aquaculture in Bangladesh.",
+        "target_customers": "Domestic agribusiness investors, cooperatives, development agencies, commercial farms, and impact investors evaluating prawn value-chain opportunities.",
+        "revenue_model": "Project-based consulting fees, feasibility study contracts, cluster diagnostics, and ongoing technical retainer services.",
+        "tech_stack_needed": "Financial models, GIS suitability assessments, farm benchmarking tools, production planning templates, and market intelligence datasets.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder gher-based freshwater prawn farmers in southwest Bangladesh who need better seed, husbandry advice, and market access.",
+      "Prawn hatcheries, nurseries, feed dealers, and input suppliers serving the Macrobrachium rosenbergii value chain.",
+      "Export processors, seafood traders, and compliance-focused aggregators targeting premium international prawn markets."
+    ],
+    "funding_opportunities": [
+      "WorldFish and CGIAR aquaculture innovation programs in South Asia",
+      "Bangladesh Department of Fisheries and Ministry of Fisheries and Livestock development grants/projects",
+      "IFAD rural livelihoods and aquaculture value-chain financing programs",
+      "USAID Bangladesh agricultural market systems and climate-resilient aquaculture initiatives",
+      "Asian Development Bank agribusiness, food security, and blue economy programs in Bangladesh",
+      "IDRC or FCDO-funded inclusive aquaculture and digital extension initiatives"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the paper’s sector-level insights on constraints—especially seed quality, farm management, and market inefficiencies—into a prawn farmer digital advisory and traceability platform bundled with certified seed supply and extension services. Start in the southwest gher belt with farmer cooperatives and exporters, then scale by linking advisory data to input sales, compliance reporting, and production financing.",
+    "bangladesh_context": "Freshwater prawn is highly relevant to Bangladesh because it combines export revenue generation with rural employment in the southwest’s gher farming systems, where aquaculture is deeply tied to household livelihoods. Commercialization must fit Bangladesh’s smallholder-dominated production structure, Department of Fisheries oversight, and increasing pressure for export traceability, quality assurance, and climate-resilient aquaculture practices.",
+    "business_ideas": [
+      "A Bengali-language prawn farm advisory app for gher farmers that provides stocking calendars, water-quality checklists, feed scheduling, disease symptom triage, and local market price alerts for Macrobrachium rosenbergii production.",
+      "Certified high-quality freshwater prawn seed and nursery package combining hatchery post-larvae, acclimation protocols, and survival-guarantee technical support for smallholders.",
+      "A traceability and compliance platform for prawn exporters and processors that tracks farm origin, input records, harvest batches, and quality checks to satisfy international seafood buyers.",
+      "Hands-on prawn farming certification program for rural farmers covering gher design, polyculture management, feed use, water quality, survival optimization, and export-quality handling.",
+      "Commercial farm optimization and cluster development consulting for investors and cooperatives entering freshwater prawn aquaculture in Bangladesh."
+    ],
+    "saas_ideas": [
+      "A traceability and compliance platform for prawn exporters and processors that tracks farm origin, input records, harvest batches, and quality checks to satisfy international seafood buyers."
+    ],
+    "processed_at": "2026-06-03T08:58:17.810318+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4408951217",
+    "title": "Reproductive biology of the freshwater prawn Macrobrachium rude (Decapoda: Palaemonidae)",
+    "year": 2025,
+    "journal": "Fisheries Science",
+    "doi": "https://doi.org/10.1007/s12562-025-01873-7",
+    "citations": 3,
+    "authors": [
+      "Ferdous Ahamed",
+      "Mahamudul Hoque Rimon",
+      "Susen Sarker",
+      "Zoarder Faruque Ahmed",
+      "Jun Ohtomi"
+    ],
+    "keywords": [
+      "Palaemonidae",
+      "Prawn",
+      "Decapoda",
+      "Biology",
+      "Fishery",
+      "Reproductive biology",
+      "Macrobrachium",
+      "Macrobrachium rosenbergii",
+      "Zoology",
+      "Crustacean",
+      "Embryo",
+      "Embryogenesis"
+    ],
+    "summary": "This study provides the first species-specific reproductive biology dataset for the freshwater prawn Macrobrachium rude in Bangladesh, focusing on sex structure, female maturation size, spawning pattern, egg development, and fecundity. The authors found that females reach 50% maturity at 8.4 mm carapace length, larger females carry more eggs, and ovarian redevelopment during egg incubation suggests females may spawn multiple times within a reproductive season, making the species relevant for fishery management and possible seed production planning.",
+    "methodology": "The research was an observational reproductive biology study based on morphometric and gonadal examination of 917 wild-caught M. rude individuals. Specimens were sexed and measured by carapace length, females were categorized by maturity and ovigerous condition, egg development stages were examined, egg size was measured across developmental stages, and fecundity was quantified by counting eggs carried by berried females. The study likely used size-class frequency analysis for sex ratio, logistic estimation of size at 50% maturity, and regression/correlation analyses linking female size with egg number and egg dimensions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for size distribution and sex composition",
+        "Sex-ratio analysis by size class, likely chi-square goodness-of-fit test against 1:1 ratio",
+        "Logistic regression or maturity ogive analysis to estimate size at 50% maturity (L50/CL50)",
+        "Linear regression between female carapace length and fecundity",
+        "Correlation analysis between female size and egg size",
+        "Comparison of ovarian maturity proportions across egg developmental stages",
+        "Analysis of variance or t-tests for differences in egg size among developmental stages",
+        "Scatterplot-based morphometric analysis",
+        "Frequency distribution analysis"
+      ],
+      "software_tools": [
+        "R",
+        "SPSS",
+        "GraphPad Prism",
+        "SigmaPlot",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "FSA",
+        "MASS",
+        "car"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; potential future application includes predictive spawning models from morphometric and seasonal data"
+      ],
+      "gis_remote_sensing": [
+        "None reported or implied in the abstract"
+      ],
+      "other_tech": [
+        "Stereo microscopy for gonad and egg observation",
+        "Morphometric measurement using calipers or ocular micrometer",
+        "Egg counting from ovigerous females"
+      ]
+    },
+    "findings": [
+      "The population showed size-dependent sex structure, with males dominating smaller size classes and females dominating larger size classes.",
+      "Female sexual maturity was estimated at 8.4 mm carapace length, providing a practical biological threshold for harvest regulation or broodstock selection.",
+      "Ovigerous females lacked mature ovaries immediately after spawning but redeveloped mature ovaries as embryos advanced toward hatching, indicating probable multiple spawning within a reproductive period; fecundity increased significantly with female size, while egg size increased with embryonic development rather than maternal size."
+    ],
+    "research_gaps": [
+      "The study appears confined to reproductive descriptors and does not identify the seasonal calendar, environmental triggers, or peak breeding months needed for hatchery scheduling and fishery closure design.",
+      "No larval rearing, broodstock nutrition, captive maturation, or domestication trials were conducted, limiting immediate translation into aquaculture protocols for M. rude.",
+      "The work does not include geographic variation, stock structure, genetics, population abundance, or exploitation-rate assessment, which are necessary for scaling conservation or commercialization decisions across Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a pilot broodstock-to-seed production package for Macrobrachium rude using the 8.4 mm CL maturity benchmark to select females and optimize hatchery holding of near-hatching multiple-spawn broodstock. The value proposition is a new indigenous high-value prawn seed source for diversified freshwater aquaculture in Bangladesh.",
+        "target_customers": "Small and medium freshwater hatcheries, prawn nurseries, integrated rice-prawn farmers, and district-level aquaculture entrepreneurs in Bangladesh",
+        "revenue_model": "Sale of broodstock management protocols, hatchery starter kits, and seed/post-larvae; later recurring revenue from seed supply contracts",
+        "tech_stack_needed": "Broodstock holding tanks, aeration, water-quality monitoring, microscopy for egg staging, mobile recordkeeping app, hatchery SOPs, larval feed production system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Create a Bengali-language broodstock and spawning management app for freshwater prawn collectors and hatcheries that estimates maturity from carapace length, records egg stage, predicts hatch timing, and recommends broodstock handling actions.",
+        "target_customers": "Prawn hatchery managers, broodstock traders, extension officers, and commercial nursery operators in Bangladesh",
+        "revenue_model": "Freemium subscription, hatchery enterprise license, and bundled advisory services",
+        "tech_stack_needed": "Android app, image-assisted egg-stage logging, cloud database, analytics dashboard, offline data capture, simple predictive rules engine",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Launch a hands-on training and certification program on indigenous freshwater prawn reproductive assessment, including sexing, CL measurement, maturity staging, fecundity estimation, and broodstock selection for M. rude and related Macrobrachium species.",
+        "target_customers": "Department of Fisheries field staff, NGO aquaculture projects, university labs, hatchery technicians, and private farm managers",
+        "revenue_model": "Per-trainee fee, institutional training contracts, donor-funded capacity building",
+        "tech_stack_needed": "Training manuals, demonstration hatchery facilities, microscopy kits, digital learning modules, certification platform",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide fishery management advisory services to design minimum-size harvest guidance and seasonal broodstock protection rules for local inland fisheries exploiting M. rude, using the maturity threshold and multiple-spawning evidence.",
+        "target_customers": "Bangladesh Department of Fisheries, local government bodies, conservation NGOs, community fishery co-management groups",
+        "revenue_model": "Consulting contracts, policy study fees, monitoring and evaluation retainers",
+        "tech_stack_needed": "Biostatistical workflow, field sampling templates, dashboard reporting, stakeholder workshop tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop a low-cost reproductive biology field kit for freshwater prawns containing CL gauges, egg-stage reference cards, portable magnifier/microscope, and digital fecundity worksheets tailored for South Asian crustacean field surveys.",
+        "target_customers": "Universities, fisheries colleges, government labs, NGOs, and hatcheries",
+        "revenue_model": "Product sales and institutional bulk procurement",
+        "tech_stack_needed": "Injection-molded measuring tools, printed diagnostic keys, portable optics, companion spreadsheet/app",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Freshwater prawn hatcheries and nurseries in Bangladesh seeking new native species diversification beyond Macrobrachium rosenbergii",
+      "Smallholder and semi-commercial inland aquaculture farmers interested in high-value indigenous crustaceans for polyculture or niche markets",
+      "Government fisheries regulators, extension services, and development NGOs needing evidence-based broodstock conservation and harvest rules for inland prawn fisheries"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Fisheries Research Institute (BFRI) competitive research and technology transfer programs",
+      "Department of Fisheries, Ministry of Fisheries and Livestock, Bangladesh development and innovation schemes for inland aquaculture",
+      "WorldFish Bangladesh and CGIAR aquatic food systems programs supporting sustainable aquaculture and smallholder value chains"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the maturity-size and spawning-cycle findings into a broodstock selection and hatchery management protocol for M. rude, then validate it through pilot seed production with private hatcheries in Bangladesh. Once hatch timing, larval survival, and nursery performance are standardized, the protocol can be sold as a hatchery package and scaled through training plus seed supply contracts.",
+    "bangladesh_context": "M. rude has market value and food preference in Bangladesh, so reproductive benchmarks such as the 8.4 mm maturity size can directly inform both hatchery broodstock selection and biologically grounded catch regulations. This is especially relevant in Bangladesh, where inland fisheries and freshwater prawn farming are economically important and where indigenous species diversification could reduce overreliance on a few cultured taxa such as M. rosenbergii.",
+    "business_ideas": [
+      "Develop a pilot broodstock-to-seed production package for Macrobrachium rude using the 8.4 mm CL maturity benchmark to select females and optimize hatchery holding of near-hatching multiple-spawn broodstock. The value proposition is a new indigenous high-value prawn seed source for diversified freshwater aquaculture in Bangladesh.",
+      "Create a Bengali-language broodstock and spawning management app for freshwater prawn collectors and hatcheries that estimates maturity from carapace length, records egg stage, predicts hatch timing, and recommends broodstock handling actions.",
+      "Launch a hands-on training and certification program on indigenous freshwater prawn reproductive assessment, including sexing, CL measurement, maturity staging, fecundity estimation, and broodstock selection for M. rude and related Macrobrachium species.",
+      "Provide fishery management advisory services to design minimum-size harvest guidance and seasonal broodstock protection rules for local inland fisheries exploiting M. rude, using the maturity threshold and multiple-spawning evidence.",
+      "Develop a low-cost reproductive biology field kit for freshwater prawns containing CL gauges, egg-stage reference cards, portable magnifier/microscope, and digital fecundity worksheets tailored for South Asian crustacean field surveys."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:54:53.558749+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2576147235",
+    "title": "An overview of the genus Plesionika Bate, 1888 (Decapoda, Caridea, Pandalidae) in Asian waters",
+    "year": 2017,
+    "journal": "Zootaxa",
+    "doi": "https://doi.org/10.11646/zootaxa.4221.5.6",
+    "citations": 11,
+    "authors": [
+      "Ferdous Ahamed",
+      "Irene Azevedo Cardoso",
+      "Zoarder Faruque Ahmed",
+      "Md. Yeamin Hossain",
+      "Jun Ohtomi"
+    ],
+    "keywords": [
+      "Biology",
+      "Caridea",
+      "Benthic zone",
+      "Genus",
+      "Pelagic zone",
+      "Decapoda",
+      "Taxonomy (biology)",
+      "Ecology",
+      "Temperate climate",
+      "Zoology",
+      "Key (lock)",
+      "Crustacean",
+      "Fishery"
+    ],
+    "summary": "This paper is a taxonomic overview of the shrimp genus Plesionika in Asian waters, aiming to consolidate species-level knowledge and provide an identification key for the 45 species reported from the region. It highlights that Plesionika is a diverse Indo-West Pacific-dominated genus of benthic to nektobenthic shrimps, but that Asian research has focused mostly on taxonomy while biological, ecological, and fishery-relevant information remains limited.",
+    "methodology": "The study is a taxonomic synthesis/review rather than an experimental or field-survey paper. It compiles published occurrence and taxonomic records of Asian Plesionika species, updates regional species inventory counts, and constructs a diagnostic identification key with brief taxonomic notes based on comparative morphology and literature-based species descriptions.",
+    "statistical_analysis": {
+      "methods": [
+        "Literature-based species inventory compilation",
+        "Comparative morphological diagnosis",
+        "Dichotomous taxonomic key construction",
+        "Descriptive biogeographic synthesis",
+        "Qualitative review of species occurrence records"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "Word processing/document layout tools for key preparation",
+        "Reference management software such as EndNote or Zotero"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "stringr",
+        "taxize"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "Automated taxonomic name reconciliation",
+        "NLP-assisted literature mining for species occurrence extraction",
+        "Image-based crustacean species classification using CNNs (applicable, not reported)"
+      ],
+      "gis_remote_sensing": [
+        "QGIS",
+        "ArcGIS",
+        "Species occurrence mapping",
+        "Marine biogeographic distribution visualization"
+      ],
+      "other_tech": [
+        "Classical morphological taxonomy",
+        "Museum/specimen curation",
+        "Taxonomic keys",
+        "Digital imaging of diagnostic characters",
+        "DNA barcoding as a recommended complementary tool, though not indicated in the abstract"
+      ]
+    },
+    "findings": [
+      "A total of 45 Plesionika species are recognized as occurring in Asian waters out of 93 species known globally.",
+      "The genus is especially diverse in the Indo-West Pacific and occupies benthic to nektobenthic habitats while feeding on both pelagic and benthic resources.",
+      "Asian studies on Plesionika have been dominated by taxonomic reporting, and the paper addresses identification needs by providing a regional species key and concise taxonomic notes."
+    ],
+    "research_gaps": [
+      "There is very limited biological information for Asian Plesionika species, including growth, reproduction, life history, and trophic ecology.",
+      "Regional records rely heavily on morphology-based taxonomy, creating risk of misidentification and leaving cryptic diversity unresolved without molecular validation.",
+      "The review does not provide fishery stock assessment, abundance trends, habitat vulnerability analysis, or standardized spatial databases for management and commercial use."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A subscription-based digital crustacean identification and distribution intelligence platform for Indo-Pacific fisheries that converts taxonomic keys and occurrence records for Plesionika and related pandalids into searchable decision-support tools.",
+        "target_customers": "Marine fisheries departments, seafood exporters, university marine labs, biodiversity consultancies, and deep-sea survey contractors in Asia",
+        "revenue_model": "Annual institutional subscription with premium data export and API access",
+        "tech_stack_needed": "Web app, relational taxonomy database, georeferenced occurrence layers, image library, rule-based identification engine, optional CNN image classifier, cloud hosting",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A field identification app for shrimp landings and bycatch monitoring that helps users distinguish commercially relevant Plesionika species using morphological characters, annotated images, and local-language guidance.",
+        "target_customers": "Fish landing inspectors, trawl fleet operators, onboard observers, fisheries extension officers, and academic field teams in Bangladesh and Southeast Asia",
+        "revenue_model": "Freemium app with paid offline packs, agency licenses, and training bundles",
+        "tech_stack_needed": "Android/iOS app, image annotation module, offline taxonomy key, camera integration, multilingual UI, syncable catch logging backend",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Taxonomy-to-management advisory service for governments and seafood companies needing species-level identification protocols for deep-water shrimp resources, bycatch compliance, and biodiversity impact assessments.",
+        "target_customers": "National fisheries regulators, EIAs for offshore development, seafood certification bodies, and industrial trawl companies",
+        "revenue_model": "Project-based consulting fees and retained advisory contracts",
+        "tech_stack_needed": "Taxonomic expertise, digital ID protocols, specimen imaging setup, optional DNA barcoding partnerships, reporting workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A curated reference collection and molecular voucher toolkit for Asian Plesionika, combining morphological keys with barcode reference sequences to reduce misidentification in fisheries and biodiversity surveys.",
+        "target_customers": "Museums, marine research institutes, universities, and stock assessment programs",
+        "revenue_model": "Sale of reference kits, database access fees, and contract validation services",
+        "tech_stack_needed": "Specimen repository, imaging station, PCR/barcoding workflow, sequence database, LIMS",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Professional training modules on shrimp taxonomy, digital identification, and fishery monitoring focused on pandalid shrimps in Asian waters.",
+        "target_customers": "Government fisheries officers, NGO marine programs, postgraduate marine biology departments, and seafood quality-control teams",
+        "revenue_model": "Per-trainee course fees, institutional workshops, certification programs",
+        "tech_stack_needed": "E-learning platform, specimen image sets, interactive taxonomic keys, virtual lab materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Government marine fisheries and stock assessment units in Asian coastal states needing accurate species-level monitoring of deep-water shrimps",
+      "Seafood exporters, processors, and industrial trawl operators requiring traceable species identification for compliance and market access",
+      "Universities, museums, and marine biodiversity research institutes conducting crustacean taxonomy, ecology, and baseline surveys"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Fisheries and Livestock research grants and Department of Fisheries innovation programs",
+      "BIMSTEC and Bay of Bengal Programme Inter-Governmental Organisation (BOBP-IGO) marine fisheries capacity-building support",
+      "FAO technical cooperation projects on fisheries data systems, taxonomy, and biodiversity monitoring",
+      "WorldFish aquatic food systems grants relevant to Bay of Bengal fisheries",
+      "The Rufford Foundation or National Geographic Society small grants for marine biodiversity documentation",
+      "GBIF data mobilization or biodiversity informatics funding for occurrence database development"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the paper’s regional species key and taxonomic synthesis into a digital identification and occurrence platform for fisheries monitoring, then add specimen image libraries and DNA-barcode validation to create a paid compliance and survey tool. This can scale from Plesionika to broader commercial shrimp and bycatch taxa used by regulators and seafood companies.",
+    "bangladesh_context": "Bangladesh’s marine fisheries sector in the Bay of Bengal could benefit from better identification of deep-water and bycatch shrimps, especially for landing statistics, biodiversity monitoring, and export traceability. Since one author group is Bangladesh-linked and local taxonomic capacity is limited, a Bangladesh-focused digital key and training service would fit both research and fisheries management needs.",
+    "business_ideas": [
+      "A subscription-based digital crustacean identification and distribution intelligence platform for Indo-Pacific fisheries that converts taxonomic keys and occurrence records for Plesionika and related pandalids into searchable decision-support tools.",
+      "A field identification app for shrimp landings and bycatch monitoring that helps users distinguish commercially relevant Plesionika species using morphological characters, annotated images, and local-language guidance.",
+      "Taxonomy-to-management advisory service for governments and seafood companies needing species-level identification protocols for deep-water shrimp resources, bycatch compliance, and biodiversity impact assessments.",
+      "A curated reference collection and molecular voucher toolkit for Asian Plesionika, combining morphological keys with barcode reference sequences to reduce misidentification in fisheries and biodiversity surveys.",
+      "Professional training modules on shrimp taxonomy, digital identification, and fishery monitoring focused on pandalid shrimps in Asian waters."
+    ],
+    "saas_ideas": [
+      "A subscription-based digital crustacean identification and distribution intelligence platform for Indo-Pacific fisheries that converts taxonomic keys and occurrence records for Plesionika and related pandalids into searchable decision-support tools."
+    ],
+    "processed_at": "2026-06-03T16:55:26.175465+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2992728366",
+    "title": "Morphometric identification of mud crabs of the genus Scylla available in Bangladesh waters",
+    "year": 2018,
+    "journal": "Bangladesh Journal of Fisheries",
+    "doi": null,
+    "citations": 6,
+    "authors": [
+      "Ireen Parvin",
+      "Kazi Md. Navid Islam",
+      "Md. Enamul Hoq",
+      "Md. Samsul Alam"
+    ],
+    "keywords": [
+      "Carapace",
+      "Biology",
+      "Genus",
+      "Decapoda",
+      "Zoology",
+      "Crustacean"
+    ],
+    "summary": "This study examined mud crabs collected from five coastal locations in Bangladesh to resolve long-standing taxonomic confusion within the genus Scylla using morphometric measurements. By analyzing 84 specimens across 27 body ratios with multivariate statistics, the authors identified three distinct morphotypes that most closely resemble Scylla serrata, S. olivacea, and S. paramamosain, while noting that molecular validation is still needed to confirm species identity versus morphological plasticity.",
+    "methodology": "The research used a field-based taxonomic survey and laboratory morphometric analysis. A total of 84 mud crab specimens were collected from five coastal sites in Bangladesh waters, measured for multiple carapace and body dimensions, converted into 27 morphometric ratios to reduce size effects, and then analyzed using multivariate statistics to discriminate among morphotypes and assess whether distinct Scylla forms occur in the country.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (means and standard deviations of carapace width by morphotype)",
+        "Morphometric ratio analysis",
+        "Significance testing across morphometric variables (likely ANOVA and/or multigroup mean comparison tests)",
+        "Discriminant function analysis (DFA)",
+        "Principal component analysis (PCA)",
+        "Classification accuracy assessment using discriminant function scores",
+        "Multivariate morphometric discrimination"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel",
+        "PAST"
+      ],
+      "r_packages": [
+        "stats",
+        "MASS",
+        "FactoMineR",
+        "ade4",
+        "ggplot2",
+        "dplyr",
+        "candisc"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "scikit-learn",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Multivariate classification",
+        "Morphotype clustering",
+        "Discriminant classification",
+        "Potential future computer-vision based crab species identification"
+      ],
+      "gis_remote_sensing": [
+        "None reported",
+        "Potential geotagged coastal sampling map using QGIS or ArcGIS for future scale-up"
+      ],
+      "other_tech": [
+        "Classical morphometrics",
+        "Digital caliper-based morphometric measurement",
+        "Recommended future DNA barcoding and PCR-based species confirmation"
+      ]
+    },
+    "findings": [
+      "Morphometric analysis of 84 crabs separated Bangladesh Scylla specimens into three clear morphotypes rather than a single homogeneous stock.",
+      "Twenty-five of 27 morphometric ratios showed significant differences among forms, indicating strong discriminatory power for species-level or morphotype-level identification.",
+      "Principal component and discriminant analyses supported high classification success, and the three morphotypes were interpreted as resembling S. serrata, S. olivacea, and S. paramamosain, though molecular confirmation remains necessary."
+    ],
+    "research_gaps": [
+      "Species assignments were based only on morphology; no molecular tools such as DNA barcoding were used to confirm taxonomic identity.",
+      "The sample size was modest and geographically limited to five coastal locations, which may not capture full population-level variation across Bangladesh waters.",
+      "The study did not link morphotypes to aquaculture performance traits such as growth rate, meat yield, salinity tolerance, disease resistance, or market value."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A field-ready mud crab species identification kit combining illustrated morphometric keys, caliper templates, and optional DNA barcode confirmation for hatcheries, traders, and regulators to distinguish S. serrata, S. olivacea, and S. paramamosain accurately.",
+        "target_customers": "Mud crab hatcheries, crab fattening farms, seafood exporters, Bangladesh fisheries inspectors, university labs",
+        "revenue_model": "Per-kit sales plus recurring consumable sales for molecular confirmation cartridges or lab testing fees",
+        "tech_stack_needed": "Morphometric database, printed or digital identification protocol, calipers, reference imagery, PCR or portable barcoding workflow, sample preservation tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A smartphone app for mud crab species and morphotype identification using guided morphometric input and image-assisted classification to improve broodstock selection, pricing, and traceability.",
+        "target_customers": "Crab farmers in coastal Bangladesh, landing center traders, extension officers, seafood aggregators",
+        "revenue_model": "Freemium app with paid premium analytics, enterprise licenses for exporters, and training subscriptions",
+        "tech_stack_needed": "Android app, image capture workflow, morphometric rule engine, ML classifier, cloud database, Bengali language interface",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Species verification and broodstock advisory service for mud crab aquaculture operations to match the right Scylla type to local salinity, grow-out conditions, and export market preferences.",
+        "target_customers": "Commercial crab farms, hatchery investors, NGOs running coastal livelihood programs, government aquaculture projects",
+        "revenue_model": "Consulting fee, farm audit contracts, training workshops, subscription-based advisory",
+        "tech_stack_needed": "Morphometric SOPs, field sampling protocols, optional DNA validation partnerships, farm data collection tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized Scylla morphometric analytics platform for universities and fisheries agencies that automates PCA/DFA classification and builds a national reference library of crab phenotypes.",
+        "target_customers": "Fisheries research institutes, universities, Department of Fisheries Bangladesh, international marine biodiversity projects",
+        "revenue_model": "Institutional software license, customization fees, annual maintenance and database hosting",
+        "tech_stack_needed": "Web dashboard, statistical engine, specimen database, image repository, exportable reports, API integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training and certification program for crab collectors, hatchery technicians, and inspectors on species identification, broodstock grading, and traceable handling of Scylla species.",
+        "target_customers": "Department of Fisheries staff, private hatcheries, coastal cooperatives, seafood processors, NGO livelihood trainers",
+        "revenue_model": "Per-trainee fees, institutional contracts, donor-funded capacity-building packages",
+        "tech_stack_needed": "Training manuals, specimen sets, morphometric tools, bilingual digital modules, assessment and certification system",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Coastal mud crab farmers and fattening operators in Khulna, Satkhira, Bagerhat, Cox's Bazar, and adjacent estuarine zones",
+      "Mud crab hatcheries and broodstock suppliers needing species-pure or trait-targeted seed production",
+      "Seafood exporters and processors supplying premium live or chilled mud crab to regional and international markets"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Fisheries Research Institute (BFRI) competitive research and technology transfer programs",
+      "Department of Fisheries Bangladesh and Blue Economy Cell innovation support for coastal aquaculture",
+      "WorldFish Bangladesh coastal aquaculture and value-chain development grants",
+      "FAO Technical Cooperation Programme for fisheries traceability and species identification systems",
+      "International Foundation for Science (IFS) grants for early-career aquatic biodiversity and aquaculture researchers",
+      "USAID Bangladesh or Feed the Future aquaculture value-chain and digital extension funding"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the study’s discriminating morphometric ratios into a standardized digital identification tool for farms, traders, and regulators, then validate it with DNA barcoding to create a trusted commercial species-verification service. This can quickly evolve into a mobile app plus paid certification workflow for broodstock selection, hatchery supply chains, and export traceability.",
+    "bangladesh_context": "Mud crab is a high-value coastal fishery and aquaculture commodity in Bangladesh, so reliable Scylla identification can improve broodstock management, reduce seed-stock confusion, and support premium export positioning. This is especially relevant for estuarine farming zones where species-specific performance under salinity variation affects farm profitability and where regulators increasingly need better traceability and biodiversity documentation.",
+    "business_ideas": [
+      "A field-ready mud crab species identification kit combining illustrated morphometric keys, caliper templates, and optional DNA barcode confirmation for hatcheries, traders, and regulators to distinguish S. serrata, S. olivacea, and S. paramamosain accurately.",
+      "A smartphone app for mud crab species and morphotype identification using guided morphometric input and image-assisted classification to improve broodstock selection, pricing, and traceability.",
+      "Species verification and broodstock advisory service for mud crab aquaculture operations to match the right Scylla type to local salinity, grow-out conditions, and export market preferences.",
+      "A standardized Scylla morphometric analytics platform for universities and fisheries agencies that automates PCA/DFA classification and builds a national reference library of crab phenotypes.",
+      "Hands-on training and certification program for crab collectors, hatchery technicians, and inspectors on species identification, broodstock grading, and traceable handling of Scylla species."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:55:58.896004+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2100295828",
+    "title": "Over-wintering growth of Macrobrachium rosenbergii (de Man) with carp polyculture in Bangladesh fed formulated diets",
+    "year": 2006,
+    "journal": "Aquaculture Research",
+    "doi": "https://doi.org/10.1111/j.1365-2109.2006.01571.x",
+    "citations": 7,
+    "authors": [
+      "Md. Arshad Hossain",
+      "Abu Syed Md. Kibria"
+    ],
+    "keywords": [
+      "Catla",
+      "Macrobrachium rosenbergii",
+      "Polyculture",
+      "Prawn",
+      "Labeo",
+      "Biology",
+      "Bran",
+      "Animal science",
+      "Fishery",
+      "Carp",
+      "Meal",
+      "Fish meal",
+      "Aquaculture",
+      "Veterinary medicine",
+      "Fish <Actinopterygii>",
+      "Food science",
+      "Ecology"
+    ],
+    "summary": "This study tested whether juvenile giant freshwater prawn (Macrobrachium rosenbergii) could be profitably overwintered in Bangladesh in polyculture with catla and rohu using farm-made formulated feeds versus a commercial feed. In small experimental ponds, the best farm-made 30% protein diet (T1) produced significantly higher prawn and carp growth, the highest total yield (up to 2679 kg ha−1), acceptable survival, and the highest net profit, showing that late-produced prawn post-larvae can be retained through winter in carp ponds instead of remaining idle or being lost.",
+    "methodology": "Controlled pond feeding trial in eight 80 m2 earthen ponds over about five months (December 2003 to April 2004) in Bangladesh. Four diet treatments were compared in duplicate: three formulated 30% crude protein diets made from fish meal, meat and bone meal, mustard oilcake, rice bran, wheat bran, and molasses binder, plus one commercial reference feed. Juvenile prawns, catla, and rohu were stocked at a 2:1:1 ratio at 20,000 animals ha−1 equivalent, with feeding twice daily at fixed percentages of biomass. Growth, survival, feed conversion ratio, total production, and net economic return were measured to evaluate overwintering feasibility and diet performance in freshwater prawn-carp polyculture.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized treatment comparison with replicated pond trial",
+        "Descriptive statistics (means and likely standard errors/standard deviations)",
+        "One-way ANOVA for comparing treatment means across diets",
+        "Post-hoc multiple comparison test, likely Duncan's Multiple Range Test or LSD, based on common aquaculture reporting style of the period",
+        "Significance testing using P<0.05 thresholds",
+        "Feed conversion ratio calculation",
+        "Survival percentage calculation",
+        "Production per hectare extrapolation",
+        "Partial budget/economic analysis including net profit estimation"
+      ],
+      "software_tools": [
+        "SPSS",
+        "MSTAT-C",
+        "SAS",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "dplyr",
+        "ggplot2",
+        "FSA",
+        "nlme"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Formulated feed manufacturing/mixing",
+        "Pond biomass-based feeding management",
+        "Basic proximate feed formulation principles"
+      ]
+    },
+    "findings": [
+      "The T1 farm-made 30% protein diet delivered the best biological and economic performance, with significantly higher prawn weight gain than T3, significantly higher catla and rohu growth, the highest total production, and the highest reported net profit (about Tk 56,531.9 ha−1).",
+      "Feed efficiency was acceptable across all diets, with FCR ranging from 1.89 to 2.13, indicating that overwintering prawn-carp polyculture can be operationally feasible even during the cooler season.",
+      "Survival did not differ significantly among diets and remained fairly high for carp (catla 90.0-95.0%, rohu 87.5-92.5%) but lower for prawn (70.0-76.3%), suggesting the system is viable but still constrained by prawn winter survival and likely density or environmental factors."
+    ],
+    "research_gaps": [
+      "The study used only two replicate ponds per treatment, limiting statistical power and confidence for farm-scale generalization.",
+      "Optimal stocking density for Macrobrachium rosenbergii in winter carp polyculture was not determined, even though the authors identified it as a key next step.",
+      "The abstract does not report water quality, temperature dynamics, size variation, ingredient-specific diet cost breakdown, or longer-term grow-out outcomes, all of which are important for commercial adoption and risk modeling."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercialize a low-cost overwintering polyculture feed package based on the best-performing farm-made 30% protein formulation for giant freshwater prawn with catla and rohu, sold as a season-specific feed plus feeding protocol for winter pond management in Bangladesh.",
+        "target_customers": "Small and medium freshwater prawn-carp farmers, feed dealers, hatchery-linked grow-out farms, and NGO-supported aquaculture clusters in Bangladesh",
+        "revenue_model": "Feed sales through distributors and cooperatives, bundled advisory subscription, dealer margin model",
+        "tech_stack_needed": "Feed formulation optimization, pellet manufacturing, quality control lab, farm manual, mobile dosing calculator, field demo network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Build a Bengali-language pond management app for winter prawn-carp polyculture that calculates stocking ratios, daily feed amounts by biomass, expected FCR, profitability, and harvest timing using locally validated protocols.",
+        "target_customers": "Bangladeshi aquaculture farmers, extension officers, microfinance-backed producer groups, private feed companies offering advisory services",
+        "revenue_model": "Freemium app, paid premium advisory, sponsored feed recommendations, B2B licensing to feed companies and NGOs",
+        "tech_stack_needed": "Android app, farmer database, growth and feed budgeting engine, offline functionality, SMS/IVR support, analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer pond conversion and winterization consulting for farms that currently leave ponds underutilized after the main season, helping them adopt overwintering freshwater prawn-carp polyculture with farm economics and biosecurity planning.",
+        "target_customers": "Commercial pond operators, fish-farm clusters, NGOs, government extension projects, impact investors in aquaculture value chains",
+        "revenue_model": "Per-farm consulting fee, training contracts, seasonal retainer, performance-based advisory agreements",
+        "tech_stack_needed": "Standard operating procedures, farm audit tools, water quality kits, economic benchmarking templates, extension training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a hands-on training and certification program for hatcheries, nursery operators, and farmers on using late-produced post-larvae for winter retention in polyculture ponds instead of forced immediate stocking or loss.",
+        "target_customers": "Prawn hatcheries, Department of Fisheries field staff, NGOs, vocational aquaculture institutes, farmer cooperatives",
+        "revenue_model": "Training fees, institutional contracts, donor-funded capacity building programs, certification fees",
+        "tech_stack_needed": "Curriculum, demonstration ponds, printed and digital manuals, video modules, monitoring templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Develop a farm performance benchmarking platform for freshwater prawn-carp polyculture that compares feeds, survival, winter growth, and profitability across regions to refine stocking and feeding recommendations.",
+        "target_customers": "Feed manufacturers, large farm networks, aquaculture lenders, insurers, development programs, commercial aquaculture integrators",
+        "revenue_model": "Subscription, enterprise dashboard licensing, data analytics services, benchmarking reports",
+        "tech_stack_needed": "Cloud database, mobile data capture, dashboard, statistical analytics engine, API integrations, multilingual UI",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder freshwater prawn and carp polyculture farmers in southwest and central Bangladesh seeking to use ponds during winter",
+      "Bangladeshi aquafeed manufacturers and distributors looking for validated species-combination feed products for inland aquaculture",
+      "NGOs, development agencies, and government fisheries extension programs promoting higher pond productivity and rural income diversification"
+    ],
+    "funding_opportunities": [
+      "WorldFish Bangladesh aquaculture innovation programs",
+      "Bangladesh Department of Fisheries and Bangladesh Fisheries Research Institute collaborative grant schemes",
+      "USAID Feed the Future Bangladesh aquaculture and nutrition initiatives",
+      "International Fund for Agricultural Development (IFAD) smallholder aquaculture value-chain programs",
+      "Asian Development Bank rural agribusiness and climate-resilient aquaculture financing windows",
+      "Bill & Melinda Gates Foundation or allied agricultural development platforms supporting smallholder aquaculture productivity"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the best-performing T1 formulation and husbandry protocol into a branded winter polyculture feed-and-advisory package, then validate it through on-farm trials across multiple districts with ROI dashboards for farmers and dealers. Once regional performance data accumulate, the package can expand into a digital decision-support and benchmarking service tied to input sales.",
+    "bangladesh_context": "This research is highly relevant because Bangladesh has a large freshwater prawn and carp farming base, strong demand for low-cost feed solutions, and many seasonal ponds that are underutilized during cooler months. A profitable overwintering system can improve pond use efficiency, stabilize hatchery demand for late post-larvae, and fit well within Bangladesh’s aquaculture extension and rural livelihood priorities.",
+    "business_ideas": [
+      "Commercialize a low-cost overwintering polyculture feed package based on the best-performing farm-made 30% protein formulation for giant freshwater prawn with catla and rohu, sold as a season-specific feed plus feeding protocol for winter pond management in Bangladesh.",
+      "Build a Bengali-language pond management app for winter prawn-carp polyculture that calculates stocking ratios, daily feed amounts by biomass, expected FCR, profitability, and harvest timing using locally validated protocols.",
+      "Offer pond conversion and winterization consulting for farms that currently leave ponds underutilized after the main season, helping them adopt overwintering freshwater prawn-carp polyculture with farm economics and biosecurity planning.",
+      "Create a hands-on training and certification program for hatcheries, nursery operators, and farmers on using late-produced post-larvae for winter retention in polyculture ponds instead of forced immediate stocking or loss.",
+      "Develop a farm performance benchmarking platform for freshwater prawn-carp polyculture that compares feeds, survival, winter growth, and profitability across regions to refine stocking and feeding recommendations."
+    ],
+    "saas_ideas": [
+      "Develop a farm performance benchmarking platform for freshwater prawn-carp polyculture that compares feeds, survival, winter growth, and profitability across regions to refine stocking and feeding recommendations."
+    ],
+    "processed_at": "2026-06-03T16:56:38.431372+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2976945134",
+    "title": "Mass larval mortality in a giant freshwater prawn Macrobrachium rosenbergii hatchery: an attempt to detect microbes in the berried and larvae",
+    "year": 2019,
+    "journal": "Bangladesh Journal of Fisheries",
+    "doi": null,
+    "citations": 5,
+    "authors": [
+      "Md. Samsul Alam",
+      "Abdur Rahman-Al-Mamun",
+      "Muhammad Tofazzal Hossain",
+      "Mohammed Yeasin",
+      "Musharraf Hossain"
+    ],
+    "keywords": [
+      "Macrobrachium rosenbergii",
+      "Hatchery",
+      "Biology",
+      "Prawn",
+      "Fishery",
+      "Larva",
+      "Veterinary medicine",
+      "Macrobrachium",
+      "Shellfish",
+      "Florfenicol",
+      "Zoology",
+      "Microbiology",
+      "Aquatic animal",
+      "Ecology",
+      "Decapoda",
+      "Medicine"
+    ],
+    "summary": "This study investigated whether two commonly implicated hatchery pathogens—Vibrio spp. and Macrobrachium rosenbergii nodavirus (MrNV)—were present in berried female prawns and larval samples from a giant freshwater prawn hatchery experiencing severe early larval mortality. Using culture-based bacteriology and PCR-based pathogen screening, the authors detected Morganella morganii and Citrobacter freundii in berried samples, but found no Vibrio spp. or MrNV, suggesting that the hatchery crash was likely driven by other microbial, environmental, or husbandry-related factors.",
+    "methodology": "The research used a hatchery-linked diagnostic investigation combining field collection and laboratory pathogen detection. Berried Macrobrachium rosenbergii females were collected from the Kocha River in Pirojpur and brought into a hatchery; five berried females were sampled before disinfection treatment and five after treatment/release of hatchlings. Larval samples were then collected from rearing tanks at 5 and 15 days post-hatching. Samples were processed for bacteriological isolation on TCBS agar, followed by PCR using groEL and 16S rRNA gene primers for Vibrio detection/identification, while a commercial MrNV detection kit was used to screen for nodavirus. The study design is best characterized as a targeted hatchery disease surveillance and exclusion study rather than a controlled infection trial.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive pathogen screening/presence-absence analysis",
+        "Culture-based colony isolation and identification",
+        "PCR endpoint detection",
+        "Comparative pre- and post-disinfection sample screening",
+        "Temporal sampling at multiple larval ages (5 and 15 days post-hatching)",
+        "Qualitative diagnostic exclusion of suspected pathogens"
+      ],
+      "software_tools": [
+        "Conventional PCR gel documentation software",
+        "Basic laboratory record analysis in Microsoft Excel"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "ggplot2",
+        "epiR",
+        "pheatmap"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "Anomaly detection for hatchery mortality events",
+        "Rule-based disease decision support",
+        "Supervised classification for pathogen risk prediction"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "TCBS agar selective bacteriological culture",
+        "PCR with groEL and 16S rRNA primers",
+        "Commercial MrNV detection kit",
+        "Microbial isolation from berried broodstock and larval samples",
+        "Hatchery disinfection treatment of berried females"
+      ]
+    },
+    "findings": [
+      "Neither Vibrio spp. nor Macrobrachium rosenbergii nodavirus (MrNV), both commonly blamed for larval crashes, were detected in sampled berried females or larvae.",
+      "Two bacterial taxa, Morganella morganii and Citrobacter freundii, were identified in berried samples, indicating the presence of alternative opportunistic or contamination-associated bacteria in broodstock-associated microbiota.",
+      "Despite negative results for the expected major pathogens, the hatchery still experienced mass larval mortality and poor post-larvae production, implying that untested pathogens, water quality stress, nutrition, or hatchery management failures may have been responsible."
+    ],
+    "research_gaps": [
+      "The sample size was very small (five berried females before and after treatment), limiting inference about pathogen prevalence and hatchery-wide causation.",
+      "The study targeted only Vibrio spp. and MrNV, leaving other important larval mortality causes unexamined, including fungal agents, protozoa, other bacteria, WSSV-related contamination, toxic metabolites, and water quality stressors such as ammonia, salinity instability, dissolved oxygen, and algal/Artemia quality.",
+      "No controlled challenge tests, quantitative microbial load measurements, histopathology, sequencing-based microbiome profiling, or environmental parameter monitoring were performed, so causality behind mortality could not be established."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A multiplex hatchery pathogen screening kit for Macrobrachium rosenbergii broodstock and larvae that detects MrNV, Vibrio spp., and a broader panel of opportunistic bacteria common in hatchery crashes, bundled with sampling SOPs for small hatcheries.",
+        "target_customers": "Freshwater prawn hatcheries in Bangladesh, broodstock suppliers, university aquaculture labs, and aquatic animal health diagnostic centers",
+        "revenue_model": "Per-kit product sales plus premium lab confirmation services",
+        "tech_stack_needed": "Multiplex PCR or LAMP assay development, species-specific primers/probes, simple extraction reagents, portable reader or gel-based workflow, cold-chain distribution, QA/QC documentation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A hatchery biosecurity and mortality audit service that diagnoses causes of larval crashes through site inspection, water-quality profiling, microbial testing, SOP redesign, and staff training.",
+        "target_customers": "Commercial prawn hatchery owners in southern Bangladesh, cluster-based hatchery associations, and donor-funded aquaculture development projects",
+        "revenue_model": "Per-audit consulting fee, annual retainer, and paid training packages",
+        "tech_stack_needed": "Field water-quality meters, microbial sampling kits, PCR lab partnerships, digital checklist app, dashboard reporting templates",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A hatchery health monitoring platform that logs broodstock source, disinfection steps, larval survival, feed batches, water quality, and diagnostic results to identify patterns behind unexplained mortality.",
+        "target_customers": "Medium-to-large prawn hatcheries, aquatic animal health service providers, NGOs supporting digitization of aquaculture SMEs",
+        "revenue_model": "Monthly subscription per hatchery, enterprise dashboard licenses, and analytics add-ons",
+        "tech_stack_needed": "Cloud database, mobile/web app, alert engine, data visualization dashboard, optional ML-based mortality risk scoring, API integration with sensors",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on hatchery disease diagnostics and larval biosecurity training focused on differential diagnosis beyond Vibrio and MrNV, including sanitation, broodstock handling, and environmental management.",
+        "target_customers": "Hatchery technicians, district fisheries extension officers, aquaculture graduates, and private farm service providers in Bangladesh",
+        "revenue_model": "Course fees, certification fees, and institutional training contracts",
+        "tech_stack_needed": "Training curriculum, demo diagnostic kits, SOP manuals in Bangla/English, e-learning modules, practical lab partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A hatchery-safe probiotic and water-stabilization product designed for M. rosenbergii larval systems to suppress opportunistic bacteria and improve larval survival where pathogen-specific causes are unclear.",
+        "target_customers": "Freshwater prawn hatcheries and nursery operators in Bangladesh and South Asia",
+        "revenue_model": "Recurring consumable product sales through distributors",
+        "tech_stack_needed": "Strain screening, formulation R&D, shelf-stability testing, efficacy trials, regulatory registration, extension-based sales network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Macrobrachium rosenbergii hatchery operators in Bangladesh facing recurrent larval mortality and poor PL yield",
+      "Aquatic animal health laboratories, fisheries universities, and private diagnostic providers serving crustacean hatcheries",
+      "Government fisheries extension services, donor programs, and NGOs working to improve aquaculture productivity and biosecurity in rural Bangladesh"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Fisheries Research Institute (BFRI) competitive research and hatchery health collaboration programs",
+      "Ministry of Fisheries and Livestock, Government of Bangladesh, innovation or hatchery improvement support schemes",
+      "WorldFish Bangladesh aquaculture health and resilience programs",
+      "USAID Feed the Future aquaculture value chain and innovation funding",
+      "FAO Technical Cooperation Programme for aquatic animal health and hatchery biosecurity",
+      "Bill & Melinda Gates Foundation or CGIAR-linked aquatic food systems funding relevant to smallholder aquaculture resilience"
+    ],
+    "research_to_product_pathway": "The fastest path is to expand this narrow exclusion study into a validated broodstock-and-larval diagnostic panel paired with a standardized hatchery audit protocol, then commercialize it through local aquaculture labs and on-site service partners. A second near-term path is a digital mortality surveillance platform that combines routine diagnostics with water-quality and hatchery management data to produce actionable risk alerts for prawn hatchery operators.",
+    "bangladesh_context": "Bangladesh has a significant freshwater prawn seed and grow-out economy, so unexplained larval mortality directly constrains hatchery profitability, post-larvae supply, and export-oriented value chains. A locally adapted diagnostic and hatchery biosecurity solution fits Bangladesh’s need for low-cost, field-usable aquatic animal health tools and stronger technical support for SME hatcheries.",
+    "business_ideas": [
+      "A multiplex hatchery pathogen screening kit for Macrobrachium rosenbergii broodstock and larvae that detects MrNV, Vibrio spp., and a broader panel of opportunistic bacteria common in hatchery crashes, bundled with sampling SOPs for small hatcheries.",
+      "A hatchery biosecurity and mortality audit service that diagnoses causes of larval crashes through site inspection, water-quality profiling, microbial testing, SOP redesign, and staff training.",
+      "A hatchery health monitoring platform that logs broodstock source, disinfection steps, larval survival, feed batches, water quality, and diagnostic results to identify patterns behind unexplained mortality.",
+      "Hands-on hatchery disease diagnostics and larval biosecurity training focused on differential diagnosis beyond Vibrio and MrNV, including sanitation, broodstock handling, and environmental management.",
+      "A hatchery-safe probiotic and water-stabilization product designed for M. rosenbergii larval systems to suppress opportunistic bacteria and improve larval survival where pathogen-specific causes are unclear."
+    ],
+    "saas_ideas": [
+      "A hatchery health monitoring platform that logs broodstock source, disinfection steps, larval survival, feed batches, water quality, and diagnostic results to identify patterns behind unexplained mortality."
+    ],
+    "processed_at": "2026-06-03T16:57:15.107070+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4293462352",
+    "title": "Reproductive biology of the palaemonid prawn<i>Macrobrachium villosimanus</i>(Tiwari, 1949) (Decapoda: Caridea: Palaemonidae)",
+    "year": 2022,
+    "journal": "Journal of Crustacean Biology",
+    "doi": "https://doi.org/10.1093/jcbiol/ruac041",
+    "citations": 5,
+    "authors": [
+      "Ferdous Ahamed",
+      "Pingku Barai",
+      "Zoarder Faruque Ahmed",
+      "Jun Ohtomi"
+    ],
+    "keywords": [
+      "Palaemonidae",
+      "Biology",
+      "Caridea",
+      "Prawn",
+      "Reproductive biology",
+      "Carapace",
+      "Chela",
+      "Macrobrachium",
+      "Brood",
+      "Fishery",
+      "Sexual maturity",
+      "Sex ratio",
+      "Zoology",
+      "Decapoda",
+      "Carcinology",
+      "Population",
+      "Ecology",
+      "Crustacean",
+      "Embryogenesis",
+      "Demography"
+    ],
+    "summary": "This study documented the reproductive biology of the commercially important freshwater prawn Macrobrachium villosimanus from the Andharmanik River in southern Bangladesh to generate baseline information for fishery management. Using two years of monthly sampling, the authors found that females mature at about 13.3 mm carapace length, spawn over a prolonged season with peaks in March and June-December, likely can spawn multiple times within a season, and produce brood sizes that increase proportionally with female body size.",
+    "methodology": "The research used a longitudinal field-survey design based on monthly collection of female M. villosimanus from the Andharmanik River, Bangladesh, from December 2018 to November 2020. Specimens were morphometrically measured, females were classified as ovigerous or non-ovigerous by the presence of eggs on pleopods, embryonic eggs were categorized into four developmental stages, and ovarian development was visually staged to assess reproductive condition. Size at sexual maturity was estimated from the proportion of ovigerous females by carapace length class, while reproductive seasonality was inferred from monthly occurrence of ovigerous females and ovarian maturation. Egg size, egg volume, and brood size were quantified and related to female body size to evaluate fecundity scaling and reproductive investment.",
+    "statistical_analysis": {
+      "methods": [
+        "Monthly time-series/descriptive seasonal analysis of ovigerous female occurrence",
+        "Size-frequency grouping by carapace length class",
+        "Logistic maturity ogive estimation for size at 50% sexual maturity (L50/CL50)",
+        "Proportion analysis of ovigerous versus non-ovigerous females",
+        "Linear regression or log-log regression between brood size and female size",
+        "Allometric/isometric scaling assessment of brood size versus body size",
+        "Correlation analysis between egg size and female size",
+        "Comparative analysis of egg size/volume across four embryonic development stages",
+        "Descriptive statistics for egg dimensions, brood size, and reproductive stages",
+        "Potential ANCOVA/ANOVA or nonparametric equivalent for comparing reproductive variables among stages or months"
+      ],
+      "software_tools": [
+        "R",
+        "SPSS",
+        "Excel",
+        "SigmaPlot",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "FSA",
+        "nlme",
+        "lme4",
+        "DescTools"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML reported",
+        "Applicable: time-series forecasting of spawning peaks",
+        "Applicable: computer vision for automated egg-stage classification",
+        "Applicable: predictive modeling of brood size from morphometrics"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing explicitly reported",
+        "Applicable: river habitat mapping of broodstock zones using QGIS or ArcGIS",
+        "Applicable: spatial decision support for closed-season or sanctuary design"
+      ],
+      "other_tech": [
+        "Morphometric measurement with calipers or stereomicroscopy",
+        "Microscopic observation of ovarian and embryonic stages",
+        "Egg counting/fecundity estimation",
+        "No molecular tools reported"
+      ]
+    },
+    "findings": [
+      "Female M. villosimanus reached 50% sexual maturity at 13.3 mm carapace length, providing a practical biological reference point for minimum catch-size regulation.",
+      "Ovigerous females occurred year-round, indicating prolonged spawning, with a minor peak in March and a major reproductive peak from June to December.",
+      "Egg size increased during embryonic development but was not dependent on female size, while brood size scaled isometrically and closely with female body size, indicating larger females contribute disproportionately to reproductive output."
+    ],
+    "research_gaps": [
+      "The study was restricted to one river system in southern Bangladesh, so stock structure, geographic variation, and transferability of maturity and spawning estimates across the species range remain unknown.",
+      "Only females were analyzed; male reproductive traits, mating system dynamics, sex-specific growth, and operational sex ratio effects on recruitment were not resolved.",
+      "No direct linkage was made between reproductive traits and environmental drivers such as salinity, temperature, flow, dissolved oxygen, habitat quality, or fishing pressure, limiting management forecasting under climate and exploitation change."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Policy advisory",
+        "idea": "A science-based fishery management advisory service that converts reproductive biology data into minimum legal size limits, seasonal closure windows, and broodstock protection rules for Macrobrachium fisheries in coastal and riverine Bangladesh.",
+        "target_customers": "Bangladesh Department of Fisheries, local government fishery offices, co-management bodies, conservation NGOs, donor-funded coastal livelihood programs",
+        "revenue_model": "Consulting contracts, retainer-based advisory services, donor-funded technical assistance, policy design fees",
+        "tech_stack_needed": "Biostatistical dashboards, length-frequency analytics, cloud database, reporting templates, mobile survey data collection tools, GIS for management-zone mapping",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A field app for fishers, traders, and inspectors to identify berried females, measure carapace length, check maturity thresholds, and flag in-season broodstock harvest risks for freshwater prawns.",
+        "target_customers": "Small-scale fishers, landing-center operators, seafood traders, fishery inspectors, community fisheries groups in Bangladesh",
+        "revenue_model": "Freemium app for users plus government or NGO licensing, training fees, premium analytics subscription for regulators and cooperatives",
+        "tech_stack_needed": "Android app, image-assisted measurement, offline data capture, Bengali language UI, cloud sync, analytics dashboard, optional computer vision module",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A broodstock management protocol package for hatcheries and nursery operators using maturity-size thresholds and multiple-spawning insights to improve captive breeding and seed planning for Macrobrachium species.",
+        "target_customers": "Freshwater prawn hatcheries, nurseries, integrated rice-prawn farms, private aquaculture extension providers in Bangladesh and South Asia",
+        "revenue_model": "Protocol licensing, training packages, hatchery consulting fees, sale of broodstock management kits",
+        "tech_stack_needed": "Standard operating procedures, hatchery record software, broodstock tagging/logging system, reproductive monitoring tools, water-quality integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A crustacean reproductive traits database covering maturity size, fecundity, spawning windows, and egg development for commercially relevant Macrobrachium species to support procurement, management, and aquaculture planning.",
+        "target_customers": "Aquaculture companies, fishery regulators, academic labs, environmental consultancies, international development agencies",
+        "revenue_model": "Annual subscriptions, API access, institutional licenses, custom data reports",
+        "tech_stack_needed": "Relational database, web portal, API, taxonomy backbone, analytics engine, metadata standards",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh Department of Fisheries and district-level regulators needing evidence for size limits, closed seasons, and broodstock conservation rules for inland crustacean fisheries",
+      "Small-scale prawn fishers, landing centers, and fisher cooperatives in southern Bangladesh who need simple tools to avoid harvesting immature or egg-bearing females",
+      "Freshwater prawn hatcheries and aquaculture extension providers seeking broodstock selection and spawning management protocols for improved seed supply"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Department of Fisheries and Ministry of Fisheries and Livestock research and innovation programs",
+      "WorldFish and CGIAR aquatic food systems programs focused on small-scale fisheries and aquaculture in Bangladesh",
+      "FAO Technical Cooperation Programme or Bay of Bengal Programme support for sustainable crustacean fisheries management"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the maturity-size threshold and spawning calendar into a digital decision-support product for regulators and field officers that recommends legal minimum sizes and seasonal protection periods. A second near-term path is a hatchery advisory package using female size and spawning periodicity to improve broodstock handling and breeding schedules for Macrobrachium production systems.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because M. villosimanus is commercially harvested from southern river systems where overfishing of immature and berried females can reduce recruitment and fisher income. The maturity benchmark and spawning peaks can support practical Department of Fisheries measures such as minimum-size enforcement, seasonal broodstock protection, and community-based management in coastal-inland transition zones.",
+    "business_ideas": [
+      "A science-based fishery management advisory service that converts reproductive biology data into minimum legal size limits, seasonal closure windows, and broodstock protection rules for Macrobrachium fisheries in coastal and riverine Bangladesh.",
+      "A field app for fishers, traders, and inspectors to identify berried females, measure carapace length, check maturity thresholds, and flag in-season broodstock harvest risks for freshwater prawns.",
+      "A broodstock management protocol package for hatcheries and nursery operators using maturity-size thresholds and multiple-spawning insights to improve captive breeding and seed planning for Macrobrachium species.",
+      "A crustacean reproductive traits database covering maturity size, fecundity, spawning windows, and egg development for commercially relevant Macrobrachium species to support procurement, management, and aquaculture planning."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:57:59.468429+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4295880819",
+    "title": "Study on growth, survival and intactness of sub-adult to adult mud crab aquaculture under low saline earthen pondsin the coastal areas of Bangladesh",
+    "year": 2022,
+    "journal": "Bangladesh Journal of Fisheries",
+    "doi": "https://doi.org/10.52168/bjf.2022.34.3",
+    "citations": 2,
+    "authors": [
+      "MD. MOTIUR RAHMAN",
+      "MD. RIAZ MORSHED RANJU",
+      "MD. LATIFUL ISLAM"
+    ],
+    "keywords": [
+      "Stocking",
+      "Juvenile",
+      "Salinity",
+      "Animal science",
+      "Aquaculture",
+      "Fishery",
+      "Biology",
+      "Cannibalism",
+      "Veterinary medicine",
+      "Ecology",
+      "Fish <Actinopterygii>",
+      "Larva"
+    ],
+    "summary": "This study evaluated whether low-salinity earthen pond conditions in coastal Bangladesh can support grow-out of sub-adult mud crab and how stocking density affects weight gain, survival, and crab intactness over a 120-day culture cycle. The main finding was that mud crab can grow to roughly 94-118 g in farmer ponds, but survival remained poor (32-46%), with low salinity and cannibalism identified as the major constraints limiting commercial productivity.",
+    "methodology": "On-farm aquaculture trial conducted in earthen ponds in Betbunia village, Paikgacha, Khulna, Bangladesh over 120 days (July-October 2021). Wild juvenile mud crabs collected from the Shibsha River were stocked into 0.01 ha farmer ponds under three stocking-density treatments interpreted as approximately 1, 2, and 3 crabs per m2 (T1, T2, T3), each with two replications. Crabs were fed fresh chopped tilapia, with ration adjustments based on growth. Standard pond water-quality and production parameters were monitored during culture, and outcomes compared across treatments for final weight, survival, intactness, and estimated yield.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean ± standard deviation)",
+        "Treatment-wise comparison of growth, survival, and yield",
+        "Significance testing for salinity effects (likely one-way ANOVA or correlation-based comparison at p<0.05)",
+        "Basic water-quality monitoring and comparative analysis",
+        "Production estimation on a kg/ha basis",
+        "Survival percentage calculation"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "stats",
+        "agricolae",
+        "lme4"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Random forest for predicting survival under varying salinity and stocking densities",
+        "Time-series forecasting for pond salinity fluctuation risk",
+        "Rule-based decision support for feed and density management"
+      ],
+      "gis_remote_sensing": [
+        "QGIS for mapping suitable low-salinity pond zones",
+        "ArcGIS for site suitability analysis in coastal aquaculture belts",
+        "Satellite/rainfall salinity-risk overlay for seasonal farm planning"
+      ],
+      "other_tech": [
+        "Portable refractometer for salinity monitoring",
+        "Dissolved oxygen and pH meters",
+        "Farm logbooks for production tracking"
+      ]
+    },
+    "findings": [
+      "The highest mean final body weight was recorded in T3 (117.77±14.34 g), compared with 97.8±13.86 g in T1 and 94.22±9.25 g in T2, indicating that lower survival at higher density may reduce competition among survivors and allow larger individual growth.",
+      "The highest estimated yield was obtained in T2 (433.12 kg/ha), outperforming T1 (371.56 kg/ha) and T3 (376.56 kg/ha), suggesting an intermediate stocking density is more commercially favorable under low-salinity pond conditions.",
+      "Survival was low across all treatments (38% in T1, 46% in T2, 32% in T3), and the study explicitly identified low salinity and cannibalism as the main operational bottlenecks affecting survival and intactness."
+    ],
+    "research_gaps": [
+      "The trial used only two replications and a very small pond area, limiting statistical power and commercial-scale generalizability.",
+      "The abstract does not report detailed salinity ranges, other water-quality values, molt frequency, feed conversion, sex composition, or economic analysis, making it hard to optimize farming protocols.",
+      "No mitigation strategies for cannibalism or low salinity were experimentally tested, such as shelters, grading, compartmentalization, mineral supplementation, aeration, or salinity buffering."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost pond salinity and water-quality monitoring kit tailored for mud crab farmers, with SMS/app alerts when salinity falls below survival thresholds and recommendations for corrective action.",
+        "target_customers": "Mud crab and brackishwater farmers in Khulna, Satkhira, Bagerhat, and other coastal Bangladesh districts; hatchery operators; NGO aquaculture projects",
+        "revenue_model": "Device sales plus annual maintenance/service subscription",
+        "tech_stack_needed": "Salinity, temperature, pH, and dissolved oxygen sensors; GSM/IoT connectivity; mobile dashboard; threshold-based alert engine",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Mud crab anti-cannibalism grow-out package combining modular pond shelters/hides, partition nets, and density-management guidelines to improve intactness and survival in earthen ponds.",
+        "target_customers": "Small and medium crab fattening and grow-out farmers in coastal Bangladesh and eastern India",
+        "revenue_model": "Direct product sales through aquaculture input dealers and bundled advisory services",
+        "tech_stack_needed": "Durable shelter materials, pond-installation design, field validation data, printed/mobile SOPs",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Decision-support app for mud crab pond management that recommends optimal stocking density, feed schedule, and salinity-risk actions by season and location.",
+        "target_customers": "Crab farmers, extension officers, microfinance-linked farmer groups, private aquaculture service providers",
+        "revenue_model": "Freemium model, premium advisory subscription, B2B licensing to NGOs and input companies",
+        "tech_stack_needed": "Android app, farmer data forms, rules engine or ML survival model, weather and tidal salinity data integration, Bengali interface",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Commercial pond conversion and management consulting for farmers shifting from shrimp or polyculture ponds to mud crab grow-out under low-salinity constraints.",
+        "target_customers": "Coastal pond owners, aquaculture cooperatives, impact investors, NGOs promoting livelihood diversification",
+        "revenue_model": "Per-farm consulting fee, seasonal retainer, training contracts",
+        "tech_stack_needed": "Standard operating protocols, farm audit tools, water-quality testing kits, economic modeling templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training and certification program on salinity management, grading, shelter use, and cannibalism reduction in mud crab culture.",
+        "target_customers": "Department of Fisheries field staff, NGO-led farmer groups, private farm clusters, youth aquaculture entrepreneurs",
+        "revenue_model": "Training fees, donor-funded capacity-building contracts, certification charges",
+        "tech_stack_needed": "Curriculum, demonstration ponds, mobile learning content, extension manuals in Bengali",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder mud crab farmers in low-salinity coastal ponds of Khulna, Satkhira, and Bagerhat",
+      "Aquaculture input suppliers and service companies targeting brackishwater farming systems",
+      "NGOs, donor projects, and Department of Fisheries programs supporting climate-resilient coastal livelihoods"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Krishi Gobeshona Endowment Trust (BKC/GOB-linked agricultural research support)",
+      "WorldFish Bangladesh aquaculture innovation and livelihoods programs",
+      "Department of Fisheries Bangladesh and Blue Economy Cell project funding for coastal aquaculture modernization",
+      "FAO Technical Cooperation Programme for sustainable aquaculture and coastal livelihoods",
+      "Islamic Development Bank or IFAD-backed rural enterprise and fisheries value-chain programs in Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the salinity-survival insight into a practical farm management package: sensor-based salinity alerts plus physical anti-cannibal shelters and stocking-density recommendations validated through pilot farms in Khulna. This can then be sold through aquaculture input dealers and extension networks as a bundled mud crab survival optimization service.",
+    "bangladesh_context": "Bangladesh's coastal belt has large numbers of low-salinity ponds affected by seasonal freshwater influx, making mud crab culture attractive but operationally risky without better salinity management. Because mud crab is a high-value export-oriented species, even moderate improvements in survival and intactness could create strong income gains for coastal farmers and align with national blue economy and aquaculture diversification priorities.",
+    "business_ideas": [
+      "Low-cost pond salinity and water-quality monitoring kit tailored for mud crab farmers, with SMS/app alerts when salinity falls below survival thresholds and recommendations for corrective action.",
+      "Mud crab anti-cannibalism grow-out package combining modular pond shelters/hides, partition nets, and density-management guidelines to improve intactness and survival in earthen ponds.",
+      "Decision-support app for mud crab pond management that recommends optimal stocking density, feed schedule, and salinity-risk actions by season and location.",
+      "Commercial pond conversion and management consulting for farmers shifting from shrimp or polyculture ponds to mud crab grow-out under low-salinity constraints.",
+      "Farmer training and certification program on salinity management, grading, shelter use, and cannibalism reduction in mud crab culture."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:58:34.962865+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4378876117",
+    "title": "Relative growth and morphological sexual maturity of the caridean prawn <i>Macrobrachium villosimanus</i> (Tiwari, 1949) (Decapoda: Palaemonidae)",
+    "year": 2023,
+    "journal": "Lakes & Reservoirs Science Policy and Management for Sustainable Use",
+    "doi": "https://doi.org/10.1111/lre.12437",
+    "citations": 1,
+    "authors": [
+      "Ferdous Ahamed",
+      "Zoarder Faruque Ahmed",
+      "Jun Ohtomi"
+    ],
+    "keywords": [
+      "Palaemonidae",
+      "Carapace",
+      "Sexual maturity",
+      "Biology",
+      "Juvenile",
+      "Shrimp",
+      "Maturity (psychological)",
+      "Sexual dimorphism",
+      "Growth rate",
+      "Prawn",
+      "Zoology",
+      "Decapoda",
+      "Crustacean",
+      "Animal science",
+      "Ecology",
+      "Mathematics",
+      "Geometry"
+    ],
+    "summary": "This study examined how body proportions change as the freshwater prawn Macrobrachium villosimanus transitions from juvenile to adult, using relationships between carapace length and sex-specific morphological traits. The authors identified morphological sexual maturity at about 17.9 mm carapace length in males based on appendix masculina growth and 15.6 mm in females based on hatchery chamber width, and showed that males and females diverge in post-maturity growth patterns.",
+    "methodology": "Morphometric observational study based on measured specimens of Macrobrachium villosimanus. The researchers quantified carapace length (CL), appendix masculina length (AML), hatchery chamber width (HCW), body length (BL), and body weight (BW), then evaluated relative growth and allometry by fitting size-structured regressions. For each morphometric relationship, the data were repeatedly split into hypothesized juvenile and adult subsets across candidate CL transition points, and the best breakpoint was chosen by comparing goodness of fit between one-line and two-line models to infer morphological sexual maturity and sexual dimorphism in growth.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive morphometrics",
+        "Relative growth analysis",
+        "Allometric analysis",
+        "Least squares linear regression",
+        "Piecewise/two-phase regression via repeated partitioning",
+        "Residual sum of squares (RSS) minimization",
+        "Breakpoint/transition-point estimation",
+        "Comparison of single vs two separate linear regressions",
+        "Slope comparison before and after maturity",
+        "Sex-specific growth trajectory analysis"
+      ],
+      "software_tools": [
+        "R",
+        "SPSS",
+        "SigmaPlot",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "segmented",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "nlme"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; potential future use of computer vision for automated morphometric measurement"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable; no GIS or remote sensing component"
+      ],
+      "other_tech": [
+        "Digital calipers or stereomicroscope-assisted morphometric measurement",
+        "Laboratory specimen measurement workflow"
+      ]
+    },
+    "findings": [
+      "A clear discontinuity in relative growth indicated morphological sexual maturity at 17.9 mm carapace length for males based on carapace length versus appendix masculina length.",
+      "Females reached morphological sexual maturity at 15.6 mm carapace length based on carapace length versus hatchery chamber width, consistent with reproductive adaptation for egg carrying.",
+      "After maturity, body length and body weight growth relative to carapace length decreased in males but increased in females, demonstrating sexually dimorphic allocation of growth likely linked to reproductive roles and increased fecundity in females."
+    ],
+    "research_gaps": [
+      "The abstract does not indicate sample size, seasonality, habitat variation, or geographic breadth, limiting confidence in population-wide maturity thresholds.",
+      "Morphological maturity was inferred from external allometry only; validation against gonadal histology, mating success, or spawning observations was not reported.",
+      "The work is species-specific and descriptive, with no direct linkage to aquaculture performance traits such as survival, fecundity under culture conditions, harvest timing, or stock management thresholds."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A digital morphometric maturity assessment toolkit for freshwater prawns that estimates juvenile-to-adult transition size from uploaded body measurements or calibrated images, helping hatcheries and researchers standardize broodstock selection for Macrobrachium species.",
+        "target_customers": "University fisheries departments, crustacean biology labs, freshwater prawn hatcheries, and government fisheries research institutes in South and Southeast Asia",
+        "revenue_model": "Annual software license plus optional paid calibration and training services",
+        "tech_stack_needed": "Mobile or desktop app, image-based morphometric module, regression/breakpoint analytics engine, cloud database, reporting dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A broodstock grading and harvest-timing protocol package for Macrobrachium culture that uses carapace-length maturity thresholds and sex-specific growth patterns to improve breeder selection and reproductive output.",
+        "target_customers": "Freshwater prawn hatcheries, nursery operators, and small-to-medium aquaculture farms in Bangladesh and neighboring countries",
+        "revenue_model": "Protocol kit sales, consulting fees, and recurring hatchery advisory contracts",
+        "tech_stack_needed": "Measurement tools, standardized SOPs, farm record templates, optional mobile data-entry app, simple analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training for hatchery technicians on identifying sexual maturity and dimorphic growth in freshwater prawns using morphometric markers such as appendix masculina and brood chamber width.",
+        "target_customers": "Department of Fisheries extension staff, private hatchery technicians, aquaculture NGOs, vocational fisheries institutes",
+        "revenue_model": "Per-trainee fees, institutional training contracts, donor-funded capacity-building programs",
+        "tech_stack_needed": "Training curriculum, specimen/image library, measurement guides, basic digital learning platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Morphology-based stock assessment and broodstock management advisory for indigenous prawn species, translating relative-growth science into species-specific management thresholds for hatcheries and conservation programs.",
+        "target_customers": "Government fisheries agencies, conservation projects, hatchery investors, applied aquatic research programs",
+        "revenue_model": "Project-based consulting fees and retainer agreements",
+        "tech_stack_needed": "Morphometric analysis workflow, statistical modeling tools, field sampling protocols, reporting templates",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Freshwater prawn hatcheries producing broodstock or seed for Macrobrachium culture",
+      "Government fisheries research and extension agencies developing species management and breeding guidelines",
+      "Academic and applied research laboratories conducting crustacean reproductive biology and morphometric studies"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Fisheries and Livestock research and innovation programs",
+      "Bangladesh Fisheries Research Institute (BFRI) collaborative grant schemes",
+      "WorldFish and CGIAR aquatic food systems innovation funding",
+      "FAO Technical Cooperation Programme for sustainable inland fisheries and aquaculture",
+      "Asian Development Bank or World Bank blue economy/aquaculture value-chain projects in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the identified maturity breakpoints and sex-specific morphometric indicators into a standardized broodstock grading tool for Macrobrachium hatcheries. With validation across local populations and related cultured species, this can become a paid decision-support product combining measurement SOPs, a mobile calculator, and hatchery training services.",
+    "bangladesh_context": "Bangladesh has strong market and livelihood dependence on freshwater prawns, so low-cost tools for identifying sexual maturity can improve hatchery efficiency, broodstock management, and seed quality. The research is particularly relevant for inland aquaculture development and for fisheries agencies seeking science-based management of indigenous crustacean resources under sustainable production policies.",
+    "business_ideas": [
+      "A digital morphometric maturity assessment toolkit for freshwater prawns that estimates juvenile-to-adult transition size from uploaded body measurements or calibrated images, helping hatcheries and researchers standardize broodstock selection for Macrobrachium species.",
+      "A broodstock grading and harvest-timing protocol package for Macrobrachium culture that uses carapace-length maturity thresholds and sex-specific growth patterns to improve breeder selection and reproductive output.",
+      "Hands-on training for hatchery technicians on identifying sexual maturity and dimorphic growth in freshwater prawns using morphometric markers such as appendix masculina and brood chamber width.",
+      "Morphology-based stock assessment and broodstock management advisory for indigenous prawn species, translating relative-growth science into species-specific management thresholds for hatcheries and conservation programs."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:59:09.421291+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2198507227",
+    "title": "First record of the Blue Striped Hermit Crab, Clibanarius longitarsus (decapoda, crustacea) from Sunderbans mangrove forest, Bangladesh",
+    "year": 2015,
+    "journal": "Bangladesh Journal of Zoology",
+    "doi": "https://doi.org/10.3329/bjz.v43i1.26145",
+    "citations": 2,
+    "authors": [
+      "Mostafa Ali Reza Hossain",
+      "M Niamul Naser",
+      "M Golam Quader Khan",
+      "Mst. Kaniz Fatema",
+      "Muhammad Abdur Rouf",
+      "Selina Sultana",
+      "Muhammed Noman"
+    ],
+    "keywords": [
+      "Mangrove",
+      "Hermit crab",
+      "Fishery",
+      "IUCN Red List",
+      "Decapoda",
+      "Geography",
+      "Crustacean",
+      "Ecology",
+      "Biology"
+    ],
+    "summary": "This paper documents the first confirmed occurrence of the blue striped hermit crab, Clibanarius longitarsus, within Bangladesh, based on specimens collected from Kalagachhia in the Satkhira Forest Range of the Sundarbans mangrove forest during an IUCN crustacean survey in April 2015. The core contribution is a biodiversity range-extension record that adds a new decapod crustacean to Bangladesh's faunal inventory and highlights the ecological importance of systematic mangrove invertebrate surveys in the Sundarbans.",
+    "methodology": "The study appears to be a field-based faunal survey and taxonomic record note. Researchers collected hermit crab specimen(s) during an exploratory crustacean survey in the Sundarbans mangrove forest, likely using opportunistic hand collection or intertidal sampling during low tide, followed by morphological identification using standard decapod taxonomic keys and comparison with published species descriptions to verify Clibanarius longitarsus as a new geographic record for Bangladesh.",
+    "statistical_analysis": {
+      "methods": [
+        "Georeferenced occurrence recording",
+        "Taxonomic/morphological identification",
+        "Comparative diagnostic character assessment against published descriptions",
+        "Descriptive field observation",
+        "Biodiversity inventory/first-record documentation"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "ArcGIS",
+        "QGIS",
+        "GPS device data logger"
+      ],
+      "r_packages": [
+        "sp",
+        "sf",
+        "ggplot2",
+        "dplyr",
+        "vegan"
+      ],
+      "python_libraries": [
+        "pandas",
+        "geopandas",
+        "numpy",
+        "matplotlib",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "Species distribution modeling (potential future application, e.g. MaxEnt, for mangrove crustacean range prediction)",
+        "Image-based taxonomic classification (potential future application)"
+      ],
+      "gis_remote_sensing": [
+        "Point occurrence mapping",
+        "Mangrove habitat GIS overlay",
+        "Intertidal habitat mapping",
+        "Range-extension cartography"
+      ],
+      "other_tech": [
+        "Morphological taxonomy using dichotomous keys",
+        "Specimen preservation and museum curation",
+        "GPS-based field georeferencing",
+        "Digital macrophotography for voucher documentation"
+      ]
+    },
+    "findings": [
+      "Clibanarius longitarsus was recorded for the first time from Bangladesh, extending the known geographic distribution of the species into the Sundarbans mangrove ecosystem.",
+      "The specimen(s) were collected from Kalagachhia, Satkhira Forest Range, indicating that the species inhabits intertidal mangrove-associated habitats in southwestern Bangladesh.",
+      "The finding suggests that Bangladesh's crustacean biodiversity, especially in mangrove habitats, remains under-documented and that targeted surveys can reveal additional unrecorded decapod fauna."
+    ],
+    "research_gaps": [
+      "The paper is a first-record note and does not provide population size, abundance estimates, seasonal occurrence, or distribution extent within the broader Sundarbans.",
+      "No molecular confirmation such as DNA barcoding was reported, leaving identification dependent solely on morphology, which can be limiting for closely related hermit crab taxa.",
+      "The study does not assess ecological role, shell-use preferences, habitat specificity, threats, or implications for fisheries bycatch and conservation management."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Data service",
+        "idea": "A mangrove biodiversity occurrence database and monitoring dashboard for crustaceans and other intertidal fauna in the Bangladesh Sundarbans, sold to conservation NGOs, EIAs, and government agencies needing verified species records and habitat-risk intelligence.",
+        "target_customers": "Bangladesh Forest Department, Department of Environment, IUCN Bangladesh, environmental consulting firms, port/coastal infrastructure developers, blue-economy planners",
+        "revenue_model": "Annual data subscription, custom biodiversity baseline reports, API/data licensing, per-project EIA mapping fees",
+        "tech_stack_needed": "Cloud database, GIS platform, mobile field data collection app, GPS-enabled survey tools, species image archive, dashboard analytics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A field identification and reporting app for mangrove crustaceans that helps rangers, researchers, and citizen observers identify hermit crabs and upload geo-tagged records, improving biodiversity surveillance in coastal Bangladesh.",
+        "target_customers": "Forest rangers, university zoology departments, NGOs, eco-tour operators, citizen science networks in coastal districts",
+        "revenue_model": "Freemium app, institutional licenses, sponsored conservation deployments, training bundles",
+        "tech_stack_needed": "Android app, offline image library, geotagging, cloud sync, optional ML image recognition, multilingual UI (Bangla/English)",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Specialized mangrove invertebrate baseline survey and biodiversity compliance service for coastal development, shrimp aquaculture expansion, and restoration projects that need defensible species inventories.",
+        "target_customers": "Shrimp farm developers, coastal infrastructure firms, NGOs running restoration projects, environmental impact assessment consultancies",
+        "revenue_model": "Project-based consulting fees, retainer for monitoring, training and certification services",
+        "tech_stack_needed": "Field sampling kits, GIS mapping workflows, taxonomic expertise, digital reporting platform, voucher specimen management",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training modules for universities, forest staff, and NGO practitioners on crustacean taxonomy, mangrove biodiversity survey methods, and digital specimen documentation.",
+        "target_customers": "Public universities in Bangladesh, Bangladesh Forest Department, research institutes, donor-funded conservation programs",
+        "revenue_model": "Per-trainee course fees, institutional contracts, donor-funded capacity-building grants",
+        "tech_stack_needed": "Training curriculum, specimen image bank, portable microscopes, field manuals, mobile data-collection tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh Forest Department and coastal biodiversity regulators responsible for Sundarbans monitoring and conservation compliance",
+      "Environmental consulting and EIA firms conducting baseline biodiversity assessments for coastal infrastructure, ports, embankments, and aquaculture projects",
+      "Universities, museums, and conservation NGOs needing verified mangrove crustacean records, training, and digital biodiversity data"
+    ],
+    "funding_opportunities": [
+      "IUCN Bangladesh small grants or biodiversity assessment partnerships",
+      "Bangladesh Forest Department and Ministry of Environment, Forest and Climate Change biodiversity monitoring programs",
+      "The Rufford Foundation grants for species surveys and conservation",
+      "National Geographic Society exploration and field research grants",
+      "UNDP/GEF Small Grants Programme for community-linked biodiversity documentation in coastal Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert isolated first-record surveys like this into a standardized, geo-referenced mangrove invertebrate monitoring service supported by a mobile data-collection app and GIS dashboard. Verified occurrence records can then be sold as biodiversity baseline datasets and compliance intelligence to regulators, NGOs, and coastal project developers.",
+    "bangladesh_context": "For Bangladesh, especially the Sundarbans, better documentation of crustacean biodiversity supports fisheries-linked ecosystem management, protected-area monitoring, and environmental impact assessments for coastal development. As shrimp aquaculture, embankment projects, and climate adaptation investments expand in coastal districts, there is a growing market for credible species occurrence data and mangrove biodiversity advisory services.",
+    "business_ideas": [
+      "A mangrove biodiversity occurrence database and monitoring dashboard for crustaceans and other intertidal fauna in the Bangladesh Sundarbans, sold to conservation NGOs, EIAs, and government agencies needing verified species records and habitat-risk intelligence.",
+      "A field identification and reporting app for mangrove crustaceans that helps rangers, researchers, and citizen observers identify hermit crabs and upload geo-tagged records, improving biodiversity surveillance in coastal Bangladesh.",
+      "Specialized mangrove invertebrate baseline survey and biodiversity compliance service for coastal development, shrimp aquaculture expansion, and restoration projects that need defensible species inventories.",
+      "Hands-on training modules for universities, forest staff, and NGO practitioners on crustacean taxonomy, mangrove biodiversity survey methods, and digital specimen documentation."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:59:40.434483+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2580361851",
+    "title": "&lt;b&gt;First record of the Two-striped Box Crab &lt;I&gt;Calappa bilineata&lt;/I&gt; Ng, Lai &amp; Aungtonya, 2002 (Brachyura: Calappidae) from St. Martin’s Island, Bangladesh&lt;/b&gt;",
+    "year": 2017,
+    "journal": "Journal of Threatened Taxa",
+    "doi": "https://doi.org/10.11609/jott.2943.9.1.9771-9773",
+    "citations": 2,
+    "authors": [
+      "Muntasir Akash",
+      "Mostafa Ali Reza Hossain"
+    ],
+    "keywords": [
+      "Bay",
+      "BENGAL",
+      "Fishery",
+      "Geography",
+      "Oceanography",
+      "Archaeology",
+      "Biology",
+      "Geology"
+    ],
+    "summary": "This paper documents the first confirmed occurrence of the Two-striped Box Crab, Calappa bilineata, in Bangladesh based on two specimens collected from St. Martin’s Island. The study’s main contribution is a range-extension and biodiversity record for Bangladesh and the northern Bay of Bengal, highlighting the need for stronger coastal biodiversity monitoring and taxonomic documentation.",
+    "methodology": "The research used an opportunistic field survey conducted during a zoology study tour at St. Martin’s Island. Two crab specimens were captured with a beach seine net on the northern beach during the new moon on 7 December 2012, then identified morphologically using taxonomic characters from published calappid crab descriptions and regional faunal references. The study is best characterized as a specimen-based faunal record and taxonomic confirmation rather than an experimental or population-level ecological study.",
+    "statistical_analysis": {
+      "methods": [
+        "No formal statistical analysis reported",
+        "Georeferenced occurrence recording using site coordinates",
+        "Morphological taxonomic identification and comparative diagnosis",
+        "Basic descriptive observation of specimen capture context (location, date, lunar phase, gear type)"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "QGIS",
+        "ArcGIS",
+        "Google Earth"
+      ],
+      "r_packages": [
+        "sp",
+        "sf",
+        "ggplot2",
+        "dplyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "geopandas",
+        "numpy",
+        "matplotlib",
+        "shapely"
+      ],
+      "ai_ml_techniques": [
+        "Species occurrence database enrichment",
+        "Potential future species distribution modeling using MaxEnt for Bay of Bengal calappid habitat suitability"
+      ],
+      "gis_remote_sensing": [
+        "GPS/georeferenced locality mapping",
+        "GIS-based species occurrence plotting",
+        "Coastal habitat mapping for St. Martin’s Island"
+      ],
+      "other_tech": [
+        "Morphological taxonomy using identification keys",
+        "Specimen preservation and museum-style voucher documentation",
+        "Digital photography of diagnostic characters"
+      ]
+    },
+    "findings": [
+      "Calappa bilineata was recorded for the first time in Bangladesh from St. Martin’s Island.",
+      "The record also extends the known distribution of the species into the northern Bay of Bengal.",
+      "The species was captured by beach seine, indicating that shallow coastal habitats around St. Martin’s Island can contain previously undocumented brachyuran biodiversity."
+    ],
+    "research_gaps": [
+      "The study is based on only two specimens from a single sampling event, so abundance, seasonality, and population status remain unknown.",
+      "No molecular confirmation such as DNA barcoding was used, leaving identification dependent solely on morphology.",
+      "There is no habitat, fishery interaction, or ecological assessment to determine whether the species is rare, underreported, or expanding its range."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Data service",
+        "idea": "A Bangladesh marine biodiversity occurrence database and alert service that aggregates verified species records, range extensions, and bycatch observations from islands, landing sites, and research surveys for regulators, NGOs, and blue economy investors.",
+        "target_customers": "Department of Fisheries Bangladesh, Department of Environment, marine research institutes, conservation NGOs, EIA consultants, offshore infrastructure developers",
+        "revenue_model": "Annual data subscription, institutional dashboard licenses, and custom reporting fees",
+        "tech_stack_needed": "Cloud database, GIS platform, mobile data collection app, taxonomic image repository, API, expert validation workflow",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A smartphone field identification and reporting app for fishers, students, and coastal survey teams to photograph, identify, and geo-tag crabs and other coastal fauna, improving biodiversity surveillance around St. Martin’s Island and the Bay of Bengal.",
+        "target_customers": "Universities, fisheries field officers, NGOs, ecotourism operators, citizen science networks in coastal Bangladesh",
+        "revenue_model": "Institutional subscriptions, training bundles, sponsored deployments by NGOs and grants",
+        "tech_stack_needed": "Mobile app, offline image capture, GPS, cloud sync, species checklist database, optional computer vision model for crab identification",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Marine biodiversity baseline and bycatch assessment service for tourism, port, dredging, and coastal development projects requiring species inventories and environmental compliance in Bangladesh.",
+        "target_customers": "EIA consulting firms, hotel/resort developers, port authorities, dredging companies, energy developers",
+        "revenue_model": "Project-based consulting fees and retainer contracts",
+        "tech_stack_needed": "Field survey kits, GIS mapping tools, taxonomic expertise, specimen imaging, reporting templates, regulatory database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Applied marine taxonomy and coastal biodiversity monitoring training program focused on crustacean identification, specimen handling, and georeferenced reporting for universities and government field staff.",
+        "target_customers": "University zoology departments, Bangladesh fisheries officers, marine park managers, NGOs",
+        "revenue_model": "Per-trainee fees, institutional workshops, certification courses",
+        "tech_stack_needed": "Training curriculum, specimen image library, digital keys, mobile reporting tools, microscopy/imaging equipment",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh government fisheries and environmental regulators needing verified marine species occurrence data",
+      "Universities and marine research labs conducting coastal biodiversity, taxonomy, and ecology surveys",
+      "Environmental and social impact assessment firms supporting coastal infrastructure, tourism, and dredging projects"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Science and Technology special allocation for biodiversity and marine science research",
+      "Bangladesh Oceanographic Research Institute (BORI) collaborative marine biodiversity grants",
+      "World Bank PROBLUE and Bangladesh blue economy technical assistance programs",
+      "FAO fisheries and aquatic biodiversity support programs in the Bay of Bengal",
+      "IUCN Bangladesh and regional coastal biodiversity conservation grants",
+      "Bay of Bengal Large Marine Ecosystem (BOBLME) related regional funding initiatives"
+    ],
+    "research_to_product_pathway": "The fastest path is to turn isolated specimen records like this into a verified digital marine biodiversity intelligence platform for Bangladesh, combining geo-tagged field reporting, taxonomic validation, and coastal species dashboards. This can be sold first to regulators, universities, and EIA firms that urgently need baseline biodiversity data for compliance and planning.",
+    "bangladesh_context": "Bangladesh’s marine biodiversity baseline is still incomplete, especially for invertebrates around St. Martin’s Island and the northern Bay of Bengal, making verified occurrence records commercially valuable for fisheries governance and coastal development screening. As blue economy activity, tourism, dredging, and coastal infrastructure expand, demand will grow for local species intelligence, bycatch monitoring, and environmental compliance services.",
+    "business_ideas": [
+      "A Bangladesh marine biodiversity occurrence database and alert service that aggregates verified species records, range extensions, and bycatch observations from islands, landing sites, and research surveys for regulators, NGOs, and blue economy investors.",
+      "A smartphone field identification and reporting app for fishers, students, and coastal survey teams to photograph, identify, and geo-tag crabs and other coastal fauna, improving biodiversity surveillance around St. Martin’s Island and the Bay of Bengal.",
+      "Marine biodiversity baseline and bycatch assessment service for tourism, port, dredging, and coastal development projects requiring species inventories and environmental compliance in Bangladesh.",
+      "Applied marine taxonomy and coastal biodiversity monitoring training program focused on crustacean identification, specimen handling, and georeferenced reporting for universities and government field staff."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T17:00:10.362338+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2120977602",
+    "title": "Survey on the Present Status of Infrastructure and Quality Management System in Golda Farms and Depots of Selected Area",
+    "year": 2013,
+    "journal": "Progressive Agriculture",
+    "doi": "https://doi.org/10.3329/pa.v19i2.16959",
+    "citations": 0,
+    "authors": [
+      "MN Haider",
+      "M Faridullah",
+      "Md. Monirul Islam",
+      "M Kamal"
+    ],
+    "keywords": [
+      "Macrobrachium rosenbergii",
+      "Prawn",
+      "Toxicology",
+      "Hygiene",
+      "Shrimp",
+      "Agricultural science",
+      "Fishery",
+      "Environmental science",
+      "Veterinary medicine",
+      "Business",
+      "Biology",
+      "Medicine"
+    ],
+    "summary": "This study surveyed prawn (Golda, Macrobrachium rosenbergii) farms and depots in four major producing districts of Bangladesh to assess infrastructure, handling practices, transport, storage, and quality management during post-harvest operations. It found that quality and quantity losses were driven mainly by poor hygiene, delayed icing, dirty washing water, long harvesting duration, exposure to high ambient temperature, and intentional water dipping for weight gain, with reported post-harvest losses of roughly 1-4% of total harvest.",
+    "methodology": "Field-based cross-sectional survey research using pre-tested questionnaires and interviews with stakeholders involved in Golda farms and depots in Khulna, Bagerhat, Jessore, and Norail. Data collection focused on farm conditions, harvesting, production, post-harvest care, transportation, and quality measures at farm level, plus receiving conditions, handling, washing, transport, infrastructure, and depot owner perceptions at depot level. The study appears primarily descriptive and observational rather than experimental, with qualitative and semi-quantitative assessment of handling-related loss points across the post-harvest chain.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive survey analysis",
+        "Frequency/percentage tabulation",
+        "Cross-sectional comparative assessment across districts/sites",
+        "Semi-quantitative estimation of post-harvest loss percentage",
+        "Questionnaire-based observational ranking of quality problems",
+        "Potential use of summary statistics such as means and ranges"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "janitor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Risk scoring for post-harvest loss hotspots",
+        "Simple classification models to predict spoilage risk from handling variables",
+        "Clustering of farms/depots by hygiene and infrastructure quality"
+      ],
+      "gis_remote_sensing": [
+        "Basic district-level mapping of survey sites using QGIS or ArcGIS",
+        "Supply-chain spatial visualization of farm-to-depot transport routes"
+      ],
+      "other_tech": [
+        "Cold-chain monitoring with temperature loggers",
+        "Water quality test kits for wash water hygiene",
+        "Digital survey data collection tools"
+      ]
+    },
+    "findings": [
+      "Post-harvest losses of Golda were estimated at about 1-4% of total harvested quantity, which is commercially significant in a high-volume export-oriented crustacean supply chain.",
+      "The main causes of quality deterioration were soft shell condition, unclean washing water, delayed icing, prolonged harvesting time, contamination, high-temperature exposure, and piling prawns on dirty floors.",
+      "Infrastructure and quality management gaps existed across both farms and depots, including inadequate hygiene control, poor handling discipline, and practices such as dipping prawns in water to increase weight, which can reduce product quality and trust in the market."
+    ],
+    "research_gaps": [
+      "The study is largely descriptive and does not quantify the relative contribution of each risk factor using inferential statistics or causal modeling.",
+      "No microbiological, chemical, temperature-log, or shelf-life testing was reported to validate how specific practices affect safety, spoilage rate, or export-grade rejection.",
+      "The survey covers selected districts only and does not evaluate intervention effectiveness, economic cost-benefit of improved cold chain, or compliance with HACCP/export standards over time."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-language farm-to-depot quality compliance app that digitizes harvest timing, icing records, wash-water checks, and hygiene checklists for Golda supply chains, helping farmers and depot operators reduce spoilage and prove quality to buyers/exporters.",
+        "target_customers": "Golda farmers, depot operators, local aggregators, and shrimp/prawn exporters in Khulna, Bagerhat, Jessore, and other coastal aquaculture zones of Bangladesh",
+        "revenue_model": "Monthly subscription per depot/farm cluster with premium exporter dashboard and audit-report fees",
+        "tech_stack_needed": "Android mobile app, cloud database, offline data capture, QR lot tracking, dashboard analytics, SMS alerts, optional Bengali voice prompts",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost insulated icing and temperature-monitoring kit for prawn harvest and transport, combining reusable crates, ice-ratio guidance, and Bluetooth temperature logging to reduce ambient exposure and delayed chilling.",
+        "target_customers": "Depot owners, transporters, farmer cooperatives, processors, and export supply-chain integrators",
+        "revenue_model": "Product sale plus annual maintenance/replacement and optional monitoring subscription",
+        "tech_stack_needed": "Insulated food-grade crates, BLE temperature sensors, mobile app integration, battery-powered data logger, calibration tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Practical GMP/HACCP-style post-harvest handling certification for Golda farms and depots covering hygiene, clean washing water, rapid icing, floor sanitation, and anti-adulteration practices.",
+        "target_customers": "Aquaculture extension agencies, NGOs, depot associations, exporters, and medium-scale shrimp/prawn farms",
+        "revenue_model": "Per-trainee fee, institutional contracts, certification renewal charges",
+        "tech_stack_needed": "Training curriculum, video modules, field audit checklist app, certification database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Quality-loss diagnostic audits for prawn depots and farm clusters, identifying contamination points, infrastructure gaps, and ROI-positive cold-chain upgrades for export compliance.",
+        "target_customers": "Seafood exporters, large depot networks, NGO livelihood projects, and donor-funded fisheries programs",
+        "revenue_model": "Consulting fee per audit, implementation support retainer, compliance assessment package",
+        "tech_stack_needed": "Audit protocols, process-mapping tools, digital forms, analytics templates, temperature/hygiene measurement kits",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A traceability and procurement platform for exporters to source from verified Golda suppliers with documented handling quality, reducing rejection risk and improving market access.",
+        "target_customers": "Bangladeshi seafood exporters, processors, international buyers, and certified depot networks",
+        "revenue_model": "Subscription from exporters/processors plus transaction or traceability verification fees",
+        "tech_stack_needed": "Web platform, mobile supplier app, QR traceability, digital chain-of-custody, analytics, API integration with ERP systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium Golda farmers in southwestern Bangladesh needing better post-harvest handling and market access",
+      "Prawn depot owners and aggregators responsible for receiving, washing, icing, temporary storage, and onward logistics",
+      "Seafood exporters and processors seeking lower rejection rates, better traceability, and compliance with buyer quality standards"
+    ],
+    "funding_opportunities": [
+      "WorldFish Bangladesh aquaculture and value-chain innovation programs",
+      "Bangladesh Department of Fisheries projects on fish quality, cold chain, and export competitiveness",
+      "USAID Bangladesh feed-the-future or resilience/agri-value-chain funding windows",
+      "FAO technical cooperation projects on fisheries value chains and food safety",
+      "International Fund for Agricultural Development (IFAD) programs supporting smallholder aquaculture commercialization",
+      "Asian Development Bank agri-logistics and cold-chain development initiatives in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the survey-identified loss points into a digital quality-management and cold-chain compliance package for Golda farms and depots, combining simple SOPs, mobile recordkeeping, and low-cost temperature/icing hardware. This can be piloted with exporter-linked depot clusters in Khulna region, where reduced spoilage and stronger traceability create immediate commercial value.",
+    "bangladesh_context": "Golda prawn is an important aquaculture and export commodity for Bangladesh, especially in southwestern districts where weak post-harvest infrastructure directly affects farmer income, depot margins, and export quality. The study is highly relevant to Bangladesh’s need for better hygiene, traceability, and cold-chain compliance under increasingly strict domestic and international seafood quality expectations.",
+    "business_ideas": [
+      "A Bangla-language farm-to-depot quality compliance app that digitizes harvest timing, icing records, wash-water checks, and hygiene checklists for Golda supply chains, helping farmers and depot operators reduce spoilage and prove quality to buyers/exporters.",
+      "Low-cost insulated icing and temperature-monitoring kit for prawn harvest and transport, combining reusable crates, ice-ratio guidance, and Bluetooth temperature logging to reduce ambient exposure and delayed chilling.",
+      "Practical GMP/HACCP-style post-harvest handling certification for Golda farms and depots covering hygiene, clean washing water, rapid icing, floor sanitation, and anti-adulteration practices.",
+      "Quality-loss diagnostic audits for prawn depots and farm clusters, identifying contamination points, infrastructure gaps, and ROI-positive cold-chain upgrades for export compliance.",
+      "A traceability and procurement platform for exporters to source from verified Golda suppliers with documented handling quality, reducing rejection risk and improving market access."
+    ],
+    "saas_ideas": [
+      "A traceability and procurement platform for exporters to source from verified Golda suppliers with documented handling quality, reducing rejection risk and improving market access."
+    ],
+    "processed_at": "2026-06-03T17:00:44.430630+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2539689955",
+    "title": "HACCP based management system for improving quality of freshwater giant prawn, Macrobrachium rosenbergii",
+    "year": 2021,
+    "journal": "AquaDocs  (United Nations Educational, Scientific and Cultural Organization)",
+    "doi": null,
+    "citations": 0,
+    "authors": [
+      "Md. Mostafa Kamal",
+      "Md. Nazrul Islam"
+    ],
+    "keywords": [
+      "Macrobrachium rosenbergii",
+      "Prawn",
+      "Fishery",
+      "Agricultural science",
+      "Sanitation",
+      "Water quality",
+      "Manure",
+      "Toxicology",
+      "Environmental science",
+      "Biology",
+      "Business",
+      "Ecology",
+      "Environmental engineering"
+    ],
+    "summary": "This study assessed the farm-level status of HACCP-based quality management for freshwater giant prawn (golda, Macrobrachium rosenbergii) production in the Fulpur region of Mymensingh, Bangladesh, combining farm surveys with water, soil, and feed quality testing. It found major hygiene and infrastructure deficiencies, low dissolved oxygen and microbial contamination risks in ponds, but generally acceptable feed chemical quality; the work also demonstrated that farmer training on HACCP, water quality, and post-harvest handling is a practical intervention point.",
+    "methodology": "The research used a field-based observational assessment of golda farms in Fulpur, Mymensingh, focused on HACCP-relevant quality management conditions. Methods likely included structured farm interviews/surveys on infrastructure, sanitation, feed use, stocking, production economics, and post-harvest handling; direct pond-level monitoring of physicochemical water quality parameters (temperature, pH, dissolved oxygen, alkalinity, chlorophyll a) across five farms; microbiological analysis of pond water and sediment using Aerobic Plate Count and culture-based isolation/identification of bacterial genera and pathogens; proximate composition analysis of commercial and local feed samples for moisture, protein, lipid, and ash; and quality testing of feeds using TVB-N and peroxide value measurements. The study also included an extension/training component for farmers on HACCP, water quality, and post-harvest quality management.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (ranges, averages, percentages)",
+        "Comparative farm-level observational analysis",
+        "Production and enterprise budgeting/cost-benefit ratio estimation",
+        "Microbial load quantification via Aerobic Plate Count (CFU/ml, CFU/g)",
+        "Water quality parameter monitoring and threshold benchmarking against aquaculture suitability standards",
+        "Feed proximate composition analysis",
+        "Chemical quality assessment using TVB-N and peroxide value",
+        "Likely tabular summary analysis in absence of reported inferential statistics"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "Minitab"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy"
+      ],
+      "ai_ml_techniques": [
+        "Anomaly detection for water quality deviations",
+        "Rule-based HACCP hazard scoring",
+        "Predictive risk modeling for pond contamination",
+        "Farm classification/clustering based on hygiene and production profiles"
+      ],
+      "gis_remote_sensing": [
+        "QGIS for farm location mapping",
+        "GPS-based farm mapping",
+        "Basic spatial risk mapping of pond clusters and infrastructure access"
+      ],
+      "other_tech": [
+        "Culture-based microbiological isolation",
+        "Standard plate count microbiology",
+        "Water quality meters for pH/DO/temperature",
+        "Laboratory proximate feed analysis",
+        "TVB-N chemical assay",
+        "Peroxide value assay"
+      ]
+    },
+    "findings": [
+      "Most surveyed prawn farms had weak HACCP readiness due to inadequate infrastructure, including poor road access, limited electricity/telecommunications, insufficient ice and feed storage, lack of transport facilities, and poor washing/toilet facilities.",
+      "Sanitation practices created significant contamination hazards: cow dung and poultry manure were widely used, open toilets were located near ponds, and pond water/sediment contained high aerobic microbial loads and detectable Streptococcus, Bacillus, Escherichia coli, Staphylococcus, Pseudomonas, and Salmonella.",
+      "Water quality was variable and often suboptimal for intensive prawn health management, especially dissolved oxygen at 2.28-4.13 mg/l, while feed quality tests showed acceptable TVB-N and peroxide values and absence of pathogens in feed samples despite variable proximate composition."
+    ],
+    "research_gaps": [
+      "The study appears limited to a small number of farms in one region, reducing generalizability across Bangladesh's diverse golda production systems.",
+      "No controlled before-versus-after evaluation was reported to quantify whether HACCP training measurably improved farmer behavior, microbial safety, mortality, or profitability.",
+      "The work identifies hazards but does not develop validated critical control points, digital monitoring protocols, or an economic model for scaling HACCP compliance at smallholder farm level."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A paid HACCP certification and farm-audit training program for freshwater prawn farmers, hatcheries, depot operators, and local extension agents in Bangladesh, focused on sanitation, water quality control, post-harvest handling, and export-readiness.",
+        "target_customers": "Golda farmers in Mymensingh, Khulna, and other freshwater prawn clusters; shrimp/prawn NGOs; hatcheries; processors; Department of Fisheries partner projects",
+        "revenue_model": "Per-trainee fee, NGO-sponsored training contracts, annual certification renewal, and bundled audit services",
+        "tech_stack_needed": "Training curriculum, mobile-based assessment forms, LMS content in Bangla, field audit checklists, QR-coded certification records",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla mobile app for prawn farm HACCP compliance that lets farmers log pond sanitation, manure inputs, water quality, stocking, harvest timing, and transport practices, while generating hazard alerts and corrective actions.",
+        "target_customers": "Small and medium prawn farmers, field extension officers, aquaculture cooperatives, feed dealers providing advisory services",
+        "revenue_model": "Freemium subscription, enterprise dashboard licenses for NGOs/processors, and sponsored modules from feed or input companies",
+        "tech_stack_needed": "Android app, cloud database, offline sync, rule-based hazard engine, water quality logging, SMS/WhatsApp alerts, dashboard analytics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost pond monitoring kit combining dissolved oxygen, temperature, and pH sensors with color-coded HACCP risk alerts for freshwater prawn ponds where poor water quality and contamination are common.",
+        "target_customers": "Commercial golda farms, cluster farmer groups, hatcheries, aquaculture service providers, development projects distributing farm technology",
+        "revenue_model": "Device sales, annual calibration/service contracts, and premium cloud monitoring subscriptions",
+        "tech_stack_needed": "Rugged water quality sensors, IoT gateway or Bluetooth module, solar charging, mobile app integration, threshold-based alert software",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A farm-to-market quality assurance consulting service that audits ponds, depots, transport, and basic facilities against HACCP-style standards and provides remediation plans to improve compliance and buyer trust.",
+        "target_customers": "Prawn processors/exporters sourcing from smallholders, producer groups, NGOs, microfinance-backed farm clusters, institutional buyers",
+        "revenue_model": "Audit fees, recurring compliance monitoring contracts, processor-funded supplier development programs",
+        "tech_stack_needed": "Digital audit tools, checklist platform, reporting dashboard, microbiology lab partnerships, benchmarking database",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A field-deployable aquaculture hygiene screening kit for rapid detection of fecal contamination indicators and major bacterial risk in pond water and sediment, designed for extension workers and larger farms.",
+        "target_customers": "Aquaculture extension agencies, private labs, commercial farms, processors with supplier quality programs, universities",
+        "revenue_model": "Per-kit sales, consumable refill sales, and institutional procurement contracts",
+        "tech_stack_needed": "Rapid microbiology test strips or lateral flow assays, sample prep tools, smartphone-readable result capture, QA protocols",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder freshwater giant prawn farmers in Mymensingh and other inland Bangladesh clusters with limited infrastructure and high need for practical quality-management tools",
+      "Prawn processors, depots, and exporters seeking safer raw material supply and better compliance with buyer and food-safety requirements",
+      "Government fisheries extension programs, NGOs, and donor-funded aquaculture development projects implementing training and farm monitoring at scale"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Department of Fisheries and World Bank-supported Sustainable Coastal and Marine Fisheries Project or related aquaculture modernization windows",
+      "FAO Technical Cooperation Programme and FAO-led food safety/aquaculture value chain support initiatives in South Asia",
+      "International Fund for Agricultural Development (IFAD) and USAID Feed the Future programs supporting smallholder aquaculture, food safety, and market systems in Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the study's identified farm hazards into a Bangla HACCP compliance toolkit: standardized audit checklists, a mobile logging app, and short training modules tied to water-quality monitoring and corrective actions. This can be piloted with prawn farmer clusters in Mymensingh and sold through NGOs, processors, and extension programs as a low-cost farm quality assurance package.",
+    "bangladesh_context": "Golda prawn is an important export-linked aquaculture commodity in Bangladesh, but smallholder production often faces weak sanitation, inconsistent infrastructure, and fragmented quality control, all of which limit price realization and buyer confidence. A practical HACCP-oriented management system fits Bangladesh's need to improve food safety, traceability, and farm productivity while aligning with Department of Fisheries extension priorities and processor sourcing requirements.",
+    "business_ideas": [
+      "A paid HACCP certification and farm-audit training program for freshwater prawn farmers, hatcheries, depot operators, and local extension agents in Bangladesh, focused on sanitation, water quality control, post-harvest handling, and export-readiness.",
+      "A Bangla mobile app for prawn farm HACCP compliance that lets farmers log pond sanitation, manure inputs, water quality, stocking, harvest timing, and transport practices, while generating hazard alerts and corrective actions.",
+      "A low-cost pond monitoring kit combining dissolved oxygen, temperature, and pH sensors with color-coded HACCP risk alerts for freshwater prawn ponds where poor water quality and contamination are common.",
+      "A farm-to-market quality assurance consulting service that audits ponds, depots, transport, and basic facilities against HACCP-style standards and provides remediation plans to improve compliance and buyer trust.",
+      "A field-deployable aquaculture hygiene screening kit for rapid detection of fecal contamination indicators and major bacterial risk in pond water and sediment, designed for extension workers and larger farms."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T17:01:22.866491+00:00"
+  }
+]

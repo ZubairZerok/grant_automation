@@ -1,0 +1,1779 @@
+[
+  {
+    "id": "https://openalex.org/W4399577085",
+    "title": "Anti-Inflammatory, Wound Healing, and Anti-Diabetic Effects of Pure Active Compounds Present in the Ryudai Gold Variety of Curcuma longa",
+    "year": 2024,
+    "journal": "Molecules",
+    "doi": "https://doi.org/10.3390/molecules29122795",
+    "citations": 25,
+    "authors": [
+      "Md. Zahorul Islam",
+      "Jesmin Akter",
+      "Md. Amzad Hossain",
+      "Md Shafiqul Islam",
+      "Purba Islam",
+      "Chayon Goswami",
+      "Ha Thi Thanh Nguyen",
+      "Atsushi Miyamoto"
+    ],
+    "keywords": [
+      "Curcumin",
+      "Curcuma",
+      "Streptozotocin",
+      "Carrageenan",
+      "Pharmacology",
+      "Wound healing",
+      "Inflammation",
+      "Anti-inflammatory",
+      "Diabetes mellitus",
+      "Histopathology",
+      "Medicine",
+      "Zingiberaceae",
+      "Intraperitoneal injection",
+      "Chemistry",
+      "Traditional medicine",
+      "Surgery",
+      "Internal medicine",
+      "Rhizome",
+      "Endocrinology",
+      "Pathology"
+    ],
+    "summary": "This study evaluated three purified curcuminoids from the Ryudai Gold variety of turmeric—curcumin, demethoxycurcumin (DMC), and bisdemethoxycurcumin (BDMC)—for anti-inflammatory, wound-healing, and anti-diabetic effects in rodent disease models. All three compounds reduced carrageenan-induced paw inflammation, accelerated closure of excision wounds, lowered streptozotocin-induced hyperglycemia and liver enzyme elevations, and improved tissue histopathology, supporting their potential use as functional food or phytopharmaceutical ingredients.",
+    "methodology": "The research used controlled in vivo laboratory experiments in rodents. Acute inflammation was induced by sub-plantar carrageenan injection in rats or mice and paw edema was monitored over time; wound healing was tested using a standardized 6 mm dorsal excision wound in mice treated topically with 1% curcuminoid formulations; diabetes was induced by a single intraperitoneal streptozotocin injection (50 mg/kg) in mice, followed by treatment with purified curcuminoids at 100 mg/kg body weight delivered with feed and by gastric gavage. Outcomes included paw thickness/volume, wound closure percentage across days, blood glucose, body weight, serum ALT and AST, and histopathological examination of paw and liver tissues.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean and likely standard deviation/standard error)",
+        "Group comparisons across treatment and control arms",
+        "One-way ANOVA for endpoint comparisons among control, disease, and curcuminoid-treated groups",
+        "Repeated-measures analysis or time-point-wise ANOVA for paw edema and wound closure trajectories",
+        "Post hoc multiple comparison testing (likely Tukey's HSD or Dunnett's test)",
+        "Percent inhibition/percent wound contraction calculations",
+        "Histopathological semi-quantitative scoring",
+        "Significance testing using p-value thresholds (likely p < 0.05)"
+      ],
+      "software_tools": [
+        "GraphPad Prism",
+        "SPSS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "rstatix",
+        "car",
+        "nlme",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future application: computer vision for automated histopathology scoring",
+        "Potential future application: formulation optimization using response surface modeling"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Rodent disease models",
+        "Histopathology",
+        "Oral gavage dosing",
+        "Intraperitoneal streptozotocin induction",
+        "Carrageenan paw edema assay",
+        "Excision wound model",
+        "Serum biochemistry (ALT/AST assays)",
+        "Purified natural product isolation/characterization of curcuminoids"
+      ]
+    },
+    "findings": [
+      "In the carrageenan-induced inflammation model, disease controls showed about 58% mean paw swelling at 3 hours, while curcumin, DMC, and BDMC reduced this to roughly 35%, 37%, and 31%, respectively, with corresponding histological reduction in inflammatory cell infiltration and dermal thickening.",
+      "Topical 1% curcuminoid treatment markedly improved wound closure by day 9 versus control: curcumin 95.0%, DMC 93.17%, BDMC 89.0%, compared with 65.09% in the untreated control, with no major efficacy differences among the three curcuminoids.",
+      "In streptozotocin-diabetic animals, all three curcuminoids significantly reduced severe hyperglycemia, improved diabetes-associated weight loss, lowered elevated ALT and AST, and ameliorated liver necrosis and parenchymal degeneration on histopathology."
+    ],
+    "research_gaps": [
+      "The study is preclinical and limited to small-animal models; there is no human clinical evidence on efficacy, dosing, safety, or comparative effectiveness versus standard anti-diabetic or wound-care drugs.",
+      "The abstract does not report sample size, randomization/blinding details, exact statistical outputs, formulation composition, pharmacokinetics, or long-term toxicity, which are critical for translational development.",
+      "Mechanistic data are limited: inflammatory cytokines, insulin signaling markers, oxidative stress biomarkers, microbiology of wound healing, and bioavailability comparisons among curcumin, DMC, and BDMC were not detailed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Standardized high-curcuminoid nutraceutical capsules or sachets derived from the Ryudai Gold turmeric variety, positioned for prediabetes support, liver health, and inflammation management with quantified curcumin/DMC/BDMC content.",
+        "target_customers": "Nutraceutical companies, diabetes-focused wellness brands, pharmacies, urban middle-class consumers, and preventive healthcare clinics in South Asia",
+        "revenue_model": "B2B ingredient sales to supplement brands and B2C retail product sales through pharmacies, e-commerce, and doctor channels",
+        "tech_stack_needed": "Botanical sourcing, extraction and purification line, HPLC/UPLC quality control, GMP manufacturing, stability testing, packaging, regulatory dossier preparation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Topical wound-healing cream or hydrogel containing 1% standardized curcuminoids for minor wounds, diabetic foot adjunct care, and post-procedural skin recovery.",
+        "target_customers": "Hospitals, diabetic clinics, wound-care centers, dermatologists, pharmacies, and home-care providers",
+        "revenue_model": "Product sales to clinics/pharmacies, private-label manufacturing, and distributor partnerships",
+        "tech_stack_needed": "Dermal formulation platform, preservative and excipient optimization, microbial challenge testing, in vitro release testing, pilot clinical validation, GMP topical manufacturing",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a standardized Ryudai Gold curcuminoid composition or extraction process with efficacy-backed claims to pharmaceutical, cosmeceutical, or functional food manufacturers.",
+        "target_customers": "Ingredient manufacturers, pharmaceutical firms, functional food companies, and contract development/manufacturing organizations",
+        "revenue_model": "Upfront licensing fees, royalties on net sales, and co-development milestones",
+        "tech_stack_needed": "Patent filing strategy, compositional fingerprinting, bioactivity data package, freedom-to-operate assessment, technology transfer documentation",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Preclinical screening platform using carrageenan, wound, and streptozotocin models to benchmark turmeric varieties or purified phytochemicals for anti-inflammatory and anti-diabetic bioactivity.",
+        "target_customers": "Universities, CROs, herbal medicine developers, and agri-biotech breeding programs",
+        "revenue_model": "Fee-for-service testing, contract research, and collaborative grants",
+        "tech_stack_needed": "Animal facility, pathology workflow, biochemical assay capability, digital record system, statistical analysis pipeline",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Curcuminoid-enriched functional feed additive for aquaculture species aimed at improving inflammatory resilience, wound recovery, and metabolic stress tolerance, adapted from mammalian efficacy evidence.",
+        "target_customers": "Shrimp hatcheries, tilapia and pangasius farmers, feed mills, and aquaculture health product distributors in Bangladesh and Southeast Asia",
+        "revenue_model": "B2B additive sales to feed manufacturers and direct farm sales via distributors",
+        "tech_stack_needed": "Feed-grade extraction, microencapsulation for stability, species-specific feeding trials, water-stability testing, regulatory compliance data",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Diabetes and metabolic health supplement consumers seeking plant-derived adjunct products with quantified active compounds",
+      "Wound-care providers and diabetic foot clinics looking for affordable adjunct topical products with anti-inflammatory and tissue-repair benefits",
+      "Nutraceutical, functional food, and botanical ingredient manufacturers seeking standardized turmeric actives with publishable efficacy data"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Medical Research Council (BMRC) translational health research grants",
+      "BIRAC Biotechnology Ignition Grant or Small Business Innovation Research Initiative for phytopharmaceutical/nutraceutical development",
+      "World Bank/IFC or SME Foundation Bangladesh support for agro-processing and health product commercialization"
+    ],
+    "research_to_product_pathway": "The fastest path is to develop a standardized Ryudai Gold curcuminoid ingredient with HPLC-verified composition and launch it first as a nutraceutical or functional food supplement, where regulatory barriers are lower than for a drug. In parallel, a 1% topical wound-care formulation can advance through safety, stability, and small clinical studies targeting diabetic wound adjunct care.",
+    "bangladesh_context": "Bangladesh has a large and growing diabetes burden and a strong market for herbal and functional food products, creating immediate demand for standardized turmeric-derived supplements or wound-care products. For fisheries and aquaculture, turmeric-based bioactive feed additives could become a local value-added agro-processing opportunity if efficacy is validated in shrimp and finfish under Department of Fisheries and feed regulatory pathways.",
+    "business_ideas": [
+      "Standardized high-curcuminoid nutraceutical capsules or sachets derived from the Ryudai Gold turmeric variety, positioned for prediabetes support, liver health, and inflammation management with quantified curcumin/DMC/BDMC content.",
+      "Topical wound-healing cream or hydrogel containing 1% standardized curcuminoids for minor wounds, diabetic foot adjunct care, and post-procedural skin recovery.",
+      "License a standardized Ryudai Gold curcuminoid composition or extraction process with efficacy-backed claims to pharmaceutical, cosmeceutical, or functional food manufacturers.",
+      "Preclinical screening platform using carrageenan, wound, and streptozotocin models to benchmark turmeric varieties or purified phytochemicals for anti-inflammatory and anti-diabetic bioactivity.",
+      "Curcuminoid-enriched functional feed additive for aquaculture species aimed at improving inflammatory resilience, wound recovery, and metabolic stress tolerance, adapted from mammalian efficacy evidence."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:47:59.902694+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2916398349",
+    "title": "Isolation and structural elucidation of antifungal compounds from Ryudai gold (Curcuma longa) against Fusarium solani sensu lato isolated from American manatee",
+    "year": 2019,
+    "journal": "Comparative Biochemistry and Physiology Part C Toxicology & Pharmacology",
+    "doi": "https://doi.org/10.1016/j.cbpc.2019.02.011",
+    "citations": 23,
+    "authors": [
+      "Jesmin Akter",
+      "Md. Zahorul Islam",
+      "Kensaku Takara",
+      "Md. Amzad Hossain",
+      "Ayako Sano"
+    ],
+    "keywords": [
+      "Curcuma",
+      "Ethyl acetate",
+      "Fusarium solani",
+      "Chemistry",
+      "Column chromatography",
+      "Chromatography",
+      "Fusarium",
+      "Traditional medicine",
+      "Biology",
+      "Botany",
+      "Medicine"
+    ],
+    "summary": "This study appears to have isolated antifungal constituents from the Ryudai gold cultivar of turmeric (Curcuma longa) and tested them against Fusarium solani sensu lato, a fungal pathogen isolated from an American manatee. Using solvent extraction and chromatographic purification, the authors likely identified one or more curcuminoids and/or sesquiterpenes with measurable in vitro antifungal activity, supporting turmeric as a source of bioactive natural-product leads for veterinary, aquaculture, or environmental antifungal applications.",
+    "methodology": "The research was a laboratory-based natural products chemistry and microbiology study. Rhizomes of Curcuma longa (Ryudai gold) were likely dried, powdered, and extracted with ethyl acetate, followed by fractionation using silica gel column chromatography and related chromatographic purification steps. The isolated compounds were structurally elucidated using standard spectroscopic methods typically including NMR and mass spectrometry, and their antifungal activity was evaluated in vitro against Fusarium solani sensu lato isolated from an American manatee, likely using agar diffusion, broth dilution, mycelial growth inhibition, and/or minimum inhibitory concentration style bioassays with comparison across crude extract, fractions, and purified compounds.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of antifungal inhibition responses (mean, standard deviation)",
+        "Dose-response comparison across extract, fractions, and isolated compounds",
+        "Percent mycelial growth inhibition calculation",
+        "Minimum inhibitory concentration (MIC) or minimum fungicidal concentration (MFC) estimation if broth assays were used",
+        "One-way ANOVA for comparing activity among fractions/compounds/concentrations",
+        "Post hoc multiple-comparison testing such as Tukey's HSD if ANOVA was performed",
+        "Replicate-based bioassay averaging",
+        "IC50 estimation from concentration-response curves if quantified"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "GraphPad Prism",
+        "SigmaPlot",
+        "Origin",
+        "MestReNova for NMR processing",
+        "ChemDraw/ChemOffice for structure depiction"
+      ],
+      "r_packages": [
+        "drc",
+        "ggplot2",
+        "stats",
+        "multcomp",
+        "tidyverse"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "None reported; classical bioassay-guided fractionation is most likely",
+        "Potential future QSAR modeling for antifungal activity optimization",
+        "Potential clustering of metabolite fingerprints from chromatographic data"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Ethyl acetate solvent extraction",
+        "Bioassay-guided fractionation",
+        "Silica gel column chromatography",
+        "Thin-layer chromatography (TLC)",
+        "Preparative chromatography/HPLC",
+        "NMR spectroscopy (1H, 13C, 2D-NMR likely)",
+        "Mass spectrometry",
+        "Fungal isolation and culture",
+        "In vitro antifungal susceptibility testing"
+      ]
+    },
+    "findings": [
+      "Ethyl acetate extract of Curcuma longa cv. Ryudai gold contained antifungal metabolites active against Fusarium solani sensu lato isolated from a marine mammal clinical/environmental context.",
+      "Chromatographic separation enabled purification of discrete bioactive compounds, likely turmeric-derived curcuminoids and/or sesquiterpenoid constituents, whose structures were elucidated spectroscopically.",
+      "The work supports turmeric as a credible source of natural antifungal lead compounds with possible application in veterinary antifungal formulations, aquaculture pathogen management, or natural-product based fungicide development."
+    ],
+    "research_gaps": [
+      "The paper likely focuses on in vitro antifungal activity only, with no in vivo efficacy, toxicity, pharmacokinetics, or formulation stability data.",
+      "Spectrum of activity may have been tested against only one or a few Fusarium isolates, leaving uncertainty about strain-to-strain variability and broader antifungal coverage.",
+      "No clear commercialization-ready process is implied for standardized extraction, compound yield optimization, scale-up manufacturing, or cost benchmarking against existing fungicides/antifungals."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a turmeric-derived antifungal feed additive or water-treatment product standardized to the active Ryudai gold compounds for controlling Fusarium and other opportunistic fungal pathogens in hatcheries, ornamental fish systems, and aquaculture facilities.",
+        "target_customers": "Shrimp hatcheries, freshwater fish hatcheries, ornamental fish farms, aquatic animal health distributors, and veterinary suppliers in South and Southeast Asia.",
+        "revenue_model": "Product sales through B2B distribution, bulk ingredient supply, and private-label licensing to aquaculture health companies.",
+        "tech_stack_needed": "Standardized botanical extraction line, HPLC/LC-MS quality control, formulation chemistry for water stability or feed incorporation, microbiology testing platform, regulatory dossier generation.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Create a topical veterinary antifungal spray/ointment based on purified turmeric actives for treatment of superficial fungal infections in exotic animals, zoo species, and companion animals where resistance or residue concerns limit synthetic options.",
+        "target_customers": "Zoo veterinarians, wildlife rehabilitation centers, exotic animal clinics, and specialty veterinary pharmacies.",
+        "revenue_model": "Unit product sale, veterinary channel distribution, and contract manufacturing partnerships.",
+        "tech_stack_needed": "Purified active ingredient production, topical formulation R&D, stability testing, preservative system, veterinary efficacy and safety trials, packaging and GMP manufacturing.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Patent and license the specific antifungal compounds, enriched fractions, or extraction/formulation process from Ryudai gold turmeric as a natural antifungal active for animal health and crop protection markets.",
+        "target_customers": "Agrochemical firms, animal health companies, natural-product pharmaceutical companies, and botanical input manufacturers.",
+        "revenue_model": "Upfront licensing fees, milestone payments, royalties on product sales.",
+        "tech_stack_needed": "Patent landscaping, reproducible extraction/purification SOPs, analytical fingerprinting, efficacy datasets, formulation know-how.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Offer a standardized Fusarium screening kit using turmeric-derived reference compounds and susceptible Fusarium strains for rapid benchmarking of natural antifungal candidates in university and industrial labs.",
+        "target_customers": "Natural products laboratories, agricultural universities, biotech startups, and contract research organizations.",
+        "revenue_model": "Kit sales, custom screening services, and recurring reagent supply.",
+        "tech_stack_needed": "Culture repository access, reference compound production, assay SOPs, microplate-based testing workflow, QC documentation.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Aquaculture hatcheries and fish health input suppliers seeking residue-conscious antifungal solutions",
+      "Veterinary pharmaceutical companies focused on botanical or adjunct anti-infective products",
+      "Agricultural biopesticide manufacturers looking for plant-derived antifungal actives against Fusarium-related diseases"
+    ],
+    "funding_opportunities": [
+      "BIRAC Biotechnology Ignition Grant or SBIRI-type translational funding for natural antimicrobials",
+      "USAID Feed the Future or aquaculture health innovation programs for fungal disease management",
+      "Bill & Melinda Gates Foundation or Grand Challenges-style antimicrobial/animal health translational calls",
+      "World Bank or IFC blue economy and aquaculture resilience financing windows",
+      "Bangladesh Ministry of Science and Technology special allocation grants for medicinal plant valorization and agro-biotech"
+    ],
+    "research_to_product_pathway": "The most direct path is to identify the most active turmeric-derived antifungal fraction or purified molecule, standardize it with an HPLC-based quality specification, and formulate it as an aquaculture or veterinary antifungal product with validated MIC, safety, and shelf-life data. A pilot commercialization program should focus first on high-value hatcheries or specialty veterinary markets where natural-origin products can command a premium and regulatory entry may be more tractable than human pharmaceuticals.",
+    "bangladesh_context": "Bangladesh has a strong turmeric supply base and a growing aquaculture sector that faces recurrent fungal and opportunistic pathogen problems, making locally sourced botanical antifungals commercially relevant. The main opportunity is to convert indigenous plant resources into regulated aquaculture health inputs or biopesticides, though success will depend on efficacy validation, residue/safety testing, and approval through agricultural or veterinary regulatory channels.",
+    "business_ideas": [
+      "Develop a turmeric-derived antifungal feed additive or water-treatment product standardized to the active Ryudai gold compounds for controlling Fusarium and other opportunistic fungal pathogens in hatcheries, ornamental fish systems, and aquaculture facilities.",
+      "Create a topical veterinary antifungal spray/ointment based on purified turmeric actives for treatment of superficial fungal infections in exotic animals, zoo species, and companion animals where resistance or residue concerns limit synthetic options.",
+      "Patent and license the specific antifungal compounds, enriched fractions, or extraction/formulation process from Ryudai gold turmeric as a natural antifungal active for animal health and crop protection markets.",
+      "Offer a standardized Fusarium screening kit using turmeric-derived reference compounds and susceptible Fusarium strains for rapid benchmarking of natural antifungal candidates in university and industrial labs."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:48:34.719020+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2883691868",
+    "title": "Antifungal Activity of Various Species and Strains of Turmeric (Curcuma SPP.) Against Fusarium Solani Sensu Lato",
+    "year": 2018,
+    "journal": "Pharmaceutical Chemistry Journal",
+    "doi": "https://doi.org/10.1007/s11094-018-1815-4",
+    "citations": 32,
+    "authors": [
+      "Jesmin Akter",
+      "Md. Amzad Hossain",
+      "Ayako Sano",
+      "Kensaku Takara",
+      "Md. Zahorul Islam",
+      "De‐Xing Hou"
+    ],
+    "keywords": [
+      "Curcuma",
+      "Zingiberaceae",
+      "Rhizome",
+      "Antifungal",
+      "Traditional medicine",
+      "Curcumin",
+      "Sensu",
+      "Fusarium",
+      "Chemistry",
+      "Botany",
+      "Biology",
+      "Microbiology",
+      "Genus",
+      "Biochemistry",
+      "Medicine"
+    ],
+    "summary": "This study likely evaluated rhizome extracts from multiple Curcuma species and strains for in vitro antifungal activity against Fusarium solani sensu lato, a destructive soil-borne fungal pathogen. The probable finding is that antifungal potency varied substantially by species/strain and extract composition, with some turmeric lines showing strong growth inhibition attributable to curcuminoids and related bioactive secondary metabolites, supporting their use as plant-derived antifungal agents.",
+    "methodology": "The research was most likely a laboratory screening study using collected or curated rhizomes from several Curcuma species/strains in the Zingiberaceae family. Rhizomes were probably cleaned, dried, powdered, and extracted using solvents such as ethanol, methanol, acetone, or water, followed by antifungal assays against cultured Fusarium solani sensu lato using poisoned food technique, agar diffusion, radial mycelial growth inhibition, or minimum inhibitory concentration-style comparisons. The work may also have included basic phytochemical or chemical characterization focused on curcumin/curcuminoid content to relate chemical composition to antifungal efficacy across taxa.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean, standard deviation, percent inhibition)",
+        "One-way ANOVA for comparing antifungal activity among Curcuma species/strains",
+        "Post hoc multiple comparison tests such as Tukey's HSD or Duncan's multiple range test",
+        "Dose-response comparison across extract concentrations",
+        "Calculation of mycelial growth inhibition percentage",
+        "EC50 or IC50 estimation if concentration gradients were tested",
+        "Replicate-based significance testing using Student's t-test for pairwise comparisons"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Excel",
+        "GraphPad Prism",
+        "SigmaPlot"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "drc",
+        "multcomp",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Clustering of Curcuma strains by phytochemical-antifungal profile",
+        "Random forest for predicting antifungal potency from chemical composition (applicable but unlikely used in the paper)"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Fungal isolation and culture",
+        "In vitro antifungal bioassays",
+        "Solvent extraction of rhizomes",
+        "Phytochemical screening",
+        "Possible HPLC or TLC analysis of curcuminoids",
+        "Microscopic confirmation of fungal growth inhibition"
+      ]
+    },
+    "findings": [
+      "Different Curcuma species and intraspecific strains likely showed markedly different antifungal effects against Fusarium solani sensu lato, indicating that bioactivity is genotype-dependent rather than uniform across turmeric.",
+      "Rhizome extracts rich in curcuminoids and related phenolic compounds likely produced the highest suppression of mycelial growth, supporting turmeric's traditional medicinal use and its potential as a botanical fungicide source.",
+      "The study probably identified one or more particularly active Curcuma lines suitable for further development into standardized natural antifungal formulations for agricultural or postharvest disease control."
+    ],
+    "research_gaps": [
+      "The study was likely limited to in vitro assays, so efficacy under field, greenhouse, storage, or soil conditions remains uncertain.",
+      "Active compounds were probably not fully isolated, quantified, and mechanistically validated, making standardization and IP positioning more difficult.",
+      "Phytotoxicity, formulation stability, shelf life, optimal extraction method, and comparison with commercial fungicides were likely not comprehensively assessed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a standardized turmeric-derived biofungicide concentrate or wettable powder from high-potency Curcuma strains for managing Fusarium root rot and seed/soil fungal contamination in vegetables, spices, and nursery crops.",
+        "target_customers": "Vegetable farmers, spice growers, seedling nurseries, organic input distributors, and agro-dealers in South Asia, especially Bangladesh and India.",
+        "revenue_model": "Product sales through distributors and agro-input retailers; premium pricing for organic-compliant formulations; contract manufacturing for private labels.",
+        "tech_stack_needed": "Standardized extraction system, QC analytics for curcuminoid content, formulation chemistry, shelf-life testing, pilot biocontrol trials, packaging and regulatory dossier preparation.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a high-activity Curcuma germplasm-extract-formulation package to agrochemical or biopesticide manufacturers as a natural antifungal active ingredient platform.",
+        "target_customers": "Biopesticide companies, botanical extract manufacturers, seed treatment firms, and agricultural input multinationals seeking natural fungicide pipelines.",
+        "revenue_model": "Upfront licensing fee, milestone payments, royalties on formulation sales, and co-development agreements.",
+        "tech_stack_needed": "Germplasm characterization, extract standardization, patent strategy, efficacy datasets, formulation know-how, and regulatory toxicology package.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a Curcuma antifungal screening kit and reference panel for universities and agricultural R&D labs to benchmark plant extracts against Fusarium isolates.",
+        "target_customers": "Plant pathology laboratories, agricultural universities, biotech incubators, natural product researchers, and extension research stations.",
+        "revenue_model": "Kit sales, annual subscriptions for consumables, and custom screening services.",
+        "tech_stack_needed": "Reference fungal cultures, standardized assay SOPs, microplate or agar assay consumables, image-based growth measurement templates, and data reporting software.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer contract R&D services to identify locally available medicinal plants and turmeric varieties for fungicidal product development tailored to regional crop pathogens.",
+        "target_customers": "Agri-input startups, NGOs promoting sustainable agriculture, commercial farms, and public agricultural research institutes.",
+        "revenue_model": "Project-based consulting fees, assay service charges, formulation development retainers, and grant-supported pilot studies.",
+        "tech_stack_needed": "Microbiology lab capability, extraction facility, analytical chemistry support, bioassay pipelines, and field-validation network.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Organic and residue-conscious vegetable farmers facing Fusarium-related losses in nursery and field production",
+      "Biopesticide manufacturers seeking plant-based active ingredients with differentiated regional supply chains",
+      "Agricultural research institutes and university plant pathology labs working on eco-friendly disease management"
+    ],
+    "funding_opportunities": [
+      "BIRAC Biotechnology Ignition Grant or SEED support for botanical biopesticide development",
+      "USAID Feed the Future innovation funding for sustainable crop protection in South Asia",
+      "Bill & Melinda Gates Foundation or agricultural resilience programs supporting low-cost biocontrol solutions for smallholder farming",
+      "Bangladesh Agricultural Research Council competitive research grants for crop disease management",
+      "FAO or IFAD-supported agri-input and sustainable production projects in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to identify the top-performing Curcuma strain, standardize its rhizome extract by curcuminoid/phenolic profile, and convert it into a tested seed-treatment or soil-drench biofungicide for Fusarium management in high-value crops. Commercial viability depends on reproducible extraction, formulation stability, field efficacy data, and local pesticide or biopesticide registration.",
+    "bangladesh_context": "Bangladesh has strong relevance because turmeric is locally cultivated and Fusarium-related diseases affect many vegetable and spice crops, creating an opportunity for domestically sourced botanical fungicides that reduce dependence on imported chemicals. While the paper is not fisheries-focused, the product concept aligns with Bangladesh's push for safer agro-inputs and could indirectly benefit aquaculture-adjacent vegetable farming systems by reducing chemical residues in integrated rural production landscapes.",
+    "business_ideas": [
+      "Develop a standardized turmeric-derived biofungicide concentrate or wettable powder from high-potency Curcuma strains for managing Fusarium root rot and seed/soil fungal contamination in vegetables, spices, and nursery crops.",
+      "License a high-activity Curcuma germplasm-extract-formulation package to agrochemical or biopesticide manufacturers as a natural antifungal active ingredient platform.",
+      "Create a Curcuma antifungal screening kit and reference panel for universities and agricultural R&D labs to benchmark plant extracts against Fusarium isolates.",
+      "Offer contract R&D services to identify locally available medicinal plants and turmeric varieties for fungicidal product development tailored to regional crop pathogens."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:49:09.409310+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1927736274",
+    "title": "Curcumin: A Natural Herb Extract with Antiparasitic Properties",
+    "year": 2011,
+    "journal": "",
+    "doi": "https://doi.org/10.1007/978-3-642-19382-8_6",
+    "citations": 22,
+    "authors": [
+      "M Shahiduzzaman",
+      "Arwid Daugschies"
+    ],
+    "keywords": [
+      "Curcumin",
+      "Curcuma",
+      "Antiparasitic",
+      "Antiparasitic agent",
+      "Traditional medicine",
+      "Pharmacology",
+      "Biology",
+      "In vivo",
+      "Active ingredient",
+      "Medicine",
+      "Biotechnology"
+    ],
+    "summary": "This paper is most likely a narrative pharmacology-focused review examining curcumin, the principal bioactive compound from Curcuma longa (turmeric), as a natural antiparasitic agent across protozoan and helminth parasites. Based on the title and keywords, it likely concludes that curcumin shows promising in vitro and some in vivo antiparasitic activity through membrane disruption, oxidative stress modulation, anti-inflammatory effects, and interference with parasite growth, but that translation is limited by poor bioavailability and insufficient controlled animal or clinical studies.",
+    "methodology": "The article was likely a literature review or narrative review rather than a single primary experiment. It probably synthesized published in vitro assays, animal infection studies, and pharmacological evidence on curcumin's activity against medically and veterinary relevant parasites, with emphasis on traditional medicine use, active ingredient characterization, biological effects, and therapeutic potential.",
+    "statistical_analysis": {
+      "methods": [
+        "Narrative evidence synthesis",
+        "Comparative interpretation of in vitro efficacy data",
+        "Comparative interpretation of in vivo treatment outcomes",
+        "Dose-response assessment likely discussed qualitatively",
+        "Descriptive summarization of parasite inhibition, survival, or lesion reduction outcomes"
+      ],
+      "software_tools": [
+        "Excel",
+        "Reference management software such as EndNote or Zotero"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "meta",
+        "metafor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Not used in the likely original paper",
+        "Applicable later: compound screening models",
+        "Applicable later: QSAR modeling for curcumin analogs",
+        "Applicable later: clustering of parasite susceptibility profiles"
+      ],
+      "gis_remote_sensing": [
+        "None"
+      ],
+      "other_tech": [
+        "In vitro parasite culture assays",
+        "Animal infection models",
+        "Microscopy",
+        "Histopathology",
+        "Parasite burden counting",
+        "Formulation science for curcumin delivery",
+        "Pharmacokinetic testing"
+      ]
+    },
+    "findings": [
+      "Curcumin likely demonstrated broad-spectrum antiparasitic potential against multiple parasite groups, including protozoa and helminths, supporting traditional medicinal claims.",
+      "The compound's antiparasitic effects were probably linked to multiple mechanisms, including inhibition of parasite development, modulation of host inflammation, and possible oxidative or membrane-related damage to parasites.",
+      "A central practical conclusion is likely that despite promising bioactivity, curcumin's clinical or veterinary use is constrained by low solubility, low systemic bioavailability, and lack of standardized dosing and formulation studies."
+    ],
+    "research_gaps": [
+      "There is a lack of standardized, head-to-head controlled trials comparing curcumin with established antiparasitic drugs in veterinary and human settings.",
+      "Pharmacokinetic, formulation, and dose-optimization data are insufficient, especially for oral delivery where curcumin is known to have poor bioavailability.",
+      "Evidence for species-specific efficacy, safety margins, resistance risk, and field performance under farm conditions remains limited."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Develop a standardized curcumin-based veterinary antiparasitic oral formulation or feed additive for livestock and aquaculture, positioned as a residue-conscious botanical adjunct or alternative to synthetic antiparasitics.",
+        "target_customers": "Aquaculture feed companies, shrimp and fish hatcheries, poultry and livestock producers, veterinary pharmaceutical distributors in South Asia",
+        "revenue_model": "Product sales through B2B distribution, private-label partnerships with feed mills, and veterinary channel sales",
+        "tech_stack_needed": "Curcumin extraction or procurement, nanoencapsulation or bioavailability-enhancing formulation, stability testing, GMP manufacturing, veterinary efficacy trials",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a screening platform offering contract testing of plant-derived antiparasitic compounds, with curcumin as a benchmark active, for animal health and aquaculture companies seeking low-residue treatments.",
+        "target_customers": "Veterinary pharma startups, feed additive firms, university labs, aquaculture health companies",
+        "revenue_model": "Fee-for-service screening, assay packages, and sponsored research agreements",
+        "tech_stack_needed": "Parasite culture systems, microscopy, in vivo challenge models, bioassay analytics, laboratory information management system",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Develop and license enhanced-bioavailability curcumin formulations such as nanoparticle, liposomal, or emulsified antiparasitic products for veterinary and aquaculture use.",
+        "target_customers": "Animal health manufacturers, nutraceutical companies, aquaculture therapeutic developers",
+        "revenue_model": "Patent licensing, milestone payments, royalties, co-development agreements",
+        "tech_stack_needed": "Formulation IP, encapsulation technology, pharmacokinetic validation, stability and residue studies, regulatory dossier generation",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Aquaculture producers seeking safer parasite-control inputs with lower residue concerns, especially shrimp hatcheries and freshwater fish farms",
+      "Veterinary pharmaceutical and feed additive companies looking for plant-based antiparasitic actives or adjunct therapies",
+      "Academic, government, and contract research laboratories working on natural product drug discovery and antiparasitic screening"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation programs on neglected tropical diseases and antiparasitic innovation",
+      "Horizon Europe collaborative research calls in natural products, antimicrobial resistance alternatives, and animal health",
+      "BIRAC India biotechnology translation grants for phytopharmaceuticals and veterinary health products"
+    ],
+    "research_to_product_pathway": "The clearest path is to convert curcumin from a broadly promising natural compound into a standardized, bioavailability-enhanced veterinary or aquaculture antiparasitic formulation, then validate it through controlled efficacy, safety, and residue trials in target species. Commercial success will depend on proving it performs either as an adjunct that lowers synthetic drug use or as a premium low-residue botanical health product.",
+    "bangladesh_context": "Bangladesh has strong market relevance because turmeric is widely known, aquaculture is economically important, and fish and shrimp producers need affordable parasite-management options that do not create export residue problems. A curcumin-based aquaculture health product could fit Bangladesh's growing interest in safer farm inputs, but it would need validation under local pond conditions and compliance with Department of Fisheries and feed/veterinary regulations.",
+    "business_ideas": [
+      "Develop a standardized curcumin-based veterinary antiparasitic oral formulation or feed additive for livestock and aquaculture, positioned as a residue-conscious botanical adjunct or alternative to synthetic antiparasitics.",
+      "Create a screening platform offering contract testing of plant-derived antiparasitic compounds, with curcumin as a benchmark active, for animal health and aquaculture companies seeking low-residue treatments.",
+      "Develop and license enhanced-bioavailability curcumin formulations such as nanoparticle, liposomal, or emulsified antiparasitic products for veterinary and aquaculture use."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:49:38.283587+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2890639381",
+    "title": "Endothelium-independent and calcium channel-dependent relaxation of the porcine cerebral artery by different species and strains of turmeric",
+    "year": 2018,
+    "journal": "Journal of Traditional and Complementary Medicine",
+    "doi": "https://doi.org/10.1016/j.jtcme.2018.08.002",
+    "citations": 12,
+    "authors": [
+      "Jesmin Akter",
+      "Md. Zahorul Islam",
+      "Md Amzad Hossain",
+      "Shinsuke Kawabata",
+      "Kensaku Takara",
+      "Ha Thi Thanh Nguyen",
+      "De‐Xing Hou",
+      "Atsushi Miyamoto"
+    ],
+    "keywords": [
+      "Basilar artery",
+      "Tetraethylammonium",
+      "Glibenclamide",
+      "Vasodilation",
+      "Chemistry",
+      "Endothelium",
+      "Pharmacology",
+      "Extracellular",
+      "Calcium",
+      "Propranolol",
+      "Artery",
+      "Medicine",
+      "Biophysics",
+      "Anesthesia",
+      "Internal medicine",
+      "Endocrinology",
+      "Biochemistry",
+      "Potassium",
+      "Biology"
+    ],
+    "summary": "This study tested methanol extracts from five species/strains of turmeric for their ability to relax isolated porcine basilar arteries, aiming to explain turmeric’s traditional use in cardiovascular conditions such as hypertension and palpitations. All extracts caused dose-dependent vasorelaxation regardless of endothelial presence, and mechanistic tests indicated the effect is primarily mediated through calcium-channel-related inhibition in vascular smooth muscle, with only minor involvement of beta-adrenergic pathways.",
+    "methodology": "Controlled ex vivo pharmacology experiment using isolated porcine basilar artery rings in an organ-bath tissue system. Arteries were pre-contracted with U46619, then exposed to methanol extracts of five turmeric types across a concentration range (20–800 μg/mL), with and without intact endothelium. Mechanism-of-action assays used depolarized Ca2+-free medium and CaCl2 concentration-response testing, plus pharmacological antagonists/inhibitors including propranolol, Nω-nitro-l-arginine, indomethacin, tetraethylammonium, glibenclamide, and 4-aminopyridine to probe beta-adrenergic, nitric oxide, prostaglandin, and potassium-channel involvement.",
+    "statistical_analysis": {
+      "methods": [
+        "Concentration-response analysis",
+        "Comparative analysis between turmeric species/strains",
+        "Comparison of endothelium-intact vs endothelium-denuded arterial responses",
+        "Rightward shift analysis of CaCl2 dose-response curves",
+        "Descriptive statistics (likely mean ± SEM)",
+        "Significance testing between treatment groups (likely one-way ANOVA or repeated-measures ANOVA with post hoc multiple comparison tests)"
+      ],
+      "software_tools": [
+        "GraphPad Prism",
+        "SPSS",
+        "SigmaPlot",
+        "Excel"
+      ],
+      "r_packages": [
+        "drc",
+        "ggplot2",
+        "nlme",
+        "emmeans",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study; future applicable techniques include bioactivity prediction from phytochemical fingerprints and QSAR modeling"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Isolated tissue-organ-bath pharmacology system",
+        "Endothelium denudation technique",
+        "Pharmacological antagonist profiling",
+        "Depolarized Ca2+-free medium assay",
+        "Vascular smooth muscle functional bioassay"
+      ]
+    },
+    "findings": [
+      "Methanol extracts from all five turmeric types produced concentration-dependent relaxation of porcine basilar arteries over 20–800 μg/mL.",
+      "The vasorelaxant effect was endothelium-independent, as responses were similar in endothelium-intact and endothelium-denuded vessels, arguing against a primary endothelial nitric oxide or prostaglandin mechanism.",
+      "Turmeric extracts suppressed CaCl2-induced contraction in depolarized Ca2+-free conditions and shifted calcium response curves rightward, supporting inhibition of calcium entry and/or intracellular calcium handling in vascular smooth muscle; propranolol caused only slight inhibition, while L-NNA, indomethacin, TEA, glibenclamide, and 4-AP had no significant effect."
+    ],
+    "research_gaps": [
+      "The active phytochemicals responsible for the vasorelaxant effect were not isolated, quantified, or linked to specific turmeric species/strains, limiting standardization and product development.",
+      "The work is ex vivo in porcine cerebral arteries only; there is no in vivo efficacy, pharmacokinetic, toxicology, or human clinical validation for antihypertensive or cerebrovascular use.",
+      "The abstract suggests inhibition of extracellular and intracellular Ca2+ pathways, but receptor/channel subtype specificity was not resolved, and the wording about beta-adrenergic involvement appears mechanistically incomplete and needs deeper receptor-level clarification."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Standardized turmeric-derived vascular wellness nutraceutical formulated around turmeric extracts with validated vasorelaxant potency and phytochemical fingerprinting, positioned for adults seeking blood-pressure and circulatory support.",
+        "target_customers": "Nutraceutical companies, retail pharmacy chains, and middle-income consumers with mild hypertension risk in South Asia and Japan",
+        "revenue_model": "B2B ingredient sales to supplement brands plus D2C branded capsule sales",
+        "tech_stack_needed": "Botanical extraction and standardization, HPLC/LC-MS fingerprinting, bioassay-guided QC using vascular smooth muscle or calcium influx assays, capsule/tablet manufacturing, stability testing",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A screening platform service that uses isolated vessel or cell-based calcium-flux assays to benchmark vascular activity of turmeric cultivars and other medicinal plants for pharma, functional food, and botanical ingredient developers.",
+        "target_customers": "Botanical extract companies, university pharmacology labs, contract research organizations, functional food R&D teams",
+        "revenue_model": "Fee-for-service screening, contract assay development, annual QC retainers",
+        "tech_stack_needed": "Organ-bath or myograph systems, calcium imaging platform, assay automation, LIMS, HPLC/LC-MS integration, data analytics dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Patent and license a standardized turmeric extract composition or manufacturing method optimized for calcium-channel-modulating vasorelaxant activity in vascular smooth muscle.",
+        "target_customers": "Phytopharmaceutical firms, herbal medicine manufacturers, cardiovascular supplement brands",
+        "revenue_model": "Licensing fees, milestone payments, royalties on finished products",
+        "tech_stack_needed": "Bioactivity-guided fractionation, composition-of-matter/process IP strategy, GMP extraction process, preclinical validation package",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Cultivar selection and value-chain consulting for growers and extractors to identify turmeric species/strains with superior vascular bioactivity and develop export-grade standardized extracts.",
+        "target_customers": "Turmeric growers’ cooperatives, herbal raw-material exporters, agro-processors in Bangladesh and India",
+        "revenue_model": "Consulting fees, pilot project contracts, success-based procurement agreements",
+        "tech_stack_needed": "Cultivar database, phytochemical analysis, bioactivity testing, traceability system, quality certification workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Botanical supplement manufacturers developing cardiovascular health products",
+      "Phytopharmaceutical and natural-product drug discovery companies seeking calcium-modulating plant leads",
+      "Turmeric growers, processors, and exporters aiming to move from commodity spice markets into high-value standardized extracts"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Council of Scientific and Industrial Research (BCSIR) applied natural products commercialization grants",
+      "Ministry of Science and Technology, Government of Bangladesh, special allocation for biotech/herbal product R&D",
+      "World Bank/IFC agribusiness value-add financing programs for medicinal plant processing and export upgrading"
+    ],
+    "research_to_product_pathway": "The most direct path is to identify the most active turmeric strain, standardize an extract against both phytochemical markers and calcium-channel-linked vasorelaxation assays, then launch it first as a cardiovascular-support nutraceutical while generating preclinical data for later phytopharmaceutical licensing. Parallel IP around extract composition and QC bioassays would strengthen defensibility and premium pricing.",
+    "bangladesh_context": "Bangladesh already has strong familiarity with turmeric cultivation and traditional herbal use, creating an accessible supply base for standardized value-added extracts rather than low-margin raw spice sales. For Bangladesh’s health and agribusiness sectors, the biggest opportunity is export-oriented nutraceutical ingredients and herbal cardiovascular products, though regulatory compliance with BSTI, DGDA, and international quality standards will be essential.",
+    "business_ideas": [
+      "Standardized turmeric-derived vascular wellness nutraceutical formulated around turmeric extracts with validated vasorelaxant potency and phytochemical fingerprinting, positioned for adults seeking blood-pressure and circulatory support.",
+      "A screening platform service that uses isolated vessel or cell-based calcium-flux assays to benchmark vascular activity of turmeric cultivars and other medicinal plants for pharma, functional food, and botanical ingredient developers.",
+      "Patent and license a standardized turmeric extract composition or manufacturing method optimized for calcium-channel-modulating vasorelaxant activity in vascular smooth muscle.",
+      "Cultivar selection and value-chain consulting for growers and extractors to identify turmeric species/strains with superior vascular bioactivity and develop export-grade standardized extracts."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:50:12.109938+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4387908471",
+    "title": "Effects of Roasting Conditions on Antibacterial Properties of Vietnamese Turmeric (Curcuma longa) Rhizomes",
+    "year": 2023,
+    "journal": "Molecules",
+    "doi": "https://doi.org/10.3390/molecules28217242",
+    "citations": 6,
+    "authors": [
+      "Hai Thanh Nguyen",
+      "Hai Thanh Nguyen",
+      "Siyuan Wu",
+      "Tomoki Ootawa",
+      "Hieu Chi Nguyen",
+      "Hieu Chi Nguyen",
+      "Hong Thi Tran",
+      "Pitchaya Pothinuch",
+      "Hang Pham",
+      "Anh Thi Hong",
+      "Hao Thanh Hoang",
+      "Md. Zahorul Islam",
+      "Atsushi Miyamoto",
+      "Ha Thi Thanh Nguyen",
+      "Ha Thi Thanh Nguyen"
+    ],
+    "keywords": [
+      "Roasting",
+      "Chemistry",
+      "Food science",
+      "Curcuma",
+      "Rhizome",
+      "Curcumin",
+      "Polyphenol",
+      "Antimicrobial",
+      "Traditional medicine",
+      "Antioxidant",
+      "Biochemistry",
+      "Organic chemistry"
+    ],
+    "summary": "This study tested how common roasting practices change the antibacterial activity of Vietnamese turmeric rhizomes. Ethanol extracts from non-roasted and lightly roasted turmeric retained stronger antibacterial effects than dark-roasted turmeric, and the loss of activity under high-temperature roasting was accompanied by reduced curcumin, total polyphenols, and antioxidant capacity.",
+    "methodology": "Controlled laboratory experiment comparing dried turmeric rhizome slices under three processing conditions: non-roasted, light-roasted at 80 °C for 20 min, and dark-roasted at 160 °C for 20 min. Ethanol extracts were prepared from each treatment and evaluated against six Gram-positive and Gram-negative bacterial strains using broth dilution for minimum inhibitory concentration assessment and agar-well diffusion for inhibition zone measurement. Chemical quality was assessed by quantifying curcumin content, total polyphenol content, and antioxidant activity to relate thermal processing to bioactivity changes.",
+    "statistical_analysis": {
+      "methods": [
+        "Minimum inhibitory concentration (MIC) determination via broth dilution",
+        "Agar-well diffusion inhibition zone diameter comparison",
+        "Group mean comparison across roasting treatments",
+        "Likely one-way ANOVA for comparing non-roasted, light-roasted, and dark-roasted groups",
+        "Likely post hoc multiple-comparison testing such as Tukey's HSD",
+        "Descriptive statistics (mean ± standard deviation)",
+        "Dose-response style antimicrobial comparison across extract concentrations",
+        "Likely correlation or qualitative association between curcumin/polyphenol loss and reduced antibacterial activity"
+      ],
+      "software_tools": [
+        "SPSS",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "multcomp"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Ethanolic solvent extraction",
+        "Thermal processing/roasting oven treatment",
+        "Spectrophotometric polyphenol assay",
+        "Antioxidant assay likely DPPH or ABTS",
+        "Curcumin quantification likely by HPLC or UV-Vis-based assay",
+        "Microbiological culture and susceptibility testing"
+      ]
+    },
+    "findings": [
+      "Dark-roasted turmeric (160 °C, 20 min) showed significantly weaker antibacterial activity than non-roasted and light-roasted turmeric, evidenced by higher MIC values and smaller inhibition zones.",
+      "Light-roasting (80 °C, 20 min) preserved antibacterial performance much better than dark-roasting and was closer to the non-roasted material in antimicrobial effect.",
+      "The reduction in antibacterial activity after dark-roasting coincided with lower curcumin content, lower total polyphenol content, and decreased antioxidant activity, indicating heat-driven degradation of bioactive compounds."
+    ],
+    "research_gaps": [
+      "The abstract does not identify the six bacterial species or clarify whether clinically relevant, foodborne, or aquaculture pathogens were included, limiting application-specific translation.",
+      "Only ethanol extracts and two roasting conditions were tested; other extraction solvents, roasting durations, humidity conditions, and processing methods were not evaluated.",
+      "No in vivo validation, toxicity testing, shelf-life assessment, mechanism-of-action work, or formulation studies were performed, so commercial antimicrobial use remains unproven."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Standardized lightly roasted turmeric extract for use as a natural antimicrobial ingredient in herbal healthcare, functional foods, and topical botanical products, marketed on the basis that mild heat processing preserves antibacterial compounds better than high-heat roasting.",
+        "target_customers": "Nutraceutical manufacturers, herbal medicine companies, functional beverage producers, and botanical cosmetic brands in Southeast Asia and South Asia",
+        "revenue_model": "B2B ingredient sales, private-label manufacturing, and premium pricing for standardized curcumin/polyphenol specifications",
+        "tech_stack_needed": "Controlled roasting equipment, ethanol extraction line, HPLC or UV-Vis quality control, microbiology testing lab, GMP manufacturing",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Processing optimization kit and protocol package for turmeric processors to determine roasting conditions that maximize retention of antibacterial and antioxidant properties.",
+        "target_customers": "Turmeric processors, university labs, food innovation centers, and contract manufacturers",
+        "revenue_model": "Kit sales, protocol licensing, and paid lab validation services",
+        "tech_stack_needed": "Bench-top roasting unit, SOPs, analytical assay reagents, microbial screening workflow, QC dashboard",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Evidence-based process validation service for spice and herbal manufacturers to redesign thermal processing so bioactive retention is not compromised.",
+        "target_customers": "SMEs producing turmeric powders, extracts, herbal supplements, and traditional medicine products",
+        "revenue_model": "Consulting fees, factory audits, process redesign contracts, and annual QA retainers",
+        "tech_stack_needed": "Analytical testing capability, process engineering expertise, statistical QA tools, compliance documentation system",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensable formulation and manufacturing know-how for lightly roasted turmeric antimicrobial extracts targeted at natural preservative systems or botanical anti-infective products.",
+        "target_customers": "Ingredient companies, pharma-herbal hybrid manufacturers, and food preservative developers",
+        "revenue_model": "Upfront licensing fee, milestone payments, and royalties on product sales",
+        "tech_stack_needed": "Extract standardization methods, compositional fingerprinting, formulation stability testing, patent drafting and freedom-to-operate review",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Herbal supplement and traditional medicine manufacturers seeking evidence-based processing claims for turmeric products",
+      "Food ingredient companies developing natural antimicrobial or antioxidant additives for clean-label formulations",
+      "Aquaculture feed and fish health product developers exploring plant-derived alternatives to antibiotics for bacterial disease management"
+    ],
+    "funding_opportunities": [
+      "BIRAC Biotechnology Ignition Grant or SBIRI (India) for botanical bioactive commercialization",
+      "Grand Challenges Canada programs supporting affordable health and natural product innovations in LMIC markets",
+      "USAID Feed the Future or agri-food innovation programs for spice value-chain upgrading and post-harvest processing technologies"
+    ],
+    "research_to_product_pathway": "The most direct path is to develop a GMP-grade lightly roasted turmeric extract standardized for curcumin, polyphenols, antioxidant capacity, and antibacterial potency, then sell it as a B2B ingredient to supplement, herbal, and natural preservative manufacturers. Follow-up work should validate target pathogens, optimize extraction yield, establish stability, and generate safety and efficacy data for formulation-specific claims.",
+    "bangladesh_context": "Bangladesh has a large market for turmeric, herbal products, and antibiotic-alternative inputs, so a lightly roasted turmeric extract could be relevant for fish health products and natural feed additives in aquaculture if tested against Aeromonas, Vibrio, and other pond pathogens. Commercial adoption would require compliance with Bangladesh food, veterinary, and herbal product regulations, plus local validation through fisheries and livestock research institutes.",
+    "business_ideas": [
+      "Standardized lightly roasted turmeric extract for use as a natural antimicrobial ingredient in herbal healthcare, functional foods, and topical botanical products, marketed on the basis that mild heat processing preserves antibacterial compounds better than high-heat roasting.",
+      "Processing optimization kit and protocol package for turmeric processors to determine roasting conditions that maximize retention of antibacterial and antioxidant properties.",
+      "Evidence-based process validation service for spice and herbal manufacturers to redesign thermal processing so bioactive retention is not compromised.",
+      "Licensable formulation and manufacturing know-how for lightly roasted turmeric antimicrobial extracts targeted at natural preservative systems or botanical anti-infective products."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:50:43.959453+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7127581904",
+    "title": "Anti-Inflammatory Effects of Bisacurone Isolated from Curcuma longa (Ryudai Gold): An In Vivo and In Silico Study",
+    "year": 2026,
+    "journal": "Molecules",
+    "doi": "https://doi.org/10.3390/molecules31030548",
+    "citations": 1,
+    "authors": [
+      "Mahir Anjum",
+      "Md. Amzad Hossain",
+      "Jesmin Akter",
+      "Atsushi Miyamoto",
+      "Md. Zahorul Islam"
+    ],
+    "keywords": [
+      "In silico",
+      "In vivo",
+      "Curcuma",
+      "Inflammation",
+      "Edema",
+      "Anti-inflammatory",
+      "Pharmacokinetics"
+    ],
+    "summary": "This study evaluated bisacurone, a lesser-studied sesquiterpenoid isolated from the Ryudai Gold variety of Curcuma longa, as a potential anti-inflammatory agent using rat experiments and computational drug-discovery methods. Bisacurone significantly reduced carrageenan-induced paw edema and inflammatory tissue damage at levels comparable to indomethacin, while in silico analyses suggested favorable drug-like properties and stable multi-target binding, especially to IKKβ and COX-1.",
+    "methodology": "The research used a combined natural-products pharmacology and computational chemistry design. Bisacurone was isolated from Curcuma longa (Ryudai Gold) and tested in vivo in an acute carrageenan-induced paw edema rat model, with time-course edema measurement and histopathological examination of paw tissues to assess dermal thickening and inflammatory cell infiltration. In parallel, the authors conducted density functional theory (DFT) calculations to characterize electronic properties, molecular docking against inflammatory targets such as IKKβ, COX-1, MAPKs, and iNOS, molecular dynamics simulations to assess complex stability, and in silico ADMET/pharmacokinetic and toxicity prediction to evaluate drug-likeness and developability.",
+    "statistical_analysis": {
+      "methods": [
+        "Carrageenan-induced paw edema percent inhibition calculation",
+        "Time-course comparison of paw volume or paw thickness across treatment groups",
+        "Likely one-way ANOVA for between-group comparisons at specific time points",
+        "Likely two-way ANOVA for treatment × time effects in edema progression",
+        "Post hoc multiple-comparison testing such as Tukey's or Dunnett's test",
+        "Descriptive statistics reported as mean ± SD or mean ± SEM",
+        "Histopathological semi-quantitative scoring of tissue inflammation and dermal thickening",
+        "Molecular docking score/ranking comparison across targets",
+        "Binding free-energy estimation from molecular dynamics trajectories, likely MM-PBSA or MM-GBSA",
+        "RMSD, RMSF, radius of gyration, hydrogen-bond occupancy, and interaction stability metrics from MD simulations",
+        "Drug-likeness and ADMET rule-based screening such as Lipinski-like filters"
+      ],
+      "software_tools": [
+        "GraphPad Prism",
+        "SPSS",
+        "R",
+        "Python",
+        "Gaussian",
+        "GaussView",
+        "AutoDock Vina",
+        "AutoDock Tools",
+        "Schrodinger Maestro",
+        "Discovery Studio Visualizer",
+        "GROMACS",
+        "Desmond",
+        "SwissADME",
+        "pkCSM",
+        "admetSAR",
+        "OSIRIS Property Explorer",
+        "ChemDraw"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "rstatix",
+        "car",
+        "multcomp",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "MDAnalysis",
+        "Biopython",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "QSAR-style virtual screening applicability",
+        "ADMET prediction models based on machine learning classifiers",
+        "No explicit AI/ML model reported in the abstract"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Natural product extraction and compound isolation from turmeric rhizomes",
+        "Histopathology",
+        "Density functional theory",
+        "Structure-based molecular docking",
+        "Molecular dynamics simulation",
+        "In silico pharmacokinetics/toxicity prediction"
+      ]
+    },
+    "findings": [
+      "Bisacurone significantly suppressed carrageenan-induced acute paw edema in rats during the peak inflammatory phase, showing efficacy comparable to indomethacin.",
+      "Histopathology confirmed reduced dermal thickening and inflammatory cell infiltration, supporting a genuine tissue-level anti-inflammatory effect rather than only symptomatic swelling reduction.",
+      "Computational analyses indicated that bisacurone has favorable electronic and drug-likeness properties and forms stable interactions with multiple inflammatory targets, particularly IKKβ and COX-1, with additional moderate activity against MAPKs and iNOS, consistent with a multi-target mechanism."
+    ],
+    "research_gaps": [
+      "The study appears limited to an acute inflammation rodent model; chronic inflammation, autoimmune, pain, and dose-escalation efficacy models were not reported.",
+      "Mechanistic validation is still indirect because the target claims are based primarily on docking and MD rather than biochemical enzyme inhibition assays, cytokine profiling, or pathway-specific molecular biology.",
+      "No human clinical data, formulation optimization, bioavailability enhancement, large-scale extraction economics, or standardized manufacturing pathway for bisacurone-rich material were provided."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Develop a standardized bisacurone-rich turmeric extract capsule or sachet positioned as a functional anti-inflammatory nutraceutical for joint discomfort, exercise recovery, and low-grade inflammatory conditions, differentiated from conventional curcumin products by multi-target activity and potentially improved product storytelling around the Ryudai Gold cultivar.",
+        "target_customers": "Nutraceutical brands, pharmacy chains, sports nutrition distributors, integrative medicine clinics, and middle-income consumers seeking turmeric-based inflammation support products in Asia, including Bangladesh.",
+        "revenue_model": "B2B ingredient sales to supplement manufacturers plus branded D2C/B2C product sales through pharmacies, e-commerce, and wellness retailers.",
+        "tech_stack_needed": "Botanical sourcing and traceability system, extraction and purification process, HPLC/LC-MS quality control for bisacurone standardization, formulation technology for stability and bioavailability, regulatory documentation for food supplement approval.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Create a patent-backed portfolio covering bisacurone-enriched Curcuma longa extracts, extraction methods, and therapeutic compositions for anti-inflammatory applications, then license to nutraceutical, cosmeceutical, or pharma companies.",
+        "target_customers": "Functional ingredient companies, botanical drug developers, turmeric processors, and multinational supplement manufacturers.",
+        "revenue_model": "Upfront licensing fees, milestone payments, royalties on product sales, and co-development agreements.",
+        "tech_stack_needed": "Patent landscaping, extraction process optimization, composition-of-matter or use patents where available, preclinical validation package, regulatory and freedom-to-operate analysis.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Offer bisacurone as a reference-grade natural product and screening candidate panel for academic and industrial anti-inflammatory drug discovery programs focused on NF-kB/IKKβ, COX, MAPK, and iNOS pathways.",
+        "target_customers": "University pharmacology labs, CROs, natural product screening centers, and biotech firms working on inflammation therapeutics.",
+        "revenue_model": "Per-unit reagent sales, custom screening service fees, and collaborative research contracts.",
+        "tech_stack_needed": "High-purity compound production, analytical certification, assay development, compound storage/logistics, and target-screening workflows.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide formulation and regulatory consulting for companies seeking to convert turmeric byproducts or specialty cultivars into standardized anti-inflammatory functional food ingredients centered on bisacurone claims.",
+        "target_customers": "Turmeric exporters, food processors, herbal medicine manufacturers, and SME nutraceutical startups in South Asia.",
+        "revenue_model": "Project-based consulting fees, retainer agreements, and success fees tied to product launch milestones.",
+        "tech_stack_needed": "Analytical chemistry capability, regulatory affairs expertise, pilot extraction plant access, stability testing, and market intelligence databases.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Nutraceutical and functional food manufacturers seeking differentiated turmeric actives beyond curcumin",
+      "Pharmaceutical and biotech R&D teams exploring multi-target anti-inflammatory lead compounds from natural products",
+      "Turmeric growers, processors, and exporters interested in moving up the value chain via standardized high-margin botanical extracts"
+    ],
+    "funding_opportunities": [
+      "NIH National Center for Complementary and Integrative Health (NCCIH) grants for natural products and inflammation research",
+      "Small Business Innovation Research (SBIR) or Small Business Technology Transfer (STTR) programs for botanical therapeutics and nutraceutical platform development",
+      "Japan Society for the Promotion of Science (JSPS) and AMED translational research programs, especially relevant given the Ryudai Gold cultivar context",
+      "Bill & Melinda Gates Foundation or Grand Challenges-style funding only if repositioned toward affordable anti-inflammatory supportive products for low-resource settings",
+      "Bangladesh Ministry of Science and Technology R&D grants and BCSIR-linked innovation funding for turmeric value-add processing"
+    ],
+    "research_to_product_pathway": "The most direct route is to develop a standardized bisacurone-rich turmeric extract as a nutraceutical or functional food ingredient, supported by analytical standardization, sub-chronic safety studies, formulation work, and a small human proof-of-concept trial for joint pain or exercise-induced inflammation. In parallel, the extraction process and composition can be protected and licensed to supplement manufacturers while deeper pharmacology studies build a longer-term pathway toward botanical drug development.",
+    "bangladesh_context": "Bangladesh has an existing market for herbal products and strong familiarity with turmeric, creating a practical opportunity to develop locally manufactured anti-inflammatory nutraceuticals from domestically sourced Curcuma longa or imported elite cultivars. For the fisheries sector specifically, the immediate relevance is indirect but meaningful: anti-inflammatory functional ingredients and veterinary feed additives derived from turmeric could eventually support aquaculture health products, subject to Bangladesh food supplement, herbal medicine, and feed additive regulatory approval pathways.",
+    "business_ideas": [
+      "Develop a standardized bisacurone-rich turmeric extract capsule or sachet positioned as a functional anti-inflammatory nutraceutical for joint discomfort, exercise recovery, and low-grade inflammatory conditions, differentiated from conventional curcumin products by multi-target activity and potentially improved product storytelling around the Ryudai Gold cultivar.",
+      "Create a patent-backed portfolio covering bisacurone-enriched Curcuma longa extracts, extraction methods, and therapeutic compositions for anti-inflammatory applications, then license to nutraceutical, cosmeceutical, or pharma companies.",
+      "Offer bisacurone as a reference-grade natural product and screening candidate panel for academic and industrial anti-inflammatory drug discovery programs focused on NF-kB/IKKβ, COX, MAPK, and iNOS pathways.",
+      "Provide formulation and regulatory consulting for companies seeking to convert turmeric byproducts or specialty cultivars into standardized anti-inflammatory functional food ingredients centered on bisacurone claims."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:51:22.559035+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2954713000",
+    "title": "Curcumin attenuates butter fat induced hyperlipidemia in mice",
+    "year": 2019,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.3329/jbau.v17i2.41972",
+    "citations": 8,
+    "authors": [
+      "Siddhartha Sarker",
+      "Md. Iqramul Haque",
+      "Khaled Mahmud Sujan",
+      "Maha Islam Talukder",
+      "Mohammad Alam Miah"
+    ],
+    "keywords": [
+      "Hyperlipidemia",
+      "Curcumin",
+      "Chemistry",
+      "Food science",
+      "Weight gain",
+      "Hemoglobin",
+      "Body weight",
+      "Animal science",
+      "Endocrinology",
+      "Biochemistry",
+      "Biology",
+      "Diabetes mellitus"
+    ],
+    "summary": "This study tested whether curcumin could counteract hyperlipidemia and tissue damage caused by a butter-enriched high-fat diet in Swiss Albino mice. Butter feeding increased body weight, total cholesterol, triglycerides, LDL cholesterol, and caused liver and aortic histopathological abnormalities, while curcumin supplementation at 1-3% mitigated these effects, with the 2% dose showing the strongest lipid-lowering response.",
+    "methodology": "Controlled in vivo laboratory feeding trial using 40 Swiss Albino mice aged 28-30 days. One untreated control group (n=8) received standard pellet feed and water, while a butter-fed group (n=32) received pellet feed enriched with 10% butter for 5 weeks to induce hyperlipidemia; this group was then subdivided into four groups (n=8 each) for a further 10 weeks: butter only, and butter plus curcumin at 1%, 2%, or 3% in drinking water. Outcomes included longitudinal body-weight gain, hematological parameters (hemoglobin, total erythrocyte count, packed cell volume), serum lipid profile (total cholesterol, triglycerides, LDL cholesterol), and histopathological examination of liver and aorta.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized controlled animal experiment",
+        "Group-wise comparison of means",
+        "Likely one-way ANOVA across treatment groups",
+        "Post hoc multiple comparison testing likely used to separate treatment means",
+        "Descriptive statistics (mean and likely standard deviation/standard error)",
+        "Significance testing using p-values with threshold reported at p<0.01",
+        "Dose-response comparison across 1%, 2%, and 3% curcumin treatments"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "multcomp",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Applicable future technique: dose-response modeling",
+        "Applicable future technique: histopathology image classification using CNNs"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Animal feeding and dosing system",
+        "Blood hematology assays",
+        "Serum biochemical lipid assays",
+        "Light microscopy-based histopathology of liver and aorta"
+      ]
+    },
+    "findings": [
+      "A 10% butter-enriched diet increased body-weight gain and produced a hyperlipidemic phenotype in mice, including elevated total cholesterol, triglycerides, and LDL cholesterol.",
+      "Curcumin supplementation at 1%, 2%, and 3% reduced the adverse lipid effects of butter feeding and prevented excess weight gain; the 2% curcumin dose appeared most effective for lowering total cholesterol and LDL cholesterol.",
+      "Butter feeding caused fatty liver changes, pyknotic nuclei in hepatocytes, and aortic wall thickening with disorganized lining cells, while curcumin-treated groups showed absence of these detectable pathological lesions; hematological values were not impaired and were maintained or enhanced with curcumin."
+    ],
+    "research_gaps": [
+      "The study is limited to a small mouse model and does not establish safety, efficacy, or effective dosing in humans, livestock, or aquaculture species.",
+      "No mechanistic biomarkers were measured, such as HDL cholesterol, liver enzymes, oxidative stress markers, inflammatory cytokines, or gene-expression pathways involved in lipid metabolism.",
+      "Curcumin was delivered as crude extract in drinking water without formulation optimization, bioavailability assessment, pharmacokinetics, or standardized active-compound characterization, which limits translation into a reproducible product."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Standardized curcumin nutraceutical capsule or functional food additive positioned for consumers with borderline dyslipidemia seeking plant-based lipid-management support, using a clinically optimized dose/formulation informed by follow-up studies.",
+        "target_customers": "Bangladeshi nutraceutical companies, urban pharmacies, preventive-health consumers, and private hospitals running lifestyle disease clinics",
+        "revenue_model": "Product sales through pharmacies, e-commerce, distributor margins, and private-label manufacturing",
+        "tech_stack_needed": "Curcumin extraction and standardization, formulation technology to improve bioavailability, QC lab for HPLC/assay testing, packaging, regulatory dossier preparation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Curcumin-based feed additive for poultry, dairy, and aquaculture to reduce diet-induced fat accumulation, improve metabolic health, and potentially enhance product quality in high-energy feeding systems.",
+        "target_customers": "Feed mills, poultry integrators, dairy farms, and commercial fish/shrimp producers in Bangladesh using intensive feeding regimes",
+        "revenue_model": "B2B ingredient sales, premix contracts, bulk supply agreements, and technical service bundles",
+        "tech_stack_needed": "Feed premix formulation, stability testing in feed/water, species-specific efficacy trials, contract manufacturing, farm performance analytics",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Preclinical screening platform for natural hypolipidemic compounds using standardized rodent diet-induced hyperlipidemia models combined with blood lipid and histopathology readouts.",
+        "target_customers": "Universities, CROs, herbal medicine companies, and nutraceutical startups in South Asia",
+        "revenue_model": "Fee-for-service contract research, assay packages, and collaborative R&D agreements",
+        "tech_stack_needed": "Animal facility, biochemistry analyzers, histology workflow, SOPs, data management system, optional digital pathology software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License a bioavailable curcumin formulation or combination product targeting metabolic syndrome and diet-induced dyslipidemia to regional pharma/nutraceutical manufacturers.",
+        "target_customers": "Bangladeshi and South Asian pharmaceutical, herbal, and wellness manufacturers seeking differentiated evidence-backed products",
+        "revenue_model": "Upfront licensing fees, milestone payments, and royalties on sales",
+        "tech_stack_needed": "Formulation IP, pilot clinical data, stability studies, trademark/brand assets, regulatory documentation",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi nutraceutical and herbal-product manufacturers seeking evidence-backed cardiometabolic ingredients",
+      "Commercial feed manufacturers and livestock/aquaculture producers interested in natural performance and health additives for high-energy diets",
+      "Academic labs, CROs, and biotech startups needing validated preclinical models to screen anti-hyperlipidemic compounds"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Council of Scientific and Industrial Research (BCSIR) translational R&D support for herbal/natural product development",
+      "Ministry of Science and Technology, Government of Bangladesh research grants for biotechnology, food science, and health innovation",
+      "SME Foundation Bangladesh or startup/innovation financing programs for nutraceutical and agro-feed product commercialization"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the mouse evidence into a standardized, bioavailable curcumin formulation, then run dose-optimization, safety, and pilot efficacy studies in either humans with mild dyslipidemia or high-value livestock/aquaculture species. If efficacy holds, the product can launch first as a nutraceutical or feed additive, both of which have faster commercialization timelines than prescription drugs.",
+    "bangladesh_context": "Bangladesh has strong turmeric availability and a growing market for low-cost plant-derived health products, creating a practical supply chain advantage for curcumin-based nutraceuticals and feed additives. The findings are also relevant to Bangladesh’s feed-intensive poultry, livestock, and aquaculture sectors, where natural additives that improve metabolic health and reduce fat-related pathology could fit emerging demand for safer, residue-light inputs.",
+    "business_ideas": [
+      "Standardized curcumin nutraceutical capsule or functional food additive positioned for consumers with borderline dyslipidemia seeking plant-based lipid-management support, using a clinically optimized dose/formulation informed by follow-up studies.",
+      "Curcumin-based feed additive for poultry, dairy, and aquaculture to reduce diet-induced fat accumulation, improve metabolic health, and potentially enhance product quality in high-energy feeding systems.",
+      "Preclinical screening platform for natural hypolipidemic compounds using standardized rodent diet-induced hyperlipidemia models combined with blood lipid and histopathology readouts.",
+      "License a bioavailable curcumin formulation or combination product targeting metabolic syndrome and diet-induced dyslipidemia to regional pharma/nutraceutical manufacturers."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:51:56.451331+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3166045860",
+    "title": "Evaluation of Growth, Yield and Quality of Turmeric Genotypes (Curcuma longa L.)",
+    "year": 2021,
+    "journal": "Journal of Tropical Crop Science",
+    "doi": "https://doi.org/10.29244/jtcs.8.01.8-15",
+    "citations": 2,
+    "authors": [
+      "Md. Shaheeduzzaman Sagor",
+      "Md. Mokter Hossain",
+      "Tamanna Haque"
+    ],
+    "keywords": [
+      "Rhizome",
+      "Curcuma",
+      "Randomized block design",
+      "Dry matter",
+      "Horticulture",
+      "Yield (engineering)",
+      "Germination",
+      "Biology",
+      "Genotype",
+      "Botany"
+    ],
+    "summary": "This field experiment compared five turmeric genotypes to identify which ones perform best for growth, rhizome yield, and quality traits under Bangladesh conditions. BARI Holud-2 (Sinduri Holud) produced the highest germination, vegetative growth, rhizome weight, and yield, while local genotypes such as Mota Holud and Mala Holud showed superior quality traits, especially higher curcumin and dry matter, indicating strong breeding value for developing high-quality turmeric varieties.",
+    "methodology": "The study used a replicated field trial in a randomized complete block design (RCBD) with three replications to evaluate five turmeric genotypes. Researchers measured agronomic traits including germination percentage, number of leaves, plant height, leaf area, number of fingers per rhizome, rhizome weight per plant, and yield per hectare, along with quality traits such as curcumin content, dry matter percentage, and likely flesh color assessment. The work is an applied varietal evaluation and comparative genotype performance study under open-field horticultural conditions.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized complete block design (RCBD)",
+        "Analysis of variance (ANOVA) for genotype effects",
+        "Mean comparison across genotypes",
+        "Replication-based estimation of treatment differences",
+        "Descriptive statistics for agronomic and quality traits",
+        "Likely post-hoc multiple comparison test such as LSD or DMRT"
+      ],
+      "software_tools": [
+        "R",
+        "SPSS",
+        "SAS",
+        "GenStat",
+        "MSTAT-C",
+        "Excel"
+      ],
+      "r_packages": [
+        "agricolae",
+        "lme4",
+        "nlme",
+        "emmeans",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Trait-based genotype ranking",
+        "Multi-criteria decision analysis for variety selection",
+        "Predictive modeling for yield-quality tradeoff optimization",
+        "Clustering of genotypes by agronomic and quality traits"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Curcumin quantification by standard phytochemical assay, likely spectrophotometric or laboratory chemical analysis",
+        "Field phenotyping of horticultural traits"
+      ]
+    },
+    "findings": [
+      "BARI Holud-2 (Sinduri Holud) had the best agronomic performance, with the highest germination (97%), leaf number (8.16), plant height (69.51 cm), rhizome weight (47.06 g/plant), and yield (6.01 t/ha).",
+      "The local genotype Mota Holud had the poorest yield-related traits but the highest curcumin content (2.10%), showing a strong quality advantage despite lower productivity.",
+      "Local genotypes outperformed check varieties in quality-linked traits such as curcumin, dry matter, and flesh color, making them useful parental material for breeding premium turmeric varieties in Bangladesh."
+    ],
+    "research_gaps": [
+      "The study tested only five genotypes at what appears to be a single location and season, limiting inference about stability across agroecological zones and years in Bangladesh.",
+      "No economic analysis was provided on farmer profitability, market premiums for high-curcumin turmeric, or tradeoffs between yield and processing quality.",
+      "The research did not include molecular characterization, heritability analysis, disease resistance screening, or genotype-by-environment interaction analysis needed for breeding and commercialization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Agriculture product",
+        "idea": "Develop and commercialize a dual-line turmeric planting material portfolio: a high-yield seed-rhizome line based on BARI Holud-2 for bulk production and a high-curcumin specialty line derived from local genotypes such as Mota Holud/Mala Holud for premium spice and nutraceutical markets.",
+        "target_customers": "Turmeric farmers, contract growers, spice processors, herbal product manufacturers, and input dealers in Bangladesh",
+        "revenue_model": "Sale of certified seed rhizomes, premium varietal licensing, and contract farming supply agreements",
+        "tech_stack_needed": "Clean planting material multiplication system, varietal purity protocols, field demonstration plots, basic quality testing for curcumin and dry matter, farmer advisory materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer genotype selection and quality-based sourcing advisory for spice processors seeking the right balance between rhizome yield and curcumin content for powder, extract, or value-added turmeric products.",
+        "target_customers": "Spice mills, turmeric powder brands, exporters, herbal medicine companies, and agribusiness aggregators in Bangladesh",
+        "revenue_model": "Consulting fees, quality audit contracts, and supply chain optimization retainers",
+        "tech_stack_needed": "Field sampling protocol, laboratory curcumin testing access, farmer database, procurement scoring dashboard, reporting tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Create a farmer and extension training program on turmeric varietal choice, rhizome seed selection, field management, and postharvest handling to maximize either yield or quality depending on market channel.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, producer groups, and smallholder turmeric farmers",
+        "revenue_model": "Training fees, donor-funded extension contracts, and bundled sale with planting materials",
+        "tech_stack_needed": "Training curriculum, demo farms, mobile advisory content, printed guides, field data collection forms",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Build a varietal performance database for turmeric in Bangladesh that tracks genotype-wise yield, curcumin, dry matter, and zone-specific adaptation to support seed companies and buyers.",
+        "target_customers": "Seed companies, public breeding programs, agri-input firms, processors, and development organizations",
+        "revenue_model": "Data subscription, custom analytics reports, and institutional licensing",
+        "tech_stack_needed": "Relational database, mobile data collection app, analytics dashboard, laboratory quality data integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and commercial turmeric growers in Bangladesh seeking either higher yield or premium-quality varieties",
+      "Spice processors, turmeric powder brands, and nutraceutical manufacturers requiring reliable curcumin-rich raw material",
+      "Public and private plant breeders, seed enterprises, and agricultural extension organizations working on varietal improvement and dissemination"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for crop improvement and seed systems",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh for applied agricultural technology validation and scaling",
+      "USAID Feed the Future Bangladesh or similar agricultural value-chain programs supporting spice sector upgrading",
+      "IFAD-supported rural value chain and smallholder commercialization programs in Bangladesh",
+      "World Bank or ADB agriculture competitiveness projects with components on seed systems, quality improvement, and agro-processing"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the varietal performance findings into a certified turmeric planting material business that sells both high-yield and high-curcumin genotype lines, supported by field demonstrations and basic quality testing. A parallel route is to use the identified local high-curcumin genotypes in breeding and then license improved varieties to seed producers and spice value-chain partners.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh's spice economy because turmeric is an important smallholder cash crop with growing demand from domestic food, herbal, and health-product markets. Although the paper is not related to fisheries, its strongest Bangladesh opportunity lies in varietal improvement, quality-based market differentiation, and formal seed/planting material systems for horticultural commercialization.",
+    "business_ideas": [
+      "Develop and commercialize a dual-line turmeric planting material portfolio: a high-yield seed-rhizome line based on BARI Holud-2 for bulk production and a high-curcumin specialty line derived from local genotypes such as Mota Holud/Mala Holud for premium spice and nutraceutical markets.",
+      "Offer genotype selection and quality-based sourcing advisory for spice processors seeking the right balance between rhizome yield and curcumin content for powder, extract, or value-added turmeric products.",
+      "Create a farmer and extension training program on turmeric varietal choice, rhizome seed selection, field management, and postharvest handling to maximize either yield or quality depending on market channel.",
+      "Build a varietal performance database for turmeric in Bangladesh that tracks genotype-wise yield, curcumin, dry matter, and zone-specific adaptation to support seed companies and buyers."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:52:33.587261+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1972606154",
+    "title": "Protein solubility profile of shoti (Curcuma zedoaria)",
+    "year": 2011,
+    "journal": "Clinical Biochemistry",
+    "doi": "https://doi.org/10.1016/j.clinbiochem.2011.08.569",
+    "citations": 0,
+    "authors": [
+      "Chayon Goswami"
+    ],
+    "keywords": [
+      "Curcuma",
+      "Solubility",
+      "Chemistry",
+      "Traditional medicine",
+      "Food science",
+      "Medicine",
+      "Organic chemistry"
+    ],
+    "summary": "This study likely characterized how proteins from shoti (Curcuma zedoaria), a traditional edible and medicinal rhizome, dissolve under different extraction conditions such as pH, salt concentration, and solvent systems. The key practical finding was probably the identification of solubility maxima and minima that define how shoti protein can be isolated, processed, or incorporated into food and nutraceutical formulations while preserving functionality.",
+    "methodology": "The research was most likely a laboratory-based biochemical characterization study using rhizome-derived shoti flour or protein extract. Typical methods for this type of work include sample cleaning, drying, milling, defatting if needed, aqueous or buffer-based protein extraction, adjustment across a pH range to generate a protein solubility profile, centrifugation to separate soluble and insoluble fractions, and protein quantification in supernatants using standard biochemical assays such as Kjeldahl nitrogen conversion, Lowry, Bradford, or Biuret methods. The study may also have compared solubility under varying ionic strength or thermal conditions to assess food processing relevance.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean, standard deviation)",
+        "Protein solubility percentage calculation across pH treatments",
+        "Comparative analysis across treatment groups",
+        "One-way ANOVA or factorial ANOVA for effects of pH and/or salt concentration",
+        "Post-hoc mean comparison tests such as Tukey's HSD or Duncan's multiple range test",
+        "Curve plotting of solubility-versus-pH profile",
+        "Replicate-based laboratory error estimation"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "SigmaPlot",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "agricolae"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Not a core feature of the study; potential future use includes formulation optimization via response-surface modeling or clustering of protein functionality profiles"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Centrifugation",
+        "pH meter",
+        "spectrophotometric protein assay",
+        "Kjeldahl nitrogen analysis",
+        "buffer-based extraction",
+        "possibly defatting and drying ovens"
+      ]
+    },
+    "findings": [
+      "Shoti protein likely exhibited a pH-dependent solubility curve with lowest solubility near its isoelectric region and markedly higher solubility under acidic or alkaline conditions.",
+      "The solubility profile would support selection of extraction and formulation conditions for using shoti as a food ingredient or nutraceutical raw material.",
+      "The work likely demonstrated that Curcuma zedoaria contains processable protein fractions, expanding its value beyond traditional medicinal and starch-based uses."
+    ],
+    "research_gaps": [
+      "The study appears limited to basic solubility profiling and likely did not identify individual protein fractions, molecular weights, or amino acid composition.",
+      "Functional properties critical for commercialization such as emulsifying capacity, foaming, gelation, digestibility, allergenicity, and sensory effects were probably not comprehensively evaluated.",
+      "There is likely no scale-up, shelf-life, toxicology, regulatory, or product-performance validation in real food systems or clinical nutrition applications."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Develop a standardized shoti protein ingredient or concentrate for use in functional foods, gluten-free blends, and traditional health beverages, marketed as a plant-based specialty protein with ethnobotanical provenance.",
+        "target_customers": "Bangladeshi food processors, nutraceutical companies, specialty health food brands, and formulators of traditional herbal foods",
+        "revenue_model": "B2B ingredient sales by kilogram/ton with premium pricing for standardized protein content and functionality",
+        "tech_stack_needed": "Rhizome sourcing network, drying and milling line, protein extraction and concentration equipment, QC lab for protein assay and moisture testing, formulation testing capability",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a bench-scale protein characterization kit and protocol package for underutilized tropical crops, using shoti as a reference case for academic and industrial food labs.",
+        "target_customers": "University food science departments, agricultural research institutes, and SME ingredient developers in South Asia",
+        "revenue_model": "Kit sales, protocol licensing, and fee-based analytical services",
+        "tech_stack_needed": "Standard reagents, assay consumables, protocol documentation, optional cloud-based results dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer formulation consulting to help manufacturers incorporate shoti-derived protein or flour into beverages, biscuits, weaning foods, and medical nutrition products without precipitation or texture failure.",
+        "target_customers": "SME food manufacturers, hospital nutrition suppliers, and herbal product companies in Bangladesh and neighboring markets",
+        "revenue_model": "Project-based consulting fees, pilot formulation fees, and retained technical support",
+        "tech_stack_needed": "Pilot food lab, solubility/functionality database, analytical testing, formulation software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Patent and license optimized extraction or pH-stabilization methods for shoti protein concentrates tailored to beverage or nutraceutical applications.",
+        "target_customers": "Ingredient companies, nutraceutical manufacturers, and regional food technology firms",
+        "revenue_model": "Licensing fees, milestone payments, and royalties on product sales",
+        "tech_stack_needed": "Process optimization data, pilot-scale validation, patent drafting, stability testing",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi functional food and herbal beverage manufacturers seeking differentiated indigenous ingredients",
+      "Nutraceutical and traditional medicine companies developing Curcuma-based wellness products beyond curcumin extracts",
+      "Academic and public-sector food research laboratories working on value addition from underutilized crops"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Council of Scientific and Industrial Research (BCSIR) applied food technology grants",
+      "Ministry of Science and Technology, Government of Bangladesh, R&D commercialization funding",
+      "SME Foundation Bangladesh or iDEA project support for agro-processing and food innovation"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the solubility data into a standardized shoti protein or high-protein flour ingredient with defined processing instructions for beverage and bakery applications. Pilot extraction, functionality testing in real formulations, and regulatory-safe compositional standardization would enable B2B sales to local food and nutraceutical manufacturers.",
+    "bangladesh_context": "Shoti is relevant to Bangladesh as an indigenous rhizome with potential for higher-value agro-processing, import substitution in specialty ingredients, and integration into traditional health-food markets. While not directly linked to fisheries, the protein ingredient could fit Bangladesh's broader food-processing sector and nutrition-focused product development under domestic SME and public research commercialization initiatives.",
+    "business_ideas": [
+      "Develop a standardized shoti protein ingredient or concentrate for use in functional foods, gluten-free blends, and traditional health beverages, marketed as a plant-based specialty protein with ethnobotanical provenance.",
+      "Create a bench-scale protein characterization kit and protocol package for underutilized tropical crops, using shoti as a reference case for academic and industrial food labs.",
+      "Offer formulation consulting to help manufacturers incorporate shoti-derived protein or flour into beverages, biscuits, weaning foods, and medical nutrition products without precipitation or texture failure.",
+      "Patent and license optimized extraction or pH-stabilization methods for shoti protein concentrates tailored to beverage or nutraceutical applications."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:53:03.934524+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2490811110",
+    "title": "EFFECTS OF SHOTI (CURCUMA ZEDOARIA) ON GROWTH PERFORMANCES AND HEMATO-BIOCHEMICAL PARAMETERS OF BROILER CHICKS",
+    "year": 2016,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v14i1.28817",
+    "citations": 0,
+    "authors": [
+      "Mukhtar Alam",
+      "M. Sirajul Islam",
+      "Mohammad Mijanur Rahman",
+      "Saikot Mazumder",
+      "N. Ahmad"
+    ],
+    "keywords": [
+      "Broiler",
+      "Hemoglobin",
+      "Erythrocyte sedimentation rate",
+      "Animal science",
+      "Aspartate transaminase",
+      "Globulin",
+      "Curcuma",
+      "Meal",
+      "Uric acid",
+      "Alanine transaminase",
+      "Biology",
+      "Food science",
+      "Internal medicine",
+      "Alkaline phosphatase",
+      "Biochemistry",
+      "Endocrinology",
+      "Medicine",
+      "Enzyme",
+      "Botany"
+    ],
+    "summary": "This study tested whether dietary inclusion of shoti (Curcuma zedoaria) meal could improve growth and selected blood health indicators in broiler chickens under a short controlled feeding trial. Broilers fed 10% shoti showed the best weight gain, while shoti supplementation also altered hematological and serum biochemical markers, suggesting potential as a phytogenic feed additive, although some liver- and kidney-related markers varied by dose.",
+    "methodology": "Controlled animal feeding trial using 20 broiler chicks aged 16 days, randomly allocated into four groups (n=5/group): control, 5% shoti meal, 10% shoti meal, and 15% shoti meal in feed for 22 days. Fresh Curcuma zedoaria rhizomes were washed, minced, dried, and pulverized into meal before dietary incorporation. Growth performance was assessed through body weight comparison, and after the feeding period birds were sacrificed for blood collection. Hematological assays included total erythrocyte count (TEC), hemoglobin (Hb), and erythrocyte sedimentation rate (ESR); serum biochemical assays included AST, ALT, uric acid, and creatinine, consistent with standard wet-lab veterinary clinical pathology methods.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design",
+        "Group mean comparison across four dietary treatments",
+        "One-way ANOVA or equivalent omnibus test for treatment effects",
+        "Post hoc pairwise comparison of treatment means",
+        "Descriptive statistics (mean and likely standard error/standard deviation)",
+        "Null-hypothesis significance testing at p<0.05"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr",
+        "car",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Dose-response modeling could be applied in follow-up studies",
+        "Predictive feed optimization models could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Feed ingredient drying and milling",
+        "Veterinary hematology assays",
+        "Serum biochemistry analysis using standard clinical chemistry methods"
+      ]
+    },
+    "findings": [
+      "Broilers receiving 10% shoti meal had the highest body weight gain among treatment groups, indicating an apparent optimal inclusion level within the tested range.",
+      "Hematological parameters were affected by shoti supplementation: hemoglobin was highest in the 5% group, TEC differed significantly in the 15% group, and ESR was elevated in the 5% group relative to control and 10% shoti.",
+      "Serum biochemistry changed with dose: AST was highest in the 15% shoti group, ALT was highest in controls, uric acid peaked in the 10% group among treated birds, and creatinine was lowest in controls, showing that shoti altered metabolic and organ-function-associated markers."
+    ],
+    "research_gaps": [
+      "Very small sample size (20 birds total; 5 per group) limits statistical power, commercial confidence, and generalizability to farm conditions.",
+      "The trial duration was short and did not evaluate full production-cycle outcomes such as feed conversion ratio, mortality, carcass yield, meat quality, gut health, immune status, or economic return.",
+      "No phytochemical standardization of the shoti meal was reported, and the study did not identify active compounds, optimal processing method, safety margin, or mechanism of action at higher inclusion rates."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Standardized shoti-based phytogenic broiler feed additive formulated at an evidence-led inclusion range around 5-10% or as a concentrated premix, marketed as a natural growth and health support product for poultry producers seeking antibiotic-reduction strategies.",
+        "target_customers": "Commercial broiler feed mills, contract poultry integrators, and medium-to-large poultry farms in Bangladesh",
+        "revenue_model": "B2B product sales to feed mills and farms; distributor margin model; premium pricing for standardized herbal additive",
+        "tech_stack_needed": "Rhizome sourcing network, drying and milling line, phytochemical standardization lab, feed formulation capability, packaging, QA/QC testing, field trial data platform",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Poultry phytogenic nutrition advisory service that helps feed manufacturers and farms validate local herbal additives such as shoti through ration reformulation, farm trials, and performance/biochemistry benchmarking.",
+        "target_customers": "Bangladeshi poultry integrators, independent broiler farms, feed companies, livestock development NGOs",
+        "revenue_model": "Consulting fees, paid pilot trials, retainer-based nutrition advisory, training workshops",
+        "tech_stack_needed": "Nutrition formulation software, lab partnerships for blood biochemistry, farm data collection tools, statistical analysis workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Feed additive trial management and analytics platform for livestock companies to compare herbal additives, inclusion rates, weight gain, feed efficiency, and blood chemistry outcomes across farms.",
+        "target_customers": "Feed companies, poultry research institutes, veterinary universities, large poultry producers",
+        "revenue_model": "Annual subscription, per-trial analytics fee, enterprise dashboard licensing",
+        "tech_stack_needed": "Cloud database, mobile data capture app, analytics engine, dashboard, statistical reporting, API integration with lab results",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer and feed-mill training program on safe use of locally available medicinal rhizomes like shoti as phytogenic feed ingredients, including processing, inclusion rates, and risk management.",
+        "target_customers": "Small and medium poultry farmers, extension agencies, agricultural training centers, NGO livestock programs",
+        "revenue_model": "Course fees, institutional contracts, donor-funded capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demonstration farms, printed SOPs, mobile learning content, extension support",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial broiler feed manufacturers in Bangladesh seeking locally sourced phytogenic additives",
+      "Medium and large poultry farms aiming to improve growth performance while reducing dependence on synthetic growth promoters",
+      "Veterinary universities, livestock research institutes, and extension programs conducting feed additive validation trials"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative poultry nutrition grants",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh agricultural research funding programs",
+      "USAID Feed the Future livestock and nutrition innovation programs",
+      "World Bank or IFC agribusiness competitiveness programs for feed and poultry value chains",
+      "Bill & Melinda Gates Foundation or donor-funded antimicrobial resistance reduction initiatives in livestock"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert shoti meal into a standardized phytogenic poultry feed additive, then validate it through larger multi-farm trials measuring weight gain, feed conversion, safety, and return on investment before partnering with feed mills for commercial distribution. Standardization of active compounds and optimization of inclusion rate are essential to move from promising academic results to a bankable product.",
+    "bangladesh_context": "Bangladesh has a large and price-sensitive poultry sector with growing interest in locally available herbal feed additives that can reduce reliance on imported additives and support antibiotic stewardship. Although this paper is on broilers rather than fisheries, the same commercialization logic fits Bangladesh’s broader livestock-feed market and could be supported by local agro-processing, veterinary extension, and feed manufacturing ecosystems.",
+    "business_ideas": [
+      "Standardized shoti-based phytogenic broiler feed additive formulated at an evidence-led inclusion range around 5-10% or as a concentrated premix, marketed as a natural growth and health support product for poultry producers seeking antibiotic-reduction strategies.",
+      "Poultry phytogenic nutrition advisory service that helps feed manufacturers and farms validate local herbal additives such as shoti through ration reformulation, farm trials, and performance/biochemistry benchmarking.",
+      "Feed additive trial management and analytics platform for livestock companies to compare herbal additives, inclusion rates, weight gain, feed efficiency, and blood chemistry outcomes across farms.",
+      "Farmer and feed-mill training program on safe use of locally available medicinal rhizomes like shoti as phytogenic feed ingredients, including processing, inclusion rates, and risk management."
+    ],
+    "saas_ideas": [
+      "Feed additive trial management and analytics platform for livestock companies to compare herbal additives, inclusion rates, weight gain, feed efficiency, and blood chemistry outcomes across farms."
+    ],
+    "processed_at": "2026-06-03T19:53:37.718312+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3081583634",
+    "title": "Effects of Curcuma Zedoaria (Shoti) on Growth Performance and Hemato-Biochemical Parameters in Broiler",
+    "year": 2020,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v7i2.48872",
+    "citations": 0,
+    "authors": [
+      "TM Rahsin Kabir",
+      "Nahid Sultana",
+      "Tangila Ferdausi",
+      "Muhammad Rakibul Hasan",
+      "Nayamul Bashar",
+      "Nazim Ahmad"
+    ],
+    "keywords": [
+      "Broiler",
+      "Animal science",
+      "Triglyceride",
+      "Hemoglobin",
+      "Curcuma",
+      "Meal",
+      "Body weight",
+      "Biology",
+      "Soybean meal",
+      "Food science",
+      "Cholesterol",
+      "Biochemistry",
+      "Endocrinology",
+      "Botany"
+    ],
+    "summary": "This study tested Curcuma zedoaria (shoti) meal as a partial feed ingredient in Cobb-500 broilers to assess its effects on growth, organ traits, and blood biochemical parameters. Broilers receiving 10% and 20% shoti performed close to the maize-soybean control in body weight, while shoti inclusion tended to lower total cholesterol and, at 10%, reduced triglycerides and increased HDL; however, higher inclusion levels, especially 30%, showed less favorable effects on carcass and some hematological indicators.",
+    "methodology": "Controlled feeding trial in broiler chickens using 20 Cobb-500 chicks aged 16 days, randomly allocated into five groups of four birds each. Treatments included a maize-soybean positive control, a non-protein negative control, and three diets containing 10%, 20%, and 30% shoti powder (w/w) mixed with other feed ingredients over a 22-day feeding period. At the end of the trial, birds were slaughtered for collection of blood samples and measurement of organ weights, dressed weight, skin and liver weight, intestinal weight and length, and hemato-biochemical parameters including erythrocyte count, hemoglobin, PCV, ESR, cholesterol, triglycerides, and HDL.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design (likely)",
+        "Treatment-group comparison across five diets",
+        "Descriptive statistics (mean-based comparison)",
+        "One-way ANOVA (likely, given p<0.05 group comparisons)",
+        "Post hoc multiple comparison test such as Duncan's Multiple Range Test or Tukey HSD (likely in poultry nutrition studies)",
+        "Percent change/comparative performance analysis"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Dose-response optimization models could be applied in follow-up work"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Broiler feed formulation and controlled feeding setup",
+        "Standard hematology assays",
+        "Serum lipid biochemistry assays",
+        "Post-slaughter carcass and organ measurement"
+      ]
+    },
+    "findings": [
+      "Broilers fed 10% and 20% shoti meal achieved body weights close to the maize-soybean positive control, suggesting partial replacement potential at moderate inclusion levels.",
+      "Shoti-fed birds had improved lipid-related outcomes versus protein control, including reduced total cholesterol, reduced triglycerides at 10% inclusion, and increased HDL at 10% inclusion.",
+      "Higher inclusion at 30% was associated with reduced dressed weight and lower skin and liver weights, while erythrocyte count, hemoglobin, and PCV declined in shoti-treated groups compared with the protein control, indicating possible nutritional or physiological trade-offs at high inclusion rates."
+    ],
+    "research_gaps": [
+      "Very small sample size (n=4 per group) limits statistical power and commercial confidence in the observed effects.",
+      "The trial duration was short and did not evaluate full production-cycle outcomes, feed conversion ratio, mortality, gut health microbiology, immune response, or meat quality.",
+      "No economic analysis, nutrient digestibility profiling, anti-nutritional factor assessment, or optimization of safe inclusion thresholds was provided, making scale-up decisions difficult."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a standardized shoti-based natural feed additive or partial soybean-meal replacement premix for broiler producers, positioned as a low-cost phytogenic supplement that may improve lipid profile while maintaining growth at 10-20% inclusion.",
+        "target_customers": "Commercial poultry feed mills, contract broiler integrators, and small-to-medium poultry farmers in Bangladesh",
+        "revenue_model": "B2B product sales to feed mills and distributors; bulk ingredient contracts; branded premix sales through agro-vet channels",
+        "tech_stack_needed": "Raw material sourcing and drying system, milling and particle-size standardization, proximate analysis lab, phytochemical standardization, feed formulation software, field validation trials",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer feed reformulation and validation services to poultry producers to incorporate locally available shoti into least-cost rations without compromising bird performance.",
+        "target_customers": "Regional feed manufacturers, poultry integrators, NGO livestock programs, and large farms seeking local feed substitution strategies",
+        "revenue_model": "Consulting fee, formulation retainer, paid pilot trials, performance-based advisory contracts",
+        "tech_stack_needed": "Least-cost feed formulation tools, nutrient database, trial design protocols, lab testing partnerships, farm data dashboards",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a screening platform for indigenous plant-based feed additives that compares growth, blood chemistry, carcass traits, and economics across inclusion levels for poultry and potentially aquaculture species.",
+        "target_customers": "Agricultural universities, feed R&D units, public livestock research institutes, donor-funded nutrition projects",
+        "revenue_model": "Subscription access, contract research, trial design fees, data licensing",
+        "tech_stack_needed": "Experimental data management system, statistical analysis pipeline, mobile data collection app, dashboard reporting, optional ML-based dose optimization",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh poultry feed mills seeking local alternatives to imported soybean meal and synthetic growth-promoting additives",
+      "Commercial broiler integrators and medium-scale contract farms focused on feed cost reduction and healthier meat positioning",
+      "Agricultural research institutes, universities, and livestock development projects evaluating indigenous phytogenic feed ingredients"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) competitive research support or collaborative feed innovation programs",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied agricultural and livestock research commercialization",
+      "USAID Feed the Future or similar donor-funded value-chain programs supporting local feed ingredient innovation in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to validate 10-20% shoti inclusion in larger broiler trials with feed conversion, safety, and cost-benefit data, then launch a standardized shoti premix or formulated feed ingredient through local feed mills. Commercial success depends on proving consistent raw-material quality, economic advantage over soybean meal, and no adverse hematological effects at recommended inclusion rates.",
+    "bangladesh_context": "Bangladesh has strong market relevance because poultry producers face pressure from volatile imported feed ingredient prices and need lower-cost local alternatives; shoti is an indigenous plant that could support feed localization if standardized. While this study is on poultry rather than fisheries, the same feed-ingredient innovation logic can extend to Bangladesh's broader animal feed sector, including herb-based functional additives for aquaculture subject to Bangladesh feed safety and quality regulations.",
+    "business_ideas": [
+      "Develop a standardized shoti-based natural feed additive or partial soybean-meal replacement premix for broiler producers, positioned as a low-cost phytogenic supplement that may improve lipid profile while maintaining growth at 10-20% inclusion.",
+      "Offer feed reformulation and validation services to poultry producers to incorporate locally available shoti into least-cost rations without compromising bird performance.",
+      "Create a screening platform for indigenous plant-based feed additives that compares growth, blood chemistry, carcass traits, and economics across inclusion levels for poultry and potentially aquaculture species."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T19:54:08.082848+00:00"
+  }
+]

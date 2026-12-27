@@ -1,0 +1,2476 @@
+[
+  {
+    "id": "https://openalex.org/W3039670335",
+    "title": "Neuroprotection Against Oxidative Stress: Phytochemicals Targeting TrkB Signaling and the Nrf2-ARE Antioxidant System",
+    "year": 2020,
+    "journal": "Frontiers in Molecular Neuroscience",
+    "doi": "https://doi.org/10.3389/fnmol.2020.00116",
+    "citations": 196,
+    "authors": [
+      "Md. Abdul Hannan",
+      "Raju Dash",
+      "Abdullah Al Mamun Sohag",
+      "Md. Nazmul Haque",
+      "Il Soo Moon"
+    ],
+    "keywords": [
+      "Neuroprotection",
+      "Tropomyosin receptor kinase B",
+      "Signal transduction",
+      "Oxidative stress",
+      "Neuroscience",
+      "PI3K/AKT/mTOR pathway",
+      "Neurotrophin",
+      "Biology",
+      "Neurotrophic factors",
+      "Protein kinase B",
+      "Neurodegeneration",
+      "Cell biology",
+      "Medicine",
+      "Receptor",
+      "Biochemistry",
+      "Internal medicine"
+    ],
+    "summary": "This paper is a narrative review examining how oxidative stress contributes to neurodegenerative disease and brain injury, and how phytochemicals may protect neurons by simultaneously activating TrkB signaling and the Nrf2-ARE antioxidant defense pathway. The authors conclude that dual-pathway phytochemicals are promising leads for preventing or slowing neuronal damage, especially through TrkB/PI3K/Akt-mediated Nrf2 activation, but the evidence is largely preclinical and translational development remains incomplete.",
+    "methodology": "Narrative literature review and mechanistic synthesis of published preclinical studies on oxidative stress in brain disorders, the Nrf2-ARE antioxidant system, TrkB-mediated neurotrophin signaling, and phytochemicals reported to co-activate these pathways. The paper appears to integrate findings from cell culture studies, rodent neurodegeneration and ischemia models, and biochemical signaling research rather than conducting new experiments or a formal systematic review/meta-analysis.",
+    "statistical_analysis": {
+      "methods": [
+        "No original statistical analysis performed in this review article",
+        "Qualitative evidence synthesis",
+        "Mechanistic pathway integration",
+        "Interpretive comparison of preclinical efficacy across studies",
+        "Likely referenced methods in cited primary studies: one-way ANOVA",
+        "Likely referenced methods in cited primary studies: two-way ANOVA",
+        "Likely referenced methods in cited primary studies: Student's t-test",
+        "Likely referenced methods in cited primary studies: post hoc multiple comparison tests such as Tukey or Bonferroni",
+        "Likely referenced methods in cited primary studies: dose-response comparison",
+        "Likely referenced methods in cited primary studies: Western blot densitometry quantification",
+        "Likely referenced methods in cited primary studies: immunofluorescence intensity quantification",
+        "Likely referenced methods in cited primary studies: ROS and antioxidant enzyme activity assays"
+      ],
+      "software_tools": [
+        "No dedicated analytical software stated in the review",
+        "EndNote or similar reference manager likely used",
+        "Excel for evidence organization is plausible",
+        "GraphPad Prism commonly used in cited neurobiology primary studies",
+        "SPSS commonly used in cited biomedical primary studies"
+      ],
+      "r_packages": [
+        "Not applicable to the review itself",
+        "meta",
+        "metafor",
+        "dplyr",
+        "ggplot2",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "Not applicable to the review itself",
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "networkx"
+      ],
+      "ai_ml_techniques": [
+        "None used in the review",
+        "Applicable for follow-on commercialization: virtual screening of phytochemicals against TrkB/Nrf2 pathway targets",
+        "QSAR modeling",
+        "molecular docking-assisted ranking",
+        "drug repurposing knowledge graphs",
+        "multi-omics biomarker classification for patient stratification"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Cell culture neuroprotection assays",
+        "Rodent models of neurodegeneration and ischemic stroke",
+        "Western blotting",
+        "qPCR for antioxidant and signaling genes",
+        "Immunohistochemistry",
+        "Immunofluorescence for Nrf2 nuclear translocation",
+        "ROS measurement assays",
+        "Enzyme activity assays for SOD, catalase, GPx",
+        "Phytochemical extraction and characterization",
+        "Potential downstream technologies: high-throughput screening, nanoformulation, BBB delivery systems"
+      ]
+    },
+    "findings": [
+      "Oxidative stress is a central driver of neuronal injury in neurodegenerative disorders and ischemic brain damage, particularly when ROS generation overwhelms endogenous antioxidant defenses and the Nrf2-ARE system becomes impaired.",
+      "TrkB signaling, especially via the PI3K/Akt axis, can promote Nrf2 activation and nuclear translocation, linking neurotrophin-mediated survival signaling with antioxidant gene expression and suggesting a biologically coherent dual-target strategy.",
+      "Multiple phytochemicals reported in the literature appear capable of co-activating TrkB-related survival pathways and Nrf2-ARE antioxidant responses, making them promising preclinical candidates for neuroprotective therapeutic development."
+    ],
+    "research_gaps": [
+      "The paper is based primarily on preclinical and mechanistic evidence; there is limited human clinical validation showing that phytochemical co-activation of TrkB and Nrf2 translates into meaningful cognitive or disease-modifying outcomes.",
+      "Bioavailability, blood-brain barrier penetration, pharmacokinetics, formulation stability, and dose standardization of candidate phytochemicals remain insufficiently resolved for drug development.",
+      "The review does not establish a ranked, comparative framework for selecting the most commercially viable phytochemical leads, nor does it address long-term safety, target specificity, or intellectual property strategy in depth."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Develop a standardized neuroprotective nutraceutical based on a phytochemical or phytochemical blend with preclinical evidence for dual TrkB and Nrf2 activation, positioned for healthy aging, mild cognitive impairment support, and post-stroke recovery adjunct use.",
+        "target_customers": "Aging consumers, neurology clinics offering adjunct wellness products, rehabilitation centers, and supplement distributors in Asia, North America, and Europe",
+        "revenue_model": "Direct product sales through clinics, pharmacies, e-commerce, and distributor partnerships; premium pricing for clinically validated formulations",
+        "tech_stack_needed": "Phytochemical sourcing, extraction and purification, HPLC/LC-MS quality control, capsule or beverage formulation, stability testing, biomarker validation, regulatory dossier preparation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create an in vitro screening platform that ranks natural compounds for combined TrkB agonism and Nrf2-ARE activation using neuronal cell assays, reporter systems, and oxidative stress challenge models.",
+        "target_customers": "Pharma discovery teams, nutraceutical companies, academic neuroscience labs, CROs focused on CNS therapeutics",
+        "revenue_model": "Fee-for-service screening, annual access contracts, assay kit sales, and custom compound profiling",
+        "tech_stack_needed": "Cell-based reporter assays, automated microscopy, plate readers, ROS assays, Western blot/immunoassay workflows, LIMS integration, cheminformatics dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Patent and license optimized nanoformulations or prodrug derivatives of lead phytochemicals that improve blood-brain barrier penetration and target engagement of TrkB/Nrf2 pathways.",
+        "target_customers": "Biotech firms developing CNS therapies, specialty pharmaceutical companies, formulation companies",
+        "revenue_model": "Upfront licensing fees, milestone payments, royalties on partnered products",
+        "tech_stack_needed": "Medicinal chemistry, nanoparticle delivery systems, liposomes or polymer carriers, PK/PD studies, patent strategy, translational animal models",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a companion biomarker panel for oxidative stress and neurotrophic signaling to identify patients likely to benefit from TrkB/Nrf2-targeted interventions and monitor response in trials.",
+        "target_customers": "Clinical trial sponsors, neurology hospitals, diagnostics labs, translational research institutes",
+        "revenue_model": "Per-test sales, trial support contracts, and biomarker service agreements",
+        "tech_stack_needed": "ELISA or multiplex immunoassays, oxidative stress biomarker analytics, sample processing protocols, clinical data integration",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Nutraceutical and functional health companies seeking differentiated cognitive health ingredients with mechanistic neuroscience backing",
+      "CNS-focused biotech and pharmaceutical firms developing neuroprotective therapies for Alzheimer's disease, Parkinson's disease, and stroke recovery",
+      "Academic medical centers, CROs, and translational neuroscience laboratories needing compound screening tools and biomarker assays for oxidative stress and neurotrophin signaling"
+    ],
+    "funding_opportunities": [
+      "NIH National Institute on Aging (NIA) grants for Alzheimer's disease, cognitive decline, and neuroprotection translational research",
+      "NIH National Institute of Neurological Disorders and Stroke (NINDS) translational awards for stroke and neurodegeneration therapeutics",
+      "European Commission Horizon Europe calls on brain health, neurodegeneration, and natural bioactive therapeutics",
+      "Michael J. Fox Foundation funding for Parkinson's disease neuroprotection and biomarker development",
+      "Alzheimer's Drug Discovery Foundation (ADDF) for preclinical therapeutic and biomarker programs",
+      "SBIR/STTR programs for CNS drug discovery, diagnostics, and nutraceutical enabling technologies"
+    ],
+    "research_to_product_pathway": "The fastest commercialization path is to select one or two phytochemicals with strong preclinical dual TrkB/Nrf2 evidence, build a standardized high-bioavailability formulation, and validate it first as a cognitive health nutraceutical with biomarker-supported clinical studies. In parallel, the same mechanistic platform can generate higher-value IP through screening assays and optimized CNS delivery formulations for eventual pharma licensing.",
+    "bangladesh_context": "Bangladesh has a large herbal raw-material and botanical product market, creating an opportunity to develop locally sourced neuroprotective nutraceuticals from medicinal plants under GMP manufacturing. Although this paper is not fisheries-focused, Bangladesh's growing pharmaceutical and supplement sectors could translate such neuroscience phytochemical research into exportable products if supported by stronger clinical validation and BSTI/Directorate General of Drug Administration regulatory alignment.",
+    "business_ideas": [
+      "Develop a standardized neuroprotective nutraceutical based on a phytochemical or phytochemical blend with preclinical evidence for dual TrkB and Nrf2 activation, positioned for healthy aging, mild cognitive impairment support, and post-stroke recovery adjunct use.",
+      "Create an in vitro screening platform that ranks natural compounds for combined TrkB agonism and Nrf2-ARE activation using neuronal cell assays, reporter systems, and oxidative stress challenge models.",
+      "Patent and license optimized nanoformulations or prodrug derivatives of lead phytochemicals that improve blood-brain barrier penetration and target engagement of TrkB/Nrf2 pathways.",
+      "Develop a companion biomarker panel for oxidative stress and neurotrophic signaling to identify patients likely to benefit from TrkB/Nrf2-targeted interventions and monitor response in trials."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:09:41.976722+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2789246242",
+    "title": "Genome-Wide Identification, Characterization, and Expression Profiling of Glutathione S-Transferase (GST) Family in Pumpkin Reveals Likely Role in Cold-Stress Tolerance",
+    "year": 2018,
+    "journal": "Genes",
+    "doi": "https://doi.org/10.3390/genes9020084",
+    "citations": 88,
+    "authors": [
+      "Md. Abdul Kayum",
+      "Ujjal Kumar Nath",
+      "Jong‐In Park",
+      "Manosh Kumar Biswas",
+      "Eung Choi",
+      "Jae‐Young Song",
+      "Hoy-Taek Kim",
+      "Ill‐Sup Nou"
+    ],
+    "keywords": [
+      "Glutathione S-transferase",
+      "Biology",
+      "Genetics",
+      "Genome",
+      "Gene expression profiling",
+      "Identification (biology)",
+      "Computational biology",
+      "Glutathione",
+      "Gene expression",
+      "Gene",
+      "Enzyme",
+      "Botany",
+      "Biochemistry"
+    ],
+    "summary": "This study conducted the first genome-wide identification and characterization of glutathione S-transferase (GST) genes in pumpkin (Cucurbita maxima) to understand their role in cold-stress tolerance. Using bioinformatics and expression profiling, the authors identified 32 CmaGST genes, found that gene family expansion was driven by tandem and segmental duplication, and highlighted seven tau-class GST genes that were strongly induced in a cold-tolerant line, making them promising targets for breeding cold-resilient pumpkin cultivars.",
+    "methodology": "The research used a genome-wide computational biology and molecular expression profiling design. The authors mined the pumpkin genome to identify GST family members, classified them into known plant GST classes based on conserved domains and phylogenetic relationships, mapped them to chromosomes, and analyzed duplication patterns. They likely characterized gene structure, conserved motifs, and organ-specific expression using available transcriptomic/expression datasets. To assess stress relevance, they compared expression of putative GST genes under controlled cold-stress treatment in two contrasting lines—cold-tolerant CP-1 (C. maxima) and cold-susceptible EP-1 (C. moschata)—most likely using qRT-PCR and/or RNA-seq-derived expression data to identify candidate cold-responsive genes.",
+    "statistical_analysis": {
+      "methods": [
+        "Genome-wide gene family identification via sequence homology/domain search",
+        "Phylogenetic tree construction for gene family classification",
+        "Chromosomal distribution mapping",
+        "Gene duplication analysis including tandem duplication and segmental duplication counts",
+        "Conserved motif/domain analysis",
+        "Gene structure analysis (exon-intron organization)",
+        "Organ-specific gene expression profiling",
+        "Comparative expression analysis under cold stress between tolerant and susceptible lines",
+        "Relative transcript quantification, likely 2^-ΔΔCt for qRT-PCR if validation was performed",
+        "Descriptive statistics for expression fold changes",
+        "Hierarchical clustering and heatmap visualization of expression profiles",
+        "Potential bootstrap support estimation for phylogenetic branches"
+      ],
+      "software_tools": [
+        "BLAST",
+        "Pfam",
+        "InterProScan",
+        "ClustalW or MUSCLE",
+        "MEGA",
+        "TBtools",
+        "MapChart",
+        "Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "pheatmap",
+        "dplyr",
+        "ape",
+        "phytools"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "Unsupervised clustering of gene expression profiles"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Genome mining",
+        "Comparative genomics",
+        "Phylogenetics",
+        "qRT-PCR",
+        "Cold-stress chamber/controlled environment treatment",
+        "Transcriptome/expression atlas analysis",
+        "Conserved protein domain analysis"
+      ]
+    },
+    "findings": [
+      "A total of 32 GST genes were identified in Cucurbita maxima, spanning seven plant GST classes, with the tau class dominating the family (18 genes).",
+      "CmaGST genes were unevenly distributed across 13 of 20 pumpkin chromosomes, and the family expanded mainly through duplication events, including 11 segmental-duplicated pairs and 5 tandem-duplicated pairs.",
+      "Seven tau-class genes—CmaGSTU3, CmaGSTU7, CmaGSTU8, CmaGSTU9, CmaGSTU11, CmaGSTU12, and CmaGSTU14—showed strong expression in the cold-tolerant line under cold stress, implicating them as practical candidates for cold-tolerance breeding."
+    ],
+    "research_gaps": [
+      "The study identifies candidate GST genes through expression profiling, but lacks functional validation through transgenic overexpression, knockout, CRISPR editing, or enzyme activity assays to prove causality in cold tolerance.",
+      "Expression comparisons were made in only two contrasting lines, limiting inference about allele effects, population-wide marker utility, and genotype-by-environment stability across diverse germplasm.",
+      "The work does not translate candidate genes into breeder-ready tools such as validated molecular markers, genomic selection models, or field performance data under real cold events and multilocation trials."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop cold-tolerant pumpkin hybrid or open-pollinated seed lines using the seven highlighted GST candidate genes as marker-assisted breeding targets, aimed at growers in subtropical and winter-prone production regions where early-season chilling reduces stand establishment and yield.",
+        "target_customers": "Commercial pumpkin seed companies, vegetable nurseries, contract growers, and smallholder pumpkin farmers in South Asia, East Asia, and other cool-season vegetable markets.",
+        "revenue_model": "Seed sales, premium pricing for stress-tolerant varieties, breeder licensing fees, and royalty agreements with regional seed distributors.",
+        "tech_stack_needed": "Marker-assisted selection pipeline, SNP/SSR marker development around candidate GST loci, greenhouse cold-screening facility, breeding nursery, genotyping platform, and seed production/distribution system.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Create a breeder-facing molecular marker kit for rapid screening of pumpkin germplasm for favorable GST-linked cold-tolerance alleles, reducing time and cost of phenotypic cold screening.",
+        "target_customers": "Public breeding institutes, private vegetable seed companies, university breeding programs, and plant biotechnology labs working on cucurbits.",
+        "revenue_model": "Per-kit sales, lab service fees per sample, and annual reagent supply contracts.",
+        "tech_stack_needed": "PCR or qPCR primers/probes, validated SNP markers linked to CmaGSTU3/U7/U8/U9/U11/U12/U14, DNA extraction workflow, assay protocol, and basic analysis software/reporting.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Offer a cucurbit stress-genomics database and decision-support platform integrating pumpkin GST genes, expression data, marker information, duplication/phylogeny annotations, and candidate prioritization for breeding and gene-editing programs.",
+        "target_customers": "Seed companies, crop biotech startups, academic labs, and agricultural research organizations focused on cucurbits.",
+        "revenue_model": "Subscription SaaS, enterprise licenses, custom analytics projects, and API/data licensing.",
+        "tech_stack_needed": "Cloud database, genome browser, bioinformatics pipelines, expression visualization tools, annotation engine, user dashboard, and optional ML-based candidate ranking module.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License validated gene-edited or transgenic cold-tolerance traits based on the most effective pumpkin GST genes to seed companies after downstream functional validation and trait introgression.",
+        "target_customers": "Vegetable seed multinationals, regional cucurbit breeders, and ag-biotech firms with trait commercialization capacity.",
+        "revenue_model": "Upfront licensing payments, milestone payments, and trait royalties on commercial seed sales.",
+        "tech_stack_needed": "Functional genomics validation, CRISPR/Cas editing or transformation platform, regulatory dossier generation, elite germplasm introgression, and IP protection strategy.",
+        "feasibility": "Low",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Private vegetable seed companies breeding pumpkin and other cucurbits for stress-prone markets",
+      "Public-sector agricultural research institutes and universities conducting cucurbit improvement programs",
+      "Commercial pumpkin growers and nursery operators in regions with early-season cold stress and unstable winter temperatures"
+    ],
+    "funding_opportunities": [
+      "BARI and Bangladesh Agricultural Research Council competitive agricultural biotechnology grants",
+      "USAID Feed the Future Innovation Labs focused on horticulture, climate resilience, and seed systems",
+      "Bill & Melinda Gates Foundation or Gates Agricultural Innovations programs supporting climate-resilient crops for smallholders"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the seven cold-responsive GST candidates into validated molecular markers and use them in marker-assisted pumpkin breeding, followed by multilocation cold-screening trials and commercialization through seed companies. A parallel higher-value path is functional validation of the strongest GST genes for trait licensing or gene-edited elite lines.",
+    "bangladesh_context": "Although the paper is on pumpkin rather than fisheries, it is relevant to Bangladesh because pumpkin is an important horticultural crop for smallholders facing winter cold snaps and climate variability; stress-tolerant seed can improve income stability and nutrition. Bangladesh’s strongest market opportunity lies in locally adapted seed products and public-private breeding partnerships rather than advanced transgenic deployment, given regulatory and commercialization constraints.",
+    "business_ideas": [
+      "Develop cold-tolerant pumpkin hybrid or open-pollinated seed lines using the seven highlighted GST candidate genes as marker-assisted breeding targets, aimed at growers in subtropical and winter-prone production regions where early-season chilling reduces stand establishment and yield.",
+      "Create a breeder-facing molecular marker kit for rapid screening of pumpkin germplasm for favorable GST-linked cold-tolerance alleles, reducing time and cost of phenotypic cold screening.",
+      "Offer a cucurbit stress-genomics database and decision-support platform integrating pumpkin GST genes, expression data, marker information, duplication/phylogeny annotations, and candidate prioritization for breeding and gene-editing programs.",
+      "License validated gene-edited or transgenic cold-tolerance traits based on the most effective pumpkin GST genes to seed companies after downstream functional validation and trait introgression."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:12:07.648312+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2163573891",
+    "title": "Influence of water stress on the glucosinolate profile of <i>Brassica oleracea</i> var. <i>italica</i> and the performance of <i>Brevicoryne brassicae</i> and <i>Myzus persicae</i>",
+    "year": 2010,
+    "journal": "Entomologia Experimentalis et Applicata",
+    "doi": "https://doi.org/10.1111/j.1570-7458.2010.01059.x",
+    "citations": 97,
+    "authors": [
+      "Mohammed Abul Monjur Khan",
+      "Christian Ulrichs",
+      "Inga Mewis"
+    ],
+    "keywords": [
+      "Brevicoryne brassicae",
+      "Myzus persicae",
+      "Biology",
+      "Brassica oleracea",
+      "Glucosinolate",
+      "Aphid",
+      "Brassicaceae",
+      "Brassica",
+      "Horticulture",
+      "Botany",
+      "Aphididae",
+      "Agronomy",
+      "Homoptera",
+      "PEST analysis"
+    ],
+    "summary": "This study tested how different water regimes alter broccoli chemistry and whether those changes affect two aphid pests differently. Under controlled drought, broccoli plants became smaller and showed reduced total glucosinolates, especially indolyl glucosinolates, while waterlogging slightly increased glucosinolate content and raised phloem sugars; the generalist aphid Myzus persicae performed best on drought-stressed plants, whereas the specialist Brevicoryne brassicae was largely unaffected across treatments.",
+    "methodology": "Controlled-environment plant-insect experiment using Brassica oleracea var. italica grown under three water treatments: well-watered, drought-stressed, and water-logged. After approximately 2 weeks of treatment, plant size, glucosinolate profiles, and phloem sugar levels were measured, with glucosinolates quantified by high-performance liquid chromatography (HPLC). Performance of two aphid species—a Brassica specialist (Brevicoryne brassicae) and a generalist (Myzus persicae)—was evaluated by comparing population development on plants from each water regime, followed by statistical comparison of treatment effects and covariance analysis relating plant chemistry and water status to aphid performance.",
+    "statistical_analysis": {
+      "methods": [
+        "Analysis of covariance (ANCOVA) explicitly reported for testing effects of plant water condition and glucosinolate content on aphid performance",
+        "Analysis of variance (ANOVA) or general linear model for comparing glucosinolate levels, sugar levels, plant size, and aphid population sizes among water treatments",
+        "Post-hoc multiple comparison tests likely used to separate treatment means (e.g. Tukey HSD or LSD)",
+        "Descriptive statistics (means, standard errors) for treatment comparisons",
+        "HPLC peak quantification and compositional comparison of glucosinolate classes (indolyl vs aliphatic)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "R",
+        "Excel",
+        "HPLC instrument software"
+      ],
+      "r_packages": [
+        "stats",
+        "car",
+        "emmeans",
+        "ggplot2",
+        "dplyr",
+        "multcomp"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the reported study; supervised modeling could be applied in future to predict aphid outbreak risk from water stress and metabolite profiles"
+      ],
+      "gis_remote_sensing": [
+        "None used in this study; future applicability includes greenhouse irrigation mapping or field-scale drought monitoring via NDVI/thermal imagery"
+      ],
+      "other_tech": [
+        "High-performance liquid chromatography (HPLC) for glucosinolate profiling",
+        "Phloem sap sugar analysis, likely via chromatographic or enzymatic assay",
+        "Controlled irrigation/waterlogging treatment system",
+        "Aphid bioassays under controlled conditions"
+      ]
+    },
+    "findings": [
+      "Drought stress significantly reduced broccoli plant size and lowered total glucosinolate content, with a pronounced decline in indolyl glucosinolates and a smaller decrease in aliphatic glucosinolates.",
+      "Waterlogged plants showed slightly elevated glucosinolate levels and had the highest phloem sugar concentrations, followed by drought-stressed plants and then well-watered plants.",
+      "Myzus persicae populations became significantly larger on drought-stressed broccoli, while Brevicoryne brassicae population size remained similar across watering treatments; plant water status, rather than glucosinolate level alone, explained M. persicae performance."
+    ],
+    "research_gaps": [
+      "The work appears limited to short-term controlled conditions and one broccoli cultivar, so results may not generalize to open-field production, other Brassica cultivars, or longer drought episodes.",
+      "Mechanistic drivers beyond total glucosinolate content were not fully resolved; amino acids, osmolytes, phytohormones, leaf water potential, and phloem accessibility were not integrated with aphid performance.",
+      "No economic threshold, yield-loss, or farm-management validation was included, limiting immediate translation into irrigation-based integrated pest management recommendations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A decision-support platform for Brassica growers that integrates irrigation scheduling, plant stress indicators, and aphid risk forecasting to reduce outbreaks of Myzus persicae under drought stress. The platform would convert soil moisture and greenhouse/field climate data into actionable watering and scouting recommendations tailored to broccoli and related Brassica crops.",
+        "target_customers": "Commercial broccoli, cabbage, cauliflower, and mustard growers; protected-cultivation operators; contract vegetable exporters; crop consultants",
+        "revenue_model": "Tiered subscription per farm or per hectare, with premium modules for sensor integration and consultant dashboards",
+        "tech_stack_needed": "Soil-moisture sensors, weather station feeds, mobile/web dashboard, rules-based risk engine, optional ML prediction model, cloud database, API integration with irrigation controllers",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A stress-mitigation and aphid-risk management package for Brassica nurseries and vegetable farms combining calibrated irrigation protocols, compatible biocontrol guidance, and cultivar-specific recommendations to prevent drought-induced susceptibility to green peach aphid.",
+        "target_customers": "Vegetable nurseries, Brassica transplant producers, integrated pest management distributors, large peri-urban vegetable farms",
+        "revenue_model": "Productized agronomy package sold through distributors or as seasonal service contracts",
+        "tech_stack_needed": "Printed/digital protocol kits, irrigation calibration tools, field scouting templates, optional sensor bundle, extension training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A greenhouse phenotyping kit for screening Brassica germplasm for water-stress-induced aphid susceptibility using glucosinolate and sugar response profiles as selection criteria.",
+        "target_customers": "Seed companies, plant breeders, agricultural universities, public crop research institutes",
+        "revenue_model": "Instrument/service sales, contract screening fees, or IP-enabled breeding collaboration agreements",
+        "tech_stack_needed": "Controlled irrigation benches, aphid assay workflow, HPLC or rapid metabolite testing, data management software, phenotype scoring protocols",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Precision irrigation and pest-risk consulting for export-oriented vegetable growers, translating plant-water-chemistry interactions into field operating procedures that lower aphid pressure and pesticide use.",
+        "target_customers": "High-value vegetable exporters, supermarket supply chains, agri-estates, donor-funded horticulture programs",
+        "revenue_model": "Consulting fees, annual retainers, on-site audits, training contracts",
+        "tech_stack_needed": "Agronomic decision frameworks, sensor deployment expertise, pest scouting analytics, farm management reporting tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Brassica vegetable growers facing aphid pressure under variable irrigation or drought conditions",
+      "Protected agriculture operators and greenhouse managers producing broccoli, cabbage, cauliflower, and other Brassicas",
+      "Seed companies and breeding programs developing stress-resilient, pest-tolerant Brassica cultivars"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation – smallholder horticulture and climate-resilient agriculture programs",
+      "USAID Feed the Future Innovation Labs and horticulture/value-chain grants",
+      "Horizon Europe / European Commission funding for climate-smart crop protection and sustainable food systems"
+    ],
+    "research_to_product_pathway": "The fastest path is a Brassica-focused irrigation-plus-aphid-risk advisory service that uses soil moisture, weather, and crop stage data to flag when drought stress is likely to increase Myzus persicae outbreaks. This can be piloted with broccoli and cabbage growers, then expanded into a subscription platform bundled with sensors and IPM consulting.",
+    "bangladesh_context": "Although the paper is about broccoli aphids rather than fisheries, the commercialization logic is relevant to Bangladesh’s climate-stressed horticulture sector, especially peri-urban vegetable production where drought and irregular irrigation can intensify pest outbreaks. The strongest Bangladesh market opportunity is in climate-smart Brassica crop advisory services and input packages for smallholders and commercial vegetable growers, not fisheries directly.",
+    "business_ideas": [
+      "A decision-support platform for Brassica growers that integrates irrigation scheduling, plant stress indicators, and aphid risk forecasting to reduce outbreaks of Myzus persicae under drought stress. The platform would convert soil moisture and greenhouse/field climate data into actionable watering and scouting recommendations tailored to broccoli and related Brassica crops.",
+      "A stress-mitigation and aphid-risk management package for Brassica nurseries and vegetable farms combining calibrated irrigation protocols, compatible biocontrol guidance, and cultivar-specific recommendations to prevent drought-induced susceptibility to green peach aphid.",
+      "A greenhouse phenotyping kit for screening Brassica germplasm for water-stress-induced aphid susceptibility using glucosinolate and sugar response profiles as selection criteria.",
+      "Precision irrigation and pest-risk consulting for export-oriented vegetable growers, translating plant-water-chemistry interactions into field operating procedures that lower aphid pressure and pesticide use."
+    ],
+    "saas_ideas": [
+      "A decision-support platform for Brassica growers that integrates irrigation scheduling, plant stress indicators, and aphid risk forecasting to reduce outbreaks of Myzus persicae under drought stress. The platform would convert soil moisture and greenhouse/field climate data into actionable watering and scouting recommendations tailored to broccoli and related Brassica crops."
+    ],
+    "processed_at": "2026-06-03T16:12:41.955109+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2738480153",
+    "title": "Glucosinolate Profiles in Cabbage Genotypes Influence the Preferential Feeding of Diamondback Moth (Plutella xylostella)",
+    "year": 2017,
+    "journal": "Frontiers in Plant Science",
+    "doi": "https://doi.org/10.3389/fpls.2017.01244",
+    "citations": 64,
+    "authors": [
+      "Arif Hasan Khan Robin",
+      "Mohammad Rashed Hossain",
+      "Jong‐In Park",
+      "Hye R. Kim",
+      "Ill–Sup Nou"
+    ],
+    "keywords": [
+      "Diamondback moth",
+      "Plutella",
+      "Glucosinolate",
+      "Glucoraphanin",
+      "Biology",
+      "Genotype",
+      "Horticulture",
+      "PEST analysis",
+      "Plutellidae",
+      "Larva",
+      "Botany",
+      "Brassica",
+      "Genetics"
+    ],
+    "summary": "This study tested whether natural variation in cabbage glucosinolate chemistry explains why diamondback moth larvae prefer some cabbage genotypes over others. Using greenhouse and in vitro choice-feeding assays plus HPLC-based metabolite profiling, the authors found that resistant genotypes were associated with higher glucobrassicin, glucoiberin, and glucoiberverin, while susceptible genotypes had relatively higher 4-hydroxyglucobrassicin, glucoerucin, glucoraphanin, and progoitrin, suggesting actionable biochemical markers for breeding DBM-resistant cabbage.",
+    "methodology": "The research used controlled greenhouse (glass-house) and laboratory in vitro feeding experiments with diamondback moth larvae across eight cabbage genotypes. Multiple-choice and two-choice feeding tests were conducted to quantify larval preference and leaf area damage. Leaf glucosinolate profiles for each genotype were quantified using high-performance liquid chromatography (HPLC), and multivariate analysis was used to associate specific glucosinolates with resistance or susceptibility phenotypes.",
+    "statistical_analysis": {
+      "methods": [
+        "Multiple-choice feeding preference assessment",
+        "Two-choice feeding bioassay analysis",
+        "Leaf area damage scoring/quantification",
+        "Principal component analysis (PCA)",
+        "Multivariate association analysis between metabolite profiles and feeding response",
+        "Likely analysis of variance (ANOVA) for genotype effects on feeding damage and metabolite concentrations",
+        "Likely post hoc mean separation tests such as Tukey's HSD or Duncan's multiple range test",
+        "Descriptive statistics (means, standard errors)",
+        "Potential correlation analysis between individual glucosinolate levels and feeding scores"
+      ],
+      "software_tools": [
+        "HPLC data system software",
+        "SPSS",
+        "SAS",
+        "R",
+        "Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "FactoMineR",
+        "factoextra",
+        "ggplot2",
+        "dplyr",
+        "reshape2"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "scikit-learn",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Unsupervised multivariate clustering/PCA for chemotype differentiation",
+        "Applicable future technique: random forest for predicting DBM resistance from metabolite profiles",
+        "Applicable future technique: supervised classification models for resistant vs susceptible genotype screening"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "High-performance liquid chromatography (HPLC) for glucosinolate quantification",
+        "Controlled insect bioassays",
+        "Greenhouse phenotyping",
+        "Plant genotype screening"
+      ]
+    },
+    "findings": [
+      "Cabbage genotypes BN4303, BN4059, and BN40725 were consistently least preferred by diamondback moth larvae, while Rubra, YR Gold, and BN3383 were most preferred in greenhouse and in vitro assays.",
+      "Resistance-associated feeding deterrence aligned with higher levels of glucobrassicin, glucoiberin, and glucoiberverin, indicating these compounds are likely linked to natural repellence or reduced palatability.",
+      "Susceptibility was associated with higher 4-hydroxyglucobrassicin, glucoerucin, glucoraphanin, and progoitrin, suggesting these metabolites may act as attractants or feeding stimulants for DBM larvae."
+    ],
+    "research_gaps": [
+      "The study was limited to eight cabbage genotypes under controlled conditions; field validation across environments, seasons, and pest pressure levels is needed before breeding or commercial deployment.",
+      "Causality was inferred from metabolite-trait association rather than confirmed through functional validation such as exogenous glucosinolate application, gene expression, knockout, or near-isogenic line testing.",
+      "The work focused on larval feeding preference and damage, but did not quantify broader agronomic trade-offs such as yield, taste, nutritional quality, postharvest performance, or impacts on non-target beneficial insects."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop and commercialize DBM-resistant cabbage seed lines selected for favorable glucosinolate signatures (high glucobrassicin/glucoiberin/glucoiberverin and low attractant-associated compounds) to reduce insecticide use in Brassica production.",
+        "target_customers": "Cabbage seed companies, commercial vegetable growers, contract farming operations, and integrated pest management programs in Brassica-growing regions",
+        "revenue_model": "Seed sales, premium licensing royalties to breeding companies, and trait-based germplasm partnerships",
+        "tech_stack_needed": "Conventional breeding platform, metabolite screening by HPLC or rapid phenotyping assays, marker-assisted selection, field trial network, seed multiplication infrastructure",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a glucosinolate screening service for Brassica breeders that profiles breeding lines and predicts DBM resistance risk from chemotype data.",
+        "target_customers": "Public agricultural research institutes, university breeding programs, seed companies, and crop protection R&D teams",
+        "revenue_model": "Fee-for-service testing, annual lab contracts, and premium interpretation reports",
+        "tech_stack_needed": "HPLC/UPLC lab setup, sample prep workflow, chemometric prediction models, LIMS database, reporting dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a rapid field or near-lab assay to estimate key glucosinolate markers associated with DBM resistance for early-stage selection in breeding nurseries.",
+        "target_customers": "Plant breeders, seed companies, agricultural biotech firms, and regional crop diagnostic labs",
+        "revenue_model": "Per-kit sales, instrument leasing, and consumables subscription",
+        "tech_stack_needed": "Portable assay chemistry, immuno/enzymatic or spectroscopic detection platform, calibration models against HPLC, handheld reader or benchtop analyzer",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer integrated Brassica IPM and resistant-cultivar deployment consulting based on pest pressure, genotype selection, and reduced-insecticide crop protection programs.",
+        "target_customers": "Large vegetable farms, NGOs running farmer field schools, government extension agencies, and export-oriented horticulture companies",
+        "revenue_model": "Advisory contracts, per-season consulting fees, training packages, and performance-based service agreements",
+        "tech_stack_needed": "Field scouting protocols, varietal performance database, decision support tools, training materials, pest monitoring workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License metabolite-marker or genotype-selection know-how to Brassica breeding companies for incorporation into proprietary resistant hybrid development pipelines.",
+        "target_customers": "Regional and multinational vegetable seed companies",
+        "revenue_model": "Upfront licensing fee, milestone payments, royalty on commercial seed sales",
+        "tech_stack_needed": "Trait validation data package, marker-trait association pipeline, breeding agreements, IP strategy, germplasm evaluation protocols",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Vegetable seed companies developing Brassica hybrids for tropical and subtropical pest-prone markets",
+      "Commercial cabbage and cauliflower growers facing severe diamondback moth pressure and high insecticide costs",
+      "Public-sector agricultural research institutes and universities running Brassica breeding and IPM programs"
+    ],
+    "funding_opportunities": [
+      "USAID Feed the Future Innovation Labs or horticulture/IPM-related competitive grants",
+      "Bill & Melinda Gates Foundation agricultural development programs for smallholder-resilient crop improvement",
+      "World Vegetable Center (WorldVeg) collaborative breeding and pest management funding programs",
+      "CGIAR crop breeding and integrated pest management initiatives",
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Ministry of Agriculture, Government of Bangladesh, support programs for safe vegetable production and reduced pesticide use"
+    ],
+    "research_to_product_pathway": "The fastest path to market is to convert the identified glucosinolate-resistance signature into a screening protocol for Brassica breeding lines, then release DBM-resistant cabbage varieties through seed company or public breeding channels. A parallel service business can monetize HPLC-based chemotype screening immediately while field validation and marker-assisted breeding are scaled.",
+    "bangladesh_context": "The findings are directly relevant to Bangladesh's vegetable sector, where cabbage and other Brassicas are economically important and diamondback moth drives heavy insecticide use, residue risk, and farmer losses. While the paper is not fisheries-focused, Bangladesh can leverage this work to support safer horticulture supply chains, reduce pesticide runoff into adjacent aquaculture and inland water systems, and create market demand for low-residue vegetables.",
+    "business_ideas": [
+      "Develop and commercialize DBM-resistant cabbage seed lines selected for favorable glucosinolate signatures (high glucobrassicin/glucoiberin/glucoiberverin and low attractant-associated compounds) to reduce insecticide use in Brassica production.",
+      "Create a glucosinolate screening service for Brassica breeders that profiles breeding lines and predicts DBM resistance risk from chemotype data.",
+      "Develop a rapid field or near-lab assay to estimate key glucosinolate markers associated with DBM resistance for early-stage selection in breeding nurseries.",
+      "Offer integrated Brassica IPM and resistant-cultivar deployment consulting based on pest pressure, genotype selection, and reduced-insecticide crop protection programs.",
+      "License metabolite-marker or genotype-selection know-how to Brassica breeding companies for incorporation into proprietary resistant hybrid development pipelines."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:13:22.324640+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2083423668",
+    "title": "Water stress alters aphid-induced glucosinolate response in Brassica oleracea var. italica differently",
+    "year": 2011,
+    "journal": "Chemoecology",
+    "doi": "https://doi.org/10.1007/s00049-011-0084-4",
+    "citations": 51,
+    "authors": [
+      "Mohammed Abul Monjur Khan",
+      "Christian Ulrichs",
+      "Inga Mewis"
+    ],
+    "keywords": [
+      "Myzus persicae",
+      "Brevicoryne brassicae",
+      "Brassica oleracea",
+      "Biology",
+      "Glucosinolate",
+      "Brassica",
+      "Aphid",
+      "Brassicaceae",
+      "Agronomy",
+      "Horticulture",
+      "Abiotic component",
+      "Botany",
+      "PEST analysis",
+      "Aphididae",
+      "Homoptera"
+    ],
+    "summary": "This study likely examined how water stress modifies induced chemical defenses in broccoli (Brassica oleracea var. italica) when attacked by two aphid species with different feeding ecologies: the generalist green peach aphid (Myzus persicae) and the specialist cabbage aphid (Brevicoryne brassicae). The key finding implied by the title is that drought or reduced water availability changes the aphid-triggered glucosinolate response in different ways, suggesting that plant water status can alter pest resistance chemistry species-specifically rather than uniformly.",
+    "methodology": "The research was most likely a controlled greenhouse or growth-chamber factorial experiment using broccoli plants exposed to different irrigation regimes (well-watered vs water-stressed) and aphid infestation treatments with Myzus persicae and Brevicoryne brassicae. Plants were likely infested for a defined period, then sampled for glucosinolate profiling in leaf tissues using chromatographic methods such as HPLC after desulfation, with parallel measurements of plant growth, visible stress symptoms, and possibly aphid performance or abundance. The design was likely treatment-based with replicated pots/plants and comparison of constitutive versus induced glucosinolate levels across water and aphid treatments.",
+    "statistical_analysis": {
+      "methods": [
+        "factorial ANOVA",
+        "two-way ANOVA",
+        "three-way ANOVA",
+        "general linear model (GLM)",
+        "post hoc multiple comparison tests (Tukey HSD or LSD)",
+        "mean comparison between treatment groups",
+        "interaction effect testing between water stress and aphid species",
+        "descriptive statistics (mean Â± SE/SD)",
+        "assumption checks for normality and homogeneity of variance",
+        "data transformation (log or square-root) if metabolite data were skewed"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "R",
+        "Excel",
+        "SigmaPlot"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "car",
+        "emmeans",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "none reported",
+        "random forest for metabolite-response classification could be applicable",
+        "multivariate clustering of glucosinolate profiles could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "not applicable to this controlled plant-insect chemistry study"
+      ],
+      "other_tech": [
+        "HPLC glucosinolate profiling",
+        "plant water-stress treatment via controlled irrigation",
+        "aphid infestation bioassays",
+        "possibly desulfation-based glucosinolate extraction and quantification"
+      ]
+    },
+    "findings": [
+      "Water stress altered broccoli glucosinolate induction after aphid feeding, and the effect depended on which aphid species attacked the plant.",
+      "The specialist cabbage aphid and generalist green peach aphid likely triggered distinct glucosinolate patterns, consistent with different host adaptation strategies and detoxification/ sequestration relationships with Brassica defenses.",
+      "Plant abiotic stress and herbivore identity interact strongly, meaning irrigation conditions can change the reliability of glucosinolate-based resistance traits in Brassica crops."
+    ],
+    "research_gaps": [
+      "The study appears focused on one Brassica crop and two aphid species, limiting generalization across cultivars, developmental stages, and broader pest complexes.",
+      "Without a fuller abstract, it is unclear whether aphid fitness, yield loss, and economic thresholds were measured alongside chemistry; translating metabolite shifts into field performance remains a key gap.",
+      "Controlled-environment results may not capture field variability in temperature, soil heterogeneity, natural enemies, and repeated drought cycles that shape actual pest pressure and crop outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Agriculture product",
+        "idea": "A drought-aware Brassica crop protection package combining optimized irrigation protocols and elicitor/biostimulant formulations to maintain favorable glucosinolate defense profiles against aphids under water-limited conditions.",
+        "target_customers": "Commercial broccoli, cabbage, cauliflower, and other Brassica growers; protected-cultivation vegetable producers; input distributors serving water-stressed production regions",
+        "revenue_model": "Product sales bundled with agronomic recommendations and seasonal advisory subscriptions",
+        "tech_stack_needed": "Plant-safe elicitor chemistry, irrigation scheduling algorithms, field validation trials, simple decision-support dashboard, optional soil moisture sensors",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A decision-support platform for Brassica growers that integrates irrigation status, aphid scouting data, and cultivar-specific defense-response models to recommend when to irrigate, scout, or intervene chemically/biologically.",
+        "target_customers": "Large vegetable farms, agronomy service firms, greenhouse operators, contract growers supplying supermarkets and exporters",
+        "revenue_model": "Per-farm subscription, enterprise licensing, and premium modules for sensor integration",
+        "tech_stack_needed": "Mobile/web app, database of aphid-defense interactions, soil moisture and weather data integration, analytics engine, optional machine-learning risk scoring",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A rapid glucosinolate screening kit or laboratory service for seed companies and breeders to identify Brassica lines whose defense chemistry remains stable under drought and aphid attack.",
+        "target_customers": "Seed companies, plant breeding programs, agricultural universities, crop protection R&D labs",
+        "revenue_model": "Per-sample testing fees, annual service contracts, or kit sales",
+        "tech_stack_needed": "Extraction reagents, chromatography or rapid assay workflow, reference standards, analytics software, breeder-oriented reporting system",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated water-stress and aphid-management consulting for Brassica production systems, translating plant defense chemistry research into irrigation and IPM protocols.",
+        "target_customers": "Producer organizations, export-oriented vegetable farms, development projects, irrigation modernization programs",
+        "revenue_model": "Consulting fees, training contracts, and seasonal monitoring packages",
+        "tech_stack_needed": "Agronomic expertise, field sampling SOPs, crop monitoring tools, data dashboards, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Brassica growers producing broccoli, cabbage, cauliflower, and leafy crucifers under irrigation constraints",
+      "Seed and breeding companies seeking drought-resilient and pest-tolerant Brassica varieties with stable induced-defense traits",
+      "Agricultural input firms and IPM advisory providers developing aphid-management products for vegetable systems"
+    ],
+    "funding_opportunities": [
+      "Horizon Europe Cluster 6 calls on sustainable agriculture, crop resilience, and reduced pesticide use",
+      "EIC Accelerator or EIT Food programs for agri-biotech and digital agriculture commercialization",
+      "FAO, IFAD, or World Bank climate-smart agriculture programs supporting water-efficient pest management in vegetable value chains"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to validate the water stress-aphid-glucosinolate interaction across major Brassica cultivars in field trials, then convert the results into a decision-support product that links irrigation scheduling with aphid risk management. A parallel product route is a breeder screening service that identifies varieties maintaining effective defense chemistry under drought, enabling premium seed positioning.",
+    "bangladesh_context": "For Bangladesh, the strongest relevance is in high-value vegetable farming rather than fisheries: water scarcity in dry-season production and heavy aphid pressure on Brassica crops create demand for irrigation-linked IPM tools. There is also indirect fisheries relevance because more precise irrigation and reduced insecticide use can lower agricultural runoff into ponds and aquaculture-adjacent water bodies, aligning with safer food production and environmental management goals.",
+    "business_ideas": [
+      "A drought-aware Brassica crop protection package combining optimized irrigation protocols and elicitor/biostimulant formulations to maintain favorable glucosinolate defense profiles against aphids under water-limited conditions.",
+      "A decision-support platform for Brassica growers that integrates irrigation status, aphid scouting data, and cultivar-specific defense-response models to recommend when to irrigate, scout, or intervene chemically/biologically.",
+      "A rapid glucosinolate screening kit or laboratory service for seed companies and breeders to identify Brassica lines whose defense chemistry remains stable under drought and aphid attack.",
+      "Integrated water-stress and aphid-management consulting for Brassica production systems, translating plant defense chemistry research into irrigation and IPM protocols."
+    ],
+    "saas_ideas": [
+      "A decision-support platform for Brassica growers that integrates irrigation status, aphid scouting data, and cultivar-specific defense-response models to recommend when to irrigate, scout, or intervene chemically/biologically."
+    ],
+    "processed_at": "2026-06-03T16:13:48.053325+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2025533604",
+    "title": "Sulforaphane Epigenetically Regulates Innate Immune Responses of Porcine Monocyte-Derived Dendritic Cells Induced with Lipopolysaccharide",
+    "year": 2015,
+    "journal": "PLoS ONE",
+    "doi": "https://doi.org/10.1371/journal.pone.0121574",
+    "citations": 47,
+    "authors": [
+      "Xueqi Qu",
+      "Maren Pröll",
+      "Christiane Neuhoff",
+      "Rui Zhang",
+      "Mehmet Ulaş Çınar",
+      "M.M. Hossain",
+      "Dawit Tesfaye",
+      "Christine Große‐Brinkhaus",
+      "Dessie Salilew‐Wondim",
+      "Ernst Tholen",
+      "Christian Looft",
+      "Michael Hölker",
+      "K. Schellander",
+      "Muhammad Jasim Uddin"
+    ],
+    "keywords": [
+      "Cell biology",
+      "Innate immune system",
+      "Biology",
+      "TLR4",
+      "Epigenetics",
+      "CD14",
+      "Chemistry",
+      "Immune system",
+      "Immunology",
+      "Signal transduction",
+      "Gene",
+      "Biochemistry"
+    ],
+    "summary": "This study examined how sulforaphane (SFN), a dietary histone deacetylase inhibitor, alters inflammatory activation of porcine monocyte-derived dendritic cells exposed to bacterial lipopolysaccharide (LPS). The key finding is that SFN epigenetically dampens dendritic-cell maturation and pro-inflammatory signaling by reducing HDAC activity, modulating TLR4-pathway gene expression, lowering TNF-α and IL-1β secretion, and protecting cells from LPS-induced apoptosis.",
+    "methodology": "Controlled in vitro cell biology and immunology study using porcine monocyte-derived dendritic cells (moDCs). Cells were pre-treated with sulforaphane and then challenged with lipopolysaccharide to model innate immune activation. The researchers assessed HDAC-related and immune gene expression, likely by RT-qPCR; measured global HDAC enzymatic activity; evaluated dendritic-cell maturation markers (CD40, CD80, CD86) and phagocytosis, likely by flow cytometry and functional uptake assays; quantified cytokine secretion and intracellular cytokine accumulation, likely by ELISA and/or intracellular staining; and examined apoptosis-related responses and transcription factor activity involving NF-κB and TBP.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean ± SD or SEM)",
+        "Group comparison between untreated, LPS-treated, SFN-treated, and SFN+LPS-treated cells",
+        "One-way ANOVA for multi-group comparisons",
+        "Post hoc multiple-comparison testing (likely Tukey or Bonferroni)",
+        "Student's t-test for pairwise comparisons where applicable",
+        "Relative gene-expression quantification using qPCR fold-change methods (likely 2^-ΔΔCt)",
+        "Normalization to housekeeping genes for transcriptional assays",
+        "Enzyme activity quantification for global HDAC activity",
+        "Flow-cytometric percentage/mean fluorescence intensity quantification",
+        "Cytokine concentration quantification from culture supernatants",
+        "Apoptosis rate quantification"
+      ],
+      "software_tools": [
+        "GraphPad Prism",
+        "SPSS",
+        "Microsoft Excel",
+        "FlowJo"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "multcomp"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Porcine monocyte-derived dendritic cell culture",
+        "LPS stimulation assay",
+        "Sulforaphane treatment",
+        "RT-qPCR",
+        "Global HDAC activity assay",
+        "Flow cytometry for CD40/CD80/CD86 and phagocytosis",
+        "ELISA for TNF-α and IL-1β",
+        "Intracellular cytokine staining",
+        "Apoptosis assay",
+        "Transcription factor activity analysis for NF-κB/TBP"
+      ]
+    },
+    "findings": [
+      "Sulforaphane inhibited LPS-induced expression of HDAC6, HDAC10, and DNMT3a while increasing DNMT1, indicating broad epigenetic reprogramming rather than a simple anti-inflammatory block.",
+      "SFN reduced global HDAC activity, suppressed maturation of porcine moDCs by lowering CD40, CD80, and CD86 expression, and increased phagocytic capacity, consistent with maintenance of a less mature dendritic-cell phenotype.",
+      "SFN modulated TLR4/MD2 signaling and downstream NF-κB/TBP activity, reduced secretion of the pro-inflammatory cytokines TNF-α and IL-1β, and protected cells from LPS-induced apoptosis via suppression of IRF6 and TGF-β1-related responses."
+    ],
+    "research_gaps": [
+      "The work is limited to in vitro porcine moDCs, so efficacy, dosing, and safety in live pigs under natural or experimental infection conditions remain unvalidated.",
+      "Mechanistic depth is incomplete: the abstract shows changes in HDAC/DNMT expression and immune outputs, but does not identify direct molecular targets, chromatin loci, or genome-wide epigenetic marks altered by SFN.",
+      "Commercial translation is constrained by lack of formulation, pharmacokinetic, feed-delivery, stability, and cost-effectiveness data for using sulforaphane in swine or broader livestock production systems."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Sulforaphane-based veterinary feed additive or premix for pigs designed to reduce excessive innate inflammatory responses during bacterial endotoxin challenge, weaning stress, or intensive production, improving resilience while potentially lowering non-therapeutic antimicrobial use.",
+        "target_customers": "Commercial swine integrators, pig feed manufacturers, veterinary nutrition companies, and contract pig farms in Asia and Europe",
+        "revenue_model": "B2B ingredient sales, licensing to feed companies, and recurring premix supply contracts",
+        "tech_stack_needed": "Stabilized sulforaphane or glucoraphanin-myrosinase formulation, feed-compatible encapsulation, manufacturing QA/QC, in vivo efficacy trials, regulatory dossier generation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Porcine dendritic-cell inflammation assay kit using LPS-stimulated moDCs with readouts for HDAC activity, maturation markers, and cytokine secretion to screen immunomodulatory compounds, feed additives, and vaccine adjuvants.",
+        "target_customers": "Animal health R&D labs, veterinary universities, contract research organizations, vaccine developers, feed additive companies",
+        "revenue_model": "Per-kit sales, assay service contracts, and premium custom-screening services",
+        "tech_stack_needed": "Standardized primary-cell or cell-line workflow, assay reagents, qPCR panels, ELISA components, flow cytometry antibodies, SOPs, data analysis templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licenseable IP around use of sulforaphane or related HDAC-modulating phytochemicals as host-directed immunomodulators in livestock to manage endotoxin-driven inflammation and improve vaccine responsiveness.",
+        "target_customers": "Animal health pharma companies, feed additive multinationals, nutraceutical manufacturers",
+        "revenue_model": "Patent licensing fees, milestone payments, royalties on product sales",
+        "tech_stack_needed": "Patent landscape analysis, composition/formulation claims, efficacy package, freedom-to-operate review, validation in target species",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Translational immunonutrition consulting service helping livestock companies evaluate phytochemical epigenetic modulators such as sulforaphane for swine health programs, feed formulation, and regulatory positioning.",
+        "target_customers": "Feed mills, animal health startups, swine genetics companies, veterinary product developers",
+        "revenue_model": "Project-based consulting fees, retainer agreements, trial design packages",
+        "tech_stack_needed": "Scientific advisory team, literature mining platform, biomarker panels, trial analytics workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Biomarker panel for monitoring innate immune overactivation in pigs based on dendritic-cell maturation markers, TLR4-pathway genes, HDAC activity, and inflammatory cytokines to support precision herd health management and product trials.",
+        "target_customers": "Veterinary diagnostic labs, large pig farms, swine pharmaceutical trial units, academic animal health centers",
+        "revenue_model": "Per-test revenue, instrument/reagent bundles, subscription reporting dashboard",
+        "tech_stack_needed": "qPCR panel or multiplex immunoassay, sample prep workflow, reference ranges, cloud reporting software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Large commercial pig producers seeking non-antibiotic health and inflammation-management solutions",
+      "Animal feed and premix manufacturers developing functional immunonutrition products for swine",
+      "Veterinary biologics and animal health R&D groups screening adjuvants or host-directed immunomodulators"
+    ],
+    "funding_opportunities": [
+      "USDA National Institute of Food and Agriculture (NIFA) Animal Health and Disease Research programs",
+      "European Commission Horizon Europe calls on sustainable livestock, antimicrobial reduction, and animal health innovation",
+      "Bill & Melinda Gates Foundation or GALVmed-style livestock health innovation funding for low-antibiotic animal production systems"
+    ],
+    "research_to_product_pathway": "The clearest path is to develop a stabilized sulforaphane-based swine feed additive and validate it first in controlled LPS-challenge and enteric infection trials, using cytokines, dendritic-cell maturation markers, growth performance, and antimicrobial-use reduction as commercial endpoints. If efficacy and feed stability are confirmed, the product can be licensed or sold through established veterinary nutrition and premix distribution channels.",
+    "bangladesh_context": "Bangladesh has growing commercial poultry and livestock feed sectors and increasing interest in reducing antimicrobial dependence, so a plant-derived immunomodulatory feed additive platform could find market pull if adapted for locally relevant species and price points. While this paper is in pigs rather than fish, the broader opportunity for Bangladesh is in aquaculture and livestock immunonutrition products that modulate innate inflammation under intensive farming conditions and fit Department of Livestock Services and feed regulatory frameworks.",
+    "business_ideas": [
+      "Sulforaphane-based veterinary feed additive or premix for pigs designed to reduce excessive innate inflammatory responses during bacterial endotoxin challenge, weaning stress, or intensive production, improving resilience while potentially lowering non-therapeutic antimicrobial use.",
+      "Porcine dendritic-cell inflammation assay kit using LPS-stimulated moDCs with readouts for HDAC activity, maturation markers, and cytokine secretion to screen immunomodulatory compounds, feed additives, and vaccine adjuvants.",
+      "Licenseable IP around use of sulforaphane or related HDAC-modulating phytochemicals as host-directed immunomodulators in livestock to manage endotoxin-driven inflammation and improve vaccine responsiveness.",
+      "Translational immunonutrition consulting service helping livestock companies evaluate phytochemical epigenetic modulators such as sulforaphane for swine health programs, feed formulation, and regulatory positioning.",
+      "Biomarker panel for monitoring innate immune overactivation in pigs based on dendritic-cell maturation markers, TLR4-pathway genes, HDAC activity, and inflammatory cytokines to support precision herd health management and product trials."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:14:26.034518+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3082714549",
+    "title": "Glucosinolate Profile and Glucosinolate Biosynthesis and Breakdown Gene Expression Manifested by Black Rot Disease Infection in Cabbage",
+    "year": 2020,
+    "journal": "Plants",
+    "doi": "https://doi.org/10.3390/plants9091121",
+    "citations": 20,
+    "authors": [
+      "Mehede Hassan Rubel",
+      "Md. Abuyusuf",
+      "Ujjal Kumar Nath",
+      "Arif Hasan Khan Robin",
+      "Hee Jeong Jung",
+      "Hoy Taek Kim",
+      "Jong‐In Park",
+      "Ill‐Sup Nou"
+    ],
+    "keywords": [
+      "Glucosinolate",
+      "Brassicaceae",
+      "Brassica",
+      "Biology",
+      "Xanthomonas campestris",
+      "Black rot",
+      "Xanthomonas campestris pv. campestris",
+      "Cruciferous vegetables",
+      "Brassica oleracea",
+      "Black spot",
+      "Gene",
+      "Plant disease resistance",
+      "Botany",
+      "Capitata",
+      "Horticulture",
+      "Genetics"
+    ],
+    "summary": "This study examined how black rot infection by Xanthomonas campestris pv. campestris alters glucosinolate composition and glucosinolate-related gene expression in resistant versus susceptible cabbage lines. Using HPLC metabolite profiling and expression analysis of 43 biosynthesis/breakdown genes, the authors identified specific aliphatic and indolic glucosinolate-associated genes that were consistently linked with resistance, highlighting candidate markers and targets for breeding disease-resistant cabbage.",
+    "methodology": "Controlled plant-pathogen laboratory/greenhouse experiment using contrasting black rot-resistant and susceptible Brassica oleracea var. capitata lines inoculated with Xanthomonas campestris pv. campestris. The study quantified ten glucosinolate compounds by HPLC and measured relative expression of 43 glucosinolate biosynthesis and breakdown-related genes, likely via qRT-PCR, followed by comparison of infected lines and correlation of metabolite levels with gene expression patterns to identify resistance-associated molecular responses.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive quantification of glucosinolate profiles",
+        "Relative gene expression analysis using normalized fold-change methods likely based on 2^-ΔΔCt",
+        "Pearson correlation coefficient analysis between glucosinolate compounds and gene expression values",
+        "Groupwise comparison between resistant and susceptible lines before/after inoculation",
+        "Likely analysis of variance (ANOVA) or t-tests for metabolite and expression differences across treatments",
+        "Likely replicate-based mean ± standard error estimation"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "SAS",
+        "R",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "corrplot",
+        "pheatmap"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML used",
+        "Applicable: supervised classification to predict resistance from metabolite-expression signatures",
+        "Applicable: clustering/heatmaps for resistant vs susceptible molecular profiles",
+        "Applicable: random forest feature selection for biomarker prioritization"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "HPLC glucosinolate profiling",
+        "Plant pathogen inoculation assay",
+        "qRT-PCR gene expression analysis",
+        "Candidate gene marker analysis",
+        "Host-pathogen phenotyping in resistant and susceptible breeding lines"
+      ]
+    },
+    "findings": [
+      "Ten glucosinolates were detected in cabbage, comprising six aliphatic and four indolic compounds, confirming that black rot response involves both major glucosinolate classes.",
+      "In the resistant cabbage line, nine genes showed consistent resistance-associated expression patterns after Xcc infection, including MYB122-Bol026204, MYB34-Bol017062, AOP2-Bo9g006240, ST5c-Bol030757, CYP81F1-Bol017376, CYP81F2-Bol012237, CYP81F4-Bol032712, CYP81F4-Bol032714, and PEN2-Bol030092.",
+      "Positive significant correlations linked aliphatic glucosinolates with ST5c and AOP2 expression, and indolic glucosinolates with MYB34, MYB122, CYP81F2, and CYP81F4 genes, suggesting these pathways are mechanistically involved in black rot resistance."
+    ],
+    "research_gaps": [
+      "The study identified associations but did not functionally validate causal roles of candidate genes through overexpression, CRISPR knockout, or complementation assays.",
+      "Results appear limited to contrasting lines under controlled conditions; broader validation across diverse cabbage germplasm, environments, and pathogen races is needed for breeding deployment.",
+      "The work did not translate molecular markers into breeder-ready assays or quantify whether manipulating glucosinolate pathways affects yield, taste, marketability, or resistance trade-offs."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A qPCR-based breeder and seed-company diagnostic panel for black rot resistance that assays the top resistance-associated glucosinolate pathway genes and predicts likely resistance status in cabbage breeding material.",
+        "target_customers": "Cabbage seed companies, Brassica breeding programs, agricultural biotechnology labs, public horticulture research institutes",
+        "revenue_model": "Per-sample testing fee, kit sales, and annual service contracts for breeding support",
+        "tech_stack_needed": "qPCR primers/probes, RNA extraction workflow, resistance-scoring algorithm, lab information management software, optional portable qPCR platform",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Black rot-resistant cabbage hybrids developed using marker-assisted selection around MYB34, MYB122, AOP2, ST5c, CYP81F2/CYP81F4, and PEN2-associated signatures to reduce disease losses and pesticide dependence.",
+        "target_customers": "Commercial vegetable growers, contract farming operations, seed distributors, smallholder cabbage farmers",
+        "revenue_model": "Seed sales, licensing of elite germplasm, trait royalties",
+        "tech_stack_needed": "Marker-assisted breeding pipeline, validated SNP/SSR/KASP markers, greenhouse and field phenotyping, seed production infrastructure",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A glucosinolate-pathway screening service that combines HPLC profiling and expression analysis to evaluate pathogen response in Brassica lines for breeders and crop-input companies.",
+        "target_customers": "University breeding programs, agri-biotech firms, crop protection companies, national agricultural research systems",
+        "revenue_model": "Fee-for-service analytics, subscription screening packages, collaborative R&D contracts",
+        "tech_stack_needed": "HPLC system, qRT-PCR platform, bioinformatics/statistics dashboard, sample logistics and reporting pipeline",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License validated molecular markers, expression signatures, or resistant germplasm derived from glucosinolate-pathway discoveries to seed companies developing black rot-resistant Brassica cultivars.",
+        "target_customers": "Regional and multinational vegetable seed companies",
+        "revenue_model": "Upfront licensing fees, milestone payments, royalties on commercial seed sales",
+        "tech_stack_needed": "Marker validation datasets, germplasm protection, IP strategy, trait performance trials",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A disease-resistance breeding advisory service that helps public and private breeding programs integrate glucosinolate biomarkers into black rot screening workflows and trial design.",
+        "target_customers": "National breeding programs in Asia, NGO-supported seed systems, private Brassica breeders",
+        "revenue_model": "Consulting fees, training retainers, project-based implementation contracts",
+        "tech_stack_needed": "Breeding analytics, assay SOPs, trial protocols, statistical reporting templates, remote training tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Vegetable seed companies developing cabbage and Brassica hybrids with improved black rot resistance",
+      "Public-sector horticulture breeding institutes and agricultural universities working on disease-resistant Brassica germplasm",
+      "Commercial cabbage growers and contract farming groups in black rot-prone production regions seeking lower crop loss and reduced pesticide use"
+    ],
+    "funding_opportunities": [
+      "USAID Feed the Future Innovation Labs or horticulture resilience calls for disease-resistant vegetable systems",
+      "Bill & Melinda Gates Foundation agricultural development programs focused on smallholder productivity and seed systems",
+      "Horizon Europe or national agricultural research grants supporting plant health, sustainable crop protection, and marker-assisted breeding"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the identified resistance-associated genes into validated molecular markers or qPCR assays for marker-assisted cabbage breeding, then commercialize either the testing service or the resulting resistant hybrid seed. A parallel route is contract screening of Brassica breeding lines using combined HPLC and gene-expression signatures until field-validated marker panels are robust enough for kit-based deployment.",
+    "bangladesh_context": "Although this paper is about cabbage rather than fisheries, it is highly relevant to Bangladesh’s broader agri-food sector because black rot significantly affects winter vegetable production and smallholder incomes. Bangladesh’s seed market, public breeding institutions, and increasing interest in climate-smart, low-pesticide horticulture create a realistic opportunity for locally adapted diagnostic assays and resistant cabbage varieties.",
+    "business_ideas": [
+      "A qPCR-based breeder and seed-company diagnostic panel for black rot resistance that assays the top resistance-associated glucosinolate pathway genes and predicts likely resistance status in cabbage breeding material.",
+      "Black rot-resistant cabbage hybrids developed using marker-assisted selection around MYB34, MYB122, AOP2, ST5c, CYP81F2/CYP81F4, and PEN2-associated signatures to reduce disease losses and pesticide dependence.",
+      "A glucosinolate-pathway screening service that combines HPLC profiling and expression analysis to evaluate pathogen response in Brassica lines for breeders and crop-input companies.",
+      "License validated molecular markers, expression signatures, or resistant germplasm derived from glucosinolate-pathway discoveries to seed companies developing black rot-resistant Brassica cultivars.",
+      "A disease-resistance breeding advisory service that helps public and private breeding programs integrate glucosinolate biomarkers into black rot screening workflows and trial design."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:15:00.213404+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3165481153",
+    "title": "Epigenetic Modulation of TLR4 Expression by Sulforaphane Increases Anti-Inflammatory Capacity in Porcine Monocyte-Derived Dendritic Cells",
+    "year": 2021,
+    "journal": "Biology",
+    "doi": "https://doi.org/10.3390/biology10060490",
+    "citations": 9,
+    "authors": [
+      "Xueqi Qu",
+      "Christiane Neuhoff",
+      "Mehmet Ulaş Çınar",
+      "Maren Pröll",
+      "Ernst Tholen",
+      "Dawit Tesfaye",
+      "Michael Hölker",
+      "K. Schellander",
+      "Muhammad Jasim Uddin"
+    ],
+    "keywords": [
+      "Biology",
+      "Epigenetics",
+      "Histone deacetylase",
+      "Sulforaphane",
+      "TLR4",
+      "DNA methylation",
+      "Acetylation",
+      "Inflammation",
+      "Proinflammatory cytokine",
+      "Cell biology",
+      "CD14",
+      "Innate immune system",
+      "Histone",
+      "Monocyte",
+      "Epigenetic regulation of neurogenesis",
+      "Cancer research",
+      "Immune system",
+      "Immunology",
+      "Gene expression",
+      "Biochemistry",
+      "Gene"
+    ],
+    "summary": "This study examined whether sulforaphane (SFN), a natural histone deacetylase inhibitor, can epigenetically regulate inflammatory responses in porcine monocyte-derived dendritic cells exposed to lipopolysaccharide. The authors found that SFN altered histone acetylation and DNA methylation, increased early expression of TLR4, MHC-SLA1, and inflammatory genes, but ultimately reduced extracellular cytokine protein accumulation over time, suggesting a protective anti-inflammatory buffering effect during acute innate immune activation.",
+    "methodology": "Controlled in vitro laboratory cell biology experiment using porcine monocyte-derived dendritic cells (moDCs). Cells were pre-treated with sulforaphane and then challenged with LPS to induce acute inflammation. The study likely measured HDAC enzymatic activity, histone H3/H4 acetylation status, promoter DNA methylation/demethylation of immune-related genes, mRNA expression of TLR4, MHC-SLA1, and cytokines by RT-qPCR, and secreted cytokine protein concentrations in culture supernatants by immunoassay such as ELISA. The design included time-course comparisons, at minimum around 6 h post-LPS stimulation, between control, SFN-treated, LPS-only, and SFN+LPS conditions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean Â± SD or SEM)",
+        "Group comparison across treatment conditions",
+        "Time-course analysis",
+        "One-way ANOVA",
+        "Two-way ANOVA for treatment Ã time effects",
+        "Post hoc multiple-comparison testing (likely Tukey or Bonferroni)",
+        "Student's t-test for pairwise comparisons",
+        "Relative gene expression quantification using 2^-ÎÎCt",
+        "Normalization to housekeeping genes for qPCR",
+        "Percent inhibition/activity calculations for HDAC assays",
+        "Dose- or time-dependent trend interpretation"
+      ],
+      "software_tools": [
+        "GraphPad Prism",
+        "SPSS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "multcomp",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML used in the study",
+        "Applicable downstream: cytokine-response classification models",
+        "Applicable downstream: predictive screening of nutraceutical immunomodulators",
+        "Applicable downstream: clustering of epigenetic-response signatures"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Primary immune cell culture",
+        "Porcine monocyte-derived dendritic cell differentiation",
+        "LPS stimulation assay",
+        "HDAC activity assay",
+        "Histone acetylation analysis",
+        "DNA methylation/promoter methylation assay",
+        "RT-qPCR",
+        "Cytokine immunoassays/ELISA",
+        "Cell culture supernatant protein quantification",
+        "Epigenetic modulation screening"
+      ]
+    },
+    "findings": [
+      "Sulforaphane inhibited HDAC activity in porcine moDCs and increased acetylation of histones H3 and H4, confirming a direct epigenetic effect on chromatin state.",
+      "SFN induced DNA demethylation in the promoter region of the MHC-SLA1 gene and increased early transcription of TLR4, MHC-SLA1, and inflammatory cytokine genes after 6 h of LPS stimulation.",
+      "Despite early transcriptional activation, SFN pre-treatment significantly reduced cytokine protein levels in culture supernatants over time, indicating that SFN may limit excessive extracellular inflammatory signaling and promote immune homeostasis."
+    ],
+    "research_gaps": [
+      "The work is limited to an in vitro porcine moDC model and does not demonstrate efficacy, safety, or dosing in live animals under infection or vaccination conditions.",
+      "The abstract does not identify the full set of cytokines, signaling intermediates, or mechanistic links explaining why early gene upregulation leads to lower extracellular cytokine protein later.",
+      "Translational relevance to livestock production systems, feed formulation stability, oral bioavailability of SFN, and effects on disease resistance, growth, or vaccine performance remain untested."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a sulforaphane-based functional feed additive or premix for pigs and potentially aquaculture species to reduce excessive inflammatory stress, improve immune balance, and support health during pathogen exposure or vaccination.",
+        "target_customers": "Commercial swine integrators, livestock feed manufacturers, premix companies, and animal health distributors in Asia and Europe",
+        "revenue_model": "B2B ingredient sales, private-label premix supply, licensing to feed companies, and recurring bulk contracts",
+        "tech_stack_needed": "SFN extraction or synthesis, microencapsulation for feed stability, formulation chemistry, animal trial platform, biomarker testing, regulatory dossier preparation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create an immune-epigenetics screening kit using porcine or livestock immune cells to test nutraceuticals, feed additives, and anti-inflammatory compounds for HDAC inhibition, cytokine modulation, and methylation effects.",
+        "target_customers": "Animal nutrition R&D labs, veterinary schools, contract research organizations, and feed additive developers",
+        "revenue_model": "Kit sales, assay service fees, and custom screening contracts",
+        "tech_stack_needed": "Standardized cell assay protocols, HDAC assay reagents, qPCR panels, ELISA panels, methylation assay workflow, data analysis templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a biomarker panel for inflammatory and epigenetic status in livestock, combining cytokine markers with histone acetylation or methylation readouts to guide nutrition or health interventions.",
+        "target_customers": "Large animal farms, veterinary diagnostic laboratories, vaccine developers, and animal health consultants",
+        "revenue_model": "Per-test kit sales, lab testing services, and subscription monitoring programs for large farms",
+        "tech_stack_needed": "Validated antibody panels, qPCR marker sets, sample prep workflow, assay automation, cloud reporting dashboard",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License SFN-based immunomodulatory formulations or use claims for controlling excessive inflammatory responses in livestock around weaning, transport, or vaccination stress.",
+        "target_customers": "Animal health companies, feed additive multinationals, and veterinary pharmaceutical firms",
+        "revenue_model": "Patent licensing fees, milestone payments, royalties on product sales",
+        "tech_stack_needed": "Patent strategy, formulation IP, in vivo validation studies, regulatory evidence package",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer translational immunonutrition consulting to adapt epigenetic anti-inflammatory compounds like SFN into livestock feeding, vaccine support, and disease-management programs.",
+        "target_customers": "Feed mills, integrated livestock companies, agritech startups, and public-sector livestock development programs",
+        "revenue_model": "Project-based consulting fees, retainer agreements, trial design services",
+        "tech_stack_needed": "Scientific advisory team, biomarker testing partnerships, formulation expertise, regulatory and field trial knowledge",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial swine producers seeking non-antibiotic immune-support products to reduce inflammation-related productivity losses",
+      "Animal feed and premix manufacturers developing functional nutraceutical formulations for livestock and aquaculture",
+      "Veterinary diagnostics labs and CROs needing immune-cell assay systems for product screening and biomarker testing"
+    ],
+    "funding_opportunities": [
+      "European Commission Horizon Europe calls on sustainable livestock health, feed additives, and alternatives to antimicrobials",
+      "USDA National Institute of Food and Agriculture grants for animal health, nutrition, and immunology",
+      "Bill & Melinda Gates Foundation or CGIAR-linked livestock health programs for low-cost immunonutrition innovations in developing markets"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert SFN into a stabilized feed additive or premix and validate it in pig feeding trials for inflammation control, vaccine-response support, and resilience to bacterial challenge. Parallel development of a companion biomarker assay platform would de-risk adoption by proving mode of action and enabling on-farm or lab-based performance monitoring.",
+    "bangladesh_context": "Bangladesh has growing demand for safer feed additives and antibiotic alternatives in poultry, livestock, and aquaculture, making immunomodulatory nutraceuticals commercially relevant if adapted to local species and cost constraints. A similar epigenetic anti-inflammatory approach could be tested in shrimp and finfish hatcheries or grow-out systems where bacterial stress and immune dysregulation reduce survival, while aligning with increasing pressure for residue-free production.",
+    "business_ideas": [
+      "Develop a sulforaphane-based functional feed additive or premix for pigs and potentially aquaculture species to reduce excessive inflammatory stress, improve immune balance, and support health during pathogen exposure or vaccination.",
+      "Create an immune-epigenetics screening kit using porcine or livestock immune cells to test nutraceuticals, feed additives, and anti-inflammatory compounds for HDAC inhibition, cytokine modulation, and methylation effects.",
+      "Develop a biomarker panel for inflammatory and epigenetic status in livestock, combining cytokine markers with histone acetylation or methylation readouts to guide nutrition or health interventions.",
+      "License SFN-based immunomodulatory formulations or use claims for controlling excessive inflammatory responses in livestock around weaning, transport, or vaccination stress.",
+      "Offer translational immunonutrition consulting to adapt epigenetic anti-inflammatory compounds like SFN into livestock feeding, vaccine support, and disease-management programs."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:15:41.424206+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2764064372",
+    "title": "Leptosphaeria maculans Alters Glucosinolate Profiles in Blackleg Disease–Resistant and -Susceptible Cabbage Lines",
+    "year": 2017,
+    "journal": "Frontiers in Plant Science",
+    "doi": "https://doi.org/10.3389/fpls.2017.01769",
+    "citations": 21,
+    "authors": [
+      "Arif Hasan Khan Robin",
+      "Go-Eun Yi",
+      "Rawnak Laila",
+      "Mohammad Rashed Hossain",
+      "Jong‐In Park",
+      "Hye R. Kim",
+      "Ill–Sup Nou"
+    ],
+    "keywords": [
+      "Leptosphaeria maculans",
+      "Glucosinolate",
+      "Blackleg",
+      "Brassica",
+      "Biology",
+      "Brassicaceae",
+      "Botany"
+    ],
+    "summary": "This study examined how infection by the blackleg fungus Leptosphaeria maculans changes glucosinolate chemistry and glucosinolate-biosynthesis gene expression in resistant versus susceptible cabbage lines. The key finding is that resistant cabbage lines showed coordinated increases in specific aliphatic glucosinolates (especially glucoiberverin and glucoerucin) and indolic glucosinolates (notably methoxyglucobrassicin-related compounds), suggesting these metabolites and their associated genes could serve as biochemical markers and breeding targets for blackleg resistance.",
+    "methodology": "The researchers conducted controlled plant-pathogen challenge experiments using four 3-month-old cabbage lines (two resistant and two susceptible) inoculated with two Leptosphaeria maculans isolates (03-02s and 00-100s). They quantified disease-response differences, profiled individual glucosinolate compounds in plant tissues, and measured expression of glucosinolate-biosynthesis and regulatory genes, likely using targeted chemical analysis such as HPLC and gene-expression assays such as qRT-PCR, followed by correlation of metabolite levels with gene-expression patterns and resistance phenotypes.",
+    "statistical_analysis": {
+      "methods": [
+        "Pearson correlation analysis",
+        "Group mean comparison between resistant and susceptible lines",
+        "Comparison across pathogen isolates and host genotypes",
+        "Likely ANOVA for treatment/genotype/isolate effects",
+        "Likely post hoc multiple comparison testing",
+        "Descriptive statistics for glucosinolate concentrations and gene-expression levels",
+        "Association analysis between metabolite abundance and resistance phenotype"
+      ],
+      "software_tools": [
+        "R",
+        "SPSS",
+        "SAS",
+        "Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "corrplot",
+        "multcomp",
+        "agricolae"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Applicable: supervised classification for resistance prediction from metabolite and gene-expression signatures",
+        "Applicable: feature selection to identify minimal biomarker panels"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Controlled fungal inoculation assays",
+        "Glucosinolate metabolite profiling by HPLC or equivalent chromatography",
+        "qRT-PCR gene-expression analysis",
+        "Plant resistance phenotyping",
+        "Host-pathogen interaction screening"
+      ]
+    },
+    "findings": [
+      "Complete resistance was associated with simultaneous increases in the aliphatic glucosinolates glucoiberverin (GIV) and glucoerucin (GER) and the indolic glucosinolates glucobrassicin (GBS) and neoglucobrassicin (NGBS).",
+      "Moderate resistance was associated with increases in either aliphatic GIV or indolic glucosinolates such as GBS and MGBS, indicating that resistance strength may depend on the breadth and magnitude of glucosinolate induction.",
+      "Gene-expression patterns were linked to metabolite accumulation: GER content was positively associated with GSL-OH (Bol033373), while MYB34 (Bol007760), ST5a (Bol026200), and CYP81F2 (Bol026044) were positively correlated with GBS and MGBS levels."
+    ],
+    "research_gaps": [
+      "The study identifies associations between glucosinolates, gene expression, and resistance, but it does not establish causality through functional validation such as gene knockout, overexpression, or exogenous metabolite application.",
+      "The work was performed on a small number of cabbage lines under controlled conditions, so field-level robustness across diverse Brassica germplasm, climates, and pathogen populations remains uncertain.",
+      "The biochemical markers were linked to resistance phenotype, but no breeding-ready diagnostic thresholds, rapid assay format, or validated predictive model for commercial cultivar screening was developed."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A glucosinolate-plus-gene-expression screening kit for seed companies and breeding programs to rapidly identify cabbage and Brassica lines with elevated blackleg resistance potential using markers such as GIV, GER, GBS, MGBS, MYB34, ST5a, CYP81F2, and GSL-OH.",
+        "target_customers": "Brassica seed companies, public plant breeding institutes, agricultural universities, and crop protection R&D labs",
+        "revenue_model": "Per-sample testing fee, kit sales, and annual service contracts for breeding pipelines",
+        "tech_stack_needed": "qPCR assay panels, simplified extraction reagents, HPLC or portable metabolite detection workflow, cloud database for benchmark interpretation, and optional analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Agriculture product",
+        "idea": "Development and licensing of blackleg-resistant cabbage hybrid lines selected for favorable glucosinolate defense profiles and marker-assisted selection based on the identified genes and metabolites.",
+        "target_customers": "Commercial vegetable seed producers, contract growers, and large Brassica farms",
+        "revenue_model": "Seed sales, trait licensing, and royalty agreements with breeding companies",
+        "tech_stack_needed": "Marker-assisted breeding pipeline, genotyping/qPCR capability, metabolite phenotyping platform, disease screening greenhouse infrastructure",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A resistance biomarker analytics platform that integrates pathogen isolate data, glucosinolate profiles, and gene-expression signatures to rank Brassica germplasm for blackleg resistance and support R&D decision-making.",
+        "target_customers": "Crop science companies, national agricultural research systems, and plant pathology labs",
+        "revenue_model": "SaaS subscription, enterprise licensing, and custom analytics services",
+        "tech_stack_needed": "Database backend, statistical modeling engine, dashboard UI, API integration with lab instruments, and optional ML-based resistance scoring",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Specialized consulting for Brassica breeding programs to deploy glucosinolate-based resistance screening, optimize blackleg challenge protocols, and translate biomarker findings into varietal selection workflows.",
+        "target_customers": "Regional seed firms, government breeding programs, and donor-funded horticulture projects",
+        "revenue_model": "Project-based consulting fees, training workshops, and retainer contracts",
+        "tech_stack_needed": "Disease phenotyping protocols, assay SOPs, training materials, and statistical reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Brassica seed companies breeding cabbage, canola, and related crops for disease resistance",
+      "Public agricultural research institutes and universities conducting Brassica improvement and plant pathology programs",
+      "Large-scale vegetable growers and contract farming operations in blackleg-prone production regions"
+    ],
+    "funding_opportunities": [
+      "USDA National Institute of Food and Agriculture (NIFA) Specialty Crop Research Initiative and plant breeding grants",
+      "Horizon Europe or national EU agricultural innovation programs focused on sustainable crop protection and resilient cultivars",
+      "Bill & Melinda Gates Foundation or CGIAR horticulture and crop-resilience programs for disease-resistant vegetable breeding in low- and middle-income countries"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the identified glucosinolate and gene-expression signatures into a breeder-facing screening assay that predicts blackleg resistance early in selection cycles. Once validated across broader germplasm and field conditions, the assay can support development and licensing of resistant cabbage hybrids and companion diagnostic services.",
+    "bangladesh_context": "Although this paper is about cabbage rather than fisheries, it is relevant to Bangladesh because disease-resistant Brassica vegetables can reduce fungicide dependence, improve winter vegetable productivity, and support domestic seed-sector growth. In Bangladesh, public institutes and seed companies could adapt these biomarkers for local cabbage breeding programs, especially where smallholders need resilient cultivars with lower crop protection costs.",
+    "business_ideas": [
+      "A glucosinolate-plus-gene-expression screening kit for seed companies and breeding programs to rapidly identify cabbage and Brassica lines with elevated blackleg resistance potential using markers such as GIV, GER, GBS, MGBS, MYB34, ST5a, CYP81F2, and GSL-OH.",
+      "Development and licensing of blackleg-resistant cabbage hybrid lines selected for favorable glucosinolate defense profiles and marker-assisted selection based on the identified genes and metabolites.",
+      "A resistance biomarker analytics platform that integrates pathogen isolate data, glucosinolate profiles, and gene-expression signatures to rank Brassica germplasm for blackleg resistance and support R&D decision-making.",
+      "Specialized consulting for Brassica breeding programs to deploy glucosinolate-based resistance screening, optimize blackleg challenge protocols, and translate biomarker findings into varietal selection workflows."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:16:18.648732+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2411596624",
+    "title": "Methyl Jasmonate- and Light-Induced Glucosinolate and Anthocyanin Biosynthesis in Radish Seedlings",
+    "year": 2015,
+    "journal": "Natural Product Communications",
+    "doi": "https://doi.org/10.1177/1934578x1501000719",
+    "citations": 19,
+    "authors": [
+      "Naïf Abdullah Al-Dhabi",
+      "Mariadhas Valan Arasu",
+      "Sun‐Ju Kim",
+      "Md. RomijUddin",
+      "Woo Tae Park",
+      "Sook‐Young Lee",
+      "Sang Un Park"
+    ],
+    "keywords": [
+      "Glucosinolate",
+      "Methyl jasmonate",
+      "Anthocyanin",
+      "Chemistry",
+      "Horticulture",
+      "Light intensity",
+      "Botany",
+      "Biology",
+      "Brassica",
+      "Biochemistry"
+    ],
+    "summary": "This study tested how methyl jasmonate (MeJA) treatment and light exposure affect health-promoting phytochemicals in radish seedlings, focusing on glucosinolates and anthocyanins. Under controlled seedling growth conditions, light strongly enhanced MeJA responsiveness, and low-to-moderate MeJA doses increased key glucosinolates and pigments, with 100 μM MeJA giving the strongest overall glucosinolate accumulation and higher MeJA levels further boosting some anthocyanins and glucobrassicin.",
+    "methodology": "Controlled laboratory plant physiology and phytochemistry experiment using radish seedlings grown under light versus dark conditions and treated with multiple MeJA concentrations (including 100, 300, and 500 μM). The researchers quantified treatment-induced changes in individual glucosinolates (such as glucoraphenin, glucoerucin, glucotropaeolin, and glucobrassicin) and anthocyanins (including cyanidin and pelargonidin), likely using standard extraction followed by chromatographic quantification methods commonly used in Brassicaceae metabolite profiling.",
+    "statistical_analysis": {
+      "methods": [
+        "Factorial treatment comparison by MeJA concentration × light condition",
+        "Descriptive statistics (means, fold-change relative to control)",
+        "Likely one-way or two-way ANOVA for treatment effects",
+        "Likely post-hoc multiple comparison testing such as Duncan's multiple range test or Tukey HSD",
+        "Dose-response comparison across MeJA concentrations"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "Minitab",
+        "Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the paper; future applicability includes dose-response optimization and metabolite prediction models"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Controlled-environment seedling cultivation",
+        "Plant elicitor treatment with methyl jasmonate",
+        "Light/dark treatment chambers",
+        "Phytochemical extraction",
+        "Likely HPLC or LC-based glucosinolate quantification",
+        "Likely spectrophotometric or HPLC-based anthocyanin analysis"
+      ]
+    },
+    "findings": [
+      "MeJA increased glucosinolate and anthocyanin accumulation in radish seedlings, but the effect was much stronger under light than in darkness.",
+      "At 100 μM MeJA, glucosinolate accumulation was greatest overall under both light and dark conditions; under light, glucoraphenin, glucoerucin, and glucotropaeolin increased by about 1.53-fold, 1.60-fold, and 1.30-fold over control.",
+      "Glucobrassicin and anthocyanins showed strong light-dependent enhancement at higher MeJA doses: glucobrassicin reached 4.4-, 6.7-, and 7.8-fold of control at 100, 300, and 500 μM MeJA under light; cyanidin doubled at 300 μM and pelargonidin reached 1.73-fold of control at 500 μM."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, variance, exact statistical significance levels, or full analytical protocols, limiting reproducibility and confidence in commercial process design.",
+      "Results are confined to seedling-stage radish under controlled conditions; cultivar effects, shelf-life impacts, taste changes, yield penalties, and scale-up performance in commercial sprout systems were not assessed.",
+      "No economic analysis, food safety validation, residue assessment, or optimization of treatment timing, photoperiod, and harvest window was provided for industrial production."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A standardized MeJA-based elicitor protocol and input package for radish sprout and microgreen producers to boost glucosinolate and anthocyanin content under controlled light, marketed as a premium nutraceutical-yield production system.",
+        "target_customers": "Commercial microgreen growers, sprout producers, controlled-environment agriculture operators, seed companies, and premium fresh produce brands in Asia and the Middle East.",
+        "revenue_model": "Sale of MeJA formulation kits, recurring supply contracts, and premium licensing of crop-specific treatment protocols.",
+        "tech_stack_needed": "Food-safe elicitor formulation, dosing guides, controlled-environment lighting systems, SOPs for sprout production, QC testing via HPLC or rapid metabolite assays, and packaging claims support.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A greenhouse/sprout-farm decision-support kit that recommends optimal MeJA concentration and light regime to maximize target metabolites such as glucoraphenin or anthocyanins for specific market claims.",
+        "target_customers": "Plant research institutes, agritech startups, vertical farms, university horticulture labs, and functional food ingredient developers.",
+        "revenue_model": "Kit sales plus subscription for protocol updates and analytics software.",
+        "tech_stack_needed": "Treatment scheduling software, environmental sensors, spectrometers or assay integration, cloud dashboard, and crop-specific response database.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Premium 'high-glucosinolate radish microgreens' or 'antioxidant-enriched radish sprouts' branded for health-conscious consumers and functional food retailers, produced using validated elicitation and lighting conditions.",
+        "target_customers": "Urban supermarkets, wellness food chains, meal-kit companies, direct-to-consumer produce brands, and nutraceutical food formulators.",
+        "revenue_model": "Product sales with premium pricing, B2B supply agreements, and co-branding with retailers.",
+        "tech_stack_needed": "Controlled sprouting infrastructure, cold chain, nutritional verification testing, branding, packaging, and regulatory-compliant health positioning.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Controlled-environment phytochemical optimization consulting for Brassica sprout producers, using elicitor-light recipes to increase nutritional value without major capital expansion.",
+        "target_customers": "Hydroponic farms, vertical farms, exporter-producers, and specialty vegetable processors.",
+        "revenue_model": "Project fees, retainer consulting, and performance-based optimization contracts.",
+        "tech_stack_needed": "Agronomy expertise, metabolite analytics partnerships, farm process audits, and standard operating procedure development.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial radish sprout and microgreen growers supplying premium retail and foodservice channels.",
+      "Controlled-environment agriculture companies seeking differentiated high-value Brassica products.",
+      "Functional food, nutraceutical, and fresh-cut produce brands needing naturally enhanced phytochemical ingredients."
+    ],
+    "funding_opportunities": [
+      "USDA Specialty Crop Research Initiative (SCRI) for functional crop quality enhancement and controlled-environment production.",
+      "Horizon Europe or national agri-food innovation grants focused on sustainable high-value horticulture and bioactive-rich foods.",
+      "Bangladesh Agricultural Research Council (BARC) and Ministry of Agriculture innovation funding for protected cultivation, safe vegetables, and value-added horticulture."
+    ],
+    "research_to_product_pathway": "The fastest path is to validate a food-safe MeJA-plus-light treatment protocol in commercial radish sprout trays, then launch premium verified high-glucosinolate microgreens with batch-tested phytochemical claims. Parallel development of SOP licensing and QC analytics can turn the research into both a product line and a production technology package.",
+    "bangladesh_context": "Although this paper is horticulture-focused rather than fisheries-focused, it is relevant to Bangladesh as a pathway to diversify controlled-environment agriculture and supply nutrient-dense fresh produce to urban markets. For the fisheries sector specifically, radish sprout bioactive extracts could have longer-term relevance as natural antioxidant or phytogenic feed additives for aquaculture, but that application would require separate efficacy and regulatory studies in fish or shrimp feeds.",
+    "business_ideas": [
+      "A standardized MeJA-based elicitor protocol and input package for radish sprout and microgreen producers to boost glucosinolate and anthocyanin content under controlled light, marketed as a premium nutraceutical-yield production system.",
+      "A greenhouse/sprout-farm decision-support kit that recommends optimal MeJA concentration and light regime to maximize target metabolites such as glucoraphenin or anthocyanins for specific market claims.",
+      "Premium 'high-glucosinolate radish microgreens' or 'antioxidant-enriched radish sprouts' branded for health-conscious consumers and functional food retailers, produced using validated elicitation and lighting conditions.",
+      "Controlled-environment phytochemical optimization consulting for Brassica sprout producers, using elicitor-light recipes to increase nutritional value without major capital expansion."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:16:57.423572+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2891508220",
+    "title": "Altered Glucosinolate Profiles and Expression of Glucosinolate Biosynthesis Genes in Ringspot-Resistant and Susceptible Cabbage Lines",
+    "year": 2018,
+    "journal": "International Journal of Molecular Sciences",
+    "doi": "https://doi.org/10.3390/ijms19092833",
+    "citations": 18,
+    "authors": [
+      "Md. Abuyusuf",
+      "Arif Hasan Khan Robin",
+      "Hoy‐Taek Kim",
+      "Md Rafiqul Islam",
+      "Jong‐In Park",
+      "Ill–Sup Nou"
+    ],
+    "keywords": [
+      "Glucosinolate",
+      "Biology",
+      "Brassica",
+      "Alternaria brassicicola",
+      "Brassica oleracea",
+      "Gene",
+      "Brassicaceae",
+      "Biosynthesis",
+      "Myrosinase",
+      "Botany",
+      "Genetics",
+      "Arabidopsis",
+      "Mutant"
+    ],
+    "summary": "This study examined how ringspot-resistant and ringspot-susceptible cabbage lines differ in glucosinolate chemistry and glucosinolate-biosynthesis gene expression after infection by Mycosphaerella brassicicola. The key finding was that resistant cabbage accumulated higher levels of glucoiberverin, glucobrassicin, and methoxyglucobrassicin, and these metabolites were positively associated with expression of specific biosynthetic genes, especially ST5b-Bol026202 and MYB34-Bol017062, indicating a molecular defense signature that could be exploited in breeding and diagnostics.",
+    "methodology": "Controlled plant pathology and molecular biology experiment using resistant and susceptible Brassica oleracea cabbage lines challenged with Mycosphaerella brassicicola under laboratory or greenhouse conditions. The study profiled individual glucosinolates, likely using HPLC-based metabolite analysis, and quantified expression of glucosinolate biosynthesis genes using qRT-PCR or closely related transcript quantification methods, followed by comparative analysis between infected and control tissues and multivariate association analyses linking metabolites with gene expression.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Group mean comparison between resistant and susceptible lines",
+        "Post-inoculation versus control comparison",
+        "Analysis of variance (ANOVA), likely one-way or two-way",
+        "Post hoc mean separation, likely Tukey's HSD or Duncan's multiple range test",
+        "Pearson correlation analysis",
+        "Principal component analysis (PCA)",
+        "Fold-change analysis for gene expression",
+        "Normalization against reference genes for qRT-PCR",
+        "Possibly Student's t-test for pairwise comparisons"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "R",
+        "Microsoft Excel",
+        "SigmaPlot"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "FactoMineR",
+        "factoextra",
+        "pheatmap",
+        "corrplot",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Principal component analysis for multivariate pattern recognition",
+        "Correlation-based feature association"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Fungal inoculation bioassay",
+        "Controlled disease phenotyping",
+        "HPLC or UHPLC glucosinolate profiling",
+        "qRT-PCR gene expression analysis",
+        "RNA extraction",
+        "cDNA synthesis",
+        "Plant tissue sampling",
+        "Pathogen culture and inoculum preparation"
+      ]
+    },
+    "findings": [
+      "Ringspot-resistant cabbage lines showed infection-associated accumulation of the aliphatic glucosinolate glucoiberverin and the indolic glucosinolates glucobrassicin and methoxyglucobrassicin, linking these metabolites with disease resistance.",
+      "Expression of glucosinolate biosynthesis genes increased after Mycosphaerella brassicicola infection, confirming that pathogen challenge activates the glucosinolate defense pathway in cabbage.",
+      "Glucoiberverin content was significantly positively associated with ST5b-Bol026202 expression, while glucobrassicin content was positively associated with MYB34-Bol017062 expression, providing candidate molecular markers for resistance breeding."
+    ],
+    "research_gaps": [
+      "The study establishes association rather than direct causation; functional validation through gene knockout, overexpression, or metabolite feeding was not shown in the abstract.",
+      "Findings were generated in specific resistant and susceptible cabbage lines, so broader validation across diverse Brassica germplasm, environments, and pathogen isolates is still needed.",
+      "The work focuses on glucosinolate accumulation and biosynthesis-gene expression but does not address downstream hydrolysis products, field-level resistance durability, yield trade-offs, or effects on taste and market quality."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A breeder-facing molecular diagnostic kit that assays ST5b-Bol026202 and MYB34-Bol017062 expression or linked DNA markers to rapidly screen cabbage breeding lines for ringspot-associated defense potential.",
+        "target_customers": "Brassica seed companies, public breeding programs, agricultural biotech labs, and vegetable research institutes in Asia and Europe.",
+        "revenue_model": "Per-kit sales, contract testing fees, and annual licensing for marker-assisted screening protocols.",
+        "tech_stack_needed": "qPCR primers/probes, DNA/RNA extraction workflow, reference standards, handheld or benchtop qPCR platform, assay validation database, and optional cloud reporting software.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A cabbage and Brassica crop protection biostimulant or elicitor program designed to induce glucosinolate-mediated defense pathways before ringspot outbreaks, paired with agronomic recommendations for timing and dose.",
+        "target_customers": "Commercial cabbage growers, protected-cultivation vegetable farms, contract growers supplying supermarkets, and integrated pest management distributors.",
+        "revenue_model": "Product sales through agro-input channels plus premium advisory subscriptions for disease-risk-based application scheduling.",
+        "tech_stack_needed": "Formulated elicitor compounds, greenhouse and field validation trials, disease scoring protocols, tissue metabolite testing, and a decision-support app for spray timing.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A metabolite-plus-gene-expression screening service that profiles glucosinolate signatures and defense-gene activation in Brassica lines to accelerate breeding for disease resistance and differentiated phytochemical quality.",
+        "target_customers": "Seed companies, university breeding programs, crop science CROs, and functional-food developers working on Brassica varieties.",
+        "revenue_model": "Fee-for-service testing, subscription access to benchmarking datasets, and premium custom analytics reports.",
+        "tech_stack_needed": "HPLC/UHPLC system, qRT-PCR platform, sample logistics, laboratory information management system, multivariate analytics pipeline, and cultivar benchmarking database.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensable molecular markers, assays, or trait packages tied to glucosinolate-linked ringspot resistance for use in marker-assisted selection and possibly genomic selection pipelines.",
+        "target_customers": "Global vegetable seed companies and agricultural biotechnology firms developing Brassica hybrids.",
+        "revenue_model": "Upfront licensing fees, milestone payments, and royalties on commercialized varieties developed using the marker package.",
+        "tech_stack_needed": "Validated marker set, trait-association datasets across germplasm panels, legal IP protection strategy, and breeding integration protocols.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Brassica seed companies developing cabbage hybrids with improved disease resistance and stable field performance.",
+      "Public-sector agricultural research institutes and university breeding programs working on Brassica crop improvement.",
+      "Commercial cabbage growers and integrated pest management service providers seeking lower fungicide dependence and more reliable ringspot control."
+    ],
+    "funding_opportunities": [
+      "USDA Specialty Crop Research Initiative (SCRI) for Brassica disease resistance and breeding tools.",
+      "Horizon Europe or national European agri-biotech programs focused on sustainable crop protection and genomic breeding.",
+      "Bill & Melinda Gates Foundation or BMGF-linked agricultural innovation platforms where Brassica resilience intersects with smallholder vegetable systems."
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the identified gene-metabolite associations into validated molecular markers and a qPCR-based screening kit for seed companies and breeding programs. Once marker-trait robustness is confirmed across germplasm and environments, the assay can be bundled with fee-based screening services and licensed marker-assisted selection protocols.",
+    "bangladesh_context": "Although the paper is about cabbage rather than fisheries, it is relevant to Bangladesh because cabbage is an important winter vegetable and disease-resistant varieties can reduce fungicide use, improve farmer margins, and strengthen domestic seed-sector competitiveness. The main market opportunity in Bangladesh is through public and private vegetable breeding programs, agro-input distributors, and contract growers serving urban fresh markets.",
+    "business_ideas": [
+      "A breeder-facing molecular diagnostic kit that assays ST5b-Bol026202 and MYB34-Bol017062 expression or linked DNA markers to rapidly screen cabbage breeding lines for ringspot-associated defense potential.",
+      "A cabbage and Brassica crop protection biostimulant or elicitor program designed to induce glucosinolate-mediated defense pathways before ringspot outbreaks, paired with agronomic recommendations for timing and dose.",
+      "A metabolite-plus-gene-expression screening service that profiles glucosinolate signatures and defense-gene activation in Brassica lines to accelerate breeding for disease resistance and differentiated phytochemical quality.",
+      "Licensable molecular markers, assays, or trait packages tied to glucosinolate-linked ringspot resistance for use in marker-assisted selection and possibly genomic selection pipelines."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:17:30.328697+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3045643637",
+    "title": "Leptosphaeria maculans Alters Glucosinolate Accumulation and Expression of Aliphatic and Indolic Glucosinolate Biosynthesis Genes in Blackleg Disease-Resistant and -Susceptible Cabbage Lines at the Seedling Stage",
+    "year": 2020,
+    "journal": "Frontiers in Plant Science",
+    "doi": "https://doi.org/10.3389/fpls.2020.01134",
+    "citations": 17,
+    "authors": [
+      "Arif Hasan Khan Robin",
+      "Rawnak Laila",
+      "Md. Abuyusuf",
+      "Jong‐In Park",
+      "Ill–Sup Nou"
+    ],
+    "keywords": [
+      "Leptosphaeria maculans",
+      "Glucosinolate",
+      "Blackleg",
+      "Seedling",
+      "Biology",
+      "Brassica",
+      "Inoculation",
+      "Pathogen",
+      "Microbiology",
+      "Botany",
+      "Horticulture"
+    ],
+    "summary": "This study examined how infection by the blackleg fungus Leptosphaeria maculans changes glucosinolate chemistry and glucosinolate-biosynthesis gene expression in resistant versus susceptible cabbage seedlings. Using four cabbage inbred lines and two fungal isolates, the authors found that specific aliphatic and indolic glucosinolates—especially methoxyglucobrassicin (MGBS), glucobrassicin (GBS), glucoiberin (GIB), glucoraphanin (GRA), and glucoiberverin (GIV)—and their associated pathway genes were differentially induced in resistant interactions, indicating biochemical markers and candidate targets for blackleg resistance breeding.",
+    "methodology": "Controlled plant pathology and molecular biology experiment at the seedling stage using four cabbage inbred lines (two blackleg-resistant: BN4098, BN4303; two susceptible: BN4059, BN4072) inoculated with two Leptosphaeria maculans isolates (03-02s and 00-100s). The study tracked temporal defense responses after inoculation, including disease scoring, glucosinolate profiling at multiple post-inoculation time points (notably 2 and 4 days after inoculation), and expression analysis of eight selected glucosinolate-biosynthesis-related candidate genes at early time points (notably 24 hours after inoculation), likely using qRT-PCR. Comparative analysis across host genotype × pathogen isolate interactions was used to link metabolite accumulation and gene expression with seedling resistance.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for disease scores, metabolite concentrations, and gene expression levels",
+        "Comparative analysis across genotype × isolate × time interactions",
+        "Pearson correlation analysis between glucosinolate accumulation and candidate gene expression",
+        "Principal component analysis (PCA) to separate resistant and susceptible lines based on multivariate traits",
+        "Likely analysis of variance (ANOVA) for treatment/genotype/isolate/time effects",
+        "Likely post-hoc mean separation tests for pairwise comparisons (e.g., Tukey's HSD or Duncan's multiple range test)",
+        "Likely fold-change/relative quantification analysis for qRT-PCR gene expression (e.g., 2^-ΔΔCt)"
+      ],
+      "software_tools": [
+        "R",
+        "SPSS",
+        "SAS",
+        "GraphPad Prism",
+        "Microsoft Excel",
+        "qPCR instrument software"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "FactoMineR",
+        "factoextra",
+        "corrplot",
+        "dplyr",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Principal component-based multivariate classification/exploration",
+        "Potential future supervised classifiers for resistance prediction from metabolite-gene signatures"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Seedling inoculation bioassay",
+        "Fungal isolate culture and inoculation",
+        "Glucosinolate extraction and quantification, likely HPLC",
+        "qRT-PCR for candidate gene expression",
+        "Plant disease phenotyping",
+        "Correlation of metabolite and transcript biomarkers"
+      ]
+    },
+    "findings": [
+      "Glucosinolate biosynthetic genes were generally induced within 24 hours after inoculation, followed by increased glucosinolate accumulation around 2 days after inoculation, showing a time-lagged defense response.",
+      "Seedling resistance was associated with increased accumulation of specific indolic and aliphatic glucosinolates, especially MGBS, GBS, GIB, GRA, and GIV, but the effective metabolite differed by cabbage line × fungal isolate interaction.",
+      "PCA clearly separated resistant lines (BN4098, BN4303) from susceptible lines (BN4059, BN4072), and Pearson correlations linked enhanced accumulation of defense-related glucosinolates with expression of specific biosynthetic genes such as GSL-OH-Bol033373 and CYP81F2-Bol026044 in certain resistant interactions."
+    ],
+    "research_gaps": [
+      "The work was limited to four inbred cabbage lines and two L. maculans isolates at the seedling stage, so the stability of these biomarkers across broader germplasm, environments, and adult-plant stages remains unknown.",
+      "The study established correlations between candidate gene expression, glucosinolate accumulation, and resistance, but did not functionally validate causality through gene knockout, overexpression, or genome editing.",
+      "Commercial relevance is not yet proven because no field trials, yield protection data, post-harvest quality assessment, or breeding deployment pipeline were included."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A molecular-metabolite screening kit for cabbage and other Brassica breeding programs that predicts blackleg seedling resistance by measuring expression of key glucosinolate pathway genes and targeted glucosinolate markers such as MGBS, GBS, GIB, and GRA.",
+        "target_customers": "Brassica seed companies, public breeding institutes, agricultural biotechnology labs, and plant disease diagnostic laboratories in major cabbage/canola producing regions.",
+        "revenue_model": "Per-sample testing fees, kit sales, annual laboratory service contracts, and licensing to breeding companies.",
+        "tech_stack_needed": "qPCR primer/probe sets, targeted HPLC or LC-MS assay panel, standardized inoculation protocol, cloud-based reporting dashboard, biomarker interpretation algorithm.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A blackleg-resistant cabbage hybrid development program using glucosinolate and gene-expression markers for marker-assisted parental selection and faster trait introgression.",
+        "target_customers": "Commercial vegetable seed companies, contract breeders, and large-scale cabbage producers seeking reduced fungicide use and more reliable seedling establishment.",
+        "revenue_model": "Seed sales, trait licensing, co-development agreements with seed companies, and royalty-based cultivar commercialization.",
+        "tech_stack_needed": "Breeding nursery infrastructure, controlled inoculation facility, biomarker assays, marker-assisted selection workflow, germplasm database.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized Brassica-pathogen phenotyping platform integrating disease scoring, glucosinolate profiling, and transcript biomarkers for screening resistance to Leptosphaeria maculans.",
+        "target_customers": "University plant science labs, government agricultural research centers, crop protection companies, and contract research organizations.",
+        "revenue_model": "Instrument/service bundle sales, fee-for-service screening, data analysis subscriptions, and training workshops.",
+        "tech_stack_needed": "Phenotyping SOPs, assay kits, image capture for lesions, data management software, statistical analysis templates, laboratory training modules.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A crop defense consulting package that helps Brassica breeders and growers design blackleg risk mitigation strategies using cultivar resistance profiling and biochemical defense diagnostics.",
+        "target_customers": "Brassica growers' cooperatives, seed developers, integrated pest management advisors, and agri-input firms.",
+        "revenue_model": "Consulting retainers, project fees, on-farm advisory contracts, and premium testing/report packages.",
+        "tech_stack_needed": "Diagnostic lab access, decision-support analytics, cultivar performance database, extension materials, pathogen isolate library.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Brassica seed companies breeding cabbage, canola, cauliflower, and related crops for blackleg-prone regions",
+      "Public agricultural research institutes and universities running disease resistance and functional genomics programs in Brassica",
+      "Large commercial vegetable growers and nursery operators needing disease-resilient seedlings and reduced fungicide dependence"
+    ],
+    "funding_opportunities": [
+      "USDA National Institute of Food and Agriculture (NIFA) Specialty Crop Research Initiative or AFRI plant health programs",
+      "Horizon Europe or European national agri-biotech calls focused on crop resilience and sustainable plant protection",
+      "Bill & Melinda Gates Foundation or BMGF-linked agri-development programs where Brassica resilience and smallholder seed systems are relevant"
+    ],
+    "research_to_product_pathway": "The clearest path is to convert the identified glucosinolate and gene-expression signatures into a breeder-facing diagnostic assay that screens seedlings for likely blackleg resistance before field deployment. Once validated across larger germplasm panels and environments, the assay can be bundled with resistant hybrid breeding and licensed to seed companies as a resistance-selection platform.",
+    "bangladesh_context": "Although the paper is on cabbage pathology rather than fisheries, it is relevant to Bangladesh because Brassica vegetables are important in peri-urban and smallholder agriculture, and disease-resilient seedlings can improve farm income and input efficiency. The direct fisheries relevance is low, but stronger horticulture productivity supports integrated agro-food systems that often co-exist with aquaculture in Bangladesh's mixed farming landscapes.",
+    "business_ideas": [
+      "A molecular-metabolite screening kit for cabbage and other Brassica breeding programs that predicts blackleg seedling resistance by measuring expression of key glucosinolate pathway genes and targeted glucosinolate markers such as MGBS, GBS, GIB, and GRA.",
+      "A blackleg-resistant cabbage hybrid development program using glucosinolate and gene-expression markers for marker-assisted parental selection and faster trait introgression.",
+      "A standardized Brassica-pathogen phenotyping platform integrating disease scoring, glucosinolate profiling, and transcript biomarkers for screening resistance to Leptosphaeria maculans.",
+      "A crop defense consulting package that helps Brassica breeders and growers design blackleg risk mitigation strategies using cultivar resistance profiling and biochemical defense diagnostics."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:18:07.280626+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4409556583",
+    "title": "Analysis of glucosinolate and phenylpropanoid contents in four different cultivars of radish sprouts",
+    "year": 2025,
+    "journal": "Journal of Aridland Agriculture",
+    "doi": "https://doi.org/10.25081/jaa.2025.v11.9552",
+    "citations": 2,
+    "authors": [
+      "Thanh Vu Thach",
+      "Nam Su Kim",
+      "Hyewon Seo",
+      "Minhwan Lee",
+      "Haejin Kwon",
+      "Md. Romij Uddin",
+      "Chanung Park",
+      "Sang Un Park"
+    ],
+    "keywords": [
+      "Glucosinolate",
+      "Phenylpropanoid",
+      "Cultivar",
+      "Biology",
+      "Botany",
+      "Brassicaceae",
+      "Horticulture",
+      "Agronomy",
+      "Brassica",
+      "Gene"
+    ],
+    "summary": "This study compared growth performance and nutraceutical phytochemicals in four radish sprout cultivars—white, yellow, red, and black—grown in soil pots and harvested at 10 days. The red cultivar consistently outperformed the others, showing the greatest shoot length, root length, fresh weight, total glucosinolate content, and high-value phenylpropanoids such as chlorogenic acid and benzoic acid, indicating strong potential for premium functional food and sprout production.",
+    "methodology": "Controlled pot-based comparative cultivar trial using four radish sprout cultivars (white, yellow, red, black) grown under the same cultivation conditions and evaluated at 10 days after sowing. Morphological growth traits including shoot length, root length, and fresh weight were measured, and phytochemical profiling was conducted to quantify 7 individual glucosinolates and 10 phenylpropanoid compounds on a dry-weight basis, likely using standard plant metabolite extraction followed by chromatographic analysis such as HPLC/UPLC for compound separation and quantification.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (means and likely standard deviations or standard errors)",
+        "One-way ANOVA for cultivar-wise comparison of growth and metabolite traits",
+        "Post hoc multiple comparison testing (likely Tukey's HSD or Duncan's multiple range test)",
+        "Quantitative compound profiling and total metabolite summation",
+        "Likely significance testing at p<0.05 for differences among cultivars"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "SAS",
+        "Excel",
+        "SigmaPlot"
+      ],
+      "r_packages": [
+        "stats",
+        "agricolae",
+        "ggplot2",
+        "dplyr",
+        "multcomp",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML explicitly used",
+        "Unsupervised clustering could be applied to metabolite fingerprints",
+        "Predictive cultivar ranking models could be developed from multivariate metabolomics data"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable in this study"
+      ],
+      "other_tech": [
+        "Plant phytochemical extraction",
+        "HPLC or UPLC metabolite quantification",
+        "Dry-weight normalization",
+        "Controlled sprout cultivation in soil pots"
+      ]
+    },
+    "findings": [
+      "The red radish sprout cultivar had the best agronomic performance, recording the highest shoot length (5.72 cm), root length (12.1 cm), and fresh weight (283.7 mg), while the black cultivar had the poorest growth.",
+      "Seven glucosinolates and ten phenylpropanoid compounds were detected in 10-day-old sprouts, with significant variation among cultivars; total glucosinolate content was highest in the red cultivar (87.00 μmol/g DW) and lowest in the yellow cultivar (60.78 μmol/g DW).",
+      "Glucoraphanin varied strongly among cultivars and was especially abundant in red and white sprouts, glucoraphasatin was consistently high across cultivars, and the red cultivar also contained the highest chlorogenic acid (56.34 μg/g DW) and benzoic acid (42.35 μg/g DW), whereas the white cultivar had the weakest phenylpropanoid profile."
+    ],
+    "research_gaps": [
+      "The abstract does not report replicate number, variance estimates, exact statistical outputs, or detailed analytical protocols, limiting reproducibility and confidence in effect size.",
+      "The study is limited to one harvest stage (10-day sprouts) and pot-soil conditions, so stability across environments, seasons, substrates, nutrient regimes, and commercial sprouting systems remains unknown.",
+      "No sensory, shelf-life, anti-nutritional, consumer acceptance, processing stability, or bioavailability testing was conducted, which is essential for translating high phytochemical content into marketable food products."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Premium high-glucosinolate red radish sprout seed and production kit for controlled-environment growers, health-food retailers, and functional vegetable producers, marketed for superior yield and nutraceutical density.",
+        "target_customers": "Urban hydroponic farms, greenhouse sprout producers, premium grocery chains, functional food brands, seed companies in South and Southeast Asia",
+        "revenue_model": "Seed sales, branded grow kits, B2B wholesale contracts, recurring supply agreements",
+        "tech_stack_needed": "Elite seed multiplication, cultivar purity testing, controlled sprouting protocols, packaging, QC metabolite testing via HPLC/rapid assay",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Ready-to-eat or minimally processed red radish sprout functional food line emphasizing glucoraphanin-, chlorogenic acid-, and glucoraphasatin-rich nutrition for wellness consumers.",
+        "target_customers": "Health-conscious urban consumers, supermarkets, salad brands, nutraceutical food companies, hospital and wellness meal providers",
+        "revenue_model": "Retail product sales, white-label manufacturing, premium branding margins",
+        "tech_stack_needed": "Cold-chain packaging, shelf-life optimization, food safety testing, branding, nutritional verification, HACCP-compliant processing",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Rapid phytochemical screening kit or service for breeders and sprout producers to classify radish batches by glucosinolate and phenylpropanoid quality grade.",
+        "target_customers": "Seed breeders, sprout farms, agricultural R&D labs, food quality assurance teams",
+        "revenue_model": "Per-test kit sales, lab testing fees, subscription-based QA service",
+        "tech_stack_needed": "Colorimetric/portable assay development, calibration against HPLC data, mobile reporting software, batch traceability",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Cultivar selection and nutraceutical crop development advisory service for protected cultivation businesses seeking high-value microgreens and sprouts.",
+        "target_customers": "Commercial greenhouse operators, agri-startups, contract growers, export-oriented vegetable producers",
+        "revenue_model": "Consulting fees, pilot trial contracts, annual technical support retainers",
+        "tech_stack_needed": "Agronomic SOPs, cultivar performance database, metabolite benchmarking, greenhouse production analytics",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License elite red-radish germplasm, metabolite-optimized breeding lines, or cultivar-specific cultivation protocols for functional sprout production.",
+        "target_customers": "Seed companies, plant breeders, indoor farming platforms, nutraceutical ingredient suppliers",
+        "revenue_model": "Licensing fees, royalties on seed sales, co-development agreements",
+        "tech_stack_needed": "Germplasm characterization, breeder seed systems, IP protection, performance validation across locations",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Protected-culture vegetable producers and sprout farms seeking fast-cycle, high-margin crops",
+      "Seed companies and plant breeders developing specialty Brassicaceae cultivars with nutraceutical positioning",
+      "Functional food, wellness, and fresh-cut salad brands targeting consumers interested in bioactive-rich vegetables"
+    ],
+    "funding_opportunities": [
+      "USDA Specialty Crop Research Initiative (SCRI) for cultivar improvement and specialty crop value chains",
+      "Horizon Europe Cluster 6 funding on sustainable food systems, plant bioactives, and healthy diets",
+      "Bill & Melinda Gates Foundation or BMGF-linked food systems innovation programs for nutrient-dense horticulture in LMIC contexts"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to validate the red cultivar across commercial sprouting environments, standardize cultivation and postharvest handling to preserve glucosinolate and phenylpropanoid levels, and launch a premium red radish sprout product or seed line with laboratory-backed nutraceutical claims. Parallel development of a rapid QC assay for glucosinolate-rich batches would strengthen premium pricing and B2B adoption.",
+    "bangladesh_context": "Although the paper is horticultural rather than fisheries-focused, Bangladesh has strong opportunity to integrate high-value radish sprout production into urban agri-food chains and controlled-environment farming that also supply hotels, supermarkets, and institutional buyers serving fish-based healthy diets. The strongest Bangladesh relevance is in nutrition-sensitive agriculture, import substitution of premium salad greens, and potential linkage with agro-processing and export-oriented fresh produce markets under food safety compliance frameworks.",
+    "business_ideas": [
+      "Premium high-glucosinolate red radish sprout seed and production kit for controlled-environment growers, health-food retailers, and functional vegetable producers, marketed for superior yield and nutraceutical density.",
+      "Ready-to-eat or minimally processed red radish sprout functional food line emphasizing glucoraphanin-, chlorogenic acid-, and glucoraphasatin-rich nutrition for wellness consumers.",
+      "Rapid phytochemical screening kit or service for breeders and sprout producers to classify radish batches by glucosinolate and phenylpropanoid quality grade.",
+      "Cultivar selection and nutraceutical crop development advisory service for protected cultivation businesses seeking high-value microgreens and sprouts.",
+      "License elite red-radish germplasm, metabolite-optimized breeding lines, or cultivar-specific cultivation protocols for functional sprout production."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:18:41.889851+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2610074258",
+    "title": "P2008 Lipopolysaccharide-induced gene expression of CD14 in TRIF pathway is epigenetically regulated by sulforaphane in porcine pulmonary alveolar macrophages",
+    "year": 2016,
+    "journal": "Journal of Animal Science",
+    "doi": "https://doi.org/10.2527/jas2016.94supplement441a",
+    "citations": 0,
+    "authors": [
+      "Qin Yang",
+      "Maren Pröll",
+      "D. S. Wondim",
+      "R. Zhang",
+      "Dawit Tesfaye",
+      "Huitao Fan",
+      "M. U. Cinar",
+      "C. Grosse-Brinkhaus",
+      "Ernst Tholen",
+      "Christian Looft",
+      "A. Islam",
+      "Michael Hölker",
+      "K. Schellander",
+      "Muhammad Jasim Uddin",
+      "Christiane Neuhoff"
+    ],
+    "keywords": [
+      "TRIF",
+      "CD14",
+      "Molecular biology",
+      "Tumor necrosis factor alpha",
+      "Biology",
+      "Signal transduction",
+      "Gene expression",
+      "DNA methylation",
+      "Cancer research",
+      "Chemistry",
+      "Innate immune system",
+      "Cell biology",
+      "Immunology",
+      "Gene",
+      "Toll-like receptor",
+      "Biochemistry",
+      "Immune system"
+    ],
+    "summary": "This in vitro study examined how lipopolysaccharide (LPS) activates CD14 and downstream TRIF-pathway inflammatory signaling in porcine pulmonary alveolar macrophages, and whether sulforaphane (SFN) can suppress that response through epigenetic regulation. The authors found that LPS increased CD14, TRIF-pathway genes, pro-inflammatory cytokines, NF-κB, and DNMT3a, while SFN dose-dependently reduced these responses and lowered CD14 gene-body methylation, suggesting an epigenetic anti-inflammatory mechanism relevant to swine respiratory health.",
+    "methodology": "Controlled laboratory cell-culture experiment using primary/isolated porcine pulmonary alveolar macrophages (PAMs) treated in vitro with LPS and varying doses of sulforaphane. Gene expression of CD14, TRIF-pathway components, cytokines, and DNA methyltransferases was quantified by qPCR; TNF-α and IL-1β protein levels were measured by ELISA; NF-κB protein was assessed by western blot; and CD14 promoter/gene-body methylation was evaluated by bisulfite sequencing across treatment groups and time points, with emphasis on a 12 h post-LPS response window.",
+    "statistical_analysis": {
+      "methods": [
+        "Dose-response analysis",
+        "Time-course analysis",
+        "Group mean comparison between control, LPS, and SFN+LPS treatments",
+        "Likely one-way ANOVA for multiple treatment groups",
+        "Likely two-way ANOVA for treatment-by-time effects",
+        "Post hoc multiple-comparison testing (e.g., Tukey or Bonferroni)",
+        "qPCR relative quantification using 2^-ΔΔCt or equivalent normalization",
+        "Correlation/association analysis between CD14 gene-body methylation and gene expression",
+        "Densitometric quantification of western blot bands",
+        "Descriptive statistics (mean ± SEM or SD)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "GraphPad Prism",
+        "Microsoft Excel",
+        "ImageJ"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "rstatix",
+        "multcomp",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; potentially applicable techniques include dose-response modeling and multivariate clustering of inflammatory gene-expression profiles"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Primary macrophage cell culture",
+        "LPS challenge assay",
+        "Sulforaphane treatment",
+        "qPCR",
+        "ELISA",
+        "Western blot",
+        "Bisulfite sequencing",
+        "DNA methylation profiling",
+        "Epigenetic enzyme expression analysis"
+      ]
+    },
+    "findings": [
+      "LPS at 5 µg/mL induced CD14 expression in porcine alveolar macrophages in a time-dependent manner, with a strong inflammatory response evident at 12 h, including increased TRIF, TRAF6, NF-κB, TRAF3, IRF7, TNF-α, IL-1β, IL-6, and IFN-β.",
+      "Sulforaphane suppressed LPS-induced inflammatory signaling in a dose-dependent fashion, reducing CD14 and TRIF-pathway gene expression as well as TNF-α, IL-1β, and NF-κB protein levels.",
+      "DNMT3a expression increased after LPS exposure and was reduced by SFN; CD14 gene-body methylation was positively associated with CD14 expression and was also inhibited by SFN, supporting an epigenetic mechanism for SFN-mediated anti-inflammatory activity."
+    ],
+    "research_gaps": [
+      "The work is limited to an in vitro PAM model and does not demonstrate whether SFN improves clinical respiratory outcomes, growth performance, or mortality in live pigs under farm conditions.",
+      "Mechanistic causality remains incomplete: DNMT3a and CD14 gene-body methylation are associated with expression changes, but direct perturbation experiments (e.g., DNMT3a knockdown/overexpression, methylation editing) were not reported.",
+      "The study does not address formulation, dosing route, bioavailability, feed stability, withdrawal considerations, or safety/effectiveness of SFN as a commercial swine health product under field-relevant pathogen and management conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a sulforaphane-based swine feed additive or nutraceutical premix aimed at reducing LPS-driven respiratory inflammation and improving resilience to bacterial endotoxin exposure in pig production systems.",
+        "target_customers": "Commercial pig farms, swine integrators, veterinary feed distributors, and animal nutrition companies in intensive pork-producing regions.",
+        "revenue_model": "B2B product sales through feed mills and veterinary distributors; recurring revenue via premix supply contracts and private-label partnerships.",
+        "tech_stack_needed": "Stable SFN formulation or precursor system, feed-compatible encapsulation, manufacturing QA/QC, biomarker validation assays for inflammatory response, and field-trial data platform.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Create a research-use or veterinary biomarker panel to measure CD14/TRIF-pathway activation, DNMT3a expression, and inflammatory cytokines as an early-warning assay for endotoxin-induced respiratory inflammation in pigs.",
+        "target_customers": "Veterinary diagnostic laboratories, swine health companies, academic animal-science labs, and large integrated pig producers with in-house health monitoring.",
+        "revenue_model": "Per-kit sales, lab service fees, and subscription contracts for routine herd biomarker monitoring.",
+        "tech_stack_needed": "qPCR primer/probe sets, ELISA reagents, sample preservation workflow, optional methylation assay module, cloud reporting dashboard for herd-level interpretation.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "License or commercialize an in vitro porcine macrophage screening platform for testing anti-inflammatory feed compounds, immunomodulators, and epigenetic modifiers against LPS/TRIF-pathway activation.",
+        "target_customers": "Animal health pharmaceutical companies, feed additive developers, contract research organizations, and university translational research programs.",
+        "revenue_model": "Contract screening fees, assay kit sales, and IP licensing for validated biomarker panels or screening protocols.",
+        "tech_stack_needed": "Standardized PAM assay SOPs, qPCR/ELISA panels, data analysis pipeline, compound screening workflow, and validated reference controls.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer translational R&D services to swine nutrition and animal-health firms for developing evidence-based anti-inflammatory functional feeds using epigenetic and immune biomarkers derived from this pathway.",
+        "target_customers": "Feed additive companies, premix manufacturers, veterinary biotech startups, and pork integrators seeking antibiotic-reduction strategies.",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and milestone-based product development support.",
+        "tech_stack_needed": "Experimental design expertise, biomarker assay capability, statistical analysis workflow, literature/IP landscaping tools, and field-trial network access.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Large commercial swine producers and pork integrators managing respiratory disease and inflammation-related productivity losses",
+      "Animal nutrition and feed additive manufacturers developing functional premixes, phytogenic additives, or antibiotic-alternative products for pigs",
+      "Veterinary diagnostics labs and animal-health R&D teams seeking biomarkers and screening tools for innate immune and inflammatory responses"
+    ],
+    "funding_opportunities": [
+      "USDA National Institute of Food and Agriculture (NIFA) Animal Health and Disease Research Program",
+      "European Commission Horizon Europe calls on sustainable livestock health, antimicrobial reduction, and feed innovation",
+      "Bill & Melinda Gates Foundation or Livestock-focused development programs for resilient animal health tools in low- and middle-income countries"
+    ],
+    "research_to_product_pathway": "The most direct path is to translate SFN’s anti-inflammatory effect into a feed-grade swine nutraceutical, then validate efficacy in challenge trials measuring respiratory performance, cytokines, and CD14/TRIF biomarkers before scaling through feed-manufacturer partnerships. In parallel, the biomarker panel itself can be productized as a companion diagnostic/research assay to support adoption and claims substantiation.",
+    "bangladesh_context": "Although the paper is on pigs rather than fish, the core idea—using phytochemical immunomodulators and epigenetic biomarkers to reduce inflammation without relying solely on antibiotics—has translational relevance for Bangladesh’s livestock and aquaculture feed-additive markets. Bangladesh could benefit from low-cost locally adapted functional feed supplements and diagnostic screening services as regulators and producers increasingly focus on biosecurity, antimicrobial stewardship, and productivity under high pathogen pressure.",
+    "business_ideas": [
+      "Develop a sulforaphane-based swine feed additive or nutraceutical premix aimed at reducing LPS-driven respiratory inflammation and improving resilience to bacterial endotoxin exposure in pig production systems.",
+      "Create a research-use or veterinary biomarker panel to measure CD14/TRIF-pathway activation, DNMT3a expression, and inflammatory cytokines as an early-warning assay for endotoxin-induced respiratory inflammation in pigs.",
+      "License or commercialize an in vitro porcine macrophage screening platform for testing anti-inflammatory feed compounds, immunomodulators, and epigenetic modifiers against LPS/TRIF-pathway activation.",
+      "Offer translational R&D services to swine nutrition and animal-health firms for developing evidence-based anti-inflammatory functional feeds using epigenetic and immune biomarkers derived from this pathway."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:19:17.728556+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3208112010",
+    "title": "Sulforaphane Epigenetically Regulates Innate Immune Responses of Porcine Monocyte-Derived Dendritic Cells Induced with Lipopolysaccharide",
+    "year": 2015,
+    "journal": "Murdoch Research Repository (Murdoch University)",
+    "doi": "https://doi.org/10.60692/jhg0a-yj041",
+    "citations": 0,
+    "authors": [
+      "Xueqi Qu",
+      "Maren Pröll",
+      "Christine von Neuhoff",
+      "R. Zhang",
+      "Mehmet Ulaş Çınar",
+      "Md. Munir Hossain",
+      "Dawit Tesfaye",
+      "Christine Große‐Brinkhaus",
+      "Dessie Salilew‐Wondim",
+      "Ernst Tholen",
+      "Christian Looft",
+      "Michael Hölker",
+      "K. Schellander",
+      "Muhammad Jasim Uddin"
+    ],
+    "keywords": [
+      "Innate immune system",
+      "Lipopolysaccharide",
+      "Sulforaphane",
+      "Cell biology",
+      "Immune system",
+      "Chemistry",
+      "Monocyte",
+      "Biology",
+      "Immunology",
+      "Biochemistry"
+    ],
+    "summary": "This study investigated whether sulforaphane (SFN), a naturally occurring histone deacetylase inhibitor, can epigenetically modulate inflammatory responses in porcine monocyte-derived dendritic cells exposed to lipopolysaccharide (LPS). The researchers found that SFN reduced HDAC activity, altered expression of HDAC and DNA methyltransferase genes, suppressed dendritic cell maturation and pro-inflammatory cytokine secretion, and protected cells from LPS-induced apoptosis, indicating potential as an immune-modulating feed additive or veterinary anti-inflammatory agent.",
+    "methodology": "Controlled in vitro cell biology and immunology study using porcine monocyte-derived dendritic cells (moDCs). Cells were differentiated from porcine monocytes, pre-treated with sulforaphane, stimulated with lipopolysaccharide, and then assessed for epigenetic enzyme activity and gene expression (HDAC family genes, DNMT genes, TLR4/MD2, NF-kappaB/TBP-related responses, IRF6, TGF-beta1), dendritic cell maturation markers (CD40, CD80, CD86), phagocytic function, apoptosis, and cytokine production/secretion (including TNF-alpha and IL-1beta). Likely methods include cell culture, chemical treatment assays, quantitative PCR for transcriptional profiling, global HDAC activity assays, flow cytometry or immunostaining for surface markers and phagocytosis, apoptosis assays, and ELISA or similar immunoassays for cytokine quantification.",
+    "statistical_analysis": {
+      "methods": [
+        "descriptive statistics (mean ± SD or SEM)",
+        "group comparisons between untreated, LPS-treated, SFN-treated, and SFN+LPS-treated cells",
+        "one-way ANOVA",
+        "two-way ANOVA for treatment interaction effects",
+        "post hoc multiple comparison testing (e.g. Tukey or Bonferroni)",
+        "Student's t-test for pairwise comparisons",
+        "relative gene expression quantification using comparative Ct (2^-DeltaDeltaCt) method",
+        "normalization to housekeeping genes",
+        "enzyme activity quantification",
+        "flow cytometry percentage/mean fluorescence intensity analysis",
+        "dose-response or time-course comparison if multiple SFN/LPS conditions were tested"
+      ],
+      "software_tools": [
+        "GraphPad Prism",
+        "SPSS",
+        "Microsoft Excel",
+        "FlowJo",
+        "qPCR instrument software"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "multcomp",
+        "emmeans",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "none reported",
+        "future applicable: cytokine-response classification modeling",
+        "future applicable: multivariate clustering of immune phenotypes",
+        "future applicable: predictive screening of epigenetic immunomodulators"
+      ],
+      "gis_remote_sensing": [
+        "not applicable"
+      ],
+      "other_tech": [
+        "primary porcine immune cell culture",
+        "monocyte-to-dendritic-cell differentiation assay",
+        "LPS immune stimulation assay",
+        "qPCR gene expression profiling",
+        "global HDAC activity assay",
+        "DNMT-related transcription analysis",
+        "flow cytometry for CD40/CD80/CD86",
+        "phagocytosis assay",
+        "apoptosis assay",
+        "ELISA or cytokine immunoassay",
+        "epigenetic modulation using sulforaphane"
+      ]
+    },
+    "findings": [
+      "Sulforaphane inhibited LPS-induced expression of HDAC6, HDAC10, and DNMT3a while increasing DNMT1 expression, showing that SFN reshapes epigenetic regulatory pathways in porcine moDCs.",
+      "SFN reduced global HDAC activity and suppressed dendritic cell maturation by down-regulating CD40, CD80, and CD86, while simultaneously increasing phagocytic activity, indicating a shift toward a less inflammatory and more antigen-capturing phenotype.",
+      "SFN modulated TLR4/MD2 and downstream NF-kappaB/TBP-related signaling, reduced secretion of pro-inflammatory cytokines TNF-alpha and IL-1beta, and protected against LPS-induced apoptosis by suppressing IRF6 and TGF-beta1-related responses."
+    ],
+    "research_gaps": [
+      "The work is limited to in vitro porcine monocyte-derived dendritic cells, so efficacy, dosing, and safety in live pigs under real infection or endotoxin challenge conditions remain unvalidated.",
+      "The abstract does not establish whether the observed immune modulation improves disease resistance, reduces production losses, or creates unwanted immunosuppression in agricultural settings.",
+      "Mechanistic resolution is incomplete: direct molecular targets of SFN, persistence/reversibility of epigenetic changes, optimal delivery route, and translational relevance to other livestock or aquaculture species were not determined."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A sulforaphane-based veterinary feed additive or premix for pigs designed to reduce excessive innate inflammatory responses during bacterial endotoxin exposure, transport stress, and early-life immune dysregulation.",
+        "target_customers": "Commercial pig farms, swine integrators, premix manufacturers, and veterinary nutrition companies in Asia and Europe",
+        "revenue_model": "B2B product sales through feed additive distributors, licensing to animal nutrition companies, and bulk premix supply contracts",
+        "tech_stack_needed": "SFN stabilization and microencapsulation technology, feed-compatible formulation, shelf-life testing, GMP manufacturing, biomarker validation assays, farm trial analytics",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "An in vitro immunomodulation screening kit using porcine monocyte-derived dendritic cells and LPS challenge to evaluate anti-inflammatory, epigenetic, or adjuvant compounds for livestock health R&D.",
+        "target_customers": "Animal health pharmaceutical companies, feed additive developers, veterinary schools, and contract research organizations",
+        "revenue_model": "Kit sales, assay service fees, and custom screening contracts",
+        "tech_stack_needed": "Standardized porcine cell isolation protocol, assay reagents, HDAC activity readouts, qPCR panels, cytokine ELISA panels, flow cytometry SOPs",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A multiplex immune biomarker panel for livestock inflammation monitoring based on TNF-alpha, IL-1beta, CD80/CD86, and epigenetic-response markers to assess endotoxin-driven immune stress and response to nutritional interventions.",
+        "target_customers": "Veterinary diagnostic labs, large pig producers, animal health consultants, and feed trial operators",
+        "revenue_model": "Per-test consumable sales, laboratory service contracts, and subscription-based herd monitoring packages",
+        "tech_stack_needed": "Multiplex immunoassay platform, qPCR marker panel, sample prep workflow, cloud reporting dashboard, validation datasets from farm trials",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License SFN-based immunomodulatory formulations or use claims for veterinary anti-inflammatory applications in pigs and potentially other food animals.",
+        "target_customers": "Animal health companies, feed additive manufacturers, nutraceutical firms, and veterinary biologics developers",
+        "revenue_model": "Upfront licensing fees, milestone payments, and royalties on product sales",
+        "tech_stack_needed": "Patent landscaping, formulation IP, efficacy dossiers, regulatory data packages, species-specific validation studies",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Large commercial swine producers seeking non-antibiotic tools to manage inflammation, improve resilience, and reduce losses from bacterial stressors",
+      "Animal nutrition and feed additive companies developing phytochemical, epigenetic, or functional immunomodulatory products for pigs",
+      "Veterinary pharmaceutical companies and CROs needing porcine immune-cell assay platforms for screening anti-inflammatory or adjuvant compounds"
+    ],
+    "funding_opportunities": [
+      "European Commission Horizon Europe calls on sustainable livestock health, antimicrobial reduction, and feed innovation",
+      "USDA National Institute of Food and Agriculture (NIFA) programs in animal health and production systems",
+      "Bill & Melinda Gates Foundation or livestock productivity initiatives where immune-modulating feed solutions intersect with low-antibiotic animal agriculture in LMICs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to develop a stabilized SFN feed additive for swine, then validate it through dose-response cell assays, controlled pig challenge studies, and commercial farm trials measuring inflammatory biomarkers, growth performance, and antibiotic-use reduction. In parallel, the underlying moDC assay can be productized as a screening platform for animal health companies, generating earlier revenue while the feed additive moves through regulatory and field validation.",
+    "bangladesh_context": "Bangladesh's main livestock focus is poultry and cattle, but the core concept is still relevant for developing plant-derived immunomodulatory feed additives and inflammation biomarker tools for intensive animal production where antibiotic reduction is increasingly important. The mechanistic insights may also be adapted to aquaculture species if similar innate immune epigenetic pathways are validated, creating opportunities for fish and shrimp health products under Bangladesh's growing aquaculture sector.",
+    "business_ideas": [
+      "A sulforaphane-based veterinary feed additive or premix for pigs designed to reduce excessive innate inflammatory responses during bacterial endotoxin exposure, transport stress, and early-life immune dysregulation.",
+      "An in vitro immunomodulation screening kit using porcine monocyte-derived dendritic cells and LPS challenge to evaluate anti-inflammatory, epigenetic, or adjuvant compounds for livestock health R&D.",
+      "A multiplex immune biomarker panel for livestock inflammation monitoring based on TNF-alpha, IL-1beta, CD80/CD86, and epigenetic-response markers to assess endotoxin-driven immune stress and response to nutritional interventions.",
+      "License SFN-based immunomodulatory formulations or use claims for veterinary anti-inflammatory applications in pigs and potentially other food animals."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:20:00.520393+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2106912497",
+    "title": "Allyl isothiocyanate (AITC) induces stomatal closure in <i>Arabidopsis</i>",
+    "year": 2011,
+    "journal": "Plant Cell & Environment",
+    "doi": "https://doi.org/10.1111/j.1365-3040.2011.02385.x",
+    "citations": 109,
+    "authors": [
+      "Md. Atiqur Rahman Khokon",
+      "M. Sarwar Jahan",
+      "Taniya Rahman",
+      "Mohammad Anowar Hossain",
+      "Daichi Muroyama",
+      "Ikuko Minami",
+      "Shintaro Munemasa",
+      "Izumi C. Mori",
+      "Yoshimasa Nakamura",
+      "Yoshiyuki Murata"
+    ],
+    "keywords": [
+      "Abscisic acid",
+      "Allyl isothiocyanate",
+      "Methyl jasmonate",
+      "Arabidopsis",
+      "Myrosinase",
+      "Glucosinolate",
+      "Reactive oxygen species",
+      "Chemistry",
+      "Isothiocyanate",
+      "Mutant",
+      "Botany",
+      "Biology",
+      "Biochemistry",
+      "Gene",
+      "Brassica"
+    ],
+    "summary": "This research demonstrates that exogenously applied allyl isothiocyanate (AITC) induces stomatal closure in Arabidopsis by stimulating the production of reactive oxygen species (ROS) and nitric oxide (NO), and elevating cytosolic Ca2+. The study found that this AITC-induced stomatal closure requires methyl jasmonate (MeJA) priming but not abscisic acid (ABA) priming, suggesting a potential mechanism for crucifer plants to reduce water loss and prevent fungal invasion.",
+    "methodology": "The research employed laboratory experiments using the model plant Arabidopsis. It involved exogenous application of allyl isothiocyanate (AITC) and subsequent observation of stomatal closure. The study utilized chemical inhibitors (NADPH oxidase inhibitor, glutathione monoethyl ester) and specific Arabidopsis mutants (ABA-deficient mutant aba2-2, MeJA-deficient mutant aos) to elucidate the underlying biochemical pathways and genetic requirements.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Exogenously applied allyl isothiocyanate (AITC) induces stomatal closure in Arabidopsis.",
+      "AITC-induced stomatal closure is mediated by the production of reactive oxygen species (ROS) and nitric oxide (NO), and an elevation of cytosolic Ca2+.",
+      "An inhibitor of NADPH oxidase partially inhibited AITC-induced stomatal closures.",
+      "Glutathione monoethyl ester (GSHmee) completely inhibited AITC-induced stomatal closures.",
+      "AITC-induced stomatal closure and ROS production required methyl jasmonate (MeJA) priming but not abscisic acid (ABA) priming.",
+      "Crucifer plants may produce ITCs to induce stomatal closure, thereby suppressing water loss and preventing fungal invasion through stomata."
+    ],
+    "research_gaps": [
+      "Further investigation is needed to fully elucidate the precise molecular mechanisms by which AITC triggers ROS/NO production and Ca2+ elevation leading to stomatal closure.",
+      "The study was conducted in a laboratory setting with Arabidopsis; field trials are required to validate the efficacy of AITC in inducing stomatal closure and its impact on water loss and pathogen resistance in diverse crop species under real-world conditions.",
+      "Research is needed to explore the potential for genetic engineering or breeding strategies to enhance endogenous ITC production or sensitivity in crops for improved drought and disease resistance."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop an AITC-based foliar spray or soil amendment for crop protection and water management. This product could help farmers reduce water usage by inducing temporary stomatal closure during drought stress and enhance plant resistance against fungal pathogens.",
+        "target_customers": "Crop farmers (e.g., vegetable, fruit, grain farmers), horticulturalists, commercial nurseries, agricultural input suppliers.",
+        "revenue_model": "Product sale (per-liter/kilogram basis), subscription for large-scale agricultural operations.",
+        "tech_stack_needed": "Chemical formulation expertise, plant physiology knowledge, field testing infrastructure, regulatory approval processes for agricultural chemicals.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License the intellectual property related to AITC's mechanism of action for stomatal closure and pathogen resistance to large agrochemical companies. This would allow them to integrate AITC or its derivatives into their existing product lines or develop new formulations.",
+        "target_customers": "Multinational agrochemical corporations, agricultural biotechnology companies, plant breeding companies.",
+        "revenue_model": "Licensing fees, royalties on product sales.",
+        "tech_stack_needed": "Patent attorneys, business development expertise, strong scientific validation data.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop and market AITC and related isothiocyanates as research reagents for plant physiologists and molecular biologists studying stomatal regulation, plant defense mechanisms, and stress responses. This would include purified AITC, specific inhibitors, and mutant lines.",
+        "target_customers": "Academic research institutions, university labs, plant science departments, biotechnology R&D labs.",
+        "revenue_model": "Product sale (per-unit basis), bulk orders for research consortia.",
+        "tech_stack_needed": "Chemical synthesis and purification capabilities, quality control, distribution network for research chemicals.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Crop Farmers: Seeking solutions for drought mitigation, reduced irrigation costs, and enhanced natural resistance to fungal diseases in their crops.",
+      "Agrochemical Companies: Interested in novel active ingredients for pesticides, fungicides, and plant growth regulators to expand their product portfolios.",
+      "Plant Breeders & Seed Companies: Looking for genetic traits or chemical treatments that can improve crop resilience to environmental stresses and pathogens.",
+      "Academic Researchers & Biotechnology R&D: Requiring specific chemical compounds and tools to study plant physiological processes and stress responses."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising pathway involves developing AITC-based agricultural inputs (e.g., foliar sprays) that can induce temporary stomatal closure to conserve water during drought periods and enhance plant resistance to fungal pathogens, followed by rigorous field testing and regulatory approval.",
+    "bangladesh_context": "Given Bangladesh's vulnerability to climate change, including increasing drought frequency and intensity, and the prevalence of fungal diseases in its agricultural sector, AITC-based solutions could offer a sustainable approach to enhance crop resilience and food security. This research provides a foundational understanding for developing products that could help Bangladeshi farmers manage water resources more efficiently and reduce crop losses due to pathogens.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-13T09:21:02.216550+00:00"
+  }
+]

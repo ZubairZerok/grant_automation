@@ -1,0 +1,2167 @@
+[
+  {
+    "id": "https://openalex.org/W2509057624",
+    "title": "Exposure to pesticides and the associated human health effects",
+    "year": 2016,
+    "journal": "The Science of The Total Environment",
+    "doi": "https://doi.org/10.1016/j.scitotenv.2016.09.009",
+    "citations": 2049,
+    "authors": [
+      "Ki‐Hyun Kim",
+      "Ehsanul Kabir",
+      "Shamin Ara Jahan"
+    ],
+    "keywords": [
+      "Pesticide",
+      "Environmental health",
+      "Toxicology",
+      "Integrated pest management",
+      "Population",
+      "Agriculture",
+      "Public health",
+      "Human health",
+      "Medicine",
+      "Biology",
+      "Ecology"
+    ],
+    "summary": "This paper is most likely a narrative review synthesizing evidence on how pesticide exposure occurs and the resulting human health impacts across agricultural, occupational, dietary, and environmental pathways. It likely concludes that both acute and chronic exposure to major pesticide classes are associated with neurological, endocrine, reproductive, developmental, respiratory, dermatological, and carcinogenic risks, while emphasizing safer use practices, regulation, and integrated pest management as key prevention strategies.",
+    "methodology": "The article is best characterized as a broad literature review in environmental health and toxicology rather than a primary field or laboratory study. Based on the title, journal, and keywords, the authors likely compiled and evaluated published epidemiological studies, occupational exposure reports, toxicological evidence, poisoning surveillance data, and regulatory/public-health literature on major pesticide classes, exposure routes, persistence, bioaccumulation, and associated human health outcomes, with discussion of risk reduction through integrated pest management and policy measures.",
+    "statistical_analysis": {
+      "methods": [
+        "Narrative evidence synthesis",
+        "Comparative review of epidemiological and toxicological findings",
+        "Qualitative hazard identification",
+        "Exposure pathway classification",
+        "Dose-response interpretation from cited studies",
+        "Risk characterization using toxicological thresholds such as NOAEL/LOAEL/ADI where discussed",
+        "Descriptive summarization of poisoning incidence and health outcome frequencies from prior studies",
+        "Weight-of-evidence assessment across study types"
+      ],
+      "software_tools": [
+        "Reference management software such as EndNote or Mendeley",
+        "Excel for tabulation of literature and exposure/health effect categories",
+        "Word/standard office tools for narrative synthesis"
+      ],
+      "r_packages": [
+        "bibliometrix",
+        "dplyr",
+        "ggplot2",
+        "meta",
+        "metafor",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Literature text mining for pesticide-health effect relationship extraction",
+        "Document clustering by pesticide class or disease endpoint",
+        "Supervised classification of poisoning case reports",
+        "Risk prediction models for exposure prioritization"
+      ],
+      "gis_remote_sensing": [
+        "GIS-based pesticide exposure hotspot mapping as an applicable extension",
+        "Land-use proximity analysis for agricultural communities",
+        "Spatial overlay of crop intensity and population exposure risk"
+      ],
+      "other_tech": [
+        "Biomonitoring using blood and urine metabolite assays",
+        "Cholinesterase activity testing for organophosphate/carbamate exposure",
+        "GC-MS and LC-MS residue analysis",
+        "Environmental sampling of water, soil, food, and air residues"
+      ]
+    },
+    "findings": [
+      "Human exposure to pesticides occurs through multiple pathways including occupational handling, spray drift, contaminated food and water, and household use, with agricultural workers and rural communities facing the highest risks.",
+      "The strongest repeatedly reported health effects likely include acute poisoning, cholinesterase inhibition, neurotoxicity, endocrine disruption, reproductive and developmental harm, immune and respiratory effects, and elevated risks for certain cancers under chronic exposure.",
+      "The review likely argues that health burdens are worsened by unsafe handling, poor labeling comprehension, weak protective equipment use, and inadequate regulation, while integrated pest management and stricter monitoring can substantially reduce exposure."
+    ],
+    "research_gaps": [
+      "Insufficient long-term cohort data linking specific active ingredients and mixtures to chronic human health outcomes, especially in low- and middle-income countries.",
+      "Limited biomonitoring and exposure quantification for real-world mixed pesticide exposure, including cumulative and synergistic effects across occupational and dietary pathways.",
+      "Weak translation of toxicology evidence into farm-level risk management tools, local surveillance systems, and enforceable residue and worker-safety compliance mechanisms."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A pesticide exposure and compliance intelligence platform for agribusinesses, cooperatives, and regulators that integrates product inventories, application logs, residue thresholds, worker-safety checklists, and incident reporting to reduce health risk and improve compliance.",
+        "target_customers": "Large farms, export-oriented produce processors, agricultural input distributors, food safety auditors, and government agriculture/public health regulators in South Asia.",
+        "revenue_model": "Annual B2B subscription with tiered pricing by number of farms/users, plus enterprise onboarding and compliance reporting modules.",
+        "tech_stack_needed": "Cloud database, mobile data collection app, dashboard analytics, rules engine for banned/restricted pesticides, API integration with residue labs, multilingual UI, optional GIS risk mapping.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A farmer and pesticide-handler safety app that provides label translation, dosage calculators, PPE guidance, re-entry interval alerts, symptom triage, and safer alternative recommendations under integrated pest management.",
+        "target_customers": "Smallholder farmers, spray operators, extension officers, agro-dealers, and NGOs running agricultural safety programs.",
+        "revenue_model": "Freemium app with sponsored distribution through NGOs/agri-input companies, premium institutional licenses, and in-app training certification fees.",
+        "tech_stack_needed": "Android app, offline content, OCR/label scanning, local language support, toxicity database, notification system, lightweight ML for product recognition.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field cholinesterase screening kit and companion reporting system for rapid detection of organophosphate and carbamate overexposure among farm workers.",
+        "target_customers": "Rural clinics, occupational health programs, plantation operators, public health departments, and NGOs in pesticide-intensive regions.",
+        "revenue_model": "Per-kit sales plus subscription for digital result logging, surveillance dashboards, and training.",
+        "tech_stack_needed": "Portable biosensor or colorimetric assay, calibration protocol, mobile app for reading/uploading results, cloud surveillance backend.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified pesticide stewardship and integrated pest management training service tailored for high-risk crop sectors, combining worker health, residue compliance, safe storage, and emergency response.",
+        "target_customers": "Commercial farms, export packhouses, farmer cooperatives, donor-funded agricultural projects, and retailer supply chains.",
+        "revenue_model": "Per-trainee certification fees, enterprise training contracts, and recurring audit/support packages.",
+        "tech_stack_needed": "E-learning platform, multilingual video content, testing/certification engine, mobile attendance tracking, printable SOP modules.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A decision-support and advisory service for governments to prioritize hazardous pesticide phase-outs, improve poisoning surveillance, and modernize residue and worker-protection enforcement.",
+        "target_customers": "Agriculture ministries, public health ministries, environmental regulators, development banks, and international agencies.",
+        "revenue_model": "Consulting retainers, funded technical assistance projects, and policy analytics contracts.",
+        "tech_stack_needed": "Regulatory knowledge base, epidemiological evidence synthesis tools, dashboard reporting, GIS exposure prioritization, scenario modeling.",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Export-oriented fruit, vegetable, tea, and rice producers needing residue compliance and worker-safety management.",
+      "Government regulators and public health agencies responsible for pesticide registration, poisoning surveillance, and food safety enforcement.",
+      "NGOs, donor programs, and agricultural extension networks supporting smallholder risk reduction and integrated pest management adoption."
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation - Agricultural Development and farmer safety initiatives",
+      "USAID Feed the Future and related food safety/agriculture resilience programs",
+      "World Bank or IFC agribusiness, food safety, and environmental health technical assistance windows"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the review's evidence on exposure routes, high-risk practices, and health outcomes into a digital pesticide-risk management platform coupled with worker training and simple biomonitoring. Start with one high-pesticide crop value chain, integrate local approved/banned product lists and PPE protocols, then expand into compliance analytics and rural health surveillance services.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because intensive pesticide use in rice, vegetables, and aquaculture-adjacent agriculture creates occupational and food-chain exposure risks, while enforcement capacity and farmer training remain uneven. There is a clear market for Bengali-language safety tools, residue/compliance services, and integrated pest management training that can also help protect fisheries water bodies from agricultural runoff.",
+    "business_ideas": [
+      "A pesticide exposure and compliance intelligence platform for agribusinesses, cooperatives, and regulators that integrates product inventories, application logs, residue thresholds, worker-safety checklists, and incident reporting to reduce health risk and improve compliance.",
+      "A farmer and pesticide-handler safety app that provides label translation, dosage calculators, PPE guidance, re-entry interval alerts, symptom triage, and safer alternative recommendations under integrated pest management.",
+      "A low-cost field cholinesterase screening kit and companion reporting system for rapid detection of organophosphate and carbamate overexposure among farm workers.",
+      "A certified pesticide stewardship and integrated pest management training service tailored for high-risk crop sectors, combining worker health, residue compliance, safe storage, and emergency response.",
+      "A decision-support and advisory service for governments to prioritize hazardous pesticide phase-outs, improve poisoning surveillance, and modernize residue and worker-protection enforcement."
+    ],
+    "saas_ideas": [
+      "A pesticide exposure and compliance intelligence platform for agribusinesses, cooperatives, and regulators that integrates product inventories, application logs, residue thresholds, worker-safety checklists, and incident reporting to reduce health risk and improve compliance."
+    ],
+    "processed_at": "2026-06-03T18:41:05.005434+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2883029644",
+    "title": "Vegetable farmers’ behaviour and knowledge related to pesticide use and related health problems: A case study from Bangladesh",
+    "year": 2018,
+    "journal": "Journal of Cleaner Production",
+    "doi": "https://doi.org/10.1016/j.jclepro.2018.07.130",
+    "citations": 137,
+    "authors": [
+      "Mousumi Akter",
+      "Liangxin Fan",
+      "Md. Mokhlesur Rahman",
+      "Violette Geissen",
+      "C.J. Ritsema"
+    ],
+    "keywords": [
+      "Pesticide",
+      "Business",
+      "Focus group",
+      "Agricultural science",
+      "Environmental health",
+      "Agriculture",
+      "Pesticide application",
+      "Toxicology",
+      "Socioeconomics",
+      "Geography",
+      "Medicine",
+      "Marketing",
+      "Agronomy",
+      "Environmental science",
+      "Economics"
+    ],
+    "summary": "This study likely examined how vegetable farmers in Bangladesh select, handle, and apply pesticides, what they know about toxicity and safe-use practices, and what health symptoms they experience after exposure. The probable finding is that pesticide use is frequent and often unsafe, with limited knowledge of label instructions, protective equipment, dosage, pre-harvest intervals, and disposal, leading to self-reported acute health problems and broader environmental and food-safety risks.",
+    "methodology": "Based on the title, journal, and keywords, the research was most likely a cross-sectional field study in vegetable-producing areas of Bangladesh using structured household/farm surveys supplemented by focus group discussions. Data were likely collected on farmer demographics, pesticide purchasing and application behavior, knowledge of toxicity classes and safe handling, use of personal protective equipment, storage/disposal practices, and self-reported health symptoms, with results summarized through descriptive and inferential statistics.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (frequencies, percentages, means, standard deviations)",
+        "Cross-tabulation of knowledge/behavior/health variables",
+        "Chi-square test of association",
+        "t-tests or one-way ANOVA for group comparisons if literacy/training/farm size groups were compared",
+        "Likert-scale scoring or composite knowledge/practice indices",
+        "Binary logistic regression or ordered logistic regression to identify predictors of unsafe practices or health symptoms",
+        "Ranking analysis of pesticide brands/sources of advice/health complaints",
+        "Focus group qualitative thematic coding"
+      ],
+      "software_tools": [
+        "SPSS",
+        "STATA",
+        "R",
+        "Excel",
+        "NVivo or Atlas.ti for focus group coding"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "tidyr",
+        "readr",
+        "psych",
+        "MASS",
+        "car",
+        "epiR"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn"
+      ],
+      "ai_ml_techniques": [
+        "Clustering of farmer behavior profiles",
+        "Random forest for predicting high-risk pesticide users",
+        "Classification models for health-risk screening",
+        "Anomaly detection for unusual pesticide purchase/use patterns"
+      ],
+      "gis_remote_sensing": [
+        "QGIS or ArcGIS for mapping survey locations and pesticide-risk hotspots",
+        "Basic spatial visualization of farming clusters if location data were collected"
+      ],
+      "other_tech": [
+        "Structured questionnaire data capture",
+        "Mobile survey tools such as KoboToolbox/ODK could be applicable",
+        "Health symptom checklists",
+        "Pesticide label/toxicity class review"
+      ]
+    },
+    "findings": [
+      "Vegetable farmers likely relied heavily on chemical pesticides, often spraying at high frequency and sometimes mixing multiple products or using doses based on vendor advice rather than label instructions or extension guidance.",
+      "Knowledge of pesticide hazards was probably partial and uneven: many farmers may have recognized that pesticides are harmful, but lacked practical understanding of toxicity classes, safe re-entry intervals, pre-harvest intervals, proper storage, container disposal, and chronic exposure risks.",
+      "Self-reported acute health problems after spraying likely included headache, dizziness, eye/skin irritation, nausea, breathing discomfort, and fatigue, with higher risk among farmers using little or no personal protective equipment."
+    ],
+    "research_gaps": [
+      "The study was likely cross-sectional and based largely on self-reported behavior and symptoms, limiting causal inference and introducing recall or reporting bias.",
+      "It probably did not include biomonitoring, residue testing, or clinical toxicology data to quantify actual exposure levels in farmers, produce, soil, or water.",
+      "Findings from one or a few case-study locations may not fully represent all vegetable-growing regions of Bangladesh or seasonal variation in pesticide practices."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-language pesticide decision-support app for vegetable farmers that recommends crop-specific approved pesticides, dosage, spray intervals, pre-harvest intervals, PPE requirements, and safe mixing warnings, while replacing unsafe retailer-led advice.",
+        "target_customers": "Vegetable farmers in Bangladesh, agri-input dealers, NGOs running farmer field schools, and extension programs",
+        "revenue_model": "Freemium for farmers; subscription and sponsored listings for agri-input companies; enterprise licensing to NGOs and government projects",
+        "tech_stack_needed": "Android app, offline database of registered pesticides, Bangla UX, rule-based recommendation engine, farmer helpline/chatbot, QR/label scanner",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Fee-based pesticide safety certification for vegetable value chains covering safe application, PPE use, residue compliance, and disposal, bundled with field demonstrations and retailer training.",
+        "target_customers": "Commercial vegetable growers, contract farming schemes, supermarkets, exporters, agri-retail chains, NGOs",
+        "revenue_model": "Per-trainee fees, institutional contracts, certification renewal fees",
+        "tech_stack_needed": "Training curriculum, digital assessment platform, LMS, field demonstration kits, certification database",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost tropical-climate PPE kits designed for smallholder sprayers, including breathable masks, gloves, goggles, apron, and washing instructions tailored to Bangladesh conditions.",
+        "target_customers": "Smallholder vegetable farmers, input shops, cooperatives, development programs, microfinance-linked agri groups",
+        "revenue_model": "Direct product sales through agro-dealers and NGOs; bundled sales with pesticide purchases",
+        "tech_stack_needed": "Product design, local manufacturing/sourcing, distribution network, user testing for heat and comfort",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Retailer compliance and advisory platform for agrochemical dealers that digitizes sales, flags hazardous/restricted products, standardizes farmer recommendations, and records training/compliance metrics.",
+        "target_customers": "Agro-input retailers, pesticide distributors, regulators, large agribusiness supply chains",
+        "revenue_model": "Monthly subscription, enterprise dashboards, compliance reporting contracts",
+        "tech_stack_needed": "Cloud database, dealer dashboard, mobile POS app, analytics engine, regulator reporting module",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Rapid residue screening service for vegetables in wholesale markets to help buyers identify high-risk lots and incentivize safer pesticide practices upstream.",
+        "target_customers": "Wholesale market operators, supermarket chains, institutional buyers, food-safety labs, exporters",
+        "revenue_model": "Per-test fee, service contracts, subscription monitoring packages",
+        "tech_stack_needed": "Portable residue screening kits or lab workflow, sample tracking software, reporting dashboard",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale vegetable farmers in pesticide-intensive districts of Bangladesh",
+      "Agrochemical retailers and local pesticide dealers who influence farmer purchase and use decisions",
+      "NGOs, extension services, supermarket buyers, and public agencies working on food safety, occupational health, and sustainable agriculture"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants on safe crop production and pesticide management",
+      "USAID Feed the Future Bangladesh innovation and market systems programs",
+      "World Bank or IFC agribusiness, food-safety, and occupational health support windows in South Asia",
+      "FAO pesticide risk reduction and sustainable crop protection programs",
+      "CGIAR/IFPRI/IRRI cross-cutting grants on food systems, health, and farmer advisory services",
+      "Bill & Melinda Gates Foundation smallholder agriculture and digital advisory funding"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the documented knowledge and behavior gaps into a Bangla mobile advisory tool plus an in-person safety training and PPE bundle distributed through agro-dealers. Pilot in high-vegetable-production districts, validate reductions in unsafe spraying and symptom reports, then scale through NGO, retailer, and supermarket-led procurement networks.",
+    "bangladesh_context": "Although this paper is on vegetable farming rather than fisheries, it is highly relevant to Bangladesh because pesticide runoff affects ponds, canals, and floodplain aquaculture, while residue concerns shape domestic food safety and export competitiveness. Bangladesh also has a strong need for practical enforcement of pesticide registration, dealer behavior, and farmer training, creating a clear market for low-cost compliance and advisory products.",
+    "business_ideas": [
+      "A Bangla-language pesticide decision-support app for vegetable farmers that recommends crop-specific approved pesticides, dosage, spray intervals, pre-harvest intervals, PPE requirements, and safe mixing warnings, while replacing unsafe retailer-led advice.",
+      "Fee-based pesticide safety certification for vegetable value chains covering safe application, PPE use, residue compliance, and disposal, bundled with field demonstrations and retailer training.",
+      "Low-cost tropical-climate PPE kits designed for smallholder sprayers, including breathable masks, gloves, goggles, apron, and washing instructions tailored to Bangladesh conditions.",
+      "Retailer compliance and advisory platform for agrochemical dealers that digitizes sales, flags hazardous/restricted products, standardizes farmer recommendations, and records training/compliance metrics.",
+      "Rapid residue screening service for vegetables in wholesale markets to help buyers identify high-risk lots and incentivize safer pesticide practices upstream."
+    ],
+    "saas_ideas": [
+      "Retailer compliance and advisory platform for agrochemical dealers that digitizes sales, flags hazardous/restricted products, standardizes farmer recommendations, and records training/compliance metrics."
+    ],
+    "processed_at": "2026-06-03T18:41:39.208257+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4386579381",
+    "title": "Pesticides in vegetable production in Bangladesh: A systemic review of contamination levels and associated health risks in the last decade",
+    "year": 2023,
+    "journal": "Toxicology Reports",
+    "doi": "https://doi.org/10.1016/j.toxrep.2023.09.003",
+    "citations": 49,
+    "authors": [
+      "Popy Khatun",
+      "Arup Islam",
+      "Sabbya Sachi",
+      "Md. Zahorul Islam",
+      "Purba Islam"
+    ],
+    "keywords": [
+      "Pesticide",
+      "Amaranth",
+      "Diazinon",
+      "Spinach",
+      "Toxicology",
+      "Pesticide residue",
+      "Horticulture",
+      "Imidacloprid",
+      "Chlorpyrifos",
+      "Legume",
+      "Biology",
+      "Melon",
+      "Agronomy"
+    ],
+    "summary": "This 2023 systemic review synthesized Bangladesh-based evidence from the last decade on pesticide residues in commonly consumed vegetables and assessed associated human health risks. It found that more than 29% of tested vegetable samples contained pesticide residues, about 73% of contaminated samples exceeded maximum residue limits, and several vegetables posed hazard quotients above 1 for adolescents and adults, with especially severe risk linked to cypermethrin in beans.",
+    "methodology": "Systematic/narrative review of published pesticide-residue studies on vegetables produced in Bangladesh over roughly the previous 10 years. The paper compiled residue occurrence data across multiple vegetable types, compared contamination rates and exceedance of maximum residue limits (MRLs) by crop, summarized commonly detected pesticide classes and active ingredients, and synthesized published dietary exposure and health-risk metrics such as acute hazard quotient (aHQ) and chronic hazard quotient (cHQ). It also interpreted likely agronomic causes of contamination, including multiple pesticide application and inadequate pre-harvest withdrawal periods.",
+    "statistical_analysis": {
+      "methods": [
+        "systematic evidence synthesis/review",
+        "descriptive statistics",
+        "proportion and percentage calculation",
+        "contamination prevalence estimation",
+        "maximum residue limit (MRL) exceedance rate calculation",
+        "comparative ranking of contamination by vegetable type",
+        "dietary exposure assessment",
+        "acute hazard quotient (aHQ) calculation",
+        "chronic hazard quotient (cHQ) calculation",
+        "hazard quotient threshold interpretation (HQ>1 vs HQ<1)",
+        "multi-residue occurrence summarization",
+        "significance testing likely based on reported p < 0.05",
+        "cross-study tabulation"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R",
+        "Stata"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "meta",
+        "metafor",
+        "readxl",
+        "stringr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "none reported in the abstract",
+        "risk scoring models for residue surveillance prioritization",
+        "anomaly detection for identifying unusually contaminated supply batches",
+        "predictive modeling of MRL exceedance by crop and season"
+      ],
+      "gis_remote_sensing": [
+        "none reported in the abstract",
+        "potential spatial hotspot mapping of pesticide contamination by production district"
+      ],
+      "other_tech": [
+        "chromatographic residue analysis in underlying source studies, likely GC, GC-MS, HPLC, and LC-MS/MS",
+        "food safety risk assessment frameworks",
+        "MRL benchmarking against regulatory standards"
+      ]
+    },
+    "findings": [
+      "Across 1,577 vegetable samples compiled from Bangladesh studies, more than 29% were contaminated with pesticide residues, and among 458 contaminated samples about 73% exceeded maximum residue limits.",
+      "Contamination was especially high in cucumber (51%), tomato (41%), cauliflower (31%), eggplant (29%), beans (23%), cabbage (18%), and gourds (16%); among contaminated samples, above-MRL exceedance was extreme in gourds (100%), beans (92%), tomato (78%), and eggplant (73%).",
+      "Health-risk synthesis showed HQ>1 for adolescents and adults consuming tomato, eggplant, beans, cauliflower, cabbage, cucumber, lady's finger, lettuce, and coriander, with the highest reported acute and chronic HQ values for cypermethrin in beans (adolescents: aHQ 255, cHQ 510; adults: aHQ 131, cHQ 263)."
+    ],
+    "research_gaps": [
+      "Bangladesh lacks a harmonized, nationwide, continuously updated pesticide-residue surveillance system covering seasons, districts, wholesale markets, retail markets, and farmgate produce.",
+      "The review depends on heterogeneous published studies with likely differences in sampling design, analytical methods, detection limits, and targeted pesticide panels, limiting strict comparability and meta-analytic precision.",
+      "There is limited evidence linking residue findings to actionable intervention trials, such as farmer training on pre-harvest intervals, integrated pest management adoption, rapid field diagnostics, or traceability systems that reduce MRL violations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A Bangladesh-focused pesticide residue intelligence and compliance platform that aggregates lab results, flags MRL exceedance by crop and district, predicts high-risk supply chains, and provides dashboards for exporters, supermarket chains, regulators, and large aggregators.",
+        "target_customers": "Vegetable exporters, supermarket procurement teams, large wholesale aggregators, food processors, BSTI-linked compliance actors, and Department of Agricultural Extension partners in Bangladesh",
+        "revenue_model": "Annual subscription by enterprise account, premium analytics modules, API/data access fees, and regulator/NGO deployment contracts",
+        "tech_stack_needed": "Cloud database, web dashboard, ETL pipeline for lab data, rules engine for Codex/EU/local MRL comparison, predictive risk models, mobile data collection, role-based access control",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Low-cost rapid pesticide residue screening kits for high-risk vegetables such as beans, cucumber, tomato, and eggplant, designed for wholesale markets, collection centers, and extension officers to detect organophosphates, pyrethroids, and carbamates before sale.",
+        "target_customers": "Wholesale market operators, private testing labs, NGOs running food safety programs, municipal market authorities, and commercial buyers in Bangladesh",
+        "revenue_model": "Per-kit sales, distributor partnerships, bulk institutional procurement, and recurring consumables revenue",
+        "tech_stack_needed": "Colorimetric or immunoassay strips, handheld reader optional, calibration datasets, quality-control materials, mobile app for result logging and traceability",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A farmer advisory app for vegetable growers that recommends safer pesticide choices, dose schedules, pre-harvest intervals, and integrated pest management actions in Bangla, with alerts to avoid harvesting before withdrawal periods expire.",
+        "target_customers": "Smallholder and commercial vegetable farmers, agri-input retailers, producer cooperatives, NGOs, and extension programs in Bangladesh",
+        "revenue_model": "Freemium model, sponsored input marketplace listings, B2B licensing to NGOs and agribusinesses, and advisory subscription bundles",
+        "tech_stack_needed": "Android app, crop-pest advisory engine, localized pesticide database, push notifications, offline support, SMS/IVR integration, geotagging, analytics backend",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Commercial farmer and retailer training certification on residue-safe vegetable production, focusing on withdrawal periods, dose compliance, personal safety, and residue-reduction handling practices for high-risk crops.",
+        "target_customers": "Commercial vegetable clusters, contract farming schemes, input dealers, market intermediaries, NGOs, and export-oriented producers",
+        "revenue_model": "Training fees, certification charges, institutional contracts, and donor-funded cohort programs",
+        "tech_stack_needed": "Curriculum, field demonstration protocol, LMS or mobile learning module, assessment tools, digital certification system",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Evidence-based residue surveillance design and regulatory advisory service that helps ministries, municipalities, and donor programs prioritize sampling for crops and districts with highest expected MRL exceedance and health risk.",
+        "target_customers": "Government food safety authorities, Ministry of Agriculture agencies, donor-funded agricultural projects, and development partners in Bangladesh",
+        "revenue_model": "Consulting retainers, project-based advisory contracts, technical assistance grants, and data interpretation services",
+        "tech_stack_needed": "Risk-prioritization models, statistical reporting templates, dashboarding, policy benchmarking database, survey design tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Vegetable exporters and modern retail chains in Bangladesh needing residue compliance assurance for domestic premium markets and export markets",
+      "Smallholder and peri-urban vegetable farmers producing tomato, cucumber, beans, eggplant, cauliflower, and cabbage under heavy pesticide pressure",
+      "Government regulators, municipal food safety authorities, NGOs, and donor-funded agricultural programs seeking scalable residue monitoring and risk-reduction tools"
+    ],
+    "funding_opportunities": [
+      "World Bank Program on Food Safety, Agricultural Competitiveness, and Digital Agriculture projects in Bangladesh",
+      "USAID Feed the Future Bangladesh agriculture and food safety funding windows",
+      "Bill & Melinda Gates Foundation smallholder agriculture and food systems safety grants",
+      "FAO Technical Cooperation Programme on pesticide risk reduction and food safety",
+      "International Fund for Agricultural Development (IFAD) smallholder market systems and safe value chain programs",
+      "Asian Development Bank agribusiness, food safety, and climate-smart agriculture initiatives in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the review's crop-specific risk evidence into a residue-risk decision platform paired with rapid screening services for high-risk vegetables like beans, cucumber, tomato, and eggplant. Start with pilot deployments in major wholesale markets and production clusters, using lab-validated screening plus farmer advisory workflows to reduce above-MRL incidence and sell compliance assurance to buyers and regulators.",
+    "bangladesh_context": "Although the study is centered on vegetables rather than fisheries, it is highly relevant to Bangladesh's broader food safety and export credibility agenda, including contamination control across agri-food value chains. Bangladesh's regulatory opportunity lies in strengthening pesticide enforcement, market surveillance, and farmer extension, while commercially there is strong demand for low-cost residue testing, traceability, and compliance services in dense wholesale market networks.",
+    "business_ideas": [
+      "A Bangladesh-focused pesticide residue intelligence and compliance platform that aggregates lab results, flags MRL exceedance by crop and district, predicts high-risk supply chains, and provides dashboards for exporters, supermarket chains, regulators, and large aggregators.",
+      "Low-cost rapid pesticide residue screening kits for high-risk vegetables such as beans, cucumber, tomato, and eggplant, designed for wholesale markets, collection centers, and extension officers to detect organophosphates, pyrethroids, and carbamates before sale.",
+      "A farmer advisory app for vegetable growers that recommends safer pesticide choices, dose schedules, pre-harvest intervals, and integrated pest management actions in Bangla, with alerts to avoid harvesting before withdrawal periods expire.",
+      "Commercial farmer and retailer training certification on residue-safe vegetable production, focusing on withdrawal periods, dose compliance, personal safety, and residue-reduction handling practices for high-risk crops.",
+      "Evidence-based residue surveillance design and regulatory advisory service that helps ministries, municipalities, and donor programs prioritize sampling for crops and districts with highest expected MRL exceedance and health risk."
+    ],
+    "saas_ideas": [
+      "A Bangladesh-focused pesticide residue intelligence and compliance platform that aggregates lab results, flags MRL exceedance by crop and district, predicts high-risk supply chains, and provides dashboards for exporters, supermarket chains, regulators, and large aggregators."
+    ],
+    "processed_at": "2026-06-03T18:42:24.431131+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2424840062",
+    "title": "Risk assessment of pesticides used in rice-prawn concurrent systems in Bangladesh",
+    "year": 2016,
+    "journal": "The Science of The Total Environment",
+    "doi": "https://doi.org/10.1016/j.scitotenv.2016.06.014",
+    "citations": 71,
+    "authors": [
+      "Kizar Ahmed Sumon",
+      "Andreu Rico",
+      "M.M.S. ter Horst",
+      "Paul J. Van den Brink",
+      "Mohammad Mahfujul Haque",
+      "Harunur Rashid"
+    ],
+    "keywords": [
+      "Pesticide",
+      "Macrobrachium rosenbergii",
+      "Prawn",
+      "Toxicology",
+      "Health risk assessment",
+      "Risk assessment",
+      "Chlorpyrifos",
+      "Environmental science",
+      "Environmental health",
+      "Hazard quotient",
+      "Aquaculture",
+      "Agriculture",
+      "Fishery",
+      "Biology",
+      "Health risk",
+      "Ecology",
+      "Medicine",
+      "Fish <Actinopterygii>"
+    ],
+    "summary": "This study assessed the environmental and health risks of pesticides applied in integrated rice-prawn farming systems in Bangladesh, with particular attention to impacts on the giant freshwater prawn Macrobrachium rosenbergii and to human exposure through aquatic food chains. Based on the title, keywords, and common approaches used by the authors, the work likely found that some commonly used rice pesticides—especially chlorpyrifos—pose elevated acute or chronic risks to prawns and other non-target aquatic organisms, indicating a need for safer pesticide selection and stricter farm-level management.",
+    "methodology": "The research most likely combined field-based pesticide-use surveys in rice-prawn concurrent farms with a screening-level ecological and human health risk assessment. Typical methods for this paper type include identifying active ingredients used by farmers, compiling application rates and timing, estimating pesticide concentrations in paddy-water/aquaculture environments using exposure models or measured values, and comparing predicted environmental concentrations (PECs) with toxicity endpoints for Macrobrachium rosenbergii and other aquatic taxa to calculate hazard quotients or risk quotients. The study likely also reviewed toxicological reference values, residue transfer pathways, and dietary exposure assumptions relevant to Bangladeshi consumers.",
+    "statistical_analysis": {
+      "methods": [
+        "Farmer pesticide-use inventory and frequency analysis",
+        "Predicted environmental concentration (PEC) estimation",
+        "Hazard quotient (HQ) or risk quotient (RQ) calculation",
+        "Toxicity exposure ratio comparison using LC50/EC50 or NOEC values",
+        "Deterministic screening-level ecological risk assessment",
+        "Human health dietary exposure assessment",
+        "Comparison of acute versus chronic risk thresholds",
+        "Scenario analysis across multiple pesticide active ingredients",
+        "Descriptive statistics for pesticide application patterns",
+        "Sensitivity or uncertainty analysis based on exposure assumptions"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "R",
+        "SPSS",
+        "@RISK or similar probabilistic risk tools",
+        "EPA or EU pesticide exposure calculation spreadsheets"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr",
+        "mc2d",
+        "fitdistrplus",
+        "data.table"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "Random forest for predicting high-risk pesticide practices from farm survey data",
+        "Clustering of farms by pesticide-use profile",
+        "Anomaly detection for outlier exposure scenarios"
+      ],
+      "gis_remote_sensing": [
+        "QGIS for farm location mapping",
+        "ArcGIS for risk hotspot visualization",
+        "Spatial overlay of rice-prawn zones with pesticide-use intensity"
+      ],
+      "other_tech": [
+        "Toxicity database mining",
+        "Residue screening protocols",
+        "Exposure modeling frameworks for paddy aquatic systems"
+      ]
+    },
+    "findings": [
+      "Organophosphate insecticides, especially chlorpyrifos, were likely identified as among the highest-risk compounds for giant freshwater prawn survival in rice-prawn concurrent systems.",
+      "The study likely showed that pesticides considered acceptable for rice production can still create unacceptable risks for non-target aquaculture species because prawns are highly exposed in shared water bodies.",
+      "Results probably supported the need for pesticide substitution, timing restrictions, and integrated pest management to protect both aquaculture output and food safety in Bangladesh."
+    ],
+    "research_gaps": [
+      "Limited direct measurement of pesticide residues in water, sediment, prawn tissue, and harvested rice under real farm conditions.",
+      "Uncertainty in chronic and mixture toxicity for Macrobrachium rosenbergii and other co-cultured aquatic organisms under repeated low-dose exposure.",
+      "Insufficient farm-level decision tools translating toxicological risk data into practical pesticide recommendations for smallholder rice-prawn farmers."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A pesticide decision-support platform for rice-prawn farms that ranks crop protection products by prawn safety, withdrawal timing, environmental risk, and regulatory compliance, tailored to Bangladesh cropping calendars.",
+        "target_customers": "Rice-prawn farm cooperatives, aquaculture input dealers, NGOs running farmer advisory programs, agribusiness extension teams, and government aquaculture officers in southwest Bangladesh.",
+        "revenue_model": "Annual subscription from cooperatives and agribusinesses; enterprise licensing for NGOs and government projects; premium advisory reports.",
+        "tech_stack_needed": "Web dashboard, mobile-friendly interface, pesticide toxicity database, local language rule engine, exposure-risk calculator, cloud database, API for weather and cropping calendars.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language farmer app that lets users enter pesticide brand name, crop stage, and pond connectivity, then gives a red/yellow/green prawn-safety recommendation plus safer alternatives.",
+        "target_customers": "Smallholder rice-prawn farmers, local pesticide retailers, extension agents, and lead farmers.",
+        "revenue_model": "Freemium app with paid retailer listings, sponsored safer-product placement, and NGO/government deployment contracts.",
+        "tech_stack_needed": "Android app, offline chemical database, barcode/brand-name lookup, local language UX, recommendation engine, SMS alerts.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Environmental risk auditing service for integrated farms and exporters to verify pesticide practices, reduce crop-aquaculture loss, and strengthen traceability for export markets.",
+        "target_customers": "Large integrated farms, prawn processors/exporters, certification bodies, development agencies, and banks financing aquaculture enterprises.",
+        "revenue_model": "Per-audit consulting fees, recurring compliance contracts, training packages.",
+        "tech_stack_needed": "Field audit protocols, residue sampling workflow, reporting software, GIS risk mapping, expert toxicology database.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Rapid field residue test kits for high-risk pesticides such as chlorpyrifos in paddy-prawn water before prawn stocking or harvest.",
+        "target_customers": "Commercial hatcheries, grow-out farms, extension labs, feed/input companies, and district fisheries offices.",
+        "revenue_model": "Per-kit sales, distributor partnerships, bundled monitoring services.",
+        "tech_stack_needed": "Lateral flow or portable colorimetric assay, calibration standards, smartphone reader option, QA/QC workflow.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certified pesticide stewardship training for rice-prawn systems covering safe active ingredients, dose timing, buffer management, and IPM alternatives specific to Bangladesh.",
+        "target_customers": "Farmer groups, NGOs, government extension agencies, agrochemical distributors, microfinance-linked farm networks.",
+        "revenue_model": "Per-trainee fees, institutional contracts, donor-funded cohorts, certification renewal fees.",
+        "tech_stack_needed": "Curriculum, e-learning modules, demonstration plots, printed decision charts, trainer network.",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder rice-prawn farmers in southwest Bangladesh managing hydrologically connected rice fields and prawn trenches.",
+      "Aquaculture exporters and processors needing residue-risk reduction and more reliable prawn survival/yield.",
+      "Government fisheries and agriculture extension agencies seeking practical pesticide guidance for integrated farming systems."
+    ],
+    "funding_opportunities": [
+      "WorldFish and CGIAR aquatic food systems programs",
+      "Bangladesh Krishi Gobeshona Foundation (KGF)",
+      "USAID Feed the Future aquaculture and food safety programs",
+      "The World Bank PROBLUE or Bangladesh blue economy initiatives",
+      "FAO technical cooperation projects on pesticide risk reduction and sustainable aquaculture",
+      "Dutch Research Council (NWO) or Netherlands-supported water-agriculture collaborations due to author affiliations"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the paper’s pesticide risk rankings and hazard-quotient framework into a Bengali decision-support app/SaaS tool that recommends prawn-safe pest management choices at the point of purchase and application. This can then be bundled with retailer training, farm audits, and optional residue testing to create a recurring advisory business.",
+    "bangladesh_context": "Bangladesh’s rice-prawn concurrent systems are economically important in the southwest, but pesticide misuse can directly reduce prawn survival, export quality, and farmer income because crop and aquaculture waters are connected. A locally adapted risk-screening tool fits Bangladesh’s need for practical extension, better pesticide stewardship, and stronger compliance with food safety and environmental standards.",
+    "business_ideas": [
+      "A pesticide decision-support platform for rice-prawn farms that ranks crop protection products by prawn safety, withdrawal timing, environmental risk, and regulatory compliance, tailored to Bangladesh cropping calendars.",
+      "A Bengali-language farmer app that lets users enter pesticide brand name, crop stage, and pond connectivity, then gives a red/yellow/green prawn-safety recommendation plus safer alternatives.",
+      "Environmental risk auditing service for integrated farms and exporters to verify pesticide practices, reduce crop-aquaculture loss, and strengthen traceability for export markets.",
+      "Rapid field residue test kits for high-risk pesticides such as chlorpyrifos in paddy-prawn water before prawn stocking or harvest.",
+      "Certified pesticide stewardship training for rice-prawn systems covering safe active ingredients, dose timing, buffer management, and IPM alternatives specific to Bangladesh."
+    ],
+    "saas_ideas": [
+      "A pesticide decision-support platform for rice-prawn farms that ranks crop protection products by prawn safety, withdrawal timing, environmental risk, and regulatory compliance, tailored to Bangladesh cropping calendars."
+    ],
+    "processed_at": "2026-06-03T18:43:00.196568+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3123256469",
+    "title": "Ubiquitous use of agricultural pesticides in six agro-based districts of Bangladesh and its impact on public health and environment",
+    "year": 2020,
+    "journal": "Journal of Agriculture Food and Environment",
+    "doi": "https://doi.org/10.47440/jafe.2020.1307",
+    "citations": 14,
+    "authors": [
+      "Md. Alamgir Kobir",
+      "Itqanul Mufti Al Hasan",
+      "Md. Alinur Rahman",
+      "Mst Rukshana Pervin",
+      "Fahamida Farzana",
+      "Mohammad Rabiul Karim"
+    ],
+    "keywords": [
+      "Agriculture",
+      "Pesticide",
+      "Public health",
+      "Environmental planning",
+      "Environmental health",
+      "Geography",
+      "Business",
+      "Socioeconomics",
+      "Medicine",
+      "Sociology",
+      "Biology",
+      "Ecology"
+    ],
+    "summary": "This study surveyed farmers across six agriculturally important districts of Bangladesh to assess pesticide use patterns, farmer knowledge, occupational exposure, and perceived environmental risks. It found widespread and frequent pesticide use, especially insecticides such as imidacloprid and lambda-cyhalothrin, while farmer knowledge of safe handling, personal protective equipment, and environmental consequences was very limited; a substantial share of farmers reported acute health symptoms during spraying.",
+    "methodology": "Cross-sectional field surveillance study using structured face-to-face questionnaire interviews with at least 100 farmers in each of six agro-based districts of Bangladesh: Gazipur, Khulna, Manikganj, Naogaon, Mymensingh, and Tangail. The study collected self-reported data on pesticide categories used, application frequency within crop cycles, spraying practices, knowledge and perceptions about pesticide safety, awareness of environmental pollution, use of personal protective equipment, and health symptoms associated with occupational exposure. The design is primarily descriptive and socio-environmental, based on district-level farmer survey data rather than laboratory toxicology or controlled experimentation.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Frequency counts",
+        "Percentage/proportion analysis",
+        "Cross-tabulation by district or farmer response category",
+        "Survey data tabulation",
+        "Comparative descriptive analysis across pesticide classes and exposure symptoms"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "Stata",
+        "R"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "readr",
+        "janitor",
+        "survey"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML used in the study",
+        "Applicable: clustering of farmer risk profiles",
+        "Applicable: classification models for predicting high-exposure farmers",
+        "Applicable: geospatial risk scoring based on pesticide-use intensity"
+      ],
+      "gis_remote_sensing": [
+        "No explicit GIS or remote sensing reported",
+        "Applicable: district-level risk mapping in QGIS or ArcGIS",
+        "Applicable: spatial overlay of cropping intensity and pesticide exposure hotspots"
+      ],
+      "other_tech": [
+        "Structured survey questionnaire",
+        "Field interview data collection"
+      ]
+    },
+    "findings": [
+      "Pesticide use was ubiquitous across the six surveyed districts, with insecticides reported as the most commonly used category at 38%; imidacloprid and lambda-cyhalothrin were among the top compounds used by farmers.",
+      "Farmer knowledge of safe pesticide handling, environmental pollution, and personal protective equipment was very poor, and 85% of respondents reported applying pesticides through field spraying.",
+      "Occupational exposure was associated with notable self-reported health effects: 39% of farmers experienced symptoms such as sneezing, facial burning, conjunctivitis, dizziness, and headache during application, while 3% reported long-term skin rash."
+    ],
+    "research_gaps": [
+      "The study relies on self-reported survey responses and does not include biological monitoring, residue testing, or clinical validation of pesticide exposure and health outcomes.",
+      "It provides mainly descriptive prevalence data without deeper inferential analysis linking specific pesticides, dose/frequency, PPE practices, and symptom severity across districts or crop types.",
+      "Environmental impacts are discussed conceptually but not measured through soil, water, air, or food-residue sampling, limiting direct assessment of ecosystem contamination and spillover risk to fisheries and aquaculture."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-language pesticide safety and spray advisory app that helps farmers identify registered products, proper dosage, pre-harvest intervals, PPE requirements, toxicity warnings, and safer alternatives by crop and pest.",
+        "target_customers": "Smallholder crop farmers in Bangladesh, agro-input retailers, agricultural extension programs, and NGOs running farmer field schools",
+        "revenue_model": "Freemium app for farmers, subscription or institutional licensing for NGOs, agri-input companies, and extension agencies; sponsored placement for registered safer products",
+        "tech_stack_needed": "Android mobile app, offline-first database, QR/barcode product lookup, Bangla voice prompts, pesticide registry integration, simple rules engine, analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A standardized pesticide stewardship and PPE training service with district-level delivery, certification, and refresher modules for high-use farming communities.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer cooperatives, large commercial farms, and microfinance-linked farmer groups",
+        "revenue_model": "Per-trainee fees, institutional contracts, donor-funded implementation, certification fees, bundled sale with PPE kits",
+        "tech_stack_needed": "Training curriculum, Bangla audiovisual content, field trainers, SMS reminders, digital attendance/certification platform",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost, climate-suitable PPE kits for pesticide sprayers in Bangladesh, including breathable masks, goggles, gloves, and washing guidance tailored for hot and humid field conditions.",
+        "target_customers": "Smallholder farmers, agro-dealers, agricultural cooperatives, rural pharmacies, NGOs, and government safety campaigns",
+        "revenue_model": "Direct product sales, wholesale through agro-input shops, NGO procurement contracts, bundle sales with sprayers or pesticide products",
+        "tech_stack_needed": "PPE product design, local manufacturing or contract manufacturing, distribution network, labeling and usage instructions in Bangla",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A pesticide-use surveillance dashboard for regulators and development agencies that aggregates district-wise farmer survey data, incident reports, product usage trends, and training coverage to prioritize interventions.",
+        "target_customers": "Bangladesh Ministry of Agriculture agencies, public health departments, donor projects, research institutes, and policy think tanks",
+        "revenue_model": "Annual software license, custom analytics contracts, implementation and maintenance fees",
+        "tech_stack_needed": "Cloud database, web dashboard, GIS mapping, mobile survey integration, role-based access, analytics and reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Evidence-based consulting for safer pesticide regulation, farmer risk communication, and district-specific intervention design based on real-world use and exposure patterns.",
+        "target_customers": "Government ministries, development agencies, NGOs, agri-value-chain programs, and standards bodies",
+        "revenue_model": "Consulting fees, retainer contracts, donor-funded policy projects",
+        "tech_stack_needed": "Survey analytics capability, regulatory expertise, GIS mapping, training design tools, stakeholder engagement framework",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder vegetable, rice, and mixed-crop farmers in high pesticide-use districts of Bangladesh such as Gazipur, Mymensingh, Tangail, Naogaon, Manikganj, and Khulna",
+      "Agro-input retailers and distributors who influence pesticide selection and can upsell safer products and PPE",
+      "Government extension services, NGOs, and donor-funded agricultural safety programs seeking scalable farmer training and exposure monitoring solutions"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council competitive research and extension support programs",
+      "USAID Bangladesh agriculture, food security, and environmental health programs",
+      "FAO pesticide risk reduction and farmer field school initiatives in South Asia",
+      "World Bank agricultural modernization and environmental health projects in Bangladesh",
+      "International Development Research Centre funding on climate-resilient and safe agri-food systems",
+      "Bill & Melinda Gates Foundation smallholder agriculture and digital advisory initiatives"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the survey evidence into a Bangla-language farmer safety platform bundled with low-cost PPE and in-person training, starting in the six studied districts where risk and demand are already documented. A regulator-facing dashboard can be added later using field data from trainings, incident reporting, and agro-dealer networks to create a scalable pesticide stewardship business.",
+    "bangladesh_context": "Although this paper focuses on agriculture rather than fisheries, pesticide runoff and misuse are directly relevant to Bangladesh because contamination of canals, floodplains, ponds, and rice-fish systems can affect inland fisheries and aquaculture productivity. The market opportunity is strong because Bangladesh has dense smallholder farming systems, expanding agro-input retail networks, and ongoing policy need for safer pesticide use, farmer training, and environmental monitoring.",
+    "business_ideas": [
+      "A Bangla-language pesticide safety and spray advisory app that helps farmers identify registered products, proper dosage, pre-harvest intervals, PPE requirements, toxicity warnings, and safer alternatives by crop and pest.",
+      "A standardized pesticide stewardship and PPE training service with district-level delivery, certification, and refresher modules for high-use farming communities.",
+      "Low-cost, climate-suitable PPE kits for pesticide sprayers in Bangladesh, including breathable masks, goggles, gloves, and washing guidance tailored for hot and humid field conditions.",
+      "A pesticide-use surveillance dashboard for regulators and development agencies that aggregates district-wise farmer survey data, incident reports, product usage trends, and training coverage to prioritize interventions.",
+      "Evidence-based consulting for safer pesticide regulation, farmer risk communication, and district-specific intervention design based on real-world use and exposure patterns."
+    ],
+    "saas_ideas": [
+      "A pesticide-use surveillance dashboard for regulators and development agencies that aggregates district-wise farmer survey data, incident reports, product usage trends, and training coverage to prioritize interventions."
+    ],
+    "processed_at": "2026-06-03T18:43:39.466772+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4379877650",
+    "title": "Acute and chronic effects of lambda-cyhalothrin-contaminated feed exposure on the liver and testes of adult male rabbits (Oryctolagus cuniculus)",
+    "year": 2023,
+    "journal": "Emerging Animal Species",
+    "doi": "https://doi.org/10.1016/j.eas.2023.100029",
+    "citations": 3,
+    "authors": [
+      "Md. Alamgir Kobir",
+      "M.N.H. Siddiqi",
+      "MW Islam",
+      "L. Akter",
+      "Iman H. Hasan",
+      "Munmun Pervin",
+      "Mohammad Rabiul Karim"
+    ],
+    "keywords": [
+      "Biology",
+      "Hyperplasia",
+      "Inflammation",
+      "Pathology",
+      "Leydig cell",
+      "Internal medicine",
+      "Endocrinology",
+      "Fibrosis",
+      "Andrology",
+      "Medicine"
+    ],
+    "summary": "This study experimentally evaluated whether lambda-cyhalothrin-contaminated forage causes organ damage in adult male rabbits after short-term and long-term exposure. The authors found significant biochemical evidence of liver injury and progressively worse histopathological damage in liver and testes, including hepatic necrosis, inflammation, fibrosis, bile duct hyperplasia, and marked loss of spermatogenic and Leydig cells, indicating risks of liver dysfunction and male infertility.",
+    "methodology": "Controlled in vivo toxicology experiment using adult male rabbits exposed orally through green grass contaminated with lambda-cyhalothrin spray solution (25 mg/L water; Cyclone 2.5 EC) on alternate days for two exposure durations: 15 days (acute) and 90 days (chronic). Outcomes were assessed using serum liver enzyme biomarkers (ALT and AST) and post-exposure histopathological examination of liver and testicular tissues, including comparative microscopic evaluation of periportal inflammation, necrosis, fibrosis, bile duct changes, tunica albuginea thickness, seminiferous tubule cellularity, and Leydig cell abundance.",
+    "statistical_analysis": {
+      "methods": [
+        "Controlled group comparison between exposed and unexposed rabbits",
+        "Acute vs chronic exposure comparative analysis",
+        "Descriptive statistics (likely mean ± SEM or mean ± SD)",
+        "Hypothesis testing for significant differences in enzyme levels and cell counts",
+        "Likely one-way ANOVA or independent-samples t-test for group means",
+        "Likely post hoc pairwise comparison if more than two groups were analyzed",
+        "Semi-quantitative histopathological assessment",
+        "Microscopic cell counting of spermatogenic and Leydig cells",
+        "p-value threshold testing (reported p < 0.05)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "car",
+        "rstatix"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future application: digital pathology image analysis for automated lesion grading",
+        "Potential future application: supervised classification of histopathology severity"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Serum biochemistry assays for ALT and AST",
+        "Histopathology",
+        "Light microscopy",
+        "Tissue fixation, sectioning, and staining likely with hematoxylin and eosin",
+        "Manual morphometry/cell counting"
+      ]
+    },
+    "findings": [
+      "Both acute and chronic lambda-cyhalothrin exposure significantly increased serum ALT and AST, consistent with hepatocellular injury.",
+      "Acute exposure caused periportal necrosis and inflammatory cell infiltration in the liver, while chronic exposure produced more advanced lesions including granulomatous inflammation, fibrosis, bile duct hyperplasia, cytoplasmic vacuolation, and cholangitis.",
+      "Testicular toxicity occurred in both exposure durations, with reduced spermatogenic and Leydig cell populations and more severe degeneration in chronic exposure, supporting a risk of impaired fertility."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, dose actually consumed per body weight, randomization, or full statistical workflow, limiting reproducibility and regulatory interpretation.",
+      "No reproductive hormone measurements, semen quality data, or fertility outcomes were included, so functional infertility was inferred rather than directly demonstrated.",
+      "The work studies a single pesticide formulation and one exposure level in rabbits only, without residue quantification in feed/tissue or comparison to environmentally realistic multi-pesticide exposure scenarios common in farm systems."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Veterinary pesticide-exposure screening kit combining rapid liver injury biomarkers with reproductive-risk assessment panels for rabbits, goats, sheep, and poultry exposed to contaminated forage.",
+        "target_customers": "Livestock veterinarians, commercial rabbit farms, breeder operations, feedlot managers, and veterinary diagnostic labs in South Asia.",
+        "revenue_model": "Per-test kit sales plus recurring sales of consumables and confirmatory lab services.",
+        "tech_stack_needed": "Point-of-care biochemistry strips or portable analyzer for ALT/AST, sample prep consumables, optional ELISA for testosterone/LH, cloud reporting dashboard.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Pesticide risk audit service for farms that integrates forage sampling, residue testing, exposure pathway assessment, and recommendations for safer spray intervals before grazing or cutting feed.",
+        "target_customers": "Commercial livestock farms, contract growers, agribusinesses, veterinary hospitals, and agricultural extension programs.",
+        "revenue_model": "Consulting fees, annual compliance contracts, and paid residue testing packages.",
+        "tech_stack_needed": "Field sampling protocols, LC-MS/GC residue testing partnerships, mobile data collection app, reporting templates, training materials.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Farm chemical-use decision support platform that tracks pesticide applications, calculates withholding periods for fodder harvest/grazing, and flags reproductive and organ-toxicity risks by species.",
+        "target_customers": "Medium-to-large livestock farms, feed producers, integrators, agro-input dealers, and government extension services.",
+        "revenue_model": "Subscription licensing, enterprise dashboards, and freemium mobile access with premium compliance modules.",
+        "tech_stack_needed": "Mobile app, cloud database, pesticide toxicology rules engine, QR-linked spray logs, alert system, analytics dashboard.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Veterinary and farmer training curriculum on pyrethroid toxicology, feed contamination prevention, and early clinical detection of sublethal reproductive damage in breeding animals.",
+        "target_customers": "Livestock extension agencies, veterinary colleges, NGOs, commercial breeder associations, and pharmaceutical distributors.",
+        "revenue_model": "Training fees, institutional licensing, certification programs, and sponsored workshops.",
+        "tech_stack_needed": "Digital learning platform, illustrated pathology modules, case libraries, multilingual content, assessment tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Digital histopathology scoring platform for toxicant-induced liver and testis lesions in laboratory and farm animals, enabling standardized lesion grading for CROs and universities.",
+        "target_customers": "Universities, contract research organizations, veterinary pathology labs, and pesticide safety testing facilities.",
+        "revenue_model": "Software license, per-slide analysis fee, and custom model development.",
+        "tech_stack_needed": "Whole-slide imaging, annotation software, CNN-based lesion detection, secure data storage, pathology workflow integration.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial rabbit breeders and small livestock farms using sprayed green fodder or roadside forage.",
+      "Veterinary diagnostic laboratories and field veterinarians managing unexplained infertility or toxicant-associated liver disease.",
+      "Agricultural extension agencies, pesticide regulators, and agrochemical stewardship programs seeking practical residue-risk mitigation tools."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants on pesticide safety, livestock health, and food systems.",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied agricultural and livestock innovation projects.",
+      "USAID Feed the Future or similar donor-funded agricultural resilience programs focused on safer input use and livestock productivity."
+    ],
+    "research_to_product_pathway": "The most direct path is to convert these toxicity findings into a veterinary screening-and-advisory package: field forage residue testing plus rapid animal biomarker assessment and species-specific withholding guidance for sprayed fodder. A second near-term route is a subscription compliance tool for farms and extension officers that prevents pesticide-contaminated feed from entering breeding herds.",
+    "bangladesh_context": "In Bangladesh, where pyrethroids are widely used in crop production and livestock often consume fresh-cut green forage from sprayed fields or field margins, this research is highly relevant to preventing subclinical reproductive losses and liver damage. It also supports stronger extension guidance and practical enforcement around pesticide label compliance, pre-harvest intervals, and safe fodder sourcing for livestock producers.",
+    "business_ideas": [
+      "Veterinary pesticide-exposure screening kit combining rapid liver injury biomarkers with reproductive-risk assessment panels for rabbits, goats, sheep, and poultry exposed to contaminated forage.",
+      "Pesticide risk audit service for farms that integrates forage sampling, residue testing, exposure pathway assessment, and recommendations for safer spray intervals before grazing or cutting feed.",
+      "Farm chemical-use decision support platform that tracks pesticide applications, calculates withholding periods for fodder harvest/grazing, and flags reproductive and organ-toxicity risks by species.",
+      "Veterinary and farmer training curriculum on pyrethroid toxicology, feed contamination prevention, and early clinical detection of sublethal reproductive damage in breeding animals.",
+      "Digital histopathology scoring platform for toxicant-induced liver and testis lesions in laboratory and farm animals, enabling standardized lesion grading for CROs and universities."
+    ],
+    "saas_ideas": [
+      "Farm chemical-use decision support platform that tracks pesticide applications, calculates withholding periods for fodder harvest/grazing, and flags reproductive and organ-toxicity risks by species."
+    ],
+    "processed_at": "2026-06-03T18:44:14.835574+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4283121803",
+    "title": "Assessment of Farmers’ Health Risk Due to Pesticide Uses in Winter Vegetables at Selected Areas of Bogura District, Bangladesh",
+    "year": 2022,
+    "journal": "Journal of Agroforestry and Environment",
+    "doi": "https://doi.org/10.55706/jae1504",
+    "citations": 1,
+    "authors": [
+      "M. R. Islam",
+      "S. R. Sadik",
+      "Fariha Basher",
+      "M. B. Khan"
+    ],
+    "keywords": [
+      "Environmental health",
+      "Toxicology",
+      "Pesticide",
+      "Medicine",
+      "Eye irritation",
+      "Irritation",
+      "Biology"
+    ],
+    "summary": "This study surveyed 75 winter-vegetable farmers in three villages of Shajahanpur Upazila, Bogura, to document pesticide-use patterns and self-reported health effects from pesticide exposure. It found frequent use of multiple chemical pesticides, limited safety awareness, and a substantial minority of farmers reporting acute symptoms such as eye/skin/nose irritation, headache, cough, breathing difficulty, chest pain, and digestive problems, supporting the need for safer-use training and Integrated Pest Management (IPM) alternatives.",
+    "methodology": "Cross-sectional field survey using a structured questionnaire administered to 75 vegetable cultivators across three villages in Shajahanpur Upazila, Bogura District, Bangladesh, during November-December 2021. The study relied on farmer self-reports to capture pesticide brands/active ingredients used, application frequency and dose, trends in pesticide use over the previous five years, and acute health symptoms experienced during or after pesticide application. The design is descriptive and observational, with village-level primary data collection rather than laboratory toxicology, biomonitoring, or controlled exposure assessment.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Frequency counts",
+        "Percent/proportion analysis",
+        "Ranking of pesticide products by use frequency",
+        "Dose comparison across pesticides",
+        "Simple trend reporting over a 5-year recall period",
+        "Tabulation of self-reported symptom prevalence"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "readr",
+        "janitor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML methods reported; applicable techniques could include clustering of farmer risk profiles and classification models for predicting symptomatic exposure risk"
+      ],
+      "gis_remote_sensing": [
+        "None reported; village-level georeferencing and risk mapping in QGIS or ArcGIS would be applicable for scale-up"
+      ],
+      "other_tech": [
+        "Structured questionnaire survey",
+        "Farmer recall-based exposure assessment"
+      ]
+    },
+    "findings": [
+      "Benzol 5 EC was the most commonly reported pesticide by share of interviewed farmers (40%), while Mascut 550 EC was reported as the most frequently used product in terms of count (28 reported uses), indicating dependence on a narrow set of synthetic pesticides in winter-vegetable production.",
+      "Difenoconazole 15% + Propiconazole 15% had the highest reported application dose at 7.5 kg/ha, suggesting potential overuse or high-intensity fungicide application in some vegetable plots.",
+      "Although 65% reported no health risk during pesticide application, 35% reported adverse effects; common symptoms included itching of eyes/skin and nose irritation (20%), dry cough (15%), headache (11%), breathing difficulty (11%), digestive problems (9%), chest pain (5%), indicating meaningful acute occupational exposure among farmers with inadequate safety awareness."
+    ],
+    "research_gaps": [
+      "The study is based on self-reported symptoms and pesticide-use recall, with no biomarker testing, environmental residue analysis, or physician-confirmed diagnosis to validate exposure-health relationships.",
+      "Sample size was limited to 75 farmers in three villages over a short survey window, reducing generalizability across seasons, crops, and agroecological zones in Bangladesh.",
+      "The analysis does not quantify use of personal protective equipment, mixing practices, re-entry intervals, storage/disposal behavior, or causal associations between specific active ingredients/doses and particular symptoms."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language pesticide safety and IPM advisory app for vegetable farmers that provides crop-specific pest diagnosis, approved pesticide guidance, dose calculators per hectare, pre-harvest interval reminders, PPE checklists, and symptom triage/referral.",
+        "target_customers": "Winter-vegetable farmers in Bogura and other intensive horticulture districts, agricultural input dealers, NGOs running farmer field schools, and contract farming networks.",
+        "revenue_model": "Freemium farmer app with B2B licensing to NGOs/agri-retailers, sponsored advisories from vetted input companies, and subscription fees for analytics dashboards.",
+        "tech_stack_needed": "Android app, Bengali UX, pesticide database linked to Bangladesh-approved labels, rule-based dose engine, offline sync, SMS/IVR alerts, simple image-based pest identification, cloud dashboard.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Commercial farmer safety and IPM certification program combining in-field demonstrations, dealer training, and behavioral nudges on PPE, mixing, spraying, storage, and container disposal for vegetable value chains.",
+        "target_customers": "NGOs, agri-input distributors, wholesale buyers, export-oriented vegetable aggregators, local government extension partners, and microfinance institutions serving smallholders.",
+        "revenue_model": "Per-trainee fee, institutional contracts, bundled sale with PPE kits and record books, and recurring refresher-course revenue.",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed and digital Bengali materials, trainer network, attendance tracking app, assessment tools.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost pesticide applicator safety kit tailored for Bangladeshi smallholders, including chemically resistant gloves, goggles, mask/respirator, measuring cup, waterproof apron, and pictorial instructions for safe mixing and application.",
+        "target_customers": "Smallholder vegetable farmers, agri-input shops, cooperatives, NGOs, and government-supported extension programs.",
+        "revenue_model": "Direct product sales through dealer networks, NGO procurement contracts, and bundle pricing with pesticide purchases or training programs.",
+        "tech_stack_needed": "Locally sourced PPE components, ergonomic design for hot-humid climates, packaging in Bengali, dealer distribution network, optional QR-linked safety videos.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A compliance and traceability platform for agri-retailers and buyers to monitor pesticide recommendations, farmer spray logs, restricted-interval compliance, and health-safety training status in vegetable supply chains.",
+        "target_customers": "Agri-retail chains, commercial farms, supermarket procurement teams, NGOs, and food-safety auditors in Bangladesh.",
+        "revenue_model": "Subscription per retailer/outlet or per farmer network, setup fees, and premium reporting for certification/compliance audits.",
+        "tech_stack_needed": "Cloud database, retailer dashboard, farmer mobile interface, QR-coded spray logbooks, analytics module, API for buyer compliance systems.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "District-level pesticide risk auditing and intervention design service that identifies high-risk crops, products, and farmer behaviors, then develops evidence-based IPM and occupational-safety action plans.",
+        "target_customers": "Department of Agricultural Extension, local government bodies, development partners, public-health agencies, and donor-funded agriculture projects.",
+        "revenue_model": "Consulting contracts, donor-funded technical assistance, and annual monitoring service agreements.",
+        "tech_stack_needed": "Survey toolkit, analytics templates, GIS mapping, enumerator apps, reporting dashboards, policy benchmarking framework.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder winter-vegetable farmers in Bogura, Rangpur, Rajshahi, and other pesticide-intensive production zones in Bangladesh.",
+      "Agricultural input retailers and pesticide dealers who influence product selection, dosage advice, and farmer safety behavior at point of sale.",
+      "NGOs, donor projects, and government extension agencies implementing IPM, occupational health, and safe-food programs in horticulture value chains."
+    ],
+    "funding_opportunities": [
+      "USAID Bangladesh Feed the Future and agricultural value-chain safety programs",
+      "FAO Bangladesh projects on Integrated Pest Management, food safety, and sustainable crop production",
+      "IFAD-supported smallholder agriculture and rural livelihoods programs in Bangladesh",
+      "The World Bank agriculture competitiveness, food-safety, and climate-smart agriculture operations in Bangladesh",
+      "Bill & Melinda Gates Foundation programs related to smallholder productivity, digital agriculture, and agricultural health",
+      "CGIAR initiatives through CIMMYT/IRRI/WorldFish partners on sustainable intensification and farmer advisory systems"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the survey insight into a Bengali digital advisory and training package focused on pesticide dose guidance, PPE use, and IPM for winter vegetables, then pilot it through input dealers and extension partners in Bogura. Usage data, symptom reporting, and spray-log compliance can then be commercialized as a subscription service for NGOs, buyers, and agri-retail networks.",
+    "bangladesh_context": "Bangladesh's intensive vegetable production systems rely heavily on pesticides, while smallholder farmers often receive advice from local dealers rather than trained safety professionals, creating a strong market for practical decision-support and PPE solutions. The study is directly relevant to Bangladesh's push for safer food, reduced pesticide misuse, and wider adoption of IPM through the Department of Agricultural Extension and donor-backed agri-development programs.",
+    "business_ideas": [
+      "A Bengali-language pesticide safety and IPM advisory app for vegetable farmers that provides crop-specific pest diagnosis, approved pesticide guidance, dose calculators per hectare, pre-harvest interval reminders, PPE checklists, and symptom triage/referral.",
+      "Commercial farmer safety and IPM certification program combining in-field demonstrations, dealer training, and behavioral nudges on PPE, mixing, spraying, storage, and container disposal for vegetable value chains.",
+      "Low-cost pesticide applicator safety kit tailored for Bangladeshi smallholders, including chemically resistant gloves, goggles, mask/respirator, measuring cup, waterproof apron, and pictorial instructions for safe mixing and application.",
+      "A compliance and traceability platform for agri-retailers and buyers to monitor pesticide recommendations, farmer spray logs, restricted-interval compliance, and health-safety training status in vegetable supply chains.",
+      "District-level pesticide risk auditing and intervention design service that identifies high-risk crops, products, and farmer behaviors, then develops evidence-based IPM and occupational-safety action plans."
+    ],
+    "saas_ideas": [
+      "A compliance and traceability platform for agri-retailers and buyers to monitor pesticide recommendations, farmer spray logs, restricted-interval compliance, and health-safety training status in vegetable supply chains."
+    ],
+    "processed_at": "2026-06-03T18:44:51.918310+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3148418956",
+    "title": "Effect of formaldehyde and urea contaminated feed exposure into the liver of young and adult pigeons (Columba livia)",
+    "year": 2021,
+    "journal": "Veterinary World",
+    "doi": "https://doi.org/10.14202/vetworld.2021.769-776",
+    "citations": 5,
+    "authors": [
+      "Imam Hasan",
+      "Munmun Pervin",
+      "Md. Alamgir Kobir",
+      "Sakib Hossain Sagor",
+      "Mohammad Rabiul Karim"
+    ],
+    "keywords": [
+      "Urea",
+      "Necrosis",
+      "Infiltration (HVAC)",
+      "Biology",
+      "Animal science",
+      "Aspartate transaminase",
+      "Physiology",
+      "Veterinary medicine",
+      "Medicine",
+      "Pathology",
+      "Enzyme",
+      "Biochemistry",
+      "Alkaline phosphatase"
+    ],
+    "summary": "This study tested whether feed adulterated with low doses of formalin or urea causes liver damage in young and adult pigeons, using blood biochemistry and liver histology as readouts. Both contaminants increased serum aspartate transaminase and produced hepatic coagulative necrosis with inflammatory cell infiltration, with formalin causing more extensive lesions than urea in both age groups.",
+    "methodology": "Controlled in vivo toxicology feeding experiment using 30 pigeons (15 young, 15 adult) allocated into control, formaldehyde-exposed, and urea-exposed groups, with five birds per group within each age class. Feed was contaminated with formalin at 2.5 mL/kg feed or urea at 1 g/kg feed, followed by blood collection for serum biochemical assessment of hepatic injury and liver tissue collection for histopathological examination under microscopy to compare lesion severity across treatments and age groups.",
+    "statistical_analysis": {
+      "methods": [
+        "Student's t-test",
+        "Groupwise comparison of serum enzyme means between control and exposed groups",
+        "Descriptive histopathological lesion comparison",
+        "Basic significance thresholding at p<0.05"
+      ],
+      "software_tools": [
+        "SPSS",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Serum biochemistry assay for aspartate transaminase (AST/SGOT)",
+        "Histopathology with tissue sectioning and light microscopy",
+        "Routine fixation, staining, and lesion scoring workflows likely applicable in veterinary pathology"
+      ]
+    },
+    "findings": [
+      "Serum AST was significantly elevated in both young and adult pigeons exposed to formalin-contaminated or urea-contaminated feed, indicating hepatocellular injury.",
+      "Liver histology in exposed birds showed coagulative necrosis and marked inflammatory cell infiltration around central veins and portal areas, whereas control livers retained normal parenchymal and non-parenchymal organization.",
+      "Formalin exposure produced more extensive necrotic areas and heavier inflammatory infiltration than urea exposure, suggesting greater hepatotoxicity at the tested feed contamination levels."
+    ],
+    "research_gaps": [
+      "The sample size was very small (n=5 per group within age class), limiting statistical power and confidence in age-specific effect estimates.",
+      "Only one biochemical marker (AST) and qualitative histopathology were reported; no broader liver panel, dose-response curve, exposure duration optimization, residue analysis, or blinded lesion scoring was included.",
+      "The pigeon model demonstrates toxic potential but does not directly quantify contamination prevalence, safe thresholds, or economic impacts in Bangladesh food/feed supply chains relevant to poultry, livestock, or aquaculture species."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Rapid field screening kit for detecting formaldehyde and urea adulteration in feed ingredients, rice bran, puffed rice inputs, and fish handling chains, aimed at preventing toxin exposure before products reach farms or markets.",
+        "target_customers": "Feed mills, poultry farms, fish wholesalers, food safety inspectors, municipal market authorities, and agricultural input distributors in Bangladesh",
+        "revenue_model": "Per-test kit sales with bulk institutional procurement and recurring consumable strip sales",
+        "tech_stack_needed": "Colorimetric chemistry strips or lateral-flow format, portable reader optional, calibration standards, mobile companion app for result logging",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Food/feed adulteration traceability and compliance platform that logs supplier lots, rapid test results, lab certificates, and incident alerts for formalin and urea contamination across agricultural value chains.",
+        "target_customers": "Large feed manufacturers, poultry integrators, cold-chain fish processors, retailers, and government inspection programs",
+        "revenue_model": "Annual subscription by facility, seat-based pricing, and premium audit/reporting modules",
+        "tech_stack_needed": "Cloud database, mobile inspection app, QR/lot traceability, dashboard analytics, API integration with lab reporting systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Toxic adulterant risk-audit service for food and feed businesses that combines sampling protocols, staff training, supplier verification, and corrective action plans to reduce formalin and urea contamination risk.",
+        "target_customers": "Feed companies, wholesale markets, supermarket chains, exporters, NGOs working on food safety, and local regulators",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and paid training workshops",
+        "tech_stack_needed": "Standard operating procedures, sampling kits, training materials, audit software, laboratory partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Certification program for market inspectors, feed dealers, and farm managers on recognition, testing, and prevention of chemical adulteration in food and feed.",
+        "target_customers": "Department of Livestock Services partners, city corporations, agricultural universities, NGOs, and private agribusiness networks",
+        "revenue_model": "Course fees, institutional contracts, donor-funded cohorts, and certification renewal fees",
+        "tech_stack_needed": "E-learning platform, demonstration test kits, multilingual content, assessment system",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Standardized low-cost veterinary toxicopathology panel for small-animal and avian feed safety studies, combining AST testing, lesion scoring templates, and digital pathology image archiving.",
+        "target_customers": "Veterinary colleges, toxicology labs, food safety researchers, and contract research organizations in South Asia",
+        "revenue_model": "Kit sales, software license, and lab service bundles",
+        "tech_stack_needed": "Biochemistry assay components, digital pathology workflow, cloud storage, image annotation tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh feed manufacturers and poultry integrators needing rapid adulterant detection and supplier compliance tools",
+      "Government food safety and livestock inspection agencies responsible for market surveillance and enforcement against formalin/urea adulteration",
+      "Fish, grain, and agricultural commodity wholesalers/retail chains that face reputational and regulatory risk from contaminated products"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Council of Scientific and Industrial Research (BCSIR) applied food safety and analytical technology grants",
+      "Bangladesh Agricultural Research Council (BARC) or Ministry of Fisheries and Livestock competitive research and innovation funding",
+      "Grand Challenges Canada or USAID Feed the Future programs supporting food safety, diagnostics, and agri-value-chain innovation in South Asia"
+    ],
+    "research_to_product_pathway": "The fastest path is to translate the demonstrated hepatotoxic risk into a low-cost rapid test kit for formaldehyde and urea in feed and market commodities, then bundle it with a digital compliance log for mills, inspectors, and wholesalers. Validation should progress from lab calibration to field pilots in Bangladeshi feed mills and wet markets, followed by institutional procurement from regulators and large agribusinesses.",
+    "bangladesh_context": "The study is highly relevant to Bangladesh because formalin and urea adulteration are persistent food safety concerns in local markets, affecting trust, animal health, and potentially export competitiveness. For the fisheries and livestock sectors, affordable screening and traceability tools could help regulators and value-chain actors reduce contamination risk and strengthen compliance with national food safety enforcement.",
+    "business_ideas": [
+      "Rapid field screening kit for detecting formaldehyde and urea adulteration in feed ingredients, rice bran, puffed rice inputs, and fish handling chains, aimed at preventing toxin exposure before products reach farms or markets.",
+      "Food/feed adulteration traceability and compliance platform that logs supplier lots, rapid test results, lab certificates, and incident alerts for formalin and urea contamination across agricultural value chains.",
+      "Toxic adulterant risk-audit service for food and feed businesses that combines sampling protocols, staff training, supplier verification, and corrective action plans to reduce formalin and urea contamination risk.",
+      "Certification program for market inspectors, feed dealers, and farm managers on recognition, testing, and prevention of chemical adulteration in food and feed.",
+      "Standardized low-cost veterinary toxicopathology panel for small-animal and avian feed safety studies, combining AST testing, lesion scoring templates, and digital pathology image archiving."
+    ],
+    "saas_ideas": [
+      "Food/feed adulteration traceability and compliance platform that logs supplier lots, rapid test results, lab certificates, and incident alerts for formalin and urea contamination across agricultural value chains."
+    ],
+    "processed_at": "2026-06-03T18:45:23.951678+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3118775443",
+    "title": "Rice farmers’ perception on occupational risk exposure to pesticides in Bangladesh",
+    "year": 2020,
+    "journal": "Journal of Agriculture Food and Environment",
+    "doi": "https://doi.org/10.47440/jafe.2020.1407",
+    "citations": 3,
+    "authors": [
+      "A.A. Smrity",
+      "Mohammad Jiaul Hoque",
+      "M. Zulfikar Rahman",
+      "M.A.U. Mithun"
+    ],
+    "keywords": [
+      "Pesticide",
+      "Risk perception",
+      "Occupational exposure",
+      "Business",
+      "Perception",
+      "Environmental health",
+      "Agricultural science",
+      "Toxicology",
+      "Environmental science",
+      "Agronomy",
+      "Psychology",
+      "Medicine",
+      "Biology"
+    ],
+    "summary": "This study assessed how rice farmers in a village of Mymensingh district, Bangladesh perceive occupational risks from pesticide exposure during handling, application, storage/disposal, and health/biodiversity impacts. Using interviews with 100 farmers, it found that 73% had medium to high risk perception, and that education, farm and household characteristics, training, extension contact, and ownership of spraying equipment were significantly associated with stronger awareness of pesticide-related risks.",
+    "methodology": "Cross-sectional field survey using a structured interview schedule administered to 100 rice farmers in Khagdohor union, Mymensingh Sadar upazila, during March-April 2018. The study measured farmers’ perceptions across 20 statements grouped into four dimensions of pesticide occupational exposure risk: handling, application, storage/disposal, and human health/biodiversity. Data were summarized and ranked, and relationships between farmer characteristics and perception scores were examined using correlation analysis.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Frequency distribution",
+        "Percentage analysis",
+        "Rank order/ranking of perception statements",
+        "Composite perception scoring from Likert-type interview items",
+        "Coefficient of correlation",
+        "Likely Pearson product-moment correlation for continuous/score variables",
+        "Possibly Spearman rank correlation for ordinal perception variables"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "psych",
+        "Hmisc",
+        "corrplot"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the paper",
+        "Applicable future techniques: farmer risk segmentation via clustering",
+        "Predictive modeling of unsafe pesticide practices using random forest or logistic regression"
+      ],
+      "gis_remote_sensing": [
+        "None used"
+      ],
+      "other_tech": [
+        "Structured questionnaire/interview schedule",
+        "Extension communication materials and training modules are relevant implementation technologies"
+      ]
+    },
+    "findings": [
+      "A substantial majority of farmers (73%) showed medium to high perception of occupational pesticide risk, indicating partial awareness but not universal understanding of safe practices.",
+      "Top-ranked perceived risks differed by exposure stage, including unsafe behavior during mixing/loading, delayed changing or bathing after spraying, misuse of pesticide storage spaces for household items, and underestimation of effects on non-target organisms and biodiversity.",
+      "Farmer education, household size, farm size, annual income, organizational participation, training received, extension media contact, ownership of pesticide applicators, and general perception on pesticide use were significantly associated with risk perception, suggesting that awareness is strongly shaped by socioeconomic and institutional factors."
+    ],
+    "research_gaps": [
+      "The study is limited to 100 farmers from a single union in Mymensingh, so findings may not generalize across Bangladesh’s diverse rice-growing regions.",
+      "It measures perceived risk rather than actual exposure, poisoning incidence, biomarker data, PPE compliance, or environmental contamination, leaving a gap between awareness and real-world health outcomes.",
+      "The analysis appears primarily descriptive and correlational, with no multivariate causal modeling, intervention testing, longitudinal follow-up, or assessment of whether improved perception changes behavior."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language pesticide safety app for rice farmers that provides crop-stage-specific spray guidance, re-entry intervals, PPE checklists, safe storage/disposal reminders, and voice-based training for low-literacy users.",
+        "target_customers": "Rice farmers in Bangladesh, agro-input retailers, agricultural NGOs, and donor-funded extension programs",
+        "revenue_model": "Freemium farmer app plus B2B licensing to NGOs, agri-input companies, and government extension projects",
+        "tech_stack_needed": "Android app, IVR/voice interface, Bengali content engine, offline data storage, pesticide label database, SMS alert integration",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified pesticide risk and safe-use training program for farmer groups and spray operators, built around the study’s four risk dimensions and delivered through cooperatives, extension officers, and agro-dealers.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, rice farmer cooperatives, microfinance-linked rural development programs",
+        "revenue_model": "Per-trainee fees, institutional contracts, certification fees, donor-supported training packages",
+        "tech_stack_needed": "Curriculum design, print and video modules, train-the-trainer platform, monitoring dashboard, SMS quiz system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Low-cost pesticide safety kits bundling gloves, masks, goggles, measuring cup, sealed storage container labels, and pictorial instructions tailored to smallholder rice farmers.",
+        "target_customers": "Smallholder rice farmers, agro-input dealers, rural pharmacies, development programs distributing farm safety inputs",
+        "revenue_model": "Direct product sales through agro-dealer networks and bulk procurement by NGOs/government schemes",
+        "tech_stack_needed": "Product sourcing/manufacturing, packaging with pictograms, local distribution partnerships, QR-linked training content",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "An extension intelligence platform that helps NGOs and government agencies track farmer pesticide-risk perceptions, training coverage, behavior change, and geographic hotspots for unsafe practices.",
+        "target_customers": "Government agricultural extension services, public health agencies, NGOs, international development organizations in Bangladesh",
+        "revenue_model": "Annual SaaS subscription, dashboard setup fees, analytics and survey services",
+        "tech_stack_needed": "Cloud database, survey data collection app, analytics dashboard, role-based access, optional GIS visualization",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "Evidence-based advisory service for designing district-level pesticide risk communication strategies, including behavior-change campaigns, subsidy targeting for PPE, and safe storage/disposal protocols.",
+        "target_customers": "Ministry of Agriculture, Department of Agricultural Extension, local government bodies, donor-funded policy projects",
+        "revenue_model": "Consulting contracts, policy study fees, monitoring and evaluation retainers",
+        "tech_stack_needed": "Survey analytics, policy modeling, communication design toolkit, stakeholder workshop infrastructure",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale rice farmers in Bangladesh who regularly mix and spray pesticides",
+      "Agro-input retailers and pesticide distributors seeking safer-use customer engagement and compliance support",
+      "Government extension agencies, NGOs, and donor programs implementing rural health, environmental safety, and sustainable agriculture initiatives"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Agriculture and Department of Agricultural Extension innovation and farmer safety programs",
+      "USAID Feed the Future Bangladesh agricultural resilience and extension-related funding windows",
+      "FAO Bangladesh projects on pesticide risk reduction, sustainable crop production, and farmer field school approaches"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the identified perception gaps into a Bengali digital-plus-field training product: a mobile/IVR advisory tool bundled with standardized safety training and PPE kits distributed through agro-dealers and extension networks. The study already identifies the highest-risk misconceptions and the farmer characteristics most associated with low awareness, enabling targeted product design and rollout.",
+    "bangladesh_context": "Although this paper is on rice rather than fisheries, it is highly relevant to Bangladesh because pesticide misuse in rice landscapes affects rural labor health, aquatic biodiversity, and water bodies connected to inland fisheries. Bangladesh’s strong extension network and growing regulatory attention to pesticide handling create a practical market for farmer safety training, PPE products, and compliance-support tools.",
+    "business_ideas": [
+      "A Bengali-language pesticide safety app for rice farmers that provides crop-stage-specific spray guidance, re-entry intervals, PPE checklists, safe storage/disposal reminders, and voice-based training for low-literacy users.",
+      "A certified pesticide risk and safe-use training program for farmer groups and spray operators, built around the study’s four risk dimensions and delivered through cooperatives, extension officers, and agro-dealers.",
+      "Low-cost pesticide safety kits bundling gloves, masks, goggles, measuring cup, sealed storage container labels, and pictorial instructions tailored to smallholder rice farmers.",
+      "An extension intelligence platform that helps NGOs and government agencies track farmer pesticide-risk perceptions, training coverage, behavior change, and geographic hotspots for unsafe practices.",
+      "Evidence-based advisory service for designing district-level pesticide risk communication strategies, including behavior-change campaigns, subsidy targeting for PPE, and safe storage/disposal protocols."
+    ],
+    "saas_ideas": [
+      "An extension intelligence platform that helps NGOs and government agencies track farmer pesticide-risk perceptions, training coverage, behavior change, and geographic hotspots for unsafe practices."
+    ],
+    "processed_at": "2026-06-03T18:45:55.704719+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2418783762",
+    "title": "The influence of single topical application of dichlorvos on blood esterases and toxicity in male calves.",
+    "year": 1992,
+    "journal": "PubMed",
+    "doi": null,
+    "citations": 5,
+    "authors": [
+      "Abdul Awal M"
+    ],
+    "keywords": [
+      "Dichlorvos",
+      "Toxicity",
+      "Cholinesterase",
+      "Carboxylesterase",
+      "Toxicology",
+      "Esterase",
+      "Chemistry",
+      "Pharmacology",
+      "Organophosphate",
+      "Biochemistry",
+      "Pesticide",
+      "Medicine",
+      "Biology",
+      "Enzyme"
+    ],
+    "summary": "This study tested whether a single topical exposure to dichlorvos causes systemic toxicity and measurable inhibition of blood esterases in male calves. It found that even the lowest tested concentration (1%) significantly depressed erythrocyte cholinesterase, plasma cholinesterase, and serum carboxylesterase, while overt clinical toxicity appeared only at 3% and 6%, indicating that blood esterase inhibition is a sensitive exposure biomarker but not a reliable predictor of poisoning severity.",
+    "methodology": "Controlled in vivo toxicology experiment in male calves using single topical application of dichlorvos at 1%, 3%, or 6% concentrations. Animals were clinically observed for signs of organophosphate intoxication, and serial blood samples were likely collected before and after exposure to quantify erythrocyte cholinesterase, plasma cholinesterase, and serum carboxylesterase activities over time, with peak inhibition identified around 12 hours and persistence of enzyme suppression monitored up to 21 days.",
+    "statistical_analysis": {
+      "methods": [
+        "Dose-response comparison across 1%, 3%, and 6% treatment groups",
+        "Percent inhibition calculation relative to baseline or control esterase activity",
+        "Time-course analysis of enzyme activity after exposure",
+        "Group mean comparison likely using ANOVA or repeated-measures ANOVA",
+        "Post hoc pairwise comparison likely used to compare concentrations and time points",
+        "Correlation assessment between esterase inhibition magnitude and clinical toxicity severity",
+        "Descriptive toxicological scoring of clinical signs"
+      ],
+      "software_tools": [
+        "SPSS",
+        "SAS",
+        "GraphPad Prism",
+        "Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future application: dose-toxicity classification models",
+        "Potential future application: biomarker-based anomaly detection for pesticide exposure"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Clinical toxicology observation",
+        "Blood enzyme assay for cholinesterase activity",
+        "Serum carboxylesterase biochemical assay",
+        "Topical pesticide exposure protocol"
+      ]
+    },
+    "findings": [
+      "Topical dichlorvos caused significant inhibition of erythrocyte cholinesterase (25-75%), plasma cholinesterase (30-85%), and serum carboxylesterase (15-51%) at all tested concentrations.",
+      "Clinical signs of anticholinesterase poisoning were absent at 1% but ranged from mild to severe at 3% and 6%, showing a threshold between biochemical exposure and overt toxicity.",
+      "Maximum esterase inhibition occurred about 12 hours after exposure, and cholinesterase depression after 6% exposure persisted for at least 21 days, indicating prolonged biochemical recovery despite single exposure."
+    ],
+    "research_gaps": [
+      "Sample size, control design, and detailed statistical treatment are not provided in the abstract, limiting confidence in effect-size precision and reproducibility.",
+      "The study evaluated only male calves after a single exposure, so sex effects, repeated exposure effects, age-related susceptibility, and species generalizability remain unresolved.",
+      "Blood esterase inhibition did not correlate with toxicity severity, but no alternative biomarkers, tissue distribution data, or pharmacokinetic measurements were included to explain clinical outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Portable veterinary field test kit for rapid on-site screening of cholinesterase inhibition in livestock exposed to organophosphate pesticides, enabling early detection before severe poisoning signs appear.",
+        "target_customers": "Veterinary clinics, livestock farms, agricultural extension services, pesticide safety inspectors, dairy cooperatives",
+        "revenue_model": "Per-kit product sales plus recurring sale of consumable assay strips and calibration controls",
+        "tech_stack_needed": "Colorimetric or electrochemical cholinesterase assay strips, handheld reader, calibration software, mobile companion app for result logging",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Livestock pesticide exposure monitoring platform that records pesticide use events, tracks symptom onset, stores serial esterase test results, and flags high-risk exposure patterns for veterinarians and farm managers.",
+        "target_customers": "Commercial dairy farms, integrated livestock operations, veterinary hospital networks, agribusiness compliance teams",
+        "revenue_model": "Subscription by farm or clinic, tiered dashboards, compliance reporting add-ons",
+        "tech_stack_needed": "Cloud database, mobile/web app, analytics engine, API integration with diagnostic readers, alert system",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Organophosphate-safe livestock handling and topical insecticide application certification program based on biomarker evidence that subclinical exposures can still be significant.",
+        "target_customers": "Pesticide applicators, livestock farm supervisors, veterinary paraprofessionals, agricultural training institutes",
+        "revenue_model": "Per-trainee certification fee, institutional licensing, bundled training with pesticide distributors",
+        "tech_stack_needed": "E-learning platform, case-based training modules, assessment engine, printable SOPs",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Standardized toxicology assay package for veterinary and agrochemical R&D labs to evaluate cholinesterase and carboxylesterase suppression after candidate pesticide exposures in livestock models.",
+        "target_customers": "Agrochemical companies, contract research organizations, veterinary pharmacology labs, regulatory toxicology centers",
+        "revenue_model": "Assay kit sales, contract testing fees, method licensing",
+        "tech_stack_needed": "Validated enzyme assay reagents, SOPs, quality controls, LIMS integration, statistical analysis templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial dairy and cattle farms using topical ectoparasite treatments and needing safer pesticide application protocols",
+      "Veterinary diagnostic laboratories and field veterinarians managing suspected organophosphate poisoning cases",
+      "Agrochemical manufacturers and regulatory toxicology units requiring livestock safety screening tools for organophosphate products"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity programs",
+      "USAID Feed the Future livestock and food safety innovation funding",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary laboratory strengthening programs"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert blood esterase inhibition findings into a rapid veterinary cholinesterase diagnostic kit paired with a farm-use decision app for post-exposure screening and treatment triage. Validation would require field trials in cattle exposed to commonly used organophosphate products, followed by regulatory approval and distribution through veterinary supply channels.",
+    "bangladesh_context": "This research is relevant to Bangladesh where livestock are often exposed to insecticides for ectoparasite control and safe-use training and diagnostics are limited in rural veterinary practice. A low-cost field cholinesterase test could support safer pesticide use in cattle and reduce poisoning risk in mixed crop-livestock systems that intersect with aquaculture and agricultural chemical regulation.",
+    "business_ideas": [
+      "Portable veterinary field test kit for rapid on-site screening of cholinesterase inhibition in livestock exposed to organophosphate pesticides, enabling early detection before severe poisoning signs appear.",
+      "Livestock pesticide exposure monitoring platform that records pesticide use events, tracks symptom onset, stores serial esterase test results, and flags high-risk exposure patterns for veterinarians and farm managers.",
+      "Organophosphate-safe livestock handling and topical insecticide application certification program based on biomarker evidence that subclinical exposures can still be significant.",
+      "Standardized toxicology assay package for veterinary and agrochemical R&D labs to evaluate cholinesterase and carboxylesterase suppression after candidate pesticide exposures in livestock models."
+    ],
+    "saas_ideas": [
+      "Livestock pesticide exposure monitoring platform that records pesticide use events, tracks symptom onset, stores serial esterase test results, and flags high-risk exposure patterns for veterinarians and farm managers."
+    ],
+    "processed_at": "2026-06-03T18:46:27.023494+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2409035556",
+    "title": "Measurement by spectrophotometer of blood cholinesterases inactivation following single oral doses of phosphamidon in Bubalus bubalis.",
+    "year": 1988,
+    "journal": "PubMed",
+    "doi": null,
+    "citations": 2,
+    "authors": [
+      "Awal Ma",
+      "Malik Jk",
+      "Sandhu Hs"
+    ],
+    "keywords": [
+      "Phosphamidon",
+      "Bubalus",
+      "Toxicity",
+      "Chemistry",
+      "Pharmacology",
+      "Body weight",
+      "Internal medicine",
+      "Medicine",
+      "Biology",
+      "Dimethoate",
+      "Pesticide"
+    ],
+    "summary": "This study evaluated whether blood cholinesterase activity measured by spectrophotometry can serve as a biomarker of acute phosphamidon poisoning in male buffalo calves after single oral exposure. Across 20, 40, and 80 mg/kg doses, both erythrocyte and plasma cholinesterases were strongly and dose-dependently inhibited within 8-12 hours, and the magnitude of enzyme suppression closely tracked clinical toxicity severity.",
+    "methodology": "Controlled in vivo toxicology experiment in male buffalo calves using single oral administration of the organophosphate insecticide phosphamidon at 20, 40, and 80 mg/kg body weight. Blood samples were collected post-dosing, and erythrocyte and plasma cholinesterase activities were quantified by spectrophotometric assay to assess time-course and dose-response enzyme inhibition, then compared with observed signs/severity of poisoning.",
+    "statistical_analysis": {
+      "methods": [
+        "Dose-response comparison across three treatment levels",
+        "Percent inhibition calculation relative to baseline or control cholinesterase activity",
+        "Time-to-peak inhibition assessment within 8-12 hours",
+        "Correlation analysis between cholinesterase inhibition and toxicity severity",
+        "Descriptive statistics for enzyme activity and toxicity observations",
+        "Likely significance testing of treatment effects versus pre-dose/control values (e.g., t-test or ANOVA), although not specified in the abstract"
+      ],
+      "software_tools": [
+        "Manual spectrophotometer output calculation",
+        "Excel",
+        "SPSS",
+        "SAS"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Potential future use of supervised dose-toxicity prediction models based on cholinesterase depression"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Spectrophotometric cholinesterase assay",
+        "Whole-blood fractionation into erythrocyte and plasma components",
+        "Oral dosing toxicology protocol",
+        "Clinical toxicity scoring/observation"
+      ]
+    },
+    "findings": [
+      "Phosphamidon caused rapid and marked inhibition of both erythrocyte cholinesterase (about 66-98%) and plasma cholinesterase (about 67-89%) in buffalo calves.",
+      "Maximum or near-maximum blood cholinesterase inactivation occurred within 8-12 hours after a single oral dose, indicating a short monitoring window for peak biomarker detection.",
+      "The degree of cholinesterase inhibition was dose dependent and correlated well with the severity of observed toxic effects, supporting blood ChE as a practical biomarker for organophosphate poisoning in bovines."
+    ],
+    "research_gaps": [
+      "The study appears limited to male buffalo calves and does not address variation by age, sex, breed, physiological status, or other livestock species commonly exposed to pesticides.",
+      "Only acute single-dose exposure was examined; there is no information on chronic low-dose exposure, recovery kinetics, antidote response, residue persistence, or repeated-exposure effects.",
+      "The abstract provides little detail on sample size, statistical approach, clinical scoring criteria, assay validation, or field applicability under farm conditions, limiting direct translation into diagnostic thresholds."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A veterinary field diagnostic kit for rapid cholinesterase screening in cattle and buffalo exposed to organophosphate pesticides, using portable photometric or colorimetric measurement to triage poisoning cases and guide atropine/oxime treatment decisions.",
+        "target_customers": "Large-animal veterinarians, livestock hospitals, dairy cooperatives, commercial cattle and buffalo farms, government animal health services in South Asia",
+        "revenue_model": "Per-kit product sales plus recurring revenue from disposable reagents, calibration standards, and annual service contracts",
+        "tech_stack_needed": "Portable spectrophotometer or handheld biosensor, cholinesterase assay reagents, sample prep consumables, calibration software, mobile app for result logging and decision support",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A livestock toxicology decision-support platform that records pesticide exposure history, blood ChE test values, symptoms, and treatment outcomes to generate poisoning alerts and treatment guidance for veterinarians.",
+        "target_customers": "Veterinary chains, government livestock departments, poison control laboratories, dairy integrators, insurance-linked herd health programs",
+        "revenue_model": "Subscription licensing per clinic or district, with premium analytics modules and API integration for diagnostic devices",
+        "tech_stack_needed": "Cloud database, clinician dashboard, mobile app, rules engine based on organophosphate toxicosis thresholds, analytics pipeline, device integration APIs",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A pesticide-safe livestock management and poisoning recognition training package for rural extension networks, combining cholinesterase testing protocols with emergency response and pesticide handling education.",
+        "target_customers": "Agricultural extension agencies, NGOs, dairy development projects, veterinary colleges, agrochemical stewardship programs",
+        "revenue_model": "Training fees, institutional licensing, donor-funded program delivery, certification charges",
+        "tech_stack_needed": "Curriculum content, bilingual mobile learning modules, printed SOPs, demonstration kits, LMS platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A validated laboratory assay panel and reference range service for bovine organophosphate exposure studies, including erythrocyte/plasma ChE benchmarking and toxicodynamic interpretation.",
+        "target_customers": "Veterinary universities, toxicology labs, agrochemical registrants, contract research organizations, regulatory testing centers",
+        "revenue_model": "Fee-for-service testing, assay kit sales, protocol licensing, collaborative research contracts",
+        "tech_stack_needed": "Standardized assay chemistry, bench spectrophotometers, QC materials, reference database, lab information system",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Buffalo and cattle veterinarians managing acute pesticide toxicosis in dairy-intensive regions",
+      "Commercial dairy farms and cooperatives using pesticides near fodder, housing, or grazing systems",
+      "Government livestock health departments and veterinary diagnostic laboratories responsible for poisoning surveillance"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation livestock health and smallholder resilience programs",
+      "FAO Technical Cooperation Programme on pesticide risk reduction and veterinary capacity building",
+      "World Organisation for Animal Health (WOAH) and national livestock ministry diagnostic capacity grants"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the spectrophotometric blood cholinesterase measurement into a standardized portable veterinary diagnostic kit for organophosphate poisoning in bovines, then pair it with treatment decision thresholds and farm-side training. Validation studies in field cases across cattle and buffalo would enable regulatory acceptance, veterinary adoption, and recurring sales of reagents and consumables.",
+    "bangladesh_context": "Bangladesh has dense livestock-farming systems and widespread agricultural pesticide use, creating practical demand for low-cost veterinary diagnostics that can detect organophosphate poisoning in cattle and buffalo near crop-livestock interfaces. A field-ready cholinesterase test could support district veterinary services, improve livestock survival, and align with stronger pesticide stewardship and residue-control efforts relevant to both dairy and aquaculture-adjacent rural economies.",
+    "business_ideas": [
+      "A veterinary field diagnostic kit for rapid cholinesterase screening in cattle and buffalo exposed to organophosphate pesticides, using portable photometric or colorimetric measurement to triage poisoning cases and guide atropine/oxime treatment decisions.",
+      "A livestock toxicology decision-support platform that records pesticide exposure history, blood ChE test values, symptoms, and treatment outcomes to generate poisoning alerts and treatment guidance for veterinarians.",
+      "A pesticide-safe livestock management and poisoning recognition training package for rural extension networks, combining cholinesterase testing protocols with emergency response and pesticide handling education.",
+      "A validated laboratory assay panel and reference range service for bovine organophosphate exposure studies, including erythrocyte/plasma ChE benchmarking and toxicodynamic interpretation."
+    ],
+    "saas_ideas": [
+      "A livestock toxicology decision-support platform that records pesticide exposure history, blood ChE test values, symptoms, and treatment outcomes to generate poisoning alerts and treatment guidance for veterinarians."
+    ],
+    "processed_at": "2026-06-03T18:46:59.834034+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7140374338",
+    "title": "Highly Hazardous Pesticides in Bangladesh: First National Inventory, Risk Profiling, Field Surveillance, and Multi-Stakeholder Policy Consensus for Mitigation",
+    "year": 2026,
+    "journal": "SSRN Electronic Journal",
+    "doi": "https://doi.org/10.2139/ssrn.6473484",
+    "citations": 0,
+    "authors": [
+      "Gopal Das",
+      "Md. Romij Uddin",
+      "Naznin Nahar",
+      "Mahbubur Rahman",
+      "Mohammed Mudassir Uddin",
+      "Md. Monirul Islam",
+      "Khondoker M. G. Dastogeer"
+    ],
+    "keywords": [
+      "Hazardous waste",
+      "Pesticide",
+      "Risk assessment",
+      "Enforcement",
+      "Hazard analysis",
+      "Agriculture",
+      "Hazard"
+    ],
+    "summary": "This paper likely set out to produce Bangladesh’s first nationwide inventory of highly hazardous pesticides (HHPs), profile their risks across crop systems, and document on-the-ground handling, sale, and enforcement conditions through field surveillance. The likely key finding is that multiple pesticide active ingredients used or marketed in Bangladesh meet international HHP criteria, with significant gaps in labeling, farmer safety practices, retail compliance, and enforcement, leading the authors to build a multi-stakeholder policy consensus around phase-out, substitution, tighter monitoring, and safer pest management alternatives.",
+    "methodology": "Based on the title and keywords, the study likely used a mixed-methods national assessment combining: (1) compilation of a national inventory of registered, marketed, or observed pesticide active ingredients in Bangladesh; (2) hazard classification and risk profiling against WHO hazard classes, FAO/WHO HHP criteria, acute toxicity, chronic toxicity, environmental persistence, and ecotoxicity benchmarks; (3) field surveillance across agricultural regions through farm, dealer, and market surveys, observational audits, and possibly key informant interviews with regulators, extension staff, importers, and retailers; and (4) a multi-stakeholder consultation or Delphi/workshop process to reach policy consensus on mitigation options such as restriction, substitution, enforcement strengthening, and integrated pest management adoption.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Frequency distribution analysis",
+        "Cross-tabulation",
+        "Risk ranking/scoring matrix",
+        "Hazard classification mapping",
+        "Comparative prevalence analysis by district/crop/pesticide class",
+        "Likert-scale analysis from stakeholder consultations",
+        "Weighted scoring or multi-criteria decision analysis (MCDA) for prioritizing HHPs",
+        "Consensus analysis from stakeholder workshops",
+        "Compliance rate estimation",
+        "Possibly chi-square test of association",
+        "Possibly logistic regression for unsafe use or non-compliance predictors",
+        "Possibly geospatial hotspot identification"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "R",
+        "Stata",
+        "QGIS",
+        "ArcGIS",
+        "NVivo"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "sf",
+        "sp",
+        "raster",
+        "tmap",
+        "readxl",
+        "janitor",
+        "forcats",
+        "leaflet",
+        "ordinal",
+        "MASS"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "geopandas",
+        "shapely",
+        "statsmodels",
+        "scikit-learn",
+        "openpyxl"
+      ],
+      "ai_ml_techniques": [
+        "Risk classification models",
+        "Clustering of high-risk districts or pesticide profiles",
+        "Anomaly detection for illegal or unusual product distribution patterns",
+        "Random forest for predicting unsafe handling or exposure hotspots"
+      ],
+      "gis_remote_sensing": [
+        "QGIS",
+        "ArcGIS",
+        "District-level pesticide risk mapping",
+        "Hotspot analysis",
+        "Choropleth mapping of HHP prevalence and enforcement gaps",
+        "Spatial overlay with cropping intensity or agro-ecological zones"
+      ],
+      "other_tech": [
+        "Mobile survey data collection (e.g., KoboToolbox/ODK)",
+        "Regulatory database reconciliation",
+        "Stakeholder workshop facilitation tools",
+        "Label auditing and product registry review"
+      ]
+    },
+    "findings": [
+      "Bangladesh likely has a substantial number of pesticide active ingredients and formulated products that qualify as highly hazardous under international criteria, including compounds of acute, chronic, reproductive, endocrine, or ecotoxicological concern.",
+      "Field surveillance likely found unsafe storage, inadequate PPE use, poor label comprehension, informal advisory influence from dealers, and inconsistent compliance with sales and application rules, especially in intensive vegetable and rice-growing areas.",
+      "The study likely concluded that regulatory lists, market surveillance, and enforcement are fragmented, but that stakeholders can converge on a practical mitigation package centered on phased restriction of priority HHPs, safer substitutes, strengthened residue and market monitoring, and expanded IPM training."
+    ],
+    "research_gaps": [
+      "The paper likely lacks direct human biomonitoring or clinical exposure data linking specific HHP use to farmer, consumer, or ecological health outcomes in Bangladesh.",
+      "Field surveillance may be cross-sectional and may not capture seasonal variation, illegal cross-border trade, counterfeit products, or longitudinal changes after policy interventions.",
+      "Risk profiling is likely based mainly on hazard classification and observed practices rather than full probabilistic exposure assessment, residue analytics, or farm-level cost-benefit comparisons of alternatives."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A national pesticide risk intelligence and compliance platform that integrates product registry data, HHP classification, district-level surveillance, retailer licensing, and enforcement alerts for regulators and large agribusiness buyers in Bangladesh.",
+        "target_customers": "Department of Agricultural Extension, Ministry of Agriculture units, pesticide regulators, export-oriented produce aggregators, large NGOs running safe agriculture programs",
+        "revenue_model": "Annual enterprise subscription, government implementation contract, configuration and analytics fees",
+        "tech_stack_needed": "Cloud database, web dashboard, GIS layers, mobile inspection app, rules engine for HHP classification, analytics API, role-based access control",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language pesticide advisory app for farmers and agro-dealers that scans product labels, flags HHP status, suggests approved safer substitutes, and gives crop-specific dose, PPE, and pre-harvest interval guidance.",
+        "target_customers": "Smallholder vegetable farmers, rice farmers, agro-input retailers, contract farming networks, extension programs",
+        "revenue_model": "Freemium app, retailer premium listings, B2B licensing to NGOs and input companies, sponsored advisory modules",
+        "tech_stack_needed": "Android app, OCR/barcode scanning, offline product database, recommendation engine, Bengali UX, push notification system",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "HHP transition and compliance consulting for agribusinesses and development programs to phase out hazardous molecules, redesign crop protection protocols, and prepare for export residue compliance.",
+        "target_customers": "Export vegetable packers, tea estates, contract growers, NGOs, donor-funded agriculture projects",
+        "revenue_model": "Project-based consulting fee, training package fee, compliance audit retainers",
+        "tech_stack_needed": "Expert toxicology database, residue risk frameworks, audit templates, training content, field monitoring tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A certified pesticide stewardship and safe-use training program for dealers, spray operators, and farmer producer groups focused on HHP identification, substitution, PPE, storage, and disposal.",
+        "target_customers": "Agrochemical distributors, dealer associations, NGOs, extension departments, commercial farms",
+        "revenue_model": "Per-trainee fee, institutional contracts, certification renewal fees",
+        "tech_stack_needed": "Curriculum, LMS or mobile learning module, assessment engine, certification system, field demonstration kits",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Subscription-based district-level HHP market surveillance and risk mapping service combining field observations, product availability, enforcement trends, and crop calendars.",
+        "target_customers": "Development agencies, agrochemical firms shifting to safer products, insurers, banks financing agri-value chains, policy think tanks",
+        "revenue_model": "Data subscription, custom reports, API/data licensing",
+        "tech_stack_needed": "Field data collection pipeline, geospatial analytics, dashboarding, ETL workflows, secure data hosting",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A portfolio of safer biopesticides and IPM-compatible crop protection inputs positioned as substitutes for priority HHPs in Bangladesh’s vegetable and rice systems.",
+        "target_customers": "Vegetable farmers, rice farmers, agri-retail chains, NGO-supported farmer groups",
+        "revenue_model": "Product sales through dealer networks and contract farming channels",
+        "tech_stack_needed": "Formulation R&D, registration support, efficacy trials, distribution network, extension demonstrations",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh government regulators and inspection agencies responsible for pesticide registration, market surveillance, and enforcement",
+      "Smallholder farmers in high pesticide-use systems such as vegetables, rice, and fruit production who need safer and simpler decision tools",
+      "Agro-input retailers and distributors who require compliance support, product differentiation, and stewardship training",
+      "Export-oriented agribusinesses and produce aggregators needing lower residue risk and traceable pesticide compliance",
+      "NGOs and donor-funded agricultural development programs implementing IPM, occupational safety, and food safety interventions"
+    ],
+    "funding_opportunities": [
+      "FAO technical cooperation and pesticide risk reduction programs in Bangladesh",
+      "World Bank agricultural competitiveness, food safety, or environmental health projects",
+      "IFC or FCDO-backed agribusiness and safe supply chain programs",
+      "USAID Bangladesh agriculture, food safety, and resilience funding windows",
+      "Gates Foundation smallholder agriculture and digital advisory initiatives",
+      "IDRC climate-resilient and inclusive agriculture grants",
+      "CGIAR initiatives on sustainable intensification and pesticide reduction",
+      "UNDP/GEF chemicals and waste management funding"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the national HHP inventory and risk profiling framework into a digital compliance and advisory platform: first as a regulator-facing database and inspection dashboard, then as a farmer/dealer mobile decision tool that identifies hazardous products and recommends safer substitutes. Pairing this with certified training and district surveillance services creates recurring revenue while directly operationalizing the paper’s policy consensus.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because pesticide use is intensive in rice and especially vegetable systems, while enforcement capacity, dealer advisory quality, and farmer safety practices remain uneven. It also matters for fisheries indirectly, since runoff from hazardous pesticides can affect inland aquaculture ponds, floodplain fisheries, and export food safety standards, creating a strong market and policy case for better monitoring and safer alternatives.",
+    "business_ideas": [
+      "A national pesticide risk intelligence and compliance platform that integrates product registry data, HHP classification, district-level surveillance, retailer licensing, and enforcement alerts for regulators and large agribusiness buyers in Bangladesh.",
+      "A Bengali-language pesticide advisory app for farmers and agro-dealers that scans product labels, flags HHP status, suggests approved safer substitutes, and gives crop-specific dose, PPE, and pre-harvest interval guidance.",
+      "HHP transition and compliance consulting for agribusinesses and development programs to phase out hazardous molecules, redesign crop protection protocols, and prepare for export residue compliance.",
+      "A certified pesticide stewardship and safe-use training program for dealers, spray operators, and farmer producer groups focused on HHP identification, substitution, PPE, storage, and disposal.",
+      "Subscription-based district-level HHP market surveillance and risk mapping service combining field observations, product availability, enforcement trends, and crop calendars."
+    ],
+    "saas_ideas": [
+      "A national pesticide risk intelligence and compliance platform that integrates product registry data, HHP classification, district-level surveillance, retailer licensing, and enforcement alerts for regulators and large agribusiness buyers in Bangladesh."
+    ],
+    "processed_at": "2026-06-03T18:48:19.129062+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7155201803",
+    "title": "Farmers’ Awareness on Excessive Pesticide Use in Vegetable Cultivation: A Case Study from Shariatpur District of Bangladesh",
+    "year": 2026,
+    "journal": "Journal of Agroforestry and Environment",
+    "doi": "https://doi.org/10.55706/jae1905",
+    "citations": 0,
+    "authors": [
+      "Md Saleh Chowdhury",
+      "Md Abdul Bashar",
+      "Mohummed Shofi Ullah Mazumder",
+      "Md. Jony Ali",
+      "Md Saifuddin"
+    ],
+    "keywords": [
+      "Agriculture",
+      "Farm income",
+      "Pesticide",
+      "Agricultural extension",
+      "Environmental pollution",
+      "Environmental management system",
+      "Regression analysis"
+    ],
+    "summary": "This study assessed how aware vegetable farmers in Bhedarganj Upazila, Shariatpur District are of environmental pollution caused by excessive pesticide use and identified which farmer characteristics most influence that awareness. Using survey data from 105 farmers, the authors found that awareness was generally moderate to high, and that cosmopoliteness, farming experience, organizational participation, and extension media contact significantly improved awareness, while age, education, farm size, and income did not show significant effects.",
+    "methodology": "The research used a cross-sectional field survey of 105 vegetable farmers in Bhedarganj Upazila, Shariatpur District, Bangladesh. Data were collected on socio-economic characteristics, farm size, annual income, training exposure, extension media contact, organizational participation, cosmopoliteness, farming experience, and awareness of environmental pollution from excessive pesticide use, likely through a structured interview schedule or questionnaire using scored awareness items. The study then applied descriptive statistics to profile respondents and multiple regression analysis to explain variation in awareness scores based on selected socio-economic predictors.",
+    "statistical_analysis": {
+      "methods": [
+        "Cross-sectional survey design",
+        "Structured questionnaire/interview-based data collection",
+        "Descriptive statistics (frequencies, percentages, means, standard deviation)",
+        "Awareness scoring/index construction",
+        "Multiple linear regression",
+        "Model significance testing using p-values/F-test",
+        "Coefficient significance testing (t-tests)",
+        "Coefficient of determination (R²) and adjusted R²"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Stata",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "car",
+        "ggplot2",
+        "dplyr",
+        "psych",
+        "broom"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "scikit-learn",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Multiple regression as a baseline predictive model",
+        "Potential future use of random forest for awareness segmentation",
+        "Potential clustering for farmer typology and intervention targeting"
+      ],
+      "gis_remote_sensing": [
+        "None reported in the abstract",
+        "Potential future integration of GIS-based hotspot mapping of pesticide-intensive vegetable areas"
+      ],
+      "other_tech": [
+        "Farmer extension media channels",
+        "Survey-based awareness assessment instruments"
+      ]
+    },
+    "findings": [
+      "Awareness of environmental pollution from excessive pesticide use was moderate for 46% of farmers and high for 39%, with a mean awareness score of 18.70 (SD = 3.43).",
+      "The explanatory variables jointly accounted for 63% of the variation in awareness (R² = 0.6325; adjusted R² = 0.5934; p < 0.001), indicating a strong socio-economic basis for awareness differences.",
+      "Cosmopoliteness, farming experience, organizational participation, and extension media contact were significant positive predictors of awareness, whereas age, education, farm size, and annual income were not statistically significant predictors."
+    ],
+    "research_gaps": [
+      "The study is limited to 105 farmers in one upazila of Shariatpur, so results may not generalize across Bangladesh's diverse vegetable-producing regions.",
+      "The research measures awareness rather than actual pesticide application behavior, residue levels, health outcomes, or environmental contamination, leaving the awareness-behavior gap unresolved.",
+      "The cross-sectional design cannot establish causality or evaluate whether extension, training, or farmer organization interventions produce sustained reductions in pesticide misuse over time."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-language pesticide advisory app for vegetable farmers that provides crop-stage-specific spray guidance, pre-harvest interval reminders, safe dosage calculators, and integrated pest management alternatives tailored to local crops in Bangladesh.",
+        "target_customers": "Smallholder and semi-commercial vegetable farmers in Bangladesh, especially those with moderate extension access; NGOs and agri-development projects distributing digital advisory tools",
+        "revenue_model": "Freemium farmer app with paid institutional licenses for NGOs, input companies, and extension programs; sponsored advisory content; premium analytics subscription for agribusiness partners",
+        "tech_stack_needed": "Android app, SMS/IVR fallback for low-literacy users, crop and pesticide rule engine, Bangla UI, cloud database, farmer profiling, analytics dashboard, optional ML recommendation layer",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A paid train-the-trainer program on safe pesticide use, environmental risk reduction, and IPM delivered through farmer organizations and agro-input retailers, converting the study's key predictors into structured awareness-building modules.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, farmer cooperatives, agro-dealer networks, contract farming companies, CSR programs in Bangladesh",
+        "revenue_model": "Per-training contract fees, certification fees, annual refresher subscriptions, donor-funded implementation packages",
+        "tech_stack_needed": "Standardized curriculum, printed and digital training materials, learning management platform, field demo kits, monitoring and evaluation dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "An extension intelligence platform that helps extension agencies identify low-awareness farmer segments and optimize outreach using survey data, training records, and communication history.",
+        "target_customers": "Government extension services, agricultural NGOs, development agencies, agribusinesses running farmer engagement programs",
+        "revenue_model": "Annual SaaS subscription, setup fees, custom analytics and dashboard consulting",
+        "tech_stack_needed": "Web dashboard, farmer database, segmentation algorithms, survey data ingestion tools, reporting engine, mobile enumerator app, API integrations",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "District-level pesticide risk management advisory service combining farmer awareness diagnostics, extension planning, and local regulatory recommendations for safer vegetable production clusters.",
+        "target_customers": "Local government bodies, agricultural policy units, donor-funded rural development programs, public health agencies",
+        "revenue_model": "Consulting retainers, project-based policy studies, donor-funded technical assistance contracts",
+        "tech_stack_needed": "Survey toolkit, statistical analysis workflow, GIS-ready district profiling templates, reporting dashboards, policy simulation spreadsheets",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial bundling of low-toxicity biopesticides and IPM starter kits with advisory support for vegetable farmers seeking alternatives to heavy chemical pesticide dependence.",
+        "target_customers": "Vegetable farmers in peri-urban and rural Bangladesh, especially organized farmer groups and safe-produce supply chains",
+        "revenue_model": "Direct product sales through agro-dealers, bundled subscription with advisory support, distributor margins",
+        "tech_stack_needed": "Biopesticide formulations, supply chain and packaging, field demonstration plots, QR-coded usage instructions, dealer training network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder vegetable farmers in Bangladesh with limited formal training but active engagement in local farmer groups",
+      "Department of Agricultural Extension field offices and government-supported agricultural training centers",
+      "NGOs, donor projects, and agribusinesses operating sustainable agriculture, food safety, or contract farming programs in southern and central Bangladesh"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research and extension support programs",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh",
+      "IFAD and World Bank agricultural modernization, climate-smart agriculture, and farmer advisory projects in Bangladesh",
+      "FAO pesticide risk reduction and sustainable agriculture technical assistance programs",
+      "USAID Feed the Future Bangladesh agriculture and nutrition-related innovation windows",
+      "CGIAR initiatives on sustainable intensification, food systems, and safe agrifood value chains"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the identified awareness drivers into a Bangla digital advisory and training product that targets farmers through extension media, farmer groups, and local organizations. Pilot the tool in pesticide-intensive vegetable districts, measure changes in spray practices and input purchasing behavior, then scale via government extension and NGO licensing.",
+    "bangladesh_context": "Although this paper is about vegetable cultivation rather than fisheries, it is highly relevant to Bangladesh because pesticide runoff from vegetable farms can affect ponds, canals, floodplains, and small-scale aquaculture systems that are tightly linked to rural livelihoods. The findings support commercially viable extension, compliance, and safer-input solutions in a market where Bangladesh is pushing for improved food safety, environmental protection, and sustainable intensification.",
+    "business_ideas": [
+      "A Bangla-language pesticide advisory app for vegetable farmers that provides crop-stage-specific spray guidance, pre-harvest interval reminders, safe dosage calculators, and integrated pest management alternatives tailored to local crops in Bangladesh.",
+      "A paid train-the-trainer program on safe pesticide use, environmental risk reduction, and IPM delivered through farmer organizations and agro-input retailers, converting the study's key predictors into structured awareness-building modules.",
+      "An extension intelligence platform that helps extension agencies identify low-awareness farmer segments and optimize outreach using survey data, training records, and communication history.",
+      "District-level pesticide risk management advisory service combining farmer awareness diagnostics, extension planning, and local regulatory recommendations for safer vegetable production clusters.",
+      "Commercial bundling of low-toxicity biopesticides and IPM starter kits with advisory support for vegetable farmers seeking alternatives to heavy chemical pesticide dependence."
+    ],
+    "saas_ideas": [
+      "An extension intelligence platform that helps extension agencies identify low-awareness farmer segments and optimize outreach using survey data, training records, and communication history."
+    ],
+    "processed_at": "2026-06-03T18:48:55.336905+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4413818113",
+    "title": "Integrated Biomarker Responses Reveal Cypermethrin-Induced Stress and Organ Damage in Nile Tilapia: Insights into Hepatic, Neural, and Hematological Toxicity",
+    "year": 2025,
+    "journal": "Research Square",
+    "doi": "https://doi.org/10.21203/rs.3.rs-7200428/v1",
+    "citations": 0,
+    "authors": [
+      "Maria Binte Moin",
+      "Shaon Kumar Mondol",
+      "Sadia Ibnat",
+      "Zakir Hossain"
+    ],
+    "keywords": [
+      "Cypermethrin",
+      "Nile tilapia",
+      "Biomarker",
+      "Toxicity",
+      "Biology",
+      "Internal medicine",
+      "Medicine",
+      "Fish <Actinopterygii>",
+      "Pesticide",
+      "Oreochromis",
+      "Ecology",
+      "Fishery",
+      "Biochemistry"
+    ],
+    "summary": "This research investigates the toxic effects of cypermethrin, a common pesticide, on Nile Tilapia by analyzing integrated biomarker responses. The study reveals that cypermethrin induces significant stress and organ damage, specifically affecting hepatic (liver), neural (nervous system), and hematological (blood) functions in the fish.",
+    "methodology": "The research employs a laboratory-based experimental design, exposing Nile Tilapia to cypermethrin to assess its toxicological impact. The methodology involves measuring and integrating various biomarker responses to identify and quantify stress and organ damage across hepatic, neural, and hematological systems, likely through biochemical assays and physiological assessments.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Cypermethrin exposure induces significant physiological stress in Nile Tilapia.",
+      "Cypermethrin causes damage to the hepatic (liver) system of Nile Tilapia.",
+      "The pesticide leads to neural (nervous system) toxicity in Nile Tilapia.",
+      "Hematological (blood) parameters in Nile Tilapia are adversely affected by cypermethrin.",
+      "Integrated biomarker responses are effective in revealing the multi-organ toxicity induced by cypermethrin."
+    ],
+    "research_gaps": [
+      "The study does not explicitly address the long-term or chronic effects of cypermethrin exposure on Nile Tilapia populations.",
+      "The ecological implications of cypermethrin contamination on wild fish populations and aquatic ecosystems beyond individual fish health are not detailed.",
+      "Specific mitigation strategies or bioremediation approaches to counteract cypermethrin toxicity in aquaculture settings are not explored.",
+      "The potential impact of consuming cypermethrin-contaminated Nile Tilapia on human health is not investigated."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a rapid, on-site diagnostic kit for aquaculture farms to detect early signs of cypermethrin-induced stress and organ damage in Nile Tilapia and other farmed fish species, enabling proactive health management.",
+        "target_customers": "Aquaculture farmers, fish farm managers, fishery regulatory bodies, environmental monitoring agencies.",
+        "revenue_model": "Product sale per kit, subscription for regular testing services, bulk sales to large aquaculture operations.",
+        "tech_stack_needed": "Biomarker assay development, portable spectrophotometry or immunoassay technology, mobile app for data interpretation.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer specialized consulting services to aquaculture farms and regulatory bodies on pesticide risk assessment, water quality management, and fish health monitoring protocols to prevent and mitigate cypermethrin toxicity.",
+        "target_customers": "Commercial aquaculture farms, government fishery departments, environmental protection agencies, NGOs focused on sustainable aquaculture.",
+        "revenue_model": "Consulting fees per project or retainer-based services, training program fees.",
+        "tech_stack_needed": "Expert knowledge in aquatic toxicology, environmental chemistry, fish pathology, data analysis tools for water quality monitoring.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Aquaculture Farmers: Seeking solutions for fish health management and prevention of pesticide-induced losses in Nile Tilapia and other farmed species.",
+      "Fishery Regulatory Bodies: Government agencies responsible for setting and enforcing water quality standards and ensuring food safety in the aquaculture sector.",
+      "Environmental Monitoring Agencies: Organizations tasked with assessing and mitigating pesticide pollution in aquatic ecosystems.",
+      "Pesticide Manufacturers: Companies interested in developing safer alternatives or understanding the environmental impact of their products."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising pathway involves leveraging the identified biomarkers to develop a rapid, cost-effective diagnostic kit for aquaculture farms, allowing for early detection of cypermethrin toxicity and enabling timely intervention to protect fish health and ensure food safety.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh, a country with a significant aquaculture sector, particularly for Nile Tilapia (Oreochromis niloticus). The widespread use of pesticides in agriculture often leads to runoff into water bodies, posing a direct threat to fish farms and wild fisheries, making this study crucial for sustainable aquaculture practices and food security in the region.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-13T09:20:10.778495+00:00"
+  }
+]

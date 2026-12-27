@@ -1,0 +1,1943 @@
+[
+    {
+        "id": "https://openalex.org/W3092538231",
+        "doi": "https://doi.org/10.1007/s10389-020-01378-w",
+        "title": "Influence of sociodemographic factors on child mortality in Bangladesh: a multivariate analysis",
+        "display_name": "Influence of sociodemographic factors on child mortality in Bangladesh: a multivariate analysis",
+        "relevance_score": 77.30834,
+        "publication_year": 2020,
+        "publication_date": "2020-10-10",
+        "ids": {
+            "openalex": "https://openalex.org/W3092538231",
+            "doi": "https://doi.org/10.1007/s10389-020-01378-w",
+            "mag": "3092538231"
+        },
+        "language": "en",
+        "primary_location": {
+            "id": "doi:10.1007/s10389-020-01378-w",
+            "is_oa": false,
+            "landing_page_url": "https://doi.org/10.1007/s10389-020-01378-w",
+            "pdf_url": null,
+            "source": {
+                "id": "https://openalex.org/S4210187426",
+                "display_name": "Journal of Public Health",
+                "issn_l": "0943-1853",
+                "issn": [
+                    "0943-1853",
+                    "1613-2238",
+                    "2198-1833"
+                ],
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": true,
+                "host_organization": "https://openalex.org/P4310319900",
+                "host_organization_name": "Springer Science+Business Media",
+                "host_organization_lineage": [
+                    "https://openalex.org/P4310319900",
+                    "https://openalex.org/P4310319965"
+                ],
+                "host_organization_lineage_names": [
+                    "Springer Science+Business Media",
+                    "Springer Nature"
+                ],
+                "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Journal of Public Health",
+            "raw_type": "journal-article"
+        },
+        "type": "article",
+        "indexed_in": [
+            "crossref"
+        ],
+        "open_access": {
+            "is_oa": false,
+            "oa_status": "closed",
+            "oa_url": null,
+            "any_repository_has_fulltext": false
+        },
+        "authorships": [
+            {
+                "author_position": "first",
+                "author": {
+                    "id": "https://openalex.org/A5025561076",
+                    "display_name": "Iqramul Haq",
+                    "orcid": "https://orcid.org/0000-0002-9183-120X"
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I90340485",
+                        "display_name": "Sher-e-Bangla Agricultural University",
+                        "ror": "https://ror.org/03ht0cf17",
+                        "country_code": "BD",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "BD"
+                ],
+                "is_corresponding": false,
+                "raw_author_name": "Iqramul Haq",
+                "raw_affiliation_strings": [
+                    "Department of Agricultural Statistics, Sher-e-Bangla Agricultural University, Dhaka, 1207, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Department of Agricultural Statistics, Sher-e-Bangla Agricultural University, Dhaka, 1207, Bangladesh",
+                        "institution_ids": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5101141982",
+                    "display_name": "Mahabub Alam",
+                    "orcid": null
+                },
+                "institutions": [],
+                "countries": [],
+                "is_corresponding": false,
+                "raw_author_name": "Mahabub Alam",
+                "raw_affiliation_strings": [
+                    "Bangladesh Bureau of Statistics (BBS), Statistics and Informatics Division, Ministry of Planning, Dhaka, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Bangladesh Bureau of Statistics (BBS), Statistics and Informatics Division, Ministry of Planning, Dhaka, Bangladesh",
+                        "institution_ids": []
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5109251294",
+                    "display_name": "Aminul Islam",
+                    "orcid": null
+                },
+                "institutions": [],
+                "countries": [],
+                "is_corresponding": false,
+                "raw_author_name": "Aminul Islam",
+                "raw_affiliation_strings": [
+                    "Office of the Deputy Commissioner, Shariatpur, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Office of the Deputy Commissioner, Shariatpur, Bangladesh",
+                        "institution_ids": []
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5088764230",
+                    "display_name": "Mofasser Rahman",
+                    "orcid": "https://orcid.org/0000-0003-1530-2610"
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I90340485",
+                        "display_name": "Sher-e-Bangla Agricultural University",
+                        "ror": "https://ror.org/03ht0cf17",
+                        "country_code": "BD",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "BD"
+                ],
+                "is_corresponding": false,
+                "raw_author_name": "Mofasser Rahman",
+                "raw_affiliation_strings": [
+                    "Department of Agribusiness and Marketing, Sher-e-Bangla Agricultural University, Dhaka, 1207, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Department of Agribusiness and Marketing, Sher-e-Bangla Agricultural University, Dhaka, 1207, Bangladesh",
+                        "institution_ids": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5100679952",
+                    "display_name": "Abdul Latif",
+                    "orcid": "https://orcid.org/0000-0002-4289-575X"
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I90340485",
+                        "display_name": "Sher-e-Bangla Agricultural University",
+                        "ror": "https://ror.org/03ht0cf17",
+                        "country_code": "BD",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "BD"
+                ],
+                "is_corresponding": false,
+                "raw_author_name": "Abdul Latif",
+                "raw_affiliation_strings": [
+                    "Department of Agricultural Statistics, Sher-e-Bangla Agricultural University, Dhaka, 1207, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Department of Agricultural Statistics, Sher-e-Bangla Agricultural University, Dhaka, 1207, Bangladesh",
+                        "institution_ids": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5088932183",
+                    "display_name": "Md. Injamul Haq Methun",
+                    "orcid": "https://orcid.org/0000-0001-5985-6653"
+                },
+                "institutions": [],
+                "countries": [],
+                "is_corresponding": false,
+                "raw_author_name": "Md Injamul Haq Methun",
+                "raw_affiliation_strings": [
+                    "Statistic Discipline, Tejgaon College, Dhaka, 1215, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Statistic Discipline, Tejgaon College, Dhaka, 1215, Bangladesh",
+                        "institution_ids": []
+                    }
+                ]
+            },
+            {
+                "author_position": "last",
+                "author": {
+                    "id": "https://openalex.org/A5043528936",
+                    "display_name": "Ashis Talukder",
+                    "orcid": "https://orcid.org/0000-0002-2205-0696"
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I124386471",
+                        "display_name": "Khulna University",
+                        "ror": "https://ror.org/05pny7s12",
+                        "country_code": "BD",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I124386471"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "BD"
+                ],
+                "is_corresponding": true,
+                "raw_author_name": "Ashis Talukder",
+                "raw_affiliation_strings": [
+                    "Statistics Discipline, Khulna University, Khulna, 9208, Bangladesh"
+                ],
+                "raw_orcid": "https://orcid.org/0000-0002-2205-0696",
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Statistics Discipline, Khulna University, Khulna, 9208, Bangladesh",
+                        "institution_ids": [
+                            "https://openalex.org/I124386471"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "institutions": [],
+        "countries_distinct_count": 1,
+        "institutions_distinct_count": 7,
+        "corresponding_author_ids": [
+            "https://openalex.org/A5043528936"
+        ],
+        "corresponding_institution_ids": [
+            "https://openalex.org/I124386471"
+        ],
+        "apc_list": {
+            "value": 2690,
+            "currency": "EUR",
+            "value_usd": 3390
+        },
+        "apc_paid": null,
+        "fwci": 0.9818,
+        "has_fulltext": false,
+        "cited_by_count": 8,
+        "citation_normalized_percentile": {
+            "value": 0.79447433,
+            "is_in_top_1_percent": false,
+            "is_in_top_10_percent": false
+        },
+        "cited_by_percentile_year": {
+            "min": 90,
+            "max": 98
+        },
+        "biblio": {
+            "volume": "30",
+            "issue": "5",
+            "first_page": "1079",
+            "last_page": "1086"
+        },
+        "is_retracted": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+            "id": "https://openalex.org/T10209",
+            "display_name": "Global Maternal and Child Health",
+            "score": 0.9993000030517578,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2735",
+                "display_name": "Pediatrics, Perinatology and Child Health"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/27",
+                "display_name": "Medicine"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/4",
+                "display_name": "Health Sciences"
+            }
+        },
+        "topics": [
+            {
+                "id": "https://openalex.org/T10209",
+                "display_name": "Global Maternal and Child Health",
+                "score": 0.9993000030517578,
+                "subfield": {
+                    "id": "https://openalex.org/subfields/2735",
+                    "display_name": "Pediatrics, Perinatology and Child Health"
+                },
+                "field": {
+                    "id": "https://openalex.org/fields/27",
+                    "display_name": "Medicine"
+                },
+                "domain": {
+                    "id": "https://openalex.org/domains/4",
+                    "display_name": "Health Sciences"
+                }
+            },
+            {
+                "id": "https://openalex.org/T10596",
+                "display_name": "Child Nutrition and Water Access",
+                "score": 0.9955999851226807,
+                "subfield": {
+                    "id": "https://openalex.org/subfields/2916",
+                    "display_name": "Nutrition and Dietetics"
+                },
+                "field": {
+                    "id": "https://openalex.org/fields/29",
+                    "display_name": "Nursing"
+                },
+                "domain": {
+                    "id": "https://openalex.org/domains/4",
+                    "display_name": "Health Sciences"
+                }
+            },
+            {
+                "id": "https://openalex.org/T14093",
+                "display_name": "Global Health and Epidemiology",
+                "score": 0.9851999878883362,
+                "subfield": {
+                    "id": "https://openalex.org/subfields/3605",
+                    "display_name": "Health Information Management"
+                },
+                "field": {
+                    "id": "https://openalex.org/fields/36",
+                    "display_name": "Health Professions"
+                },
+                "domain": {
+                    "id": "https://openalex.org/domains/4",
+                    "display_name": "Health Sciences"
+                }
+            }
+        ],
+        "keywords": [
+            {
+                "id": "https://openalex.org/keywords/poisson-regression",
+                "display_name": "Poisson regression",
+                "score": 0.6434926986694336
+            },
+            {
+                "id": "https://openalex.org/keywords/child-mortality",
+                "display_name": "Child mortality",
+                "score": 0.5620525479316711
+            },
+            {
+                "id": "https://openalex.org/keywords/rural-area",
+                "display_name": "Rural area",
+                "score": 0.5598567128181458
+            },
+            {
+                "id": "https://openalex.org/keywords/child-marriage",
+                "display_name": "Child marriage",
+                "score": 0.5068336129188538
+            },
+            {
+                "id": "https://openalex.org/keywords/demography",
+                "display_name": "Demography",
+                "score": 0.4803010821342468
+            },
+            {
+                "id": "https://openalex.org/keywords/urbanization",
+                "display_name": "Urbanization",
+                "score": 0.4652232825756073
+            },
+            {
+                "id": "https://openalex.org/keywords/poverty",
+                "display_name": "Poverty",
+                "score": 0.4359317719936371
+            },
+            {
+                "id": "https://openalex.org/keywords/geography",
+                "display_name": "Geography",
+                "score": 0.43175873160362244
+            },
+            {
+                "id": "https://openalex.org/keywords/government",
+                "display_name": "Government (linguistics)",
+                "score": 0.4216271638870239
+            },
+            {
+                "id": "https://openalex.org/keywords/developing-country",
+                "display_name": "Developing country",
+                "score": 0.4117226302623749
+            },
+            {
+                "id": "https://openalex.org/keywords/socioeconomics",
+                "display_name": "Socioeconomics",
+                "score": 0.4099539518356323
+            },
+            {
+                "id": "https://openalex.org/keywords/medicine",
+                "display_name": "Medicine",
+                "score": 0.4054200053215027
+            },
+            {
+                "id": "https://openalex.org/keywords/environmental-health",
+                "display_name": "Environmental health",
+                "score": 0.3547999858856201
+            },
+            {
+                "id": "https://openalex.org/keywords/population",
+                "display_name": "Population",
+                "score": 0.324026882648468
+            },
+            {
+                "id": "https://openalex.org/keywords/economic-growth",
+                "display_name": "Economic growth",
+                "score": 0.19879955053329468
+            },
+            {
+                "id": "https://openalex.org/keywords/sociology",
+                "display_name": "Sociology",
+                "score": 0.08431315422058105
+            }
+        ],
+        "concepts": [
+            {
+                "id": "https://openalex.org/C73269764",
+                "wikidata": "https://www.wikidata.org/wiki/Q954529",
+                "display_name": "Poisson regression",
+                "level": 3,
+                "score": 0.6434926986694336
+            },
+            {
+                "id": "https://openalex.org/C46299933",
+                "wikidata": "https://www.wikidata.org/wiki/Q61559",
+                "display_name": "Child mortality",
+                "level": 3,
+                "score": 0.5620525479316711
+            },
+            {
+                "id": "https://openalex.org/C129047720",
+                "wikidata": "https://www.wikidata.org/wiki/Q175185",
+                "display_name": "Rural area",
+                "level": 2,
+                "score": 0.5598567128181458
+            },
+            {
+                "id": "https://openalex.org/C2780673001",
+                "wikidata": "https://www.wikidata.org/wiki/Q1546421",
+                "display_name": "Child marriage",
+                "level": 3,
+                "score": 0.5068336129188538
+            },
+            {
+                "id": "https://openalex.org/C149923435",
+                "wikidata": "https://www.wikidata.org/wiki/Q37732",
+                "display_name": "Demography",
+                "level": 1,
+                "score": 0.4803010821342468
+            },
+            {
+                "id": "https://openalex.org/C39853841",
+                "wikidata": "https://www.wikidata.org/wiki/Q161078",
+                "display_name": "Urbanization",
+                "level": 2,
+                "score": 0.4652232825756073
+            },
+            {
+                "id": "https://openalex.org/C189326681",
+                "wikidata": "https://www.wikidata.org/wiki/Q10294",
+                "display_name": "Poverty",
+                "level": 2,
+                "score": 0.4359317719936371
+            },
+            {
+                "id": "https://openalex.org/C205649164",
+                "wikidata": "https://www.wikidata.org/wiki/Q1071",
+                "display_name": "Geography",
+                "level": 0,
+                "score": 0.43175873160362244
+            },
+            {
+                "id": "https://openalex.org/C2778137410",
+                "wikidata": "https://www.wikidata.org/wiki/Q2732820",
+                "display_name": "Government (linguistics)",
+                "level": 2,
+                "score": 0.4216271638870239
+            },
+            {
+                "id": "https://openalex.org/C83864248",
+                "wikidata": "https://www.wikidata.org/wiki/Q177323",
+                "display_name": "Developing country",
+                "level": 2,
+                "score": 0.4117226302623749
+            },
+            {
+                "id": "https://openalex.org/C45355965",
+                "wikidata": "https://www.wikidata.org/wiki/Q1643441",
+                "display_name": "Socioeconomics",
+                "level": 1,
+                "score": 0.4099539518356323
+            },
+            {
+                "id": "https://openalex.org/C71924100",
+                "wikidata": "https://www.wikidata.org/wiki/Q11190",
+                "display_name": "Medicine",
+                "level": 0,
+                "score": 0.4054200053215027
+            },
+            {
+                "id": "https://openalex.org/C99454951",
+                "wikidata": "https://www.wikidata.org/wiki/Q932068",
+                "display_name": "Environmental health",
+                "level": 1,
+                "score": 0.3547999858856201
+            },
+            {
+                "id": "https://openalex.org/C2908647359",
+                "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+                "display_name": "Population",
+                "level": 2,
+                "score": 0.324026882648468
+            },
+            {
+                "id": "https://openalex.org/C50522688",
+                "wikidata": "https://www.wikidata.org/wiki/Q189833",
+                "display_name": "Economic growth",
+                "level": 1,
+                "score": 0.19879955053329468
+            },
+            {
+                "id": "https://openalex.org/C144024400",
+                "wikidata": "https://www.wikidata.org/wiki/Q21201",
+                "display_name": "Sociology",
+                "level": 0,
+                "score": 0.08431315422058105
+            },
+            {
+                "id": "https://openalex.org/C162324750",
+                "wikidata": "https://www.wikidata.org/wiki/Q8134",
+                "display_name": "Economics",
+                "level": 0,
+                "score": 0.0
+            },
+            {
+                "id": "https://openalex.org/C142724271",
+                "wikidata": "https://www.wikidata.org/wiki/Q7208",
+                "display_name": "Pathology",
+                "level": 1,
+                "score": 0.0
+            },
+            {
+                "id": "https://openalex.org/C41895202",
+                "wikidata": "https://www.wikidata.org/wiki/Q8162",
+                "display_name": "Linguistics",
+                "level": 1,
+                "score": 0.0
+            },
+            {
+                "id": "https://openalex.org/C138885662",
+                "wikidata": "https://www.wikidata.org/wiki/Q5891",
+                "display_name": "Philosophy",
+                "level": 0,
+                "score": 0.0
+            }
+        ],
+        "mesh": [],
+        "locations_count": 1,
+        "locations": [
+            {
+                "id": "doi:10.1007/s10389-020-01378-w",
+                "is_oa": false,
+                "landing_page_url": "https://doi.org/10.1007/s10389-020-01378-w",
+                "pdf_url": null,
+                "source": {
+                    "id": "https://openalex.org/S4210187426",
+                    "display_name": "Journal of Public Health",
+                    "issn_l": "0943-1853",
+                    "issn": [
+                        "0943-1853",
+                        "1613-2238",
+                        "2198-1833"
+                    ],
+                    "is_oa": false,
+                    "is_in_doaj": false,
+                    "is_core": true,
+                    "host_organization": "https://openalex.org/P4310319900",
+                    "host_organization_name": "Springer Science+Business Media",
+                    "host_organization_lineage": [
+                        "https://openalex.org/P4310319900",
+                        "https://openalex.org/P4310319965"
+                    ],
+                    "host_organization_lineage_names": [
+                        "Springer Science+Business Media",
+                        "Springer Nature"
+                    ],
+                    "type": "journal"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Journal of Public Health",
+                "raw_type": "journal-article"
+            }
+        ],
+        "best_oa_location": null,
+        "sustainable_development_goals": [],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+            "pdf": false,
+            "grobid_xml": false
+        },
+        "content_urls": null,
+        "referenced_works_count": 31,
+        "referenced_works": [
+            "https://openalex.org/W575105079",
+            "https://openalex.org/W1168380530",
+            "https://openalex.org/W1520148470",
+            "https://openalex.org/W1577544030",
+            "https://openalex.org/W1766387602",
+            "https://openalex.org/W1815647985",
+            "https://openalex.org/W1963818072",
+            "https://openalex.org/W1966512047",
+            "https://openalex.org/W2039515263",
+            "https://openalex.org/W2047242196",
+            "https://openalex.org/W2053561626",
+            "https://openalex.org/W2062905083",
+            "https://openalex.org/W2075403932",
+            "https://openalex.org/W2122448141",
+            "https://openalex.org/W2141050415",
+            "https://openalex.org/W2169763377",
+            "https://openalex.org/W2246695730",
+            "https://openalex.org/W2327085847",
+            "https://openalex.org/W2412247133",
+            "https://openalex.org/W2578711027",
+            "https://openalex.org/W2594882101",
+            "https://openalex.org/W2617694600",
+            "https://openalex.org/W2742469457",
+            "https://openalex.org/W2795365224",
+            "https://openalex.org/W2885207437",
+            "https://openalex.org/W2887086888",
+            "https://openalex.org/W2901425762",
+            "https://openalex.org/W2904017404",
+            "https://openalex.org/W2947934572",
+            "https://openalex.org/W2948188568",
+            "https://openalex.org/W3140443256"
+        ],
+        "related_works": [
+            "https://openalex.org/W2392907783",
+            "https://openalex.org/W891751532",
+            "https://openalex.org/W1985072978",
+            "https://openalex.org/W2375489112",
+            "https://openalex.org/W2370838374",
+            "https://openalex.org/W4226462762",
+            "https://openalex.org/W3091243505",
+            "https://openalex.org/W3210962961",
+            "https://openalex.org/W4301818842",
+            "https://openalex.org/W4322011938"
+        ],
+        "abstract_inverted_index": null,
+        "counts_by_year": [
+            {
+                "year": 2026,
+                "cited_by_count": 1
+            },
+            {
+                "year": 2025,
+                "cited_by_count": 3
+            },
+            {
+                "year": 2024,
+                "cited_by_count": 1
+            },
+            {
+                "year": 2023,
+                "cited_by_count": 2
+            },
+            {
+                "year": 2022,
+                "cited_by_count": 1
+            }
+        ],
+        "updated_date": "2026-05-28T09:10:13.091523",
+        "created_date": "2025-10-10T00:00:00"
+    },
+    {
+        "id": "https://openalex.org/W2971552090",
+        "doi": "https://doi.org/10.15171/ijtmgh.2019.14",
+        "title": "Impact of Proximate Determinants on Fertility Transition Behind the Socio-demographic Factors in Bangladesh: A Hierarchical Approach from the National Survey",
+        "display_name": "Impact of Proximate Determinants on Fertility Transition Behind the Socio-demographic Factors in Bangladesh: A Hierarchical Approach from the National Survey",
+        "relevance_score": 58.424507,
+        "publication_year": 2019,
+        "publication_date": "2019-05-29",
+        "ids": {
+            "openalex": "https://openalex.org/W2971552090",
+            "doi": "https://doi.org/10.15171/ijtmgh.2019.14",
+            "mag": "2971552090"
+        },
+        "language": "en",
+        "primary_location": {
+            "id": "doi:10.15171/ijtmgh.2019.14",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.15171/ijtmgh.2019.14",
+            "pdf_url": "http://www.ijtmgh.com/article_92161_ffcd6b75c6de54aa77affdc2793c950e.pdf",
+            "source": {
+                "id": "https://openalex.org/S4210168531",
+                "display_name": "International Journal of Travel Medicine and Global Health",
+                "issn_l": "2322-1100",
+                "issn": [
+                    "2322-1100",
+                    "2476-5759"
+                ],
+                "is_oa": true,
+                "is_in_doaj": true,
+                "is_core": true,
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "journal"
+            },
+            "license": "cc-by",
+            "license_id": "https://openalex.org/licenses/cc-by",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "International Journal of Travel Medicine and Global Health",
+            "raw_type": "journal-article"
+        },
+        "type": "article",
+        "indexed_in": [
+            "crossref",
+            "doaj"
+        ],
+        "open_access": {
+            "is_oa": true,
+            "oa_status": "diamond",
+            "oa_url": "http://www.ijtmgh.com/article_92161_ffcd6b75c6de54aa77affdc2793c950e.pdf",
+            "any_repository_has_fulltext": false
+        },
+        "authorships": [
+            {
+                "author_position": "first",
+                "author": {
+                    "id": "https://openalex.org/A5025561076",
+                    "display_name": "Iqramul Haq",
+                    "orcid": "https://orcid.org/0000-0002-9183-120X"
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I90340485",
+                        "display_name": "Sher-e-Bangla Agricultural University",
+                        "ror": "https://ror.org/03ht0cf17",
+                        "country_code": "BD",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "BD"
+                ],
+                "is_corresponding": true,
+                "raw_author_name": "Iqramul Haq",
+                "raw_affiliation_strings": [
+                    "Department of Agricultural Statistics, Sher-e-Bangla Agricultural University, Dhaka-1207, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Department of Agricultural Statistics, Sher-e-Bangla Agricultural University, Dhaka-1207, Bangladesh",
+                        "institution_ids": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5077630222",
+                    "display_name": "Sheikh Giash Uddin",
+                    "orcid": null
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I4210125938",
+                        "display_name": "Jagannath University",
+                        "ror": "https://ror.org/02c4z7527",
+                        "country_code": "BD",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I4210125938"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "BD"
+                ],
+                "is_corresponding": false,
+                "raw_author_name": "Sheikh Giash Uddin",
+                "raw_affiliation_strings": [
+                    "Department of Statistics, Jagannath University, Dhaka -1100, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Department of Statistics, Jagannath University, Dhaka -1100, Bangladesh",
+                        "institution_ids": [
+                            "https://openalex.org/I4210125938"
+                        ]
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5086479996",
+                    "display_name": "Injamul Haq Methun",
+                    "orcid": null
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I120514687",
+                        "display_name": "Baqiyatallah University of Medical Sciences",
+                        "ror": "https://ror.org/01ysgtb61",
+                        "country_code": "IR",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I120514687"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "IR"
+                ],
+                "is_corresponding": false,
+                "raw_author_name": "Injamul Haq Methun",
+                "raw_affiliation_strings": [
+                    "Statistic Discipline, Tejgaon College, Dhaka-1215, Bangladesh",
+                    "Faculty of Medicine, Baqiyatallah University of Medical Sciences, Tehran, Iran"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Statistic Discipline, Tejgaon College, Dhaka-1215, Bangladesh",
+                        "institution_ids": []
+                    },
+                    {
+                        "raw_affiliation_string": "Faculty of Medicine, Baqiyatallah University of Medical Sciences, Tehran, Iran",
+                        "institution_ids": [
+                            "https://openalex.org/I120514687"
+                        ]
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5109251294",
+                    "display_name": "Aminul Islam",
+                    "orcid": null
+                },
+                "institutions": [],
+                "countries": [],
+                "is_corresponding": false,
+                "raw_author_name": "Aminul Islam",
+                "raw_affiliation_strings": [
+                    "Office of the Deputy Commissioner, Shariatpur, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Office of the Deputy Commissioner, Shariatpur, Bangladesh",
+                        "institution_ids": []
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5046966831",
+                    "display_name": "Sultana Bethe",
+                    "orcid": null
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I4210125938",
+                        "display_name": "Jagannath University",
+                        "ror": "https://ror.org/02c4z7527",
+                        "country_code": "BD",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I4210125938"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "BD"
+                ],
+                "is_corresponding": false,
+                "raw_author_name": "Sultana Bethe",
+                "raw_affiliation_strings": [
+                    "Department of Statistics, Jagannath University, Dhaka -1100, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Department of Statistics, Jagannath University, Dhaka -1100, Bangladesh",
+                        "institution_ids": [
+                            "https://openalex.org/I4210125938"
+                        ]
+                    }
+                ]
+            },
+            {
+                "author_position": "middle",
+                "author": {
+                    "id": "https://openalex.org/A5104215114",
+                    "display_name": "Abdul Latif",
+                    "orcid": null
+                },
+                "institutions": [
+                    {
+                        "id": "https://openalex.org/I90340485",
+                        "display_name": "Sher-e-Bangla Agricultural University",
+                        "ror": "https://ror.org/03ht0cf17",
+                        "country_code": "BD",
+                        "type": "education",
+                        "lineage": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ],
+                "countries": [
+                    "BD"
+                ],
+                "is_corresponding": false,
+                "raw_author_name": "Abdul Latif",
+                "raw_affiliation_strings": [
+                    "Department of Agricultural Statistics, Sher-e-Bangla Agricultural University, Dhaka-1207, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Department of Agricultural Statistics, Sher-e-Bangla Agricultural University, Dhaka-1207, Bangladesh",
+                        "institution_ids": [
+                            "https://openalex.org/I90340485"
+                        ]
+                    }
+                ]
+            },
+            {
+                "author_position": "last",
+                "author": {
+                    "id": "https://openalex.org/A5101141982",
+                    "display_name": "Mahabub Alam",
+                    "orcid": null
+                },
+                "institutions": [],
+                "countries": [],
+                "is_corresponding": false,
+                "raw_author_name": "Mahabub Alam",
+                "raw_affiliation_strings": [
+                    "Bangladesh Bureau of Statistics (BBS), Statistics and Informatics Division, Ministry of Planning, Dhaka, Bangladesh"
+                ],
+                "raw_orcid": null,
+                "affiliations": [
+                    {
+                        "raw_affiliation_string": "Bangladesh Bureau of Statistics (BBS), Statistics and Informatics Division, Ministry of Planning, Dhaka, Bangladesh",
+                        "institution_ids": []
+                    }
+                ]
+            }
+        ],
+        "institutions": [],
+        "countries_distinct_count": 2,
+        "institutions_distinct_count": 7,
+        "corresponding_author_ids": [
+            "https://openalex.org/A5025561076"
+        ],
+        "corresponding_institution_ids": [
+            "https://openalex.org/I90340485"
+        ],
+        "apc_list": null,
+        "apc_paid": null,
+        "fwci": 0.7567,
+        "has_fulltext": true,
+        "cited_by_count": 4,
+        "citation_normalized_percentile": {
+            "value": 0.77651754,
+            "is_in_top_1_percent": false,
+            "is_in_top_10_percent": false
+        },
+        "cited_by_percentile_year": {
+            "min": 90,
+            "max": 96
+        },
+        "biblio": {
+            "volume": "7",
+            "issue": "2",
+            "first_page": "62",
+            "last_page": "68"
+        },
+        "is_retracted": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+            "id": "https://openalex.org/T10209",
+            "display_name": "Global Maternal and Child Health",
+            "score": 0.9975000023841858,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2735",
+                "display_name": "Pediatrics, Perinatology and Child Health"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/27",
+                "display_name": "Medicine"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/4",
+                "display_name": "Health Sciences"
+            }
+        },
+        "topics": [
+            {
+                "id": "https://openalex.org/T10209",
+                "display_name": "Global Maternal and Child Health",
+                "score": 0.9975000023841858,
+                "subfield": {
+                    "id": "https://openalex.org/subfields/2735",
+                    "display_name": "Pediatrics, Perinatology and Child Health"
+                },
+                "field": {
+                    "id": "https://openalex.org/fields/27",
+                    "display_name": "Medicine"
+                },
+                "domain": {
+                    "id": "https://openalex.org/domains/4",
+                    "display_name": "Health Sciences"
+                }
+            },
+            {
+                "id": "https://openalex.org/T12728",
+                "display_name": "Demographic Trends and Gender Preferences",
+                "score": 0.9865000247955322,
+                "subfield": {
+                    "id": "https://openalex.org/subfields/3318",
+                    "display_name": "Gender Studies"
+                },
+                "field": {
+                    "id": "https://openalex.org/fields/33",
+                    "display_name": "Social Sciences"
+                },
+                "domain": {
+                    "id": "https://openalex.org/domains/2",
+                    "display_name": "Social Sciences"
+                }
+            },
+            {
+                "id": "https://openalex.org/T10596",
+                "display_name": "Child Nutrition and Water Access",
+                "score": 0.9589999914169312,
+                "subfield": {
+                    "id": "https://openalex.org/subfields/2916",
+                    "display_name": "Nutrition and Dietetics"
+                },
+                "field": {
+                    "id": "https://openalex.org/fields/29",
+                    "display_name": "Nursing"
+                },
+                "domain": {
+                    "id": "https://openalex.org/domains/4",
+                    "display_name": "Health Sciences"
+                }
+            }
+        ],
+        "keywords": [
+            {
+                "id": "https://openalex.org/keywords/fertility",
+                "display_name": "Fertility",
+                "score": 0.8426250219345093
+            },
+            {
+                "id": "https://openalex.org/keywords/demography",
+                "display_name": "Demography",
+                "score": 0.6309942603111267
+            },
+            {
+                "id": "https://openalex.org/keywords/total-fertility-rate",
+                "display_name": "Total fertility rate",
+                "score": 0.6100637912750244
+            },
+            {
+                "id": "https://openalex.org/keywords/demographic-transition",
+                "display_name": "Demographic transition",
+                "score": 0.5836511254310608
+            },
+            {
+                "id": "https://openalex.org/keywords/multilevel-model",
+                "display_name": "Multilevel model",
+                "score": 0.5008864402770996
+            },
+            {
+                "id": "https://openalex.org/keywords/population",
+                "display_name": "Population",
+                "score": 0.4290494918823242
+            },
+            {
+                "id": "https://openalex.org/keywords/environmental-health",
+                "display_name": "Environmental health",
+                "score": 0.33311712741851807
+            },
+            {
+                "id": "https://openalex.org/keywords/medicine",
+                "display_name": "Medicine",
+                "score": 0.2958027124404907
+            },
+            {
+                "id": "https://openalex.org/keywords/family-planning",
+                "display_name": "Family planning",
+                "score": 0.28845852613449097
+            },
+            {
+                "id": "https://openalex.org/keywords/sociology",
+                "display_name": "Sociology",
+                "score": 0.082835853099823
+            }
+        ],
+        "concepts": [
+            {
+                "id": "https://openalex.org/C518429986",
+                "wikidata": "https://www.wikidata.org/wiki/Q964401",
+                "display_name": "Fertility",
+                "level": 3,
+                "score": 0.8426250219345093
+            },
+            {
+                "id": "https://openalex.org/C149923435",
+                "wikidata": "https://www.wikidata.org/wiki/Q37732",
+                "display_name": "Demography",
+                "level": 1,
+                "score": 0.6309942603111267
+            },
+            {
+                "id": "https://openalex.org/C47122089",
+                "wikidata": "https://www.wikidata.org/wiki/Q285897",
+                "display_name": "Total fertility rate",
+                "level": 5,
+                "score": 0.6100637912750244
+            },
+            {
+                "id": "https://openalex.org/C143845886",
+                "wikidata": "https://www.wikidata.org/wiki/Q381763",
+                "display_name": "Demographic transition",
+                "level": 4,
+                "score": 0.5836511254310608
+            },
+            {
+                "id": "https://openalex.org/C53059260",
+                "wikidata": "https://www.wikidata.org/wiki/Q374758",
+                "display_name": "Multilevel model",
+                "level": 2,
+                "score": 0.5008864402770996
+            },
+            {
+                "id": "https://openalex.org/C2908647359",
+                "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+                "display_name": "Population",
+                "level": 2,
+                "score": 0.4290494918823242
+            },
+            {
+                "id": "https://openalex.org/C99454951",
+                "wikidata": "https://www.wikidata.org/wiki/Q932068",
+                "display_name": "Environmental health",
+                "level": 1,
+                "score": 0.33311712741851807
+            },
+            {
+                "id": "https://openalex.org/C71924100",
+                "wikidata": "https://www.wikidata.org/wiki/Q11190",
+                "display_name": "Medicine",
+                "level": 0,
+                "score": 0.2958027124404907
+            },
+            {
+                "id": "https://openalex.org/C2779076696",
+                "wikidata": "https://www.wikidata.org/wiki/Q1280670",
+                "display_name": "Family planning",
+                "level": 4,
+                "score": 0.28845852613449097
+            },
+            {
+                "id": "https://openalex.org/C144024400",
+                "wikidata": "https://www.wikidata.org/wiki/Q21201",
+                "display_name": "Sociology",
+                "level": 0,
+                "score": 0.082835853099823
+            },
+            {
+                "id": "https://openalex.org/C2986817661",
+                "wikidata": "https://www.wikidata.org/wiki/Q185698",
+                "display_name": "Research methodology",
+                "level": 3,
+                "score": 0.0
+            },
+            {
+                "id": "https://openalex.org/C119857082",
+                "wikidata": "https://www.wikidata.org/wiki/Q2539",
+                "display_name": "Machine learning",
+                "level": 1,
+                "score": 0.0
+            },
+            {
+                "id": "https://openalex.org/C41008148",
+                "wikidata": "https://www.wikidata.org/wiki/Q21198",
+                "display_name": "Computer science",
+                "level": 0,
+                "score": 0.0
+            }
+        ],
+        "mesh": [],
+        "locations_count": 2,
+        "locations": [
+            {
+                "id": "doi:10.15171/ijtmgh.2019.14",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.15171/ijtmgh.2019.14",
+                "pdf_url": "http://www.ijtmgh.com/article_92161_ffcd6b75c6de54aa77affdc2793c950e.pdf",
+                "source": {
+                    "id": "https://openalex.org/S4210168531",
+                    "display_name": "International Journal of Travel Medicine and Global Health",
+                    "issn_l": "2322-1100",
+                    "issn": [
+                        "2322-1100",
+                        "2476-5759"
+                    ],
+                    "is_oa": true,
+                    "is_in_doaj": true,
+                    "is_core": true,
+                    "host_organization": null,
+                    "host_organization_name": null,
+                    "host_organization_lineage": [],
+                    "host_organization_lineage_names": [],
+                    "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "International Journal of Travel Medicine and Global Health",
+                "raw_type": "journal-article"
+            },
+            {
+                "id": "pmh:oai:doaj.org/article:cb07721c361e48fbbf27c6c000634cd7",
+                "is_oa": false,
+                "landing_page_url": "https://doaj.org/article/cb07721c361e48fbbf27c6c000634cd7",
+                "pdf_url": null,
+                "source": {
+                    "id": "https://openalex.org/S4306401280",
+                    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+                    "issn_l": null,
+                    "issn": null,
+                    "is_oa": false,
+                    "is_in_doaj": false,
+                    "is_core": false,
+                    "host_organization": null,
+                    "host_organization_name": null,
+                    "host_organization_lineage": [],
+                    "host_organization_lineage_names": [],
+                    "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "International Journal of Travel Medicine and Global Health, Vol 7, Iss 2, Pp 62-68 (2019)",
+                "raw_type": "article"
+            }
+        ],
+        "best_oa_location": {
+            "id": "doi:10.15171/ijtmgh.2019.14",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.15171/ijtmgh.2019.14",
+            "pdf_url": "http://www.ijtmgh.com/article_92161_ffcd6b75c6de54aa77affdc2793c950e.pdf",
+            "source": {
+                "id": "https://openalex.org/S4210168531",
+                "display_name": "International Journal of Travel Medicine and Global Health",
+                "issn_l": "2322-1100",
+                "issn": [
+                    "2322-1100",
+                    "2476-5759"
+                ],
+                "is_oa": true,
+                "is_in_doaj": true,
+                "is_core": true,
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "journal"
+            },
+            "license": "cc-by",
+            "license_id": "https://openalex.org/licenses/cc-by",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "International Journal of Travel Medicine and Global Health",
+            "raw_type": "journal-article"
+        },
+        "sustainable_development_goals": [
+            {
+                "display_name": "Good health and well-being",
+                "id": "https://metadata.un.org/sdg/3",
+                "score": 0.6700000166893005
+            }
+        ],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+            "pdf": true,
+            "grobid_xml": true
+        },
+        "content_urls": {
+            "pdf": "https://content.openalex.org/works/W2971552090.pdf",
+            "grobid_xml": "https://content.openalex.org/works/W2971552090.grobid-xml"
+        },
+        "referenced_works_count": 29,
+        "referenced_works": [
+            "https://openalex.org/W575105079",
+            "https://openalex.org/W1923661713",
+            "https://openalex.org/W1930952702",
+            "https://openalex.org/W1999687715",
+            "https://openalex.org/W2048566719",
+            "https://openalex.org/W2083766737",
+            "https://openalex.org/W2087017264",
+            "https://openalex.org/W2128547932",
+            "https://openalex.org/W2135978280",
+            "https://openalex.org/W2144095715",
+            "https://openalex.org/W2171420466",
+            "https://openalex.org/W2269342632",
+            "https://openalex.org/W2338766404",
+            "https://openalex.org/W2574239496",
+            "https://openalex.org/W2584250557",
+            "https://openalex.org/W2615519252",
+            "https://openalex.org/W2621630430",
+            "https://openalex.org/W2744727951",
+            "https://openalex.org/W2755423275",
+            "https://openalex.org/W2885486830",
+            "https://openalex.org/W2890818252",
+            "https://openalex.org/W2898244793",
+            "https://openalex.org/W2899259367",
+            "https://openalex.org/W2918226081",
+            "https://openalex.org/W2946405056",
+            "https://openalex.org/W3005378579",
+            "https://openalex.org/W3083647046",
+            "https://openalex.org/W4288400169",
+            "https://openalex.org/W4392145873"
+        ],
+        "related_works": [
+            "https://openalex.org/W2943047149",
+            "https://openalex.org/W2263916248",
+            "https://openalex.org/W3086588281",
+            "https://openalex.org/W791943083",
+            "https://openalex.org/W4377966618",
+            "https://openalex.org/W2280047954",
+            "https://openalex.org/W2994236085",
+            "https://openalex.org/W2990624004",
+            "https://openalex.org/W4237186741",
+            "https://openalex.org/W2388361529"
+        ],
+        "abstract_inverted_index": {
+            "Introduction:": [
+                0
+            ],
+            "Fertility": [
+                1
+            ],
+            "is": [
+                2,
+                11
+            ],
+            "a": [
+                3,
+                67,
+                115,
+                140,
+                209
+            ],
+            "vital": [
+                4
+            ],
+            "ingredient": [
+                5
+            ],
+            "in": [
+                6,
+                35,
+                66,
+                197,
+                212,
+                215
+            ],
+            "measuring": [
+                7
+            ],
+            "population": [
+                8
+            ],
+            "fluctuation.": [
+                9
+            ],
+            "Bangladesh": [
+                10,
+                40
+            ],
+            "still": [
+                12
+            ],
+            "above": [
+                13
+            ],
+            "the": [
+                14,
+                28,
+                74,
+                84,
+                87,
+                122,
+                159,
+                176,
+                185,
+                198,
+                205
+            ],
+            "level": [
+                15,
+                18
+            ],
+            "of": [
+                16,
+                22,
+                76,
+                90,
+                99,
+                125,
+                132,
+                158,
+                175,
+                179,
+                187
+            ],
+            "replacement": [
+                17
+            ],
+            "fertility.": [
+                19
+            ],
+            "The": [
+                20,
+                38,
+                51,
+                156
+            ],
+            "target": [
+                21
+            ],
+            "this": [
+                23
+            ],
+            "research": [
+                24
+            ],
+            "was": [
+                25,
+                46,
+                58,
+                70,
+                95
+            ],
+            "to": [
+                26,
+                72,
+                148,
+                168,
+                172,
+                183,
+                208
+            ],
+            "determine": [
+                27,
+                73
+            ],
+            "proximate": [
+                29
+            ],
+            "factors": [
+                30,
+                77
+            ],
+            "on": [
+                31,
+                78,
+                118
+            ],
+            "fertility": [
+                32,
+                54,
+                79,
+                89,
+                119,
+                213
+            ],
+            "rate": [
+                33,
+                80
+            ],
+            "reduction": [
+                34,
+                211
+            ],
+            "Bangladesh.": [
+                36,
+                216
+            ],
+            "Methods:": [
+                37
+            ],
+            "2014": [
+                39,
+                85
+            ],
+            "Demographic": [
+                41
+            ],
+            "and": [
+                42,
+                55,
+                97,
+                182
+            ],
+            "Health": [
+                43
+            ],
+            "Survey": [
+                44
+            ],
+            "(BDHS)": [
+                45
+            ],
+            "used": [
+                47
+            ],
+            "as": [
+                48
+            ],
+            "secondary": [
+                49,
+                141
+            ],
+            "data.": [
+                50
+            ],
+            "association": [
+                52
+            ],
+            "between": [
+                53
+            ],
+            "sociodemographic": [
+                56
+            ],
+            "variables": [
+                57
+            ],
+            "determined": [
+                59
+            ],
+            "by": [
+                60
+            ],
+            "bivariate": [
+                61
+            ],
+            "analysis.": [
+                62
+            ],
+            "Multiple": [
+                63
+            ],
+            "regression": [
+                64,
+                109
+            ],
+            "analysis": [
+                65,
+                110
+            ],
+            "hierarchical": [
+                68
+            ],
+            "approach": [
+                69
+            ],
+            "applied": [
+                71
+            ],
+            "impact": [
+                75,
+                178
+            ],
+            "reduction.": [
+                81
+            ],
+            "Results:": [
+                82
+            ],
+            "In": [
+                83
+            ],
+            "BDHS,": [
+                86
+            ],
+            "mean": [
+                88
+            ],
+            "women": [
+                91,
+                100,
+                126,
+                174
+            ],
+            "aged": [
+                92
+            ],
+            "15-49": [
+                93
+            ],
+            "years": [
+                94
+            ],
+            "2.45,": [
+                96
+            ],
+            "76.5%": [
+                98
+            ],
+            "were": [
+                101,
+                135
+            ],
+            "married": [
+                102
+            ],
+            "at": [
+                103
+            ],
+            "an": [
+                104
+            ],
+            "early": [
+                105,
+                180
+            ],
+            "age.": [
+                106
+            ],
+            "Hierarchical": [
+                107
+            ],
+            "multiple": [
+                108
+            ],
+            "revealed": [
+                111
+            ],
+            "that": [
+                112,
+                164
+            ],
+            "education": [
+                113,
+                123,
+                144
+            ],
+            "has": [
+                114
+            ],
+            "significant": [
+                116
+            ],
+            "effect": [
+                117
+            ],
+            "rate.": [
+                120
+            ],
+            "Increasing": [
+                121
+            ],
+            "status": [
+                124
+            ],
+            "decreased": [
+                127
+            ],
+            "fertility,": [
+                128
+            ],
+            "while": [
+                129
+            ],
+            "other": [
+                130
+            ],
+            "variants": [
+                131
+            ],
+            "Model": [
+                133
+            ],
+            "I": [
+                134
+            ],
+            "controlled.": [
+                136
+            ],
+            "Women": [
+                137
+            ],
+            "who": [
+                138
+            ],
+            "accomplish": [
+                139
+            ],
+            "or": [
+                142
+            ],
+            "higher": [
+                143
+            ],
+            "are": [
+                145
+            ],
+            "more": [
+                146
+            ],
+            "likely": [
+                147
+            ],
+            "have": [
+                149
+            ],
+            "fewer": [
+                150
+            ],
+            "children": [
+                151
+            ],
+            "than": [
+                152
+            ],
+            "illiterate": [
+                153
+            ],
+            "women.": [
+                154
+            ],
+            "Conclusion:": [
+                155
+            ],
+            "findings": [
+                157
+            ],
+            "current": [
+                160
+            ],
+            "study": [
+                161
+            ],
+            "strongly": [
+                162
+            ],
+            "recommend": [
+                163
+            ],
+            "efforts": [
+                165
+            ],
+            "be": [
+                166,
+                204
+            ],
+            "made": [
+                167
+            ],
+            "augment": [
+                169
+            ],
+            "female": [
+                170
+            ],
+            "education,": [
+                171
+            ],
+            "inform": [
+                173
+            ],
+            "negative": [
+                177
+            ],
+            "marriage,": [
+                181
+            ],
+            "enhance": [
+                184
+            ],
+            "quality": [
+                186
+            ],
+            "contraceptive": [
+                188
+            ],
+            "use": [
+                189
+            ],
+            "for": [
+                190
+            ],
+            "all": [
+                191
+            ],
+            "ever-married": [
+                192
+            ],
+            "women,": [
+                193
+            ],
+            "particularly": [
+                194
+            ],
+            "those": [
+                195
+            ],
+            "living": [
+                196
+            ],
+            "eastern": [
+                199
+            ],
+            "region.": [
+                200
+            ],
+            "Such": [
+                201
+            ],
+            "steps": [
+                202
+            ],
+            "would": [
+                203
+            ],
+            "largest": [
+                206
+            ],
+            "contribution": [
+                207
+            ],
+            "future": [
+                210
+            ],
+            "rates": [
+                214
+            ]
+        },
+        "counts_by_year": [
+            {
+                "year": 2025,
+                "cited_by_count": 1
+            },
+            {
+                "year": 2023,
+                "cited_by_count": 1
+            },
+            {
+                "year": 2022,
+                "cited_by_count": 2
+            }
+        ],
+        "updated_date": "2026-05-21T06:26:12.895304",
+        "created_date": "2025-10-10T00:00:00"
+    }
+]

@@ -1,0 +1,2167 @@
+[
+  {
+    "id": "https://openalex.org/W4388366200",
+    "title": "Morpho-molecular investigation of ectoparasitic infestation of companion animals in Sylhet city, Bangladesh",
+    "year": 2023,
+    "journal": "Veterinary Parasitology Regional Studies and Reports",
+    "doi": "https://doi.org/10.1016/j.vprsr.2023.100953",
+    "citations": 3,
+    "authors": [
+      "Jannatul Nyema",
+      "Tilak Chandra Nath",
+      "Md. Jamal Uddin Bhuiyan",
+      "Saiful Islam",
+      "Kazi Mehetazul Islam",
+      "Samiul Basir",
+      "Nilotpal Dey",
+      "Tiluttom Bhattacharjee",
+      "Dongmin Lee"
+    ],
+    "keywords": [
+      "Ctenocephalides",
+      "Rhipicephalus sanguineus",
+      "Biology",
+      "Flea",
+      "Veterinary medicine",
+      "Vector (molecular biology)",
+      "Infestation",
+      "Felis",
+      "Tick",
+      "Zoology",
+      "Population",
+      "Ecology",
+      "CATS",
+      "Ixodidae",
+      "Environmental health",
+      "Medicine"
+    ],
+    "topic_slug": "vector_borne_infectious_diseas",
+    "summary": "This study likely investigated the prevalence and species composition of ectoparasites infesting companion animals, especially cats and possibly dogs, in Sylhet city using both morphological identification and molecular confirmation. Based on the title and keywords, the work appears to have documented common flea and tick species such as Ctenocephalides spp. and Rhipicephalus sanguineus, highlighting their veterinary and public-health importance as vectors in an urban Bangladeshi setting.",
+    "methodology": "The research was likely a cross-sectional field survey of companion animals presented from Sylhet city, with collection of external parasites from infested animals followed by morpho-molecular identification. Methods likely included physical examination of cats and/or dogs for flea and tick infestation, preservation and microscopic taxonomic identification of specimens, and molecular biology procedures to confirm parasite identity at species level using vector-focused genetic analysis.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "morphological identification",
+        "molecular characterization",
+        "microscopy"
+      ]
+    },
+    "findings": [
+      "Urban companion animals in Sylhet were infested by medically important ectoparasites, with flea and tick taxa including Ctenocephalides spp. and Rhipicephalus sanguineus implicated by the title and keywords.",
+      "Morphological and molecular approaches were used together, suggesting that molecular confirmation was important for improving species-level accuracy beyond visual identification alone.",
+      "The parasite profile has clear veterinary and environmental-health significance because these ectoparasites are recognized vectors and can sustain infestation cycles in densely populated pet-owning environments."
+    ],
+    "research_gaps": [
+      "The study appears geographically limited to Sylhet city, so findings may not represent companion-animal ectoparasite burdens across other Bangladeshi urban and rural settings.",
+      "The title and keywords do not indicate pathogen screening within the collected fleas and ticks, leaving uncertainty about the actual burden of flea- and tick-borne infectious agents.",
+      "There is no indication of longitudinal or seasonal follow-up, so infestation dynamics, treatment outcomes, and environmental drivers may remain unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A veterinary ectoparasite identification kit for Bangladesh combining illustrated morphology guides with PCR-based confirmatory testing for common flea and tick species in cats and dogs.",
+        "target_customers": "Urban veterinary clinics, veterinary teaching hospitals, animal welfare NGOs, and larger pet-care providers in Bangladesh",
+        "revenue_model": "Per-kit product sales plus fee-for-service confirmatory testing",
+        "tech_stack_needed": "Sample collection consumables, microscopy workflow, PCR reagents, species-specific primers, reporting software, cold-chain logistics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A pet ectoparasite surveillance and treatment reminder app for veterinarians and pet owners that tracks flea and tick cases, records species identified, and schedules deworming/ectoparasite control.",
+        "target_customers": "Pet owners in major Bangladeshi cities, small-animal veterinarians, pet pharmacies",
+        "revenue_model": "Freemium subscription, clinic SaaS dashboard fees, and referral commissions from pet pharmacies",
+        "tech_stack_needed": "Mobile app, clinic dashboard, image capture, cloud database, geotagged case reporting, notification engine",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Companion-animal vector control advisory service for clinics, municipalities, and pet shelters focused on integrated flea and tick management in dense urban areas.",
+        "target_customers": "Municipal authorities, private veterinary hospitals, boarding facilities, rescue shelters, premium pet housing operators",
+        "revenue_model": "Consulting contracts, training fees, and recurring monitoring service packages",
+        "tech_stack_needed": "Field inspection protocols, infestation audit tools, training materials, laboratory referral network, reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Locally formulated flea and tick control products for cats and dogs tailored to the parasite spectrum observed in Bangladeshi urban settings.",
+        "target_customers": "Pet pharmacies, veterinary clinics, distributors serving urban pet owners",
+        "revenue_model": "Product sales through veterinary and retail channels",
+        "tech_stack_needed": "Veterinary formulation capability, efficacy testing pipeline, packaging, regulatory registration, distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Urban companion-animal veterinary clinics in Sylhet, Dhaka, and Chattogram managing routine flea and tick cases",
+      "Middle- and upper-income pet owners seeking preventive health products for cats and dogs",
+      "Animal shelters, rescue groups, and pet boarding facilities needing population-level ectoparasite control"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest pathway is to convert the morpho-molecular identification workflow into a standardized veterinary diagnostic service and companion surveillance platform for flea and tick cases in urban Bangladesh. Once clinics begin generating routine species data, that dataset can support targeted sale of locally optimized ectoparasite-control products and subscription-based treatment management tools.",
+    "bangladesh_context": "Although this paper is on companion animals rather than fisheries, it is highly relevant to Bangladesh's broader veterinary and One Health landscape, where urbanization and close human-animal contact increase demand for vector surveillance and pet health services. In Bangladesh, growing private veterinary care and pet ownership create a practical market for locally adapted diagnostics, treatment products, and surveillance services.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:11.211444+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4390947538",
+    "title": "Overcoming barriers to climate-smart agriculture in South Asia",
+    "year": 2024,
+    "journal": "Nature Climate Change",
+    "doi": "https://doi.org/10.1038/s41558-023-01905-z",
+    "citations": 24,
+    "authors": [
+      "Asif Ishtiaque",
+      "Timothy J. Krupnik",
+      "Vijesh V. Krishna",
+      "Mohammed Nasir Uddin",
+      "Jeetendra Prakash Aryal",
+      "Amit K. Srivastava",
+      "Shalander Kumar",
+      "Muhammad Faisal Shahzad",
+      "Rajan Bhatt",
+      "Maaz Gardezi",
+      "Chandra Sekhar Bahinipati",
+      "Shahnaz Begum Nazu",
+      "Rajiv Ghimire",
+      "Asif Reza Anik",
+      "Tek B. Sapkota",
+      "Madhusudan Ghosh",
+      "Roshan Subedi",
+      "Asif Sardar",
+      "Kabir Uddin",
+      "Arun Khatri‐Chhetri",
+      "Md. Shahinoor Rahman",
+      "Balwinder Singh",
+      "Meha Jain"
+    ],
+    "keywords": [
+      "Food security",
+      "Agriculture",
+      "South asia",
+      "Key (lock)",
+      "Climate change",
+      "Business",
+      "Scale (ratio)",
+      "Environmental resource management",
+      "Natural resource economics",
+      "Environmental planning",
+      "Geography",
+      "Environmental science",
+      "Computer security",
+      "Computer science",
+      "Ecology",
+      "Economics"
+    ],
+    "topic_slug": "climate_change_impacts_on_agri",
+    "summary": "This paper likely examines why climate-smart agriculture (CSA) has not scaled widely across South Asia despite its promise for improving food security, resilience, and resource efficiency under climate change. Based on the title, venue, and keywords, the authors likely identify institutional, financial, knowledge, and policy barriers to adoption, and argue that overcoming these requires coordinated action across farmers, markets, extension systems, and governments rather than technology promotion alone.",
+    "methodology": "No abstract is provided, so the exact design cannot be confirmed. Based on the article title, journal, and topic framing, this is most likely a policy- and systems-oriented synthesis or perspective drawing on regional evidence from South Asia, prior empirical studies on climate-smart agriculture adoption, and comparative analysis of barriers related to markets, governance, information access, finance, and scaling pathways.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Climate-smart agriculture adoption in South Asia is constrained not only by technical performance of practices but by systemic barriers such as weak extension, limited credit, fragmented landholdings, risk aversion, and inadequate market incentives.",
+      "Scaling CSA requires context-specific approaches because South Asian farming systems differ in water availability, farm size, crop mix, gendered labor roles, and exposure to climate shocks; one-size-fits-all interventions are unlikely to work.",
+      "Policy alignment, business model innovation, and stronger public-private delivery systems are likely central to mainstreaming CSA, especially where farmers need bundled services such as advisory support, finance, inputs, and climate-risk management."
+    ],
+    "research_gaps": [
+      "Lack of clearly comparable cross-country evidence on which specific barriers most strongly limit CSA adoption in different South Asian farming systems.",
+      "Insufficient causal evidence on which delivery models—public extension, private agronomy networks, digital advisories, cooperatives, or blended finance—best convert CSA knowledge into sustained farmer adoption at scale.",
+      "Limited integration of adoption research with commercially viable last-mile business models that account for smallholder liquidity constraints, input access, and measurable resilience outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A climate-smart farm decision platform for South Asia that combines localized weather forecasts, crop calendars, irrigation scheduling, and practice recommendations tied to CSA options such as stress-tolerant seeds, water-saving methods, and nutrient management. The value proposition is reducing climate risk while improving yields and input efficiency for smallholders and the organizations serving them.",
+        "target_customers": "Agribusinesses, input dealers, microfinance institutions, development programs, and government extension agencies serving rice-wheat and mixed-cropping farmers in Bangladesh, India, and Nepal.",
+        "revenue_model": "B2B subscription from institutions, tiered licensing for agribusiness networks, and paid API/data integrations for insurers and lenders.",
+        "tech_stack_needed": "Mobile app, SMS/IVR delivery, agronomic rules engine, GIS layers, weather data integration, farmer CRM, multilingual interface, analytics dashboard.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "CSA scaling advisory service that helps governments, NGOs, and agribusinesses diagnose adoption bottlenecks, design bundled interventions, and build district-level scale-up plans based on local barriers such as finance, water stress, and extension gaps.",
+        "target_customers": "Agriculture ministries, donor-funded rural development projects, seed and input firms, and NGOs operating in climate-vulnerable districts across South Asia.",
+        "revenue_model": "Project-based consulting fees, retainer contracts, and implementation support packages.",
+        "tech_stack_needed": "Barrier assessment framework, field survey tools, GIS-based targeting, monitoring dashboard, policy benchmarking toolkit.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farmer-facing and extension-facing CSA capability program that trains local service providers and lead farmers on practical climate-smart packages, economic trade-offs, and adaptation planning. The value proposition is improved adoption through trusted local intermediaries rather than stand-alone awareness campaigns.",
+        "target_customers": "Public extension departments, agricultural universities, NGOs, cooperatives, and contract farming companies.",
+        "revenue_model": "Training contracts, certification fees, curriculum licensing, and sponsored programs by input companies or development agencies.",
+        "tech_stack_needed": "Digital learning platform, vernacular content library, field demonstration protocols, assessment and certification system.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "A district-level CSA readiness and adoption risk index for lenders, insurers, and policymakers, mapping where climate-smart interventions are most likely to succeed and what barriers need to be solved first.",
+        "target_customers": "Agricultural lenders, crop insurers, development finance institutions, ministries of agriculture, and climate adaptation programs.",
+        "revenue_model": "Data subscriptions, custom analytics reports, and enterprise licensing.",
+        "tech_stack_needed": "Geospatial database, climate exposure layers, farm-system typologies, survey integration, dashboard and API.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder rice, wheat, and mixed-crop farmers in climate-vulnerable districts of Bangladesh and eastern India who need low-risk, affordable adaptation options.",
+      "Government and NGO extension systems in South Asia seeking scalable delivery models for climate adaptation and food security programs.",
+      "Agribusinesses, insurers, and rural lenders that benefit from better prediction of farmer adoption, resilience, and input-service demand."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the paper's barrier analysis into a district-level CSA adoption platform that diagnoses farmer constraints and matches them with bundled interventions—advisory, input access, credit, and risk information—sold to extension agencies, agribusinesses, and development programs. A practical MVP would start with Bangladesh rice systems, where recurring climate shocks create clear demand for decision support and targeted service delivery.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because smallholders face recurring floods, droughts, salinity intrusion, and extension capacity constraints similar to the broader South Asian barriers highlighted by the paper. For Bangladesh's fisheries-adjacent rural economy, integrated rice-fish, water management, and climate advisory services could be a strong market opportunity, especially if aligned with public adaptation programs and digital agriculture initiatives.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:17.739010+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2008342801",
+    "title": "Characterization of vibrio cholerae isolated from human Diarrhoea in mymensingh, Bangladesh",
+    "year": 2013,
+    "journal": "International Journal of Biological Research",
+    "doi": "https://doi.org/10.14419/ijbr.v2i1.2493",
+    "citations": 4,
+    "authors": [
+      "Md. Rahamat Ali",
+      "Md. Shahidur Rahman Khan",
+      "Most. Arifa Khatun",
+      "M. Shah Alam",
+      "AKM Mostafa Anower",
+      "Mohammad Enamul Hoque Kayesh"
+    ],
+    "keywords": [
+      "Vibrio cholerae",
+      "Cholera",
+      "Microbiology",
+      "Biology",
+      "Bacteria",
+      "Genetics"
+    ],
+    "topic_slug": "vibrio",
+    "summary": "This study investigated the presence and basic antimicrobial susceptibility profile of Vibrio cholerae isolated from diarrhoeal stool samples collected from human patients in Mymensingh, Bangladesh. Using culture, biochemical characterization, and disc diffusion testing, the authors found V. cholerae in 8 of 42 samples (19.05%) and reported strongest in vitro sensitivity to polymyxin B, ciprofloxacin, and co-trimoxazole, with resistance to amoxicillin.",
+    "methodology": "Observational laboratory-based microbiology study using rectal swab samples from human diarrhoeal cases in Mymensingh, Bangladesh. The researchers aseptically collected 42 samples, isolated Vibrio cholerae through cultural and biochemical examinations, and assessed antibiotic susceptibility using the disc diffusion test against multiple antibacterial agents.",
+    "statistical_analysis": {
+      "methods": [
+        "Disc diffusion test"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Cultural examination",
+        "Biochemical examination"
+      ]
+    },
+    "findings": [
+      "Vibrio cholerae was detected in 8 out of 42 diarrhoeal stool samples, giving an overall prevalence of 19.05% in the sampled population.",
+      "The isolates were reported as highly sensitive to polymyxin B, ciprofloxacin, and co-trimoxazole, indicating these drugs had the strongest in vitro activity among those tested.",
+      "The isolates showed moderate sensitivity to cephalexin and nalidixic acid, lower sensitivity to erythromycin, and resistance to amoxicillin, suggesting a limited treatment value for amoxicillin in this setting."
+    ],
+    "research_gaps": [
+      "The study used a small sample size from a single district, limiting generalizability across Bangladesh and across seasons or outbreak conditions.",
+      "Identification relied on cultural and biochemical characterization without molecular typing, serogrouping, virulence gene detection, or strain-level epidemiology.",
+      "The work reports susceptibility categories but provides no deeper resistance mechanism analysis, patient clinical metadata, or longitudinal surveillance of antimicrobial resistance trends."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a low-cost rapid stool-screening kit for district hospitals and diagnostic centers in Bangladesh to detect probable Vibrio cholerae and optionally flag likely resistance to commonly ineffective first-line antibiotics such as amoxicillin.",
+        "target_customers": "District hospitals, private diagnostic labs, NGO-run diarrhoea treatment centers, and public health surveillance units in Bangladesh",
+        "revenue_model": "Per-test kit sales with bulk procurement contracts through hospitals, NGOs, and government tenders",
+        "tech_stack_needed": "Lateral flow or rapid immunoassay format, sample preparation consumables, validation against culture methods, basic digital result logging app for surveillance",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Data service",
+        "idea": "Create an antimicrobial susceptibility surveillance database focused on enteric pathogens in Bangladesh, starting with Vibrio cholerae, to help clinicians and health authorities track local resistance patterns and optimize empiric therapy.",
+        "target_customers": "Hospital networks, Ministry of Health programs, infectious disease specialists, international NGOs, and academic public health groups",
+        "revenue_model": "Institutional subscription, dashboard licensing, and paid analytics/reporting contracts",
+        "tech_stack_needed": "Cloud database, lab data integration tools, clinician dashboard, mobile/web reporting interface, analytics engine, secure hosting",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer microbiology and antibiotic stewardship training for peripheral laboratories and clinics on isolation, identification, and susceptibility testing of cholera pathogens using standardized disc diffusion workflows.",
+        "target_customers": "Medical college laboratories, district-level hospitals, NGO clinics, and public health laboratory staff in Bangladesh",
+        "revenue_model": "Training fees, institutional contracts, certification programs, and donor-funded capacity-building projects",
+        "tech_stack_needed": "Standard operating procedures, training curriculum, sample panels, e-learning portal, lab QA/QC materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "District and sub-district hospitals managing acute diarrhoeal patients in Bangladesh",
+      "Private and public diagnostic laboratories performing stool culture and antibiotic susceptibility testing",
+      "Public health agencies, NGOs, and outbreak response programs conducting cholera surveillance and treatment planning"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the culture-and-susceptibility insight into a practical cholera diagnostics and AMR decision-support offering for Bangladeshi hospitals. A validated rapid test paired with a local resistance surveillance dashboard would help clinicians choose effective antibiotics faster and support outbreak monitoring.",
+    "bangladesh_context": "Cholera remains a significant public health burden in Bangladesh, so localized diagnostic and antimicrobial susceptibility intelligence has immediate value for treatment centers and outbreak control programs. While this paper is human-health focused rather than fisheries-focused, Vibrio surveillance capabilities and lab capacity built around this work are relevant to Bangladesh’s broader waterborne pathogen monitoring ecosystem.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:19.402757+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4404199056",
+    "title": "Interannual Climate Variability and Its Impacts on Major Crop Productivity",
+    "year": 2024,
+    "journal": "",
+    "doi": "https://doi.org/10.1007/978-981-97-6635-2_10",
+    "citations": 7,
+    "authors": [
+      "Mohammad Kamruzzaman",
+      "Jatish Chandra Biswas",
+      "H. M. Touhidul Islam",
+      "Amjad Hossain"
+    ],
+    "keywords": [
+      "Crop productivity",
+      "Productivity",
+      "Environmental science",
+      "Climatology",
+      "Climate change",
+      "Crop",
+      "Natural resource economics",
+      "Geography",
+      "Economics",
+      "Oceanography",
+      "Geology",
+      "Forestry"
+    ],
+    "topic_slug": "climate_change_impacts_on_agri",
+    "summary": "This paper likely examines how year-to-year climate variability affects the productivity of major crops by linking fluctuations in temperature, rainfall, and related climate conditions with changes in agricultural output. Based on the title and keywords, the study likely concludes that interannual climate swings materially influence crop productivity, with some crops and regions showing higher sensitivity, underscoring the need for climate-resilient farm management and policy planning.",
+    "methodology": "The study appears to be an environmental and agricultural productivity analysis synthesizing climate variability and crop production relationships at an interannual timescale. Given the title and keyword set spanning climatology, geography, economics, and natural resource economics, it is most plausibly based on secondary data analysis of historical climate records and crop productivity statistics, with comparative assessment across major crops and possibly regions or seasons rather than laboratory or controlled field experimentation.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Interannual variability in climate conditions such as rainfall and temperature likely leads to measurable fluctuations in major crop productivity from year to year.",
+      "Crop productivity is likely not uniformly affected; sensitivity probably differs by crop type, location, and exposure to climate stress during key growth stages.",
+      "The study likely highlights that improving adaptation strategies, resource management, and climate-informed agricultural planning is necessary to reduce production instability under climate change."
+    ],
+    "research_gaps": [
+      "The paper details are too limited to determine crop-specific thresholds of temperature or rainfall variability that trigger major yield losses.",
+      "Without an abstract or methods section, it is unclear whether the analysis captures farm-level adaptation behavior, irrigation buffering, or socioeconomic determinants of resilience.",
+      "The work likely leaves room for higher-resolution predictive tools that combine seasonal climate forecasting with localized crop productivity modeling for operational decision support."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "Climate-risk crop planning platform that converts seasonal and interannual climate variability data into crop-specific planting, irrigation, and input recommendations for major crop systems in South Asia.",
+        "target_customers": "Agri-input companies, large farmer cooperatives, agricultural extension agencies, crop insurers, and commercial farms in Bangladesh and neighboring countries",
+        "revenue_model": "Annual subscription for enterprise users, tiered licensing for cooperatives and NGOs, and premium analytics modules for insurers and agribusinesses",
+        "tech_stack_needed": "Historical weather database, seasonal forecast integration, crop response models, GIS layers, dashboard, mobile alerts, API for advisory delivery",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Climate resilience advisory service for governments and agribusinesses to identify crop productivity risks, redesign cropping calendars, and prioritize adaptation investments under interannual climate variability.",
+        "target_customers": "Ministries of agriculture, development agencies, seed companies, food processors, and agricultural finance institutions",
+        "revenue_model": "Project-based consulting fees, retainers, and scenario-analysis contracts",
+        "tech_stack_needed": "Climate and crop analytics workflows, geospatial datasets, reporting tools, decision-support models, expert agronomy team",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Farmer-facing advisory app delivering location-specific recommendations on crop choice, sowing windows, irrigation timing, and stress alerts based on expected climate variability.",
+        "target_customers": "Smallholder farmers, extension officers, NGO-led farmer groups, and contract farming networks",
+        "revenue_model": "Freemium model, B2B sponsorship from agribusinesses, bundled service contracts with NGOs and telecom operators",
+        "tech_stack_needed": "Android app, SMS/IVR integration, localized weather feeds, rule-based advisory engine, multilingual interface, offline functionality",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder crop farmers in climate-vulnerable districts who need better year-to-year production planning",
+      "Agricultural extension departments and public agencies responsible for climate adaptation and food security planning",
+      "Agribusiness firms such as seed, fertilizer, insurance, and procurement companies seeking climate-informed risk management"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to translate the study's climate-productivity relationships into a digital decision-support service that predicts crop risk by season and recommends adaptive actions for specific crops and locations. A pilot can start with one or two major crops using historical weather and yield data, then scale into subscription-based advisory products for extension systems, insurers, and agribusinesses.",
+    "bangladesh_context": "Although the paper is crop-focused, it is highly relevant to Bangladesh because interannual climate variability affects feed crop supply, rural incomes, water availability, and broader agri-food system stability that indirectly shapes fisheries and aquaculture performance. In Bangladesh, there is also market opportunity to integrate crop-climate advisory services with public extension, climate adaptation programs, and cross-sector planning in deltaic regions where agriculture and fisheries are tightly linked.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:21.108649+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2918259799",
+    "title": "Qualitative and quantitative ethnobotanical study of the Pangkhua community in Bilaichari Upazilla, Rangamati District, Bangladesh",
+    "year": 2019,
+    "journal": "Journal of Ethnobiology and Ethnomedicine",
+    "doi": "https://doi.org/10.1186/s13002-019-0287-2",
+    "citations": 62,
+    "authors": [
+      "Mohammad Omar Faruque",
+      "Gang Feng",
+      "Md Nurul Amin Khan",
+      "James W. Barlow",
+      "Umme Ruman Ankhi",
+      "Sheng Hu",
+      "Md Kamaruzzaman",
+      "Shaikh Bokhtear Uddin",
+      "Xuebo Hu"
+    ],
+    "keywords": [
+      "Ethnobotany",
+      "Traditional knowledge",
+      "Indigenous",
+      "Plant species",
+      "Biodiversity",
+      "Geography",
+      "Traditional medicine",
+      "Socioeconomics",
+      "Medicinal plants",
+      "Ecology",
+      "Biology",
+      "Medicine",
+      "Sociology"
+    ],
+    "topic_slug": null,
+    "summary": "This study documented and quantitatively analyzed the ethnomedicinal knowledge of the Pangkhua indigenous community in Bilaichari Upazilla, Rangamati District, Bangladesh, with the goal of preserving traditional plant-use knowledge and identifying novel medicinal uses. Researchers recorded 117 plant species used for treating a wide range of ailments, found moderate-to-strong agreement among informants on therapeutic uses, and identified 12 newly reported ethnomedicinal species, including 6 with no prior pharmacological study mentioned.",
+    "methodology": "The research used a field-based ethnobotanical survey design focused on the Pangkhua indigenous community. Ethnomedicinal information was collected from traditional healers as well as elderly men and women using open-ended and semi-structured interviewing techniques following established ethnobotanical methods. The documented plant-use data were then quantitatively analyzed, including measurement of informant agreement and comparison with 43 prior ethnomedicinal studies from Bangladesh and neighboring countries.",
+    "statistical_analysis": {
+      "methods": [
+        "Informant Consensus Factor",
+        "Jaccard index"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The study documented 117 ethnomedicinal plant species across 104 genera and 54 families used by the Pangkhua community.",
+      "Digestive system disorders had the highest number of reported medicinal plant species (49) and the highest informant agreement with FIC = 0.66, while urinary disorders had the lowest agreement with FIC = 0.50.",
+      "Twelve plant species were reported as new ethnomedicinal records, and 6 of these had not yet been pharmacologically studied according to the paper."
+    ],
+    "research_gaps": [
+      "Six of the newly reported ethnomedicinal species had not been studied pharmacologically, indicating a major validation gap before therapeutic development.",
+      "The study documents traditional use and informant consensus but does not provide bioactive compound isolation, toxicity testing, dosage standardization, or clinical efficacy data.",
+      "The work is geographically and culturally specific to one indigenous community, so broader validation across other Bangladeshi populations and ecological zones is needed for scalable product development."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Data service",
+        "idea": "Build a licensed ethnomedicinal biodiversity database focused on Bangladeshi indigenous medicinal plants, linking species, local uses, ailment categories, novelty status, and pharmacology readiness for use by pharma scouts, universities, NGOs, and conservation planners.",
+        "target_customers": "Bangladeshi pharmaceutical companies, natural product research institutes, universities, biodiversity NGOs, and government research agencies",
+        "revenue_model": "Annual data licensing, institutional subscriptions, and custom data extraction contracts",
+        "tech_stack_needed": "Cloud database, taxonomic data curation tools, searchable web portal, multilingual metadata management, API access, and role-based access control",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "Develop standardized herbal digestive-health products derived from the most consensus-supported plant remedies used by the Pangkhua community, starting with species already known elsewhere and therefore lower risk for formulation and regulatory screening.",
+        "target_customers": "Bangladeshi herbal medicine companies, urban wellness consumers, pharmacies, and traditional medicine retailers",
+        "revenue_model": "Product sales, brand licensing, and white-label manufacturing partnerships",
+        "tech_stack_needed": "Botanical raw material sourcing, phytochemical screening, extraction and formulation capability, quality control lab testing, packaging, and regulatory documentation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer ethnobotanical bioprospecting and access-and-benefit-sharing advisory services to research organizations and companies seeking to ethically develop products from indigenous medicinal plant knowledge in Bangladesh.",
+        "target_customers": "Pharmaceutical companies, nutraceutical firms, academic drug discovery teams, NGOs, and public-sector innovation programs",
+        "revenue_model": "Consulting fees, project retainers, and compliance advisory contracts",
+        "tech_stack_needed": "Ethnobotanical expertise, legal and IP advisory capacity, biodiversity documentation workflows, prior informed consent protocols, and benefit-sharing agreement templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a plant-prioritization platform that ranks ethnomedicinal species for pharmacological follow-up using novelty, informant consensus, ailment burden, and literature gaps, helping labs decide which species to test first.",
+        "target_customers": "University pharmacology labs, medicinal chemistry groups, public health researchers, and grant-funded natural products programs",
+        "revenue_model": "Subscription software, institutional licenses, and custom scoring model setup",
+        "tech_stack_needed": "Web app, structured literature database, scoring engine, taxonomy integration, and analytics dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Develop training programs for indigenous communities, local NGOs, and researchers on medicinal plant documentation, sustainable harvesting, and community-led value addition to protect knowledge while enabling ethical income generation.",
+        "target_customers": "NGOs in the Chittagong Hill Tracts, development agencies, local cooperatives, and academic field programs",
+        "revenue_model": "Training fees, donor-funded workshops, and certification programs",
+        "tech_stack_needed": "Curriculum content, mobile learning materials, multilingual field guides, and community documentation templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi pharmaceutical and herbal product manufacturers seeking new plant-based therapeutic leads",
+      "Universities and public research institutes conducting pharmacological screening of medicinal plants",
+      "NGOs, development agencies, and community enterprises in the Chittagong Hill Tracts working on biodiversity conservation and livelihood generation"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to prioritize the newly documented and high-consensus medicinal plants—especially those used for digestive disorders—for phytochemical screening, safety testing, and standardized herbal formulation development with Bangladeshi herbal manufacturers. In parallel, the documented species-use dataset can be converted into a licensed ethnomedicinal intelligence platform for drug discovery and conservation stakeholders.",
+    "bangladesh_context": "For Bangladesh, this research is commercially relevant through the country’s established herbal medicine and medicinal plant markets, especially if indigenous knowledge from the Chittagong Hill Tracts is translated into validated, locally sourced phytoproducts. Although the paper is not fisheries-related, it is relevant to Bangladesh’s biodiversity governance and could support ethical biotrade, community benefit-sharing, and rural enterprise development.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:22.343666+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1710460910",
+    "title": "EFFECT OF PROBIOTICS AND ANTIBIOTIC SUPPLEMENTATION ON BODY WEIGHT AND HAEMATO-BIOCHEMICAL PARAMETERS IN BROILERS",
+    "year": 2012,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v3i2.11303",
+    "citations": 19,
+    "authors": [
+      "SM Kamruzzaman",
+      "SML Kabir",
+      "MM Rahman",
+      "MW IslaM",
+      "MA Reza"
+    ],
+    "keywords": [
+      "Oxytetracycline",
+      "Broiler",
+      "Animal science",
+      "Liter",
+      "Antibiotics",
+      "Triglyceride",
+      "Body weight",
+      "Biology",
+      "Probiotic",
+      "Medicine",
+      "Veterinary medicine",
+      "Cholesterol",
+      "Microbiology",
+      "Endocrinology",
+      "Bacteria"
+    ],
+    "topic_slug": "animal_nutrition",
+    "summary": "This study tested whether a commercial probiotic, an oxytetracycline antibiotic, or their combination could improve growth and blood/biochemical health indicators in broiler chickens compared with standard feed alone. In a small 35-day controlled broiler trial, probiotic supplementation showed significant advantages over antibiotic supplementation for body weight gain and altered several haemato-biochemical parameters, suggesting probiotics as a promising growth-promoting alternative to antibiotics in poultry production.",
+    "methodology": "Controlled feeding trial using 20 day-old 'Shaver Star Bro' broiler chickens randomly assigned to four treatment groups (n=5 per group) for 35 days. Group A received commercial ration only; Group B received commercial ration plus 200 mg probiotic per liter of drinking water; Group C received 100 mg probiotic plus 50 mg oxytetracycline per liter; Group D received 100 mg oxytetracycline per liter. Outcomes included weekly body weight gain, meat yield traits, organ weights including spleen, and haemato-biochemical parameters such as Hb, ESR, PCV, leukocyte differentials, triglyceride, HDL, LDL, SGPT, and SGOT.",
+    "statistical_analysis": {
+      "methods": [
+        "Significance testing using p-values"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Proetxin® Boost",
+        "Renamycin® (oxytetracycline)"
+      ]
+    },
+    "findings": [
+      "Body weight gain differed significantly among treatment groups at the 2nd, 4th, and 5th weeks, with probiotic supplementation reported as more beneficial than antibiotic supplementation.",
+      "Meat yield overall did not differ significantly, but drumstick weight, wing weight, and spleen weight showed significant differences among groups.",
+      "Multiple haemato-biochemical indicators including Hb, ESR, PCV, heterophil, eosinophil, basophil, triglyceride, HDL, LDL, SGPT, and SGOT differed significantly across treatments, indicating systemic physiological effects of feed/water additives."
+    ],
+    "research_gaps": [
+      "Very small sample size (20 birds total, 5 per group) limits statistical power and confidence for commercial-scale recommendations.",
+      "The abstract does not report exact numerical performance, feed conversion ratio, mortality, microbiological gut outcomes, or cost-benefit data needed for product positioning.",
+      "The study is short-term and single-location, with no validation across seasons, breeds, farm management systems, or antibiotic-residue/withdrawal comparisons."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial poultry probiotic water additive formulated and marketed as an antibiotic-growth-promoter alternative for broiler farms in Bangladesh, bundled with dosing guidance for different flock sizes and production stages.",
+        "target_customers": "Commercial broiler farms, contract growers, poultry feed dealers, and veterinary input distributors in Bangladesh",
+        "revenue_model": "Product sale through veterinary/pharma and feed distribution channels, with repeat purchases per flock cycle",
+        "tech_stack_needed": "Microbial strain formulation and stabilization, sachet or liquid packaging, QC microbiology lab, shelf-life testing, field trial data, mobile dosing calculator",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Antibiotic reduction and probiotic adoption training service for poultry integrators and farm managers, focused on growth performance, flock health monitoring, and responsible antimicrobial use.",
+        "target_customers": "Poultry integrators, large broiler farm owners, veterinary service providers, and livestock extension organizations in Bangladesh",
+        "revenue_model": "Per-training fee, enterprise contracts, and certification programs",
+        "tech_stack_needed": "Training curriculum, farm record templates, simple analytics dashboard, mobile learning content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "On-farm performance optimization service that compares probiotic, antibiotic, and combination programs using farm data on weight gain, mortality, and blood chemistry to support antibiotic stewardship.",
+        "target_customers": "Medium-to-large broiler operations, hatchery-linked contract farming networks, and poultry pharmaceutical companies",
+        "revenue_model": "Consulting fee, pilot trial contracts, and recurring monitoring retainers",
+        "tech_stack_needed": "Farm data collection tools, laboratory partnerships for haemato-biochemical testing, reporting dashboard, field technician network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial broiler farmers in Bangladesh seeking growth promotion without routine antibiotic dependence",
+      "Poultry pharmaceutical and animal-health distributors looking to expand probiotic portfolios",
+      "Integrated poultry companies and contract farming networks under pressure to improve productivity and antimicrobial stewardship"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the probiotic regimen into a locally validated poultry water additive product supported by larger farm trials demonstrating improved body weight gain, blood health markers, and economic return versus oxytetracycline programs. Commercial rollout can proceed through poultry veterinary distributors and integrator partnerships, with dosage tools and training to improve adoption.",
+    "bangladesh_context": "This research is relevant to Bangladesh's large and price-sensitive poultry sector, where producers need affordable alternatives to routine antibiotic growth promoters. It also aligns with growing pressure for antimicrobial stewardship and could support locally marketed probiotic livestock products through veterinary and feed-input channels.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:23.100924+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3037946955",
+    "title": "Zero-till drill for the establishment of mungbean and comparison of its performance with the conventional method",
+    "year": 2020,
+    "journal": "Journal of the Bangladesh Agricultural University",
+    "doi": "https://doi.org/10.5455/jbau.81033",
+    "citations": 0,
+    "authors": [
+      "Md Hamidul Islam",
+      "Md. Shamshad Ansari",
+      "Rajesh Nandi",
+      "Md. Mosharraf Hossain",
+      "Md. Enamul Haquee"
+    ],
+    "keywords": [
+      "Drill",
+      "Zero (linguistics)",
+      "Mathematics",
+      "Computer science",
+      "Engineering",
+      "Mechanical engineering",
+      "Philosophy"
+    ],
+    "topic_slug": "soybean_genetics_and_cultivati",
+    "summary": "This study evaluated a power tiller-operated zero-till drill for establishing mungbean and compared its agronomic and economic performance against the conventional broadcast-based planting method. The zero-till drill reduced seed use, improved plant establishment and yield, lowered production cost, and delivered a substantially higher benefit-cost ratio, indicating strong potential for profitable adoption in mungbean cultivation.",
+    "methodology": "Comparative field-based performance evaluation of a power tiller-operated zero-till drill versus the conventional mungbean establishment method. The study assessed operational and agronomic indicators including seed rate, planting depth uniformity, plant population per unit area, pods per plant, seeds per pod, grain yield per hectare, production cost, net saving, and benefit-cost ratio under practical cultivation conditions.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Power tiller-operated zero-till drill"
+      ]
+    },
+    "findings": [
+      "The zero-till system used 30.0 kg/ha seed compared with 35.5 kg/ha under the conventional method, saving 5.5 kg seed per hectare.",
+      "Zero tillage provided more uniform planting depth and better seed-soil contact, resulting in higher plant population, more pods per plant, more seeds per pod, and 30.4% higher mungbean yield than the conventional method.",
+      "Economically, zero tillage reduced production cost by 20.9%, increased net saving by 60.9%, and achieved a higher benefit-cost ratio (3.2 versus 1.6), making it markedly more profitable."
+    ],
+    "research_gaps": [
+      "The abstract does not report the number of sites, seasons, replications, or agroecological zones, limiting confidence about performance consistency across Bangladesh's diverse farming environments.",
+      "No engineering durability, maintenance, calibration stability, or operator skill assessment is provided for the zero-till drill, which is critical for scaling as a commercial farm implement.",
+      "The study focuses on agronomic and cost outcomes for mungbean only and does not evaluate multi-crop use, long-term soil effects, residue-handling performance, or adoption barriers such as access to machinery finance and custom hiring services."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "Commercial manufacture and distribution of a power tiller-mounted zero-till mungbean drill optimized for smallholder plots in Bangladesh, marketed as a seed-saving and yield-enhancing conservation agriculture attachment for rapid crop establishment after rice harvest.",
+        "target_customers": "Small and medium mungbean growers in Bangladesh, local agricultural machinery dealers, farmer cooperatives, and custom hiring service providers in pulse-growing districts",
+        "revenue_model": "Direct product sale through dealers and cooperatives, plus spare parts, maintenance service, and seasonal after-sales support contracts",
+        "tech_stack_needed": "Mechanical seed metering unit, furrow opener and depth-control assembly, power tiller hitch integration, locally manufacturable frame, operator manual, field calibration toolkit",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Custom hiring and mechanization advisory service that bundles zero-till planting operations, calibration, and operator training for mungbean establishment in conservation agriculture systems.",
+        "target_customers": "Farmer groups, NGOs running agricultural development programs, local service entrepreneurs, and larger farms needing timely planting without buying equipment outright",
+        "revenue_model": "Per-acre or per-hectare service fee, seasonal contracts, training fees, and machinery setup consulting",
+        "tech_stack_needed": "Fleet scheduling tools, operator training modules, calibration protocols, service booking via phone or lightweight mobile interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training and certification program for mechanics, extension agents, and machine operators on zero-till drill setup, seed rate calibration, and conservation agriculture-based mungbean establishment.",
+        "target_customers": "Department of Agricultural Extension partners, vocational training centers, machinery workshops, NGOs, and rural youth service providers",
+        "revenue_model": "Tuition fees, institutional training contracts, donor-funded capacity-building packages, certification fees",
+        "tech_stack_needed": "Training curriculum, demonstration units, field plots, instructional videos, calibration charts, printed service manuals in Bangla",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali farm decision-support app for zero-till mungbean establishment that helps users calculate seed rate, field capacity, cost savings, and expected return compared with conventional broadcasting.",
+        "target_customers": "Progressive farmers, extension officers, agri-input retailers, and machinery service providers in pulse production areas",
+        "revenue_model": "Freemium app, lead generation for machinery sales, dealer advertising, and subscription for service-provider dashboards",
+        "tech_stack_needed": "Android app, offline calculator, localized agronomic rules, dealer directory, simple analytics backend",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder mungbean farmers in rice-based cropping systems who need faster, lower-cost crop establishment after harvest",
+      "Rural agricultural machinery entrepreneurs offering custom land preparation and seeding services with power tillers",
+      "Agricultural NGOs, extension agencies, and development programs promoting conservation agriculture and pulse intensification in Bangladesh"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the tested power tiller-operated zero-till drill into a standardized, locally manufacturable commercial attachment paired with calibration protocols and operator training. Scaling can proceed through machinery dealers and custom hiring entrepreneurs who sell planting as a service to smallholders unwilling to purchase the implement outright.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh because smallholder farms commonly rely on power tillers, making an attached zero-till drill a practical mechanization upgrade for pulse intensification after rice. While not directly related to fisheries, it supports broader rural income growth, input efficiency, and conservation agriculture goals in Bangladesh's mixed farming economy.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:23.395187+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3158028431",
+    "title": "Screening of Salinity Tolerance of Twenty Rice Genotypes at the Seedling Stage Through Hydroponic and Ssr Marker",
+    "year": 2021,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v8i1.53270",
+    "citations": 2,
+    "authors": [
+      "Sharif Ahmad Al Muti",
+      "Md. Shahidul Islam",
+      "Md Monirul Islam",
+      "Md Mahmud Al Noor",
+      "SM Abdul Alim",
+      "Md. Monir Hossain",
+      "Pritish Chandra Paul",
+      "Md Faysal Arafatbin Siddique"
+    ],
+    "keywords": [
+      "Seedling",
+      "Salinity",
+      "Biology",
+      "Horticulture",
+      "Shoot",
+      "Abiotic component",
+      "Dry matter",
+      "Agronomy"
+    ],
+    "topic_slug": null,
+    "summary": "This study screened 20 rice genotypes for salt tolerance at the seedling stage using controlled hydroponic salt-stress assays and SSR marker-based genetic analysis. It found that Binadhan-8, Binadhan-10, Pokkali, FL478, IR64, IR4630, FR13A, and Sadamota were salt tolerant, while several others were susceptible or highly susceptible, indicating useful parental material for breeding salt-tolerant rice suited to saline environments.",
+    "methodology": "The researchers conducted a controlled glasshouse experiment at the Bangladesh Institute of Nuclear Agriculture using the IRRI standard protocol for salinity screening at the seedling stage. Twenty rice genotypes, including known salt-tolerant checks, were exposed in hydroponic conditions to four salinity levels (6, 8, 10, and 12 dS/m), and seedling traits including shoot length, root length, and total dry matter were measured. In parallel, SSR marker analysis was used to assess genetic variation and genetic distance among the genotypes.",
+    "statistical_analysis": {
+      "methods": [
+        "Nei’s genetic distance"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Hydroponic screening",
+        "SSR marker"
+      ]
+    },
+    "findings": [
+      "Eight genotypes—Binadhan-8, Binadhan-10, Pokkali, FL478, IR64, IR4630, FR13A, and Sadamota—were identified as salt tolerant at the seedling stage under hydroponic salinity stress.",
+      "THDB, Moulata, MV-20, CPD-23, CPD-29, Pot-18, Pot-27, and Dudkalam were classified as susceptible, while BRRI dhan67, Binadhan-17, and Binadhan-21 were highly susceptible.",
+      "SSR-based diversity analysis showed substantial genetic variation, with the highest Nei’s genetic distance of 1.0 between Moulata and Sadamota and the lowest distance of 0.08 between Binadhan-21 and IR64, supporting parent selection for breeding."
+    ],
+    "research_gaps": [
+      "The study is limited to seedling-stage screening and does not establish whether tolerance persists through flowering, grain filling, and final yield under saline field conditions.",
+      "The abstract does not report marker-trait association analysis, so the SSR markers appear useful for diversity assessment but not yet validated for marker-assisted selection of salinity tolerance loci.",
+      "Only 20 genotypes were evaluated in a glasshouse hydroponic setup, limiting genetic breadth and reducing direct inference to heterogeneous coastal field environments in Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A salinity-tolerant rice seed portfolio built around tolerant lines and their derived varieties for farmers in coastal and salt-affected rice-growing zones of Bangladesh, offering better seedling establishment and stand survival under moderate to high salinity.",
+        "target_customers": "Coastal rice farmers in Khulna, Satkhira, Bagerhat, Barisal, Patuakhali, and other salt-affected districts; seed companies; public extension agencies; NGO agricultural livelihood programs",
+        "revenue_model": "Certified seed sales through dealer networks, institutional bulk procurement, and licensing of derived varieties to seed producers",
+        "tech_stack_needed": "Conventional breeding pipeline, marker-assisted selection using SSR or upgraded markers, seed multiplication infrastructure, varietal testing network, distribution and traceability systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A rice salinity screening service for breeding programs that combines hydroponic seedling-stage stress testing with molecular fingerprinting to rank breeding lines for salt tolerance and parental diversity.",
+        "target_customers": "Public rice research institutes, university breeding labs, private seed companies, international agricultural research programs",
+        "revenue_model": "Fee-for-service screening contracts, annual breeder subscription plans, and per-sample genotyping charges",
+        "tech_stack_needed": "Controlled hydroponic screening facility, EC/salinity control equipment, molecular biology lab for SSR genotyping, data management dashboard, analytics reporting workflow",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on technical training for extension staff, seed companies, and breeding technicians on IRRI-standard salinity screening, interpretation of seedling responses, and use of molecular diversity data in parent selection.",
+        "target_customers": "Department of Agricultural Extension personnel, NGO field agronomists, university departments, seed company technical teams, BINA/BRRI-linked trainees",
+        "revenue_model": "Course fees, institutional training contracts, sponsored capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demonstration hydroponic units, lab training materials, digital learning modules, standard operating procedure manuals",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Licensing salt-tolerant breeding lines or marker-informed parental combinations derived from identified tolerant genotypes to seed companies developing varieties for saline-prone markets.",
+        "target_customers": "Bangladeshi and regional seed companies, public-private breeding partnerships, varietal development programs",
+        "revenue_model": "Upfront licensing fees, milestone payments, royalties on seed sales",
+        "tech_stack_needed": "Breeding IP management, germplasm characterization, validation trials, legal licensing framework, marker-assisted breeding support",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder rice farmers in saline coastal districts of Bangladesh who need varieties with better early-stage establishment under salt stress",
+      "Public and private rice breeding programs seeking tolerant parents and efficient screening services for salinity-focused varietal development",
+      "Agricultural extension agencies, NGOs, and donor-funded livelihood projects working on climate resilience and salinity adaptation in coastal farming systems"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is to use the identified tolerant genotypes as parents in a marker-informed breeding and seed multiplication pipeline, then release or license saline-area rice seed products targeted to coastal Bangladesh. In parallel, the hydroponic-plus-SSR workflow can be packaged immediately as a contract screening service for breeding institutions and seed companies.",
+    "bangladesh_context": "Salinity intrusion is a major constraint in coastal Bangladesh, making salt-tolerant rice directly relevant to farm productivity, climate resilience, and dry-season land use in affected districts. Although the paper is crop-focused rather than fisheries-focused, it is highly relevant to rice-fish and saline-coastal farming systems where producers need crop options compatible with brackish or salt-affected landscapes.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:23.770600+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2995404436",
+    "title": "Effect of Solid Waste Slurry from Biogas Plant on Soil Parameters and Yield of Spinach (Spinacia oleracea L.)",
+    "year": 2015,
+    "journal": "Journal of Agriculture and Ecology Research International",
+    "doi": "https://doi.org/10.9734/jaeri/2016/20297",
+    "citations": 5,
+    "authors": [
+      "Md. Shafiqul Islam",
+      "Md. Amzad Hossaın",
+      "Md. Fakruddin",
+      "Khusnade Rabbi",
+      "Md. Azizul Baten"
+    ],
+    "keywords": [
+      "Spinacia",
+      "Spinach",
+      "Slurry",
+      "Yield (engineering)",
+      "Biogas",
+      "Environmental science",
+      "Agronomy",
+      "Horticulture",
+      "Waste management",
+      "Chemistry",
+      "Materials science",
+      "Environmental engineering",
+      "Biology",
+      "Engineering"
+    ],
+    "topic_slug": "composting_and_vermicomposting",
+    "summary": "This study likely evaluated whether solid waste slurry from a biogas plant can be used as an organic soil amendment to improve soil fertility and spinach yield. Based on the title and keywords, the work most likely found that slurry application improved key soil parameters and increased spinach production relative to untreated soil, supporting its use as a value-added fertilizer derived from waste management systems.",
+    "methodology": "The research appears to have used an agronomic controlled trial in which spinach (Spinacia oleracea L.) was grown under soils amended with solid biogas slurry, with subsequent measurement of soil properties and crop yield outcomes. Given the title, the study likely involved plot- or pot-based treatment comparisons, application of slurry at defined rates, soil parameter assessment through standard agricultural chemistry measurements, and recording of spinach growth and yield responses.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Biogas plant slurry application",
+        "Soil parameter testing",
+        "Yield measurement"
+      ]
+    },
+    "findings": [
+      "Solid waste slurry from biogas plants likely acted as an effective organic amendment that improved soil quality indicators relevant to spinach cultivation.",
+      "Spinach yield was likely higher in slurry-amended treatments than in untreated control conditions, indicating agronomic value of the waste-derived input.",
+      "The study supports recycling biogas plant solid residues into horticulture, linking waste management with crop productivity and soil fertility improvement."
+    ],
+    "research_gaps": [
+      "The title does not indicate whether the study tested multiple slurry application rates over multiple seasons, so optimum dose and long-term performance remain unclear.",
+      "No information is available on food safety, heavy metals, pathogens, nitrate accumulation, or contaminant risks in edible spinach after slurry use.",
+      "The work appears crop-specific and location-specific, leaving uncertainty about scalability across soil types, climate conditions, and other high-value vegetable crops in Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Pelletized or bagged organic fertilizer made from processed biogas plant solid slurry for spinach and other vegetable growers, marketed as a low-cost soil-health-enhancing input for peri-urban horticulture.",
+        "target_customers": "Vegetable farmers, nursery operators, rooftop gardeners, and agro-input dealers in Bangladesh, especially near dairy and poultry-based biogas plants.",
+        "revenue_model": "Product sale through agro-dealer networks, direct farm contracts, and branded retail packaging.",
+        "tech_stack_needed": "Slurry dewatering, composting or drying system, pelletizer or granulator, moisture and nutrient testing, packaging line, and basic quality-control lab.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Biogas residue utilization advisory service that helps farms and biogas operators convert solid slurry into compliant, crop-specific organic fertilizer products with nutrient recommendations.",
+        "target_customers": "Commercial biogas plant operators, dairy cooperatives, poultry farms, NGOs promoting circular agriculture, and municipal waste-to-energy projects.",
+        "revenue_model": "Consulting fees, technical service retainers, training contracts, and certification support packages.",
+        "tech_stack_needed": "Soil and slurry testing protocols, agronomic recommendation engine, field trial design capability, mobile reporting tools, and quality assurance workflows.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer training program on safe and effective use of biogas slurry in vegetable production, including dosage, handling, storage, and market positioning for organic-lean produce.",
+        "target_customers": "Smallholder farmers, extension officers, NGO field staff, women-led homestead producers, and climate-smart agriculture programs in Bangladesh.",
+        "revenue_model": "Per-trainee fees, NGO and donor-funded training contracts, bundled input-and-training sales.",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed and mobile advisory materials, soil test support, and extension partnerships.",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Peri-urban vegetable farmers in Bangladesh seeking lower-cost alternatives to chemical fertilizers for leafy greens production.",
+      "Biogas plant operators with accumulating solid slurry who need monetizable waste management outlets.",
+      "Agricultural NGOs, cooperatives, and extension programs promoting circular nutrient reuse and climate-smart farming."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to standardize biogas plant solid slurry into a tested, packaged organic fertilizer for spinach and similar vegetables, supported by field validation and nutrient labeling. Commercial success would depend on reliable processing, pathogen-safe handling, and extension-backed dosage recommendations tailored to local soils.",
+    "bangladesh_context": "Bangladesh has growing interest in biogas, organic inputs, and nutrient recycling in intensive vegetable systems, making slurry valorization commercially relevant for smallholder agriculture. While the paper is not fisheries-focused, integrated crop-livestock-biogas systems common in rural Bangladesh could create cross-sector opportunities where aquaculture-adjacent farms use slurry-derived fertilizers in diversified production landscapes.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:24.396616+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4200300387",
+    "title": "How COVID-19 pandemic is affecting achieved food security in Bangladesh: A perspective with required policy interventions",
+    "year": 2021,
+    "journal": "Journal of Agriculture and Food Research",
+    "doi": "https://doi.org/10.1016/j.jafr.2021.100258",
+    "citations": 43,
+    "authors": [
+      "Md Towhidur Rahman",
+      "Shompa Akter",
+      "Md Rahmatuzzaman Rana",
+      "Ashfak Ahmed Sabuz",
+      "Md. Fahad Jubayer"
+    ],
+    "keywords": [
+      "Food security",
+      "Livelihood",
+      "Poverty",
+      "Context (archaeology)",
+      "Pandemic",
+      "Development economics",
+      "Business",
+      "Economic growth",
+      "Consumption (sociology)",
+      "Population",
+      "Psychological intervention",
+      "Coronavirus disease 2019 (COVID-19)",
+      "Economics",
+      "Socioeconomics",
+      "Geography",
+      "Agriculture",
+      "Environmental health",
+      "Sociology"
+    ],
+    "topic_slug": "covid_impacts",
+    "summary": "This perspective paper examines how COVID-19 and associated lockdowns disrupted food security in Bangladesh by reducing incomes, increasing poverty risk, and disturbing agro-food supply chains and markets. It concludes that the pandemic affected national food consumption across population groups and argues for policy interventions to stabilize livelihoods, food access, and nutrition security.",
+    "methodology": "The paper is a perspective/review-based analysis rather than a primary empirical study. It synthesizes evidence from previously published articles, secondary reports, and contextual observations to assess COVID-19 impacts on livelihoods, poverty, agro-food systems, supply-value chains, markets, and household food consumption in Bangladesh.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "COVID-19-related lockdowns and movement restrictions reduced income for vulnerable groups in Bangladesh, contributing to heightened poverty and lower purchasing power for food.",
+      "Disruptions in agro-food systems, supply-value chains, and market operations impaired food availability and distribution, worsening food security conditions.",
+      "The pandemic affected overall food consumption and nutrition security across the country, indicating system-wide impacts rather than isolated effects on a single demographic group."
+    ],
+    "research_gaps": [
+      "The paper relies on secondary literature and reports, with no primary household survey or longitudinal dataset to quantify food-security changes across regions and socioeconomic groups.",
+      "It does not provide disaggregated evidence on which interventions are most effective for specific vulnerable populations such as landless laborers, urban informal workers, or smallholder producers.",
+      "The analysis highlights food-system disruption but does not develop operational forecasting, early-warning, or market-monitoring tools that could support real-time response during future shocks."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A Bangladesh food-security risk dashboard that integrates market prices, household livelihood indicators, mobility restrictions, and local supply disruptions to help NGOs, government agencies, and development partners target food assistance and monitor shock impacts in real time.",
+        "target_customers": "Ministry of Food, Ministry of Agriculture, NGOs operating cash/food assistance programs, UN agencies, donor-funded resilience projects in Bangladesh",
+        "revenue_model": "Annual subscription for institutional users, custom analytics contracts, and donor-funded deployment fees",
+        "tech_stack_needed": "Cloud-hosted data platform, mobile data collection tools, dashboard UI, API integrations for market and administrative data, basic predictive analytics, multilingual reporting",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A low-bandwidth mobile app for vulnerable households and small traders that provides nearby food price information, ration/relief eligibility guidance, nutrition tips, and links to local delivery or support services during disruptions.",
+        "target_customers": "Low-income urban households, rural smallholder families, local food retailers, NGOs delivering social protection in Bangladesh",
+        "revenue_model": "B2B2C model funded by NGOs/government programs, white-label licensing, and transaction/referral fees from delivery partners",
+        "tech_stack_needed": "Android app, SMS/USSD fallback, price-reporting backend, geolocation, Bengali language interface, admin portal",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Marketplace",
+        "idea": "A digital farm-to-market marketplace connecting small farmers, wholesalers, transporters, and neighborhood retailers to reduce supply-chain breaks during lockdowns and improve food availability in urban and peri-urban areas.",
+        "target_customers": "Smallholder farmers, producer groups, wholesale traders, urban retailers, municipal market operators in Bangladesh",
+        "revenue_model": "Transaction commissions, logistics service fees, premium seller accounts, and embedded working-capital partnerships",
+        "tech_stack_needed": "Marketplace platform, logistics matching module, mobile payments integration, inventory/order management, route optimization",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A specialized advisory service that helps Bangladeshi ministries, city corporations, and development agencies design shock-responsive food-security and market-continuity policies based on secondary evidence and rapid assessments.",
+        "target_customers": "Government ministries, local administrations, multilateral agencies, donor-funded policy and resilience programs",
+        "revenue_model": "Consulting retainers, project-based advisory fees, policy analytics reports, training workshops",
+        "tech_stack_needed": "Policy analytics framework, survey templates, dashboard reporting, scenario modeling tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "A commercial food-system intelligence feed supplying district-level price volatility, supply bottleneck alerts, and vulnerability scoring for banks, insurers, NGOs, and agribusinesses operating in Bangladesh.",
+        "target_customers": "Agribusiness distributors, microfinance institutions, insurers, NGOs, donor projects, research organizations",
+        "revenue_model": "Data licensing, API access fees, custom report sales",
+        "tech_stack_needed": "Data ingestion pipelines, ETL tools, analytics engine, API layer, alerting system",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh government agencies responsible for food distribution, agriculture, disaster response, and social protection",
+      "NGOs, UN agencies, and donor-funded programs implementing food assistance, livelihood recovery, and nutrition interventions in Bangladesh",
+      "Smallholder farmers, informal food traders, and low-income urban or rural households affected by supply-chain disruption and income shocks"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the paper's synthesized evidence on income shocks, market disruption, and food-access constraints into a real-time food-security intelligence platform for Bangladesh. Start with donor- or government-funded pilot deployments in high-risk districts, then scale into subscription analytics, policy advisory, and marketplace-linked services.",
+    "bangladesh_context": "The study is highly relevant to Bangladesh because the country's food system depends on dense rural-urban supply chains, informal labor income, and rapid market turnover that are vulnerable to lockdown disruption. Although the paper is not fisheries-specific, the same shock patterns apply to Bangladesh's fish value chains, where transport restrictions, cold-chain gaps, and wet-market dependence can quickly reduce fisher and trader incomes while raising consumer food insecurity.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:24.753616+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3118524878",
+    "title": "Characterization of Wheat Flour Bread Fortified with Banana Flour",
+    "year": 2021,
+    "journal": "International journal of food science and agriculture",
+    "doi": "https://doi.org/10.26855/ijfsa.2021.03.002",
+    "citations": 15,
+    "authors": [
+      "Towhidur Rahman",
+      "Shompa Akter",
+      "Ashfak Ahmed Sabuz",
+      "Md Rahmatuzzaman Rana"
+    ],
+    "keywords": [
+      "Wheat flour",
+      "Food science",
+      "Rice flour",
+      "Chemistry",
+      "Raw material"
+    ],
+    "topic_slug": "food_composition",
+    "summary": "This study evaluated whether banana flour can be used to fortify wheat bread without substantially reducing consumer acceptance. Bread made with 5%, 10%, and 15% banana flour showed higher moisture, ash, and fiber as banana flour increased, but loaf volume declined; among the tested formulations, 5% banana flour delivered the best flavor, color, and overall acceptability.",
+    "methodology": "Laboratory food formulation and baking experiment in which wheat-flour bread was prepared with graded banana flour substitution levels of 5%, 10%, and 15%. Researchers measured physical baking properties including loaf volume, specific volume, bread weight, and moisture content; conducted proximate composition analysis for moisture, protein, fat, ash, crude fiber, total sugar, and carbohydrate; and performed sensory evaluation using semi-trained panelists with statistical analysis of panel responses.",
+    "statistical_analysis": {
+      "methods": [
+        "Statistical analysis of taste panelist responses"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Increasing banana flour substitution reduced bread loaf volume and specific volume while increasing bread weight and moisture content.",
+      "Ash content increased noticeably as the proportion of banana flour increased, indicating improved mineral-associated composition, and fiber content was improved relative to standard wheat bread.",
+      "Bread containing 5% banana flour had the highest sensory scores for flavor, color, and overall acceptability, with reported composition of 33.55% moisture, 8.575% protein, 2.60% fat, 1.59% ash, 1.20% crude fiber, 1.75% total sugar, and 53.685% carbohydrate."
+    ],
+    "research_gaps": [
+      "The study only tested three substitution levels up to 15%, leaving the optimal range between sensory acceptance, nutrition, and processing performance insufficiently mapped.",
+      "Sensory analysis was conducted with semi-trained panelists, but sample size, consumer segmentation, and broader market validation were not reported.",
+      "No shelf-life, microbial stability, packaging, cost-of-production, supply-chain, or industrial-scale baking performance data were provided, limiting immediate commercialization readiness."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Launch a commercial wheat-banana composite bread or pre-mix optimized at 5% banana flour for bakeries and health-oriented consumers, positioned as a higher-fiber, visually appealing bread with minimal sensory tradeoff.",
+        "target_customers": "Urban retail bakeries, packaged bread manufacturers, supermarket private-label brands, and health-conscious middle-income consumers in Bangladesh",
+        "revenue_model": "B2B ingredient/pre-mix sales to bakeries and B2C packaged bread sales through retail channels",
+        "tech_stack_needed": "Banana flour milling and drying line, standardized formulation protocol, quality control lab for proximate and moisture testing, food-safe packaging, and bakery-scale production equipment",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a value-added banana flour ingredient business that sources cosmetically imperfect or surplus bananas and processes them into food-grade flour for bakery fortification.",
+        "target_customers": "Banana growers, agro-processors, bakery ingredient distributors, and commercial bakeries seeking local functional ingredients",
+        "revenue_model": "Ingredient sales, contract manufacturing, and private-label supply agreements",
+        "tech_stack_needed": "Post-harvest handling system, drying technology, milling equipment, moisture control, HACCP-compliant processing, and supply-chain traceability",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide bakery product development and reformulation services to help local bakeries incorporate banana flour into bread and other baked products while maintaining acceptable loaf quality and sensory performance.",
+        "target_customers": "Small and medium bakeries, institutional food producers, hotel bakery units, and food startups in Bangladesh",
+        "revenue_model": "Project-based consulting fees, formulation licensing, and training workshops",
+        "tech_stack_needed": "Pilot bakery setup, laboratory testing capability, sensory evaluation protocols, and formulation optimization tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial bakeries seeking differentiated higher-fiber bread products without major changes to consumer taste expectations",
+      "Banana processors and agribusiness firms looking to convert surplus or lower-grade bananas into shelf-stable, value-added flour ingredients",
+      "Health-conscious urban consumers and families interested in functional staple foods with modest nutritional enhancement"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The clearest route is to standardize and scale a 5% banana-flour bread formulation into either a ready-to-bake commercial pre-mix or a packaged bread line for bakeries and retail markets. Pilot-scale trials should next validate shelf life, cost, and process consistency, followed by branding around fiber enrichment and local agricultural value addition.",
+    "bangladesh_context": "This work is relevant to Bangladesh primarily through food processing and agricultural value addition rather than fisheries, creating an opportunity to reduce post-harvest banana losses and diversify bakery products for a growing urban market. For Bangladesh, commercialization would need alignment with national food safety and labeling requirements for processed bakery goods and could support local agro-processing SMEs.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:25.074702+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2139192351",
+    "title": "Genetic Variability And Selection Response To Heat Tolerance Through Membrane Thermostability In Spring Wheat (&lt;i&gt;Triticum Aestivum&lt;/i&gt; L)",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Plant Breeding and Genetics",
+    "doi": "https://doi.org/10.3329/bjpbg.v23i2.9320",
+    "citations": 4,
+    "authors": [
+      "NCD Barma",
+      "MA Islam",
+      "MA Hakim",
+      "DKR Sarker"
+    ],
+    "keywords": [
+      "Biology",
+      "Heritability",
+      "Randomized block design",
+      "Selection (genetic algorithm)",
+      "Anthesis",
+      "Grain yield",
+      "Agronomy",
+      "Horticulture",
+      "Animal science",
+      "Genetics"
+    ],
+    "topic_slug": "genetics_and_plant_breeding",
+    "summary": "This study evaluated whether membrane thermostability (MTS) can be used as an early-generation selection trait for heat tolerance in spring wheat. Across five wheat crosses, several populations showed high genetic variability, meaningful realized heritability, and significant direct selection response for MTS, with associated gains in grain yield, biomass, thousand grain weight, grain filling rate, canopy temperature depression, and in some cases chlorophyll retention after anthesis.",
+    "methodology": "The research used segregating wheat populations derived from five crosses: Kanchan × Gourab, Gourab × Fang 60, Kanchan × Pavon 76, Gourab × Pavon76, and Fang 60 × Pavon76. F2-derived F4 bulks were evaluated and selection response was assessed in the subsequent F5 generation. Laboratory experiments were conducted under a completely randomized design, while field experiments used a randomized complete block design with three replications at the Wheat Research Centre, Dinajpur during 2002-03 and 2003-04. Heat tolerance was quantified using an acquired thermal tolerance assay based on membrane thermostability following Ibrahim and Quick (2001), and field-measured morpho-physiological traits included biomass, grain yield, thousand grain weight, grain filling rate, canopy temperature depression, and chlorophyll retention at 21 days after anthesis.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized design",
+        "Randomized complete block design",
+        "Realized heritability",
+        "Intergeneration correlation",
+        "Direct response to selection"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Membrane thermostability assay",
+        "Acquired thermal tolerance assay"
+      ]
+    },
+    "findings": [
+      "The crosses Kanchan × Gourab, Kanchan × Pavon 76, and Fang 60 × Pavon76 showed high genetic variability and high population mean for membrane thermostability in F4 bulks, indicating strong potential for selection.",
+      "Direct selection for membrane thermostability produced significant improvement in F5 for key productivity-related traits such as biomass, grain yield, thousand grain weight, grain filling rate, and canopy temperature depression in several crosses, especially Kanchan × Pavon 76, Gourab × Pavon76, and Fang 60 × Pavon76.",
+      "Significant intergeneration correlations between F4 and F5 for membrane thermostability were observed in all five crosses, supporting the use of early-generation selection for breeding heat-tolerant wheat lines."
+    ],
+    "research_gaps": [
+      "The study was conducted at a single research location in Dinajpur over two growing seasons, so genotype-by-environment stability across Bangladesh's diverse wheat-growing zones was not established.",
+      "Heat tolerance was assessed primarily through membrane thermostability and a limited set of morpho-physiological traits, without molecular markers or genomic validation to accelerate selection.",
+      "The abstract does not report economic analysis, varietal release progression, or on-farm validation, leaving uncertainty about breeder adoption costs and farmer-level performance under commercial conditions."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop and license heat-tolerant spring wheat varieties selected using membrane thermostability as a rapid screening trait, targeting South Asian wheat systems facing terminal heat stress and yield loss.",
+        "target_customers": "Public and private wheat seed companies, Bangladesh Agricultural Development Corporation-linked seed distributors, and commercial wheat growers in heat-prone districts of Bangladesh and eastern India.",
+        "revenue_model": "Seed sales, trait-based premium pricing, and germplasm licensing fees to seed companies.",
+        "tech_stack_needed": "Breeding nurseries, controlled heat-stress screening facility, membrane thermostability assay workflow, field phenotyping tools, seed multiplication and quality control systems.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Commercialize a standardized membrane thermostability screening kit and service package for wheat breeding programs to identify heat-tolerant lines early and reduce field screening costs.",
+        "target_customers": "National agricultural research institutes, university plant breeding departments, CGIAR-aligned cereal programs, and private crop breeding firms.",
+        "revenue_model": "Per-kit sales, annual lab service contracts, and fee-for-testing breeding populations.",
+        "tech_stack_needed": "Sample prep consumables, conductivity or membrane injury measurement equipment, assay SOPs, lab training modules, and data reporting software.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer breeder advisory services that integrate MTS-based early generation selection into national wheat improvement pipelines for heat-stress environments.",
+        "target_customers": "Government breeding programs, donor-funded crop resilience projects, agricultural universities, and seed companies in South Asia.",
+        "revenue_model": "Consulting fees, training contracts, and breeding pipeline optimization retainers.",
+        "tech_stack_needed": "Breeding decision protocols, phenotyping databases, training materials, assay lab setup guidance, and basic analytics dashboards.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh public-sector wheat breeding and seed multiplication agencies developing climate-resilient varieties",
+      "Private seed companies marketing wheat seed for heat-prone and late-sown production environments",
+      "Agricultural universities and crop research institutes needing low-cost heat-tolerance screening tools for breeding populations"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert MTS-based selection into a standardized breeding-screening pipeline that identifies elite heat-tolerant wheat lines in early generations, then advance the best performers into multi-location trials and seed commercialization. A parallel near-term product is a lab-based MTS assay kit or fee-for-service screening platform for breeding programs that lack in-house heat-tolerance phenotyping capacity.",
+    "bangladesh_context": "Although the paper is crop-focused rather than fisheries-focused, it is highly relevant to Bangladesh's climate-stressed agriculture because terminal heat reduces wheat productivity in northern and western districts. Commercial heat-tolerant wheat varieties or screening services could support domestic food security, reduce climate risk for farmers, and strengthen Bangladesh's seed sector under increasing temperature stress.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:25.790499+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3127071646",
+    "title": "Effect of Lablab Bean (Lablab purpureus L.) Seed Flour on the Physicochemical and Sensory Properties of Biscuits",
+    "year": 2021,
+    "journal": "International journal of food science and agriculture",
+    "doi": "https://doi.org/10.26855/ijfsa.2021.03.008",
+    "citations": 11,
+    "authors": [
+      "Md Rahmatuzzaman Rana",
+      "A.S.M. Sayem",
+      "Ashfak Ahmed Sabuz",
+      "Towhidur Rahman",
+      "Abrar Hossain"
+    ],
+    "keywords": [
+      "Lablab purpureus",
+      "Food science",
+      "Mathematics",
+      "Biology",
+      "Agronomy",
+      "Legume"
+    ],
+    "topic_slug": "agricultural_pest_management_s",
+    "summary": "This study evaluated whether lablab bean seed flour can be used to partially replace wheat flour in biscuits while improving nutritional quality and maintaining consumer acceptability. The results showed that adding lablab flour increased biscuit protein, ash, and crude fiber, but reduced spread ratio; sensory quality remained comparable to control biscuits at substitution levels up to 10%, indicating practical potential for nutrient-enriched bakery products.",
+    "methodology": "The research used a controlled food product formulation and laboratory analysis design. Wheat flour was blended with lablab bean seed flour at 0%, 5%, 10%, 15%, and 20% substitution levels to produce composite-flour biscuits. The flour blends were analyzed for proximate composition, and the resulting biscuits were evaluated for physicochemical properties and sensory attributes to compare nutritional enhancement and product acceptability across substitution treatments.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Lablab bean seed flour had a relatively high nutritional value, with reported protein content of 23.2%, ash 3.1%, and dietary fiber 1.8%, while being lower in fat and carbohydrates than wheat flour-based formulations.",
+      "Increasing lablab flour substitution significantly improved biscuit protein, crude fiber, and ash content, demonstrating clear nutritional fortification benefits.",
+      "Sensory quality was maintained at acceptable levels when wheat flour was replaced with lablab bean seed flour up to 10%, but higher substitution levels reduced desirable product characteristics such as spread ratio and likely affected consumer preference."
+    ],
+    "research_gaps": [
+      "The abstract does not report shelf-life, storage stability, rancidity, or packaging performance, which are critical for commercial biscuit manufacturing and distribution.",
+      "No cost analysis, supply-chain assessment, or processing economics for lablab bean flour production were provided, limiting immediate commercialization planning.",
+      "The study appears limited to formulation, proximate composition, and sensory testing; it does not address anti-nutritional factors, allergenicity, digestibility, or large-scale consumer acceptance across diverse market segments."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Launch a protein-enriched composite biscuit made with 5-10% lablab bean flour for school snacks, urban retail, and nutrition-conscious consumers, marketed as a locally sourced, legume-fortified alternative to conventional wheat biscuits.",
+        "target_customers": "Bangladeshi biscuit manufacturers, school feeding program suppliers, supermarket chains, and health-focused consumers in urban and peri-urban markets",
+        "revenue_model": "Product sales through B2B supply to bakeries and institutional buyers plus retail margin through packaged consumer sales",
+        "tech_stack_needed": "Food processing line for flour blending and biscuit production, quality control lab for proximate and sensory testing, packaging and labeling system, basic formulation optimization tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop standardized lablab bean seed flour as a functional ingredient premix for small and medium bakeries seeking local protein fortification of wheat-based products.",
+        "target_customers": "Commercial bakeries, biscuit SMEs, flour millers, and ingredient distributors in Bangladesh",
+        "revenue_model": "Ingredient sales, contract blending, and private-label supply agreements",
+        "tech_stack_needed": "Seed cleaning and milling equipment, moisture-controlled storage, batch standardization protocols, food safety testing infrastructure",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer product reformulation and scale-up consulting for bakery firms to incorporate indigenous legumes like lablab into biscuits, crackers, and snack products while preserving sensory quality.",
+        "target_customers": "Regional food manufacturers, SME bakeries, NGO nutrition enterprises, and institutional food processors",
+        "revenue_model": "Consulting fees, pilot testing contracts, and formulation licensing packages",
+        "tech_stack_needed": "Pilot bakery setup, formulation database, sensory evaluation protocols, nutritional analysis capability, regulatory labeling expertise",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi small and medium biscuit manufacturers seeking low-cost nutritional differentiation using local crop ingredients",
+      "Institutional food procurement programs such as school snack suppliers, NGO nutrition programs, and public feeding initiatives needing fortified shelf-stable foods",
+      "Urban middle-income consumers and parents looking for higher-protein, fiber-enriched snack biscuits with familiar taste and format"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the 5-10% substitution formulation into a pilot-scale commercial biscuit line, followed by shelf-life testing, regulatory labeling, and consumer trials with local bakery partners. A parallel ingredient business supplying standardized lablab flour premix to biscuit manufacturers could accelerate adoption without requiring each firm to build its own formulation capability.",
+    "bangladesh_context": "Bangladesh has strong relevance because locally available legumes such as lablab can reduce dependence on imported wheat while supporting domestic agro-processing and affordable nutrition. Although the study is not fisheries-focused, the product concept fits Bangladesh's broader food security and value-addition agenda, especially for SME food manufacturing and institutional feeding markets.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:25.806864+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4318570232",
+    "title": "Production of Summer Vegetables Using Conservation Agriculture Techniques: Experiences from Northern Bangladesh",
+    "year": 2023,
+    "journal": "Journal of Agroforestry and Environment",
+    "doi": "https://doi.org/10.55706/jae1602",
+    "citations": 0,
+    "authors": [
+      "K. K. Islam",
+      "Anuj Roshan Toppo",
+      "Bipul K. Biswas",
+      "M. Ekka",
+      "Caritas Bangladesh"
+    ],
+    "keywords": [
+      "Conservation agriculture",
+      "Agriculture",
+      "Agroforestry",
+      "Tillage",
+      "Crop yield",
+      "Randomized block design",
+      "Agricultural science",
+      "Environmental science",
+      "Manure",
+      "Agronomy",
+      "Sustainable agriculture",
+      "Crop rotation",
+      "Geography",
+      "Biology"
+    ],
+    "topic_slug": "agri_systems",
+    "summary": "This study evaluated whether conservation agriculture practices could improve summer vegetable production and soil quality for smallholder farmers in northern Bangladesh, where monocropping has reduced soil fertility and yields. In farmer-field trials in Kurigram, conservation practices including organic manure, minimal tillage, residue retention, and crop rotation increased yields of red amaranth, kangkong, and Indian spinach while also improving soil organic matter, nitrogen, phosphorus, potassium, and pH.",
+    "methodology": "The research used an on-farm field trial in Chilmari upazila, Kurigram district, Bangladesh, during July to September 2020. A Randomized Complete Block Design (RCBD) with three replications was implemented to compare conservation agriculture practices against traditional cultivation for summer vegetables including red amaranth, kangkong, and Indian spinach. Conservation treatments included organic manure application, minimal tillage, permanent crop residue retention, and crop rotation, with outcomes assessed through crop yield and soil fertility indicators such as organic matter, total nitrogen, phosphorus, potassium, and pH.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Minimal tillage",
+        "Organic manure application",
+        "Permanent crop residues",
+        "Crop rotation"
+      ]
+    },
+    "findings": [
+      "Conservation agriculture outperformed traditional cultivation methods for all trial vegetables, with reported yields of 4.95 t/ha for red amaranth, 14.5 t/ha for kangkong, and 19.5 t/ha for Indian spinach.",
+      "Soil quality indicators improved under conservation practices, including higher soil organic matter, total nitrogen, phosphorus, potassium, and more favorable pH conditions for crop production.",
+      "The study indicates that locally applicable conservation techniques can help smallholder farmers produce more food with fewer resources and lower environmental damage than conventional monocropping systems."
+    ],
+    "research_gaps": [
+      "The study was conducted in a single upazila and one growing season, so geographic scalability and year-to-year performance under different agroecological conditions remain unverified.",
+      "The abstract does not report statistical significance values, variance measures, or effect sizes, limiting confidence in the magnitude and robustness of treatment differences.",
+      "No economic analysis was provided on labor, input costs, profitability, adoption barriers, or return on investment for smallholders transitioning from traditional practices to conservation agriculture."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A conservation agriculture extension and farmer training package for summer vegetable producers in northern Bangladesh that teaches minimal tillage, residue retention, crop rotation planning, and organic manure management using demonstration plots and seasonal advisory materials.",
+        "target_customers": "Smallholder vegetable farmers in Kurigram and nearby districts, agricultural NGOs, development projects, and Department of Agricultural Extension-linked training centers",
+        "revenue_model": "Per-farmer training fees, NGO and donor contracts, and paid demonstration plot service packages",
+        "tech_stack_needed": "Training curriculum, printed and digital advisory content, demo plots, field staff, basic soil testing tools, mobile messaging for seasonal reminders",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A bundled input package for conservation vegetable farming combining composted organic manure, residue mulch materials, and crop-rotation guides tailored to red amaranth, kangkong, and Indian spinach production.",
+        "target_customers": "Peri-urban and rural vegetable growers, agri-input dealers, farmer cooperatives, and contract farming networks in Bangladesh",
+        "revenue_model": "Product sales through dealers and cooperatives, seasonal subscription bundles, and wholesale supply agreements",
+        "tech_stack_needed": "Compost production or sourcing, packaging, agronomic formulation guidelines, distribution network, farmer support hotline or app",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A farm transition advisory service that helps NGOs, agribusinesses, and producer groups redesign monocropped plots into conservation agriculture systems for improved vegetable yields and soil restoration.",
+        "target_customers": "Agricultural NGOs, social enterprises, commercial vegetable aggregators, microfinance institutions serving farmers, and local government agriculture programs",
+        "revenue_model": "Consulting fees, project-based implementation contracts, monitoring and evaluation service fees",
+        "tech_stack_needed": "Agronomic assessment protocols, farm planning templates, soil sampling workflow, advisory dashboard, field extension personnel",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali-language advisory app for conservation vegetable farming that provides crop rotation calendars, tillage reduction guidance, residue management tips, and manure application schedules specific to northern Bangladesh.",
+        "target_customers": "Smallholder smartphone-using farmers, extension workers, NGOs, and agri-retail networks",
+        "revenue_model": "Freemium subscription, NGO licensing, sponsored input recommendations, and bundled advisory services",
+        "tech_stack_needed": "Android app, localized agronomy database, SMS/IVR fallback, weather integration, farmer profiling, analytics dashboard",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder summer vegetable farmers in northern Bangladesh facing declining soil fertility from monocropping",
+      "Agricultural NGOs and donor-funded rural livelihood programs promoting climate-smart and sustainable farming",
+      "Agri-input retailers and farmer cooperatives seeking differentiated soil-health and vegetable production solutions"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path to commercialization is to convert the tested conservation practices into a packaged farmer service: demonstration-led training plus bundled organic manure, residue management guidance, and crop rotation planning for summer vegetables. This can be piloted through NGOs and local input dealers in Kurigram, then scaled as a subscription advisory and input-distribution model.",
+    "bangladesh_context": "The paper is directly relevant to Bangladesh’s agriculture sector rather than fisheries, but it aligns strongly with national needs around smallholder resilience, soil restoration, and higher land productivity in densely farmed regions. In Bangladesh’s rural market, low-cost conservation agriculture advisory and input bundles could gain traction through NGO networks, extension systems, and local agri-retail channels serving resource-constrained farmers.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:26.900538+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4380897794",
+    "title": "Effect of Age and Different Doses of GnRH and PGF2α Analogue on Oesturs Synchronization and Conception Rate of Crossbreed Heifers",
+    "year": 2023,
+    "journal": "International Journal of Genetics and Genomics",
+    "doi": "https://doi.org/10.11648/j.ijgg.20231101.14",
+    "citations": 0,
+    "authors": [
+      "Manik Chandra Barman",
+      "Srabone Sarker",
+      "Atikur Rahaman",
+      "Syed Ali Azmal",
+      "Jannatun Nime",
+      "Abdus Sattar",
+      "Akramul Haque",
+      "Shiekh Mohammad Abdul Matin",
+      "Abdul Hamid"
+    ],
+    "keywords": [
+      "Crossbreed",
+      "Artificial insemination",
+      "Pregnancy rate",
+      "Morning",
+      "Insemination",
+      "Medicine",
+      "Hormone",
+      "Animal science",
+      "Endocrinology",
+      "Internal medicine",
+      "Estrus synchronization",
+      "Pregnancy",
+      "Biology",
+      "Ovulation",
+      "Sperm",
+      "Andrology"
+    ],
+    "topic_slug": "repro_physiology",
+    "summary": "This study tested whether age and different doses of GnRH and PGF2α analogues in an ovsynch-based artificial insemination program could improve estrus synchronization and conception in crossbreed heifers. In 48 heifers, the highest hormone dose (1.5 ml GnRH) produced the best estrus response and conception rate, with stronger outcomes also linked to favorable age (25-30 months), body condition score of 3, morning synchronization, insemination 10-14 hours after estrus onset, and deep-cervical semen placement by skilled inseminators.",
+    "methodology": "Controlled field reproductive trial in crossbreed heifers using hormone-based estrus synchronization and timed artificial insemination. Forty-eight heifers were assigned to hormone-treatment groups receiving different GnRH doses alongside PGF2α analogue within an ovsynch protocol, then inseminated 10-20 hours after standing heat. Conception was confirmed on day 90 post-insemination by rectal palpation, and outcomes were compared across hormone dose, age, timing of synchronization and insemination, semen placement, body condition score, and return to natural estrus.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Artificial insemination",
+        "Rectal palpation",
+        "GnRH",
+        "PGF2α analogue",
+        "Ovsynch protocol",
+        "Frozen-thaw semen"
+      ]
+    },
+    "findings": [
+      "The highest hormone treatment group using 1.5 ml GnRH achieved the strongest estrus response (75.00%) and the highest conception rate (66.67%), outperforming the 1.0 ml and 1.3 ml groups.",
+      "Morning synchronization protocol and insemination 10-14 hours after onset of estrus were associated with higher conception outcomes, with the abstract reporting 83.33% for morning synchronization and 75% for the 10-14 hour insemination window in the high-dose group.",
+      "Conception rates were significantly influenced by age, body condition score, time of initiation of synchronization, insemination timing, semen placement, and natural return to estrus; the best results were seen in 25-30 month heifers, BCS 3 animals, and deep-cervical semen placement by experienced inseminators."
+    ],
+    "research_gaps": [
+      "The study sample was small (48 heifers), limiting confidence in dose recommendations and subgroup comparisons.",
+      "The abstract does not describe randomization, blinding, farm-level controls, breed composition details, or management confounders, making causal attribution less certain.",
+      "The authors explicitly note that larger-scale work is needed for a definite conclusion, indicating insufficient validation across more animals and likely across more farms and production settings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A dairy fertility optimization training and certification program for AI technicians and farm staff focused on ovsynch execution, correct hormone dosing, estrus detection, 10-14 hour AI timing, and deep-cervical semen placement in crossbreed heifers.",
+        "target_customers": "Commercial dairy farms, village-level AI service providers, livestock extension offices, and dairy cooperatives in Bangladesh",
+        "revenue_model": "Per-trainee certification fee, farm contracts, refresher workshops, and bundled advisory subscriptions",
+        "tech_stack_needed": "Training curriculum, mobile learning app, video modules, reproductive record forms, scheduling tools, and technician performance dashboards",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A reproductive scheduling app for dairy farms that automates ovsynch calendars, morning synchronization reminders, estrus observation logging, AI timing alerts, and conception follow-up for crossbreed heifers.",
+        "target_customers": "Medium and large dairy farms, AI technicians, veterinary practices, and dairy development NGOs in Bangladesh",
+        "revenue_model": "Subscription per farm or per technician, premium analytics, and enterprise licensing to cooperatives or livestock programs",
+        "tech_stack_needed": "Android app, cloud database, SMS notifications, farm record management, rule-based reproductive scheduling engine, and offline-first data capture",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A standardized estrus synchronization kit bundling optimized GnRH and PGF2α analogue dosing guidance, consumables, protocol cards, and AI timing instructions tailored for crossbreed heifers.",
+        "target_customers": "Veterinary drug distributors, dairy cooperatives, private livestock clinics, and commercial dairy farms",
+        "revenue_model": "Product sales through agro-vet channels, distributor margins, and repeat purchase of hormone and consumable kits",
+        "tech_stack_needed": "Cold-chain compatible hormone packaging, printed/local-language protocol guides, QR-linked digital instructions, and inventory tracking",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A herd fertility consulting service that audits body condition, age-at-breeding, AI timing, technician performance, and semen placement practices to raise conception rates using evidence-based synchronization protocols.",
+        "target_customers": "Commercial dairy operations, breeding farms, and livestock development projects",
+        "revenue_model": "Monthly retainer, per-herd audit fee, and performance-based fertility improvement contracts",
+        "tech_stack_needed": "Farm data collection tools, KPI dashboards, reproductive health scoring templates, and technician benchmarking software",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and semi-commercial dairy farms raising crossbreed heifers for milk production in Bangladesh",
+      "Artificial insemination technicians, veterinary practitioners, and livestock extension providers serving dairy herds",
+      "Dairy cooperatives, livestock development NGOs, and government-supported breeding programs seeking higher reproductive efficiency"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the protocol into a field-ready fertility management package: a standardized ovsynch kit plus a mobile scheduling and technician-training service. This product-service bundle can be piloted on Bangladeshi dairy farms to demonstrate improved estrus response and conception rates, then scaled through AI networks, cooperatives, and veterinary distributors.",
+    "bangladesh_context": "Although the paper concerns dairy rather than fisheries, it is highly relevant to Bangladesh's livestock market, where crossbreed dairy heifers are important for milk productivity and smallholder income. A practical opportunity exists to commercialize low-cost reproductive management services and synchronization kits through Bangladesh's expanding AI, veterinary pharmacy, and livestock extension ecosystems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:27.774122+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3117917505",
+    "title": "GROWTH AND YIELD RESPONSES OF TOMATO (LYCOPERSICON ESCULENTUM MILL.) UNDER DIFFERENT COMBINATIONS OF PLANTING TIMES AND FERTILIZERS",
+    "year": 2020,
+    "journal": "Reviews In Food And Agriculture",
+    "doi": "https://doi.org/10.26480/rfna.02.2020.74.81",
+    "citations": 5,
+    "authors": [
+      "Md. Eakub Ali",
+      "Md. Rezaul Karim",
+      "Fakhar Uddin Talukder",
+      "Md. Sohanur Rahman"
+    ],
+    "keywords": [
+      "Sowing",
+      "Hectare",
+      "Lycopersicon",
+      "Randomized block design",
+      "Fertilizer",
+      "Urea",
+      "Mathematics",
+      "Yield (engineering)",
+      "Horticulture",
+      "Agronomy",
+      "Animal science",
+      "Biology",
+      "Agriculture"
+    ],
+    "topic_slug": null,
+    "summary": "This field experiment evaluated how three transplanting dates and four fertilizer dose combinations affected growth and yield of tomato cv. Ratan. The best performance was achieved when tomatoes were planted on 5 November and supplied with 200 kg urea, 150 kg TSP, and 200 kg MOP per hectare, producing 23.94 kg fruit per plot and 73.89 t/ha, indicating a clear agronomic optimization opportunity for winter tomato production.",
+    "methodology": "The study used a controlled field trial on tomato cultivar Ratan with a two-factor treatment structure: three planting dates (20 October, 5 November, 20 November) and four fertilizer regimes including a no-fertilizer control and three NPK dose combinations based on urea, TSP, and MOP. The 12 treatment combinations were arranged in a randomized complete block design with three replications, and researchers measured growth and yield traits including plant height at 30, 45, and 60 days after transplanting, number of flowers per plant, number of mature fruits per plant, fruit diameter, individual fruit weight, fruit weight per plant, yield per plot, and yield per hectare.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized complete block design"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The combined effects of planting date and fertilizer management significantly influenced tomato growth and yield-related traits, including plant height, flower number, mature fruit number, fruit diameter, and fruit weight.",
+      "The highest tomato yield was obtained from planting on 5 November combined with 200 kg urea + 150 kg TSP + 200 kg MOP per hectare, reaching 23.94 kg per plot and 73.89 t/ha.",
+      "Both too-early and too-late planting dates were less productive than the 5 November schedule, indicating that seasonal timing strongly interacts with fertilizer dose to determine commercial yield."
+    ],
+    "research_gaps": [
+      "The abstract does not report economic analysis, so the profit-maximizing fertilizer rate and planting schedule for farmers remains unclear despite the agronomic yield advantage.",
+      "The study appears limited to one tomato cultivar (Ratan) and likely one location/season, leaving uncertainty about transferability across varieties, agroecological zones, and years in Bangladesh.",
+      "No information is provided on fruit quality, shelf life, pest and disease pressure, soil variability, or environmental impacts of higher fertilizer use, which are important for commercialization and sustainable scaling."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A region-specific tomato production package for Bangladesh combining a recommended transplanting window around 5 November with a calibrated fertilizer blend equivalent to 200 kg urea, 150 kg TSP, and 200 kg MOP per hectare, sold as a bundled seasonal input kit with dosing instructions.",
+        "target_customers": "Open-field tomato growers, horticulture input dealers, contract farming networks, and agricultural cooperatives in Bangladesh’s winter vegetable-producing districts.",
+        "revenue_model": "Product sale through dealers and cooperatives, with margin on bundled fertilizer packs and optional premium advisory support.",
+        "tech_stack_needed": "Granular fertilizer blending and packaging, printed or mobile agronomy guides in Bangla, simple dose calculators, dealer distribution network.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A tomato crop scheduling app that recommends transplanting dates and hectare-level fertilizer plans based on district, season, and cultivar, using the study’s optimal 5 November plus balanced NPK recommendation as a core rule set.",
+        "target_customers": "Smallholder tomato farmers, extension agents, NGOs running digital agriculture programs, and agribusinesses supporting outgrowers in Bangladesh.",
+        "revenue_model": "Freemium subscription, B2B licensing to agribusinesses and NGOs, and lead-generation fees from input suppliers.",
+        "tech_stack_needed": "Android app, agronomic rules engine, localized weather integration, Bangla language interface, SMS/notification system, basic analytics dashboard.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Precision nutrient and planting-time advisory service for commercial vegetable farms that converts published agronomic trials into farm-specific tomato production recommendations and seasonal crop calendars.",
+        "target_customers": "Commercial vegetable farms, contract growers, agri-input companies, and development projects focused on yield improvement in Bangladesh.",
+        "revenue_model": "Per-farm consulting fee, seasonal advisory contracts, and enterprise service retainers.",
+        "tech_stack_needed": "Field advisory protocols, soil testing partnerships, spreadsheet or cloud-based recommendation engine, agronomist field team, digital reporting tools.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Farmer field school and dealer certification program on profitable tomato transplanting windows and balanced fertilizer management, built around the demonstrated yield gains from optimized planting date-fertilizer combinations.",
+        "target_customers": "Department of Agricultural Extension partners, NGOs, fertilizer retailers, producer groups, and women-led horticulture enterprises in Bangladesh.",
+        "revenue_model": "Training fees, institutional contracts, certification fees, and sponsored programs by input companies.",
+        "tech_stack_needed": "Training curriculum, demonstration plots, printed manuals, mobile learning modules, simple yield-tracking forms.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder winter tomato farmers in Bangladesh seeking higher yield per hectare from limited land.",
+      "Agricultural input retailers and fertilizer companies looking to package crop-specific nutrient recommendations for tomato growers.",
+      "Extension agencies, NGOs, and contract farming operators that need evidence-based seasonal advisories for vegetable production."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path is to convert the validated optimum treatment into a commercially packaged tomato production protocol: a transplant-date advisory centered on early November and a matched fertilizer bundle for one hectare. This can be deployed through input dealers, extension programs, or a mobile advisory app and then refined with on-farm trials and ROI data.",
+    "bangladesh_context": "Although the paper is about tomato rather than fisheries, it is highly relevant to Bangladesh’s broader agri-food system because winter vegetable productivity directly affects farmer income, nutrition, and input market demand. In Bangladesh, there is a strong market opportunity for localized agronomic recommendations distributed through dealers, NGOs, and the Department of Agricultural Extension, especially where smallholders need simple, season-specific fertilizer guidance.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:28.342439+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4416773179",
+    "title": "Extending Freshness, Securing Safety: Integrated Strategies for Perishable Produce in Bangladesh",
+    "year": 2025,
+    "journal": "Future Postharvest and Food",
+    "doi": "https://doi.org/10.1002/fpf2.70030",
+    "citations": 1,
+    "authors": [
+      "Shagata Islam Shorna",
+      "Mohamed Abd. Rahman",
+      "Prodipto Bishnu Angon",
+      "Sigma Islam Shitol",
+      "Md Toufiq Hasan Anik",
+      "Mst. Adia Sultana",
+      "Shobnom Mustary",
+      "Mohammed Arif Sadik Polash",
+      "Rumana Islam",
+      "Sadiya Arefin Juthee",
+      "Tahmina Akter",
+      "Md. Arif Sakil",
+      "Md. Alamgir Hossain"
+    ],
+    "keywords": [
+      "Shelf life",
+      "Food safety",
+      "Quality (philosophy)",
+      "Food packaging",
+      "Postharvest",
+      "Food systems",
+      "Active packaging"
+    ],
+    "topic_slug": "nanocomposite_packaging",
+    "summary": "This paper synthesizes traditional and modern postharvest strategies for extending the shelf life of highly perishable foods, with a specific emphasis on how Bangladesh can reduce spoilage while improving food safety and food security. It highlights that physiological, biochemical, and microbial deterioration are the main causes of postharvest losses, and argues that technologies such as modified atmospheric packaging, active and intelligent packaging, edible coatings, edible nanocoatings, and time-temperature indicators offer an integrated pathway to safer, longer-lasting perishable produce.",
+    "methodology": "Narrative review / conceptual synthesis of postharvest preservation strategies for perishable foods. Based on the abstract, the paper appears to compare conventional preservation methods (drying, heating, freezing) with modern packaging and coating technologies and discusses their applicability for Bangladesh’s food system; no original field experiment, survey, or lab trial is described in the provided text.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Modified atmospheric packaging (MAP)",
+        "Intelligent packaging",
+        "Active packaging",
+        "Edible coatings",
+        "Edible nanocoatings",
+        "Time-temperature indicators",
+        "Drying",
+        "Heating",
+        "Freezing"
+      ]
+    },
+    "findings": [
+      "Shelf life of highly perishable foods is reduced by combined physiological, biochemical, and microbial processes during the postharvest period.",
+      "Traditional preservation methods such as drying, heating, and freezing remain relevant, but newer packaging-based interventions provide additional control over quality retention and food safety.",
+      "An integrated adoption of MAP, active and intelligent packaging, edible coatings, nanocoatings, and time-temperature indicators could help Bangladesh build a more resilient perishable-food system and strengthen public health and food security."
+    ],
+    "research_gaps": [
+      "The abstract does not provide commodity-specific performance data for Bangladesh, leaving uncertainty about which technologies work best for particular fruits, vegetables, fish, or meat under local supply-chain conditions.",
+      "No cost-benefit, affordability, or scalability analysis is described, which is critical for adoption among smallholders, wholesalers, and informal-market actors in Bangladesh.",
+      "The paper does not specify validation under Bangladesh’s real-world constraints such as unreliable cold chain, high ambient temperature and humidity, packaging waste management, or regulatory compliance for food-contact materials and nanocoatings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Locally manufactured active packaging liners and pouches for perishable produce and fish that combine moisture control, ethylene management, and antimicrobial functionality to extend shelf life during transport from farms and landing sites to urban wholesale markets in Bangladesh.",
+        "target_customers": "Produce aggregators, fish traders, wholesale market distributors, export packhouses, supermarket supply chains, and cold-storage operators in Bangladesh",
+        "revenue_model": "Per-unit product sales to distributors and packhouses, with bulk B2B contracts and private-label supply for retailers/exporters",
+        "tech_stack_needed": "Food-grade polymer or biodegradable substrate, active packaging additives, sealing and pouch-conversion equipment, shelf-life validation testing, QA/QC systems, and regulatory documentation for food-contact safety",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost time-temperature indicator labels and freshness-monitoring tags for fish, shrimp, and high-value produce to signal cold-chain abuse and improve safety assurance in domestic and export channels.",
+        "target_customers": "Seafood processors, shrimp exporters, fresh produce exporters, supermarket chains, logistics firms, and quality assurance teams",
+        "revenue_model": "Sale of indicator labels/tags on a per-shipment or per-unit basis, plus enterprise procurement contracts",
+        "tech_stack_needed": "Chemical or enzymatic indicator label technology, packaging integration, optional QR traceability layer, calibration protocols, and distribution partnerships",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Postharvest systems design and packaging optimization service for Bangladeshi agribusinesses, helping them choose between MAP, edible coatings, freezing, and other interventions based on product type, route-to-market, and spoilage profile.",
+        "target_customers": "SME food processors, agribusiness exporters, supermarket sourcing divisions, NGO-led value-chain projects, and government food programs",
+        "revenue_model": "Consulting fees, pilot project fees, training retainers, and packaging validation contracts",
+        "tech_stack_needed": "Postharvest expertise, shelf-life testing protocols, packaging specification database, training materials, and pilot evaluation tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training and certification program for growers, traders, packhouse operators, and food inspectors on safe handling, shelf-life extension, and adoption of modern packaging technologies for perishables.",
+        "target_customers": "Farmer producer groups, market intermediaries, food processors, municipal market authorities, extension agencies, and NGOs in Bangladesh",
+        "revenue_model": "Course fees, institutional training contracts, donor-funded cohort delivery, and certification fees",
+        "tech_stack_needed": "Curriculum on postharvest loss reduction, demo kits for coatings and packaging, mobile learning content, and trainer network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A shelf-life decision-support platform that recommends preservation interventions—such as MAP, active packaging, coatings, or freezing—based on commodity, temperature exposure, transit duration, and target market requirements.",
+        "target_customers": "Export-oriented packhouses, food processors, cold-chain operators, supermarket procurement teams, and large wholesalers",
+        "revenue_model": "Subscription licensing, enterprise dashboards, and paid advisory modules",
+        "tech_stack_needed": "Web/mobile software, shelf-life rules engine, packaging-performance database, optional sensor integration, traceability module, and user analytics",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi fresh produce wholesalers and commission agents handling high-loss fruits and vegetables in wholesale markets",
+      "Seafood and shrimp processors/exporters needing stronger shelf-life control and safety assurance for domestic and international buyers",
+      "Modern retail chains, cold-chain logistics providers, and packhouses seeking to reduce spoilage, returns, and reputational risk"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The fastest path is to convert the paper’s recommended technologies into a validated packaging product line for high-loss perishables in Bangladesh, starting with active packaging and time-temperature indicators for fish and fresh produce. Pilot trials with wholesalers, seafood processors, and supermarket suppliers can generate shelf-life and waste-reduction evidence that supports commercial rollout.",
+    "bangladesh_context": "Bangladesh faces substantial postharvest losses due to heat, humidity, fragmented cold chain, and long transport times, making shelf-life technologies especially relevant for fish, shrimp, fruits, and vegetables. There is a strong market opportunity for low-cost packaging, monitoring, and handling solutions that improve food safety and reduce waste across both domestic distribution and export supply chains.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:30.243769+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4405102026",
+    "title": "Assessing the impacts of future climate extremes on boro rice cultivation in the northeastern Haor region of Bangladesh: insights from CMIP6 multi-model ensemble projections",
+    "year": 2024,
+    "journal": "Theoretical and Applied Climatology",
+    "doi": "https://doi.org/10.1007/s00704-024-05270-5",
+    "citations": 12,
+    "authors": [
+      "Mohammad Kamruzzaman",
+      "H. M. Touhidul Islam",
+      "Md. Sazzadur Rahman",
+      "Sharif Ahmed",
+      "Liala Ferdousi Lipi",
+      "Md. Arifur Rahman Khan",
+      "Lam‐Son Phan Tran",
+      "Amjad Hossain"
+    ],
+    "keywords": [
+      "Environmental science",
+      "Climatology",
+      "Geography",
+      "Geology"
+    ],
+    "topic_slug": "climate_change_impacts_on_agri",
+    "summary": "This study likely evaluates how future climate extremes projected by CMIP6 multi-model ensembles could affect boro rice cultivation in Bangladesh’s northeastern Haor wetlands, where pre-monsoon weather shocks are a major threat to harvests. Based on the title, the research probably finds that increasing temperature and rainfall extremes will raise production risk, shift crop vulnerability windows, and underscore the need for location-specific climate adaptation planning for Haor agriculture.",
+    "methodology": "Climate impact assessment using CMIP6 multi-model ensemble projections focused on the northeastern Haor region of Bangladesh. The study likely compares future climate extreme indicators relevant to boro rice cultivation—such as extreme temperature, heavy rainfall, and possibly seasonal timing changes—against crop growth stages and regional agricultural conditions to infer impacts on yield risk and harvest vulnerability. The design is best characterized as regional climate projection analysis combined with agriculture-focused impact interpretation, likely using spatiotemporal assessment of projected extremes rather than field experimentation.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "CMIP6 multi-model ensemble projections"
+      ]
+    },
+    "findings": [
+      "Future climate extremes are likely to intensify in the northeastern Haor region, increasing exposure of boro rice to damaging temperature and precipitation events.",
+      "The most critical risk is likely concentrated around sensitive crop stages and the pre-harvest period, when extreme weather in Haor landscapes can trigger rapid agricultural losses.",
+      "The results likely support targeted adaptation measures such as revised planting calendars, stress-tolerant rice varieties, and climate-informed risk management for Haor-based rice systems."
+    ],
+    "research_gaps": [
+      "The title does not indicate validation against farm-level yield, phenology, or household loss data, limiting confidence in how projected climate extremes translate into actual production losses.",
+      "The study appears focused on climate hazard projections and likely does not integrate economic loss modeling, farmer adaptation behavior, or adoption feasibility of recommended interventions.",
+      "Hydrology, flash-flood dynamics, embankment performance, and operational early-warning delivery may not be fully coupled with the climate projections, even though these are crucial for Haor agriculture outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "SaaS platform",
+        "idea": "A district- and upazila-level climate risk intelligence platform for boro rice in the Haor region that translates CMIP6-based extreme weather projections into sowing windows, harvest risk alerts, and adaptation recommendations for agribusinesses, insurers, and government planners.",
+        "target_customers": "Bangladesh agricultural extension agencies, rice millers sourcing from Haor districts, crop insurers, NGOs working in climate adaptation, and large farmer cooperatives in Sunamganj, Kishoreganj, Netrokona, Habiganj, and Sylhet",
+        "revenue_model": "Annual subscription for dashboards and APIs, enterprise licensing for institutions, and paid customization for district-level planning modules",
+        "tech_stack_needed": "Climate projection database, GIS layers, crop calendar engine, risk scoring model, web dashboard, API infrastructure, SMS alert integration, mobile-compatible interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bangla-language advisory app for Haor boro farmers that provides planting-date guidance, extreme weather warnings, and harvest timing recommendations tied to local climate-risk maps.",
+        "target_customers": "Smallholder boro rice farmers, local ag-input dealers, farmer producer groups, and NGO-supported climate adaptation programs in northeastern Bangladesh",
+        "revenue_model": "Freemium farmer access subsidized by NGOs/government, premium analytics for aggregators, and lead-generation fees from seed and input companies",
+        "tech_stack_needed": "Android app, localized weather and climate-risk data feeds, geolocation, advisory rules engine, SMS/IVR backup for low-connectivity users, Bangla UX",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A specialized climate-resilient Haor agriculture advisory service that helps public agencies redesign cropping calendars, embankment timing, seed distribution, and disaster preparedness based on projected extreme events.",
+        "target_customers": "Bangladesh Ministry of Agriculture, Bangladesh Water Development Board, Department of Agricultural Extension, development partners, and climate resilience programs",
+        "revenue_model": "Consulting contracts, policy study fees, and technical assistance retainers",
+        "tech_stack_needed": "Scenario analysis toolkit, GIS mapping workflows, climate datasets, crop vulnerability models, reporting and visualization tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial development and distribution of short-duration, heat- and submergence-risk-tolerant boro rice seed packages optimized for Haor climate-risk windows.",
+        "target_customers": "Seed companies, agricultural retailers, farmer cooperatives, and government-supported seed distribution programs in flood-prone northeastern Bangladesh",
+        "revenue_model": "Seed sales, licensing of varietal bundles, and public procurement contracts",
+        "tech_stack_needed": "Seed breeding partnerships, varietal performance databases, climate-zone targeting, supply chain and retail distribution network",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder boro rice farmers in Bangladesh’s northeastern Haor basin who face recurrent flash-flood and climate-extreme losses",
+      "Public-sector agricultural and water-management agencies responsible for crop planning, embankment operations, and disaster risk reduction in Haor districts",
+      "NGOs, climate adaptation programs, crop insurers, and rice value-chain firms needing localized climate-risk intelligence for intervention design and procurement planning"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the climate-extreme projection outputs into a Haor-specific decision-support product that delivers crop-stage risk maps, planting/harvest advisories, and seasonal alerts to farmers and institutions. A second step is bundling the analytics with climate-resilient seed recommendations and extension services through public-private partnerships in northeastern Bangladesh.",
+    "bangladesh_context": "The research is highly relevant to Bangladesh because boro rice from the Haor region is strategically important for national food security, yet highly exposed to pre-monsoon extremes and flash-flood losses. While the paper is agriculture-focused rather than fisheries-focused, the same climate-risk intelligence can support integrated wetland livelihood planning in Haor systems where rice, seasonal fisheries, water management, and disaster governance are tightly linked.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:30.640698+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4386287489",
+    "title": "Degradation of selected organophosphorus pesticide residues and their pre harvest interval determination in hyacinth bean grown commercially in Bangladesh",
+    "year": 2023,
+    "journal": "Asian-Australasian Journal of Bioscience and Biotechnology",
+    "doi": "https://doi.org/10.3329/aajbb.v8i2.68109",
+    "citations": 0,
+    "authors": [
+      "Rozina Khanom",
+      "Md. Safiqul Islam",
+      "SM Mizanur Rahman",
+      "Mohammad Dalower Hossain Prodhan"
+    ],
+    "keywords": [
+      "Diazinon",
+      "Fenitrothion",
+      "Residue (chemistry)",
+      "Pesticide residue",
+      "Pesticide",
+      "Quechers",
+      "Toxicology",
+      "Hyacinth",
+      "Maximum Residue Limit",
+      "Chemistry",
+      "Pesticide degradation",
+      "Gas chromatography",
+      "Chromatography",
+      "Biology",
+      "Agronomy",
+      "Organic chemistry"
+    ],
+    "topic_slug": "pesticide_residues",
+    "summary": "This study evaluated how quickly residues of two organophosphorus insecticides, fenitrothion and diazinon, dissipate on commercially grown hyacinth bean under Bangladesh field conditions to determine safe pre-harvest intervals. Using field application at recommended dose followed by residue testing with QuEChERS extraction and GC-FTD, the authors found that fenitrothion fell below the maximum residue limit at 8 days after spraying, while diazinon fell below the limit at 9 days after spraying.",
+    "methodology": "The research used a controlled field trial on hyacinth bean at the Entomology Division of BARI, Gazipur, Bangladesh. Fenitrothion and diazinon were each applied at the recommended rate of 1.5 ml/L water, and crop samples were collected at 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, and 12 days after spray. Residues were extracted using a modified QuEChERS method and quantified in the laboratory using gas chromatography with a Flame Thermionic Detector (GC-FTD) to track pesticide degradation and determine the pre-harvest interval relative to maximum residue limits.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Gas chromatography (GC)",
+        "Flame Thermionic Detector (FTD)",
+        "QuEChERS extraction method"
+      ]
+    },
+    "findings": [
+      "Fenitrothion residues were detectable up to 8 days after spraying; at 7 DAS the residue level was 0.018 mg/kg and still above the MRL, while at 8 DAS it dropped to 0.007 mg/kg, below the MRL, establishing an 8-day PHI.",
+      "Diazinon residues persisted slightly longer, remaining above the MRL at 8 DAS with 0.016 mg/kg and falling below the MRL at 9 DAS to 0.007 mg/kg, establishing a 9-day PHI.",
+      "No fenitrothion residue was detected after 9 DAS and no diazinon residue was detected from 10 DAS onward under the tested Bangladesh field conditions and application rate."
+    ],
+    "research_gaps": [
+      "The study appears limited to one location and one set of environmental conditions, so PHI values may vary across Bangladesh regions, seasons, rainfall patterns, and cultivation systems.",
+      "Only two organophosphorus insecticides were assessed, leaving uncertainty about residue behavior and PHI for other pesticides commonly used in hyacinth bean production.",
+      "The abstract does not report replication, statistical testing, detection limits, recovery validation metrics, or risk assessment for cumulative consumer exposure, limiting regulatory and commercial generalization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A Bangladesh-focused pesticide pre-harvest interval advisory app for vegetable growers that converts crop, pesticide active ingredient, spray date, and dosage into harvest-safe dates and residue compliance alerts for domestic and export markets.",
+        "target_customers": "Commercial vegetable farmers, contract growers, agro-dealers, farmer producer groups, and produce aggregators in Bangladesh",
+        "revenue_model": "Freemium app for farmers, subscription dashboards for aggregators/exporters, and sponsored listings or lead generation fees from input suppliers",
+        "tech_stack_needed": "Mobile app, pesticide/crop PHI database, Bengali language interface, offline data capture, rules engine, SMS reminders, cloud backend",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A residue screening service package for hyacinth bean and other vegetables using QuEChERS-based sample prep and GC testing to help farms and wholesalers verify compliance before shipment.",
+        "target_customers": "Wholesale markets, exporters, supermarket supply chains, large farms, and food safety testing labs in Bangladesh",
+        "revenue_model": "Per-sample testing fee, annual contracts with buyers/exporters, and premium rapid turnaround service",
+        "tech_stack_needed": "Sample collection workflow, QuEChERS consumables, GC instrumentation, trained lab technicians, LIMS/reporting software",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical pesticide stewardship and PHI compliance training program for extension agents and growers focused on residue-safe vegetable production and market access.",
+        "target_customers": "Department of Agricultural Extension field staff, NGOs, commercial growers, and agro-input retailers in Bangladesh",
+        "revenue_model": "Training fees, institutional contracts, donor-supported workshops, certification charges",
+        "tech_stack_needed": "Curriculum, field demonstration plots, multilingual training materials, simple decision-support tools, digital certification platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Policy advisory",
+        "idea": "A residue-compliance advisory service for regulators and supply-chain operators to translate local dissipation data into crop-specific harvest guidance, enforcement protocols, and awareness campaigns.",
+        "target_customers": "Food safety regulators, agricultural ministries, municipal wholesale markets, and exporter associations in Bangladesh",
+        "revenue_model": "Consulting retainers, project-based advisory fees, policy study contracts",
+        "tech_stack_needed": "Regulatory database, residue analytics templates, reporting tools, laboratory partnerships, stakeholder training modules",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Hyacinth bean and other vegetable farmers in Bangladesh who need crop-specific spray-to-harvest guidance",
+      "Agro-dealers and crop advisors who recommend pesticides and need compliant usage guidance for customers",
+      "Wholesale buyers, supermarket chains, and exporters seeking residue-compliant sourcing and traceable food safety assurance"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to turn the crop-pesticide-specific PHI evidence into a Bangladesh residue-compliance decision tool for farmers and buyers, initially focused on high-volume vegetables and the most commonly used insecticides. This can be paired with fee-based residue testing to validate compliance and build a broader localized PHI database.",
+    "bangladesh_context": "This research is directly relevant to Bangladesh because vegetable safety and pesticide misuse are major market and public-health concerns, and locally validated PHI guidance can improve compliance with maximum residue limits in domestic and export supply chains. Although the paper is crop-focused rather than fisheries-focused, better pesticide management in Bangladesh also matters indirectly for aquatic environments through runoff reduction and safer integrated food systems.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:30.988725+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4416297588",
+    "title": "Genome sequence of fowlpox virus from a field outbreak in Bangladesh",
+    "year": 2025,
+    "journal": "Microbiology Resource Announcements",
+    "doi": "https://doi.org/10.1128/mra.00881-25",
+    "citations": 1,
+    "authors": [
+      "Anandha Mozumder",
+      "Shamima Akter",
+      "Roni Mia",
+      "S. M. Nazmul Hasan",
+      "Anupam Das",
+      "Jebin Tasmin",
+      "Alinda Mondal",
+      "M. Shaminur Rahman",
+      "Mohammad Imtiaj Uddin Bhuiyan",
+      "Sharmin Akter",
+      "Sukumar Saha",
+      "Md. Golzar Hossain"
+    ],
+    "keywords": [
+      "Fowlpox virus",
+      "Outbreak",
+      "Genome",
+      "Whole genome sequencing",
+      "Sequence (biology)",
+      "Virus",
+      "Field (mathematics)",
+      "Strain (injury)"
+    ],
+    "topic_slug": "poxvirus_research_and_outbreak",
+    "summary": "This paper reports the complete genome sequence of a fowlpox virus isolate collected during a field outbreak in Bangladesh, with the objective of generating locally relevant genomic data for the circulating virus. The key contribution is a full viral genome resource that can be compared with existing fowlpox vaccine strains to inform better prevention and control strategies for Bangladesh's poultry sector.",
+    "methodology": "The study used field outbreak sampling followed by laboratory whole-genome sequencing of a fowlpox virus isolate. The work is a genome resource/report focused on obtaining and reporting the complete viral genome sequence for downstream comparative genomic analysis with vaccine strains and other published fowlpox virus genomes.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Whole genome sequencing",
+        "Genome sequencing"
+      ]
+    },
+    "findings": [
+      "A complete genome sequence of a fowlpox virus isolate from a field outbreak in Bangladesh was generated and reported.",
+      "The genome provides a country-specific reference for comparing circulating Bangladeshi fowlpox virus with currently available vaccine strains.",
+      "The sequence resource can support future molecular epidemiology, vaccine matching, and disease-control planning in poultry populations."
+    ],
+    "research_gaps": [
+      "The abstract does not report comparative genomic results, so the genetic relatedness of the Bangladeshi isolate to vaccine strains and global field strains remains unresolved.",
+      "Only a single outbreak isolate is described, limiting conclusions about national strain diversity, transmission patterns, and geographic distribution in Bangladesh.",
+      "No vaccine efficacy, pathogenicity, or host production-impact data are provided, leaving uncertainty about how genomic differences translate into field protection and commercial losses."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Data service",
+        "idea": "A poultry pathogen genomics database and alert service for Bangladesh that sequences field fowlpox samples, compares them to vaccine strains, and provides actionable vaccine-match and outbreak intelligence to poultry companies and veterinarians.",
+        "target_customers": "Commercial poultry integrators, hatcheries, veterinary diagnostic laboratories, vaccine manufacturers, and large layer/broiler farm networks in Bangladesh",
+        "revenue_model": "Annual subscription for dashboard access plus per-sample sequencing and interpretation fees",
+        "tech_stack_needed": "NGS sequencing workflow, bioinformatics pipeline for viral genome assembly and comparison, cloud database, web dashboard, sample logistics system, reporting tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A strain-informed PCR diagnostic kit for rapid confirmation of fowlpox virus in field outbreaks, designed using locally circulating genome data from Bangladesh to improve primer/probe relevance.",
+        "target_customers": "Veterinary diagnostic labs, poultry hospitals, district livestock offices, and commercial farm health teams in Bangladesh",
+        "revenue_model": "Per-kit product sales through veterinary distributors and direct institutional procurement",
+        "tech_stack_needed": "Primer/probe design from local genome sequences, PCR/qPCR assay development, validation panels, cold-chain distribution, basic lab instrumentation compatibility",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Genomic surveillance and vaccine-matching advisory service for poultry producers that combines outbreak sampling, sequencing, interpretation, and vaccination strategy recommendations based on local fowlpox evolution.",
+        "target_customers": "Large poultry producers, breeder operations, feed-integrated poultry companies, and animal health regulators in Bangladesh",
+        "revenue_model": "Consulting retainers, project-based surveillance contracts, and annual health-management service agreements",
+        "tech_stack_needed": "Field sampling network, sequencing access, comparative genomics expertise, reporting templates, customer portal",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A Bangladesh fowlpox reference strain panel and genomic reagent set for vaccine developers and academic labs to test cross-protection, assay specificity, and molecular epidemiology workflows.",
+        "target_customers": "Veterinary vaccine manufacturers, university virology labs, and government livestock research institutes",
+        "revenue_model": "Sale or licensed access to reference materials, sequence datasets, and validation services",
+        "tech_stack_needed": "Curated isolate bank, genome curation pipeline, reagent production, biobanking, quality control systems",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry integrators and large broiler/layer farm operators in Bangladesh exposed to fowlpox-related production losses",
+      "Veterinary diagnostic laboratories and animal health service providers needing locally relevant molecular detection tools",
+      "Poultry vaccine manufacturers and livestock research institutes seeking genomic evidence for strain selection and vaccine evaluation"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to use this Bangladeshi fowlpox genome as the basis for locally optimized molecular diagnostics and a comparative vaccine-match service for poultry producers. With additional sequencing of outbreak isolates, the dataset can quickly be converted into a paid surveillance platform or support reformulation/selection of better-matched poultry vaccines.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh's large and growing poultry industry, where endemic viral diseases can reduce productivity and farm profitability. Although the paper is about poultry rather than fisheries, the market opportunity lies in localized animal health surveillance, import-substitution of diagnostics, and evidence-based vaccine selection within Bangladesh's livestock health system.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:33.664436+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4403191160",
+    "title": "Effects of Different Levels of Irrigations on Yield and Yield Contributing Characters of Wheat at Bangladesh Condition",
+    "year": 2024,
+    "journal": "Asian Journal of Advances in Agricultural Research",
+    "doi": "https://doi.org/10.9734/ajaar/2024/v24i10552",
+    "citations": 0,
+    "authors": [
+      "Md. Moshiur Rahman",
+      "Md. Manjurul Alam",
+      "Md. Khalid Aurangozeb",
+      "Abul Hossain",
+      "Md. Omar Kayess"
+    ],
+    "keywords": [
+      "Yield (engineering)",
+      "Agronomy",
+      "Toxicology",
+      "Mathematics",
+      "Biology",
+      "Materials science"
+    ],
+    "topic_slug": "crop_yield_and_soil_fertility",
+    "summary": "This study evaluated how different numbers of shallow irrigations at key wheat growth stages affect the growth and yield of the BARI Gom 21 (Shatabdi) cultivar under Bangladesh conditions. In a field trial at Bangladesh Agricultural University, five irrigations of 2 cm each applied from crown root initiation through milking produced the best agronomic performance and the highest grain and straw yields, while no irrigation performed worst.",
+    "methodology": "A field experiment was conducted at the Department of Soil Science research site of Bangladesh Agricultural University using the wheat cultivar BARI Gom 21 (Shatabdi). The study used a Randomized Complete Block Design (RCBD) with three replications and six irrigation treatments: no irrigation; one irrigation at crown root initiation (CRI); two irrigations at CRI plus tillering; three at CRI, tillering, and booting; four at CRI, tillering, booting, and earing; and five at CRI, tillering, booting, earing, and milking. All irrigations were shallow applications of 2 cm depth, and agronomic traits including plant height, effective tillers per hill, spike length, grains per spike, 1000-grain weight, grain yield, straw yield, and plot yield were measured and compared across treatments.",
+    "statistical_analysis": {
+      "methods": [
+        "Randomized Complete Block Design (RCBD)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The five-irrigation treatment (T5) delivered the highest overall agronomic performance, including plant height of 90.80 cm, effective tillers of 5.20 hill-1, spike length of 12.40 cm, and 41.03 grains spike-1.",
+      "T5 also produced the highest grain yield at 4.067 t ha-1, the highest 1000-grain weight at 55.11 g, and the highest straw yield at 5.067 t ha-1.",
+      "The non-irrigated control consistently gave the lowest values, indicating that staged irrigation across CRI, tillering, booting, earing, and milking is important for maximizing wheat productivity under the tested Bangladesh conditions."
+    ],
+    "research_gaps": [
+      "The study was conducted at a single research site, so results may not fully represent different agroecological zones, soil types, or groundwater access conditions across Bangladesh.",
+      "Only one wheat variety, BARI Gom 21 (Shatabdi), and one irrigation depth of 2 cm were tested, leaving uncertainty about varietal responses and optimal water volumes.",
+      "The abstract does not report irrigation economics, water-use efficiency, energy costs, or farmer adoption constraints, which are critical for translating the recommendation into scalable farm practice."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Mobile app",
+        "idea": "A wheat irrigation scheduling app for Bangladesh that gives stage-specific irrigation alerts for BARI wheat varieties, helping farmers apply water at CRI, tillering, booting, earing, and milking to improve yields while avoiding missed irrigations.",
+        "target_customers": "Wheat farmers in northern and central Bangladesh, agricultural input dealers, NGO-led extension programs, and contract farming networks",
+        "revenue_model": "Freemium subscription for farmers, B2B licensing to agribusinesses and NGOs, and bundled advisory sponsorship from seed or pump suppliers",
+        "tech_stack_needed": "Android mobile app, SMS/IVR support, localized crop calendar engine, weather API integration, farmer profile database, Bangla language interface, and optional soil moisture sensor integration",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost bundled irrigation kit for smallholder wheat growers combining field water measurement guides, simple flow-control tools, and stage-based irrigation instructions tailored to 2 cm shallow applications.",
+        "target_customers": "Smallholder wheat farmers, local pump operators, rural agri-retailers, and farmer cooperatives in Bangladesh",
+        "revenue_model": "Product sale through agri-dealers, distributor margins, and institutional procurement by development projects",
+        "tech_stack_needed": "Low-cost physical measuring tools, printed or QR-linked irrigation charts, optional mobile companion app, and local manufacturing or assembly",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Irrigation optimization advisory for commercial farms and development programs using trial-based protocols to design wheat water management schedules that raise yield and improve return on irrigation investments.",
+        "target_customers": "Commercial grain producers, agricultural development NGOs, government extension projects, and irrigation service providers in Bangladesh",
+        "revenue_model": "Consulting fees, training contracts, seasonal advisory retainers, and performance-based service agreements",
+        "tech_stack_needed": "Agronomic decision support templates, field monitoring forms, weather data access, demonstration plot protocols, and extension training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farmer and extension training package on critical-stage wheat irrigation management demonstrating why five timely irrigations can outperform under-irrigated regimes for BARI Gom 21-like cultivars.",
+        "target_customers": "Department of Agricultural Extension field staff, NGOs, farmer producer groups, and private seed companies",
+        "revenue_model": "Per-training fee, institutional contracts, donor-funded training rollout, and certification program fees",
+        "tech_stack_needed": "Training curriculum, field demonstration plots, visual aids in Bangla, mobile learning content, and monitoring dashboards",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and medium-scale wheat farmers in Bangladesh seeking higher grain yield from limited irrigated land",
+      "Agricultural extension agencies and NGOs that deliver crop management recommendations to cereal growers",
+      "Agri-input retailers, pump service providers, and seed companies that can bundle irrigation advice with wheat production inputs"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the stage-specific irrigation protocol into a farmer-facing irrigation advisory product, starting with a Bangla mobile/SMS decision tool validated through on-farm demonstrations in major wheat-growing districts. Once field-validated across locations, the advisory can be bundled with seed sales, extension services, or irrigation service providers as a paid agronomy solution.",
+    "bangladesh_context": "Although this paper is about wheat rather than fisheries, it is highly relevant to Bangladesh's broader water allocation and dry-season agricultural productivity challenge, where efficient irrigation scheduling affects competition for groundwater and pump access across sectors. In Bangladesh's input-constrained farm economy, practical wheat irrigation advisories could create a strong market opportunity for extension-linked agri-services, especially in irrigated cereal belts.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T19:50:34.659586+00:00"
+  }
+]

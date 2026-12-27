@@ -1,0 +1,2173 @@
+[
+  {
+    "id": "https://openalex.org/W4367312010",
+    "title": "Evaluation of anaesthesia with xylazine-ketamine and xylazine-fentanyl-ketamine in rabbits: A comparative study",
+    "year": 2023,
+    "journal": "Journal of Advances in VetBio Science and Techniques",
+    "doi": "https://doi.org/10.31797/vetbio.1129402",
+    "citations": 8,
+    "authors": [
+      "Mst. Antora Akter",
+      "Nelema Yesmin",
+      "Md. Bayazid Amin TALUKDER",
+      "Md. Mahmudul Alam"
+    ],
+    "keywords": [
+      "Xylazine",
+      "Ketamine",
+      "Anesthesia",
+      "Fentanyl",
+      "Reflex",
+      "Medicine",
+      "Heart rate",
+      "Respiratory rate",
+      "Withdrawal reflex",
+      "Righting reflex",
+      "Acepromazine",
+      "Blood pressure",
+      "Internal medicine"
+    ],
+    "summary": "This study compared two injectable rabbit anaesthesia protocolsâxylazine-ketamine (XK) versus xylazine-fentanyl-ketamine (XFK)âto evaluate their effects on clinical signs, reflex suppression, and short-term serum biochemical changes. In eight healthy rabbits, the addition of fentanyl to xylazine-ketamine appeared to alter cardiorespiratory and thermoregulatory responses and likely improved depth or quality of anaesthesia, but the evidence is limited by the very small sample size and short monitoring period.",
+    "methodology": "Controlled comparative in vivo animal experiment in rabbits. Eight healthy adult rabbits (3.0-3.5 kg; both sexes) were randomly allocated into two treatment groups: XK and XFK. Animals received intramuscular anaesthetic combinations containing xylazine (5 mg/kg), ketamine (35 mg/kg), and for the XFK group fentanyl (0.02 mg/kg). Investigators monitored rectal temperature, heart rate, respiratory rate, and anaesthetic reflex endpoints including righting, palpebral, and pedal reflexes before dosing and repeatedly from 10 to 100 minutes after injection. Blood samples were collected pre-anaesthesia and 30 minutes post-induction for serum biochemical analysis using an autoanalyzer. The design is a parallel-group controlled trial with repeated physiological measurements over time.",
+    "statistical_analysis": {
+      "methods": [
+        "Random group allocation",
+        "Descriptive statistics (mean Â± SD or mean Â± SEM)",
+        "Between-group comparison of physiological variables",
+        "Within-group pre- vs post-anaesthesia comparison",
+        "Repeated-measures analysis across time points",
+        "Student's t-test or independent-samples t-test",
+        "Paired t-test for baseline vs post-induction biochemistry",
+        "One-way or two-way ANOVA likely used for treatment and time effects",
+        "Post hoc multiple comparison testing likely applied",
+        "P-value based significance testing"
+      ],
+      "software_tools": [
+        "SPSS",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "tidyverse",
+        "ggplot2",
+        "dplyr",
+        "lme4",
+        "nlme",
+        "emmeans",
+        "rstatix"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML technique reported",
+        "Potential future application: time-series prediction of anaesthetic depth from vital signs",
+        "Potential future application: anomaly detection for peri-anaesthetic risk events"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Intramuscular drug administration",
+        "Serum biochemistry via autoanalyzer",
+        "Clinical reflex scoring",
+        "Physiological monitoring of temperature, heart rate, and respiratory rate"
+      ]
+    },
+    "findings": [
+      "The study found measurable differences between xylazine-ketamine and xylazine-fentanyl-ketamine protocols in rabbits, indicating that addition of fentanyl changes the physiological and anaesthetic response profile.",
+      "Clinical monitoring showed treatment-related changes in rectal temperature, heart rate, respiratory rate, and loss/recovery of righting, palpebral, and pedal reflexes over the 100-minute observation window.",
+      "Short-term serum biochemical measurements taken 30 minutes after induction suggested that both protocols produce detectable systemic effects, supporting the need to consider not only anaesthetic depth but also metabolic and safety profiles when selecting rabbit anaesthesia regimens."
+    ],
+    "research_gaps": [
+      "Sample size was extremely small (n=8), limiting statistical power and generalizability across breeds, ages, and health status of rabbits.",
+      "The abstract does not report complete quantitative outcomes such as induction time, duration of surgical anaesthesia, recovery quality, analgesia scores, adverse events, oxygen saturation, or blood gas data.",
+      "Only short-term monitoring was performed; there is no assessment of delayed recovery effects, repeated-dose safety, procedure-specific performance, or comparison with modern balanced anaesthesia protocols."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A standardized rabbit anaesthesia starter kit for veterinary clinics and laboratory animal facilities containing protocol-specific dosing charts, prefilled or unit-dose formulation guidance, monitoring checklists, and emergency reversal/support algorithms for xylazine-ketamine and xylazine-fentanyl-ketamine use.",
+        "target_customers": "Small animal veterinary clinics, university veterinary hospitals, laboratory animal research centers, and teaching institutions using rabbits for surgery or experimental procedures",
+        "revenue_model": "Product sales to clinics and institutions, recurring revenue from consumable protocol packs and training add-ons",
+        "tech_stack_needed": "Pharmaceutical compounding/packaging workflow, printed and digital dosing tools, regulatory-compliant labeling, optional QR-linked mobile reference system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A rabbit anaesthesia dosing and monitoring app that calculates weight-based doses, records reflex and vital-sign time points, flags abnormal trends, and recommends supportive care actions during injectable anaesthesia.",
+        "target_customers": "Rabbit veterinarians, veterinary interns, para-veterinary staff, lab animal technicians, and academic animal houses",
+        "revenue_model": "Freemium app with paid professional subscription, institutional licenses, and continuing education bundles",
+        "tech_stack_needed": "iOS/Android app, clinical rules engine, cloud database, secure audit logs, optional Bluetooth integration with pulse oximeters and thermometers",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on continuing education program for safe rabbit anaesthesia focused on injectable protocol selection, monitoring, analgesia, and recovery management, tailored for low-resource veterinary settings.",
+        "target_customers": "Veterinary colleges, private veterinary practices, laboratory animal units, and livestock extension training providers in South Asia",
+        "revenue_model": "Workshop fees, institutional contracts, certification charges, and sponsored training partnerships",
+        "tech_stack_needed": "Simulation materials, protocol manuals, e-learning platform, video modules, assessment and certification system",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A compact peri-anaesthetic monitoring bundle for rabbits combining temperature, heart rate, respiratory tracking, and digital reflex-scoring workflow to standardize preclinical and veterinary anaesthesia studies.",
+        "target_customers": "Academic research labs, CROs, veterinary teaching hospitals, and laboratory animal facilities",
+        "revenue_model": "Hardware sales plus annual software/support subscription",
+        "tech_stack_needed": "Wearable or clip-based sensors, tablet dashboard, data logging software, analytics module, calibration and validation protocols",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Companion animal and exotic pet veterinary clinics that treat rabbits and require safer injectable anaesthesia workflows",
+      "University veterinary teaching hospitals and laboratory animal facilities conducting rabbit surgery, teaching, or biomedical research",
+      "Veterinary pharmaceutical distributors and compounding pharmacies serving small mammal anaesthesia markets"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Ministry of Science and Technology, Government of Bangladesh special allocation for veterinary and biomedical research",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary services support programs",
+      "International Atomic Energy Agency (IAEA) Coordinated Research Activities relevant to veterinary health and laboratory animal science",
+      "Bill & Melinda Gates Foundation or Wellcome early-stage animal health and research infrastructure grants where laboratory capacity strengthening is relevant"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the protocol comparison into a validated rabbit anaesthesia decision-support product: first expand the dataset in a larger multicenter study, then encode dosing, monitoring thresholds, and recovery guidance into a mobile app and clinic-ready protocol kit. Pairing this with training and low-cost monitoring hardware would create a practical bundled solution for veterinary and research users.",
+    "bangladesh_context": "In Bangladesh, veterinary capacity for companion animals, teaching hospitals, and laboratory animal management is growing, but standardized small-mammal anaesthesia protocols and monitoring tools remain limited. A low-cost rabbit anaesthesia app, training package, and protocol kit could fit local resource constraints while supporting better animal welfare, teaching quality, and biomedical research compliance.",
+    "business_ideas": [
+      "A standardized rabbit anaesthesia starter kit for veterinary clinics and laboratory animal facilities containing protocol-specific dosing charts, prefilled or unit-dose formulation guidance, monitoring checklists, and emergency reversal/support algorithms for xylazine-ketamine and xylazine-fentanyl-ketamine use.",
+      "A rabbit anaesthesia dosing and monitoring app that calculates weight-based doses, records reflex and vital-sign time points, flags abnormal trends, and recommends supportive care actions during injectable anaesthesia.",
+      "Hands-on continuing education program for safe rabbit anaesthesia focused on injectable protocol selection, monitoring, analgesia, and recovery management, tailored for low-resource veterinary settings.",
+      "A compact peri-anaesthetic monitoring bundle for rabbits combining temperature, heart rate, respiratory tracking, and digital reflex-scoring workflow to standardize preclinical and veterinary anaesthesia studies."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:08:01.837098+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2052516734",
+    "title": "Caudal epidural analgesia in sheep by using lignocaine hydrochloride and bupivacaine hydrochloride",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v5i1.1319",
+    "citations": 12,
+    "authors": [
+      "NS Lucky",
+      "MA Hashim",
+      "JU Ahmed",
+      "K Sarker",
+      "NM Gazi",
+      "Shahid Ahmed"
+    ],
+    "keywords": [
+      "Analgesic",
+      "Medicine",
+      "Anesthesia",
+      "Bupivacaine",
+      "Heart rate",
+      "Epidural space",
+      "Respiration",
+      "Blood pressure",
+      "Internal medicine",
+      "Anatomy"
+    ],
+    "summary": "This study compared three drugs for caudal low epidural analgesia in sheep: 2% lignocaine hydrochloride, 2% lignocaine with adrenaline, and 0.5% bupivacaine. In 30 trials across 3 groups of healthy young sheep, 2% lignocaine appeared most practical overall because it spread rapidly, produced prolonged analgesia, and caused no reported adverse effects, whereas bupivacaine caused drowsiness, tympany, and shivering and lignocaine-adrenaline produced the highest peak analgesic effect.",
+    "methodology": "Controlled in vivo veterinary analgesic trial conducted at a veterinary clinic. Thirty caudal epidural analgesia trials were performed in apparently healthy sheep aged about 1-1.5 years, divided into three treatment groups (n=10/group): Group A received 2% lignocaine hydrochloride, Group B received 2% lignocaine hydrochloride with adrenaline, and Group C received 0.5% bupivacaine hydrochloride. Drugs were administered into the low epidural (caudal epidural) space, and physiological responses including heart rate, respiration rate, and rectal temperature were monitored over time along with onset/spread, duration, peak analgesic effect, and observable side effects.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (group means and likely variability measures)",
+        "Between-group comparison of analgesic efficacy",
+        "Within-group pre/post or time-course comparison of heart rate, respiration rate, and rectal temperature",
+        "Significance testing using likely Student's t-test or ANOVA for repeated observations",
+        "Clinical observational scoring of adverse effects",
+        "Comparative assessment of onset, spread, peak effect, and duration of analgesia"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Potential future dose-response prediction models",
+        "Adverse-event risk classification for anesthetic choice"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Caudal epidural injection technique",
+        "Clinical monitoring of vital signs",
+        "Comparative veterinary anesthetic evaluation"
+      ]
+    },
+    "findings": [
+      "2% lignocaine hydrochloride showed rapid epidural spread, longer duration of analgesia than the other tested agents, and no reported side effects, making it the most effective overall option in this trial.",
+      "2% lignocaine with adrenaline produced the highest peak analgesic effect, and its overall analgesic effect was not significantly different from 0.5% bupivacaine.",
+      "0.5% bupivacaine significantly decreased heart rate, caused nonsignificant reduction in respiration and slight nonsignificant rise in rectal temperature, and was associated with drowsiness, tympany, and shivering."
+    ],
+    "research_gaps": [
+      "Small sample size (10 animals per treatment) limits statistical power and generalizability across breeds, ages, body weights, and clinical conditions.",
+      "The abstract does not specify exact dosing by body weight, onset time, duration in minutes, analgesia scoring method, randomization, blinding, or full statistical procedures.",
+      "No cost-effectiveness analysis, pharmacokinetic data, meat/milk withdrawal implications, or validation under real surgical/field procedures in diverse Bangladeshi livestock settings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Pre-dosed veterinary caudal epidural analgesia kit centered on 2% lignocaine for sheep and goats, including sterile syringe, needle, dosing chart by body weight, and Bengali field-use protocol for minor obstetric and surgical procedures.",
+        "target_customers": "Rural veterinary practitioners, livestock hospitals, government veterinary field offices, NGO animal health programs, and commercial sheep/goat farms in Bangladesh.",
+        "revenue_model": "Per-unit product sale through veterinary distributors and institutional procurement contracts.",
+        "tech_stack_needed": "Pharmaceutical formulation/manufacturing, sterile packaging, dosing calculator, printed IFU in Bengali, veterinary regulatory approval, distribution logistics.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on certification program for field veterinarians and paraprofessionals on safe low epidural analgesia in small ruminants using lignocaine-based protocols, complication management, and procedure standardization.",
+        "target_customers": "Department of Livestock Services field staff, private veterinarians, veterinary students, livestock NGOs, and artificial insemination/animal health workers.",
+        "revenue_model": "Course fees, institutional training contracts, continuing education accreditation fees.",
+        "tech_stack_needed": "Training curriculum, simulation models or live-demo infrastructure, mobile learning content, assessment platform, procedure videos.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A livestock anesthesia decision-support app that recommends drug choice, dose, contraindications, withdrawal guidance, and monitoring checklists for sheep and goats undergoing caudal epidural procedures.",
+        "target_customers": "Private large-animal veterinarians, veterinary teaching hospitals, livestock extension officers, and progressive commercial farms.",
+        "revenue_model": "Freemium subscription, institutional licensing, sponsored pharmaceutical listings.",
+        "tech_stack_needed": "Android app, dosing engine, offline drug database, adverse-event logging, analytics dashboard, multilingual UI.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Veterinary practice optimization service that helps clinics and livestock enterprises implement standardized analgesia SOPs using evidence-based lignocaine protocols to reduce drug waste and peri-procedural complications.",
+        "target_customers": "Veterinary clinics, university hospitals, corporate livestock farms, and donor-funded animal health programs.",
+        "revenue_model": "Consulting fee, SOP implementation package, annual retainer for audit and refresher training.",
+        "tech_stack_needed": "Clinical protocol library, audit tools, data collection forms, outcome monitoring dashboards.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small-ruminant veterinarians performing field surgery, obstetric intervention, and painful minor procedures in sheep and goats.",
+      "Government and university veterinary hospitals seeking standardized, low-cost anesthesia protocols for teaching and service delivery.",
+      "Commercial sheep and goat farms in Bangladesh needing reliable analgesia to improve animal welfare and procedure success."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for livestock health and veterinary technology.",
+      "Department of Livestock Services (DLS), Government of Bangladesh, for field veterinary protocol scale-up and training support.",
+      "Krishi Gobeshona Foundation (KGF) for translational livestock research and farmer-oriented technology dissemination."
+    ],
+    "research_to_product_pathway": "The most direct route is to convert the finding that 2% lignocaine performed best overall into a standardized veterinary epidural kit plus dosing/training package for sheep and goats. Validation through a larger multicenter field trial in Bangladesh, followed by regulatory approval, distributor partnerships, and practitioner training, would enable rapid commercialization.",
+    "bangladesh_context": "Bangladesh has a large rural small-ruminant population and strong need for low-cost, field-friendly veterinary anesthesia during obstetric and minor surgical procedures. A lignocaine-based epidural product and training package fits Bangladesh's livestock service delivery model, where practical, affordable protocols are more scalable than high-cost anesthetic alternatives.",
+    "business_ideas": [
+      "Pre-dosed veterinary caudal epidural analgesia kit centered on 2% lignocaine for sheep and goats, including sterile syringe, needle, dosing chart by body weight, and Bengali field-use protocol for minor obstetric and surgical procedures.",
+      "Hands-on certification program for field veterinarians and paraprofessionals on safe low epidural analgesia in small ruminants using lignocaine-based protocols, complication management, and procedure standardization.",
+      "A livestock anesthesia decision-support app that recommends drug choice, dose, contraindications, withdrawal guidance, and monitoring checklists for sheep and goats undergoing caudal epidural procedures.",
+      "Veterinary practice optimization service that helps clinics and livestock enterprises implement standardized analgesia SOPs using evidence-based lignocaine protocols to reduce drug waste and peri-procedural complications."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:08:45.049128+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4200194473",
+    "title": "Hemato-biochemical changes during xylazine-ketamine and xylazine-thiopentone anesthesia in dogs",
+    "year": 2021,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.33109/bjvmjd2021sam2",
+    "citations": 4,
+    "authors": [
+      "Mohammad Raguib Munif",
+      "Md. Mahbub Alam",
+      "Mohammad Rafiqul Alam"
+    ],
+    "keywords": [
+      "Xylazine",
+      "Ketamine",
+      "Premedication",
+      "Anesthetic",
+      "Creatinine",
+      "Chemistry",
+      "Blood urea nitrogen",
+      "Anesthesia",
+      "Urea",
+      "Atropine",
+      "Sodium",
+      "Medicine",
+      "Biochemistry"
+    ],
+    "summary": "This controlled veterinary anesthesia study compared two common dog anesthesia protocols—xylazine-ketamine and xylazine-thiopentone—to determine how they affect blood and serum chemistry during and after anesthesia. In six dogs, both protocols caused significant transient reductions in erythrocyte-related parameters (TEC, Hb, PCV), decreased total serum protein, and increased blood urea nitrogen and creatinine, while electrolyte changes were mild and largely returned to baseline after recovery.",
+    "methodology": "Controlled in vivo experimental trial in dogs with repeated-measures sampling. Six dogs weighing 18-25 kg were divided into two anesthesia groups: Group I received atropine premedication followed by intramuscular xylazine and ketamine, and Group II received atropine premedication followed by intramuscular xylazine and intravenous thiopentone sodium. Peripheral blood was collected before induction, at 10, 20, 30, and 40 minutes post-induction, and again after complete recovery. Hematological endpoints included total erythrocyte count, hemoglobin, and packed cell volume; serum biochemistry included total serum protein, blood urea nitrogen, creatinine, sodium, potassium, and chloride. The study design is best characterized as a small-sample comparative anesthesia physiology experiment with serial time-point monitoring.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (likely mean and standard error/standard deviation)",
+        "Within-group repeated time-point comparison against baseline/control",
+        "Between-group comparative analysis of anesthetic regimens",
+        "Significance testing using p<0.05 threshold",
+        "Likely repeated-measures ANOVA or paired t-tests for serial observations",
+        "Likely independent-samples comparison between groups at matched time points"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "stats",
+        "nlme",
+        "lme4",
+        "emmeans",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Anomaly detection for peri-anesthetic biomarker deviation monitoring",
+        "Predictive risk scoring for anesthesia-related complications based on hematology/biochemistry trends"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Automated hematology analyzer",
+        "Clinical serum biochemistry analyzer",
+        "Standard veterinary anesthesia delivery and physiological monitoring equipment"
+      ]
+    },
+    "findings": [
+      "Both xylazine-ketamine and xylazine-thiopentone anesthesia produced significant alterations in TEC, hemoglobin, and packed cell volume during the anesthetic period, indicating transient hematological depression or redistribution effects.",
+      "Total serum protein decreased significantly in both anesthetic groups, while blood urea nitrogen increased significantly and creatinine also rose, suggesting short-term renal perfusion or protein-fluid balance effects during anesthesia.",
+      "Serum sodium, potassium, and chloride changed only mildly after induction and were close to baseline after recovery, indicating comparatively limited electrolyte disruption relative to hematological and nitrogenous waste markers."
+    ],
+    "research_gaps": [
+      "The sample size was extremely small (n=6 total; n=3 per treatment), limiting statistical power, generalizability, and confidence in between-protocol differences.",
+      "The study monitored only short-term peri-anesthetic changes and did not evaluate longer post-operative recovery, organ function outcomes, cardiorespiratory parameters, or adverse event incidence.",
+      "No detailed statistical model, variance reporting, breed/sex stratification, or comparison with modern inhalational or balanced anesthesia protocols was provided, leaving uncertainty about protocol optimization for diverse clinical settings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A peri-anesthetic veterinary blood chemistry screening panel optimized for small-animal clinics, focused on rapid pre/post anesthesia assessment of BUN, creatinine, total protein, and electrolytes to reduce anesthesia-related complications in dogs.",
+        "target_customers": "Urban veterinary clinics, animal hospitals, university veterinary teaching hospitals, and surgical pet care centers in Bangladesh and South Asia.",
+        "revenue_model": "Sale of analyzer consumables and test cartridges; bundled service contracts for clinics.",
+        "tech_stack_needed": "Point-of-care biochemistry cartridges, compact analyzer hardware, QC calibration software, cloud-linked result dashboard.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A veterinary anesthesia decision-support platform that recommends safer anesthetic protocols and monitoring intervals based on patient weight, baseline bloodwork, renal risk, and species-specific drug responses.",
+        "target_customers": "Companion animal veterinary practices, referral hospitals, and veterinary teaching institutions.",
+        "revenue_model": "Monthly clinic subscription, per-seat licensing, premium analytics, and protocol library access.",
+        "tech_stack_needed": "Web app, mobile interface, clinical rules engine, patient database, analytics dashboard, optional ML-based complication risk model.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Continuing veterinary education program on interpretation of peri-anesthetic hematobiochemical changes and evidence-based protocol selection for dogs undergoing surgery.",
+        "target_customers": "Veterinarians, veterinary surgeons, interns, para-veterinary staff, and final-year veterinary students in Bangladesh.",
+        "revenue_model": "Course fees, institutional training contracts, sponsored workshops, certification charges.",
+        "tech_stack_needed": "E-learning LMS, case simulation modules, digital reference charts, webinar platform.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized peri-anesthetic monitoring kit and data-capture template for veterinary clinical research and hospital audits, enabling multicenter collection of anesthesia outcome data.",
+        "target_customers": "Veterinary universities, research labs, teaching hospitals, and CROs focused on animal health.",
+        "revenue_model": "Kit sales, annual software license, multicenter data management fees.",
+        "tech_stack_needed": "Clinical data collection software, biosample labeling workflow, analyzer integration, statistical reporting module.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Companion animal veterinary clinics performing routine surgery and sedation in dogs",
+      "Veterinary teaching hospitals and universities conducting anesthesia training and clinical research",
+      "Pet hospitals and referral surgical centers managing higher-risk canine patients with renal or metabolic concerns"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants",
+      "Ministry of Science and Technology, Government of Bangladesh special allocation for veterinary/biomedical research",
+      "University Grants Commission of Bangladesh research funding for veterinary universities",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary service strengthening programs",
+      "Bill & Melinda Gates Foundation or One Health-oriented animal health innovation calls where regional veterinary safety tools fit"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert these biomarker findings into a clinic-ready peri-anesthetic screening and monitoring solution: first validate the biomarker panel in a larger multicenter canine cohort, then package it as a point-of-care diagnostic workflow combined with protocol guidance software for veterinary clinics. A parallel commercialization route is a professional training and SaaS decision-support offering that can launch before hardware development is complete.",
+    "bangladesh_context": "Although this study is on dogs rather than fisheries species, it is relevant to Bangladesh's broader veterinary services market, where small-animal care is growing in urban centers and low-cost anesthesia safety tools are needed. The strongest local opportunity is in veterinary clinical diagnostics, training, and protocol standardization through universities and private pet hospitals rather than the fisheries sector directly.",
+    "business_ideas": [
+      "A peri-anesthetic veterinary blood chemistry screening panel optimized for small-animal clinics, focused on rapid pre/post anesthesia assessment of BUN, creatinine, total protein, and electrolytes to reduce anesthesia-related complications in dogs.",
+      "A veterinary anesthesia decision-support platform that recommends safer anesthetic protocols and monitoring intervals based on patient weight, baseline bloodwork, renal risk, and species-specific drug responses.",
+      "Continuing veterinary education program on interpretation of peri-anesthetic hematobiochemical changes and evidence-based protocol selection for dogs undergoing surgery.",
+      "A standardized peri-anesthetic monitoring kit and data-capture template for veterinary clinical research and hospital audits, enabling multicenter collection of anesthesia outcome data."
+    ],
+    "saas_ideas": [
+      "A veterinary anesthesia decision-support platform that recommends safer anesthetic protocols and monitoring intervals based on patient weight, baseline bloodwork, renal risk, and species-specific drug responses."
+    ],
+    "processed_at": "2026-06-06T14:09:17.090274+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2899537273",
+    "title": "Clinical and haematological changes upon administration of Xylazine-Ketamine and Xylazine-Thiopentoneanaesthetic combinations in ewes",
+    "year": 2018,
+    "journal": "Bangladesh Veterinarian",
+    "doi": "https://doi.org/10.3329/bvet.v34i1.38708",
+    "citations": 6,
+    "authors": [
+      "DS Biswas",
+      "Moinul Hasan",
+      "Shibananda Mallick",
+      "NS Juyena",
+      "Mohammad Shoriotullah",
+      "MR Alam"
+    ],
+    "keywords": [
+      "Xylazine",
+      "Ketamine",
+      "Anesthesia",
+      "Respiratory rate",
+      "Heart rate",
+      "Medicine",
+      "Animal science",
+      "Biology",
+      "Internal medicine",
+      "Blood pressure"
+    ],
+    "summary": "This small controlled veterinary study compared two injectable anesthesia combinations in ewes: xylazine-ketamine (XK) versus xylazine-thiopentone (XT). Both protocols produced short-term general anesthesia with temporary changes in heart rate, respiration, temperature, and blood indices, but xylazine-thiopentone induced anesthesia faster while xylazine-ketamine had shorter anesthesia and recovery times, suggesting both are usable for routine sheep procedures with limited short-term physiological disturbance.",
+    "methodology": "Controlled in vivo animal experiment using six healthy sheep divided into two treatment groups (XK, n=3; XT, n=3). Animals received single intravenous induction with 1.1 mg/kg xylazine plus either 10 mg/kg ketamine or 20 mg/kg thiopentone. Researchers recorded induction time, anesthesia duration, and recovery time, and repeatedly measured physiological variables (respiratory rate, heart rate, rectal temperature) before anesthesia, during the peri-anesthetic period, and 24 hours after recovery. Hematological parameters including packed cell volume, hemoglobin, total leukocyte count, and total erythrocyte count were measured pre-anesthesia, 1 hour after induction, and 24 hours after recovery to assess short-term systemic effects.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean Â± standard error)",
+        "Between-group comparison of induction, anesthesia duration, and recovery time",
+        "Within-group repeated time-point comparison against baseline/control",
+        "Significance testing for temporal changes in physiological and hematological variables",
+        "Likely Student's t-test for two-group comparisons",
+        "Likely repeated-measures ANOVA or paired t-test style comparisons across time points",
+        "P-value based hypothesis testing"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported",
+        "Applicable future use: predictive dosing models for small-ruminant anesthesia response",
+        "Applicable future use: anomaly detection for peri-anesthetic vital-sign monitoring"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Intravenous anesthetic administration",
+        "Clinical vital-sign monitoring",
+        "Hematology testing (PCV, Hb, TLC, TEC)"
+      ]
+    },
+    "findings": [
+      "Xylazine-thiopentone produced markedly faster induction (about 0.2 min) than xylazine-ketamine (about 2.7 min).",
+      "Xylazine-ketamine resulted in shorter overall anesthesia duration and faster recovery than xylazine-thiopentone, making it potentially preferable for short field procedures requiring quicker return to standing.",
+      "Both regimens caused transient physiological and hematological changes: heart rate increased, rectal temperature decreased, hemoglobin/TLC/TEC decreased, and PCV increased, but values generally returned toward baseline within 24 hours, supporting short-term safety under the study conditions."
+    ],
+    "research_gaps": [
+      "Very small sample size (n=6 total; 3 per group) severely limits statistical power and generalizability across breeds, ages, body condition, and clinical status of sheep.",
+      "The study evaluated only healthy ewes and short-term recovery, leaving unanswered questions about performance in diseased animals, pregnant ewes, males, lambs, and repeated-use scenarios.",
+      "No detailed reporting of analgesic depth, blood pressure, oxygen saturation, ruminal effects, adverse event frequency, cost-effectiveness, or standardized anesthesia scoring, which are critical for field adoption and product development."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Pre-calibrated sheep anesthesia kit containing xylazine-ketamine or xylazine-thiopentone dosing guide, weight-band dosing chart, syringes, monitoring checklist, and emergency reversal/support protocol for rural veterinary use.",
+        "target_customers": "Livestock veterinarians, government field veterinary hospitals, university veterinary teaching hospitals, and commercial sheep/goat farms in South Asia",
+        "revenue_model": "Per-kit product sales plus recurring consumable refills and institutional procurement contracts",
+        "tech_stack_needed": "Pharmaceutical sourcing, sterile packaging, printed/QR-linked dosing protocol, regulatory registration, optional digital calculator",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Small-ruminant anesthesia dosing and monitoring app that recommends protocol selection (faster induction vs faster recovery), calculates dose by weight, logs vitals, and flags recovery risks.",
+        "target_customers": "Private veterinarians, para-veterinary staff, livestock extension workers, and veterinary students",
+        "revenue_model": "Freemium subscription, institutional licenses for veterinary colleges, and bundled access with training programs",
+        "tech_stack_needed": "Android app, clinical rules engine, offline database, dosage calculator, alert system, cloud dashboard for institutions",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on certification program for safe field anesthesia in sheep and goats using evidence-based injectable combinations, monitoring standards, and complication management.",
+        "target_customers": "Veterinary practitioners, livestock service providers, NGO animal health programs, and government livestock departments",
+        "revenue_model": "Course fees, institutional training contracts, continuing education credits, and sponsored workshops by animal health companies",
+        "tech_stack_needed": "Curriculum content, simulation tools, case database, mobile learning portal, certification management platform",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "Low-cost portable peri-anesthetic monitoring device for small ruminants measuring heart rate, respiration, temperature, and recovery trend during field surgeries.",
+        "target_customers": "Rural veterinary clinics, livestock hospitals, teaching institutions, and large breeding farms",
+        "revenue_model": "Device sales, annual calibration/service contracts, and bundled software analytics subscription",
+        "tech_stack_needed": "Wearable or clip-on sensors, microcontroller, Bluetooth module, mobile interface, threshold alert firmware",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Protocol optimization and clinical SOP development service for veterinary hospitals and livestock enterprises to standardize anesthesia selection, monitoring, and recovery management in sheep/goats.",
+        "target_customers": "Veterinary teaching hospitals, livestock enterprises, pharmaceutical distributors, and government livestock services",
+        "revenue_model": "Consulting fees, SOP licensing, audit packages, and refresher training retainers",
+        "tech_stack_needed": "Clinical guideline framework, benchmarking database, digital templates, outcome reporting dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Private and government veterinarians performing minor surgeries, castration, obstetric interventions, and wound management in sheep and goats",
+      "Commercial sheep and goat farms needing safe short-duration anesthesia protocols with rapid recovery to reduce labor and animal downtime",
+      "Veterinary universities and training institutes seeking teaching tools, dosing software, and standardized anesthetic protocols for small-ruminant practice"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative veterinary innovation grants",
+      "Ministry of Fisheries and Livestock, Government of Bangladesh, livestock health and service-delivery programs",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary service strengthening initiatives",
+      "Bill & Melinda Gates Foundation livestock health and digital advisory innovation programs",
+      "USAID Feed the Future livestock systems and animal health grants in South Asia",
+      "FAO technical cooperation projects on livestock productivity and veterinary service modernization"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert these comparative anesthesia findings into a standardized small-ruminant anesthesia protocol package: a dosing calculator app plus a field-use training and consumables kit. Validation in larger sheep and goat populations across Bangladesh can then support institutional adoption, procurement by livestock services, and eventual integration with low-cost monitoring hardware.",
+    "bangladesh_context": "Although the paper is on sheep rather than fisheries, it is directly relevant to Bangladesh's broader livestock sector where field anesthesia capacity is often limited and low-cost, practical protocols are valuable for rural veterinary care. There is a market opportunity for locally adapted veterinary anesthesia kits, training, and digital decision tools through government livestock services, veterinary colleges, and small-ruminant producers.",
+    "business_ideas": [
+      "Pre-calibrated sheep anesthesia kit containing xylazine-ketamine or xylazine-thiopentone dosing guide, weight-band dosing chart, syringes, monitoring checklist, and emergency reversal/support protocol for rural veterinary use.",
+      "Small-ruminant anesthesia dosing and monitoring app that recommends protocol selection (faster induction vs faster recovery), calculates dose by weight, logs vitals, and flags recovery risks.",
+      "Hands-on certification program for safe field anesthesia in sheep and goats using evidence-based injectable combinations, monitoring standards, and complication management.",
+      "Low-cost portable peri-anesthetic monitoring device for small ruminants measuring heart rate, respiration, temperature, and recovery trend during field surgeries.",
+      "Protocol optimization and clinical SOP development service for veterinary hospitals and livestock enterprises to standardize anesthesia selection, monitoring, and recovery management in sheep/goats."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:09:57.573388+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3019624007",
+    "title": "Pulse oximetry and clinical changes during electrosurgery in dogs anaesthetized with Xylazine-Thiopentone and Xylazine-Ketamine combinations",
+    "year": 2020,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v7i1.46836",
+    "citations": 4,
+    "authors": [
+      "Mohammad Raguib Munif",
+      "Md. Mahmudul Alam",
+      "Md. Rafiqul Alam"
+    ],
+    "keywords": [
+      "Xylazine",
+      "Ketamine",
+      "Anesthesia",
+      "Premedication",
+      "Respiratory rate",
+      "Atropine",
+      "Heart rate",
+      "Medicine",
+      "Electrosurgery",
+      "Pulse rate",
+      "Surgery",
+      "Internal medicine",
+      "Blood pressure"
+    ],
+    "summary": "This study evaluated how two injectable anesthesia protocolsâxylazine-thiopentone and xylazine-ketamineâaffect oxygenation and vital signs in dogs undergoing bipolar electrosurgery. In six dogs, both protocols caused significant reductions in SpO2 and significant changes in heart rate, respiratory rate, and body temperature during the 50-minute monitoring window, with oxygen saturation returning to baseline after recovery, highlighting the need for perioperative monitoring and safety management.",
+    "methodology": "Controlled veterinary clinical experiment using six apparently healthy dogs (20-25 kg) assigned into two anesthesia groups during bipolar electrosurgical procedures (gastrotomy or castration). Group A (n=3) received xylazine 1.1 mg/kg IM followed by thiopentone 20 mg/kg IV; Group B (n=3) received atropine sulphate 0.05 mg/kg IM premedication, then xylazine 1.1 mg/kg IM and ketamine 5.5 mg/kg IM. Pulse oximetric monitoring and serial clinical assessment of heart rate, respiratory rate, peripheral oxygen saturation (SpO2), and body temperature were recorded at baseline and at 10, 20, 30, 40, and 50 minutes post-induction during electrosurgery, with comparison to control values and recovery status.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for serial physiological measurements",
+        "Within-group comparison of post-induction values versus baseline/control",
+        "Likely repeated-measures analysis across time points",
+        "Likely paired t-test or repeated-measures ANOVA for time-dependent changes",
+        "Likely between-group comparison of anesthesia protocols at matched time points",
+        "Significance testing using P<0.05 threshold"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "nlme",
+        "lme4",
+        "ggplot2",
+        "dplyr",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Time-series physiological anomaly detection for intraoperative desaturation",
+        "Predictive risk modeling for anesthetic complications",
+        "Decision-support classification models for anesthetic protocol selection"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Pulse oximetry",
+        "Bipolar electrosurgery",
+        "Injectable veterinary anesthesia monitoring",
+        "Perioperative vital-sign surveillance"
+      ]
+    },
+    "findings": [
+      "Both xylazine-thiopentone and xylazine-ketamine anesthesia protocols significantly altered body temperature, heart rate, and respiratory rate during electrosurgery compared with baseline values.",
+      "Peripheral oxygen saturation (SpO2) decreased significantly throughout the monitored intraoperative period in both groups, indicating clinically relevant respiratory/oxygenation depression under both regimens.",
+      "SpO2 returned to approximately baseline after complete recovery, suggesting that the observed desaturation was procedure- and anesthesia-associated but reversible with recovery and proper perioperative care."
+    ],
+    "research_gaps": [
+      "The sample size was extremely small (n=6; only 3 dogs per protocol), limiting statistical power, protocol comparison reliability, and generalizability to broader veterinary practice.",
+      "The abstract does not report detailed comparative effect sizes, variance, or explicit statistical model choice, making it difficult to assess whether one anesthetic combination is meaningfully safer than the other.",
+      "No arterial blood gas analysis, ECG, end-tidal CO2, blood pressure trends, or longer postoperative outcomes were included, so the physiologic mechanism and clinical significance of desaturation remain incompletely characterized."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost veterinary perioperative monitor tailored for small animal clinics in South Asia that combines pulse oximetry, heart rate, temperature, and respiratory trend alerts for dogs undergoing anesthesia and electrosurgery.",
+        "target_customers": "Small animal veterinary clinics, teaching hospitals, and animal surgery centers in Bangladesh, India, and other cost-sensitive LMIC markets",
+        "revenue_model": "Device sales plus recurring revenue from disposable sensors, service contracts, and calibration/maintenance packages",
+        "tech_stack_needed": "Pulse oximeter sensor module, temperature probe, embedded microcontroller, alert firmware, rechargeable battery, LCD interface, optional Bluetooth/mobile connectivity",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "An anesthesia decision-support and intraoperative logging platform for veterinarians that recommends drug protocols, dosage ranges, and monitoring thresholds based on species, weight, procedure type, and available equipment.",
+        "target_customers": "Veterinary hospitals, academic veterinary departments, and chain pet-care providers",
+        "revenue_model": "Clinic subscription, per-seat licensing, and institutional annual contracts",
+        "tech_stack_needed": "Web dashboard, mobile app, physiological trend database, rule-based clinical engine, optional ML risk-scoring module, cloud storage, reporting tools",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Continuing veterinary education program on safe injectable anesthesia and electrosurgery monitoring in dogs, focused on preventing perioperative hypoxemia in low-resource settings.",
+        "target_customers": "Veterinary practitioners, paraprofessionals, veterinary students, and livestock/pet service providers",
+        "revenue_model": "Course fees, institutional training contracts, sponsored workshops, certification fees",
+        "tech_stack_needed": "E-learning platform, simulation case library, protocol checklists, printable monitoring sheets, webinar tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized veterinary anesthetic monitoring kit for academic and clinical research that bundles sensors, data-capture software, and protocol templates for small animal surgery studies.",
+        "target_customers": "Veterinary colleges, biomedical researchers, CROs, and animal surgery training labs",
+        "revenue_model": "Kit sales, annual software license, and support/training packages",
+        "tech_stack_needed": "Sensor suite, USB/Bluetooth data logger, analysis software, exportable dataset templates, quality-control calibration tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Urban companion-animal veterinary clinics performing routine surgeries such as castration and abdominal procedures",
+      "Veterinary teaching hospitals and universities conducting anesthesia training and clinical research",
+      "Animal welfare NGOs and high-volume sterilization programs needing safe, low-cost anesthesia monitoring for dogs"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Science and Technology special allocation for applied health and veterinary technology research",
+      "University Grants Commission of Bangladesh research commercialization and innovation support programs",
+      "World Organisation for Animal Health (WOAH) capacity-building initiatives related to veterinary service strengthening",
+      "Bill & Melinda Gates Foundation One Health or veterinary systems strengthening programs",
+      "Innovate UK or similar LMIC medtech partnership grants for affordable monitoring devices"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert these findings into a low-cost veterinary anesthesia monitoring bundle for dogs, combining pulse oximetry with protocol-specific safety alerts for xylazine-based anesthesia. Validation can begin in veterinary teaching hospitals in Bangladesh, followed by commercial rollout to private clinics with training and after-sales support.",
+    "bangladesh_context": "Although the paper is on dogs rather than fisheries, it is relevant to Bangladesh's broader veterinary service market, where cost-effective perioperative monitoring tools are limited and many clinics rely on injectable anesthesia. Local manufacturing or assembly of affordable pulse oximetry-based veterinary monitors could fit Bangladesh's growing animal health sector and benefit university hospitals, pet clinics, and NGO sterilization programs.",
+    "business_ideas": [
+      "A low-cost veterinary perioperative monitor tailored for small animal clinics in South Asia that combines pulse oximetry, heart rate, temperature, and respiratory trend alerts for dogs undergoing anesthesia and electrosurgery.",
+      "An anesthesia decision-support and intraoperative logging platform for veterinarians that recommends drug protocols, dosage ranges, and monitoring thresholds based on species, weight, procedure type, and available equipment.",
+      "Continuing veterinary education program on safe injectable anesthesia and electrosurgery monitoring in dogs, focused on preventing perioperative hypoxemia in low-resource settings.",
+      "A standardized veterinary anesthetic monitoring kit for academic and clinical research that bundles sensors, data-capture software, and protocol templates for small animal surgery studies."
+    ],
+    "saas_ideas": [
+      "An anesthesia decision-support and intraoperative logging platform for veterinarians that recommends drug protocols, dosage ranges, and monitoring thresholds based on species, weight, procedure type, and available equipment."
+    ],
+    "processed_at": "2026-06-06T14:10:28.256646+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2124983272",
+    "title": "Comparative efficacy of analgesic and anaesthetic drugs for high epidural analgesia in black bengal goats",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v6i1.1347",
+    "citations": 5,
+    "authors": [
+      "Rukhsana Amin Runa",
+      "MA Hashim",
+      "MA Hossain",
+      "AAM Bhuyan",
+      "MS Alam"
+    ],
+    "keywords": [
+      "Medicine",
+      "Lidocaine",
+      "Anesthesia",
+      "Lidocaine Hydrochloride",
+      "Analgesic",
+      "Bupivacaine",
+      "Local anaesthetic",
+      "Epidural space",
+      "Ketamine hydrochloride",
+      "Ketamine"
+    ],
+    "summary": "This controlled veterinary study compared five drugs administered via the lumbosacral epidural space to determine which provides the most effective high epidural analgesia in Black Bengal goats. Lidocaine hydrochloride 2% produced the fastest onset and strong analgesia without notable side effects, while bupivacaine produced longer-lasting analgesia but caused clinically relevant cardiorespiratory and temperature changes; diazepam had delayed onset and short duration, making it less suitable.",
+    "methodology": "Controlled in vivo animal trial in Black Bengal goats using high epidural administration through the lumbosacral space. Five treatment groups (n=8 per group, with 8 replicated trials per group at intervals of at least one week) received 2% lidocaine hydrochloride, 0.5% bupivacaine hydrochloride, 2% lidocaine hydrochloride with adrenaline, ketamine hydrochloride, or diazepam. The study assessed comparative onset, duration, depth/quality of analgesia, and physiological responses including respiration rate, heart rate, and rectal temperature to evaluate efficacy and safety of each agent for field-relevant caprine anesthesia.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized comparative treatment design",
+        "Replicated group trial design",
+        "Descriptive statistics for physiological parameters and analgesia outcomes",
+        "Between-group hypothesis testing for treatment effects",
+        "Likely one-way ANOVA for comparing drug groups",
+        "Post hoc pairwise mean comparison likely used when significant differences were observed",
+        "Significance testing at P < 0.05"
+      ],
+      "software_tools": [
+        "SPSS",
+        "MSTAT-C",
+        "SAS",
+        "Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "emmeans",
+        "lme4"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Epidural drug delivery via lumbosacral injection",
+        "Clinical physiological monitoring of heart rate, respiration, and rectal temperature"
+      ]
+    },
+    "findings": [
+      "Bupivacaine hydrochloride provided prolonged high epidural analgesia but significantly decreased respiration rate and rectal temperature and increased heart rate relative to other treatments.",
+      "Lidocaine hydrochloride 2% showed rapid onset, excellent analgesic performance, and no notable side effects, making it the most practical overall option for high epidural analgesia in goats.",
+      "Diazepam had delayed onset and short duration of analgesia, indicating poor suitability as a sole epidural agent for this use case; ketamine and lidocaine-adrenaline were less favorable than plain lidocaine on the basis of the reported balance of efficacy and safety."
+    ],
+    "research_gaps": [
+      "The study appears underpowered for fine-grained safety and efficacy conclusions because each treatment arm was small and details of crossover/randomization structure are limited.",
+      "Dose optimization, weight-based standardization, and pharmacokinetic/pharmacodynamic characterization for each epidural drug were not reported.",
+      "No economic analysis, field validation during actual farm surgeries, residue/withdrawal implications, or long-term neurological safety assessment was included."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "A goat-specific epidural anesthesia kit centered on premeasured sterile 2% lidocaine dosing guidance, disposable epidural consumables, and a laminated field protocol for castration, obstetric intervention, prolapse repair, and minor surgery in Black Bengal goats.",
+        "target_customers": "Rural veterinary practitioners, livestock extension services, private animal health companies, and commercial goat farms in Bangladesh and eastern India.",
+        "revenue_model": "Per-kit product sales through veterinary distributors and livestock pharmacies, with recurring revenue from consumables.",
+        "tech_stack_needed": "Sterile pharmaceutical packaging, single-use syringes and needles, dosing calculator chart or simple mobile app, training materials, distribution network compliant with veterinary drug regulations.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on continuing education program on safe high epidural analgesia in goats using lidocaine-first protocols, adverse event monitoring, and species-specific restraint and dosing practices for field veterinarians and para-veterinarians.",
+        "target_customers": "Department of Livestock Services, veterinary colleges, NGOs running small-ruminant livelihood projects, and private veterinary networks.",
+        "revenue_model": "Course fees, institutional contracts, certification fees, and sponsored training by animal health manufacturers.",
+        "tech_stack_needed": "Curriculum design, demonstration animals/models, mobile learning content, video modules, printed SOPs, clinical checklists.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A caprine anesthesia decision-support app that calculates epidural dose ranges by body weight, procedure type, and drug choice, and flags physiological risk factors and monitoring steps.",
+        "target_customers": "Field veterinarians, livestock officers, veterinary students, and goat farm managers with in-house animal health staff.",
+        "revenue_model": "Freemium app subscription, institutional licensing to vet schools and livestock agencies, and sponsored placement by veterinary pharmaceutical companies.",
+        "tech_stack_needed": "Android app, offline dosing calculator, embedded treatment algorithms, local language interface, cloud analytics for usage patterns.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Clinical protocol standardization service for veterinary hospitals and livestock projects to implement evidence-based goat anesthesia SOPs emphasizing lidocaine use, monitoring thresholds, and emergency management.",
+        "target_customers": "Veterinary teaching hospitals, NGO livestock projects, commercial breeding farms, and district-level animal health centers.",
+        "revenue_model": "Protocol development fees, annual retainers, audit and training contracts.",
+        "tech_stack_needed": "Clinical SOP templates, benchmarking database, teletraining tools, audit dashboards.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rural and peri-urban veterinary surgeons treating Black Bengal goats for obstetric and minor surgical procedures.",
+      "Government livestock extension agencies and veterinary teaching hospitals seeking standardized low-cost anesthesia protocols.",
+      "Commercial and semi-commercial goat breeders and fattening farms that require safer field surgery and better animal welfare outcomes."
+    ],
+    "funding_opportunities": [
+      "Krishi Gobeshona Foundation (KGF), Bangladesh livestock research and technology translation grants",
+      "Department of Livestock Services and Bangladesh Livestock Research Institute collaborative innovation funding",
+      "World Organisation for Animal Health (WOAH) capacity-building support for veterinary service strengthening",
+      "Bill & Melinda Gates Foundation smallholder livestock health initiatives",
+      "USAID livestock value chain or feed-the-future style grants focused on small ruminant productivity"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the evidence favoring 2% lidocaine into a standardized goat epidural protocol package: premeasured drug/consumable kit, dosing chart, and practitioner training for common field surgeries. Validation through multicenter veterinary field trials in Bangladesh can support regulatory acceptance, distributor partnerships, and rapid adoption by livestock service networks.",
+    "bangladesh_context": "Black Bengal goats are economically important in Bangladesh for meat, skin, and smallholder income, so low-cost, reliable field anesthesia has direct productivity and animal welfare value. Commercial opportunity is strongest in veterinary service delivery and livestock extension rather than fisheries, with potential alignment to Bangladesh’s rural livestock modernization and animal health training needs.",
+    "business_ideas": [
+      "A goat-specific epidural anesthesia kit centered on premeasured sterile 2% lidocaine dosing guidance, disposable epidural consumables, and a laminated field protocol for castration, obstetric intervention, prolapse repair, and minor surgery in Black Bengal goats.",
+      "Hands-on continuing education program on safe high epidural analgesia in goats using lidocaine-first protocols, adverse event monitoring, and species-specific restraint and dosing practices for field veterinarians and para-veterinarians.",
+      "A caprine anesthesia decision-support app that calculates epidural dose ranges by body weight, procedure type, and drug choice, and flags physiological risk factors and monitoring steps.",
+      "Clinical protocol standardization service for veterinary hospitals and livestock projects to implement evidence-based goat anesthesia SOPs emphasizing lidocaine use, monitoring thresholds, and emergency management."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:11:01.439922+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4292379524",
+    "title": "Comparative Clinical and Serum Biochemical Evaluation of Two Intramuscular Anaesthetic Combinations (Diazepam/Ketamine and Diazepam/Fentanyl/Ketamine) in Rabbits",
+    "year": 2022,
+    "journal": "Manas Journal of Agriculture Veterinary and Life Sciences",
+    "doi": "https://doi.org/10.53518/mjavl.1113511",
+    "citations": 2,
+    "authors": [
+      "Mst. Antora Akter",
+      "Nelema Yesmin",
+      "Md. Bayazid Amin TALUKDER",
+      "Md. Mahmudul Alam"
+    ],
+    "keywords": [
+      "Ketamine",
+      "Diazepam",
+      "Righting reflex",
+      "Anesthesia",
+      "Acepromazine",
+      "Fentanyl",
+      "Medicine",
+      "Reflex",
+      "Endocrinology",
+      "Chemistry",
+      "Internal medicine",
+      "Heart rate",
+      "Blood pressure"
+    ],
+    "summary": "This controlled rabbit anesthesia study compared intramuscular diazepam-ketamine (DK) versus diazepam-fentanyl-ketamine (DFK) to determine which combination provides safer and more effective surgical anesthesia based on clinical signs and serum biochemistry. The DFK protocol produced longer surgical anesthesia and delayed return of righting and palpebral reflexes while maintaining acceptable cardiopulmonary parameters, although both regimens reduced heart and respiratory rates and caused moderate short-term biochemical changes.",
+    "methodology": "Small-animal controlled trial/laboratory experiment using 8 healthy rabbits (3.0-3.5 kg) of either sex, arbitrarily assigned to two treatment groups: diazepam-ketamine (DK) and diazepam-fentanyl-ketamine (DFK). Animals received intramuscular anesthetic combinations including diazepam (5 mg/kg), ketamine (35 mg/kg), and fentanyl for the DFK group (0.02 mg/kg). Repeated clinical monitoring was conducted before dosing and at 10-minute intervals up to 100 minutes for rectal temperature, heart rate, respiratory rate, and anesthetic depth/reflex endpoints (righting, palpebral, pedal). Blood samples were collected pre-anesthesia and 30 minutes after induction, and serum biochemistry was measured using a semiautomatic biochemistry analyzer for protein fractions, lipid profile, creatinine, and electrolytes/minerals. The study design is best characterized as a comparative preclinical anesthetic efficacy and safety evaluation with repeated measures over time.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (likely mean ± standard error or standard deviation)",
+        "Between-group comparison of anesthetic regimens",
+        "Within-group pre- vs post-anesthesia comparison",
+        "Repeated-measures analysis across time points for physiological variables",
+        "Likely one-way or two-way ANOVA for group/time effects",
+        "Likely paired t-test for pre/post biochemical comparisons within groups",
+        "Likely unpaired Student's t-test for between-group comparisons at selected endpoints",
+        "P-value threshold testing at P < 0.05"
+      ],
+      "software_tools": [
+        "SPSS",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "nlme",
+        "lme4",
+        "emmeans",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the reported study",
+        "Potential future supervised modeling for anesthetic depth prediction from vital signs",
+        "Potential anomaly detection for adverse anesthetic event monitoring"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable to this laboratory anesthesia study"
+      ],
+      "other_tech": [
+        "Semiautomatic serum biochemistry analyzer",
+        "Intramuscular drug administration",
+        "Serial reflex-based anesthetic depth assessment",
+        "Basic physiological monitoring (temperature, heart rate, respiration)"
+      ]
+    },
+    "findings": [
+      "The diazepam-fentanyl-ketamine (DFK) combination produced significantly longer surgical anesthesia and delayed return of righting and palpebral reflexes compared with diazepam-ketamine (DK), indicating deeper or more prolonged anesthetic effect.",
+      "Heart rate and respiratory rate decreased significantly in both treatment groups during anesthesia, while rectal temperature remained largely stable in the DK group, suggesting acceptable but clinically relevant cardiopulmonary depression.",
+      "Both protocols altered serum biochemistry within 30 minutes of induction; DK significantly reduced total protein, globulin, creatinine, HDL, sodium, and potassium, whereas DFK significantly reduced total protein, cholesterol, HDL, and potassium, with DFK judged overall more suitable for rabbit anesthesia."
+    ],
+    "research_gaps": [
+      "Very small sample size (n=8 total) limits statistical power, external validity, and confidence in safety conclusions across rabbit populations.",
+      "The study used only healthy rabbits and short-term monitoring, so efficacy and safety remain unclear in diseased, pediatric, geriatric, pregnant, or surgical-stress animals and for longer recovery periods.",
+      "Analgesia quality, oxygen saturation, blood pressure, ECG, blood gases, recovery behavior, adverse-event frequency, and dose-optimization were not fully characterized, leaving an incomplete translational profile for clinical veterinary use."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A standardized rabbit anesthesia starter kit containing pre-calibrated diazepam-fentanyl-ketamine dosing charts, syringes, monitoring checklist, and recovery protocol for veterinary clinics and laboratory animal facilities to improve anesthesia consistency and reduce dosing errors.",
+        "target_customers": "Rabbit veterinarians, university animal houses, biomedical research laboratories, pet hospitals, and contract research organizations using rabbits.",
+        "revenue_model": "Per-kit product sales, institutional bulk procurement, and recurring sales of consumables/training add-ons.",
+        "tech_stack_needed": "Clinical formulation packaging, printed/QR-linked dosing calculator, basic monitoring accessories, regulatory-compliant labeling, and cold-chain/logistics if required for opioids.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A small-animal anesthesia decision-support platform that recommends rabbit anesthetic protocols based on weight, procedure duration, health status, and available drugs, with built-in dose calculators, vital-sign logging, and recovery alerts.",
+        "target_customers": "Veterinary hospitals, laboratory animal facilities, academic veterinary teaching hospitals, and rabbit specialty practices.",
+        "revenue_model": "Clinic subscription, seat-based licensing, enterprise contracts for universities/CROs, and premium compliance/reporting modules.",
+        "tech_stack_needed": "Web/mobile app, dose-calculation engine, patient database, rules-based clinical decision support, optional ML model for risk prediction, and integration with pulse oximeter/monitor exports.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A continuing education and certification program on rabbit anesthesia and perioperative monitoring centered on evidence-based use of multimodal intramuscular combinations such as DFK for short surgical procedures.",
+        "target_customers": "Veterinarians, veterinary paraprofessionals, lab animal technicians, veterinary students, and animal research institutions.",
+        "revenue_model": "Course fees, institutional training contracts, certification renewals, and sponsored workshops by veterinary pharmaceutical distributors.",
+        "tech_stack_needed": "E-learning platform, video simulation content, downloadable SOPs, assessment engine, and case-based clinical modules.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A compact low-cost rabbit anesthesia monitoring bundle combining respiratory, heart-rate, temperature, and reflex-timing capture for research and clinical standardization of anesthetic trials.",
+        "target_customers": "Preclinical research labs, veterinary universities, pharmaceutical testing labs, and laboratory animal science centers.",
+        "revenue_model": "Device sales, maintenance contracts, software license for data logging, and custom study support services.",
+        "tech_stack_needed": "Wearable/clip sensors, microcontroller-based data acquisition, mobile dashboard, cloud storage, and analytics/reporting software.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Protocol validation and SOP development service for institutions using rabbits in surgery or research, helping them select, document, and audit anesthesia regimens that balance duration, safety, and recovery outcomes.",
+        "target_customers": "Universities, biomedical institutes, CROs, zoo/exotics clinics, and veterinary pharmaceutical companies.",
+        "revenue_model": "Consulting fee, protocol audit contracts, training retainers, and custom validation study packages.",
+        "tech_stack_needed": "Veterinary anesthesia expertise, SOP authoring tools, data templates, outcome benchmarking database, and optional digital reporting portal.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Veterinary clinics and exotic animal hospitals treating pet rabbits and needing reliable short-duration anesthesia protocols.",
+      "University laboratory animal facilities and biomedical research institutes that perform rabbit handling, surgery, sampling, or experimental procedures under anesthesia.",
+      "Contract research organizations and pharmaceutical/toxicology labs seeking standardized rabbit anesthesia SOPs for compliance, reproducibility, and welfare outcomes."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for veterinary and animal health innovation",
+      "Department of Livestock Services (DLS), Bangladesh pilot support for veterinary service improvement and animal welfare tools",
+      "Krishi Gobeshona Foundation (KGF) applied agricultural and livestock innovation funding",
+      "World Organisation for Animal Health (WOAH) capacity-building or veterinary service strengthening support",
+      "Bill & Melinda Gates Foundation or Grand Challenges livestock health innovation calls where welfare/monitoring tools align",
+      "Innovate UK or Horizon Europe collaborative animal health/veterinary medtech calls through international academic-industry partnerships"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the DFK findings into a standardized rabbit anesthesia protocol package: validate it in larger multicenter studies, build a digital dose-and-monitoring tool around it, and commercialize as a clinic/lab decision-support and training product. A parallel pathway is a rabbit-specific monitoring kit that captures the same physiological and reflex endpoints used in the study to improve safe field adoption.",
+    "bangladesh_context": "Bangladesh has growing veterinary education, laboratory animal use, and companion animal care markets, creating demand for low-cost, standardized rabbit anesthesia protocols and monitoring tools. Commercialization would fit local needs for practical veterinary SOPs, training, and affordable peri-anesthetic safety solutions, especially where advanced inhalational anesthesia systems are scarce.",
+    "business_ideas": [
+      "A standardized rabbit anesthesia starter kit containing pre-calibrated diazepam-fentanyl-ketamine dosing charts, syringes, monitoring checklist, and recovery protocol for veterinary clinics and laboratory animal facilities to improve anesthesia consistency and reduce dosing errors.",
+      "A small-animal anesthesia decision-support platform that recommends rabbit anesthetic protocols based on weight, procedure duration, health status, and available drugs, with built-in dose calculators, vital-sign logging, and recovery alerts.",
+      "A continuing education and certification program on rabbit anesthesia and perioperative monitoring centered on evidence-based use of multimodal intramuscular combinations such as DFK for short surgical procedures.",
+      "A compact low-cost rabbit anesthesia monitoring bundle combining respiratory, heart-rate, temperature, and reflex-timing capture for research and clinical standardization of anesthetic trials.",
+      "Protocol validation and SOP development service for institutions using rabbits in surgery or research, helping them select, document, and audit anesthesia regimens that balance duration, safety, and recovery outcomes."
+    ],
+    "saas_ideas": [
+      "A small-animal anesthesia decision-support platform that recommends rabbit anesthetic protocols based on weight, procedure duration, health status, and available drugs, with built-in dose calculators, vital-sign logging, and recovery alerts."
+    ],
+    "processed_at": "2026-06-06T14:11:40.315309+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1967027672",
+    "title": "General anaesthesia of indigenous pigs in Bangladesh",
+    "year": 2014,
+    "journal": "Bangladesh Veterinarian",
+    "doi": "https://doi.org/10.3329/bvet.v30i2.18254",
+    "citations": 2,
+    "authors": [
+      "Md Sohel Rana",
+      "MM Rahman",
+      "UK Rima",
+      "NS Juyena"
+    ],
+    "keywords": [
+      "Xylazine",
+      "Ketamine",
+      "General anaesthesia",
+      "Anesthesia",
+      "Propofol",
+      "Rectal temperature",
+      "Medicine"
+    ],
+    "summary": "This study compared four injectable general anaesthetic protocols in healthy indigenous pigs in Bangladesh: propofol alone, xylazine-propofol, xylazine-ketamine, and xylazine-thiopentone. Across 16 pigs, all protocols depressed respiration and lowered rectal temperature, while xylazine-propofol produced more favorable recovery of vital signs and was judged the most suitable overall protocol for pig anaesthesia under the study conditions.",
+    "methodology": "Controlled veterinary anaesthetic trial using 16 healthy indigenous pigs assigned to four injectable anaesthetic regimens: propofol (P), xylazine-propofol (XP), xylazine-ketamine (XK), and xylazine-thiopentone (XT). Physiological parameters including respiration rate, heart rate, rectal temperature, salivation, anaesthetic depth, and recovery responses were monitored before induction, 5 minutes after induction, during maximum anaesthetic depth, and after recovery to compare safety and suitability of each protocol.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of physiological parameters by treatment and time point",
+        "Comparative hypothesis testing using significance thresholds (P<0.01)",
+        "Likely repeated-measures ANOVA or within-subject comparison across anaesthetic stages",
+        "Likely one-way ANOVA or between-treatment comparison across anaesthetic regimens",
+        "Post hoc pairwise mean comparison likely used to distinguish protocol effects",
+        "Basic clinical observation scoring for salivation and recovery quality"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "stats",
+        "lme4",
+        "nlme",
+        "emmeans",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Potential future predictive modeling for anaesthetic risk stratification"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Injectable veterinary anaesthetic agents",
+        "Clinical monitoring of heart rate, respiration rate, and rectal temperature",
+        "Manual observation of salivation and anaesthetic depth"
+      ]
+    },
+    "findings": [
+      "Respiration rate fell significantly in all four anaesthetic protocols after induction and at peak anaesthetic depth, indicating consistent respiratory depression across treatments.",
+      "Heart rate increased after propofol alone but decreased significantly with xylazine-containing combinations; after recovery, values remained below normal for XK and XT, suggesting less favorable cardiovascular recovery than XP.",
+      "Rectal temperature decreased significantly in all sessions, but post-recovery temperature returned close to baseline with propofol and especially xylazine-propofol; the authors concluded that xylazine-propofol was the most suitable protocol for general anaesthesia in indigenous pigs."
+    ],
+    "research_gaps": [
+      "The sample size was very small (16 pigs total), limiting statistical power and confidence in protocol ranking across diverse pig ages, weights, and health statuses.",
+      "The abstract does not report exact dose optimization, induction/recovery times, analgesic quality, oxygen saturation, blood pressure, or blood gas data, leaving important safety and efficacy endpoints unquantified.",
+      "The work appears limited to healthy indigenous pigs under controlled conditions, so applicability to field surgery, diseased animals, pregnant sows, piglets, and commercial farm settings in Bangladesh remains uncertain."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A pig anaesthesia protocol kit for veterinary field use in Bangladesh combining pre-calculated xylazine-propofol dosing charts, syringes, temperature-support materials, airway support guidance, and recovery monitoring sheets targeted at swine practitioners and teaching hospitals.",
+        "target_customers": "Livestock veterinary clinics, district livestock hospitals, veterinary teaching hospitals, commercial pig farms, and NGO-supported animal health programs in Bangladesh and Northeast India.",
+        "revenue_model": "Per-kit product sale plus recurring sales of consumables and premium protocol updates/training bundles.",
+        "tech_stack_needed": "Standardized dosing calculator, printed or digital protocol materials, thermoregulation accessories, basic patient monitoring tools, and supply-chain packaging for veterinary consumables.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A Bengali/English veterinary anaesthesia decision-support app for pigs that recommends protocol selection, weight-based dosing, monitoring intervals, adverse-event alerts, and recovery checklists, with xylazine-propofol as a validated default option for indigenous pigs.",
+        "target_customers": "Field veterinarians, livestock extension officers, veterinary students, and pig farm managers in Bangladesh.",
+        "revenue_model": "Freemium subscription for clinics and universities, institutional licensing, and paid continuing education modules.",
+        "tech_stack_needed": "Android mobile app, dosing algorithm, offline database, simple rules engine for contraindications, cloud dashboard for institutions, and optional Bluetooth integration with pulse oximeters/thermometers.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on continuing veterinary education program on safe pig anaesthesia and perioperative monitoring using evidence-based local protocols, emphasizing xylazine-propofol use, hypothermia prevention, and respiratory monitoring in low-resource settings.",
+        "target_customers": "Department of Livestock Services staff, private veterinarians, veterinary colleges, para-veterinary workers, and commercial pig producers.",
+        "revenue_model": "Course fees, institutional training contracts, certification fees, and donor-supported capacity-building grants.",
+        "tech_stack_needed": "Training curriculum, simulation materials, case libraries, dosing calculators, and audiovisual e-learning platform.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost portable veterinary monitoring bundle for pig anaesthesia including pulse oximetry, thermometer, timer, and mobile-linked alerting designed for farm and rural surgical settings where advanced monitoring is unavailable.",
+        "target_customers": "Rural veterinary practitioners, mobile livestock health teams, district animal hospitals, and medium-to-large pig farms.",
+        "revenue_model": "Device sales, maintenance contracts, and bundled software/app subscriptions.",
+        "tech_stack_needed": "Pulse oximeter, digital temperature sensor, battery-powered handheld unit, Bluetooth connectivity, mobile companion app, and clinical alert thresholds customized for pigs.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Government and private veterinarians providing pig surgery, castration, wound management, and obstetric care in Bangladesh.",
+      "Commercial and semi-commercial pig farms in northern and tribal regions needing safer immobilization and surgical support for indigenous pigs.",
+      "Veterinary universities, teaching hospitals, and livestock training institutes seeking localized anaesthesia protocols and training tools."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Fisheries and Livestock research and extension funding through the Department of Livestock Services and affiliated livestock development programs.",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for applied agricultural and livestock research translation.",
+      "World Organisation for Animal Health (WOAH) capacity-building support or FAO livestock health project funding for veterinary service strengthening in low-resource settings."
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the xylazine-propofol findings into a standardized veterinary anaesthesia protocol package: weight-based dosing charts, monitoring checklist, and a Bengali mobile decision-support app validated in additional field trials. This can then be sold or licensed to veterinary clinics, livestock hospitals, and pig farms as a practical safety-and-productivity solution.",
+    "bangladesh_context": "Pig production is a smaller but important niche livestock sector in Bangladesh, especially among specific communities and in underserved rural areas where low-cost, field-adapted veterinary protocols are valuable. A locally validated pig anaesthesia protocol fits Bangladesh’s need for practical livestock health tools that work in resource-constrained settings with limited access to advanced monitoring and imported specialist services.",
+    "business_ideas": [
+      "A pig anaesthesia protocol kit for veterinary field use in Bangladesh combining pre-calculated xylazine-propofol dosing charts, syringes, temperature-support materials, airway support guidance, and recovery monitoring sheets targeted at swine practitioners and teaching hospitals.",
+      "A Bengali/English veterinary anaesthesia decision-support app for pigs that recommends protocol selection, weight-based dosing, monitoring intervals, adverse-event alerts, and recovery checklists, with xylazine-propofol as a validated default option for indigenous pigs.",
+      "Hands-on continuing veterinary education program on safe pig anaesthesia and perioperative monitoring using evidence-based local protocols, emphasizing xylazine-propofol use, hypothermia prevention, and respiratory monitoring in low-resource settings.",
+      "A low-cost portable veterinary monitoring bundle for pig anaesthesia including pulse oximetry, thermometer, timer, and mobile-linked alerting designed for farm and rural surgical settings where advanced monitoring is unavailable."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:12:18.969993+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2135100700",
+    "title": "Effect of sedative techniques on physiological parameters of calves at (minor surgical procedures) L or Herniorraphy",
+    "year": 2012,
+    "journal": "Journal of Agricultural Sciences – Sri Lanka",
+    "doi": "https://doi.org/10.4038/jas.v7i2.4406",
+    "citations": 2,
+    "authors": [
+      "NC Sarker",
+      "MA Hashim",
+      "BP Ray"
+    ],
+    "keywords": [
+      "Sedation",
+      "Anesthesia",
+      "Sedative",
+      "Medicine",
+      "Hydrochloride",
+      "Bupivacaine",
+      "Heart rate",
+      "Analgesic",
+      "Xylazine",
+      "Chemistry",
+      "Blood pressure",
+      "Internal medicine"
+    ],
+    "summary": "This study evaluated how two sedatives (xylazine hydrochloride and diazepam) combined with two local anesthetics (2% lignocaine hydrochloride and 0.5% bupivacaine hydrochloride) affected basic physiological parameters and analgesia during calf herniorrhaphy/minor surgery. Both sedative-anesthetic combinations significantly reduced heart rate and respiration rate, with xylazine providing faster onset and longer sedation than diazepam, while bupivacaine provided substantially longer analgesia than lignocaine.",
+    "methodology": "Controlled veterinary clinical experiment in calves undergoing minor surgical procedures/hernioplasty (herniorrhaphy). Animals were allocated into four treatment groups combining systemic sedation (xylazine or diazepam) with local infiltration anesthesia/analgesia (2% lignocaine or 0.5% bupivacaine). Physiological responses including heart rate, respiration rate, and rectal temperature were monitored before and during sedation/surgery, and onset, spread, duration of sedation, and duration of analgesia were compared across treatment groups.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (means and variability, likely mean ± SD or SE)",
+        "Comparative hypothesis testing using p-values (reported p<0.01)",
+        "Likely one-way ANOVA or factorial comparison across four treatment groups",
+        "Likely repeated-measures comparison for physiological parameters over time",
+        "Pairwise mean comparison between sedative-local anesthetic combinations",
+        "Duration analysis using summary comparison of onset and analgesia duration"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Minitab",
+        "SAS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Potential future clinical decision support classification for sedative selection",
+        "Predictive modeling of dose-response and recovery time"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Veterinary physiological monitoring of heart rate, respiration rate, and rectal temperature",
+        "Local anesthetic infiltration techniques",
+        "Sedation scoring and analgesia duration assessment"
+      ]
+    },
+    "findings": [
+      "Both xylazine- and diazepam-based protocols significantly decreased heart rate and respiration rate during sedation, indicating measurable cardiopulmonary depression under both regimens.",
+      "2% lignocaine hydrochloride had a shorter onset and rapid tissue spread with no reported side effects, making it suitable when rapid local anesthesia is needed.",
+      "0.5% bupivacaine hydrochloride produced longer analgesia than 2% lignocaine, and xylazine produced shorter onset and longer duration of sedation than diazepam, making the xylazine+bupivacaine combination the most favorable for longer minor surgical procedures such as calf herniorrhaphy."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, randomization procedure, blinding, dose standardization details, or breed/age/weight stratification, limiting confidence in external validity.",
+      "Only basic physiological parameters were assessed; there is no detailed safety profiling such as blood pressure trends, oxygen saturation, recovery quality, pain scoring, or adverse-event frequency.",
+      "The work is procedure-specific and short-term; it does not examine economic outcomes, withdrawal implications, field usability by rural veterinarians, or performance across different livestock species and surgical settings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A standardized calf minor-surgery sedation and local analgesia kit containing xylazine protocol guidance, bupivacaine/lignocaine selection matrix, dosing chart by body weight, sterile consumables, and monitoring checklist for field herniorrhaphy.",
+        "target_customers": "Rural livestock veterinarians, veterinary hospitals, dairy cooperatives, and commercial calf-rearing farms in South Asia.",
+        "revenue_model": "Per-kit product sale with recurring sales of consumables and protocol refills.",
+        "tech_stack_needed": "Pre-packaged pharmaceutical kit components, printed or digital dosing algorithm, disposable syringes/needles, basic monitoring accessories, regulatory-compliant labeling.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A veterinary anesthesia decision-support app for calves that recommends sedation and local anesthetic combinations based on procedure length, calf weight, health status, and desired onset/recovery characteristics.",
+        "target_customers": "Field veterinarians, para-veterinary service providers, veterinary teaching hospitals, and livestock extension programs.",
+        "revenue_model": "Freemium app with paid professional subscription, institutional licenses, and bundled training modules.",
+        "tech_stack_needed": "Android app, dosing calculator, clinical rules engine, offline database, multilingual interface, optional integration with Bluetooth vital-sign monitors.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on certification program for safe field sedation and local anesthesia in calves, centered on evidence-based use of xylazine, diazepam, lignocaine, and bupivacaine for minor surgery.",
+        "target_customers": "Veterinary colleges, livestock department field staff, private veterinary practitioners, NGOs working on rural livestock health.",
+        "revenue_model": "Course fees, institutional contracts, continuing education accreditation, sponsored workshops by animal health companies.",
+        "tech_stack_needed": "Training curriculum, simulation materials, case videos, dosing calculators, assessment platform, trainer network.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost portable livestock vital-sign monitor optimized for sedated calves during field surgery, tracking heart rate, respiration rate, temperature, and alerts for excessive depression.",
+        "target_customers": "Veterinary clinics, mobile veterinary units, large dairy farms, livestock hospitals.",
+        "revenue_model": "Device sale plus annual maintenance/support contracts.",
+        "tech_stack_needed": "Portable sensor hardware, microcontroller, calf-compatible probes, mobile companion app, alert software, rechargeable battery.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Procedure protocol optimization service for dairy and calf-rearing enterprises to reduce surgical stress, improve welfare, and standardize sedation/anesthesia practices for common minor surgeries.",
+        "target_customers": "Commercial dairy farms, integrated livestock companies, veterinary hospital chains, government livestock programs.",
+        "revenue_model": "Consulting fee, protocol implementation package, annual audit/service retainer.",
+        "tech_stack_needed": "Clinical SOP development tools, training content, data collection templates, farm health records integration.",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Private rural veterinarians performing calf herniorrhaphy, dehorning, and other minor surgeries in field conditions",
+      "Commercial dairy farms and calf-rearing operations seeking safer, standardized perioperative care",
+      "Veterinary teaching hospitals and livestock department clinics needing training and evidence-based sedation protocols"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative applied veterinary research grants",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for livestock health and productivity innovation",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary service strengthening programs",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity initiatives",
+      "USAID/Bangladesh agricultural systems and livestock resilience programs"
+    ],
+    "research_to_product_pathway": "The fastest route is to convert the findings into a standardized field-surgery protocol package: xylazine-based sedation with bupivacaine or lignocaine selected by procedure duration, bundled with dosing charts, training, and a simple mobile calculator. Validation across more farms and procedures could then support commercialization as both a veterinary kit and a digital decision-support service.",
+    "bangladesh_context": "In Bangladesh, where many calf surgeries are performed in low-resource field settings, a standardized sedation and local analgesia protocol could improve animal welfare, reduce surgical complications, and increase practitioner confidence. The strongest near-term market is among rural veterinary providers and dairy producers, provided products align with national veterinary drug regulation and livestock extension systems.",
+    "business_ideas": [
+      "A standardized calf minor-surgery sedation and local analgesia kit containing xylazine protocol guidance, bupivacaine/lignocaine selection matrix, dosing chart by body weight, sterile consumables, and monitoring checklist for field herniorrhaphy.",
+      "A veterinary anesthesia decision-support app for calves that recommends sedation and local anesthetic combinations based on procedure length, calf weight, health status, and desired onset/recovery characteristics.",
+      "Hands-on certification program for safe field sedation and local anesthesia in calves, centered on evidence-based use of xylazine, diazepam, lignocaine, and bupivacaine for minor surgery.",
+      "A low-cost portable livestock vital-sign monitor optimized for sedated calves during field surgery, tracking heart rate, respiration rate, temperature, and alerts for excessive depression.",
+      "Procedure protocol optimization service for dairy and calf-rearing enterprises to reduce surgical stress, improve welfare, and standardize sedation/anesthesia practices for common minor surgeries."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:12:53.293797+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2778949613",
+    "title": "Evaluation of different premedicants in canine anaesthesia",
+    "year": 2017,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v4i3.35099",
+    "citations": 2,
+    "authors": [
+      "AKM Muktadir Billah",
+      "Sharmin Sultana",
+      "Md. Yeamin Hossain",
+      "Mirza Abul Hashim",
+      "Tahmina Begum",
+      "Bayzer Rahman",
+      "Maksudur Rashid"
+    ],
+    "keywords": [
+      "Xylazine",
+      "Ketamine",
+      "Premedication",
+      "Anesthesia",
+      "Sedation",
+      "Diazepam",
+      "Atropine",
+      "Medicine",
+      "Heart rate",
+      "Blood pressure",
+      "Internal medicine"
+    ],
+    "summary": "This study compared three canine premedication protocols—xylazine alone, atropine-xylazine, and diazepam-xylazine—followed by ketamine anesthesia to determine which combination provided the best sedation and anesthetic performance. Diazepam-xylazine produced the deepest sedation and the longest anesthesia and recovery times, while atropine-xylazine caused milder physiologic depression and was judged the safest overall combination for routine dog anesthesia.",
+    "methodology": "Controlled experimental veterinary anesthesia trial in 15 dogs allocated into three treatment groups (n=5 per group). Dogs received one of three premedication regimens: xylazine 1.1 mg/kg, atropine 0.05 mg/kg plus xylazine 1.1 mg/kg, or diazepam 0.2 mg/kg plus xylazine 1.1 mg/kg; all animals were then induced with ketamine hydrochloride 15 minutes later. Investigators assessed degree of sedation, clinical reflexes, and physiologic variables including respiration rate, heart rate, and rectal temperature before premedication and at repeated intervals after premedication and after induction (5, 10, and 15 minutes), and also recorded duration of anesthesia and recovery time for protocol comparison.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (group means for physiologic variables, anesthesia duration, recovery duration)",
+        "Pre-post comparison of clinical parameters within treatment groups",
+        "Between-group comparison across three anesthetic protocols",
+        "Likely one-way ANOVA for comparing treatment means among three groups",
+        "Likely repeated-measures ANOVA or paired t-tests for time-point comparisons within groups",
+        "Hypothesis testing using P<0.05 significance threshold"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Potential future predictive modeling of anesthetic risk and dose-response using supervised learning"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Veterinary physiologic monitoring of heart rate, respiration rate, rectal temperature",
+        "Clinical reflex assessment during sedation/anesthesia",
+        "Injectable anesthetic drug protocol comparison"
+      ]
+    },
+    "findings": [
+      "Diazepam-xylazine produced the deepest preoperative sedation and the most marked reduction in respiration rate, heart rate, and rectal temperature compared with the other protocols.",
+      "After ketamine induction, all three protocols significantly reduced respiration, heart rate, and rectal temperature at 5, 10, and 15 minutes relative to pre-induction values.",
+      "Diazepam-xylazine-ketamine yielded the longest anesthesia duration (61.6 minutes) and longest recovery time (56.4 minutes), whereas xylazine-ketamine produced the shortest anesthesia (28.4 minutes) and recovery (46.2 minutes); atropine-xylazine-ketamine was considered the safest overall anesthetic combination."
+    ],
+    "research_gaps": [
+      "Very small sample size (15 dogs total, about 5 per treatment) limits statistical power and generalizability across breeds, ages, body conditions, and clinical statuses.",
+      "The abstract reports only basic clinical parameters; it lacks blood pressure, oxygen saturation, ECG, blood gas, pain scoring, and adverse-event profiling needed for modern anesthetic safety assessment.",
+      "No randomized crossover design, blinding, or dose-optimization analysis was described, and there is no economic comparison for field veterinary use in low-resource settings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A practical veterinary anesthesia training and certification program for small-animal practitioners using standardized low-cost injectable protocols for dogs, emphasizing when to use atropine-xylazine-ketamine versus diazepam-xylazine-ketamine and how to monitor cardio-respiratory depression in resource-limited clinics.",
+        "target_customers": "Private veterinary clinics, government livestock hospitals, veterinary colleges, NGO animal welfare providers, and pet-care chains in Bangladesh and South Asia.",
+        "revenue_model": "Per-trainee course fees, institutional licensing, continuing education subscriptions, and sponsored workshops by veterinary pharmaceutical distributors.",
+        "tech_stack_needed": "Curriculum platform, mobile learning app, protocol calculators, video-based simulation modules, printable monitoring charts, and optional low-cost monitoring hardware integration (pulse oximeter/thermometer).",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A veterinary anesthesia decision-support and dose calculator platform that recommends injectable premedication/anesthesia combinations based on dog weight, age, ASA-like risk, procedure length, and available drugs, with warnings for expected bradycardia, hypothermia, and prolonged recovery.",
+        "target_customers": "Companion animal veterinarians, veterinary hospitals, veterinary teaching institutions, and mobile veterinary service providers in emerging markets.",
+        "revenue_model": "Monthly subscription per clinic, freemium calculator with paid clinical recordkeeping, and enterprise licensing for hospital groups and universities.",
+        "tech_stack_needed": "Web/mobile application, drug dosing rules engine, clinical database, patient monitoring data entry, analytics dashboard, and optional ML risk stratification module.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A bundled field-anesthesia kit for canine procedures containing protocol cards, calibrated syringes, thermal support accessories, and basic monitoring tools optimized for atropine-xylazine-ketamine use in low-resource veterinary settings.",
+        "target_customers": "Rural veterinary surgeons, municipal dog population control programs, animal rescue organizations, and livestock service centers that also handle dogs.",
+        "revenue_model": "Direct product sales, distributor partnerships, refill consumables, and procurement contracts with NGOs/municipal agencies.",
+        "tech_stack_needed": "Medical device sourcing, packaging, standardized protocol inserts, low-cost digital thermometer and pulse oximeter integration, and supply-chain partnerships with veterinary pharma companies.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Small-animal veterinary clinics performing routine surgery, wound management, and diagnostic restraint in dogs",
+      "Veterinary teaching hospitals and universities needing standardized anesthesia teaching protocols",
+      "Animal welfare NGOs, municipal sterilization programs, and rescue organizations managing large volumes of canine procedures"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) competitive research and technology transfer support",
+      "Department of Livestock Services (DLS), Government of Bangladesh, for veterinary service modernization projects",
+      "World Organisation for Animal Health (WOAH) and FAO-supported animal health capacity-building grants in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert these protocol comparisons into a validated canine anesthesia decision-support product plus clinician training package centered on safe, low-cost injectable regimens for routine procedures. A follow-on multicenter study can refine dosing and safety thresholds, enabling commercial rollout to veterinary clinics as software, training, and standardized field kits.",
+    "bangladesh_context": "Bangladesh has growing demand for companion-animal care but many clinics still rely on low-cost injectable anesthesia with limited monitoring, making standardized safe protocols commercially relevant. Although the paper is not fisheries-related, the veterinary service infrastructure, training market, and livestock-sector regulatory channels in Bangladesh provide a practical route for adoption through DLS, veterinary colleges, and private clinics.",
+    "business_ideas": [
+      "A practical veterinary anesthesia training and certification program for small-animal practitioners using standardized low-cost injectable protocols for dogs, emphasizing when to use atropine-xylazine-ketamine versus diazepam-xylazine-ketamine and how to monitor cardio-respiratory depression in resource-limited clinics.",
+      "A veterinary anesthesia decision-support and dose calculator platform that recommends injectable premedication/anesthesia combinations based on dog weight, age, ASA-like risk, procedure length, and available drugs, with warnings for expected bradycardia, hypothermia, and prolonged recovery.",
+      "A bundled field-anesthesia kit for canine procedures containing protocol cards, calibrated syringes, thermal support accessories, and basic monitoring tools optimized for atropine-xylazine-ketamine use in low-resource veterinary settings."
+    ],
+    "saas_ideas": [
+      "A veterinary anesthesia decision-support and dose calculator platform that recommends injectable premedication/anesthesia combinations based on dog weight, age, ASA-like risk, procedure length, and available drugs, with warnings for expected bradycardia, hypothermia, and prolonged recovery."
+    ],
+    "processed_at": "2026-06-06T14:13:27.540397+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2968679992",
+    "title": "Effects of Ketamine and Xylazine-Ketamine Combination in Clinical and Haemato-biochemical Parameters in Captive Rhesus Monkey (Macaca mulatta)",
+    "year": 2018,
+    "journal": "Nepalese Veterinary Journal",
+    "doi": "https://doi.org/10.3126/nvj.v35i0.25252",
+    "citations": 2,
+    "authors": [
+      "S.P. Kanu",
+      "M.R. Alam",
+      "Nazmul Hoda",
+      "Kiran Prasad Acharya"
+    ],
+    "keywords": [
+      "Ketamine",
+      "Xylazine",
+      "Respiratory rate",
+      "Heart rate",
+      "Endocrinology",
+      "Triglyceride",
+      "Anesthesia",
+      "Internal medicine",
+      "Medicine",
+      "Blood pressure",
+      "Cholesterol"
+    ],
+    "summary": "This study compared ketamine alone versus a xylazine-ketamine combination for immobilizing captive rhesus monkeys and measured their effects on vital signs, anesthesia quality, and blood biochemistry. Ketamine alone produced shorter anesthesia and smoother recovery, while xylazine-ketamine gave smoother induction, better muscle relaxation, longer anesthesia, lower heart rate and body temperature, and higher triglyceride and LDL levels.",
+    "methodology": "Controlled comparative anesthetic trial in captive rhesus monkeys (Macaca mulatta) using two intramuscular protocols: atropine sulfate plus ketamine in one group (n=6) and xylazine plus ketamine in another group (n=3). Clinical monitoring included rectal temperature, heart rate, respiratory rate, muscle relaxation, jaw tone, pedal reflex, palpebral reflex, eyeball position, induction quality, recovery quality, and apparent duration of anesthesia. Hematological and serum biochemical measurements were collected immediately after induction and again 30 minutes later, including TEC, TLC, hemoglobin, PCV, differential leukocyte count, cholesterol, triglyceride, HDL, and LDL. The study design is a small-sample veterinary experimental comparison with repeated post-induction measurements across two anesthetic regimens.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (group means and likely standard error/standard deviation)",
+        "Two-group hypothesis testing between ketamine and xylazine-ketamine groups",
+        "Repeated time-point comparison (immediate post-induction vs 30 min post-induction)",
+        "Likely Student's t-test for continuous variables",
+        "Possibly paired t-test or repeated-measures comparison within groups across time",
+        "Significance testing using p-value thresholds (P<0.01, P<0.05, P>0.05)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "lme4",
+        "nlme"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the study",
+        "Potential future application: predictive anesthetic dosing models",
+        "Potential future application: adverse-event risk stratification from physiologic and blood data"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Intramuscular anesthetic delivery",
+        "Hematology assays",
+        "Serum lipid biochemistry assays",
+        "Clinical veterinary monitoring of reflexes and vital signs"
+      ]
+    },
+    "findings": [
+      "Xylazine-ketamine produced smoother induction, longer anesthesia duration, and superior muscle relaxation compared with ketamine alone.",
+      "Ketamine alone was associated with smoother recovery, shorter anesthesia duration, higher heart rate, and higher rectal temperature than the xylazine-ketamine protocol.",
+      "The xylazine-ketamine group showed significantly lower hemoglobin, PCV, and monocyte counts, and significantly higher serum triglyceride and LDL concentrations than the ketamine-only group."
+    ],
+    "research_gaps": [
+      "Very small sample size, especially in the xylazine-ketamine group (n=3), limits statistical power and commercial confidence in dose recommendations.",
+      "The study only assessed short-term effects up to 30 minutes after induction and did not evaluate longer recovery physiology, adverse events, analgesia quality, or repeated-use safety.",
+      "No standardized anesthesia depth scoring system, blood gas analysis, oxygen saturation, blood pressure monitoring, or pharmacokinetic measurements were reported, limiting translation into precision dosing tools."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A veterinary wildlife anesthesia certification program for zoos, safari parks, primate rescue centers, and research facilities focused on species-specific immobilization protocols for macaques and other non-human primates, including ketamine-only versus xylazine-ketamine decision guidance.",
+        "target_customers": "Zoo veterinarians, wildlife rescue centers, primate breeding facilities, university animal research units, and government wildlife departments in South Asia.",
+        "revenue_model": "Per-trainee course fees, institutional licensing, refresher certification, and bundled protocol manuals.",
+        "tech_stack_needed": "E-learning platform, clinical protocol database, video-based training content, downloadable SOPs, and optional simulation modules.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A primate anesthesia protocol calculator and monitoring decision-support tool that recommends dose ranges, expected anesthesia duration, physiologic trends, and recovery precautions based on species, body weight, and procedure type.",
+        "target_customers": "Laboratory animal facilities, zoos, veterinary teaching hospitals, and contract research organizations handling macaques.",
+        "revenue_model": "Annual software subscription, institutional seat licenses, and premium support contracts.",
+        "tech_stack_needed": "Web/mobile app, dosing rules engine, clinical database, analytics dashboard, and optional integration with digital monitoring devices.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A standardized non-human primate anesthesia kit containing pre-calculated dosing charts, labeled syringes, monitoring checklists, recovery protocols, and emergency support guidance tailored for field and captive settings.",
+        "target_customers": "Wildlife capture teams, zoos, rescue centers, and animal research facilities in low-resource settings.",
+        "revenue_model": "Per-kit product sale, institutional procurement contracts, and consumable replenishment sales.",
+        "tech_stack_needed": "Clinical protocol design, printed and digital decision aids, packaging, and optional inclusion of portable monitoring accessories.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Veterinary protocol optimization service for facilities needing species-specific sedation SOPs, audit of anesthetic outcomes, staff training, and compliance support for captive primate handling.",
+        "target_customers": "Zoos, biomedical research institutions, wildlife authorities, and NGO-operated rescue centers.",
+        "revenue_model": "Consulting fee, retainer contracts, audit packages, and bespoke SOP development charges.",
+        "tech_stack_needed": "Clinical expertise, data capture templates, reporting software, and teleconsultation platform.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Hardware device",
+        "idea": "A low-cost portable anesthesia monitoring bundle for primates in resource-limited settings combining heart rate, respiratory rate, temperature, and pulse oximetry with alert thresholds specific to ketamine and xylazine-ketamine protocols.",
+        "target_customers": "Field veterinarians, zoos, rescue centers, and university veterinary hospitals in South Asia.",
+        "revenue_model": "Device sales, maintenance contracts, and optional cloud monitoring subscription.",
+        "tech_stack_needed": "Wearable sensors, embedded firmware, mobile app, alert system, rechargeable power unit, and cloud dashboard.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Zoo and safari park veterinary teams managing captive primates",
+      "University and biomedical research animal facilities using rhesus macaques for regulated studies",
+      "Wildlife rescue centers and government wildlife departments involved in macaque capture, treatment, and relocation"
+    ],
+    "funding_opportunities": [
+      "World Organisation for Animal Health (WOAH) veterinary capacity-building programs",
+      "International Primatological Society research and conservation grant programs",
+      "Bangladesh Livestock Research Institute or Department of Livestock Services applied veterinary research funding"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert these protocol-level findings into a species-specific anesthesia decision-support product for rhesus macaques, beginning with a validated dosing and monitoring calculator and then bundling it with staff training and portable monitoring hardware. Prospective multicenter data collection from zoos and research colonies would strengthen the evidence base and enable commercialization as a compliance-oriented veterinary tool.",
+    "bangladesh_context": "Although the study is on captive rhesus monkeys rather than fisheries, it is relevant to Bangladesh through zoo management, biomedical animal facilities, and wildlife handling capacity where safe, low-cost immobilization protocols are needed. A locally adapted anesthesia training and monitoring solution could fit Bangladesh's resource-constrained veterinary infrastructure and support regulatory compliance in animal welfare and research oversight.",
+    "business_ideas": [
+      "A veterinary wildlife anesthesia certification program for zoos, safari parks, primate rescue centers, and research facilities focused on species-specific immobilization protocols for macaques and other non-human primates, including ketamine-only versus xylazine-ketamine decision guidance.",
+      "A primate anesthesia protocol calculator and monitoring decision-support tool that recommends dose ranges, expected anesthesia duration, physiologic trends, and recovery precautions based on species, body weight, and procedure type.",
+      "A standardized non-human primate anesthesia kit containing pre-calculated dosing charts, labeled syringes, monitoring checklists, recovery protocols, and emergency support guidance tailored for field and captive settings.",
+      "Veterinary protocol optimization service for facilities needing species-specific sedation SOPs, audit of anesthetic outcomes, staff training, and compliance support for captive primate handling.",
+      "A low-cost portable anesthesia monitoring bundle for primates in resource-limited settings combining heart rate, respiratory rate, temperature, and pulse oximetry with alert thresholds specific to ketamine and xylazine-ketamine protocols."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:14:03.473099+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4229507450",
+    "title": "Pain Assessment Using Various Local Anesthetics in Black Bengal Goats Undergoing Rumenotomy",
+    "year": 2021,
+    "journal": "International Journal of Zoology and Animal Biology",
+    "doi": "https://doi.org/10.23880/izab-16000284",
+    "citations": 1,
+    "authors": [
+      "Shah MK"
+    ],
+    "keywords": [
+      "BENGAL",
+      "Medicine",
+      "Anesthesia",
+      "Geography",
+      "Archaeology"
+    ],
+    "summary": "This study compared postoperative pain control in Black Bengal goats undergoing rumenotomy using three incisional local anesthetic approaches: lidocaine, lidocaine plus adrenaline, and bupivacaine, against saline control. All anesthetic treatments reduced wound tenderness versus saline, with lidocaine providing strong short-duration analgesia and lidocaine plus adrenaline and bupivacaine extending pain relief longer, especially up to 8 hours for bupivacaine.",
+    "methodology": "Controlled randomized animal surgery trial in 40 Black Bengal goats equally assigned to four groups: lidocaine (LID), lidocaine plus adrenaline (LID+A), bupivacaine (BUP), and saline control (SAL). All goats were fasted overnight, premedicated with subcutaneous meloxicam and intramuscular diazepam, received left paravertebral analgesia with group-specific agents, then underwent rumenotomy. Before skin closure, the surgical incision was infiltrated with the assigned local anesthetic or saline. Postoperative pain, wound tenderness, and sedation were assessed repeatedly at baseline and 0.5, 1, 2, 4, 8, and 22 hours after surgery using needle-prick/manual pressure responses and a dynamic interactive visual analogue scale.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized parallel-group design",
+        "One-way ANOVA",
+        "Bonferroni post hoc multiple-comparison test",
+        "Repeated time-point clinical scoring",
+        "Descriptive statistics of pain, wound tenderness, and sedation scores"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "rstatix",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used",
+        "Potential future application: predictive analgesia-response modeling from clinical score time series"
+      ],
+      "gis_remote_sensing": [
+        "None"
+      ],
+      "other_tech": [
+        "Dynamic interactive visual analogue scale for sedation scoring",
+        "Clinical nociceptive response assessment by pin-prick and manual palpation",
+        "Standard veterinary surgical and local infiltration anesthesia techniques"
+      ]
+    },
+    "findings": [
+      "Incisional local anesthetic use alongside preemptive meloxicam significantly improved postoperative comfort compared with saline infiltration after rumenotomy.",
+      "Lidocaine produced the best early short-term analgesia, with lower wound tenderness at 0.5 hour, while lidocaine plus adrenaline and especially bupivacaine prolonged analgesic benefit.",
+      "Bupivacaine showed the least pain scores at 4 and 8 hours, indicating superior medium-duration postoperative pain control in goats."
+    ],
+    "research_gaps": [
+      "Small sample size (10 goats per group) limits statistical power and reduces confidence in subgroup-level differences.",
+      "Follow-up was short (22 hours), so durability of analgesia, wound healing outcomes, return to feed intake, and complication rates beyond the immediate postoperative period were not evaluated.",
+      "The study relied on behavioral pain and tenderness scoring without objective biomarkers such as cortisol, heart-rate variability, activity monitoring, or pharmacokinetic measurements of local anesthetic duration and safety."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A goat-specific postoperative analgesia kit for field rumenotomy containing pre-dosed meloxicam, lidocaine with adrenaline or bupivacaine, dosing chart, sterile infiltration supplies, and procedure guidance for rural veterinary practice.",
+        "target_customers": "Rural veterinary clinics, livestock service providers, goat farms, veterinary teaching hospitals, and NGO livestock health programs in Bangladesh and South Asia.",
+        "revenue_model": "Per-kit product sales through veterinary distributors and institutional bulk procurement.",
+        "tech_stack_needed": "Sterile pharmaceutical packaging, cold-chain/light stability validation if needed, dosing calculator, printed or mobile SOPs, regulatory registration for veterinary drug combinations.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A small-ruminant surgery pain-management app that recommends local anesthetic protocol, weight-based dose calculations, and postoperative pain scoring workflows for goats undergoing field surgeries.",
+        "target_customers": "Field veterinarians, para-vets, livestock extension officers, veterinary students, and commercial goat producers.",
+        "revenue_model": "Freemium app with paid professional version, institutional licenses for vet schools and NGOs, and sponsored integration with veterinary pharma brands.",
+        "tech_stack_needed": "Android mobile app, offline dosing engine, pain-score interface, cloud dashboard, local language support, simple analytics backend.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on certification program in multimodal analgesia and low-cost humane surgery protocols for goats, centered on rumenotomy and other common small-ruminant procedures.",
+        "target_customers": "Veterinary colleges, government livestock departments, NGO animal health projects, private veterinary practitioners, and large goat farms.",
+        "revenue_model": "Course fees, institutional contracts, continuing education credits, and sponsored workshops by animal health companies.",
+        "tech_stack_needed": "Training curriculum, simulation materials, procedural videos, mobile microlearning platform, assessment and certification system.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Veterinary protocol optimization service for goat farms and hospitals to standardize analgesia protocols, reduce postoperative morbidity, and improve animal welfare compliance.",
+        "target_customers": "Commercial goat breeders, veterinary hospitals, research farms, and government livestock facilities.",
+        "revenue_model": "Consulting fees, annual retainers, protocol audit contracts, and outcome-based service packages.",
+        "tech_stack_needed": "Clinical audit templates, benchmarking database, digital SOP repository, optional mobile data collection tools.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Black Bengal goat farmers and commercial small-ruminant producers needing better surgical survival and recovery outcomes.",
+      "Rural and peri-urban veterinary practitioners performing rumenotomy, caesarean section, hernia repair, and dehorning in goats.",
+      "Veterinary universities, livestock research institutes, and government/NGO animal health extension programs focused on welfare and productivity."
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) collaborative applied livestock health grants",
+      "Department of Livestock Services (Bangladesh) pilot funding for animal welfare and veterinary service modernization",
+      "World Organisation for Animal Health (WOAH) capacity-building and animal welfare support programs",
+      "Bill & Melinda Gates Foundation livestock health initiatives for smallholder productivity",
+      "USAID Feed the Future livestock value-chain and animal health innovation programs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the protocol into a standardized goat surgery analgesia kit plus dosing app for veterinarians, using bupivacaine or lidocaine-adrenaline as the premium postoperative pain-control option. Field validation across common small-ruminant surgeries, followed by veterinary regulatory approval and distributor partnerships, would enable rapid commercialization.",
+    "bangladesh_context": "Black Bengal goats are a major livestock asset in Bangladesh, so low-cost pain-control protocols can improve surgical recovery, animal welfare, and smallholder productivity. Although the paper is not fisheries-related, the commercialization opportunity fits Bangladesh's broader veterinary and livestock service market, especially where field surgeries are common and standardized analgesia is inconsistently practiced.",
+    "business_ideas": [
+      "A goat-specific postoperative analgesia kit for field rumenotomy containing pre-dosed meloxicam, lidocaine with adrenaline or bupivacaine, dosing chart, sterile infiltration supplies, and procedure guidance for rural veterinary practice.",
+      "A small-ruminant surgery pain-management app that recommends local anesthetic protocol, weight-based dose calculations, and postoperative pain scoring workflows for goats undergoing field surgeries.",
+      "Hands-on certification program in multimodal analgesia and low-cost humane surgery protocols for goats, centered on rumenotomy and other common small-ruminant procedures.",
+      "Veterinary protocol optimization service for goat farms and hospitals to standardize analgesia protocols, reduce postoperative morbidity, and improve animal welfare compliance."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:14:35.962855+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1976377782",
+    "title": "Sedation of xylazine and lignocaine with adrenaline and bupivacaine for umbilical surgery in calves",
+    "year": 1970,
+    "journal": "Journal of Bio-Science",
+    "doi": "https://doi.org/10.3329/jbs.v18i0.8789",
+    "citations": 0,
+    "authors": [
+      "NC Sarker",
+      "MA Hashim",
+      "BP Ray",
+      "S. K. Sarker"
+    ],
+    "keywords": [
+      "Xylazine",
+      "Anesthesia",
+      "Medicine",
+      "Sedation",
+      "Bupivacaine",
+      "Lidocaine Hydrochloride",
+      "Respiratory rate",
+      "Lidocaine",
+      "Heart rate",
+      "Ketamine hydrochloride",
+      "Ketamine",
+      "Blood pressure",
+      "Internal medicine"
+    ],
+    "summary": "This study compared two sedatives (xylazine and diazepam) and two local anesthetics (2% lignocaine and 0.5% bupivacaine) for umbilical hernia surgery in calves to identify the most effective protocol for field veterinary use. Across 20 calves, xylazine produced faster onset and longer-lasting sedation than diazepam, while bupivacaine provided longer analgesia than lignocaine, making the xylazine plus bupivacaine combination the most favorable for herniorrhaphy.",
+    "methodology": "Controlled comparative veterinary clinical trial on 20 calves with umbilical hernia, divided into four treatment groups (n=5/group). Group A received xylazine plus 2% lignocaine, Group B xylazine plus 0.5% bupivacaine, Group C diazepam plus 2% lignocaine, and Group D diazepam plus 0.5% bupivacaine. Physiological parameters including respiratory rate, heart rate, and rectal temperature were measured before treatment and at 15, 30, 45, and 60 minutes after sedation and local infiltration analgesia during umbilical surgery. The study evaluated onset and duration of sedation and analgesia under practical surgical conditions.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean ± SD or SEM)",
+        "Repeated time-point comparative analysis",
+        "Within-group significance testing versus baseline",
+        "Between-group comparison of analgesia duration",
+        "Likely ANOVA for multi-group physiological comparisons",
+        "Likely paired or repeated-measures t-tests for pre/post changes",
+        "p-value based hypothesis testing (reported p<0.01)"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML used in the study",
+        "Potential future predictive dosing models for calf weight and procedure duration"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Veterinary physiological monitoring of heart rate, respiratory rate, and rectal temperature",
+        "Local infiltration anesthesia for field surgery"
+      ]
+    },
+    "findings": [
+      "Xylazine significantly reduced heart rate and respiratory rate and provided quicker onset and longer duration of sedation than diazepam in calves undergoing umbilical hernia surgery.",
+      "Bupivacaine 0.5% produced longer analgesia than 2% lignocaine, with mean duration about 55.88 ± 1.58 minutes in the xylazine-bupivacaine group versus 39.60 ± 5.77 minutes in the xylazine-lignocaine group.",
+      "For herniorrhaphy in calves, the most advantageous protocol was xylazine as the sedative and bupivacaine as the local anesthetic because it combined effective sedation with longer-lasting operative analgesia."
+    ],
+    "research_gaps": [
+      "The sample size was very small (20 calves, 5 per group), limiting statistical power and generalizability across breeds, ages, body weights, and health conditions.",
+      "The study focused on short-term intraoperative physiological responses and analgesia duration, with no reporting on recovery quality, postoperative pain, wound healing, adverse events, or survival outcomes.",
+      "Drug dose optimization, cost-effectiveness, and field applicability under diverse rural veterinary service conditions were not fully explored, nor were modern multimodal protocols such as xylazine-ketamine combinations."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A pre-calibrated calf umbilical surgery anesthesia kit containing xylazine sedation guidance, single-procedure bupivacaine local infiltration packs, sterile consumables, and dosing charts tailored by body weight for rural veterinary practice.",
+        "target_customers": "Rural veterinary practitioners, livestock hospitals, dairy cooperatives, and para-veterinary service providers in Bangladesh and South Asia.",
+        "revenue_model": "Per-kit product sale through veterinary distributors and livestock pharmacies, with recurring revenue from consumables.",
+        "tech_stack_needed": "Pharmaceutical formulation/packaging, sterile delivery components, printed or digital dosing calculator, regulatory-compliant labeling, veterinary cold-chain/logistics where required.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A veterinary field anesthesia decision-support app for calves that recommends sedative-local anesthetic protocols for hernia repair based on weight, age, breed, and procedure time, with adverse-event alerts and monitoring checklists.",
+        "target_customers": "Private veterinarians, government livestock officers, veterinary teaching hospitals, and livestock extension workers.",
+        "revenue_model": "Freemium mobile app with paid professional subscriptions, institutional licensing, and embedded pharmaceutical sponsorships.",
+        "tech_stack_needed": "Android app, cloud database, dosing algorithm, offline-first architecture, physiological monitoring input forms, analytics dashboard.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on continuing education program on safe bovine field sedation and local analgesia using evidence-based protocols such as xylazine-bupivacaine for minor surgery.",
+        "target_customers": "Veterinary surgeons, livestock field assistants, veterinary students, and dairy cooperative animal health teams.",
+        "revenue_model": "Course fees, institutional contracts, certification fees, and sponsored workshops by animal health companies.",
+        "tech_stack_needed": "Training curriculum, simulation models, video modules, certification platform, clinical SOPs.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Protocol standardization service for veterinary hospitals and livestock development programs to implement safe, cost-effective calf surgery anesthesia pathways with monitoring and audit tools.",
+        "target_customers": "Government livestock departments, NGO livestock programs, university veterinary hospitals, and large commercial dairy farms.",
+        "revenue_model": "Consulting retainers, implementation fees, SOP licensing, and outcome audit contracts.",
+        "tech_stack_needed": "Clinical protocol templates, data capture system, training materials, audit dashboards, benchmarking framework.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Rural and peri-urban bovine veterinary practitioners performing calf hernia and minor soft-tissue surgeries.",
+      "Commercial dairy farms and breeder operations seeking reduced calf mortality, better surgical outcomes, and standardized veterinary care.",
+      "Government livestock services, veterinary teaching hospitals, and NGOs delivering animal health programs in low-resource settings."
+    ],
+    "funding_opportunities": [
+      "Department of Livestock Services (Bangladesh) innovation or veterinary service strengthening programs",
+      "Bangladesh Agricultural Research Council (BARC) applied livestock health research grants",
+      "Krishi Gobeshona Foundation (KGF) competitive agricultural research funding",
+      "World Organisation for Animal Health (WOAH) capacity-building support for veterinary services",
+      "Bill & Melinda Gates Foundation livestock systems and animal health innovation programs",
+      "FAO livestock development and veterinary service improvement initiatives in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study into a standardized calf hernia surgery protocol package: a weight-based xylazine-bupivacaine dosing tool, procedure checklist, and ready-to-use surgical anesthesia kit for rural veterinarians. Validation in larger field trials, followed by training and distributor partnerships, could quickly create a sellable veterinary product-service bundle.",
+    "bangladesh_context": "Although this paper is on calves rather than fisheries, it is highly relevant to Bangladesh’s broader livestock economy, where smallholder dairy and cattle rearing depend on affordable field veterinary care. A standardized sedation-analgesia package fits Bangladesh’s need for practical, low-cost rural animal health solutions and could be adopted through veterinary hospitals, livestock extension systems, and local pharmaceutical distributors.",
+    "business_ideas": [
+      "A pre-calibrated calf umbilical surgery anesthesia kit containing xylazine sedation guidance, single-procedure bupivacaine local infiltration packs, sterile consumables, and dosing charts tailored by body weight for rural veterinary practice.",
+      "A veterinary field anesthesia decision-support app for calves that recommends sedative-local anesthetic protocols for hernia repair based on weight, age, breed, and procedure time, with adverse-event alerts and monitoring checklists.",
+      "Hands-on continuing education program on safe bovine field sedation and local analgesia using evidence-based protocols such as xylazine-bupivacaine for minor surgery.",
+      "Protocol standardization service for veterinary hospitals and livestock development programs to implement safe, cost-effective calf surgery anesthesia pathways with monitoring and audit tools."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:15:10.627398+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2133470594",
+    "title": "Effects of Various Anaesthetic Combinations on Pain Management After Ovariohysterectomy in Bitches",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v4i1.1525",
+    "citations": 0,
+    "authors": [
+      "MS Islam",
+      "MA Hashim",
+      "MS Alam"
+    ],
+    "keywords": [
+      "Medicine",
+      "Premedication",
+      "Xylazine",
+      "Analgesic",
+      "Anesthesia",
+      "Atropine",
+      "Diazepam",
+      "Ketamine",
+      "Tenderness",
+      "Visual analogue scale",
+      "Surgery"
+    ],
+    "summary": "This controlled veterinary surgery study compared three anesthetic/premedication combinations for managing postoperative pain in bitches undergoing ovariohysterectomy. Across 27 dogs, the atropine-diazepam-thiopentone (ADT) protocol produced significantly lower postoperative pain and wound tenderness scores than atropine-ketamine-xylazine (AKX) and atropine-thiopentone-xylazine (ATX), with no reported adverse events.",
+    "methodology": "Prospective controlled clinical trial in client-owned or institutionally managed bitches undergoing ovariohysterectomy at Bangladesh Agricultural University. Twenty-seven dogs were allocated into three equal treatment groups (n=9/group): Atropine-Ketamine-Xylazine, Atropine-Diazepam-Thiopentone, and Atropine-Thiopentone-Xylazine. All groups received local wound infiltration with 2% lignocaine hydrochloride before skin closure, creating a multimodal analgesia context. Postoperative pain and wound tenderness were repeatedly assessed using a dynamic interactive visual analogue scale (DIVAS), and between-group as well as within-group comparisons were performed over the observation period.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Student's t-test",
+        "Paired-sample t-test",
+        "One-way ANOVA",
+        "Repeated postoperative pain scoring using DIVAS",
+        "Between-group mean comparison",
+        "Within-group pre/post or time-based comparison",
+        "p-value significance testing"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "nlme",
+        "lme4",
+        "emmeans"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the reported study",
+        "Potential future supervised prediction of analgesic response from perioperative variables"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Dynamic Interactive Visual Analogue Scale (DIVAS) pain scoring",
+        "Clinical anesthesia delivery",
+        "Local anesthetic wound infiltration with lignocaine"
+      ]
+    },
+    "findings": [
+      "Postoperative pain and wound tenderness increased significantly over time in all groups after ovariohysterectomy, indicating that surgery produced measurable postoperative discomfort despite anesthetic management.",
+      "The Atropine-Diazepam-Thiopentone (ADT) combination yielded significantly lower pain scores than both AKX and ATX, suggesting superior postoperative analgesic performance in this study setting.",
+      "Wound tenderness was also significantly lower in the ADT group at each observation point compared with AKX and ATX, and no adverse drug reactions were observed in any treatment group."
+    ],
+    "research_gaps": [
+      "Small sample size (27 total; 9 per group) limits statistical power, external validity, and subgroup analysis by age, breed, body weight, or reproductive status.",
+      "The abstract does not report randomization method, blinding of pain assessors, exact dosing, time points, or duration of follow-up, which weakens reproducibility and risk-of-bias assessment.",
+      "Pain assessment relied on subjective clinical scoring without physiologic biomarkers, rescue analgesia thresholds, or long-term recovery outcomes, leaving uncertainty about broader welfare and protocol optimization."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A veterinary anesthesia and analgesia training package for small-animal clinics in Bangladesh centered on evidence-based ovariohysterectomy pain protocols, including ADT-based perioperative SOPs, pain-scoring sheets, dosing calculators, and staff certification.",
+        "target_customers": "Urban and peri-urban veterinary clinics, veterinary teaching hospitals, NGO-led animal birth control programs, and independent small-animal surgeons in Bangladesh",
+        "revenue_model": "Per-clinic training fee, annual certification renewal, paid workshops, and sales of protocol manuals/templates",
+        "tech_stack_needed": "E-learning portal, printable SOP library, dosing calculator, webinar platform, mobile-friendly assessment forms",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A perioperative veterinary pain-management app for dogs that guides anesthetic protocol selection, records DIVAS pain scores, flags rescue analgesia needs, and standardizes postoperative monitoring after spay surgery.",
+        "target_customers": "Companion animal veterinarians, veterinary interns, NGO sterilization camps, and veterinary colleges in South Asia",
+        "revenue_model": "Freemium app with paid clinic subscriptions, premium analytics dashboard, and institutional licensing",
+        "tech_stack_needed": "Android/iOS app, secure patient database, rules-based clinical decision support, analytics dashboard, offline-first data entry",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Physical product",
+        "idea": "A standardized canine ovariohysterectomy analgesia kit containing protocol-specific drug preparation guides, pain score cards, wound infiltration supplies, and procedure checklists tailored for low-resource veterinary settings.",
+        "target_customers": "Veterinary hospitals, animal welfare sterilization programs, district livestock/veterinary service providers, and academic surgical units",
+        "revenue_model": "Per-kit product sale and bulk procurement contracts",
+        "tech_stack_needed": "Medical consumable packaging, printed protocol inserts, supply-chain partnerships, quality assurance for veterinary-use components",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Protocol optimization and audit service for veterinary hospitals to reduce postoperative pain, standardize anesthesia practice, and improve surgical outcomes using benchmarked analgesia pathways.",
+        "target_customers": "Veterinary teaching hospitals, private pet hospitals, municipal/NGO spay-neuter programs, and livestock universities",
+        "revenue_model": "Consulting fees, audit contracts, outcome-based service agreements, and continuing education packages",
+        "tech_stack_needed": "Clinical audit tools, data collection templates, dashboard reporting, training materials, benchmarking database",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small-animal veterinary clinics performing routine ovariohysterectomy in Bangladesh and nearby South Asian markets",
+      "Veterinary teaching hospitals and universities seeking standardized anesthesia teaching and clinical audit tools",
+      "NGO and municipal dog sterilization programs that need scalable, low-risk perioperative pain-management protocols"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive research grants for veterinary clinical innovation",
+      "University Grants Commission of Bangladesh research funding for veterinary education and clinical standardization",
+      "World Organisation for Animal Health (WOAH) and animal welfare NGO funding streams supporting veterinary capacity building and humane dog population management"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the ADT-centered findings into a standardized perioperative pain-management protocol package, then deliver it as a clinic training and digital monitoring product for spay services. Real-world outcome data collected through clinics can then support protocol refinement, certification services, and eventual broader veterinary anesthesia decision-support tools.",
+    "bangladesh_context": "Although this paper is in companion-animal surgery rather than fisheries, it is highly relevant to Bangladesh's growing veterinary services market, especially university hospitals, urban pet care, and NGO sterilization programs. A low-cost standardized analgesia protocol and training product fits Bangladesh's resource-constrained clinical environment and can improve animal welfare compliance and service quality.",
+    "business_ideas": [
+      "A veterinary anesthesia and analgesia training package for small-animal clinics in Bangladesh centered on evidence-based ovariohysterectomy pain protocols, including ADT-based perioperative SOPs, pain-scoring sheets, dosing calculators, and staff certification.",
+      "A perioperative veterinary pain-management app for dogs that guides anesthetic protocol selection, records DIVAS pain scores, flags rescue analgesia needs, and standardizes postoperative monitoring after spay surgery.",
+      "A standardized canine ovariohysterectomy analgesia kit containing protocol-specific drug preparation guides, pain score cards, wound infiltration supplies, and procedure checklists tailored for low-resource veterinary settings.",
+      "Protocol optimization and audit service for veterinary hospitals to reduce postoperative pain, standardize anesthesia practice, and improve surgical outcomes using benchmarked analgesia pathways."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:15:49.214161+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4412580210",
+    "title": "Paravertebral anaesthesia in goats: a comparative study of various local analgesic agents",
+    "year": 2025,
+    "journal": "International Journal of Scientific Reports",
+    "doi": "https://doi.org/10.18203/issn.2454-2156.intjscirep20252190",
+    "citations": 0,
+    "authors": [
+      "Mst. Antora Akter",
+      "Mohammad Nazrul Islam",
+      "Md. Mahmudul Alam",
+      "Mahboob Alam"
+    ],
+    "keywords": [
+      "Analgesic",
+      "Anesthesia",
+      "Medicine"
+    ],
+    "summary": "This controlled veterinary anesthesia study compared three local analgesic regimens for paravertebral nerve block in goats: 2% lidocaine, 2% lidocaine with epinephrine, and 0.5% bupivacaine. Lidocaine with epinephrine produced the longest-lasting anesthesia, but all regimens caused significant physiologic, hematologic, and biochemical changes, with the epinephrine combination associated with potentially undesirable hepatic and renal stress responses.",
+    "methodology": "Controlled in vivo comparative trial in small ruminants. Fifteen apparently healthy female goats (10-13 kg) were divided into three treatment groups and received paravertebral nerve blocks targeting T13, L1, and L2 spinal nerves using either 2% lidocaine HCl (4 mg/kg), 2% lidocaine HCl with epinephrine (4 mg/kg), or 0.5% bupivacaine (1 mg/kg). The study monitored onset/duration of analgesia and serial changes in clinical parameters, hematology (hemoglobin, packed cell volume, total erythrocyte count, total leukocyte count), and serum biochemistry (ALT, AST, urea, cortisol, electrolytes) at multiple post-administration time intervals.",
+    "statistical_analysis": {
+      "methods": [
+        "Completely randomized comparative group design",
+        "Repeated-measures assessment across time intervals",
+        "One-way ANOVA or between-group mean comparison",
+        "Repeated-measures ANOVA or mixed comparison of time and treatment effects",
+        "Post hoc pairwise mean separation (likely Tukey HSD or Duncan multiple range test)",
+        "Descriptive statistics (mean ± standard error/standard deviation)",
+        "Null-hypothesis significance testing using p<0.05"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "GraphPad Prism",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "lme4",
+        "nlme",
+        "emmeans",
+        "ggplot2",
+        "dplyr",
+        "car",
+        "rstatix"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported",
+        "Potential future use: predictive modeling for anesthetic duration and adverse-effect risk classification"
+      ],
+      "gis_remote_sensing": [
+        "Not applicable"
+      ],
+      "other_tech": [
+        "Veterinary paravertebral nerve block technique",
+        "Standard hematology analyzer or manual hematology methods",
+        "Clinical biochemistry analyzer",
+        "Serum cortisol assay",
+        "Electrolyte analysis"
+      ]
+    },
+    "findings": [
+      "Among the three regimens, 2% lidocaine with epinephrine produced the longest duration of paravertebral anesthesia, followed by 0.5% bupivacaine and then 2% lidocaine alone.",
+      "All treatment groups showed statistically significant changes in clinical parameters during the anesthetic period, indicating measurable systemic physiologic effects despite use as local anesthesia.",
+      "Hematologic and biochemical markers including Hb, PCV, TEC, TLC, ALT, AST, urea, cortisol, and electrolytes changed significantly over time, suggesting that prolonged analgesia—especially with lidocaine plus epinephrine—may come with hepatic and renal stress-related tradeoffs."
+    ],
+    "research_gaps": [
+      "Very small sample size (n=15; likely n=5 per group) limits statistical power, external validity, and detection of rare adverse events.",
+      "The study used only apparently healthy female goats of a narrow body-weight range, so results may not generalize to males, pregnant animals, diseased animals, larger breeds, or field-surgery conditions.",
+      "The abstract does not report exact onset times, duration metrics, adverse-event rates, pain scoring methods, sedation scoring, dose optimization, or long-term recovery outcomes, leaving a gap for protocol standardization and product development."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Pre-formulated veterinary paravertebral anesthesia kit for goats and sheep containing procedure-specific dosing charts, sterile syringes/needles, and optimized local anesthetic options (including epinephrine-containing and non-epinephrine variants) for field surgery such as flank laparotomy, cesarean section, and rumenotomy.",
+        "target_customers": "Rural veterinary practitioners, livestock hospitals, teaching veterinary colleges, NGO-supported animal health camps, and commercial goat farms in Bangladesh and South Asia.",
+        "revenue_model": "Per-kit product sale through veterinary distributors, institutional procurement, and recurring consumables sales.",
+        "tech_stack_needed": "Pharmaceutical formulation or repackaging capability, sterile packaging line, veterinary labeling/regulatory documentation, printed dosing guides, optional QR-linked digital instructions.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A veterinary regional anesthesia decision-support app that calculates dose by species, body weight, and procedure, compares expected duration of action for lidocaine, lidocaine-epinephrine, and bupivacaine, and flags renal/hepatic monitoring precautions.",
+        "target_customers": "Field veterinarians, para-veterinarians, livestock extension agents, veterinary students, and farm consultants working with goats and sheep.",
+        "revenue_model": "Freemium app with paid professional tier, institutional licenses for veterinary colleges, and sponsored pharmaceutical listings.",
+        "tech_stack_needed": "Android app, dosing calculator engine, offline protocol database, adverse-event logging, cloud dashboard, analytics backend.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on certification program on safe paravertebral block techniques in small ruminants, including anesthetic selection, complication management, and interpretation of biochemical safety markers.",
+        "target_customers": "Veterinary surgeons, livestock officers, veterinary students, and private animal health service providers in emerging livestock markets.",
+        "revenue_model": "Course fees, institutional training contracts, continuing education subscriptions, and bundled simulation kits.",
+        "tech_stack_needed": "Curriculum content, anatomical models or simulators, video learning platform, assessment tools, certification workflow.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Protocol optimization service for veterinary hospitals and livestock programs to standardize local anesthesia use in goats, balancing anesthesia duration, animal safety, drug cost, and field practicality.",
+        "target_customers": "Veterinary teaching hospitals, government livestock departments, NGO animal health programs, and commercial breeder operations.",
+        "revenue_model": "Consulting fee, protocol audit packages, annual retainers, and outcome-monitoring service contracts.",
+        "tech_stack_needed": "Clinical audit templates, data collection tools, SOP development framework, benchmarking dashboard.",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A digital peri-anesthetic monitoring platform for livestock research that captures serial clinical, hematologic, and biochemical responses to local anesthetic regimens and generates standardized reports for trials and teaching.",
+        "target_customers": "Veterinary universities, pharmacology departments, animal science researchers, and contract research units.",
+        "revenue_model": "Institutional software license, setup fee, and support/maintenance contracts.",
+        "tech_stack_needed": "Web dashboard, tablet-based data entry, time-series database, statistical reporting module, export to SPSS/R/CSV.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Private rural veterinarians providing field surgery for goats and sheep in Bangladesh",
+      "Commercial goat farms and breeder networks needing safer, longer-lasting local anesthesia for minor and moderate surgical procedures",
+      "Veterinary teaching hospitals, universities, and livestock research institutes conducting clinical training and applied pharmacology studies"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute (BLRI) competitive research support and public-private livestock innovation partnerships",
+      "Ministry of Fisheries and Livestock, Government of Bangladesh, livestock health modernization and veterinary service strengthening programs",
+      "World Organisation for Animal Health (WOAH) and FAO-supported animal health capacity-building grants in South Asia"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the findings into a standardized goat/sheep regional anesthesia kit plus dosing decision-support app for field veterinarians, using the evidence that lidocaine with epinephrine extends block duration but requires safety guidance on hepatic and renal stress markers. Follow-up multicenter validation can support veterinary regulatory approval, training adoption, and distributor partnerships.",
+    "bangladesh_context": "Goat production is economically important in Bangladesh, especially for smallholders who rely on low-cost field surgeries where injectable local anesthesia is more practical than inhalational anesthesia. A standardized, safe paravertebral anesthesia product and training package fits Bangladesh’s livestock service delivery model and could improve rural veterinary outcomes while supporting local veterinary pharmaceutical and training markets.",
+    "business_ideas": [
+      "Pre-formulated veterinary paravertebral anesthesia kit for goats and sheep containing procedure-specific dosing charts, sterile syringes/needles, and optimized local anesthetic options (including epinephrine-containing and non-epinephrine variants) for field surgery such as flank laparotomy, cesarean section, and rumenotomy.",
+      "A veterinary regional anesthesia decision-support app that calculates dose by species, body weight, and procedure, compares expected duration of action for lidocaine, lidocaine-epinephrine, and bupivacaine, and flags renal/hepatic monitoring precautions.",
+      "Hands-on certification program on safe paravertebral block techniques in small ruminants, including anesthetic selection, complication management, and interpretation of biochemical safety markers.",
+      "Protocol optimization service for veterinary hospitals and livestock programs to standardize local anesthesia use in goats, balancing anesthesia duration, animal safety, drug cost, and field practicality.",
+      "A digital peri-anesthetic monitoring platform for livestock research that captures serial clinical, hematologic, and biochemical responses to local anesthetic regimens and generates standardized reports for trials and teaching."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:16:35.392796+00:00"
+  }
+]

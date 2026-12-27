@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "https://openalex.org/W2096363372",
+    "title": "Histomorphological study of the lymphoid tissues of broiler chickens",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v4i2.1289",
+    "citations": 54,
+    "authors": [
+      "S Akter",
+      "MZI Khan",
+      "Mir Rubayet Jahan",
+      "MR Karim",
+      "Mohammad Islam"
+    ],
+    "keywords": [
+      "White pulp",
+      "Bursa of Fabricius",
+      "Reticular fiber",
+      "Medulla",
+      "Biology",
+      "Reticular cell",
+      "Histology",
+      "Connective tissue",
+      "Anatomy",
+      "Red pulp",
+      "Population",
+      "Pathology",
+      "Reticular connective tissue",
+      "Cortex (anatomy)",
+      "Lymphatic system",
+      "Spleen",
+      "Capsule",
+      "Medicine",
+      "Immunology"
+    ],
+    "summary": "This research aimed to conduct a histomorphological study of the lymphoid tissues (thymus, bursa of Fabricius, spleen, and cecal tonsils) in 28-day-old \"Kasilla\" broilers. Key findings include detailed descriptions of the structural organization of these immune organs, the distribution and density of immunocompetent cells within them, and specific measurements of various lymphoid structures, revealing variations in size and cellular arrangement.",
+    "methodology": "The research employed an observational, descriptive histomorphological study design. Lymphoid tissues from fifteen 28-day-old \"Kasilla\" broilers were collected and processed for H & E staining. Observations were made on the stained sections to analyze the topology and histology of the thymus, bursa of Fabricius, spleen, and cecal tonsils. The study was conducted at the Department of Anatomy and Histology, Faculty of Veterinary Science, Bangladesh Agricultural University, Mymensingh.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean, standard deviation)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The thymus was enclosed by a thin connective tissue capsule, divided into incompletely separated lobules with a peripheral cortex and central medulla, where immunocompetent cells were denser in the cortex.",
+      "The bursa of Fabricius consisted of long thick mucosal folds (plicae) with numerous follicles, each composed of a peripheral cortex and central medulla, with denser immunocompetent cells in the cortex.",
+      "The spleen was surrounded by a thick capsule, containing a network of reticular cells and fibers arranged into red pulps scattered within white pulps. White pulp contained diffusely distributed immunocompetent cells, sheathed arteries, and lymphatic nodules, while red pulp was formed from venous sinuses and cords of various immune and blood cells.",
+      "The cecal tonsil comprised four histological layers (tunica mucosa, submucosa, muscularis, serosa) with simple columnar epithelium, featuring diffuse lymphoid tissue and unorganized lymphatic nodules in the mucosa and submucosa.",
+      "Specific measurements were determined for thymic lobules (629.30 Â± 118.95 Âµm length, 376.03 Â± 98.92 Âµm breadth), bursal follicles (468.83 Â± 52.26 Âµm length, 240.70 Â± 34.19 Âµm breadth), splenic white pulp (112.62 Â± 13.25 Âµm length, 89.42 Â± 12.20 Âµm breadth), and lymphatic nodules of cecal tonsil (255.20 Â± 20.46 Âµm length, 186.08 Â± 24.90 Âµm breadth), showing variation across tissues."
+    ],
+    "research_gaps": [
+      "The study focused solely on morphology, lacking investigation into the functional aspects of these lymphoid tissues (e.g., immune response to specific pathogens or antigens).",
+      "The research was limited to 28-day-old broilers, leaving a gap in understanding age-related changes in lymphoid tissue development and immunocompetent cell populations.",
+      "The impact of various environmental factors, nutritional interventions, or disease challenges on the observed lymphoid tissue morphology was not assessed.",
+      "The study relied on H&E staining, which provides general histological information, but did not utilize specific molecular or cellular markers to identify distinct immune cell subsets or their activation states."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a rapid diagnostic kit or service for poultry farms to assess the immune status and health of broiler flocks by analyzing lymphoid tissue morphology (e.g., cell density, follicle size, structural integrity) from biopsy or post-mortem samples. This could enable early detection of immune compromise.",
+        "target_customers": "Large-scale broiler farms, poultry integrators, veterinary diagnostic laboratories, poultry health consultants.",
+        "revenue_model": "Per-test fee for diagnostic service, sales of standardized kits, subscription for automated image analysis software.",
+        "tech_stack_needed": "Histopathology expertise, automated microscopy, image analysis software (potentially AI/ML-assisted for feature extraction and quantification), standardized staining reagents, digital pathology platform.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer a specialized contract research and consulting service for poultry feed manufacturers and vaccine developers. This service would evaluate the efficacy of new feed additives or vaccines by conducting detailed histopathological analysis of broiler lymphoid tissues, providing objective data on immune system development and response.",
+        "target_customers": "Poultry feed manufacturers, animal health pharmaceutical companies, poultry vaccine developers, academic research institutions.",
+        "revenue_model": "Project-based consulting fees, contract research fees, long-term partnership agreements.",
+        "tech_stack_needed": "Specialized histopathology laboratory, animal housing facilities for controlled trials, advanced microscopy, quantitative image analysis tools, statistical analysis software, veterinary pathology expertise.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "**Large-scale Broiler Farms & Integrators**: Seeking tools and services to monitor flock health, prevent disease outbreaks, and optimize production efficiency through early immune status assessment.",
+      "**Veterinary Diagnostic Laboratories**: Requiring advanced and standardized methods for accurate diagnosis and prognosis of poultry diseases, and for offering comprehensive health monitoring services to their clients.",
+      "**Poultry Feed & Vaccine Developers**: Companies engaged in R&D for new products aimed at enhancing broiler immunity and health, needing robust scientific validation of their product efficacy through detailed immune system analysis."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The detailed histomorphological data on broiler lymphoid tissues can be leveraged to develop standardized protocols and AI-assisted image analysis tools for assessing immune organ development, leading to a commercial diagnostic service or kit for poultry farms and veterinary labs to monitor flock immune health.",
+    "bangladesh_context": "Bangladesh has a significant and expanding poultry industry, making broiler health and disease management crucial for national food security and economic growth. This foundational research provides critical baseline data for developing local diagnostic tools and interventions to improve broiler immunity and reduce disease burden within the Bangladeshi poultry sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T11:45:12.129441+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3035170887",
+    "title": "Post-natal macro- and microscopic changes of the thymus of Sonali chicken in Bangladesh",
+    "year": 2020,
+    "journal": "Journal of Advanced Veterinary and Animal Research",
+    "doi": "https://doi.org/10.5455/javar.2020.g425",
+    "citations": 6,
+    "authors": [
+      "Ummay Ayman",
+      "Md. Rafiqul Alam",
+      "Shonkor Kumar Das"
+    ],
+    "keywords": [
+      "Involution (esoterism)",
+      "Gross examination",
+      "Connective tissue",
+      "Biology",
+      "Anatomy",
+      "Lymphatic system",
+      "Thymic involution",
+      "Pathology",
+      "Medicine",
+      "Immune system",
+      "Immunology"
+    ],
+    "summary": "This research investigated the histomorphological changes and age-related involution of the thymus in Sonali chickens in Bangladesh, a previously undescribed area. Key findings revealed that thymic involution in Sonali chickens occurs at day 56 (8th week) post-natal, characterized by partial loss of interlobular septa and accumulation of adipose tissue, confirmed by both macroscopic and microscopic observations.",
+    "methodology": "The research employed an observational study design involving gross and microscopic investigations. Twenty-five healthy Sonali chickens were sampled at different post-natal stages (days 1, 14, 28, 42, and 56). Chickens were sacrificed by cervical subluxation, and their thymi were collected. Histological changes were examined using light microscopy after H&E staining.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Age-related histomorphological changes and involution of the thymus in Sonali chickens were investigated for the first time in Bangladesh.",
+      "Thymic involution in Sonali chickens was identified at day 56 (8th week) of the post-natal stage.",
+      "Involutory signs observed at day 56 included partial loss of interlobular septa and accumulation of adipose tissue in connective tissue septa.",
+      "These findings regarding the age of involution were correlated by both macro- and microscopic observations."
+    ],
+    "research_gaps": [
+      "The study describes the timing of thymic involution but does not investigate the functional implications of this involution on the immune response or disease susceptibility of Sonali chickens.",
+      "The research does not explore potential interventions (e.g., nutritional, genetic, environmental) to delay or mitigate the negative effects of thymic involution on poultry health.",
+      "The study focuses solely on Sonali chickens; comparative studies with other chicken breeds or indigenous varieties in Bangladesh could provide broader insights into thymic development and involution.",
+      "The specific statistical methods used to determine significance (e.g., p < 0.05) were not explicitly named in the abstract."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a specialized feed additive or nutritional supplement formulated to delay or mitigate the effects of age-related thymic involution in Sonali chickens, thereby boosting their immune system and reducing susceptibility to common poultry diseases.",
+        "target_customers": "Commercial Sonali chicken farmers in Bangladesh, poultry feed manufacturers, veterinary pharmaceutical companies specializing in poultry health.",
+        "revenue_model": "Product sales to farmers and feed manufacturers, licensing of the formulation to larger agribusinesses.",
+        "tech_stack_needed": "Nutritional science, feed formulation expertise, animal trials, potentially biomarker development for immune status, manufacturing processes for feed additives.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Sonali Chicken Farmers: Seeking solutions to improve flock health, reduce mortality rates, and optimize production efficiency by enhancing chicken immunity.",
+      "Poultry Feed Manufacturers: Interested in incorporating value-added ingredients or specialized formulations into their products to offer immune-boosting feeds.",
+      "Veterinary Diagnostic Laboratories: Requiring tools or services for comprehensive poultry health assessment and proactive disease prevention strategies.",
+      "Poultry Integrators/Large-scale Producers: Looking for integrated solutions to manage health and productivity across their entire supply chain, from breeding to processing."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising direct path involves further research into the functional consequences of thymic involution and then developing a targeted nutritional supplement or feed additive that supports thymic health and immune function in Sonali chickens, leading to improved disease resistance and productivity for farmers.",
+    "bangladesh_context": "This research is highly relevant to Bangladesh as Sonali chickens are a popular crossbreed, and understanding their immune development is crucial for improving poultry health, reducing disease burden, and enhancing the economic viability of the country's significant poultry sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T11:45:30.938664+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4323319166",
+    "title": "Preparing and Presenting a Pigeon Skeleton for Gross Anatomical Study Using Boiling Maceration Method: A Quick and Effective Method",
+    "year": 2023,
+    "journal": "American Journal of Life Science and Innovation",
+    "doi": "https://doi.org/10.54536/ajlsi.v2i1.1269",
+    "citations": 3,
+    "authors": [
+      "Nure Jannat",
+      "Rafiqul Islam",
+      "Nishat Sultana"
+    ],
+    "keywords": [
+      "Skeleton (computer programming)",
+      "Appendicular skeleton",
+      "Anatomy",
+      "Maceration (sewage)",
+      "Rib cage",
+      "Skull",
+      "Medicine",
+      "Biology",
+      "Materials science"
+    ],
+    "summary": "This study developed a practical and effective boiling maceration method for preparing and displaying pigeon skeletons for gross anatomical study. The technique, involving boiling in soda water, bleaching, and sun-drying, successfully preserved bone color, prevented the loss of small bones, and completed the process in just 33 hours, demonstrating its efficiency and cost-effectiveness.",
+    "methodology": "The research employed a laboratory experimental design using two matured domestic pigeons (Columba livia). The method involved euthanasia via MgSO4 injection, skinning, boiling in 3% soda water solution for two hours, cooling, cleaning, bleaching in 10% solution for one hour to prevent microbial growth, washing with tap water, sun-drying for eight hours, and subsequent articulation of the skeletal pieces.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The boiling maceration method is a practical, quick, and effective approach for preparing pigeon skeletons.",
+      "The method successfully restrains the chance of losing small bones during preparation.",
+      "It requires less expenditure, time (33 hours total), and labor compared to other methods.",
+      "The bone's original color was preserved using this technique.",
+      "The method is highly efficient for quickly preparing and presenting skeletons for studies of the avian skeletal system.",
+      "Extracted bones were successfully divided into axial (skull, vertebrae, ribs, keel bone) and appendicular (forelimb/wing, hindlimb/pelvic limb) skeletons."
+    ],
+    "research_gaps": [
+      "The study lacks a comparative analysis with other established maceration or skeleton preparation methods (e.g., enzymatic, bacterial) to quantitatively demonstrate its superiority.",
+      "There is no evaluation of the long-term durability, preservation quality, or potential degradation of skeletons prepared using this specific method.",
+      "The applicability of this method was only demonstrated for pigeons; its effectiveness and efficiency for other avian species or vertebrates were not explored.",
+      "A detailed cost-benefit analysis, beyond qualitative statements of 'less expenditure,' is absent, which would strengthen the commercialization potential."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "Offer specialized workshops and training programs for universities, veterinary schools, and museums on this quick, effective, and low-cost skeleton preparation method. This could include hands-on sessions, detailed protocols, and best practices for various avian species.",
+        "target_customers": "Veterinary universities, biology departments, zoology museums, educational institutions in developing countries, taxidermists.",
+        "revenue_model": "Workshop fees, consulting fees for protocol implementation and setup.",
+        "tech_stack_needed": "Basic laboratory equipment, instructional materials, dedicated facility for practical sessions.",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Develop and market 'Avian Skeleton Preparation Kits' for educational institutions and amateur naturalists. These kits would include pre-measured chemicals (soda, bleach), detailed step-by-step instructions, and safety guidelines, enabling users to prepare specimens efficiently.",
+        "target_customers": "High schools, undergraduate biology programs, small natural history museums, amateur naturalists, homeschooling groups.",
+        "revenue_model": "Product sales (kit per unit).",
+        "tech_stack_needed": "Packaging design, chemical sourcing and safe handling, instructional manual development, online distribution platform.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide a specialized service for preparing high-quality, anatomically accurate avian skeletons for research, educational displays, and museum collections, leveraging the described efficient and cost-effective boiling maceration method.",
+        "target_customers": "University research labs, natural history museums, veterinary clinics for educational displays, private collectors, wildlife rehabilitation centers.",
+        "revenue_model": "Service fees per specimen, project-based consulting.",
+        "tech_stack_needed": "Dedicated lab space, skilled technicians, quality control processes, marketing and client management tools.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "**Academic Institutions**: Universities, veterinary colleges, and high schools requiring cost-effective, high-quality anatomical specimens for teaching and research in avian biology and veterinary medicine.",
+      "**Museums and Exhibitions**: Natural history museums and science centers needing well-preserved, accurately articulated avian skeletons for public display, educational exhibits, and collection expansion.",
+      "**Research Laboratories**: Scientists studying avian anatomy, evolution, pathology, or comparative biology who require consistently prepared skeletons for detailed analysis and comparative studies.",
+      "**Taxidermists and Hobbyists**: Individuals or small businesses involved in animal preservation, natural history, or educational hobbies who seek efficient, accessible, and reliable methods for skeleton preparation."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising direct path is to establish a specialized service or training program that leverages this efficient, low-cost boiling maceration method to prepare high-quality avian skeletons for educational institutions and museums, particularly in regions with limited resources.",
+    "bangladesh_context": "Given the study's origin in Bangladesh and the use of locally sourced pigeons, this method offers a highly relevant and accessible solution for improving anatomical education and research within Bangladesh's veterinary and biological sciences sectors, potentially reducing reliance on expensive imported specimens and fostering local expertise.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T11:45:58.989404+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2145867808",
+    "title": "Microscopic studies on the arterial walls of main arteries supplying the mammary glands of guinea pig (Cavia porcellus) at different reproductive stages",
+    "year": 2001,
+    "journal": "University of Zagreb University Computing Centre (SRCE)",
+    "doi": null,
+    "citations": 6,
+    "authors": [
+      "Mohammad Abdul Awal",
+      "Mohammad Abdul Aziz Prodhan",
+      "Masamichi Kurohmaru",
+      "Mitsuharu Matsumoto",
+      "Hayao Hishinakagawa"
+    ],
+    "keywords": [
+      "Anatomy",
+      "Cavia",
+      "Aorta",
+      "Trunk",
+      "Biology",
+      "Medicine",
+      "Guinea pig",
+      "Internal medicine"
+    ],
+    "summary": "This research microscopically examined the arterial walls of main arteries supplying the mammary glands of guinea pigs at different reproductive stages. It classified these arteries into elastic, transitional, and muscular types based on their histological features, such as the presence and number of elastic lamellae. A key finding was that while general histology of large and medium arteries was unaffected by reproductive stage, the internal elastic membrane of specific muscular arteries (external pudendal, caudal superficial epigastric, and mammary arteries) exhibited a wavy character in virgin animals, which was lost following pregnancy and lactation.",
+    "methodology": "The research employed a descriptive histological study design, utilizing a light microscope to conduct microscopic studies on arterial wall segments. Arterial segments were collected from guinea pigs at different reproductive stages and then histologically examined and classified.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Arterial segments supplying the mammary glands of guinea pigs were classified into elastic, transitional, and muscular types based on their histological characteristics.",
+      "Elastic type arteries (e.g., ascending aorta, brachiocephalic trunk) possessed a subendothelial layer and well-defined elastic lamellae in the tunica media, with up to 25-30 lamellae recorded in the ascending aorta.",
+      "Transitional type arteries (e.g., common iliac, external iliac, femoral) displayed histological features characteristic of both elastic and muscular types.",
+      "Muscular type arteries (e.g., deep femoral, pudendoepigastric trunk, mammary arteries) had a tunica media completely devoid of elastic lamellae.",
+      "The general histology of large and medium-sized arteries was not affected by the different reproductive stages of the guinea pig.",
+      "The internal elastic membrane of the external pudendal, caudal superficial epigastric, and mammary arteries was wavy in the virgin stage.",
+      "This wavy character of the internal elastic membrane was lost following pregnancy and persisted until the onset of lactation."
+    ],
+    "research_gaps": [
+      "The abstract ends abruptly, indicating an incomplete thought or a need for further discussion on the implications of the findings.",
+      "The study is purely descriptive histology and does not explore the functional significance or molecular mechanisms underlying the observed changes in the internal elastic membrane.",
+      "The research is limited to guinea pigs, and its generalizability to other species, including humans or livestock, is not addressed.",
+      "The specific physiological role or adaptive advantage of the wavy internal elastic membrane in virgin animals and its loss during pregnancy/lactation is not fully elucidated."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "Development of a standardized histological analysis service or kit for assessing vascular changes related to reproductive status in laboratory animals. This could provide researchers with a reliable method to evaluate the impact of experimental interventions on reproductive vascular health.",
+        "target_customers": "Academic researchers in reproductive biology, comparative anatomy, and vascular physiology; pharmaceutical companies conducting preclinical animal studies; contract research organizations (CROs).",
+        "revenue_model": "Service fees per sample analyzed, sales of specialized staining kits or protocols, licensing of proprietary image analysis algorithms.",
+        "tech_stack_needed": "Advanced light microscopy, digital imaging systems, image analysis software (potentially AI-powered for automated feature detection), standardized histological staining protocols, expert histopathologists.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "Creation of a veterinary diagnostic kit or service focused on assessing reproductive health and potential vascular pathologies in small mammals (e.g., guinea pigs, rabbits) based on specific histological markers identified in the study (e.g., changes in internal elastic membrane).",
+        "target_customers": "Veterinary clinics specializing in exotic pets or small animals, veterinary diagnostic laboratories, animal breeders.",
+        "revenue_model": "Sales of diagnostic kits, per-sample diagnostic service fees.",
+        "tech_stack_needed": "Histological reagents, microscopy equipment, trained veterinary pathologists, potentially a digital pathology platform for remote analysis.",
+        "feasibility": "Medium",
+        "impact": "Low"
+      }
+    ],
+    "customer_segments": [
+      "**Academic Researchers**: Scientists in universities and research institutions studying reproductive physiology, vascular biology, and comparative anatomy, who require detailed histological analysis of animal models.",
+      "**Pharmaceutical & Biotech Companies**: Firms engaged in drug discovery and development, particularly those conducting preclinical studies involving reproductive toxicology or evaluating drug effects on vascular systems in animal models.",
+      "**Veterinary Diagnostic Laboratories**: Facilities providing specialized diagnostic services for small animals and exotic pets, seeking advanced tools for assessing reproductive health and vascular pathologies."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising pathway involves developing a specialized histological analysis service or a diagnostic kit that leverages the observed changes in the internal elastic membrane as a biomarker for reproductive status or vascular health in laboratory animals, particularly for academic and pharmaceutical research applications.",
+    "bangladesh_context": "While this research on guinea pig arterial histology does not directly relate to Bangladesh's fisheries sector, the involvement of Bangladeshi authors highlights a growing capacity in veterinary science and comparative anatomy research within the country. This expertise can contribute to broader animal health initiatives, potentially informing livestock management or general biological research methodologies applicable across various sectors, including aquaculture, through fundamental scientific understanding.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T11:46:17.397525+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1908253587",
+    "title": "MORPHOMETRY OF SPLEEN WITH SPECIAL EMPHASIS ON ITS ARTERIAL CIRCULATION OF INDIGENOUS HORSE IN BANGLADESH",
+    "year": 2012,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v3i2.11401",
+    "citations": 4,
+    "authors": [
+      "MS Alam",
+      "MA Awal",
+      "SK Das",
+      "MN Islam"
+    ],
+    "keywords": [
+      "Splenic artery",
+      "Anatomy",
+      "Spleen",
+      "Medicine",
+      "Parenchyma",
+      "Artery",
+      "Abdominal aorta",
+      "Aorta",
+      "Horse",
+      "Pathology",
+      "Biology",
+      "Cardiology",
+      "Internal medicine",
+      "Surgery"
+    ],
+    "summary": "This research investigated the morphometry and arterial circulation of the spleen in indigenous horses in Bangladesh. Key findings include the spleen's triangular, comma shape and creamy-white color, with specific mean dimensions. The study detailed the splenic artery as the largest branch of the coeliac artery, originating near the abdominal aorta, and described its branching pattern into seventeen prominent branches supplying the splenic parenchyma.",
+    "methodology": "The research employed a descriptive anatomical study design, likely involving dissection and direct measurement of spleens from indigenous horses. Morphometric data (length, width, thickness) and detailed observations of the arterial supply (origin, branching pattern, and distribution of the splenic artery) were collected.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics (mean, standard deviation)"
+      ],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The spleen of indigenous Bangladeshi horses is creamy-white, triangular, and comma-shaped.",
+      "Mean splenic dimensions were: length 19.187 ± 0.394 cm, width 6.287 ± 1.156 cm, and thickness 1.437 ± 0.260 cm.",
+      "The spleen is supplied by a single splenic artery, which is the largest branch of the coeliac artery.",
+      "The coeliac artery gives off several branches approximately 0.7 cm from the abdominal aorta.",
+      "The main stem of the splenic artery runs from the hilus to the apex, giving off seventeen prominent branches that enter the splenic parenchyma.",
+      "The most cranial branch, located 0.8 cm deep from the hilus, provides several sub-branches that supply the major basal portion of the spleen."
+    ],
+    "research_gaps": [
+      "Lack of comparative anatomical studies with other horse breeds or populations to identify variations.",
+      "Absence of correlation between the observed anatomical features and specific clinical conditions or pathologies in Bangladeshi horses.",
+      "Limited discussion on the functional implications of the specific arterial branching pattern, such as susceptibility to infarction or efficiency of blood filtration."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "Development of specialized veterinary surgical training modules and 3D anatomical models for equine abdominal and splenic surgery, tailored to the specific anatomy of indigenous Bangladeshi horses.",
+        "target_customers": "Veterinary schools, equine clinics, veterinary surgeons, and veterinary students in Bangladesh and potentially other regions with similar horse breeds.",
+        "revenue_model": "Course fees for training programs, sale of physical 3D models, licensing of digital anatomical guides.",
+        "tech_stack_needed": "3D printing technology, anatomical modeling software, high-resolution imaging (CT/MRI for model creation), e-learning platform for module delivery.",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Creation of a comprehensive digital anatomical atlas and diagnostic imaging reference for the equine spleen and its vasculature, specifically for indigenous Bangladeshi horses, to aid in accurate diagnosis and treatment planning.",
+        "target_customers": "Equine veterinarians, diagnostic imaging specialists, veterinary researchers, and pharmaceutical companies developing equine-specific drugs.",
+        "revenue_model": "Subscription-based access to the digital atlas, one-time purchase of a mobile application or physical reference book, data licensing for research purposes.",
+        "tech_stack_needed": "Digital publishing platform, image processing software, mobile application development, potentially AI for image recognition assistance.",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Equine veterinary surgeons and practitioners: Require precise anatomical knowledge for surgical interventions and clinical diagnoses.",
+      "Veterinary students and educators: Need accurate and breed-specific anatomical resources for learning and teaching.",
+      "Equine diagnostic imaging specialists: Benefit from detailed anatomical references for interpreting ultrasound, CT, and MRI scans.",
+      "Veterinary pharmaceutical companies: Can utilize detailed vascular maps for targeted drug delivery research and development."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The detailed anatomical data can be directly translated into high-fidelity 3D printed models or digital interactive atlases, serving as invaluable training tools for veterinary students and surgeons, or as diagnostic references for clinical practice.",
+    "bangladesh_context": "This research provides foundational anatomical data specific to indigenous horses in Bangladesh, which is crucial for developing breed-specific veterinary care protocols, improving surgical outcomes, and enhancing diagnostic accuracy within the local equine population and veterinary sector.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T11:46:43.646113+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2017260320",
+    "title": "Arterial Supply to the Stomach of Indigenous Dog (Canis familiaris) in Bangladesh.",
+    "year": 2001,
+    "journal": "EXPERIMENTAL ANIMALS",
+    "doi": "https://doi.org/10.1538/expanim.50.349",
+    "citations": 4,
+    "authors": [
+      "Mohammad Abdul Awal",
+      "M Asaduzzaman",
+      "Mohammad Khairul ANAM",
+      "Mohammad Abdul Aziz Prodhan",
+      "Masamichi Kurohmaru"
+    ],
+    "keywords": [
+      "Left gastric artery",
+      "Curvatures of the stomach",
+      "Stomach",
+      "Right gastroepiploic artery",
+      "Anastomosis",
+      "Medicine",
+      "Anatomy",
+      "Artery",
+      "Coronary arteries",
+      "Internal medicine",
+      "Surgery"
+    ],
+    "summary": "This research investigated the arterial supply to the stomach of indigenous dogs in Bangladesh using latex injection. Key findings revealed that the hepatic, left gastric, and splenic arteries are the primary sources, with specific branches supplying the lesser and greater curvatures. The study also identified significant anastomoses between major gastric arteries, indicating a robust collateral blood supply to the stomach.",
+    "methodology": "The research employed a laboratory-based anatomical investigation using latex injection techniques to visualize and map the arterial supply in cadavers of indigenous dogs.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "latex"
+      ]
+    },
+    "findings": [
+      "The hepatic, left gastric, and splenic arteries are the major sources of arterial supply to the stomach of indigenous dogs in Bangladesh.",
+      "The lesser curvature of the stomach is supplied by cranial and caudal branches of the left gastric artery, as well as branches from the right gastric and gastroepiploic arteries.",
+      "The greater curvature receives arterial supply from the right and left gastroepiploic arteries, and six to seven short gastric arteries originating from the splenic artery.",
+      "Significant anastomoses were observed between the left and right gastric arteries, the left and right gastroepiploic arteries, and between short gastric arteries and left gastric arteries, indicating a robust collateral blood supply."
+    ],
+    "research_gaps": [
+      "The study provides descriptive anatomy but lacks quantitative data on vessel dimensions, blood flow dynamics, or variations among individual dogs.",
+      "The clinical significance of the observed anastomoses and arterial patterns for surgical interventions or pathological conditions in indigenous dogs is not discussed.",
+      "The sample size and demographic details (e.g., age, sex, health status) of the indigenous dogs studied are not provided, limiting the generalizability of the findings."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "Development of a comprehensive, interactive digital anatomical atlas or 3D-printed models of the gastric vasculature of indigenous Bangladeshi dogs. This would serve as an invaluable educational and surgical planning tool for veterinary professionals.",
+        "target_customers": "Veterinary schools and universities in Bangladesh and globally, veterinary surgeons specializing in small animal surgery, veterinary pharmaceutical companies for animal model development.",
+        "revenue_model": "Product sales (digital licenses, 3D models), subscription for digital atlas updates, licensing to educational institutions.",
+        "tech_stack_needed": "3D imaging (e.g., CT/MRI if cadavers are scanned), 3D modeling software, 3D printing technology, interactive software development for digital atlases.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Veterinary surgeons and specialists: Require precise anatomical knowledge for surgical planning and execution, especially for gastric procedures in indigenous dog breeds.",
+      "Veterinary educators and students: Need accurate and detailed anatomical resources for teaching and learning canine anatomy, particularly for local breeds.",
+      "Veterinary pharmaceutical companies and researchers: Interested in breed-specific physiological and anatomical data for drug development, animal modeling, and testing."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising direct path involves translating this detailed anatomical data into practical educational and surgical tools, such as interactive digital atlases or 3D-printed models, to enhance veterinary training and surgical precision for indigenous dogs.",
+    "bangladesh_context": "This research provides foundational anatomical data specific to indigenous dogs in Bangladesh, which is crucial for improving veterinary surgical practices and animal healthcare tailored to local breeds, potentially reducing complications and improving outcomes for pets and working dogs in the region.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T11:47:02.761738+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2063985919",
+    "title": "Gross Anatomy of The Aortic Valve of Indigenous Cattle (&lt;i&gt;Bos indicus&lt;/i&gt;) of Bangladesh",
+    "year": 1970,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v4i1.1522",
+    "citations": 4,
+    "authors": [
+      "MN Islam",
+      "MZI Khan",
+      "SR Khan",
+      "MA Haque"
+    ],
+    "keywords": [
+      "Anatomy",
+      "Aortic valve",
+      "Aortic arch",
+      "Commissure",
+      "Cardiac skeleton",
+      "Medicine",
+      "Coronary arteries",
+      "Gross anatomy",
+      "Aortic root",
+      "Cardiology",
+      "Internal medicine",
+      "Aorta",
+      "Artery"
+    ],
+    "summary": "This research aimed to meticulously study the gross anatomy of the aortic valve in indigenous Bangladeshi cattle (Bos indicus) to evaluate its potential for future use as a human bioprosthetic heart valve. The study revealed significant anatomical similarities between bovine and human aortic valves, with the key distinction being the presence of ossa cordis in cattle.",
+    "methodology": "The research employed a descriptive gross anatomical study. A total of 32 aortic heart valves were collected from indigenous cattle and fixed in 10% formalin. The study involved macroscopic examination and detailed description of various components, including the aortic leaflets, sinuses, interleaflet triangles, aortic root, annulus, and ossa cordis.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The aortic valve leaflets of cattle hearts are semilunar in shape and three in number: right coronary, left coronary, and noncoronary cusps.",
+      "Each leaflet possesses a central lamina fibrosa at its free margin, which thickens at the midpoint of the lunula to form fibrous nodules (corpus arantii) that meet centrally when the valve is closed.",
+      "Cattle aortic valve leaflets are thicker than pulmonary valve leaflets and are attached to the ventricular myocardium via the aortic annulus.",
+      "The bovine aortic root comprises the three cusps, sinotubular junction, Valsalva's sinuses, commissures, and interleaflet triangles.",
+      "The left and right coronary arteries originate from their respective ostia located within the left and right Valsalva's sinuses of the aortic valve.",
+      "The annulus in the cattle heart features three distinct arches: anterior, left, and right.",
+      "The anatomical structures of the cattle aortic valve cusps demonstrate similarities to those of other animals and human beings, with the unique presence of ossa cordis in cattle species being the primary variation."
+    ],
+    "research_gaps": [
+      "Lack of histological and ultrastructural analysis to further characterize the cellular and extracellular matrix composition of the bovine aortic valve tissue.",
+      "Absence of biomechanical testing to assess the durability, flexibility, and hemodynamic performance of the bovine valve tissue for bioprosthetic applications.",
+      "No investigation into methods for decellularization or other tissue processing techniques required to reduce immunogenicity for human implantation.",
+      "Further research is needed to understand the functional implications of the ossa cordis and potential strategies for its management or removal in a bioprosthetic context.",
+      "The study is purely descriptive; it lacks functional or comparative physiological data relevant to bioprosthetic performance."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "Development of a bovine pericardial or aortic valve bioprosthesis for human heart valve replacement, leveraging the anatomical similarities and local availability of Bos indicus tissue from Bangladesh. This would involve advanced tissue processing to ensure biocompatibility and durability.",
+        "target_customers": "Medical device manufacturers, cardiac surgery departments in hospitals, healthcare providers in developing countries seeking cost-effective and locally sourced valve solutions, and international NGOs focused on cardiovascular health.",
+        "revenue_model": "Product sale (per valve), licensing of proprietary tissue processing and manufacturing technologies to larger medical device companies.",
+        "tech_stack_needed": "Biomaterials science, tissue engineering (decellularization, cross-linking), sterilization protocols, advanced manufacturing for valve assembly, quality control systems, and clinical trial infrastructure.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "**Medical Device Manufacturers**: Companies specializing in cardiovascular implants, seeking raw materials or intellectual property for developing bioprosthetic heart valves.",
+      "**Cardiac Surgeons & Hospitals**: End-users of heart valve prostheses, interested in durable, biocompatible, and potentially more affordable options for their patients.",
+      "**Biomaterials Researchers & Tissue Engineers**: Scientists and engineers working on developing new materials and processing techniques for medical implants, particularly in the cardiovascular field.",
+      "**Veterinary Anatomists & Comparative Biologists**: Researchers interested in comparative anatomy and the use of animal models for understanding human physiology and disease."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising direct path involves extensive research into decellularization and anti-calcification treatments for bovine aortic valve tissue, followed by rigorous preclinical testing for durability and biocompatibility, and ultimately, human clinical trials to develop a safe and effective bioprosthetic heart valve.",
+    "bangladesh_context": "This research highlights indigenous Bangladeshi cattle (Bos indicus) as a readily available and potentially cost-effective local source of raw material for bioprosthetic heart valves. This could reduce Bangladesh's reliance on imported medical devices and potentially lower healthcare costs for cardiovascular disease treatments within the country and the region.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T11:47:51.117792+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2092611828",
+    "title": "A Histological Study on the Coronary Artery of the Indigenous Black Bengal Goat in Bangladesh.",
+    "year": 2001,
+    "journal": "EXPERIMENTAL ANIMALS",
+    "doi": "https://doi.org/10.1538/expanim.50.73",
+    "citations": 2,
+    "authors": [
+      "Mohammad Abdul Awal",
+      "M Asaduzzaman",
+      "Mohammad Abdul Aziz Prodhan",
+      "Masamichi Kurohmaru"
+    ],
+    "keywords": [
+      "Tunica media",
+      "Tunica",
+      "Tunica intima",
+      "Anatomy",
+      "Artery",
+      "Smooth muscle",
+      "Tunica vaginalis",
+      "BENGAL",
+      "Medicine",
+      "Cardiology",
+      "Internal medicine",
+      "Carotid arteries"
+    ],
+    "summary": "This histological study examined the coronary artery of the indigenous Black Bengal goat using light microscopy, identifying its three tunics: intima, media, and externa. Key findings revealed a well-developed tunica media rich in smooth muscle cells and no observed sex differences, suggesting this structure may play a significant role in the heart's functional physiological conditions.",
+    "methodology": "The research employed a descriptive histological study design, utilizing light microscopy to analyze tissue samples from the coronary artery of Black Bengal goats.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "The coronary artery wall of the Black Bengal goat consists of the tunica intima, tunica media, and tunica externa.",
+      "The tunica intima is composed of a single layer of flattened endothelium.",
+      "The tunica media is well-developed, primarily consisting of smooth muscle cells along with some fine elastic fibers.",
+      "The tunica externa is characterized by predominant collagen fibers, some elastic fibers, and smooth muscle cells, with elastic fibers arranged circularly around the tunica media.",
+      "No sex differences were observed in the histological structure of the coronary artery.",
+      "The well-developed smooth muscle cells in the tunica media are hypothesized to be responsible for changes in the functional physiological conditions of the heart."
+    ],
+    "research_gaps": [
+      "Lack of functional studies to experimentally validate the hypothesized role of the tunica media's smooth muscle cells in cardiac physiological changes.",
+      "Absence of comparative histological analysis with other goat breeds or animal models to identify unique characteristics of the Black Bengal goat's coronary artery.",
+      "No investigation into age-related changes, dietary influences, or pathological conditions affecting the coronary artery structure.",
+      "Limited to light microscopy, potentially missing ultrastructural details that could be revealed by electron microscopy."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool | IP licensing",
+        "idea": "Develop and validate the Black Bengal goat as a specialized animal model for cardiovascular research, particularly for studying vascular smooth muscle function, vascular reactivity, or specific cardiac pathologies. This could involve establishing breeding programs for research-grade animals and offering contract research services utilizing this model.",
+        "target_customers": "Pharmaceutical companies developing cardiovascular drugs, academic research institutions focused on vascular biology and cardiology, contract research organizations (CROs) specializing in preclinical animal models.",
+        "revenue_model": "Licensing fees for the animal model, service fees for conducting studies using the model, sale of research-grade animals.",
+        "tech_stack_needed": "Specialized animal breeding and housing facilities, physiological monitoring equipment (e.g., for blood pressure, cardiac output), advanced imaging (e.g., ultrasound, MRI for small animals), histological and molecular biology labs.",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Cardiovascular Researchers: Academics and industry scientists studying vascular biology, smooth muscle function, and cardiac disease mechanisms.",
+      "Pharmaceutical Companies: R&D departments seeking relevant animal models for preclinical testing of cardiovascular drugs and therapies.",
+      "Veterinary Cardiologists/Pathologists: Professionals interested in comparative anatomy and potential diagnostic insights for caprine cardiac health and disease."
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most promising pathway involves conducting further physiological and pharmacological studies to rigorously validate the Black Bengal goat's coronary artery as a unique and valuable animal model for cardiovascular research, leading to its commercialization as a specialized research tool or through IP licensing to pharmaceutical and biotech companies.",
+    "bangladesh_context": "The study's focus on the indigenous Black Bengal goat, a significant livestock animal in Bangladesh, provides foundational anatomical data relevant to local veterinary health and potentially positions this native breed as a valuable resource for global biomedical research, leveraging Bangladesh's biodiversity.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T11:48:46.833996+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1956587812",
+    "title": "HISTOLOGY OF THE SPLEEN OF INDIGENOUS DOG (CANIS FAMILIARIS) OF BANGLADESH",
+    "year": 2012,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v3i1.11356",
+    "citations": 3,
+    "authors": [
+      "SK Das",
+      "M. S. Alam",
+      "MN Islam",
+      "MA Awal"
+    ],
+    "keywords": [
+      "White pulp",
+      "Histology",
+      "Red pulp",
+      "Reticular connective tissue",
+      "Reticular fiber",
+      "Spleen",
+      "Anatomy",
+      "Connective tissue",
+      "Pulp (tooth)",
+      "Van Gieson's stain",
+      "Pathology",
+      "Reticular cell",
+      "Capsule",
+      "Biology",
+      "H&E stain",
+      "Medicine",
+      "Staining",
+      "Botany"
+    ],
+    "summary": "This study examined the microscopic structure of the spleen in apparently healthy indigenous dogs in Bangladesh using multiple classical histological stains. It found that the dog spleen has a capsule, trabeculae, white pulp, red pulp, and sinusoids organized broadly similarly to cattle, with the capsule containing collagen, elastic, reticular, and smooth muscle fibers and the red pulp showing widespread reticular fiber networks and variably shaped sinusoids.",
+    "methodology": "Descriptive laboratory-based histological anatomy study. Spleen tissues were collected from different parts of apparently healthy adult indigenous dogs after euthanasia, processed for microscopic examination, and stained using H&E-related histology plus special stains explicitly named as Van Gieson's, Verhoeffs, Bielschowsky's Silver, and Potassium Ferrocyanide stains to characterize connective tissue fibers, pulp organization, and sinusoidal structure.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Van Gieson's stain",
+        "Verhoeffs stain",
+        "Bielschowsky's Silver stain",
+        "Potassium Ferrocyanide stain",
+        "H&E stain"
+      ]
+    },
+    "findings": [
+      "The spleen of the indigenous dog was surrounded by a capsule and trabeculae and internally organized into white pulp, red pulp, and sinusoids, with overall architecture noted as nearly similar to cattle.",
+      "The splenic capsule contained collagen, elastic, reticular, and smooth muscle fibers, while trabeculae arose from the hilus, usually carried major vessels, and were poor in smooth muscle fibers.",
+      "White pulp consisted of fine reticular connective tissue populated mainly by lymphocytes of various sizes, and the red pulp contained widespread fine reticular fiber meshworks with sinusoids of different shapes and sizes showing both arterial and venous communications."
+    ],
+    "research_gaps": [
+      "The abstract does not report sample size, age range, sex distribution, or geographic variability of the dogs, limiting generalizability for the indigenous dog population of Bangladesh.",
+      "The work is purely descriptive histology and does not quantify tissue dimensions, cellular composition, or morphometric variation across spleen regions.",
+      "No pathological, immunological, functional, or comparative clinical correlation was assessed, so the diagnostic or disease relevance of the observed splenic architecture remains unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A veterinary histology reference atlas and slide set for indigenous Bangladeshi animals, starting with canine spleen microanatomy, sold to veterinary colleges and diagnostic labs as a teaching and diagnostic benchmarking product.",
+        "target_customers": "Veterinary colleges in Bangladesh, private veterinary diagnostic laboratories, pathology departments, and livestock research institutes",
+        "revenue_model": "Institutional license for digital atlas access plus sale of physical slide kits and annual updates",
+        "tech_stack_needed": "Whole-slide imaging, cloud image repository, annotation software, web viewer, pathology metadata database, optional microscope camera integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Continuing education program in veterinary histopathology focused on normal versus abnormal organ microanatomy in dogs and livestock, using locally relevant tissue examples to improve diagnostic accuracy.",
+        "target_customers": "Veterinarians, veterinary pathologists, final-year veterinary students, and laboratory technologists in Bangladesh",
+        "revenue_model": "Course fees, institutional training contracts, certification fees",
+        "tech_stack_needed": "E-learning platform, digitized histology slides, assessment engine, webinar delivery tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A standardized veterinary histology staining and interpretation kit for teaching and routine pathology, bundling validated protocols for Van Gieson's, Verhoeffs, Bielschowsky's Silver, and H&E applications for spleen and connective tissue assessment.",
+        "target_customers": "Veterinary teaching hospitals, pathology labs, university anatomy and histology departments",
+        "revenue_model": "Per-kit product sale with recurring reagent replenishment and paid technical support",
+        "tech_stack_needed": "Histology reagents, SOP development, quality-controlled staining consumables, printed or digital interpretation guides",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Veterinary universities and teaching hospitals in Bangladesh needing locally relevant anatomy and histology teaching materials",
+      "Veterinary diagnostic and pathology laboratories performing tissue processing and microscopic interpretation",
+      "Animal health researchers and comparative anatomists studying indigenous dog and livestock organ structure in South Asia"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct pathway is to convert the descriptive spleen histology into a digitized, annotated veterinary histology reference product for Bangladesh, then expand it into a subscription atlas and training service covering multiple organs and species. This leverages existing demand in veterinary education and diagnostic standardization without requiring new drug or device regulation.",
+    "bangladesh_context": "The research is specifically relevant to Bangladesh because it documents baseline organ microanatomy in indigenous dogs, which can strengthen local veterinary education and diagnostic pathology capacity. While not directly tied to fisheries, it supports the broader animal health ecosystem and academic infrastructure within Bangladesh's agricultural and veterinary sectors.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T12:16:06.208779+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1860861155",
+    "title": "HISTOLOGICAL EVIDENCE FOR BLOOD SUPPLY TO THE SPERM-HOST GLANDS (SHG) IN THE OVIDUCT OF NATIVE CHICKEN (&lt;i&gt;GALLUS DOMESTICUS&lt;/i&gt;)",
+    "year": 2012,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v3i2.11402",
+    "citations": 0,
+    "authors": [
+      "SK Das",
+      "MZI Khan",
+      "MS Alam",
+      "MM Uddin",
+      "MS Islam",
+      "MSI Siddiqui"
+    ],
+    "keywords": [
+      "Oviduct",
+      "Submucosa",
+      "Histology",
+      "Biology",
+      "Sperm",
+      "Andrology",
+      "Anatomy",
+      "Blood supply",
+      "Semen",
+      "Pathology",
+      "Endocrinology",
+      "Medicine",
+      "Surgery"
+    ],
+    "summary": "This study examined the microscopic blood supply associated with sperm-host glands in the uterovaginal region of the native chicken oviduct. Using routine histology, the authors found arterial and venous capillaries mainly in the submucosa and also within villi cores, providing histological evidence that these glands receive vascular support likely important for gland maintenance and sperm nourishment.",
+    "methodology": "Descriptive laboratory histology study using oviduct tissue samples collected from deshi/native chickens. Tissues from the uterovaginal region containing sperm-host glands were processed and stained with hematoxylin and eosin (H and E), then examined under light microscopy at X40 magnification in an anatomy and histology laboratory to identify arterial and venous capillaries in relation to the submucosa, villi, and sperm-host glands.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Light microscopy (X40)",
+        "H and E stain"
+      ]
+    },
+    "findings": [
+      "Arterial and venous capillaries were observed predominantly in the oviduct submucosa.",
+      "Capillaries were also present in the core of oviductal villi near the sperm-host gland region.",
+      "The histological arrangement supports the interpretation that sperm-host glands in the chicken oviduct receive nutritional support via local blood supply, which may also help sustain stored spermatozoa."
+    ],
+    "research_gaps": [
+      "The study is descriptive and does not quantify vascular density, blood flow, or the relationship between vascularization and sperm storage duration.",
+      "Only routine H and E histology and light microscopy were used; no vascular markers, ultrastructural imaging, or functional assays were applied to confirm transport mechanisms.",
+      "The work appears limited to native/deshi chickens from a single setting and does not compare breeds, reproductive stages, age groups, or fertility outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Research tool",
+        "idea": "A standardized poultry reproductive histology kit and protocol package for universities, hatcheries, and veterinary labs to assess oviduct health and sperm-storage gland integrity in breeder hens.",
+        "target_customers": "Veterinary universities, poultry research institutes, breeder hatcheries, and diagnostic laboratories in South Asia",
+        "revenue_model": "Product sale for staining/slide-prep kits plus paid training and annual protocol licensing",
+        "tech_stack_needed": "Histology consumables, fixation and staining reagents, microscopy SOPs, image atlas, optional digital imaging module",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Poultry fertility diagnostics service focused on reproductive tract histopathology to identify oviductal causes of poor egg fertility and suboptimal semen storage in breeder flocks.",
+        "target_customers": "Commercial layer breeder farms, hatcheries, poultry integrators, and veterinary service providers in Bangladesh",
+        "revenue_model": "Per-sample diagnostic fee, flock audit contracts, and retainer-based reproductive health consulting",
+        "tech_stack_needed": "Sample logistics system, pathology workflow, microscopy, reporting software, veterinary expertise",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A specialized training program on avian reproductive anatomy, sperm-host gland biology, and histological interpretation for veterinarians, poultry extension workers, and hatchery technical staff.",
+        "target_customers": "Veterinary colleges, government livestock departments, private poultry companies, and continuing education providers",
+        "revenue_model": "Course fees, institutional training contracts, and certification charges",
+        "tech_stack_needed": "Curriculum content, slide banks, microscopes or virtual microscopy platform, LMS for course delivery",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A breeder-hen reproductive screening kit combining tissue collection guidance, histology workflow, and interpretation templates to monitor oviduct condition linked to fertility performance.",
+        "target_customers": "Breeder farm veterinarians, hatchery QA teams, and regional animal health diagnostic centers",
+        "revenue_model": "Kit sales and optional lab-processing service fees",
+        "tech_stack_needed": "Sampling tools, fixatives, staining reagents, illustrated reference guides, optional telepathology support",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial poultry breeder farms seeking to improve fertility, hatchability, and reproductive flock management",
+      "Veterinary diagnostic laboratories and pathology units serving poultry producers",
+      "Agricultural universities and poultry research institutes conducting avian reproduction studies"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the histological insight into a breeder-hen fertility diagnostic service or standardized histology kit that evaluates oviduct and sperm-host gland health in relation to flock reproductive performance. This can be piloted with hatcheries and breeder farms, then expanded into training, pathology reporting, and reproductive management consulting.",
+    "bangladesh_context": "The study is directly relevant to Bangladesh because deshi and commercial poultry production depend on efficient breeder performance, and low-cost reproductive diagnostics could fit local veterinary laboratory capacities. In Bangladesh's livestock sector, practical histology-based fertility assessment services could support hatcheries, universities, and government animal health programs with limited access to advanced molecular tools.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T12:16:31.371161+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4283071425",
+    "title": "Gross Anatomical Features of Tongue of Khaki Campbell Duck (Anas platyrhynchos domesticus) At Different Postnatal Ages",
+    "year": 2022,
+    "journal": "Ukrainian Journal of Veterinary and Agricultural Sciences",
+    "doi": "https://doi.org/10.32718/ujvas5-1.03",
+    "citations": 0,
+    "authors": [
+      "Papia Khatun",
+      "Shonkor Kumar Das"
+    ],
+    "keywords": [
+      "Tongue",
+      "Anatomy",
+      "Apex (geometry)",
+      "Dorsum",
+      "Biology",
+      "Gross anatomy",
+      "Beak",
+      "Epiglottis",
+      "Larynx",
+      "Medicine",
+      "Zoology",
+      "Pathology"
+    ],
+    "summary": "This study documents how the gross anatomy of the Khaki Campbell duck tongue changes across early postnatal development, using direct anatomical observation of birds from day 1 to 4 months of age. It found that the tongue consistently comprises apex, body, and root, with age-related increases in tongue length and width and a more prominent median dorsal groove as birds mature.",
+    "methodology": "Descriptive gross anatomical study based on postmortem dissection and direct morphological observation. Twenty-five Khaki Campbell ducks were divided into five postnatal age groups (day 1, 1 month, 2 months, 3 months, 4 months; n=5 per group), euthanized ethically, and their tongues collected immediately for comparative examination of external shape, regional subdivisions, papillae distribution, lingual nail, frenulum linguae, and age-related dimensional changes.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Gross anatomical observation",
+        "Postmortem dissection"
+      ]
+    },
+    "findings": [
+      "In all age groups, the tongue was positioned on the floor of the oropharynx, did not extend to the full length of the lower beak, and showed a consistent elongated organization into apex, body, and root.",
+      "The apex was spatula-shaped, smooth on the dorsal surface, lacked lingual papillae, and carried a flat triangular white lingual nail on the ventral side.",
+      "With increasing age, tongue length and width increased, the median groove on the dorsal body became more pronounced, and symmetrical conical papillae along the body edges and root remained characteristic gross features."
+    ],
+    "research_gaps": [
+      "The study is limited to gross morphology and does not include histological, ultrastructural, or biomechanical analysis of the tongue tissues.",
+      "Sample size was small (five birds per age group) and drawn from a single duck type, limiting inference across breeds, feeding systems, or broader duck populations.",
+      "No functional linkage was tested between tongue morphology and feeding efficiency, health status, disease susceptibility, or productivity outcomes relevant to commercial duck farming."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Training program",
+        "idea": "A veterinary and duck-farmer anatomical training module focused on normal oral anatomy and age-specific tongue morphology in Khaki Campbell ducks to improve early detection of oral lesions, nutritional problems, and developmental abnormalities.",
+        "target_customers": "Duck hatcheries, commercial duck farms, veterinary colleges, livestock extension officers, and poultry health trainers in Bangladesh and South Asia",
+        "revenue_model": "Per-trainee course fees, institutional licensing to veterinary schools, and bundled extension-service contracts",
+        "tech_stack_needed": "Digital anatomical image library, mobile-friendly e-learning platform, annotated 2D/3D diagrams, assessment dashboard, and localized Bangla/English content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A poultry oral-exam reference kit combining age-staged anatomical charts, calibrated measuring tools, and lesion-scoring guides to support field diagnosis of beak and tongue abnormalities in ducks.",
+        "target_customers": "Poultry veterinarians, duck breeding farms, diagnostic labs, and government livestock field services",
+        "revenue_model": "Physical kit sales, replacement consumables, and premium training add-ons",
+        "tech_stack_needed": "Printed/laminated anatomical standards, simple calipers or rulers, mobile companion app for record capture, and cloud database for case logging",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A standardized avian oral morphology atlas and measurement protocol for duck breeders, veterinary anatomists, and feed researchers studying relationships between oral structure, feed form, and performance.",
+        "target_customers": "Universities, animal science research institutes, feed companies, and duck breeding programs",
+        "revenue_model": "Institutional subscriptions, atlas sales, protocol licensing, and custom morphology consulting",
+        "tech_stack_needed": "Curated image database, morphometric data schema, web portal, and optional image-analysis software for measurements",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial Khaki Campbell duck farms and hatcheries seeking better flock health monitoring",
+      "Veterinary universities and anatomy departments teaching avian morphology and pathology",
+      "Government livestock extension and poultry health services supporting smallholder duck producers"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert the age-specific anatomical observations into a standardized duck oral health reference systemâtraining content, field inspection guides, and measurement tools for veterinarians and farms. With added validation linking tongue abnormalities to feeding and disease outcomes, this can become a practical diagnostic and training product for commercial duck production.",
+    "bangladesh_context": "Khaki Campbell ducks are important in Bangladeshâs duck production systems, especially for eggs and smallholder livelihoods, so better oral-anatomy-based health assessment could support flock productivity and extension services. The work is particularly relevant for veterinary education and low-cost diagnostic support in regions where duck farming is common but specialized avian diagnostic resources are limited.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T12:16:59.343562+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7119039370",
+    "title": "Morphometric and Histological Study of Reproductive Organs of Indigenous Ewes",
+    "year": 2026,
+    "journal": "Bangladesh Journal of Animal Science",
+    "doi": "https://doi.org/10.3329/bjas.v54i3.86819",
+    "citations": 0,
+    "authors": [
+      "Salma Sultana",
+      "M M Akhtar",
+      "T Alam",
+      "M. S. Hossain",
+      "A M Meem",
+      "A F Lubaba",
+      "M A M Y Khandoker"
+    ],
+    "keywords": [
+      "Uterine horns",
+      "Uterus",
+      "Oviduct",
+      "Histology",
+      "Ovary",
+      "Reproductive system",
+      "Female reproductive system",
+      "Age groups"
+    ],
+    "summary": "This study examined how age affects the size and microscopic structure of the reproductive organs of indigenous ewes collected from a local abattoir in Mymensingh, Bangladesh. Older ewes (2.5-4 years) generally had larger reproductive organs and thicker uterine and oviduct muscle layers than younger ewes (1-2 years), suggesting age-related reproductive maturation that could influence breeding performance and flock productivity.",
+    "methodology": "The research used a comparative laboratory morphometric and histological design. Reproductive tracts from 9 indigenous ewes were collected from a local abattoir, yielding 18 ovaries, 18 oviducts, 18 uterine horns, and 9 uterine bodies. Animals were grouped by age using dentition pattern and butcher reports into 1-2 years and 2.5-4 years categories. Researchers measured organ weight, length, and width, and conducted histological assessment of ovarian follicles and tissue-layer thickness in the oviduct, uterine horn, and uterine body.",
+    "statistical_analysis": {
+      "methods": [],
+      "software_tools": [],
+      "r_packages": [],
+      "python_libraries": [],
+      "ai_ml_techniques": [],
+      "gis_remote_sensing": [],
+      "other_tech": []
+    },
+    "findings": [
+      "Morphometric traits of most reproductive organs, including uterine body and horns, were significantly greater in ewes aged 2.5-4 years than in ewes aged 1-2 years; ovary weight and oviduct length and width were exceptions with no significant age difference.",
+      "In the oviduct, serosa and mucosal fold thickness increased non-significantly with age, while the muscularis layer was significantly thicker in older ewes (46.42Â±5.70 Î¼m) than younger ewes (30.97Â±3.91 Î¼m).",
+      "In the uterus, tissue layers increased with age, with significant increases in uterine horn perimetrium and myometrium, and highly significant increases in uterine body myometrium (982.46Â±8.93 Î¼m vs. 648.50Â±9.75 Î¼m), endometrium (1174.79Â±54.1 Î¼m vs. 697.41Â±63.0 Î¼m), and perimetrium (43.89Â±5.73 Î¼m vs. 23.51Â±3.71 Î¼m)."
+    ],
+    "research_gaps": [
+      "The sample size was very small (9 ewes), limiting statistical power and reducing confidence in generalizing findings across indigenous sheep populations in Bangladesh.",
+      "Samples were collected from an abattoir, so reproductive status, health history, nutrition, parity, estrous cycle stage, and management conditions were not controlled and may confound age-related differences.",
+      "The study describes anatomical and histological variation but does not link these tissue differences to fertility outcomes, lambing rates, hormonal profiles, or practical breeding performance."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Consulting service",
+        "idea": "A sheep reproductive performance advisory service for Bangladeshi small ruminant farms that uses age-structured reproductive benchmarks to guide culling, breeding age selection, and replacement ewe management.",
+        "target_customers": "Commercial sheep farms, breeder cooperatives, livestock extension providers, and NGO-supported small ruminant projects in Bangladesh",
+        "revenue_model": "Consulting fee, annual farm advisory contracts, and paid training packages",
+        "tech_stack_needed": "Digital record-keeping system, flock reproductive database, farm assessment protocols, and reporting dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A veterinary and para-vet training program on age-based reproductive tract assessment, including post-mortem benchmarking, breeding soundness interpretation, and reproductive pathology recognition in indigenous ewes.",
+        "target_customers": "Veterinary colleges, livestock officers, artificial insemination technicians, and private animal health providers in Bangladesh",
+        "revenue_model": "Per-trainee course fees, institutional licensing, and sponsored capacity-building workshops",
+        "tech_stack_needed": "Training manuals, histology image library, mobile learning platform, and digital microscopy content",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Research tool",
+        "idea": "A reproductive histology reference atlas and measurement toolkit for indigenous sheep, providing standardized organ size and tissue-thickness benchmarks by age for use in teaching, diagnostics, and breeding research.",
+        "target_customers": "Veterinary universities, livestock research institutes, pathology labs, and breeding program managers",
+        "revenue_model": "Institutional subscription, one-time database/license sales, and paid lab toolkit bundles",
+        "tech_stack_needed": "Annotated image database, digital microscopy workflow, cloud repository, and measurement software interface",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Indigenous and commercial sheep farmers in Bangladesh seeking better breeding-age selection and improved flock productivity",
+      "Veterinary universities, anatomy departments, and animal science faculties needing localized teaching and reference materials on ewe reproductive biology",
+      "Government livestock extension services, NGOs, and private veterinary providers supporting small ruminant reproductive health programs"
+    ],
+    "funding_opportunities": [],
+    "research_to_product_pathway": "The most direct path is to convert these age-specific reproductive benchmarks into a sheep fertility advisory and training package for farms, veterinarians, and extension officers. With larger validation datasets and field linkage to conception and lambing outcomes, the benchmarks could evolve into a standardized reproductive assessment tool for breeding management in indigenous sheep.",
+    "bangladesh_context": "Although the paper concerns sheep rather than fisheries, it is relevant to Bangladesh's broader livestock productivity agenda, especially for smallholder and peri-urban meat production systems that source animals through local markets and abattoirs. The strongest market opportunity is in low-cost reproductive management services and training for indigenous sheep production, where localized anatomical benchmarks are currently limited.",
+    "business_ideas": [],
+    "saas_ideas": [],
+    "processed_at": "2026-06-07T12:17:27.943788+00:00"
+  }
+]

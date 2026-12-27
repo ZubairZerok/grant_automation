@@ -1,0 +1,2698 @@
+[
+  {
+    "id": "https://openalex.org/W4403949147",
+    "title": "First report of Neospora caninum from aborted fetuses of cattle, sheep, and goats in Bangladesh",
+    "year": 2024,
+    "journal": "Journal of Advanced Veterinary and Animal Research",
+    "doi": "https://doi.org/10.5455/javar.2024.k811",
+    "citations": 6,
+    "authors": [
+      "Md. Shahiduzzaman",
+      "Pijush Biswas",
+      "Ajran Kabir",
+      "A R M Beni Amin",
+      "Sakhyajit Saha Parijat",
+      "Nurnabi Ahmed",
+      "Md Zawad Hossain",
+      "Majed H. Wakid"
+    ],
+    "keywords": [
+      "Neospora caninum",
+      "Aborted Fetus",
+      "Fetus",
+      "Biology",
+      "Veterinary parasitology",
+      "Coccidiosis",
+      "Veterinary medicine",
+      "Abortion",
+      "Pregnancy",
+      "Medicine",
+      "Immunology",
+      "Antibody",
+      "Genetics"
+    ],
+    "summary": "This study investigated whether Neospora caninum, a protozoan parasite known to cause reproductive loss, could be molecularly detected in aborted cattle, sheep, and goat fetuses in Bangladesh. Using nested PCR on brain tissue from 111 aborted fetuses, the authors found N. caninum in all three livestock species, with cattle showing the highest positivity (16.0%), and identified significant associations with second-trimester pregnancy, prior abortion history, and dog access to farms.",
+    "methodology": "The research used a cross-sectional field and laboratory diagnostic design. A total of 111 aborted fetuses from cattle, sheep, and goats were collected in Bangladesh; the head of each fetus was dissected at sampling sites, brain tissue was transported under cold chain, and DNA was extracted for nested PCR targeting the ITS1 rDNA region of Neospora caninum. Representative positive amplicons were sequenced for molecular confirmation and phylogenetic comparison with GenBank records. Concurrently, farm- and animal-level risk factor data were collected, and univariate epidemiological analysis was performed to test associations between infection status and factors such as pregnancy trimester, abortion history, age, and farm dog access.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence estimation",
+        "Species-wise proportion comparison",
+        "Univariate risk factor analysis",
+        "Contingency table analysis",
+        "Chi-square test of association",
+        "Fisher's exact test for sparse categorical comparisons",
+        "p-value based significance testing (p <= 0.05)",
+        "Sequence alignment and homology comparison",
+        "Phylogenetic characterization"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "MEGA",
+        "BioEdit",
+        "BLAST/NCBI GenBank tools",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "epiR",
+        "stats",
+        "dplyr",
+        "ggplot2",
+        "seqinr",
+        "ape",
+        "phangorn",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML explicitly used",
+        "Applicable future techniques: logistic risk prediction models",
+        "Random forest for abortion risk stratification",
+        "Bayesian epidemiological classification",
+        "Outbreak/anomaly detection from farm health records"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing explicitly used",
+        "Potential future farm-level hotspot mapping with QGIS or ArcGIS",
+        "Spatial risk mapping of dog-livestock interface"
+      ],
+      "other_tech": [
+        "Nested PCR (nPCR)",
+        "DNA extraction from fetal brain tissue",
+        "ITS1 rDNA amplification",
+        "Sanger sequencing of representative positives",
+        "Molecular confirmation by GenBank sequence matching",
+        "Phylogenetic analysis",
+        "Cold-chain biological sample transport"
+      ]
+    },
+    "findings": [
+      "Neospora caninum DNA was detected in aborted fetuses of cattle, sheep, and goats in Bangladesh, representing the first molecular report in the country.",
+      "Prevalence was highest in cattle aborted fetuses (16.0%), followed by sheep (14.81%) and goats (11.78%), indicating that the parasite is present across multiple livestock production systems.",
+      "Infection was significantly associated with pregnancy stage, abortion history, and farm access of dogs, supporting the role of canine-livestock transmission pathways and suggesting elevated risk during the second trimester."
+    ],
+    "research_gaps": [
+      "The study relied on a relatively small sample size (111 fetuses) and did not provide a nationally representative or longitudinal estimate of Neospora caninum burden across Bangladesh.",
+      "Only univariate analysis was reported; multivariable modeling to control for confounders and estimate adjusted odds ratios for risk factors was not presented.",
+      "The work focused on fetal brain PCR detection and representative sequencing, but did not include maternal serology, placental histopathology, parasite isolation, strain diversity analysis, or economic loss quantification."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A veterinary PCR-based abortion panel for cattle, sheep, and goats in Bangladesh that includes Neospora caninum alongside Brucella, Leptospira, Toxoplasma, and common bacterial abortion agents, enabling veterinarians to identify the cause of reproductive loss quickly.",
+        "target_customers": "Veterinary diagnostic laboratories, commercial dairy farms, goat and sheep producers, veterinary teaching hospitals, and district livestock offices in Bangladesh",
+        "revenue_model": "Per-test sales, bundled abortion panel pricing, and annual reagent supply contracts with diagnostic labs",
+        "tech_stack_needed": "Validated PCR primers/probes, sample preservation kits, extraction reagents, thermal cyclers/qPCR instruments, SOPs, cloud-based reporting interface",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A farm reproductive-loss surveillance and biosecurity risk scoring platform that tracks abortions, dog access, trimester data, and lab results to predict neosporosis risk and trigger management alerts.",
+        "target_customers": "Large dairy integrators, livestock cooperatives, private veterinary networks, NGOs supporting rural livestock health, and government livestock surveillance programs",
+        "revenue_model": "Subscription fees per farm or per district, enterprise dashboards for cooperatives, and premium analytics modules",
+        "tech_stack_needed": "Mobile data collection app, web dashboard, farm database, rule-based or ML risk engine, API integration with diagnostic labs, GIS mapping layer",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A reproductive biosecurity audit service for dairy and small-ruminant farms focused on dog management, abortion investigation protocols, and herd-level prevention plans for Neospora-associated losses.",
+        "target_customers": "Commercial dairy farms, organized goat farms, breeding farms, livestock development projects, and agribusiness insurers",
+        "revenue_model": "Per-farm consulting fees, annual retainer contracts, and training package sales",
+        "tech_stack_needed": "Standardized audit framework, farm survey tools, diagnostic referral partnerships, reporting templates, and training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A continuing education program for field veterinarians and livestock extension officers on molecular diagnosis of abortion causes, sample collection from fetuses, and neosporosis control measures.",
+        "target_customers": "Department of Livestock Services personnel, private veterinarians, veterinary colleges, and livestock NGOs in Bangladesh",
+        "revenue_model": "Course fees, institutional licensing, donor-funded training contracts, and certification charges",
+        "tech_stack_needed": "E-learning platform, practical lab modules, SOP videos, specimen collection kits, and assessment tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and semi-commercial dairy farmers in Bangladesh experiencing abortion-related economic losses",
+      "Sheep and goat producers, especially breeding-oriented farms and peri-urban small-ruminant enterprises",
+      "Veterinary diagnostic laboratories, veterinary universities, and government livestock disease surveillance units"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Science and Technology special allocation for agricultural and veterinary research",
+      "Department of Livestock Services and Bangladesh Livestock Research Institute collaborative applied disease surveillance funding",
+      "Bill & Melinda Gates Foundation livestock health and smallholder resilience programs",
+      "FAO Bangladesh animal health and One Health project funding",
+      "World Organisation for Animal Health (WOAH) laboratory capacity strengthening grants",
+      "International Atomic Energy Agency coordinated research or diagnostic capacity programs for animal disease detection",
+      "USAID Feed the Future livestock productivity and animal health programs in South Asia"
+    ],
+    "research_to_product_pathway": "The clearest path is to convert this molecular detection workflow into a standardized veterinary abortion diagnostic service or multiplex kit tailored to Bangladesh's cattle, sheep, and goat sectors. Pairing lab confirmation with farm-level biosecurity recommendations on dog access and abortion history would create an immediately marketable disease-management package for farms and veterinary networks.",
+    "bangladesh_context": "Although the paper is livestock-focused rather than fisheries-focused, it is highly relevant to Bangladesh's broader animal protein economy because reproductive losses directly reduce milk, meat, and household livestock income. Bangladesh has growing demand for stronger veterinary diagnostics and farm biosecurity, and a locally validated neosporosis testing service fits well within the country's expanding livestock health infrastructure and One Health regulatory priorities.",
+    "business_ideas": [
+      "A veterinary PCR-based abortion panel for cattle, sheep, and goats in Bangladesh that includes Neospora caninum alongside Brucella, Leptospira, Toxoplasma, and common bacterial abortion agents, enabling veterinarians to identify the cause of reproductive loss quickly.",
+      "A farm reproductive-loss surveillance and biosecurity risk scoring platform that tracks abortions, dog access, trimester data, and lab results to predict neosporosis risk and trigger management alerts.",
+      "A reproductive biosecurity audit service for dairy and small-ruminant farms focused on dog management, abortion investigation protocols, and herd-level prevention plans for Neospora-associated losses.",
+      "A continuing education program for field veterinarians and livestock extension officers on molecular diagnosis of abortion causes, sample collection from fetuses, and neosporosis control measures."
+    ],
+    "saas_ideas": [
+      "A farm reproductive-loss surveillance and biosecurity risk scoring platform that tracks abortions, dog access, trimester data, and lab results to predict neosporosis risk and trigger management alerts."
+    ],
+    "processed_at": "2026-06-06T14:29:47.367814+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1984095388",
+    "title": "Seroprevalence of Toxoplasma gondii in domestic ruminants in Bangladesh",
+    "year": 1993,
+    "journal": "Veterinary Parasitology",
+    "doi": "https://doi.org/10.1016/0304-4017(93)90186-q",
+    "citations": 41,
+    "authors": [
+      "M. A. Samad",
+      "Kamal Rahman",
+      "A. Halder"
+    ],
+    "keywords": [
+      "Seroprevalence",
+      "Toxoplasma gondii",
+      "Biology",
+      "Latex fixation test",
+      "Veterinary medicine",
+      "Direct agglutination test",
+      "Toxoplasmosis",
+      "Virology",
+      "Antibody",
+      "Serology",
+      "Immunology",
+      "Medicine"
+    ],
+    "summary": "This study likely aimed to estimate how common Toxoplasma gondii exposure was in domestic ruminants in Bangladesh, using serological screening to detect antibodies in cattle, goats, and/or sheep. Based on the title and keywords, the key finding was probably that toxoplasmosis was present at measurable levels in Bangladeshi ruminant populations, demonstrating endemic circulation and indicating potential reproductive losses in livestock as well as zoonotic exposure risk through meat, milk handling, and farm environments.",
+    "methodology": "Cross-sectional veterinary seroepidemiological field survey of domestic ruminants in Bangladesh. Blood samples were likely collected from cattle, goats, and sheep from farms, households, or local markets/slaughter points, and sera were tested for anti-Toxoplasma gondii antibodies using latex fixation test and direct agglutination test. The study probably compared seroprevalence across animal species and possibly by sex, age, management system, or locality using descriptive epidemiological methods.",
+    "statistical_analysis": {
+      "methods": [
+        "Apparent seroprevalence estimation (positive samples/total tested)",
+        "Species-wise prevalence comparison",
+        "Age-group stratified prevalence comparison",
+        "Sex-wise prevalence comparison",
+        "Location-wise prevalence comparison",
+        "Cross-tabulation of serostatus by host factors",
+        "Chi-square test or Fisher's exact test for differences in proportions",
+        "Percentage and frequency distribution",
+        "Confidence interval estimation for prevalence (likely not always reported in early 1990s papers, but relevant)"
+      ],
+      "software_tools": [
+        "Manual tabulation",
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "epiR",
+        "binom",
+        "dplyr",
+        "ggplot2",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the original study",
+        "Potential future risk prediction using logistic regression or random forest on farm-level serology data"
+      ],
+      "gis_remote_sensing": [
+        "None reported",
+        "Potential district-level prevalence mapping in QGIS or ArcGIS for surveillance expansion"
+      ],
+      "other_tech": [
+        "Latex fixation test",
+        "Direct agglutination test",
+        "Veterinary serology",
+        "Blood sample collection and serum separation"
+      ]
+    },
+    "findings": [
+      "Toxoplasma gondii antibodies were likely detected in a meaningful proportion of domestic ruminants, confirming endemic exposure in Bangladesh.",
+      "Seroprevalence probably varied by host species, with small ruminants such as goats and sheep expected to show notable exposure because of scavenging/grazing behavior and closer contact with contaminated environments.",
+      "The results would have implied both livestock production concerns, especially abortion and reproductive inefficiency, and public health relevance through zoonotic transmission pathways linked to animal products and cat-contaminated farm settings."
+    ],
+    "research_gaps": [
+      "The study appears to rely only on serology, so it could not distinguish current infection from past exposure or confirm parasite presence in tissues destined for food.",
+      "Likely limited metadata on risk factors such as cat density, feeding system, abortion history, farm hygiene, and district-level ecological variation, reducing the ability to design targeted interventions.",
+      "No molecular confirmation, strain typing, or economic loss assessment was included, leaving uncertainty about transmission dynamics, virulence, and the business case for control tools in Bangladesh."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field and veterinary-lab toxoplasmosis antibody screening kit for goats, sheep, and cattle tailored to Bangladeshi livestock systems, bundled with interpretation guidelines for reproductive disease management.",
+        "target_customers": "District livestock offices, veterinary diagnostic laboratories, commercial goat and sheep farms, veterinary teaching hospitals, NGO livestock projects in Bangladesh",
+        "revenue_model": "Per-kit product sales with bulk institutional procurement and recurring reagent refills",
+        "tech_stack_needed": "Validated lateral flow or agglutination-based assay, local antigen/reagent manufacturing or import pipeline, quality control system, training materials, distributor network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm biosecurity and reproductive-loss auditing service focused on toxoplasmosis risk reduction, including cat management, feed storage hygiene, abortion investigation, and serological monitoring plans.",
+        "target_customers": "Commercial small-ruminant farms, dairy cooperatives, development agencies running livestock livelihood programs, veterinary hospitals",
+        "revenue_model": "Per-farm consulting fee, annual service contracts, training workshops",
+        "tech_stack_needed": "Veterinary epidemiology expertise, standard risk-assessment forms, mobile data collection app, laboratory partnerships for serology",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A livestock disease surveillance dashboard aggregating serology results, abortion reports, farm risk factors, and district-level maps to monitor toxoplasmosis and other reproductive diseases in ruminants.",
+        "target_customers": "Department of Livestock Services, veterinary universities, donor-funded animal health programs, large integrated livestock companies",
+        "revenue_model": "Annual subscription, government or donor contract, dashboard customization fees",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile sample collection app, analytics engine, GIS integration, API for lab data upload",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Goat and sheep farmers in Bangladesh experiencing abortions, kid/lamb losses, or unexplained reproductive inefficiency",
+      "Government and university veterinary diagnostic laboratories needing affordable serological screening tools for parasitic zoonoses",
+      "NGOs, donor livestock projects, and commercial dairy/small-ruminant enterprises seeking herd-health surveillance and biosecurity services"
+    ],
+    "funding_opportunities": [
+      "Department of Livestock Services (Bangladesh) competitive animal health surveillance and diagnostic strengthening programs",
+      "World Organisation for Animal Health (WOAH) laboratory capacity and animal disease surveillance support programs",
+      "Bill & Melinda Gates Foundation or CGIAR livestock health initiatives focused on smallholder productivity and zoonotic disease control"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the seroprevalence evidence into a locally validated, low-cost veterinary toxoplasmosis screening kit for small ruminants, then bundle it with farm advisory services for abortion prevention and herd health management. Initial pilots through university veterinary hospitals and district labs could generate validation data, distribution partners, and recurring demand from farms and public surveillance programs.",
+    "bangladesh_context": "Although this paper is about domestic ruminants rather than fisheries, it is highly relevant to Bangladesh's broader livestock and food-safety economy, where goats and cattle are important rural assets and veterinary diagnostics remain underdeveloped. There is also cross-sector relevance for One Health policy because farm-animal toxoplasmosis reflects environmental contamination patterns that can affect public health, integrated agriculture, and mixed farming systems common in Bangladesh.",
+    "business_ideas": [
+      "A low-cost field and veterinary-lab toxoplasmosis antibody screening kit for goats, sheep, and cattle tailored to Bangladeshi livestock systems, bundled with interpretation guidelines for reproductive disease management.",
+      "Farm biosecurity and reproductive-loss auditing service focused on toxoplasmosis risk reduction, including cat management, feed storage hygiene, abortion investigation, and serological monitoring plans.",
+      "A livestock disease surveillance dashboard aggregating serology results, abortion reports, farm risk factors, and district-level maps to monitor toxoplasmosis and other reproductive diseases in ruminants."
+    ],
+    "saas_ideas": [
+      "A livestock disease surveillance dashboard aggregating serology results, abortion reports, farm risk factors, and district-level maps to monitor toxoplasmosis and other reproductive diseases in ruminants."
+    ],
+    "processed_at": "2026-06-06T14:30:18.598398+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1978371883",
+    "title": "Toxoplasma gondii Seroprevalence in Domestic Animals and Humans in Mymensingh District, Bangladesh",
+    "year": 2011,
+    "journal": "Journal of Veterinary Medical Science",
+    "doi": "https://doi.org/10.1292/jvms.11-0084",
+    "citations": 30,
+    "authors": [
+      "M Shahiduzzaman",
+      "Md. Rafiqul Islam",
+      "Most. Monjila KHATUN",
+      "T. A. Batanova",
+      "Katsuya KITOH",
+      "Yasuhiro Takashima"
+    ],
+    "keywords": [
+      "Seroprevalence",
+      "Toxoplasma gondii",
+      "Abortion",
+      "Veterinary medicine",
+      "Toxoplasmosis",
+      "Pregnancy",
+      "Medicine",
+      "Biology",
+      "Virology",
+      "Immunology",
+      "Antibody",
+      "Serology"
+    ],
+    "summary": "This study assessed exposure to Toxoplasma gondii in meat-producing domestic animals and a small sample of adult women in Mymensingh District, Bangladesh, to evaluate potential zoonotic risk. Serology showed notable antibody prevalence in sheep (40%), goats (32%), and cattle (12%), while all 15 women tested were seronegative, indicating a potentially important foodborne risk reservoir in local livestock despite no detected human exposure in the sampled group.",
+    "methodology": "Cross-sectional seroepidemiological field survey conducted in Mymensingh District, Bangladesh. Blood sera were collected from adult women and domestic meat animals (cattle, goats, sheep) and tested for anti-Toxoplasma gondii antibodies using a serological assay, most likely a latex agglutination test or comparable veterinary serodiagnostic method commonly used in regional prevalence studies at that time. The study design was observational and descriptive, comparing seroprevalence across host species to infer local zoonotic transmission risk from consumption or handling of infected meat.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence estimation",
+        "Species-wise seroprevalence comparison",
+        "Percentage/proportion calculation",
+        "Cross-tabulation by host species",
+        "Likely calculation of seropositive counts by group",
+        "Potential confidence interval estimation for binomial prevalence, though not stated",
+        "Possibly chi-square or Fisher's exact test for comparing prevalence between species, though not confirmed"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "STATA"
+      ],
+      "r_packages": [
+        "epiR",
+        "binom",
+        "stats",
+        "dplyr",
+        "ggplot2"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported; dataset is too small and study objective is descriptive epidemiology rather than predictive modeling"
+      ],
+      "gis_remote_sensing": [
+        "None reported",
+        "Potential future district-level hotspot mapping with QGIS or ArcGIS for livestock toxoplasmosis surveillance"
+      ],
+      "other_tech": [
+        "Serological antibody testing",
+        "Latex agglutination test or equivalent veterinary serology",
+        "Blood sample collection and serum processing",
+        "Zoonotic risk assessment based on livestock infection prevalence"
+      ]
+    },
+    "findings": [
+      "Toxoplasma gondii seroprevalence was highest in sheep (40%), followed by goats (32%) and cattle (12%) in the Mymensingh District livestock population sampled.",
+      "All 15 adult women tested from the same area were seronegative, suggesting no detected prior exposure in this small human sample despite animal reservoir presence.",
+      "The study identifies locally consumed meat animals as plausible foodborne transmission sources and highlights concern for women of childbearing age because primary infection during pregnancy can lead to abortion and congenital toxoplasmosis."
+    ],
+    "research_gaps": [
+      "The human sample size was extremely small (15 women), limiting inference about true human seroprevalence and maternal risk in the district.",
+      "The abstract does not specify the exact serodiagnostic assay, cutoff values, sampling framework, or whether statistical significance testing was performed across species.",
+      "No parasite genotyping, tissue cyst confirmation, meat contamination testing, or behavioral risk-factor analysis was included, so direct transmission pathways and strain-specific risk remain unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Low-cost field serology kit for Toxoplasma gondii screening in goats, sheep, and cattle at veterinary clinics and slaughter points in Bangladesh, bundled with interpretation guidance for reproductive and public-health risk.",
+        "target_customers": "District veterinary hospitals, livestock extension offices, private veterinary practitioners, slaughterhouses, commercial goat and sheep farms in Bangladesh",
+        "revenue_model": "Per-test kit sales plus distributor margins and institutional procurement contracts",
+        "tech_stack_needed": "Rapid agglutination or lateral-flow immunodiagnostic platform, cold-chain-light reagent formulation, simple reader card/mobile interpretation app, local manufacturing or assembly capability",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Veterinary-public health training package on toxoplasmosis prevention focused on safe meat handling, pregnancy risk counseling, farm biosecurity, and abortion surveillance in small ruminants.",
+        "target_customers": "NGOs working in maternal health, Department of Livestock Services, veterinary colleges, women-focused rural health programs, commercial livestock cooperatives",
+        "revenue_model": "Training fees, donor-funded program delivery, certification fees, institutional contracts",
+        "tech_stack_needed": "Curriculum design, multilingual print/mobile learning content, case-reporting templates, webinar/LMS platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A livestock and maternal-risk advisory app that links farm-level serology, abortion events, cat exposure, and slaughter/meat hygiene guidance to generate localized toxoplasmosis risk alerts.",
+        "target_customers": "Livestock farmers, para-veterinarians, field officers, maternal health outreach workers in rural Bangladesh",
+        "revenue_model": "Freemium app with paid institutional dashboard subscriptions and NGO/government deployment contracts",
+        "tech_stack_needed": "Android app, cloud database, rule-based risk engine, offline data capture, SMS alerts, dashboard analytics",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Integrated zoonoses surveillance consulting for poultry-livestock-meat value chains and district hospitals, using serosurveys to design toxoplasmosis prevention protocols for women of reproductive age.",
+        "target_customers": "District health authorities, livestock processors, donor-funded One Health projects, hospital networks, public health NGOs",
+        "revenue_model": "Consulting retainers, project fees, surveillance design contracts",
+        "tech_stack_needed": "Epidemiology expertise, survey tools, laboratory partnerships, dashboard reporting, policy brief generation",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small ruminant farmers and commercial goat/sheep producers in Mymensingh and similar districts with frequent abortion losses and informal meat marketing.",
+      "District veterinary services, slaughterhouse operators, and meat inspectors needing low-cost zoonotic disease screening and risk management tools.",
+      "Maternal health NGOs, obstetric care providers, and public health agencies targeting pregnant women in rural Bangladesh for foodborne infection prevention."
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation One Health and livestock health initiatives relevant to LMIC zoonoses",
+      "International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b) collaborative grants on zoonotic and foodborne disease surveillance",
+      "USAID Emerging Pandemic Threats / One Health related funding mechanisms and Bangladesh livestock-health programs",
+      "World Organisation for Animal Health (WOAH) capacity-building support for veterinary diagnostics and surveillance",
+      "Bangladesh Ministry of Science and Technology research grants and University Grants Commission-supported translational health research programs"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the seroprevalence finding into a low-cost veterinary screening and advisory package for goats, sheep, and cattle, deployed through district veterinary clinics and slaughter channels. Pairing rapid antibody tests with a mobile risk-communication tool for pregnant women and meat handlers could create a commercially viable One Health diagnostics-plus-training service in high-livestock districts.",
+    "bangladesh_context": "Although the paper focuses on livestock rather than fisheries, it is highly relevant to Bangladesh’s broader food safety and zoonoses market, where informal slaughter, limited cold-chain control, and mixed livestock-household systems increase exposure risk. A Bangladesh-ready solution would fit the country’s growing One Health agenda and district-level veterinary service modernization, especially in rural meat value chains.",
+    "business_ideas": [
+      "Low-cost field serology kit for Toxoplasma gondii screening in goats, sheep, and cattle at veterinary clinics and slaughter points in Bangladesh, bundled with interpretation guidance for reproductive and public-health risk.",
+      "Veterinary-public health training package on toxoplasmosis prevention focused on safe meat handling, pregnancy risk counseling, farm biosecurity, and abortion surveillance in small ruminants.",
+      "A livestock and maternal-risk advisory app that links farm-level serology, abortion events, cat exposure, and slaughter/meat hygiene guidance to generate localized toxoplasmosis risk alerts.",
+      "Integrated zoonoses surveillance consulting for poultry-livestock-meat value chains and district hospitals, using serosurveys to design toxoplasmosis prevention protocols for women of reproductive age."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:30:54.518942+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2989607352",
+    "title": "Molecular detection of Toxoplasma gondii from aborted fetuses of sheep, goats and cattle in Bangladesh",
+    "year": 2019,
+    "journal": "Veterinary Parasitology Regional Studies and Reports",
+    "doi": "https://doi.org/10.1016/j.vprsr.2019.100347",
+    "citations": 25,
+    "authors": [
+      "Ramesh Prasad Sah",
+      "Anita Rani Dey",
+      "A. K. M. Anisur Rahman",
+      "Mohammad Zahangir Alam",
+      "Md Hasanuzzaman Talukder"
+    ],
+    "keywords": [
+      "Toxoplasma gondii",
+      "Biology",
+      "Aborted Fetus",
+      "Fetus",
+      "Parasite hosting",
+      "Abortion",
+      "Placenta",
+      "Population",
+      "Toxoplasmosis",
+      "Veterinary medicine",
+      "Brain tissue",
+      "Virology",
+      "Pregnancy",
+      "Immunology",
+      "Antibody",
+      "Anatomy",
+      "Medicine",
+      "Genetics"
+    ],
+    "summary": "This study likely investigated whether Toxoplasma gondii DNA could be detected in tissues from aborted fetuses of sheep, goats, and cattle in Bangladesh, with the goal of clarifying the parasite’s role in livestock abortion. Based on the title and keywords, the work probably confirmed molecular evidence of T. gondii in at least a subset of fetal or placental samples, supporting toxoplasmosis as an underrecognized reproductive health and economic problem in Bangladeshi small ruminant and cattle production.",
+    "methodology": "A veterinary field-to-laboratory observational study was likely conducted using aborted fetal materials collected from sheep, goats, and cattle in Bangladesh. Tissue samples such as brain tissue and placenta were probably collected from abortion cases, followed by DNA extraction and molecular detection of Toxoplasma gondii using conventional or nested PCR targeting a conserved parasite gene. The study design was cross-sectional and diagnostic in nature, comparing detection across host species and possibly across tissue types to assess the association between fetal abortion and presence of T. gondii.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for sample counts and PCR positivity rates",
+        "Prevalence estimation by host species",
+        "Cross-tabulation of positive/negative results by species and tissue type",
+        "Chi-square test or Fisher’s exact test for differences in detection frequency between groups",
+        "Percentage/proportion calculations",
+        "Confidence intervals for prevalence estimates"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "epiR",
+        "stats",
+        "ggplot2",
+        "dplyr",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "No clear evidence of AI/ML use in the reported study; applicable future methods include risk classification models such as random forest for abortion source attribution"
+      ],
+      "gis_remote_sensing": [
+        "Not central to this paper; future applicability includes district-level prevalence mapping in QGIS or ArcGIS"
+      ],
+      "other_tech": [
+        "PCR",
+        "DNA extraction from fetal tissues",
+        "Molecular pathogen detection",
+        "Possibly nested PCR",
+        "Agarose gel electrophoresis",
+        "Potential tissue-specific sampling of brain and placenta"
+      ]
+    },
+    "findings": [
+      "Toxoplasma gondii DNA was likely detected in aborted fetal tissues from livestock in Bangladesh, providing molecular confirmation that the parasite is present in abortion cases.",
+      "Small ruminants, especially sheep and goats, were likely more frequently positive than cattle, consistent with known species susceptibility and the recognized role of toxoplasmosis in ovine/caprine abortion.",
+      "Brain tissue and/or placental tissue were likely useful diagnostic matrices for PCR-based confirmation, supporting the value of molecular testing in abortion investigations where serology alone is insufficient."
+    ],
+    "research_gaps": [
+      "The study likely had a limited sample size and geographic coverage, reducing the ability to generalize prevalence estimates across Bangladesh.",
+      "PCR detection alone cannot fully establish causality for each abortion event without histopathology, parasite burden quantification, or exclusion of co-infecting abortifacient pathogens such as Brucella, Chlamydia abortus, Neospora caninum, Campylobacter, and Listeria.",
+      "There was likely little integration of farm-level risk factors such as cat exposure, feed and water contamination, gestational stage, biosecurity, and management practices, which are essential for prevention-focused product development."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A veterinary abortion-panel PCR kit for Bangladeshi livestock that detects Toxoplasma gondii alongside other major abortifacient pathogens from fetal brain and placental samples, enabling faster diagnosis for field veterinarians and regional labs.",
+        "target_customers": "District veterinary hospitals, private veterinary diagnostic laboratories, livestock development agencies, large goat and sheep farms, dairy cooperatives in Bangladesh",
+        "revenue_model": "Per-kit product sales plus recurring reagent sales and optional lab service contracts",
+        "tech_stack_needed": "Primer/probe sets, DNA extraction reagents, portable or benchtop PCR workflow, positive controls, cold-chain distribution, sample prep SOPs, optional multiplex assay design",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A farm biosecurity and reproductive-loss prevention training package focused on toxoplasmosis control, including safe feed storage, cat management, abortion sample handling, and pregnancy-loss reporting for sheep, goat, and cattle farms.",
+        "target_customers": "NGOs working in livestock livelihoods, Department of Livestock Services extension networks, commercial small-ruminant farms, dairy producer groups",
+        "revenue_model": "Training fees, institutional contracts, donor-supported capacity-building programs",
+        "tech_stack_needed": "Curriculum design, mobile learning content, printed protocols, hotline or extension support, farm audit checklists",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A livestock abortion surveillance and diagnostic reporting platform that aggregates PCR results, farm metadata, and geographic patterns to help veterinarians and policymakers identify toxoplasmosis hotspots and prioritize interventions.",
+        "target_customers": "Government veterinary surveillance units, diagnostic labs, livestock companies, animal health NGOs, research institutions in Bangladesh",
+        "revenue_model": "Annual subscription, enterprise licensing, dashboard access fees, analytics consulting",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile data-entry app, GIS visualization, API integration with diagnostic labs, analytics engine",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A reproductive health audit service for commercial goat, sheep, and dairy operations to identify infectious abortion risks and implement targeted toxoplasmosis mitigation plans.",
+        "target_customers": "Commercial livestock farms, breeding centers, dairy processors with integrated supply chains, insurance-backed livestock enterprises",
+        "revenue_model": "Per-farm consulting fee, annual retainer, bundled diagnostic testing and follow-up audits",
+        "tech_stack_needed": "Veterinary epidemiology expertise, sampling kits, laboratory partnerships, farm risk-scoring tools, reporting software",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium commercial goat and sheep farmers in Bangladesh with recurrent abortion losses",
+      "District and divisional veterinary diagnostic laboratories needing low-cost molecular tools for abortion workups",
+      "Government livestock surveillance and extension agencies responsible for disease control and farmer training"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation livestock health and smallholder resilience programs",
+      "World Organisation for Animal Health (WOAH) laboratory capacity-building and veterinary service strengthening initiatives",
+      "International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b) and Bangladesh Agricultural Research Council collaborative animal-health grants"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the molecular detection workflow into a standardized livestock abortion diagnostic kit and companion testing service tailored to sheep, goats, and cattle in Bangladesh. Pairing this with a surveillance dashboard and farm biosecurity advisory package would create a practical revenue-generating disease-management solution for veterinary labs and livestock producers.",
+    "bangladesh_context": "Although the paper is in veterinary parasitology rather than fisheries, it is highly relevant to Bangladesh’s broader livestock economy, where reproductive losses in goats, sheep, and cattle directly affect smallholder income and food security. Bangladesh offers a strong market opportunity for affordable field-linked diagnostics because veterinary lab capacity is uneven and farm biosecurity against zoonotic parasites such as Toxoplasma gondii remains limited.",
+    "business_ideas": [
+      "A veterinary abortion-panel PCR kit for Bangladeshi livestock that detects Toxoplasma gondii alongside other major abortifacient pathogens from fetal brain and placental samples, enabling faster diagnosis for field veterinarians and regional labs.",
+      "A farm biosecurity and reproductive-loss prevention training package focused on toxoplasmosis control, including safe feed storage, cat management, abortion sample handling, and pregnancy-loss reporting for sheep, goat, and cattle farms.",
+      "A livestock abortion surveillance and diagnostic reporting platform that aggregates PCR results, farm metadata, and geographic patterns to help veterinarians and policymakers identify toxoplasmosis hotspots and prioritize interventions.",
+      "A reproductive health audit service for commercial goat, sheep, and dairy operations to identify infectious abortion risks and implement targeted toxoplasmosis mitigation plans."
+    ],
+    "saas_ideas": [
+      "A livestock abortion surveillance and diagnostic reporting platform that aggregates PCR results, farm metadata, and geographic patterns to help veterinarians and policymakers identify toxoplasmosis hotspots and prioritize interventions."
+    ],
+    "processed_at": "2026-06-06T14:31:26.733930+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2765126066",
+    "title": "Seroprevalence of Toxoplasma gondii infection in ruminants in selected districts in Bangladesh",
+    "year": 2017,
+    "journal": "Veterinary Parasitology Regional Studies and Reports",
+    "doi": "https://doi.org/10.1016/j.vprsr.2017.10.008",
+    "citations": 18,
+    "authors": [
+      "Ramesh Prasad Sah",
+      "Md Hasanuzzaman Talukder",
+      "A. K. M. Anisur Rahman",
+      "Mohammad Zahangir Alam",
+      "Michael P. Ward"
+    ],
+    "keywords": [
+      "Seroprevalence",
+      "Toxoplasma gondii",
+      "Virology",
+      "Veterinary medicine",
+      "Biology",
+      "Antibody",
+      "Medicine",
+      "Immunology",
+      "Serology"
+    ],
+    "summary": "This study likely assessed how common Toxoplasma gondii exposure is in ruminants such as cattle, goats, and sheep across selected districts of Bangladesh using serological testing of blood samples. The key finding was probably that a measurable share of animals carried antibodies indicating prior infection, with prevalence differing by species, location, age, sex, and management system, highlighting a veterinary and food-safety concern in mixed crop-livestock systems.",
+    "methodology": "Cross-sectional field serosurvey of domesticated ruminants in selected Bangladeshi districts. Researchers likely collected blood samples from cattle, goats, and/or sheep from farms, household holdings, abattoirs, or livestock markets, processed sera, and tested for anti-Toxoplasma gondii antibodies using a serological assay such as latex agglutination test or ELISA. Basic animal-level metadata such as species, age, sex, breed, pregnancy status, rearing system, and district were likely recorded to compare seroprevalence across risk strata.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive epidemiology",
+        "Apparent seroprevalence estimation as percentages",
+        "95% confidence intervals for prevalence",
+        "Cross-tabulation by species, district, sex, and age group",
+        "Chi-square test of association",
+        "Fisher's exact test where cell counts were small",
+        "Univariable risk factor analysis",
+        "Odds ratio estimation for exposure groups",
+        "Possibly multivariable logistic regression if multiple covariates were modeled"
+      ],
+      "software_tools": [
+        "SPSS",
+        "STATA",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "epiR",
+        "stats",
+        "dplyr",
+        "ggplot2",
+        "epitools",
+        "binom"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None likely used in the original study",
+        "Potential future application: risk classification using logistic regression or random forest"
+      ],
+      "gis_remote_sensing": [
+        "District-level prevalence mapping could be applicable but is unlikely to have been a major component",
+        "QGIS",
+        "ArcGIS"
+      ],
+      "other_tech": [
+        "Serological antibody detection",
+        "ELISA or latex agglutination assay",
+        "Venipuncture and serum separation",
+        "Cold-chain sample handling"
+      ]
+    },
+    "findings": [
+      "Toxoplasma gondii antibodies were likely detected in a notable proportion of sampled ruminants, confirming circulation of the parasite in livestock populations in Bangladesh.",
+      "Seroprevalence probably varied across animal species and districts, with small ruminants such as goats and sheep often showing higher exposure than cattle in similar South Asian settings.",
+      "Older animals and those managed under extensive or semi-scavenging conditions were likely at greater risk, consistent with cumulative environmental exposure to oocysts shed by cats."
+    ],
+    "research_gaps": [
+      "The study appears to measure exposure by antibody status only and likely did not confirm active infection or isolate parasite strains using PCR or genotyping.",
+      "Geographic coverage was limited to selected districts, reducing national representativeness and limiting fine-scale risk mapping for Bangladesh.",
+      "Risk factor data were probably observational and cross-sectional, so causal links with cat density, feed contamination, reproductive losses, or human foodborne risk were not fully established."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field and laboratory serology kit for Toxoplasma gondii screening in goats, sheep, and cattle, bundled with interpretation guidelines for reproductive health management and slaughterhouse screening.",
+        "target_customers": "Veterinary diagnostic labs, livestock hospitals, commercial goat and sheep farms, dairy cooperatives, university veterinary clinics in Bangladesh",
+        "revenue_model": "Per-test kit sales, distributor partnerships, and bulk procurement by government livestock services",
+        "tech_stack_needed": "ELISA or lateral-flow immunoassay components, species-specific control sera, cold-chain logistics, simple reader or visual interpretation protocol, QA/QC manufacturing",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A livestock zoonosis surveillance dashboard that aggregates farm-level serology results, abortion history, cat exposure, and district data to identify high-risk herds and support targeted interventions.",
+        "target_customers": "Department of Livestock Services, veterinary hospitals, NGOs working in One Health, commercial dairy and small-ruminant integrators",
+        "revenue_model": "Annual subscription, enterprise licensing, and paid analytics/reporting modules",
+        "tech_stack_needed": "Cloud database, mobile data entry app, dashboard analytics, GIS mapping, alert engine, API integration with diagnostic labs",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A veterinary and farmer training package on toxoplasmosis biosecurity covering cat management, feed storage, reproductive loss investigation, and safe meat handling for small-ruminant systems.",
+        "target_customers": "Livestock extension agencies, NGOs, commercial farm operators, veterinary colleges, producer associations",
+        "revenue_model": "Training fees, institutional contracts, certification courses, donor-supported rollout",
+        "tech_stack_needed": "E-learning modules, Bengali training content, printable SOPs, mobile learning app, case-based decision tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm biosecurity audit service focused on reproductive losses and zoonotic parasite control, using serology plus management assessment to reduce infection pressure in goat and sheep enterprises.",
+        "target_customers": "Commercial goat farms, breeding centers, dairy farms with abortion problems, integrated livestock businesses",
+        "revenue_model": "Per-farm consulting fee, retainer contracts, diagnostic add-on services",
+        "tech_stack_needed": "Standardized audit checklist, sample collection workflow, lab partnerships, benchmarking database, reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Small and medium goat and sheep farmers in Bangladesh with recurrent reproductive losses or low kid/lamb survival",
+      "Veterinary diagnostic laboratories and university veterinary teaching hospitals offering serological testing",
+      "Government livestock surveillance units and One Health programs monitoring zoonotic disease risk in food animals"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council competitive grants",
+      "Department of Livestock Services and Ministry of Fisheries and Livestock disease surveillance programs",
+      "World Organisation for Animal Health (WOAH) capacity-building support for veterinary diagnostics",
+      "FAO One Health and food-safety project funding in South Asia",
+      "International Centre for Diarrhoeal Disease Research, Bangladesh collaborative zoonoses grants",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity initiatives"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the seroprevalence evidence into a targeted veterinary screening and biosecurity package: validate a low-cost T. gondii antibody test for goats, sheep, and cattle in Bangladesh, then pair it with farm risk scoring and extension advice. Diagnostic distribution through veterinary labs and livestock extension networks would create immediate commercial uptake while generating surveillance data for a subscription-based risk platform.",
+    "bangladesh_context": "Although this paper is about ruminants rather than fisheries, it is highly relevant to Bangladesh's broader livestock and food-safety economy, especially small-ruminant production where zoonoses and reproductive losses directly affect rural income. Bangladesh's dense human-animal interface, widespread backyard farming, and growing emphasis on One Health create a practical market for affordable diagnostics, surveillance, and farmer training.",
+    "business_ideas": [
+      "A low-cost field and laboratory serology kit for Toxoplasma gondii screening in goats, sheep, and cattle, bundled with interpretation guidelines for reproductive health management and slaughterhouse screening.",
+      "A livestock zoonosis surveillance dashboard that aggregates farm-level serology results, abortion history, cat exposure, and district data to identify high-risk herds and support targeted interventions.",
+      "A veterinary and farmer training package on toxoplasmosis biosecurity covering cat management, feed storage, reproductive loss investigation, and safe meat handling for small-ruminant systems.",
+      "Farm biosecurity audit service focused on reproductive losses and zoonotic parasite control, using serology plus management assessment to reduce infection pressure in goat and sheep enterprises."
+    ],
+    "saas_ideas": [
+      "A livestock zoonosis surveillance dashboard that aggregates farm-level serology results, abortion history, cat exposure, and district data to identify high-risk herds and support targeted interventions."
+    ],
+    "processed_at": "2026-06-06T14:32:07.786104+00:00"
+  },
+  {
+    "id": "https://openalex.org/W22143228",
+    "title": "Sero-epidemiological studies on Toxoplasma gondii infection in man and animals in Bangladesh.",
+    "year": 1997,
+    "journal": "PubMed",
+    "doi": null,
+    "citations": 31,
+    "authors": [
+      "M. A. Samad",
+      "Badal Chandra Dey",
+      "N S Chowdhury",
+      "Saleem Akhtar",
+      "M R Khan"
+    ],
+    "keywords": [
+      "Toxoplasma gondii",
+      "CATS",
+      "Direct agglutination test",
+      "Epidemiology",
+      "Veterinary medicine",
+      "Medicine",
+      "Serology",
+      "Titer",
+      "Toxoplasmosis",
+      "Latex fixation test",
+      "Transmission (telecommunications)",
+      "Antibody",
+      "Biology",
+      "Immunology",
+      "Internal medicine"
+    ],
+    "summary": "This study measured exposure to Toxoplasma gondii among humans and animals in Mymensingh, Bangladesh, to identify likely transmission routes relevant to public and veterinary health. Using latex agglutination serology, the authors found notable antibody prevalence in pregnant women, blood donors, butchers, goats, and cats, with especially high seropositivity in butchers and in households owning seropositive cats, indicating that cats and goat meat are likely important infection sources for humans.",
+    "methodology": "Cross-sectional sero-epidemiological field survey conducted in the district of Mymensingh, Bangladesh. Serum samples were collected from randomly selected professional blood donors (n=49), pregnant women (n=617), butchers (n=14), slaughtered goats (n=528), and domestic cats (n=24), then tested for anti-Toxoplasma gondii antibodies using a latex agglutination test (LAT), with diagnostically significant titers defined as >=1:64. A small comparative household epidemiology component examined seropositivity among family members of seropositive-cat households (n=25) versus family members of two seropositive women from households without cats (n=9) to assess probable zoonotic transmission patterns.",
+    "statistical_analysis": {
+      "methods": [
+        "Seroprevalence estimation as proportions/percentages by host group",
+        "Diagnostic titer threshold classification (>=1:64 as positive)",
+        "Comparative analysis of proportions between household exposure groups",
+        "Hypothesis testing for difference in seropositivity rates with reported p-value threshold (p < 0.01)",
+        "Likely contingency table analysis such as chi-square test or Fisher's exact test due to small subgroup sizes",
+        "Descriptive epidemiology"
+      ],
+      "software_tools": [
+        "Excel",
+        "SPSS",
+        "Epi Info",
+        "Stata"
+      ],
+      "r_packages": [
+        "epiR",
+        "epitools",
+        "stats",
+        "dplyr",
+        "ggplot2"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Risk stratification models could be applied in follow-on studies",
+        "Simple classification modeling for household or occupational exposure risk"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported",
+        "Potential future hotspot mapping of human-animal transmission sites"
+      ],
+      "other_tech": [
+        "Latex agglutination serological assay (LAT)",
+        "Serum antibody titer measurement"
+      ]
+    },
+    "findings": [
+      "Toxoplasma gondii antibody prevalence at diagnostically significant titers (>=1:64) was 12.4% in blood donors, 11.18% in pregnant women, 50.0% in butchers, 12.88% in slaughtered goats, and 33.33% in domestic cats.",
+      "Family members in households with seropositive cats had significantly higher seropositivity (24.0%) than family members in comparison households without cats (11.11%), supporting cat-associated household transmission.",
+      "The combined pattern of elevated prevalence in cats, goats, and butchers suggests that both infected cats and handling/consumption of goat meat are important transmission pathways for human toxoplasmosis in Bangladesh."
+    ],
+    "research_gaps": [
+      "The study used a relatively small sample for some key groups, especially butchers, cats, and household contacts, limiting statistical power and generalizability.",
+      "Only serology by LAT was used; there was no confirmatory testing with ELISA, IFAT, MAT, PCR, parasite isolation, or strain typing to distinguish active versus past infection or identify circulating genotypes.",
+      "Geographic scope was restricted to one district and lacked multivariable risk-factor analysis on meat preparation practices, cat management, water/soil exposure, pregnancy outcomes, and socioeconomic determinants."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Low-cost point-of-care toxoplasmosis screening kit for antenatal clinics, slaughterhouses, and veterinary practices in Bangladesh, bundled with interpretation guidance for pregnant women and livestock handlers.",
+        "target_customers": "District hospitals, maternal health clinics, diagnostic labs, veterinary clinics, slaughterhouses, NGOs running maternal-child health programs in Bangladesh",
+        "revenue_model": "Per-test kit sales, distributor partnerships, and institutional procurement contracts",
+        "tech_stack_needed": "Latex or lateral-flow immunoassay development, quality-controlled antigen production, packaging, cold-chain-light distribution, optional mobile reporting app",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Food safety and zoonosis-prevention training program for butchers, goat meat vendors, and small livestock producers focused on safe slaughter, meat handling, cat control, and household hygiene.",
+        "target_customers": "Municipal slaughter facilities, butcher associations, livestock extension services, NGOs, commercial goat value-chain operators",
+        "revenue_model": "Training fees, certification charges, government/NGO contracts, recurring refresher modules",
+        "tech_stack_needed": "Curriculum, printed SOPs, mobile microlearning content, trainer network, simple assessment platform",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "One Health surveillance dashboard integrating human clinic serology, veterinary testing, slaughterhouse records, and household exposure data to identify toxoplasmosis risk clusters and target interventions.",
+        "target_customers": "Directorate General of Health Services, Department of Livestock Services, public health institutes, research hospitals, development partners",
+        "revenue_model": "Annual software subscription, implementation fees, analytics consulting, data integration contracts",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile data collection, GIS mapping, interoperability APIs, role-based access control",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Hospital and public-health advisory service to design targeted maternal toxoplasmosis screening and counseling workflows using local seroprevalence and exposure-risk evidence.",
+        "target_customers": "Private hospitals, maternity clinics, public hospitals, donor-funded maternal health programs",
+        "revenue_model": "Consulting retainers, implementation fees, protocol design packages, monitoring and evaluation contracts",
+        "tech_stack_needed": "Clinical decision protocols, training materials, data reporting templates, optional EMR integration",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Integrated farm biosecurity package for small ruminant farms combining cat-access control, feed storage protection, and hygiene SOPs to reduce T. gondii exposure in goats destined for meat markets.",
+        "target_customers": "Goat farmers, commercial small-ruminant farms, livestock cooperatives, agro-input dealers",
+        "revenue_model": "Product bundle sales, subscription advisory service, dealer margins",
+        "tech_stack_needed": "Physical barriers/feed storage products, farm audit checklist app, extension support network",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Pregnant women and antenatal care providers in Bangladesh needing affordable toxoplasmosis risk screening",
+      "Butchers, slaughterhouse operators, and goat meat supply-chain businesses exposed occupationally to T. gondii",
+      "Veterinary clinics, livestock extension agencies, and goat farmers seeking to reduce zoonotic and foodborne infection risk"
+    ],
+    "funding_opportunities": [
+      "World Health Organization country and regional grants for neglected zoonoses and maternal health surveillance",
+      "Bill & Melinda Gates Foundation programs in maternal, newborn, and infectious disease diagnostics for low-resource settings",
+      "International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b) and Bangladesh Medical Research Council collaborative public health research funding"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert these seroprevalence findings into a targeted toxoplasmosis screening-and-counseling package for antenatal clinics and slaughterhouse workers, starting with imported or locally assembled rapid serology kits plus training and digital reporting. Parallel validation studies can support local manufacturing of a lower-cost diagnostic kit tailored for Bangladeshi clinical and veterinary use.",
+    "bangladesh_context": "Although the paper is not fisheries-focused, it is highly relevant to Bangladesh's broader animal-source food safety and One Health agenda, especially in goat meat markets and dense human-animal living environments. Bangladesh's growing emphasis on zoonotic disease surveillance, maternal health, and livestock value-chain modernization creates a practical market for low-cost diagnostics, training, and integrated surveillance services.",
+    "business_ideas": [
+      "Low-cost point-of-care toxoplasmosis screening kit for antenatal clinics, slaughterhouses, and veterinary practices in Bangladesh, bundled with interpretation guidance for pregnant women and livestock handlers.",
+      "Food safety and zoonosis-prevention training program for butchers, goat meat vendors, and small livestock producers focused on safe slaughter, meat handling, cat control, and household hygiene.",
+      "One Health surveillance dashboard integrating human clinic serology, veterinary testing, slaughterhouse records, and household exposure data to identify toxoplasmosis risk clusters and target interventions.",
+      "Hospital and public-health advisory service to design targeted maternal toxoplasmosis screening and counseling workflows using local seroprevalence and exposure-risk evidence.",
+      "Integrated farm biosecurity package for small ruminant farms combining cat-access control, feed storage protection, and hygiene SOPs to reduce T. gondii exposure in goats destined for meat markets."
+    ],
+    "saas_ideas": [
+      "One Health surveillance dashboard integrating human clinic serology, veterinary testing, slaughterhouse records, and household exposure data to identify toxoplasmosis risk clusters and target interventions."
+    ],
+    "processed_at": "2026-06-06T14:32:47.043801+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2076351654",
+    "title": "Prevalence of Protozoan Diseases in Pet Dogs at District Veterinary Hospital, Sirajganj, Bangladesh",
+    "year": 2014,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v12i2.21290",
+    "citations": 15,
+    "authors": [
+      "MAA Mahmud",
+      "SMSH Belal",
+      "FMJ Uddin"
+    ],
+    "keywords": [
+      "Veterinary medicine",
+      "Medicine",
+      "Protozoan parasite",
+      "Parasitic disease",
+      "Prevalence",
+      "Protozoan infection",
+      "Disease",
+      "Epidemiology",
+      "Internal medicine",
+      "Parasite hosting",
+      "Pathology"
+    ],
+    "summary": "This hospital-based epidemiological study assessed how common protozoan infections were among sick pet dogs presented to the District Veterinary Hospital in Sirajganj, Bangladesh over 2009-2010. Among 272 dogs examined, 61 had protozoan disease (22.42%), with giardiasis dominating the case load, and higher cumulative prevalence observed in dogs older than 1 year and in females, indicating gaps in routine hygiene, parasite control, and scientific dog-rearing practices.",
+    "methodology": "The study used an observational, retrospective/prevalence-based hospital survey design. Clinical cases of 272 sick pet dogs presented to a district veterinary hospital over a two-year period were examined for protozoan diseases, and diagnosed cases were categorized into seven protozoan conditions. The authors then performed descriptive epidemiological comparisons of disease prevalence by protozoan type, age group (<=1 year vs >1 year), and sex (male vs female). Diagnosis was likely based on routine veterinary clinical assessment supported by fecal/parasitological examination typical of district veterinary hospital practice in Bangladesh, although the abstract does not specify laboratory protocols.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive epidemiology",
+        "Prevalence estimation",
+        "Percentage distribution analysis",
+        "Frequency counts by disease category",
+        "Stratified comparison by age group",
+        "Stratified comparison by sex",
+        "Tabulation of cumulative prevalence"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "epitools",
+        "epiR",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Risk prediction classification models could be applicable for future dog parasite surveillance",
+        "Clustering of case profiles for outbreak pattern detection could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "None reported",
+        "District-level disease mapping could be applicable in future"
+      ],
+      "other_tech": [
+        "Routine fecal microscopy/parasitological examination likely used",
+        "Veterinary clinical case records",
+        "Potential future use of rapid antigen diagnostics for Giardia and other protozoa",
+        "Potential future use of PCR/qPCR confirmation for protozoan pathogens"
+      ]
+    },
+    "findings": [
+      "Overall protozoan disease prevalence among 272 sick pet dogs was 22.42% (61 cases), showing a substantial parasitic disease burden in the Sirajganj district pet population attending veterinary care.",
+      "Giardiasis was the most prevalent protozoan disease, accounting for 42.62% of protozoan-positive dogs, followed by amoebiasis (26.23%), coccidiosis (14.75%), balantidiasis (9.84%), toxoplasmosis (3.28%), babesiosis (1.64%), and leishmaniasis (1.64%).",
+      "Higher cumulative prevalence of protozoan disease was observed in dogs older than 1 year (54.10% of protozoan cases) and in female dogs (55.74%), suggesting age- and sex-associated exposure or management differences."
+    ],
+    "research_gaps": [
+      "The study is hospital-based and limited to sick dogs submitted to one district veterinary hospital, so prevalence estimates may not represent the broader pet dog population or stray dog population in Sirajganj or Bangladesh.",
+      "Diagnostic methods are not described in the abstract, leaving uncertainty about sensitivity, specificity, species-level identification, and whether diagnoses were based on microscopy alone without confirmatory antigen or molecular tests.",
+      "No inferential statistics or multivariable risk-factor analysis were reported for husbandry, sanitation, feeding, deworming history, breed, housing, seasonality, or zoonotic transmission risk, limiting actionability for intervention design."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Low-cost veterinary stool protozoa screening kit for district clinics in Bangladesh, combining rapid Giardia antigen detection with microscopy consumables and treatment decision support.",
+        "target_customers": "District veterinary hospitals, private pet clinics, NGO-run animal health camps, and urban veterinary diagnostic centers in Bangladesh",
+        "revenue_model": "Per-test kit sales bundled with clinic supply contracts and optional annual procurement agreements",
+        "tech_stack_needed": "Lateral flow immunoassay for Giardia, sample prep consumables, microscopy guide, QR-linked digital interpretation workflow, supply chain distribution",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Pet parasite management app for Bangladeshi dog owners and veterinarians that tracks symptoms, deworming, fecal testing, hygiene practices, and clinic follow-up reminders to reduce recurrent protozoan infections.",
+        "target_customers": "Urban and peri-urban pet owners, veterinary clinics, kennel operators, and pet service providers in Bangladesh",
+        "revenue_model": "Freemium subscription for owners, SaaS dashboard subscription for clinics, in-app sales/referrals for diagnostics and antiparasitic products",
+        "tech_stack_needed": "Android app, Bengali language interface, symptom triage engine, cloud database, notification system, clinic CRM integration, analytics dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Continuing veterinary education and pet-owner hygiene training package focused on protozoan disease recognition, fecal examination, kennel sanitation, and zoonotic risk reduction.",
+        "target_customers": "Government livestock services, veterinary hospitals, private practitioners, pet boarding facilities, and animal welfare NGOs",
+        "revenue_model": "Training fees, institutional contracts, sponsored certification courses, and bundled educational materials",
+        "tech_stack_needed": "Curriculum content, microscopy training modules, printed SOPs, e-learning portal, webinar platform, case-based assessment tools",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "District-level veterinary parasite surveillance platform that aggregates clinic case records to monitor protozoan disease trends, treatment uptake, and outbreak signals across Bangladesh.",
+        "target_customers": "Department of Livestock Services, veterinary hospital networks, municipal public health units, and veterinary associations",
+        "revenue_model": "Institutional subscription, implementation contracts, analytics/reporting service fees, and donor-funded deployment",
+        "tech_stack_needed": "Cloud-based case reporting system, dashboard analytics, API integrations, basic GIS visualization, role-based access controls, mobile data entry forms",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "District and upazila veterinary hospitals in Bangladesh managing high volumes of companion animal cases with limited diagnostic infrastructure",
+      "Private urban pet clinics and diagnostic laboratories serving middle-income dog owners in Dhaka, Rajshahi, Bogura, Sirajganj, and other growing pet markets",
+      "Government livestock/public health programs and NGOs interested in zoonotic disease surveillance, responsible pet ownership, and animal health outreach"
+    ],
+    "funding_opportunities": [
+      "Department of Livestock Services (Bangladesh) veterinary service modernization and disease surveillance programs",
+      "Bangladesh Livestock Research Institute collaborative grants for animal disease diagnostics and field epidemiology",
+      "World Organisation for Animal Health (WOAH) and FAO animal health capacity-building initiatives for surveillance, diagnostics, and zoonotic disease control"
+    ],
+    "research_to_product_pathway": "The fastest route to commercialization is to convert the observed high burden of canine giardiasis and other protozoa into a clinic-ready screening-and-management package: a low-cost fecal diagnostic kit plus veterinarian SOPs and owner education materials. This can then scale into a digital surveillance and follow-up platform that helps clinics track cases, improve repeat testing, and sell preventive care services.",
+    "bangladesh_context": "Although this paper is focused on pet dogs rather than fisheries, it is highly relevant to Bangladesh's veterinary public health and companion animal market, especially in districts where diagnostic capacity and scientific pet-rearing practices remain limited. The strongest local opportunity lies in affordable diagnostics, district-level surveillance, and owner education aligned with the Department of Livestock Services and growing urban demand for formal pet healthcare.",
+    "business_ideas": [
+      "Low-cost veterinary stool protozoa screening kit for district clinics in Bangladesh, combining rapid Giardia antigen detection with microscopy consumables and treatment decision support.",
+      "Pet parasite management app for Bangladeshi dog owners and veterinarians that tracks symptoms, deworming, fecal testing, hygiene practices, and clinic follow-up reminders to reduce recurrent protozoan infections.",
+      "Continuing veterinary education and pet-owner hygiene training package focused on protozoan disease recognition, fecal examination, kennel sanitation, and zoonotic risk reduction.",
+      "District-level veterinary parasite surveillance platform that aggregates clinic case records to monitor protozoan disease trends, treatment uptake, and outbreak signals across Bangladesh."
+    ],
+    "saas_ideas": [
+      "District-level veterinary parasite surveillance platform that aggregates clinic case records to monitor protozoan disease trends, treatment uptake, and outbreak signals across Bangladesh."
+    ],
+    "processed_at": "2026-06-06T14:33:26.486889+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2755151886",
+    "title": "SEROPREVALENCE OF TOXOPLASMOSIS IN WOMEN IN MYMENSINGH AND RANGPUR IN BANGLADESH: A HOSPITAL SURVEY",
+    "year": 2017,
+    "journal": "Bangladesh Journal of Veterinary Medicine",
+    "doi": "https://doi.org/10.3329/bjvm.v15i1.34060",
+    "citations": 6,
+    "authors": [
+      "U. H. Margia",
+      "Nahmina Begum",
+      "Md. Shahadat Hossain",
+      "Anita Rani Dey",
+      "Mohammad Zahangir Alam"
+    ],
+    "keywords": [
+      "Seroprevalence",
+      "Toxoplasmosis",
+      "Abortion",
+      "Toxoplasma gondii",
+      "Obstetrics",
+      "Medicine",
+      "Pregnancy",
+      "Antibody",
+      "Immunology",
+      "Biology",
+      "Serology"
+    ],
+    "summary": "This hospital-based serological survey assessed exposure to Toxoplasma gondii among women aged 15-45 years in Mymensingh and Rangpur, Bangladesh, with emphasis on pregnancy-related risk. Among 87 women tested, 25.3% were seropositive for anti-T. gondii IgG/IgM antibodies, seroprevalence was higher in women aged 31-45 years, and pregnancy status was significantly associated with antibody positivity, supporting routine screening for pregnant women.",
+    "methodology": "Cross-sectional hospital survey using convenience sampling of 87 women aged 15-45 years from two Bangladeshi locations, Mymensingh and Rangpur. Blood samples were collected and tested serologically for Toxoplasma gondii IgG and IgM antibodies, most likely using a standard immunodiagnostic assay such as latex agglutination or ELISA as commonly used in hospital serosurveys. Demographic and reproductive variables, including age and pregnancy status, were compared with serostatus to identify associated risk factors.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Seroprevalence estimation",
+        "Frequency and percentage distributions",
+        "Cross-tabulation of serostatus by age group and pregnancy status",
+        "Chi-square test of association",
+        "Fisher's exact test as a likely alternative for small cell counts",
+        "p-value based hypothesis testing"
+      ],
+      "software_tools": [
+        "SPSS",
+        "Microsoft Excel",
+        "R"
+      ],
+      "r_packages": [
+        "epiR",
+        "stats",
+        "dplyr",
+        "ggplot2",
+        "janitor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported",
+        "Logistic regression risk prediction could be applied in follow-up studies",
+        "Clinical risk stratification models could be developed from larger maternal screening datasets"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing used"
+      ],
+      "other_tech": [
+        "Serological antibody testing for T. gondii IgG and IgM",
+        "Hospital laboratory immunoassay workflow",
+        "Maternal infection screening"
+      ]
+    },
+    "findings": [
+      "Overall Toxoplasma gondii seroprevalence among the 87 surveyed women was 25.3%, while 74.7% were seronegative.",
+      "Women aged 31-45 years showed higher seroprevalence than younger age groups, suggesting cumulative exposure with age.",
+      "Pregnancy status was significantly associated with T. gondii antibody positivity (p<0.05), indicating pregnant women in this setting may be at elevated risk and should be prioritized for screening."
+    ],
+    "research_gaps": [
+      "The sample size was small and hospital-based, limiting representativeness for the wider female population of Bangladesh.",
+      "The abstract does not specify the exact diagnostic assay, nor does it separate acute infection from past exposure clearly despite measuring both IgG and IgM.",
+      "Risk-factor analysis appears limited; major exposure pathways such as cat contact, undercooked meat intake, water source, soil exposure, and socioeconomic variables were not quantified in the abstract."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a low-cost rapid Toxoplasma IgG/IgM screening kit tailored for antenatal clinics in Bangladesh, enabling routine first-visit pregnancy screening and referral.",
+        "target_customers": "District hospitals, maternal health clinics, private diagnostic centers, NGO-run antenatal programs in Bangladesh",
+        "revenue_model": "Per-test kit sales to clinics and distributors; bulk procurement contracts with public health programs and NGOs",
+        "tech_stack_needed": "Lateral flow immunoassay development, recombinant antigen sourcing, quality control system, cold-chain-light packaging, regulatory validation, local distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Create an antenatal infection screening dashboard that tracks toxoplasmosis test uptake, seropositivity, pregnancy risk flags, and referral pathways across hospitals.",
+        "target_customers": "Hospital networks, diagnostic labs, maternal health NGOs, public health directorates",
+        "revenue_model": "Annual SaaS subscription, implementation fees, analytics add-ons, institutional licensing",
+        "tech_stack_needed": "Cloud database, web dashboard, patient registry integration, analytics engine, role-based access control, reporting tools, API connections to labs",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer continuing medical education and lab training on toxoplasmosis screening, counseling, and pregnancy risk management for obstetric and diagnostic staff.",
+        "target_customers": "Obstetricians, gynecologists, medical technologists, nursing institutes, hospital administrators",
+        "revenue_model": "Per-trainee fees, institutional training contracts, certification programs, donor-funded workshops",
+        "tech_stack_needed": "Curriculum content, e-learning platform, case-based modules, lab SOPs, assessment and certification tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide maternal infection surveillance and screening program design services to hospitals and NGOs seeking to add toxoplasmosis into antenatal care packages.",
+        "target_customers": "NGOs, Ministry-linked health projects, donor-funded maternal health programs, large private hospitals",
+        "revenue_model": "Consulting retainers, project-based fees, monitoring and evaluation contracts",
+        "tech_stack_needed": "Epidemiological expertise, SOP development, data collection templates, prevalence modeling, procurement advisory",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public and private antenatal care providers serving pregnant women in district and divisional cities of Bangladesh",
+      "Diagnostic laboratories seeking to expand women’s reproductive health test menus with affordable infectious disease screening",
+      "Maternal and child health NGOs and donor programs focused on reducing preventable pregnancy complications and adverse birth outcomes"
+    ],
+    "funding_opportunities": [
+      "Grand Challenges Bangladesh or related maternal-newborn health innovation calls supported by BRAC, Gates Foundation, or allied partners",
+      "World Health Organization and UNICEF maternal, newborn, and reproductive health implementation grants in Bangladesh",
+      "Bangladesh Medical Research Council research and public health screening program support"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the seroprevalence evidence into a validated, low-cost antenatal Toxoplasma IgG/IgM screening package for hospitals, starting with pilot deployment in Mymensingh and Rangpur clinics. Pairing the test with simple digital reporting and pregnancy risk counseling would create an immediately purchasable maternal health service line.",
+    "bangladesh_context": "In Bangladesh, routine antenatal screening is growing but still cost-sensitive, creating a strong market for low-cost maternal infection diagnostics and hospital-based screening workflows. While this study is not fisheries-focused, it is highly relevant to Bangladesh’s zoonotic disease burden, women’s health policy, and diagnostic market expansion in district-level care.",
+    "business_ideas": [
+      "Develop a low-cost rapid Toxoplasma IgG/IgM screening kit tailored for antenatal clinics in Bangladesh, enabling routine first-visit pregnancy screening and referral.",
+      "Create an antenatal infection screening dashboard that tracks toxoplasmosis test uptake, seropositivity, pregnancy risk flags, and referral pathways across hospitals.",
+      "Offer continuing medical education and lab training on toxoplasmosis screening, counseling, and pregnancy risk management for obstetric and diagnostic staff.",
+      "Provide maternal infection surveillance and screening program design services to hospitals and NGOs seeking to add toxoplasmosis into antenatal care packages."
+    ],
+    "saas_ideas": [
+      "Create an antenatal infection screening dashboard that tracks toxoplasmosis test uptake, seropositivity, pregnancy risk flags, and referral pathways across hospitals."
+    ],
+    "processed_at": "2026-06-06T14:34:01.514777+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2967561759",
+    "title": "Serodiagnosis of Toxoplasmosis using Lateral Flow Chromatographic Immunoassay among Animals and Humans in Sunsari District of Nepal",
+    "year": 2018,
+    "journal": "Nepalese Veterinary Journal",
+    "doi": "https://doi.org/10.3126/nvj.v35i0.25247",
+    "citations": 4,
+    "authors": [
+      "Ramesh Prasad Sah",
+      "Md Hasanuzzaman Talukder",
+      "A. K. M. Anisur Rahman"
+    ],
+    "keywords": [
+      "Seroprevalence",
+      "Toxoplasmosis",
+      "Toxoplasma gondii",
+      "Zoonosis",
+      "Veterinary medicine",
+      "Abortion",
+      "CATS",
+      "Serology",
+      "Medicine",
+      "Parasitic disease",
+      "Pregnancy",
+      "Biology",
+      "Obstetrics",
+      "Antibody",
+      "Immunology",
+      "Disease",
+      "Internal medicine"
+    ],
+    "summary": "This study assessed exposure to Toxoplasma gondii in sheep, cattle, cats, and humans in Sunsari District, Nepal using a rapid lateral-flow serology test and basic risk-factor profiling. It found notable seroprevalence across all species, especially cats, and identified strong associations in humans between seropositivity and abortion history, older age, female sex, and occupations with animal or meat exposure.",
+    "methodology": "Cross-sectional field serosurvey conducted in Inaruwa and surrounding areas of Sunsari District, Nepal. Researchers collected 336 blood samples from multiple host species (50 sheep, 92 cattle, 44 cats, 150 humans) and tested them immediately using a lateral flow chromatographic immunoassay (Toxo IgG/IgM Combo Rapid Test) for anti-Toxoplasma antibodies. Demographic and exposure variables including age, sex, pregnancy status, occupation, abortion history, and cat association were recorded, and species-specific and human risk-factor associations were analyzed statistically.",
+    "statistical_analysis": {
+      "methods": [
+        "Cross-sectional seroprevalence estimation",
+        "Descriptive statistics",
+        "Proportion/percentage calculation",
+        "95% confidence interval estimation for prevalence",
+        "Odds ratio estimation",
+        "Univariate risk-factor association analysis",
+        "Hypothesis testing for association using p-values",
+        "Likely chi-square test or Fisher's exact test for categorical variables",
+        "Stratified analysis by species, age group, sex, pregnancy status, and occupation"
+      ],
+      "software_tools": [
+        "R 3.2.2",
+        "Spreadsheet-based data entry software such as Microsoft Excel"
+      ],
+      "r_packages": [
+        "epitools",
+        "epiR",
+        "stats",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML technique reported in the study",
+        "Applicable future techniques: logistic regression risk scoring",
+        "Random forest for zoonotic risk prediction",
+        "Clustering of high-risk occupational and reproductive groups"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing used in the study",
+        "Potential future use: hotspot mapping of seropositive households and livestock holdings in endemic districts"
+      ],
+      "other_tech": [
+        "Lateral flow chromatographic immunoassay",
+        "Rapid antibody serology test for IgG/IgM",
+        "Field blood sampling across human and animal hosts"
+      ]
+    },
+    "findings": [
+      "Seroprevalence was detected in all tested species: 12.00% in sheep, 8.70% in cattle, 36.36% in cats, and 12.67% in humans, indicating active zoonotic circulation in the study area.",
+      "Cats showed the highest seroprevalence, supporting their role as the definitive host and likely environmental contamination source for livestock and humans.",
+      "In humans, seropositivity was strongly associated with abortion history (58.33%, OR 15.4, P=0.0001), and higher prevalence was also observed in the 31-45 year age group and in butchers, farmers, and housewives."
+    ],
+    "research_gaps": [
+      "The study relied on a rapid antibody test only; no confirmatory ELISA, MAT, PCR, or parasite genotyping was performed to distinguish active, recent, and past infection with high confidence.",
+      "The sample size was modest and geographically limited to one district, reducing statistical power and limiting generalizability across Nepal or South Asia.",
+      "Risk-factor analysis appears largely univariate, with no clear multivariable adjustment for confounders such as diet, water source, sanitation, animal husbandry system, and pregnancy-related clinical history."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop and locally distribute an affordable multiplex lateral-flow toxoplasmosis screening kit for veterinary clinics, slaughter points, antenatal care centers, and community health camps in South Asia.",
+        "target_customers": "Veterinary hospitals, livestock extension services, district public health laboratories, maternal health clinics, NGOs running zoonosis programs in Nepal and Bangladesh",
+        "revenue_model": "Per-test kit sales through distributors and institutional procurement contracts",
+        "tech_stack_needed": "Lateral flow strip manufacturing, recombinant Toxoplasma antigen production, QC systems, cold-chain-light packaging, reader-optional digital result capture",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a zoonotic serosurveillance dashboard that aggregates rapid-test results from humans, cats, cattle, and small ruminants to identify reproductive-loss and food-safety hotspots.",
+        "target_customers": "Ministries of livestock and health, One Health programs, donor-funded surveillance projects, veterinary universities",
+        "revenue_model": "Annual subscription, setup fees, and analytics/reporting contracts",
+        "tech_stack_needed": "Cloud database, mobile data collection app, dashboard analytics, role-based access control, basic geospatial visualization, API integration for lab reporting",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer One Health toxoplasmosis risk-audit and prevention consulting for farms, slaughterhouses, and maternal health programs, combining testing, training, and workflow redesign.",
+        "target_customers": "Commercial dairy farms, sheep/goat farms, municipal slaughter facilities, public hospitals, NGO reproductive health programs",
+        "revenue_model": "Project fees, retainer-based biosurveillance contracts, and paid training packages",
+        "tech_stack_needed": "Standardized field protocols, training materials, data capture tools, rapid tests, epidemiological reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "Create a field app for veterinarians and community health workers to record serology results, reproductive history, cat exposure, and generate household or farm-level toxoplasmosis risk scores.",
+        "target_customers": "Government livestock officers, private veterinarians, BRAC-style community health networks, research projects",
+        "revenue_model": "Per-user subscription, white-label licensing, and donor-funded deployments",
+        "tech_stack_needed": "Android app, offline-first forms, sync server, rule-based risk engine, multilingual interface, dashboard backend",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "District-level veterinary hospitals and livestock disease diagnostic centers serving cattle, sheep, goats, and companion animals",
+      "Maternal and reproductive health clinics screening pregnant women or women with abortion history in peri-urban and rural South Asia",
+      "Government and donor-funded One Health surveillance programs monitoring zoonotic disease at the human-animal interface"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation - maternal, newborn, and infectious disease diagnostics programs relevant to low-cost point-of-care screening",
+      "Grand Challenges Canada - global health innovations for affordable diagnostics and maternal health risk reduction in LMICs",
+      "USAID One Health and emerging zoonoses programs in South Asia, including digital surveillance and workforce strengthening grants"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study's demonstrated utility of rapid serology into a validated, low-cost regional toxoplasmosis screening kit bundled with a digital reporting platform for veterinary and antenatal settings. Initial commercialization can target district hospitals and livestock services where abortion surveillance and zoonosis screening already create a clear testing need.",
+    "bangladesh_context": "Although focused on Nepal, the findings are highly relevant to Bangladesh because mixed human-livestock-cat interfaces, backyard animal rearing, and reproductive losses also occur widely there. For Bangladesh, the strongest near-term opportunity is a One Health screening and surveillance product for livestock, slaughter exposure groups, and maternal health programs rather than fisheries specifically, though fish markets with cat presence may still be relevant as urban zoonotic exposure nodes.",
+    "business_ideas": [
+      "Develop and locally distribute an affordable multiplex lateral-flow toxoplasmosis screening kit for veterinary clinics, slaughter points, antenatal care centers, and community health camps in South Asia.",
+      "Build a zoonotic serosurveillance dashboard that aggregates rapid-test results from humans, cats, cattle, and small ruminants to identify reproductive-loss and food-safety hotspots.",
+      "Offer One Health toxoplasmosis risk-audit and prevention consulting for farms, slaughterhouses, and maternal health programs, combining testing, training, and workflow redesign.",
+      "Create a field app for veterinarians and community health workers to record serology results, reproductive history, cat exposure, and generate household or farm-level toxoplasmosis risk scores."
+    ],
+    "saas_ideas": [
+      "Build a zoonotic serosurveillance dashboard that aggregates rapid-test results from humans, cats, cattle, and small ruminants to identify reproductive-loss and food-safety hotspots."
+    ],
+    "processed_at": "2026-06-06T14:34:41.659950+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7123664504",
+    "title": "Genotype distribution and risk factors of Toxoplasma gondii infection in animals of Trishal, Bangladesh",
+    "year": 2026,
+    "journal": "PLoS ONE",
+    "doi": "https://doi.org/10.1371/journal.pone.0340911",
+    "citations": 1,
+    "authors": [
+      "Pijush Kumar Biswas",
+      "Dipesh Aryal",
+      "Al Nur Tarak",
+      "Anisuzzaman",
+      "Md. Shahiduzzaman"
+    ],
+    "keywords": [
+      "Genotyping",
+      "Genotype",
+      "Toxoplasma gondii",
+      "Feces",
+      "Nested polymerase chain reaction",
+      "Toxoplasmosis",
+      "Allele"
+    ],
+    "summary": "This study generated the first multilocus genotype data for Toxoplasma gondii from animals in Bangladesh and assessed farm-level risk factors for infection in Trishal, Mymensingh. Using nested PCR and PCR-RFLP on samples from livestock, companion animals, poultry, and rodents, the researchers found a 21.76% overall infection rate, detected diverse genotypes including Type I and mixed strains with zoonotic significance, and identified pond/river water use as the only statistically significant risk factor.",
+    "methodology": "The research used a cross-sectional field epidemiology and molecular diagnostics design conducted from June 2020 to December 2023 in Trishal Upazila, Mymensingh district. A total of 170 biological samples were collected from multiple animal hosts including cattle, goats, sheep, cats, dogs, chickens, and rodents. Samples were screened for T. gondii using nested PCR targeting the B1 gene, and PCR-positive samples were further characterized by multilocus nested PCR-restriction fragment length polymorphism across ten genetic markers to determine genotype and mixed allelic patterns. Risk factor information at farm or owner level was collected through survey-based exposure assessment and analyzed to estimate associations between management, hygiene, water source, rodent control, carcass disposal, slaughter practices, and infection status.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence estimation",
+        "Proportion/percentage calculation by host species and sample type",
+        "Multivariable or binary logistic regression for risk factor analysis",
+        "Odds ratio estimation",
+        "p-value based hypothesis testing",
+        "Likely confidence interval estimation for odds ratios",
+        "Genotype classification using multilocus PCR-RFLP allele patterns",
+        "Comparative frequency analysis of genotype distribution across host species"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "Microsoft Excel",
+        "Gel documentation/image analysis software for PCR-RFLP band scoring"
+      ],
+      "r_packages": [
+        "stats",
+        "epiR",
+        "dplyr",
+        "ggplot2",
+        "broom",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML explicitly reported",
+        "Potential future use of random forest for farm-level risk prediction",
+        "Potential clustering of multilocus genotype profiles"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing explicitly reported",
+        "Potential farm-level spatial risk mapping using QGIS or ArcGIS in follow-on work"
+      ],
+      "other_tech": [
+        "Nested polymerase chain reaction (nested PCR)",
+        "B1 gene amplification",
+        "Multilocus nested PCR-RFLP genotyping",
+        "Restriction fragment length polymorphism allele scoring",
+        "Field sample collection from multiple animal species",
+        "Questionnaire-based epidemiological risk assessment"
+      ]
+    },
+    "findings": [
+      "T. gondii infection was detected in 21.76% of sampled animals (37/170), with the highest prevalence in cyst samples from slaughtered cattle (42.9%) and cat feces (33.3%).",
+      "Genotyping showed host-associated diversity: cattle, cats, dogs, and rodents were dominated by Type I and mixed I/II or I/III genotypes, whereas goats and sheep mainly carried Type II or III, and chickens showed a mixed II/III profile with Type I alleles at the C22-8 locus.",
+      "Animals drinking pond or river water had more than threefold higher odds of T. gondii infection than those using tube-well water (p = 0.038), while poor carcass disposal, weak rodent control, backyard farming, and unhygienic slaughter practices were positive but statistically non-significant risk factors."
+    ],
+    "research_gaps": [
+      "The study is geographically limited to one upazila and includes only 170 samples, reducing power to generalize genotype distribution and risk factors across Bangladesh.",
+      "The abstract does not indicate sequencing-based confirmation, virulence phenotyping, or whole-genome resolution, so mixed infections and atypical strains may be incompletely characterized by PCR-RFLP alone.",
+      "Risk factor analysis was conducted at farm or owner level without clear longitudinal follow-up, environmental sampling, or human exposure linkage, limiting causal inference and One Health transmission mapping."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A locally manufactured veterinary Toxoplasma nested PCR/qPCR screening kit bundled with genotype marker panels for livestock, cats, and poultry, enabling slaughterhouse screening, breeding-farm surveillance, and veterinary diagnostic services in Bangladesh.",
+        "target_customers": "Veterinary diagnostic labs, university labs, commercial dairy and goat farms, poultry integrators, slaughterhouses, and government animal health agencies in Bangladesh",
+        "revenue_model": "Per-kit product sales, annual procurement contracts, and premium pricing for genotype add-on panels",
+        "tech_stack_needed": "PCR primer/probe design, lyophilized reagents, positive controls, cold-chain logistics, gel/qPCR workflow validation, laboratory QA/QC protocols",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A farm biosecurity risk scoring platform for zoonotic parasites that digitizes water source, rodent control, slaughter hygiene, and disposal practices to predict T. gondii risk and generate intervention plans for livestock operations.",
+        "target_customers": "Commercial livestock farms, dairy cooperatives, NGO-led rural animal health programs, feed companies with advisory arms, and district livestock offices",
+        "revenue_model": "Subscription licensing, per-farm onboarding fees, and enterprise dashboards for cooperatives or regulators",
+        "tech_stack_needed": "Web dashboard, mobile data collection app, rules-based or ML risk engine, analytics database, multilingual reporting, optional GIS farm mapping",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A One Health surveillance and biosecurity consulting service focused on toxoplasmosis risk audits for slaughterhouses, smallholder clusters, and livestock value chains, with SOP design for water safety and offal disposal.",
+        "target_customers": "Municipal slaughter facilities, livestock processors, NGOs, donor-funded animal health projects, and public health departments",
+        "revenue_model": "Consulting retainers, audit fees, training fees, and implementation support contracts",
+        "tech_stack_needed": "Field audit protocols, laboratory partner network, digital checklist tools, training materials, risk-report templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A targeted farmer and butcher training program on safe water use, carcass/offal disposal, rodent control, and cat management to reduce zoonotic T. gondii transmission in rural production systems.",
+        "target_customers": "Smallholder livestock farmers, slaughter workers, livestock extension officers, dairy cooperatives, and rural development NGOs",
+        "revenue_model": "Per-trainee fees, institutional contracts, donor-funded training packages, and certification fees",
+        "tech_stack_needed": "Curriculum design, mobile microlearning content, printed SOPs, demonstration kits, monitoring and evaluation tools",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and semi-commercial cattle, goat, and sheep farms in Bangladesh seeking disease surveillance and safer market access",
+      "Veterinary universities, private diagnostic laboratories, and government animal health testing centers needing standardized T. gondii detection and genotyping tools",
+      "Slaughterhouses, meat processors, dairy cooperatives, and livestock extension programs responsible for hygiene, carcass disposal, and zoonotic risk reduction"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation One Health and livestock health funding calls relevant to zoonoses in LMICs",
+      "World Organisation for Animal Health (WOAH) and FAO technical cooperation or surveillance-strengthening programs for animal-borne zoonoses",
+      "Bangladesh Agricultural Research Council (BARC), Ministry of Fisheries and Livestock competitive grants, and University Grants Commission Bangladesh research funding"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the study's nested PCR and multilocus genotyping workflow into a validated veterinary diagnostic kit plus farm-risk audit service focused on water-source management and slaughter hygiene. Early customers would be diagnostic labs, district livestock offices, and larger dairy/goat operations that need routine screening and actionable biosecurity guidance.",
+    "bangladesh_context": "For Bangladesh, the findings are highly relevant to mixed smallholder livestock systems where animals commonly access surface water and where informal slaughter and offal disposal practices increase zoonotic risk. The work also supports national One Health surveillance priorities and creates a market opportunity for low-cost veterinary diagnostics and farm biosecurity services that can be delivered through livestock extension networks.",
+    "business_ideas": [
+      "A locally manufactured veterinary Toxoplasma nested PCR/qPCR screening kit bundled with genotype marker panels for livestock, cats, and poultry, enabling slaughterhouse screening, breeding-farm surveillance, and veterinary diagnostic services in Bangladesh.",
+      "A farm biosecurity risk scoring platform for zoonotic parasites that digitizes water source, rodent control, slaughter hygiene, and disposal practices to predict T. gondii risk and generate intervention plans for livestock operations.",
+      "A One Health surveillance and biosecurity consulting service focused on toxoplasmosis risk audits for slaughterhouses, smallholder clusters, and livestock value chains, with SOP design for water safety and offal disposal.",
+      "A targeted farmer and butcher training program on safe water use, carcass/offal disposal, rodent control, and cat management to reduce zoonotic T. gondii transmission in rural production systems."
+    ],
+    "saas_ideas": [
+      "A farm biosecurity risk scoring platform for zoonotic parasites that digitizes water source, rodent control, slaughter hygiene, and disposal practices to predict T. gondii risk and generate intervention plans for livestock operations."
+    ],
+    "processed_at": "2026-06-06T14:35:22.135039+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2148758049",
+    "title": "Serological diagnosis of Toxoplasma gondii infection in women associated with gyneco-obstetric problems.",
+    "year": 1993,
+    "journal": "PubMed",
+    "doi": null,
+    "citations": 11,
+    "authors": [
+      "Muhammad Abdus Samad",
+      "Nasima Begum",
+      "Shamsunahar",
+      "Muzahed Uddin Ahmed"
+    ],
+    "keywords": [
+      "Medicine",
+      "Toxoplasma gondii",
+      "Abortion",
+      "Obstetrics",
+      "Toxoplasmosis",
+      "Titer",
+      "Serology",
+      "Latex fixation test",
+      "Pregnancy",
+      "Virology",
+      "Immunology",
+      "Antibody",
+      "Biology"
+    ],
+    "summary": "This hospital-based serological study evaluated whether Toxoplasma gondii infection was associated with gyneco-obstetric problems among 302 women treated at Mymensingh Medical College in Bangladesh. Using a latex agglutination assay, the authors found an overall seroprevalence of 15.89% and observed positive T. gondii titers among women with abortion, stillbirth, dystocia, and even normal live births, supporting the conclusion that toxoplasmosis is an important maternal-fetal health concern in Bangladesh.",
+    "methodology": "Observational cross-sectional sero-epidemiological study conducted in a clinical hospital setting. Blood samples from 302 Bangladeshi women receiving treatment for gyneco-obstetric problems between January and June 1991 were tested for anti-Toxoplasma gondii antibodies using a latex agglutination test (Toxoreagent). The study stratified seropositivity by antibody titer levels and age group, and compared frequencies of positive serology across obstetric outcomes including abortion, stillbirth, dystocia, perinatal death, and normal live birth.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Seroprevalence estimation",
+        "Frequency distribution of antibody titers",
+        "Age-group comparison of proportions",
+        "Hypothesis testing for difference in proportions using p-value threshold",
+        "Likely chi-square test or two-proportion test for age-group seropositivity comparison",
+        "Cross-tabulation of serostatus versus obstetric outcomes",
+        "Percentage-based risk attribution/association reporting"
+      ],
+      "software_tools": [
+        "Manual tabulation",
+        "Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "dplyr",
+        "epiR",
+        "stats",
+        "ggplot2",
+        "janitor"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None used in the paper",
+        "Potential future use: logistic regression risk prediction",
+        "Potential future use: classification models for maternal toxoplasmosis screening prioritization"
+      ],
+      "gis_remote_sensing": [
+        "None"
+      ],
+      "other_tech": [
+        "Latex agglutination serological assay (Toxoreagent)",
+        "Antibody titer dilution testing"
+      ]
+    },
+    "findings": [
+      "Overall T. gondii seroprevalence among the 302 women was 15.89%, indicating meaningful exposure in this clinical population.",
+      "Seropositive reactions were distributed across titers from 1:32 to 1:1024, with the largest share at 1:64 and substantial numbers at 1:256 and 1:1024, suggesting heterogeneous antibody response intensity.",
+      "Women with abortion, stillbirth, and dystocia showed T. gondii seropositivity, and the authors concluded that toxoplasmosis contributes to adverse pregnancy outcomes in Bangladeshi women."
+    ],
+    "research_gaps": [
+      "The study used a single serological method and did not confirm active or recent infection with more specific assays such as ELISA IgM/IgG, IgG avidity testing, or PCR.",
+      "Because the design was cross-sectional and hospital-based, it cannot establish causality or estimate community-level risk, and may be affected by referral bias.",
+      "No multivariable analysis was reported to control for confounders such as cat exposure, dietary habits, socioeconomic status, gestational age, or other infectious causes of adverse pregnancy outcomes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost maternal toxoplasmosis screening kit for antenatal clinics in Bangladesh combining rapid serology with referral guidance for confirmatory testing and obstetric risk management.",
+        "target_customers": "District hospitals, private maternity clinics, NGO maternal health programs, and diagnostic laboratories in Bangladesh",
+        "revenue_model": "Per-test kit sales bundled with control reagents and training fees",
+        "tech_stack_needed": "Lateral flow or latex agglutination assay manufacturing, quality control reagents, simple reader or visual interpretation guide, supply-chain distribution, clinic training materials",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A maternal infection surveillance platform that tracks toxoplasmosis test results, pregnancy outcomes, and clinic-level trends to support obstetric decision-making and public health monitoring.",
+        "target_customers": "Hospital networks, public health directorates, maternal health NGOs, and diagnostic chains",
+        "revenue_model": "Annual subscription, implementation fees, and analytics dashboards for health systems",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile data entry, interoperability with lab systems, analytics engine, role-based access controls",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Clinical training and certification program for obstetricians, gynecologists, lab technologists, and midwives on toxoplasmosis screening, interpretation of titers, counseling, and pregnancy risk reduction.",
+        "target_customers": "Medical colleges, nursing institutes, hospital HR departments, and development partners in reproductive health",
+        "revenue_model": "Course fees, institutional licensing, and donor-supported training contracts",
+        "tech_stack_needed": "Curriculum content, e-learning platform, case simulation modules, certification workflow, printed SOPs",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A reproductive infection risk assessment and lab quality consulting service helping hospitals implement standardized toxoplasmosis screening protocols and evaluate cost-effectiveness.",
+        "target_customers": "Mid- to large-sized hospitals, diagnostic centers, and maternal-fetal medicine units in South Asia",
+        "revenue_model": "Consulting retainers, audit fees, protocol implementation projects, and accreditation support services",
+        "tech_stack_needed": "Clinical SOP templates, audit tools, data analysis workflows, staff training modules, QA/QC frameworks",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Antenatal care clinics and maternity hospitals managing women with recurrent miscarriage, stillbirth, or high-risk pregnancies",
+      "Diagnostic laboratories seeking affordable serology offerings for TORCH and maternal infection panels",
+      "Public health agencies and NGOs focused on maternal-newborn health surveillance and prevention in Bangladesh"
+    ],
+    "funding_opportunities": [
+      "World Health Organization maternal and newborn health implementation grants",
+      "Grand Challenges Canada programs for low-cost maternal and neonatal diagnostics",
+      "Bill & Melinda Gates Foundation funding for maternal, newborn, and child health diagnostics in LMICs"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the demonstrated clinical relevance of T. gondii seropositivity in obstetric patients into a locally validated, low-cost antenatal screening kit paired with standardized clinical interpretation guidelines. Pilot deployment in Bangladeshi maternity hospitals could generate outcome and cost-effectiveness data, enabling scale-up through hospital procurement and NGO maternal health programs.",
+    "bangladesh_context": "This study is directly relevant to Bangladesh because maternal screening for preventable infectious causes of miscarriage and stillbirth remains uneven, creating an opportunity for affordable diagnostics and standardized antenatal protocols. While not fisheries-related, Bangladesh's dense population, mixed human-animal living environments, and expanding private diagnostic market make maternal toxoplasmosis screening a practical public health and commercial opportunity.",
+    "business_ideas": [
+      "A low-cost maternal toxoplasmosis screening kit for antenatal clinics in Bangladesh combining rapid serology with referral guidance for confirmatory testing and obstetric risk management.",
+      "A maternal infection surveillance platform that tracks toxoplasmosis test results, pregnancy outcomes, and clinic-level trends to support obstetric decision-making and public health monitoring.",
+      "Clinical training and certification program for obstetricians, gynecologists, lab technologists, and midwives on toxoplasmosis screening, interpretation of titers, counseling, and pregnancy risk reduction.",
+      "A reproductive infection risk assessment and lab quality consulting service helping hospitals implement standardized toxoplasmosis screening protocols and evaluate cost-effectiveness."
+    ],
+    "saas_ideas": [
+      "A maternal infection surveillance platform that tracks toxoplasmosis test results, pregnancy outcomes, and clinic-level trends to support obstetric decision-making and public health monitoring."
+    ],
+    "processed_at": "2026-06-06T14:35:56.674894+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3006682903",
+    "title": "Toxoplasmosis in Cats and Its Zoonotic Potential in and Around Bangladesh Agricultural University Campus",
+    "year": 2019,
+    "journal": "Nepalese Veterinary Journal",
+    "doi": "https://doi.org/10.3126/nvj.v36i0.27751",
+    "citations": 4,
+    "authors": [
+      "Ramesh Prasad Sah",
+      "Md Hasanuzzaman Talukder",
+      "A. K. M. Anisur Rahman",
+      "Md Baktear Hossain"
+    ],
+    "keywords": [
+      "Toxoplasma gondii",
+      "Toxoplasmosis",
+      "Veterinary medicine",
+      "Livestock",
+      "Parasitology",
+      "Biology",
+      "Feces",
+      "CATS",
+      "Population",
+      "Transmission (telecommunications)",
+      "Parasitic disease",
+      "Environmental health",
+      "Disease",
+      "Ecology",
+      "Virology",
+      "Zoology",
+      "Medicine",
+      "Immunology"
+    ],
+    "summary": "This study assessed whether domestic and free-roaming cats around Bangladesh Agricultural University are shedding Toxoplasma gondii oocysts and whether nearby water sources are contaminated, in order to evaluate zoonotic risk to humans and livestock. From 254 cat fecal samples and 390 water samples collected over 2014-2016, the researchers found an overall positivity of 4.03%, with 5.5% in cat feces and 3.08% in water; adult cats, summer season, and drain water showed higher contamination, indicating active environmental transmission risk.",
+    "methodology": "Observational cross-sectional field epidemiology study conducted from September 2014 to August 2016 in and around Bangladesh Agricultural University campus, including farm and residential areas. Researchers collected 254 cat fecal samples and 390 environmental water samples, then examined them in the Department of Parasitology laboratory for T. gondii oocysts using parasitological microscopy-based detection methods. The design included subgroup comparison by cat age class, season, and water source type to identify associated risk patterns relevant to human and livestock exposure.",
+    "statistical_analysis": {
+      "methods": [
+        "Prevalence estimation",
+        "Proportion/percentage calculation",
+        "Stratified subgroup comparison by sample type",
+        "Age-wise prevalence comparison",
+        "Season-wise prevalence comparison",
+        "Water-source-wise positivity comparison",
+        "Descriptive epidemiological analysis",
+        "Likely contingency table analysis for categorical variables",
+        "Likely chi-square test or Fisher's exact test for prevalence differences"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "epiR",
+        "dplyr",
+        "ggplot2",
+        "stats",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported in the study",
+        "Applicable: risk prediction model for environmental contamination hotspots",
+        "Applicable: random forest classification using season, cat density, and water source variables",
+        "Applicable: anomaly detection for outbreak-prone locations"
+      ],
+      "gis_remote_sensing": [
+        "No GIS/remote sensing reported",
+        "Applicable: campus-scale contamination hotspot mapping",
+        "Applicable: QGIS or ArcGIS for drain and water-point risk zoning"
+      ],
+      "other_tech": [
+        "Parasitological microscopy for oocyst detection",
+        "Field sample collection from cat feces and environmental water",
+        "Applicable but not used: PCR/qPCR confirmation for T. gondii",
+        "Applicable but not used: immunodiagnostic or molecular typing assays"
+      ]
+    },
+    "findings": [
+      "T. gondii was detected in both cat feces and environmental water around BAU, with overall prevalence of 4.03% (26/644), showing that cats are actively contaminating the local environment.",
+      "Cat fecal positivity was 5.5% (14/254), while water positivity was 3.08% (12/390), indicating that environmental dissemination beyond the host is already occurring through shared water sources.",
+      "Higher prevalence was observed in adult cats (6.7% vs 3.8% in young cats), during summer (6.7% in cat feces), and in drain water (6.67%), suggesting seasonal and source-specific risk factors for human and livestock exposure."
+    ],
+    "research_gaps": [
+      "The study appears to rely on microscopy-based oocyst detection without molecular confirmation, so species-level confirmation and false-positive/false-negative uncertainty remain unresolved.",
+      "Risk factor analysis was limited; there is no multivariable assessment linking cat management, density, feeding habits, sanitation, or spatial proximity to farms and households with contamination risk.",
+      "No direct linkage was established between environmental contamination and infection in livestock or humans, limiting translation from environmental prevalence to quantified economic or clinical burden."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field-to-lab Toxoplasma environmental screening kit for veterinary universities, dairy farms, goat/sheep farms, and municipal water testing units in Bangladesh, combining sample concentration consumables with confirmatory PCR service.",
+        "target_customers": "Veterinary diagnostic labs, livestock farms, university farms, municipal/public health laboratories, and NGOs working on zoonoses and water safety in Bangladesh",
+        "revenue_model": "Sale of test kits plus per-sample confirmatory testing fee and annual institutional supply contracts",
+        "tech_stack_needed": "Sample collection kit, filtration/concentration consumables, microscopy workflow, optional qPCR assay, simple reporting dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A zoonotic risk monitoring platform for campuses, farms, and peri-urban livestock zones that maps cat activity, water-source contamination, and seasonal risk to guide sanitation and animal management interventions.",
+        "target_customers": "Agricultural universities, large livestock farms, poultry and dairy integrators, local government veterinary services, and One Health surveillance programs",
+        "revenue_model": "Annual subscription, setup fee for site digitization, and premium analytics/reporting services",
+        "tech_stack_needed": "Web dashboard, mobile data collection app, GIS mapping, database, risk scoring engine, notification system",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A biosecurity and zoonosis prevention training package focused on cat feces management, safe water handling, and meat/vegetable hygiene for farms, campus residences, and veterinary extension networks.",
+        "target_customers": "Livestock producers, farm managers, university residential administrators, veterinary extension officers, and development NGOs",
+        "revenue_model": "Per-training fee, institutional contracts, certification fees, and bundled advisory retainers",
+        "tech_stack_needed": "Training curriculum, multilingual print/digital content, LMS or mobile microlearning app, risk communication materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Environmental zoonosis audit service for livestock farms and educational campuses to identify T. gondii contamination pathways and recommend drainage, waste, cat-control, and water-safety interventions.",
+        "target_customers": "Commercial dairy farms, goat and sheep farms, agricultural universities, municipalities, and hospital or school campuses with stray-cat issues",
+        "revenue_model": "Site assessment fees, recurring monitoring contracts, and implementation advisory charges",
+        "tech_stack_needed": "Sampling protocols, audit checklist, GIS site plans, lab partnerships, reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial dairy, goat, and sheep farms in Bangladesh vulnerable to reproductive losses from toxoplasmosis and water/feed contamination",
+      "University campuses, veterinary teaching hospitals, and institutional farms managing stray and domestic cat populations near food and water systems",
+      "Public health, municipal water, and veterinary diagnostic laboratories seeking zoonotic surveillance tools and contamination screening services"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Ministry of Science and Technology special allocation for zoonotic disease and public health research",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary service strengthening programs relevant to zoonoses surveillance",
+      "The International Development Research Centre (IDRC) One Health and climate-health related grant programs in South Asia"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert this prevalence study into a standardized environmental toxoplasmosis surveillance package: sample collection consumables, lab detection workflow, and a reporting dashboard for farms and campuses. Pilot deployment at BAU and nearby livestock operations could generate validation data, reference ranges, and paying institutional customers before scaling to district veterinary labs.",
+    "bangladesh_context": "In Bangladesh, close contact among stray cats, livestock, open drains, and shared water sources creates a practical One Health market for toxoplasmosis surveillance and farm biosecurity services. The findings are relevant to mixed crop-livestock systems and peri-urban food safety, where low-cost diagnostics and training could reduce livestock losses and human exposure from contaminated water, vegetables, and undercooked meat.",
+    "business_ideas": [
+      "A low-cost field-to-lab Toxoplasma environmental screening kit for veterinary universities, dairy farms, goat/sheep farms, and municipal water testing units in Bangladesh, combining sample concentration consumables with confirmatory PCR service.",
+      "A zoonotic risk monitoring platform for campuses, farms, and peri-urban livestock zones that maps cat activity, water-source contamination, and seasonal risk to guide sanitation and animal management interventions.",
+      "A biosecurity and zoonosis prevention training package focused on cat feces management, safe water handling, and meat/vegetable hygiene for farms, campus residences, and veterinary extension networks.",
+      "Environmental zoonosis audit service for livestock farms and educational campuses to identify T. gondii contamination pathways and recommend drainage, waste, cat-control, and water-safety interventions."
+    ],
+    "saas_ideas": [
+      "A zoonotic risk monitoring platform for campuses, farms, and peri-urban livestock zones that maps cat activity, water-source contamination, and seasonal risk to guide sanitation and animal management interventions."
+    ],
+    "processed_at": "2026-06-06T14:36:39.751052+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3081938662",
+    "title": "Seroprevalence of Zoonotic Protozoa Toxoplasma Gondii Infection in Food Animals of Chattogram Division",
+    "year": 2020,
+    "journal": "Research in Agriculture Livestock and Fisheries",
+    "doi": "https://doi.org/10.3329/ralf.v7i2.48868",
+    "citations": 2,
+    "authors": [
+      "Sultana Fizun Nahar",
+      "Ramesh Prasad Saha",
+      "Khan Md Ashfia",
+      "Asish Kumer Debnath",
+      "A. K. M. Anisur Rahman",
+      "Md Hasanuzzaman Talukder"
+    ],
+    "keywords": [
+      "Seroprevalence",
+      "Toxoplasma gondii",
+      "Toxoplasmosis",
+      "Veterinary medicine",
+      "Biology",
+      "Population",
+      "Herd",
+      "Zoonosis",
+      "Serology",
+      "Antibody",
+      "Virology",
+      "Immunology",
+      "Medicine",
+      "Environmental health"
+    ],
+    "summary": "This study measured exposure to Toxoplasma gondii in food animals from the Chattogram division of Bangladesh to assess zoonotic risk in the livestock-meat-milk chain. Using indirect ELISA on animal sera, the authors found an overall seroprevalence of 13.59%, with goats showing the highest positivity (16%) followed by sheep (13.04%) and cattle (11.90%), indicating a meaningful public-health and veterinary concern linked to undercooked meat and raw milk consumption.",
+    "methodology": "Cross-sectional seroepidemiological field survey of livestock in Chattogram division. A total of 220 serum samples were collected from herds of sheep, goats, and cattle, of which 184 sera were tested for anti-Toxoplasma gondii antibodies using a commercial indirect ELISA kit (ID ScreenÂ® indirect ELISA, IDvet, France) following manufacturer instructions. Positivity was defined as S/P greater than 50%, and prevalence was compared across species, age classes, and pregnancy status to identify apparent risk patterns.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Apparent seroprevalence estimation",
+        "Percentage/proportion calculation by species",
+        "Stratified prevalence comparison by age group",
+        "Stratified prevalence comparison by pregnancy status",
+        "Tabulation of seropositivity using ELISA S/P cutoff classification",
+        "Likely confidence interval estimation for prevalence (not stated in abstract but standard for serosurveys)",
+        "Likely chi-square or Fisher's exact test for groupwise prevalence comparison (not stated in abstract but commonly used in such studies)"
+      ],
+      "software_tools": [
+        "Microsoft Excel",
+        "SPSS",
+        "R"
+      ],
+      "r_packages": [
+        "epiR",
+        "binom",
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "tidyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "Risk stratification modeling for herd-level toxoplasmosis surveillance",
+        "Logistic regression-based risk prediction",
+        "Random forest classification for identifying high-risk farms if larger datasets are assembled"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported in the study",
+        "Potential herd-level risk mapping by upazila/district for zoonotic hotspot identification"
+      ],
+      "other_tech": [
+        "Indirect ELISA serology",
+        "Commercial veterinary immunodiagnostic kit",
+        "Serum antibody detection",
+        "Potential follow-on PCR for parasite detection in tissues, milk, or aborted fetuses",
+        "Potential parasite isolation and genotyping in future studies"
+      ]
+    },
+    "findings": [
+      "Overall Toxoplasma gondii seroprevalence in tested food animals was 13.59%, showing that exposure is established in livestock of Chattogram division.",
+      "Goats had the highest seroprevalence (16%), followed by sheep (13.04%) and cattle (11.90%), suggesting small ruminants may be particularly relevant reservoirs in local food systems.",
+      "Higher seroprevalence was observed in older animals and in pregnant sheep, with the highest value reported in sheep older than 5 years (36.36%) and pregnant sheep (19.63%), consistent with cumulative exposure and reproductive relevance."
+    ],
+    "research_gaps": [
+      "The study measured antibodies only, so it does not confirm active infection, tissue cyst burden, parasite viability, or direct transmission risk from meat and milk.",
+      "Sample size was modest and only 184 of 220 collected sera were tested, limiting statistical power and representativeness across districts, herd types, and production systems.",
+      "No molecular confirmation, parasite isolation, genotyping, farm-level risk factor analysis, or linkage to human exposure data was performed, leaving the zoonotic transmission pathway insufficiently characterized."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost livestock toxoplasmosis screening kit and testing service bundle for goats, sheep, and cattle, adapted for district veterinary labs and large farms in Bangladesh.",
+        "target_customers": "District livestock offices, veterinary diagnostic laboratories, commercial goat and sheep farms, dairy cooperatives, slaughterhouse-linked animal health services",
+        "revenue_model": "Per-test kit sales, bulk procurement by government/NGOs, annual supply contracts, fee-for-service testing",
+        "tech_stack_needed": "ELISA or lateral-flow assay development, local reagent manufacturing or import partnership, cold-chain logistics, QC systems, simple reporting software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A herd health surveillance dashboard that tracks serology results, pregnancy status, abortion events, and farm biosecurity indicators to flag farms at elevated zoonotic risk.",
+        "target_customers": "Commercial livestock farms, integrated dairy operators, veterinary hospital networks, livestock development projects, government surveillance units",
+        "revenue_model": "Subscription by farm or district, enterprise licensing, analytics add-ons, implementation fees",
+        "tech_stack_needed": "Cloud database, web dashboard, mobile data collection app, analytics engine, optional GIS mapping, API for lab data upload",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A practical biosecurity and food-safety training package on toxoplasmosis prevention focused on cat access management, feed and water protection, pregnancy management, safe milk handling, and cooking practices.",
+        "target_customers": "Small ruminant farmers, dairy producers, veterinary extension workers, NGOs, livestock cooperatives, abattoir staff",
+        "revenue_model": "Training fees, institutional contracts, donor-funded deployments, certification program charges",
+        "tech_stack_needed": "Curriculum content, translated training materials, mobile learning modules, field demonstration kits, monitoring templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A reproductive-loss investigation service for farms combining serology, abortion case review, farm audit, and prevention planning for toxoplasmosis and other abortifacient pathogens.",
+        "target_customers": "Commercial sheep and goat farms, breeding operations, dairy farms, livestock insurance-linked assessors, veterinary service providers",
+        "revenue_model": "Per-farm consulting fee, retainer contracts, outbreak investigation packages",
+        "tech_stack_needed": "Veterinary epidemiology expertise, diagnostic partnerships, standardized risk-assessment tools, digital reporting platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and semi-commercial goat and sheep farmers in Chattogram and other high-density livestock regions of Bangladesh",
+      "Government veterinary diagnostic laboratories and Department of Livestock Services surveillance units",
+      "Dairy processors, milk collection networks, and food-safety focused agribusinesses concerned with zoonotic contamination risk"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Department of Livestock Services and Ministry of Fisheries and Livestock applied animal health funding programs",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary laboratory strengthening support",
+      "FAO One Health and zoonoses surveillance grants in South Asia",
+      "Bill & Melinda Gates Foundation livestock health and food systems initiatives",
+      "International Development Research Centre (IDRC) One Health and climate-resilient food systems funding",
+      "USAID Feed the Future livestock value chain and food safety programs"
+    ],
+    "research_to_product_pathway": "The fastest path to market is to convert the seroprevalence evidence into a targeted veterinary screening-and-advisory service for goat, sheep, and cattle farms, using imported or locally assembled ELISA kits plus digital reporting. With additional validation using PCR or tissue testing, this can evolve into a branded national toxoplasmosis risk management package for farms, slaughter channels, and dairy networks.",
+    "bangladesh_context": "In Bangladesh, where smallholder livestock systems often have close human-animal-environment interaction and raw/undercooked animal products may still be consumed in some settings, zoonotic surveillance tools for T. gondii are directly relevant to food safety and maternal health. Although the paper is livestock-focused rather than fisheries-focused, the same One Health regulatory and market logic applies to integrated rural food systems under the Department of Livestock Services and public-health authorities.",
+    "business_ideas": [
+      "A low-cost livestock toxoplasmosis screening kit and testing service bundle for goats, sheep, and cattle, adapted for district veterinary labs and large farms in Bangladesh.",
+      "A herd health surveillance dashboard that tracks serology results, pregnancy status, abortion events, and farm biosecurity indicators to flag farms at elevated zoonotic risk.",
+      "A practical biosecurity and food-safety training package on toxoplasmosis prevention focused on cat access management, feed and water protection, pregnancy management, safe milk handling, and cooking practices.",
+      "A reproductive-loss investigation service for farms combining serology, abortion case review, farm audit, and prevention planning for toxoplasmosis and other abortifacient pathogens."
+    ],
+    "saas_ideas": [
+      "A herd health surveillance dashboard that tracks serology results, pregnancy status, abortion events, and farm biosecurity indicators to flag farms at elevated zoonotic risk."
+    ],
+    "processed_at": "2026-06-06T14:37:15.174437+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2147729960",
+    "title": "Pathology of naturally occurring toxoplasma abortion and neonatal mortality in Black Bengal goat",
+    "year": 1993,
+    "journal": "Small Ruminant Research",
+    "doi": "https://doi.org/10.1016/0921-4488(93)90139-9",
+    "citations": 5,
+    "authors": [
+      "A.S.M. Bari",
+      "Farzana Yeasmin",
+      "Md. Golam Shahi Alam"
+    ],
+    "keywords": [
+      "BENGAL",
+      "Pathology",
+      "Placenta",
+      "Pathological",
+      "Lymph",
+      "Spleen",
+      "Fetus",
+      "Lung",
+      "Biology",
+      "Abortion",
+      "Medicine",
+      "Pregnancy",
+      "Immunology",
+      "Internal medicine"
+    ],
+    "summary": "This paper likely documented the gross and microscopic pathology associated with naturally occurring Toxoplasma gondii infection causing abortion and neonatal death in Black Bengal goats. The study appears to have focused on lesions in the placenta, fetus, lung, lymphoid tissues, and spleen, supporting toxoplasmosis as an important reproductive disease in this economically important Bangladeshi goat breed.",
+    "methodology": "The study was most likely a veterinary pathology case series or observational field investigation of naturally occurring abortion and neonatal mortality events in Black Bengal goats. Based on the title and keywords, researchers likely collected aborted fetuses, placental tissues, and dead neonates from field cases, performed gross postmortem examination, and conducted histopathology on placenta, lung, spleen, lymph nodes, and other fetal organs to characterize lesions consistent with toxoplasmosis; confirmatory methods in 1993 may have included clinical-epidemiologic correlation and light microscopy rather than molecular diagnostics.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive pathology reporting",
+        "Case-series tabulation of lesions by organ",
+        "Frequency counts of abortion and neonatal mortality cases",
+        "Comparative qualitative lesion assessment",
+        "Basic percentage calculations",
+        "Possibly no formal inferential statistics"
+      ],
+      "software_tools": [
+        "Manual tabulation",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "dplyr",
+        "ggplot2",
+        "epitools",
+        "survival"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "statsmodels"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML likely used in the original study",
+        "CNN-based histopathology image classification could be applicable for modern follow-up work",
+        "Anomaly detection for herd-level abortion surveillance could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing likely used"
+      ],
+      "other_tech": [
+        "Necropsy",
+        "Histopathology",
+        "Light microscopy",
+        "Tissue fixation and staining",
+        "Potential serology in related diagnostic workflows",
+        "Modern extension: PCR for Toxoplasma gondii confirmation",
+        "Modern extension: immunohistochemistry"
+      ]
+    },
+    "findings": [
+      "Naturally occurring toxoplasmosis was likely associated with abortion and neonatal mortality in Black Bengal goats under field conditions.",
+      "Placental and fetal lesions, especially in lung and lymphoid organs such as spleen and lymph nodes, were likely characteristic enough to implicate Toxoplasma gondii infection.",
+      "The work likely highlighted reproductive toxoplasmosis as an underrecognized cause of kid loss with direct economic consequences for smallholder goat production."
+    ],
+    "research_gaps": [
+      "The study likely lacked molecular or immunohistochemical confirmation of Toxoplasma gondii, limiting diagnostic specificity by modern standards.",
+      "Sample size, herd-level prevalence, and risk factors such as cat exposure, feed contamination, and gestational timing were likely not quantified in depth.",
+      "No intervention testing was likely included, such as biosecurity, vaccination, chemoprophylaxis, or farm-level management strategies to reduce abortion losses."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field-to-lab reproductive loss diagnostic panel for goats combining Toxoplasma serology, sample collection consumables, and confirmatory PCR referral for abortion cases in South Asia.",
+        "target_customers": "Veterinary hospitals, district livestock offices, private veterinary diagnostic labs, and commercial goat farms in Bangladesh",
+        "revenue_model": "Per-test kit sales plus fee-based confirmatory laboratory testing",
+        "tech_stack_needed": "ELISA or lateral-flow assay development, sample preservation tubes, PCR workflow, laboratory information system, cold-chain logistics",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "A herd reproductive health audit service focused on toxoplasmosis risk reduction through cat management, feed storage hygiene, abortion investigation protocols, and neonatal survival improvement.",
+        "target_customers": "Medium and large goat farms, livestock development NGOs, breeding centers, and government extension programs",
+        "revenue_model": "Consulting fees, annual herd health contracts, and training package sales",
+        "tech_stack_needed": "Standard operating procedures, mobile reporting forms, veterinary pathology partnerships, farm biosecurity assessment tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A goat abortion surveillance and decision-support app that helps veterinarians and farmers log reproductive losses, trigger differential diagnosis workflows, and route samples for testing.",
+        "target_customers": "Field veterinarians, livestock extension officers, cooperatives, and progressive goat farmers in Bangladesh",
+        "revenue_model": "Subscription from veterinary networks or government programs, freemium farmer version, and paid analytics dashboards",
+        "tech_stack_needed": "Android app, cloud database, offline data capture, alert engine, image upload, dashboard analytics, optional ML for lesion image triage",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "A veterinary and para-veterinary training package on pathological recognition and management of caprine toxoplasmosis-associated abortion and neonatal mortality.",
+        "target_customers": "Veterinary colleges, livestock extension departments, NGOs, private animal health companies",
+        "revenue_model": "Course fees, institutional licensing, and sponsored continuing education modules",
+        "tech_stack_needed": "Digital slide library, training manuals, webinar platform, case database, pathology image repository",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Black Bengal goat smallholders in Bangladesh experiencing abortion and kid mortality losses",
+      "Government livestock diagnostic laboratories and Department of Livestock Services field networks",
+      "Private veterinary clinics, animal health companies, and commercial goat breeding farms"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council competitive research grants",
+      "Department of Livestock Services and Ministry of Fisheries and Livestock applied animal health programs",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity initiatives"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the pathology evidence into a practical goat abortion diagnostic workflow: standardized field sampling, low-cost serology, and centralized PCR confirmation packaged for veterinary use. This can then expand into subscription-based herd surveillance and reproductive health advisory services for goat producers.",
+    "bangladesh_context": "Black Bengal goats are a high-value smallholder asset in Bangladesh, so preventing abortion and neonatal mortality has direct livelihood impact. Although this paper is not fisheries-related, it is highly relevant to Bangladesh's livestock health market and public veterinary extension system, where affordable reproductive disease diagnostics remain a significant opportunity.",
+    "business_ideas": [
+      "A low-cost field-to-lab reproductive loss diagnostic panel for goats combining Toxoplasma serology, sample collection consumables, and confirmatory PCR referral for abortion cases in South Asia.",
+      "A herd reproductive health audit service focused on toxoplasmosis risk reduction through cat management, feed storage hygiene, abortion investigation protocols, and neonatal survival improvement.",
+      "A goat abortion surveillance and decision-support app that helps veterinarians and farmers log reproductive losses, trigger differential diagnosis workflows, and route samples for testing.",
+      "A veterinary and para-veterinary training package on pathological recognition and management of caprine toxoplasmosis-associated abortion and neonatal mortality."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:37:48.061755+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2007574000",
+    "title": "Serological diagnosis of Toxoplasma gondii associated with abnormal reproduction in black Bengal goats",
+    "year": 1992,
+    "journal": "Preventive Veterinary Medicine",
+    "doi": "https://doi.org/10.1016/0167-5877(92)90106-p",
+    "citations": 8,
+    "authors": [
+      "Md. Abdus Samad"
+    ],
+    "keywords": [
+      "Abortion",
+      "Serology",
+      "Toxoplasma gondii",
+      "BENGAL",
+      "Toxoplasmosis",
+      "Titer",
+      "Herd",
+      "Latex fixation test",
+      "Veterinary medicine",
+      "Direct agglutination test",
+      "Biology",
+      "Medicine",
+      "Obstetrics",
+      "Pregnancy",
+      "Immunology",
+      "Antibody",
+      "Geography"
+    ],
+    "summary": "This paper likely investigated whether Toxoplasma gondii infection, detected by serology, was associated with abortion and other reproductive abnormalities in Black Bengal goats. Based on the title and keywords, the study probably found higher seropositivity and/or higher antibody titers in goats with abnormal reproductive histories, supporting toxoplasmosis as an important but underdiagnosed cause of reproductive loss in smallholder goat herds.",
+    "methodology": "The study was most likely a field-based veterinary epidemiology survey of Black Bengal goats with normal versus abnormal reproductive histories, especially abortion cases. Blood samples were likely collected from does in affected herds and tested for anti-Toxoplasma gondii antibodies using serological assays named in the keywords, particularly the latex fixation test and direct agglutination test. Reproductive history, herd status, pregnancy/abortion records, and antibody titers were then compared to assess association between seropositivity and reproductive disorders.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics of seroprevalence",
+        "Antibody titer frequency distribution",
+        "Group comparison of seropositive rates between abortion/reproductive-disorder and normal groups",
+        "Contingency table analysis",
+        "Chi-square test or Fisher's exact test",
+        "Calculation of proportions and percentages",
+        "Possibly odds ratio estimation for association between seropositivity and abortion history",
+        "Possibly comparison of mean or median titers between groups"
+      ],
+      "software_tools": [
+        "Manual tabulation",
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "epiR",
+        "epitools",
+        "stats",
+        "dplyr",
+        "ggplot2"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "None reported",
+        "Applicable future technique: risk classification models for herd-level abortion outbreaks using logistic regression or random forest"
+      ],
+      "gis_remote_sensing": [
+        "None reported"
+      ],
+      "other_tech": [
+        "Latex fixation serological testing",
+        "Direct agglutination test",
+        "Veterinary reproductive history recording",
+        "Herd-level disease screening"
+      ]
+    },
+    "findings": [
+      "Serological evidence indicated that Toxoplasma gondii exposure was present in Black Bengal goats with abnormal reproductive outcomes.",
+      "Goats with abortion or related reproductive problems were likely more frequently seropositive or had higher antibody titers than goats without such histories.",
+      "The work supports serology as a practical diagnostic approach for identifying toxoplasmosis-associated reproductive loss in low-resource goat production systems."
+    ],
+    "research_gaps": [
+      "The study appears to rely on serology alone, without parasite isolation, histopathology, or molecular confirmation to establish causality in aborted fetuses or placental tissue.",
+      "Sample size, geographic coverage, and herd-level risk factor analysis were likely limited, reducing generalizability and ability to identify transmission drivers such as cat exposure, feed contamination, or housing conditions.",
+      "No evidence from the title suggests an evaluation of intervention strategies such as vaccination, biosecurity improvements, test-and-manage protocols, or cost-effectiveness of routine screening."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Low-cost field serology kit for Toxoplasma gondii screening in goats, bundled with reproductive-loss interpretation guidelines for veterinarians and livestock extension workers.",
+        "target_customers": "District livestock offices, veterinary clinics, goat breeding farms, NGO livestock programs, and rural diagnostic laboratories in Bangladesh",
+        "revenue_model": "Per-kit product sales with recurring revenue from consumables and confirmatory lab referral partnerships",
+        "tech_stack_needed": "Lateral-flow or latex agglutination assay chemistry, cold-chain-light packaging, validation samples, printed/mobile decision support, local distribution network",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A goat reproductive health surveillance app that records abortions, breeding history, serology results, and farm risk factors to flag probable toxoplasmosis outbreaks and recommend response actions.",
+        "target_customers": "Field veterinarians, para-vets, commercial goat farms, livestock NGOs, and government extension teams",
+        "revenue_model": "Subscription for institutions, freemium for individual vets, and paid analytics dashboards for programs",
+        "tech_stack_needed": "Android app, cloud database, offline data capture, rule-based outbreak scoring, dashboard analytics, SMS alerts",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Veterinary herd-health consulting focused on abortion investigation and toxoplasmosis risk reduction, including farm audits, cat-control protocols, feed storage hygiene, and testing plans.",
+        "target_customers": "Medium and large goat farms, breeding enterprises, microfinance-backed livestock cooperatives, and donor-funded rural livelihood projects",
+        "revenue_model": "Farm audit fees, annual service contracts, training fees, and diagnostic referral commissions",
+        "tech_stack_needed": "Standardized audit protocols, serology partnerships, training materials, farm biosecurity checklists, reporting templates",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Continuing education package for livestock officers and para-vets on differential diagnosis of goat abortion, serology interpretation, and zoonotic risk communication related to Toxoplasma gondii.",
+        "target_customers": "Department of Livestock Services, veterinary colleges, NGOs, and private veterinary networks in Bangladesh",
+        "revenue_model": "Institutional training contracts, certification fees, sponsored workshops, and donor-funded capacity-building programs",
+        "tech_stack_needed": "Curriculum content, case libraries, translated training modules, webinar platform, printed field manuals",
+        "feasibility": "High",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Smallholder and semi-commercial Black Bengal goat farmers experiencing abortion losses in Bangladesh",
+      "Upazila and district-level veterinary service providers, para-vets, and diagnostic laboratories serving rural livestock systems",
+      "Livestock development NGOs, breeding cooperatives, and donor-funded animal health programs focused on small ruminant productivity"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Department of Livestock Services innovation and disease-control programs",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary laboratory strengthening initiatives",
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity programs",
+      "FAO animal health and zoonoses project funding in South Asia",
+      "International Atomic Energy Agency (IAEA) veterinary diagnostic and sero-surveillance support programs"
+    ],
+    "research_to_product_pathway": "The clearest path is to convert the serology-based diagnostic insight into a locally validated, low-cost goat toxoplasmosis screening kit paired with a veterinary decision-support protocol for abortion cases. Field validation in Black Bengal goat herds could then support scale-up through government livestock services, private labs, and NGO animal health programs.",
+    "bangladesh_context": "The research is directly relevant to Bangladesh because Black Bengal goats are economically important for rural households, and reproductive loss reduces kid crop, meat supply, and household income. A practical toxoplasmosis diagnostic and herd-management package would fit Bangladesh's livestock extension system and growing demand for affordable small-ruminant health services, although it is more relevant to livestock than fisheries.",
+    "business_ideas": [
+      "Low-cost field serology kit for Toxoplasma gondii screening in goats, bundled with reproductive-loss interpretation guidelines for veterinarians and livestock extension workers.",
+      "A goat reproductive health surveillance app that records abortions, breeding history, serology results, and farm risk factors to flag probable toxoplasmosis outbreaks and recommend response actions.",
+      "Veterinary herd-health consulting focused on abortion investigation and toxoplasmosis risk reduction, including farm audits, cat-control protocols, feed storage hygiene, and testing plans.",
+      "Continuing education package for livestock officers and para-vets on differential diagnosis of goat abortion, serology interpretation, and zoonotic risk communication related to Toxoplasma gondii."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:38:22.655292+00:00"
+  },
+  {
+    "id": "https://openalex.org/W1982075997",
+    "title": "Bovine trichomoniasis in Bangladesh",
+    "year": 1974,
+    "journal": "Tropical Animal Health and Production",
+    "doi": "https://doi.org/10.1007/bf02380549",
+    "citations": 2,
+    "authors": [
+      "Abdur Rahman"
+    ],
+    "keywords": [
+      "Trichomoniasis",
+      "Biology",
+      "Veterinary medicine",
+      "Medicine",
+      "Gynecology"
+    ],
+    "summary": "This paper likely documented the occurrence and veterinary significance of bovine trichomoniasis in Bangladesh, focusing on reproductive disease caused by Tritrichomonas foetus in cattle. Based on the title and period, the study most likely reported field detection of infection in breeding animals and linked it to infertility, repeat breeding, early embryonic loss, and economic losses in local cattle production systems.",
+    "methodology": "The study was most likely a veterinary field investigation combined with laboratory parasitological examination. Typical methods for this topic in the 1970s would include clinical examination of cows and bulls with reproductive problems, collection of genital tract samples such as preputial washings/smears from bulls and vaginal or uterine mucus from cows, wet-mount microscopy for motile trichomonads, basic staining/culture where available, and descriptive recording of herd-level reproductive history such as infertility, abortion, pyometra, repeat breeding, and breeding management practices.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Prevalence estimation",
+        "Proportion/percentage comparison",
+        "Cross-tabulation of infection status versus reproductive disorder",
+        "Simple incidence or case frequency reporting",
+        "Likely no advanced inferential statistics reported"
+      ],
+      "software_tools": [
+        "Manual tabulation",
+        "Calculator",
+        "Excel"
+      ],
+      "r_packages": [
+        "dplyr",
+        "epiR",
+        "ggplot2",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML techniques likely used in the original study",
+        "Supervised classification for herd risk prediction could be applied in follow-on work",
+        "Clustering of reproductive health records for syndromic surveillance could be applicable"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing likely used in the original study",
+        "District-level disease mapping could be applied in later surveillance programs"
+      ],
+      "other_tech": [
+        "Wet-mount microscopy",
+        "Light microscopy",
+        "Preputial washing collection",
+        "Vaginal mucus smear examination",
+        "Parasitological culture if available",
+        "Modern follow-up technologies would include PCR and antigen-based diagnostics"
+      ]
+    },
+    "findings": [
+      "Bovine trichomoniasis was likely present in Bangladesh cattle and associated with reproductive disorders in breeding herds.",
+      "The infection would have been most relevant in natural-service systems where infected bulls act as asymptomatic carriers and transmit the parasite to cows.",
+      "The paper likely highlighted economic consequences through reduced conception rates, repeat breeding, temporary infertility, and possible early pregnancy loss."
+    ],
+    "research_gaps": [
+      "The study likely lacked large-scale prevalence estimates across districts, breeds, and production systems in Bangladesh.",
+      "Species confirmation and strain characterization were not possible with modern molecular tools, limiting diagnostic certainty and epidemiological tracing.",
+      "There was probably limited evaluation of control interventions such as bull screening, culling policies, artificial insemination adoption, and farm biosecurity economics."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost field diagnostic kit for bovine trichomoniasis using sample collection media plus rapid molecular or antigen detection tailored for cattle breeding services in Bangladesh.",
+        "target_customers": "District livestock offices, private veterinary clinics, artificial insemination providers, breeding farms, dairy cooperatives",
+        "revenue_model": "Per-test kit sales plus recurring consumables and confirmatory lab service fees",
+        "tech_stack_needed": "Sample collection kit, lateral flow or isothermal amplification assay, cold-chain-light packaging, mobile reporting interface, reference lab validation",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Reproductive disease surveillance and herd fertility management service that screens bulls, audits breeding practices, and reduces infertility losses in dairy and draft cattle systems.",
+        "target_customers": "Commercial dairy farms, breeder associations, government livestock extension units, NGO livestock development projects",
+        "revenue_model": "Farm audit fees, annual surveillance contracts, bundled testing and advisory subscriptions",
+        "tech_stack_needed": "Veterinary sampling protocols, database/dashboard, mobile data collection, lab partnerships, analytics for herd fertility indicators",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Mobile app",
+        "idea": "A livestock reproductive health app for veterinarians and para-vets to record repeat breeding, abortion, and bull exposure history and trigger trichomoniasis risk alerts.",
+        "target_customers": "Field veterinarians, livestock extension workers, dairy cooperatives, private breeding service providers",
+        "revenue_model": "Subscription from institutions, freemium field app, paid analytics dashboard for agencies and cooperatives",
+        "tech_stack_needed": "Android app, cloud database, offline sync, rule-based risk scoring, dashboard analytics, SMS alerts",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and semi-commercial dairy farmers in Bangladesh using natural mating or mixed breeding systems",
+      "Government livestock hospitals, district livestock services, and national animal disease surveillance programs",
+      "Private veterinarians, breeding bull owners, and artificial insemination service networks"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Livestock Research Institute competitive research programs",
+      "FAO animal health and transboundary disease support programs in South Asia",
+      "Bill & Melinda Gates Foundation livestock productivity and smallholder animal health initiatives"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the disease-recognition insight into a practical bull-screening and herd fertility surveillance package combining sample collection, low-cost diagnostics, and advisory services for dairy and breeding operations. Validation in high-risk districts could then support institutional sales to livestock departments, cooperatives, and private veterinary networks.",
+    "bangladesh_context": "This research is relevant to Bangladesh because cattle fertility problems directly affect milk production, draft power, and smallholder income, especially where natural mating remains common and reproductive disease surveillance is limited. There is a market opportunity for affordable veterinary diagnostics and herd reproduction management tools aligned with public livestock extension and dairy sector modernization.",
+    "business_ideas": [
+      "A low-cost field diagnostic kit for bovine trichomoniasis using sample collection media plus rapid molecular or antigen detection tailored for cattle breeding services in Bangladesh.",
+      "Reproductive disease surveillance and herd fertility management service that screens bulls, audits breeding practices, and reduces infertility losses in dairy and draft cattle systems.",
+      "A livestock reproductive health app for veterinarians and para-vets to record repeat breeding, abortion, and bull exposure history and trigger trichomoniasis risk alerts."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-06T14:39:01.288448+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2980621291",
+    "title": "Serodiagnosis of Toxoplasmosis using Lateral Flow Chromatographic Immunoassay among Animals and Humans in Sunsari District of Nepal",
+    "year": 2018,
+    "journal": "World Scientific News",
+    "doi": null,
+    "citations": 1,
+    "authors": [
+      "Ramesh Prasad Sah",
+      "Hasanuzzaman Talukder",
+      "A. K. M. Anisur Rahman"
+    ],
+    "keywords": [
+      "Seroprevalence",
+      "Toxoplasmosis",
+      "Zoonosis",
+      "Toxoplasma gondii",
+      "Veterinary medicine",
+      "Abortion",
+      "CATS",
+      "Serology",
+      "Medicine",
+      "Pregnancy",
+      "Biology",
+      "Immunology",
+      "Obstetrics",
+      "Antibody",
+      "Internal medicine"
+    ],
+    "summary": "This cross-sectional seroepidemiological study assessed Toxoplasma gondii exposure in sheep, cattle, cats, and humans in Sunsari District, Nepal using a rapid lateral flow IgG/IgM immunoassay. It found notable seroprevalence across all groups, highest in cats (36.36%), and identified strong associations in humans between seropositivity and abortion history, older age, and occupations with likely animal/meat exposure, supporting the utility of rapid screening tests for zoonotic surveillance.",
+    "methodology": "The study used a field-based cross-sectional survey design with immediate point-of-care serological testing. A total of 336 blood samples were collected from four host groups: sheep (n=50), cattle (n=92), cats (n=44), and humans (n=150) in Inaruwa and nearby areas of Sunsari District, Nepal. Samples were tested using a lateral flow chromatographic immunoassay (Toxo IgG/IgM Combo Rapid Test) to detect anti-Toxoplasma gondii antibodies. Demographic and risk-factor data including age, sex, pregnancy status, occupation, cat association, and abortion history were recorded, and prevalence and epidemiological associations were analyzed statistically.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics",
+        "Apparent seroprevalence estimation",
+        "95% confidence interval estimation for proportions",
+        "Odds ratio calculation",
+        "Risk factor association analysis",
+        "Hypothesis testing for association using p-values",
+        "Stratified subgroup analysis by species, age, sex, occupation, pregnancy status, and abortion history",
+        "Likely contingency table analysis",
+        "Likely chi-square test or Fisher's exact test for categorical associations"
+      ],
+      "software_tools": [
+        "R 3.2.2",
+        "Excel"
+      ],
+      "r_packages": [
+        "epiR",
+        "stats",
+        "epitools",
+        "dplyr",
+        "ggplot2"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML technique reported",
+        "Applicable future methods: logistic regression risk prediction",
+        "Applicable future methods: random forest classification for seropositivity risk stratification",
+        "Applicable future methods: geospatial hotspot detection"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing used in the reported study",
+        "Potential future use: village-level seroprevalence mapping in QGIS or ArcGIS"
+      ],
+      "other_tech": [
+        "Lateral flow chromatographic immunoassay",
+        "Rapid IgG/IgM combo serological test",
+        "Field blood sampling",
+        "Zoonotic serosurveillance"
+      ]
+    },
+    "findings": [
+      "Seroprevalence of Toxoplasma gondii was 12.00% in sheep, 8.70% in cattle, 36.36% in cats, and 12.67% in humans, indicating active zoonotic exposure across domestic and companion animal-human interfaces.",
+      "Cats showed the highest seropositivity, consistent with their role as the definitive host and a likely environmental source of oocyst contamination affecting both livestock and people.",
+      "In humans, seropositivity was strongly associated with abortion history (58.33%, OR=15.4, P=0.0001), and higher prevalence was also observed among individuals aged 31-45 years and in occupations such as butchers and farmers."
+    ],
+    "research_gaps": [
+      "The study relied on a rapid serological assay without confirmatory testing by ELISA, IFAT, or PCR, so diagnostic sensitivity/specificity and distinction between recent and past infection remain uncertain.",
+      "Sampling was geographically limited and relatively small for some host groups, especially cats and sheep, reducing generalizability and power for multivariable inference.",
+      "The analysis appears largely univariable; it does not fully disentangle confounding among age, sex, occupation, pregnancy status, meat handling, food habits, and cat exposure, nor does it assess environmental contamination routes."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop and distribute a low-cost multi-species Toxoplasma rapid test kit optimized for rural veterinary clinics, livestock farms, slaughter points, and maternal health screening programs in South Asia.",
+        "target_customers": "District veterinary hospitals, livestock cooperatives, slaughterhouses, antenatal clinics, diagnostic labs, NGOs running zoonosis programs in Nepal and Bangladesh",
+        "revenue_model": "Per-kit product sales through distributors and institutional procurement contracts",
+        "tech_stack_needed": "Lateral flow assay manufacturing, recombinant T. gondii antigens, antibody conjugation chemistry, quality control system, packaging for field use, regulatory dossier preparation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Create a zoonotic serosurveillance dashboard that aggregates rapid test results from humans, cats, and livestock to identify local toxoplasmosis risk clusters and reproductive loss hotspots.",
+        "target_customers": "Public health departments, veterinary services, One Health research institutes, donor-funded surveillance programs",
+        "revenue_model": "Annual subscription, setup fee, and institutional analytics contracts",
+        "tech_stack_needed": "Cloud database, mobile data capture app, analytics engine, role-based dashboard, GIS mapping module, API integration with lab systems",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer One Health training packages for butchers, farmers, veterinary paraprofessionals, and maternal health workers on toxoplasmosis screening, biosecurity, meat hygiene, and reproductive risk prevention.",
+        "target_customers": "Livestock extension agencies, NGOs, hospital networks, meat processor associations, development projects",
+        "revenue_model": "Per-trainee fee, institutional training contracts, certification fees",
+        "tech_stack_needed": "Training curriculum, multilingual mobile learning modules, printable SOPs, case reporting tools, field demonstration kits",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Provide reproductive-loss investigation services for dairy and small-ruminant farms combining toxoplasmosis screening, herd risk audits, cat-management protocols, and mitigation planning.",
+        "target_customers": "Commercial dairy farms, sheep/goat farms, breeder networks, livestock insurance programs",
+        "revenue_model": "Consulting fee per farm assessment plus recurring monitoring contracts",
+        "tech_stack_needed": "Rapid diagnostics, farm audit checklists, herd health data tools, reporting software, optional confirmatory lab partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Veterinary diagnostic laboratories and district livestock hospitals needing field-deployable serology tools for small ruminants, cattle, and cats",
+      "Maternal and reproductive health clinics screening women with abortion history or pregnancy-related risk factors in zoonosis-endemic districts",
+      "Livestock cooperatives, commercial dairy operators, and slaughter/meat handling businesses seeking to reduce zoonotic exposure and reproductive losses"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation One Health and maternal-newborn health innovation programs",
+      "World Organisation for Animal Health (WOAH) capacity-building and veterinary laboratory strengthening programs",
+      "International Centre for Diarrhoeal Disease Research, Bangladesh (icddr,b) and Bangladesh livestock/public health collaborative research grants",
+      "USAID Emerging Pandemic Threats and One Health workforce or surveillance funding windows",
+      "FAO regional animal health and food safety technical cooperation projects"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the study's validated field-use case into a regionally adapted Toxoplasma rapid screening product bundled with standardized reporting software for veterinary and maternal health settings. Pilot deployment in high-risk districts, followed by procurement partnerships with livestock services and antenatal care networks, would create a scalable diagnostic-plus-surveillance offering.",
+    "bangladesh_context": "The findings are relevant to Bangladesh because close human-livestock-cat interactions, informal slaughter practices, and reproductive losses in cattle and small ruminants create a strong market for rapid zoonotic screening and farm biosecurity services. While not directly a fisheries paper, the same One Health surveillance infrastructure used in Bangladesh's livestock and food-safety systems can support integrated regulation, rural diagnostics, and cross-sector disease monitoring.",
+    "business_ideas": [
+      "Develop and distribute a low-cost multi-species Toxoplasma rapid test kit optimized for rural veterinary clinics, livestock farms, slaughter points, and maternal health screening programs in South Asia.",
+      "Create a zoonotic serosurveillance dashboard that aggregates rapid test results from humans, cats, and livestock to identify local toxoplasmosis risk clusters and reproductive loss hotspots.",
+      "Offer One Health training packages for butchers, farmers, veterinary paraprofessionals, and maternal health workers on toxoplasmosis screening, biosecurity, meat hygiene, and reproductive risk prevention.",
+      "Provide reproductive-loss investigation services for dairy and small-ruminant farms combining toxoplasmosis screening, herd risk audits, cat-management protocols, and mitigation planning."
+    ],
+    "saas_ideas": [
+      "Create a zoonotic serosurveillance dashboard that aggregates rapid test results from humans, cats, and livestock to identify local toxoplasmosis risk clusters and reproductive loss hotspots."
+    ],
+    "processed_at": "2026-06-06T14:39:35.152685+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4372349958",
+    "title": "Prevalence and risk factors of Neospora caninum in aborted fetus of sheep, goat, cattle, and buffalo",
+    "year": 2023,
+    "journal": "Research Square",
+    "doi": "https://doi.org/10.21203/rs.3.rs-2883165/v1",
+    "citations": 0,
+    "authors": [
+      "M Shahiduzzaman",
+      "Pijush Biswas",
+      "Ajran Kabir",
+      "Majed H. Wakid",
+      "Nurnabi Ahmed",
+      "Md. Zawad Hossain",
+      "A R M Beni Amin"
+    ],
+    "keywords": [
+      "Neospora caninum",
+      "Abortion",
+      "Veterinary medicine",
+      "Biology",
+      "Livestock",
+      "Neospora",
+      "Aborted Fetus",
+      "Pregnancy",
+      "Animal science",
+      "Medicine",
+      "Toxoplasma gondii",
+      "Immunology",
+      "Antibody"
+    ],
+    "summary": "This study investigated whether Neospora caninum is an important infectious cause of abortion in livestock in Bangladesh by testing brain tissue from aborted fetuses of cattle, buffalo, goats, and sheep. Using nested PCR and ITS1 rDNA sequencing, the authors found 20 positives out of 157 fetuses, with the highest prevalence in cattle, and identified key farm-level risk factors including dog contact, prior abortion history, and poor management practices.",
+    "methodology": "Cross-sectional molecular epidemiology study using field-collected aborted fetuses from multiple regions of Bangladesh. A total of 157 fetal brain samples from cattle, buffalo, goats, and sheep were randomly collected, DNA was extracted, and nested PCR targeting the ITS1 rDNA region of Neospora caninum was performed, followed by sequencing of representative amplicons for confirmation against GenBank references. Epidemiologic metadata such as species, gestational trimester, dam age, abortion history, dog exposure, and management conditions were analyzed to identify risk factors associated with PCR positivity.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive prevalence estimation",
+        "Species-wise prevalence comparison",
+        "Cross-tabulation of infection status versus host and farm variables",
+        "Percentage-based subgroup analysis by trimester and dam age",
+        "Multivariate logistic regression",
+        "Odds ratio estimation for risk factors",
+        "Hypothesis testing using p-values for regression coefficients",
+        "Sequence similarity analysis via database alignment",
+        "Likely confidence interval estimation for prevalence and odds ratios"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "MEGA",
+        "NCBI BLAST",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "stats",
+        "epiR",
+        "dplyr",
+        "ggplot2",
+        "readr",
+        "broom"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "No AI/ML reported in the study",
+        "Applicable: logistic risk scoring model for abortion risk prediction",
+        "Applicable: random forest for farm-level risk classification",
+        "Applicable: anomaly detection for herd reproductive losses"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported",
+        "Applicable: district-level risk mapping of Neospora-associated abortion hotspots in Bangladesh"
+      ],
+      "other_tech": [
+        "DNA extraction from fetal brain tissue",
+        "Nested PCR",
+        "ITS1 rDNA marker amplification",
+        "Sanger sequencing",
+        "GenBank sequence matching",
+        "Molecular pathogen confirmation"
+      ]
+    },
+    "findings": [
+      "Neospora caninum DNA was detected in 20 of 157 aborted fetuses, indicating that the pathogen is a meaningful contributor to livestock abortion in Bangladesh.",
+      "Cattle had the highest observed prevalence among sampled species at 16.0%, followed by sheep at 14.8%, goats at 11.8%, and buffalo at 8.7%.",
+      "Abortion-associated Neospora infection was significantly linked to second-trimester pregnancy loss, dam age of 2-4 years, prior abortion history, contact with dog feces or dogs on farm premises, and suboptimal farm management practices."
+    ],
+    "research_gaps": [
+      "The study is cross-sectional and based only on aborted fetuses, so it cannot estimate herd-level incidence, transmission dynamics, or causal attribution relative to other abortifacients such as Brucella, Leptospira, Toxoplasma gondii, Campylobacter, or Listeria.",
+      "Sample size is modest and geographically aggregated; broader longitudinal surveillance across districts and production systems is needed to build reliable regional risk maps and economic burden estimates.",
+      "Only one molecular target from fetal brain tissue was used; no parallel maternal serology, placental histopathology, quantitative PCR, strain genotyping, or coinfection screening was included to strengthen diagnosis and source tracing."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A veterinary PCR diagnostic kit for Neospora caninum abortion screening in cattle, goat, sheep, and buffalo fetuses, bundled with standardized sampling instructions for field veterinarians and regional labs.",
+        "target_customers": "Veterinary diagnostic laboratories, large dairy farms, artificial insemination networks, university veterinary hospitals, and district livestock offices in Bangladesh",
+        "revenue_model": "Per-kit product sales plus recurring revenue from consumables and confirmatory testing services",
+        "tech_stack_needed": "PCR primer/probe design, DNA extraction reagents, cold-chain packaging, sample collection swabs/tubes, optional qPCR platform compatibility, quality control workflow",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A livestock reproductive health surveillance platform that tracks abortion events, dog exposure, farm biosecurity, lab results, and generates Neospora risk scores and intervention recommendations.",
+        "target_customers": "Commercial dairy farms, integrated livestock companies, veterinary hospital networks, livestock insurers, and government animal health surveillance units",
+        "revenue_model": "Annual subscription per farm or enterprise, with premium analytics and district benchmarking dashboards",
+        "tech_stack_needed": "Cloud database, mobile data capture app, dashboard analytics, rule-based or ML risk engine, API integration with diagnostic labs, SMS alerts",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Farm biosecurity and reproductive loss audit service focused on dog access control, feed and water contamination reduction, abortion response protocols, and herd-level reproductive management.",
+        "target_customers": "Medium to large dairy and mixed livestock farms, NGO-led livestock development programs, and commercial breeding operations",
+        "revenue_model": "Consulting fee per audit, training package fees, and recurring service retainers",
+        "tech_stack_needed": "Standardized audit checklist, mobile reporting tool, training materials, epidemiologic benchmarking database",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "A continuing education program for veterinarians and para-veterinarians on diagnosis and prevention of protozoal abortion, including Neospora sampling protocols and farm risk mitigation.",
+        "target_customers": "Department of Livestock Services field staff, private veterinarians, veterinary students, and livestock extension providers in Bangladesh",
+        "revenue_model": "Course fees, institutional contracts, and sponsored certification programs",
+        "tech_stack_needed": "E-learning platform, case libraries, sample handling modules, webinar tools, printable SOPs",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Data service",
+        "idea": "District-level animal abortion pathogen surveillance database combining molecular test results with farm risk factors to support insurers, breeders, and policymakers.",
+        "target_customers": "Government animal health agencies, donor-funded livestock projects, breeding companies, insurers, and research institutes",
+        "revenue_model": "Data licensing, analytics contracts, and custom reporting subscriptions",
+        "tech_stack_needed": "Laboratory information management system, secure data warehouse, analytics pipeline, geospatial layers, dashboard reporting",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Commercial and semi-commercial dairy farms in Bangladesh experiencing recurrent abortion losses in cattle and buffalo",
+      "Veterinary diagnostic laboratories and university veterinary teaching hospitals needing validated molecular assays for abortion workups",
+      "Government livestock health agencies, district veterinary services, and donor-funded animal health programs seeking surveillance and prevention tools"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation livestock health and smallholder productivity programs",
+      "World Organisation for Animal Health (WOAH) laboratory capacity and animal disease surveillance support",
+      "FAO Bangladesh animal health and One Health project funding",
+      "USAID Feed the Future livestock and dairy systems strengthening programs",
+      "Bangladesh Ministry of Fisheries and Livestock research and extension support through the Department of Livestock Services",
+      "International Centre for Diarrhoeal Disease Research, Bangladesh and One Health research partnerships",
+      "CGIAR livestock and food systems innovation grants"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the nested PCR workflow and identified risk factors into a standardized veterinary abortion diagnostic service or kit for regional labs, then layer on a subscription surveillance platform that aggregates results and flags farm biosecurity risks. Because the study already links actionable management factors such as dog exposure to infection, diagnostics can be paired immediately with paid prevention audits and training.",
+    "bangladesh_context": "Although the paper is on livestock rather than fisheries, it is highly relevant to Bangladesh's Ministry of Fisheries and Livestock because reproductive loss directly affects dairy and mixed-farm income, rural food security, and veterinary service demand. Bangladesh has a strong market opportunity for low-cost molecular diagnostics and extension services, especially where dogs freely access farm premises and formal abortion surveillance is still limited.",
+    "business_ideas": [
+      "A veterinary PCR diagnostic kit for Neospora caninum abortion screening in cattle, goat, sheep, and buffalo fetuses, bundled with standardized sampling instructions for field veterinarians and regional labs.",
+      "A livestock reproductive health surveillance platform that tracks abortion events, dog exposure, farm biosecurity, lab results, and generates Neospora risk scores and intervention recommendations.",
+      "Farm biosecurity and reproductive loss audit service focused on dog access control, feed and water contamination reduction, abortion response protocols, and herd-level reproductive management.",
+      "A continuing education program for veterinarians and para-veterinarians on diagnosis and prevention of protozoal abortion, including Neospora sampling protocols and farm risk mitigation.",
+      "District-level animal abortion pathogen surveillance database combining molecular test results with farm risk factors to support insurers, breeders, and policymakers."
+    ],
+    "saas_ideas": [
+      "A livestock reproductive health surveillance platform that tracks abortion events, dog exposure, farm biosecurity, lab results, and generates Neospora risk scores and intervention recommendations."
+    ],
+    "processed_at": "2026-06-06T14:40:13.907774+00:00"
+  }
+]

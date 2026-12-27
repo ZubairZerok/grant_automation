@@ -1,0 +1,1283 @@
+[
+    {
+        "id": "https://openalex.org/W2602322415",
+        "title": "Geometry-based mass grading of mango fruits using image processing",
+        "year": 2017,
+        "citations": 85,
+        "doi": "https://doi.org/10.1016/j.inpa.2017.03.003",
+        "journal": "Information Processing in Agriculture",
+        "authors": [
+            "Abdul Momin",
+            "Md Towfiqur Rahman",
+            "Madeena Sultana",
+            "C. Igathinathane",
+            "A. T. M. Ziauddin",
+            "Tony E. Grift"
+        ],
+        "keywords": [
+            "Thresholding",
+            "Roundness (object)",
+            "Artificial intelligence",
+            "Grading (engineering)",
+            "Image processing",
+            "Computer vision",
+            "Mangifera",
+            "Median filter",
+            "Perimeter",
+            "Computer science",
+            "Mathematical morphology",
+            "Mathematics",
+            "Pattern recognition (psychology)",
+            "Engineering",
+            "Geometry",
+            "Image (mathematics)"
+        ],
+        "abstract": "Mango (Mangifera indica) is an important, and popular fruit in Bangladesh. However, the post-harvest processing of it is still mostly performed manually, a situation far from satisfactory, in terms of accuracy and throughput. To automate the grading of mangos (geometry and shape), we developed an image acquisition and processing system to extract projected area, perimeter, and roundness features. In this system, images were acquired using a XGA format color camera of 8-bit gray levels using fluorescent lighting. An image processing algorithm based on region based global thresholding color binarization, combined with median filter and morphological analysis was developed to classify mangos into one of three mass grades such as large, medium, and small. This system achieved an accuracy of 97% for projected area and Feret diameter, 79% for perimeter, and 36% for roundness. To achieve a finer grading, two different grading features could be used in sequence. The image grading system is simple and efficient and can be considered a suitable first stage to mechanizing the commercial grading of mangos in Bangladesh. Moreover, the method has the potential to be applied to other crops with suitable adjustments.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W3124401621",
+        "title": "Inspection of paddy seed varietal purity using machine vision and multivariate analysis",
+        "year": 2021,
+        "citations": 57,
+        "doi": "https://doi.org/10.1016/j.jafr.2021.100109",
+        "journal": "Journal of Agriculture and Food Research",
+        "authors": [
+            "Nadia Ansari",
+            "Sharmin Sultana Ratri",
+            "Afroz Jahan",
+            "Muhammad Ashik-E-Rabbani",
+            "Anisur Rahman"
+        ],
+        "keywords": [
+            "Principal component analysis",
+            "Artificial intelligence",
+            "Support vector machine",
+            "Linear discriminant analysis",
+            "RGB color model",
+            "Color analysis",
+            "Mathematics",
+            "Pattern recognition (psychology)",
+            "Population",
+            "Machine vision",
+            "Multivariate statistics",
+            "Image processing",
+            "Computer science",
+            "Statistics",
+            "Image (mathematics)"
+        ],
+        "abstract": "Seed varietal purity is vital to establish a uniform plant population. If the seeds are impure, it creates an unhealthy plant population that brings labor-intensive crop production. In this study, a rapid inspection method was established to classify the paddy seed based on varietal purity using a machine vision technique with multivariate analysis methods. Three varieties of paddy seeds were taken, namely - BR 11, BRRI dhan 28 and BRRI dhan 29. The individual paddy seed image was captured using an RGB camera with white LED lighting conditions in the laboratory. An image processing algorithm was developed for extracting 20 important features (seven color features, nine morphological features, and four textural features) from 375 paddy seed images. In the next step, the significant difference of extracted features data among the paddy varieties was studied using variance analysis. Also, the principal component analysis was performed to explore the separability of paddy seed varieties. Accordingly, the paddy seed variety classification models were developed for the combination of paddy varieties and selected feature data using partial least squares-discriminant analysis (PLS-DA), Support vector machine-classification (SVM-C) and K-Nearest Neighbors (KNN) algorithm. During model development, it was seen that the morphological image features were more significant compare to color and textural image features. The accuracy of 83.8%, 93.9%, and 87.2% was achieved using combined selected features of color, morphological, and textural for the PLS-DA, SVM-C, and KNN model, respectively. Finally, it was stated that the SVM-C algorithm with selected features of color, morphological, and textural could be used to classify the paddy seed variety.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4212763245",
+        "title": "A novel feature based algorithm for soil type classification",
+        "year": 2022,
+        "citations": 35,
+        "doi": "https://doi.org/10.1007/s40747-022-00682-0",
+        "journal": "Complex & Intelligent Systems",
+        "authors": [
+            "Machbah Uddin",
+            "Md. Rakib Hassan"
+        ],
+        "keywords": [
+            "Algorithm",
+            "Feature (linguistics)",
+            "Feature selection",
+            "Soil type",
+            "Statistical classification",
+            "Computer science",
+            "Soil classification",
+            "Population",
+            "Contextual image classification",
+            "Image (mathematics)",
+            "Artificial intelligence",
+            "Histogram",
+            "Quartile",
+            "Type (biology)",
+            "Pattern recognition (psychology)",
+            "Mathematics",
+            "Soil science",
+            "Soil water",
+            "Statistics",
+            "Environmental science",
+            "Geology"
+        ],
+        "abstract": "Abstract Agriculture is the backbone of Bangladesh’s economy and it is one of the largest employment sectors. In Bangladesh, the population is increasing rapidly and at the same time, the total cultivable land is decreasing significantly. To ensure maximum crop production using the limited land resources, it is essential to identify and select the appropriate type of soil because different crops need different soil types. Currently, there are two types of methods available to determine the soil type, namely chemical and image analysis. Although the first one is accurate, it is expensive and time consuming. On the other hand, image based soil classification is much cheaper and faster but its accuracy level is low. In this study, we present a novel feature based algorithm that combines quartile histogram oriented gradients (Q-HOG), most frequent $$\\varphi $$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:mi>φ</mml:mi> </mml:math> -Pixels and a new feature selection method for classifying soil types. We have used four machine learning algorithms and evaluated the performance with different sets of features. We have also compared our work with two prominent and recent works on image-based soil classification systems. The experimental results show that the performance of our proposed method in terms of four standard evaluation metrics, namely accuracy, precision, F1_score, and recall scores are higher than the existing image-based soil classification systems.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4404853993",
+        "title": "Vacuum suction end-effector development for robotic harvesters of fresh market apples",
+        "year": 2024,
+        "citations": 31,
+        "doi": "https://doi.org/10.1016/j.biosystemseng.2024.11.011",
+        "journal": "Biosystems Engineering",
+        "authors": [
+            "Wanjia Hua",
+            "Wenqiang Zhang",
+            "Zhao Zhang",
+            "Xiaohang Liu",
+            "Mengning Huang",
+            "C. Igathinathane",
+            "Stavros Vougioukas",
+            "Chayan Kumer Saha",
+            "N. S. Mustafa",
+            "Dina Saber Salama",
+            "Yao Zhang",
+            "Man Zhang"
+        ],
+        "keywords": [
+            "Suction",
+            "Effector",
+            "Engineering",
+            "Environmental science",
+            "Mechanical engineering",
+            "Chemistry"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4409141775",
+        "title": "Key technologies in apple harvesting robot for standardized orchards: A comprehensive review of innovations, challenges, and future directions",
+        "year": 2025,
+        "citations": 31,
+        "doi": "https://doi.org/10.1016/j.compag.2025.110343",
+        "journal": "Computers and Electronics in Agriculture",
+        "authors": [
+            "Wanjia Hua",
+            "Zhao Zhang",
+            "Wenqiang Zhang",
+            "Xiaohang Liu",
+            "Can Hu",
+            "Yichuan He",
+            "Mustafa Mhamed",
+            "Xiao‐Long Li",
+            "Haoxuan Dong",
+            "Chayan Kumer Saha",
+            "Wali Ullah Khan",
+            "Fazeel Abid",
+            "Mahmoud Abdelhamid"
+        ],
+        "keywords": [
+            "Key (lock)",
+            "Robot",
+            "Engineering",
+            "Computer science",
+            "Systems engineering",
+            "Artificial intelligence",
+            "Computer security"
+        ],
+        "abstract": "• A comprehensive research assessment was conducted on fresh market apple harvest robotics. • Deep learning performs better than traditional handcrafted feature algorithms in apple detection. • Multi-source sensor fusion provides apple localization information accurately. • Multiple arm and vacuum end-effectors require more attention in future research. Harvesting robots offer a promising solution for the automated collection of fresh apples, significantly enhancing efficiency and productivity in the agricultural sector. However, their effectiveness in orchards is influenced by various factors, including orchard production models, environmental conditions, and sensor technologies. This study aims to enhance the intelligence and commercial viability of harvesting robots by summarizing, analyzing, and forecasting critical technologies that influence robot performance in areas such as fruit identification, localization, arm motion planning, end-effectors design, and fruit detachment mechanisms. A comprehensive review of apple recognition methods is presented, which introduces various sensor localization technologies, examines robotic arms and motion planning algorithms for harvesting, and analyzes end-effectors and their corresponding detachment methods. An overview of the current state of apple-harvesting robots is provided, highlighting those that are poised for commercialization. Significant challenges in the field are addressed, including lengthy harvesting cycles, poor success rates, severe fruit damage, and high operational costs. The paper also outlines promising future directions for advancing commercial applications in this domain. These include innovations aimed at simplifying orchard environmental complexities, optimizing recognition and motion planning algorithms, integrating diverse sensor technologies, enabling autonomous multi-arm collaboration, developing vacuum-based end-effectors, and implementing secondary picking strategies. Collectively, these advancements are geared towards the creation of market-ready apple harvesting robots, ultimately fostering growth within the apple industry.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W2955067341",
+        "title": "Automatic Plant Detection Using HOG and LBP Features With SVM",
+        "year": 2019,
+        "citations": 30,
+        "doi": null,
+        "journal": "International Journal of Computer (IJC)",
+        "authors": [
+            "Mohammad Aminul Islam",
+            "Md. Sayeed Iftekhar Yousuf",
+            "Md Morsaline Billah"
+        ],
+        "keywords": [
+            "Support vector machine",
+            "Artificial intelligence",
+            "Local binary patterns",
+            "Histogram",
+            "Pattern recognition (psychology)",
+            "Histogram of oriented gradients",
+            "Computer science",
+            "Feature extraction",
+            "Image (mathematics)"
+        ],
+        "abstract": "Plants play a vital role in the cycle of nature. Plants are the only organisms which produce food by converting light energy from the sun.  They also help in maintaining oxygen balance on earth by emitting oxygen and taking carbon dioxide. They have plenty of use in medicine and industry. But plant species are vast in number. To identify this large number of existing plant species in the world is a tedious and time-consuming task for a human. Hence, an automatic plant identification tool is very useful even for experienced botanists to identify the vast number of plants. In this paper, we proposed a technique to identify the plant leaf images. For training and testing, we used a publicly available dataset called Flavia leaf dataset. Histogram of Oriented Gradients (HOG) and Local Binary Pattern (LBP) are used to extract features and multiclass Support Vector Machine (SVM) is applied to classify the leaf images. We observed that the accuracy of HOG+SVM with HOG feature extraction using cells size of 2 x 2, 4 x 4 and 8 x 8 are 77.5%, 81.25% and 85.31 respectively. The accuracy of LBP+ SVM is 40.6% and the combination of HOG and LBP based features with SVM achieved 91.25% accuracy. The experimental results indicate the effectiveness of HOG+LBP with SVM over HOG+SVM and LBP+SVM techniques.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4391656706",
+        "title": "Assessment of paddy leaves disease severity level using image processing technique",
+        "year": 2024,
+        "citations": 11,
+        "doi": "https://doi.org/10.1016/j.atech.2024.100410",
+        "journal": "Smart Agricultural Technology",
+        "authors": [
+            "Kazi Shakibur Rahman",
+            "Md. Rakibul Islam Rakib",
+            "M. Mirazus Salehin",
+            "Md. Rostom Ali",
+            "Anisur Rahman"
+        ],
+        "keywords": [
+            "Image processing",
+            "Pixel",
+            "MATLAB",
+            "Digital image processing",
+            "Artificial intelligence",
+            "Range (aeronautics)",
+            "Computer science",
+            "Software",
+            "Computer vision",
+            "Ranging",
+            "Image (mathematics)",
+            "Engineering"
+        ],
+        "abstract": "This study aims to develop an automated image acquisition system for paddy leaves images and an image processing algorithm to estimate the severity level of the disease. The images were acquired using the developed system and processed using MATLAB software. By quantifying the total and infected leaf area based on pixel counting, the algorithm calculated the percentage of the infected leaf area using a ratio-based method. Through the image processing method, the study achieved a range of 34% to 42% of the total percentage of infected leaf area. In comparison, the leaf area meter method yielded a lower range of 22% to 28% of the total infected area. This indicates that the image-processing approach can capture a wider extent of infection. However, a deviation was observed between the two methods, ranging from -9% to 18% in the image processing results. Ensuring proper lighting conditions and installing an automatic camera movement system would significantly enhance the accuracy of disease severity measurements.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W3212748383",
+        "title": "Cropland Mapping Expansion for Production Forecast: Rainfall, Relative Humidity and Temperature Estimation",
+        "year": 2021,
+        "citations": 9,
+        "doi": "https://doi.org/10.5815/ijem.2021.05.03",
+        "journal": "International Journal of Engineering and Manufacturing",
+        "authors": [
+            "Prodipto Bishnu Angon",
+            "Imrus Salehin",
+            "Mahbubur Rahman Khan",
+            "Sujit Mondal"
+        ],
+        "keywords": [
+            "Productivity",
+            "Production (economics)",
+            "Cluster analysis",
+            "Agriculture",
+            "Food security",
+            "Agricultural productivity",
+            "Environmental science",
+            "Agricultural engineering",
+            "Cluster (spacecraft)",
+            "Population",
+            "Computer science",
+            "Statistics",
+            "Mathematics",
+            "Geography",
+            "Engineering",
+            "Economics"
+        ],
+        "abstract": "In the modern era agriculture development is the highly contribute field of food security. Data Science is one of the top analysis experimental methods for forecasting and mapping synchronize. In our study, we experiment with three major parameters (Rainfall, Relative Humidity and Temperature) that can be affected crop production rate as well as area-based mapping. To complete the procedure, the cluster groping and prediction system has created a machine learning BOT combined analysis system. Bangladesh and its 13 areas with 46 years of data have visualized with proper analysis and build up a 2D map of each separate production area. Multi Linear Regression (MLR) and KMean Clustering is the main key point algorithm for the production analysis. Experiment analyzing, we can see that some elements of our environment are closely associated with the productivity of the crop. An untactful environmental change on parameters (Rainfall, Humidity, and Temperature) reduces agricultural productivity by 32-38%. Developed model accuracy 91.25% forecasting methodological analysis for production mapping and prediction. Extreme population food security has ensured ICT and Agriculture combine BOT & EVPM method is essential for the scientific world. This study will allow farmers to choose the proper crop in the right environmental condition, which will play a key role in strengthening the economy of the country.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4361199412",
+        "title": "Germinative paddy seed identification using deep convolutional neural network",
+        "year": 2023,
+        "citations": 9,
+        "doi": "https://doi.org/10.1007/s11042-023-14914-z",
+        "journal": "Multimedia Tools and Applications",
+        "authors": [
+            "Mohammad Aminul Islam",
+            "Md. Rakib Hassan",
+            "Machbah Uddin",
+            "Md Shajalal"
+        ],
+        "keywords": [
+            "Computer science",
+            "Convolutional neural network",
+            "Hyperparameter",
+            "Artificial intelligence",
+            "Overfitting",
+            "Deep learning",
+            "Agricultural engineering",
+            "Transfer of learning",
+            "Identification (biology)",
+            "Normalization (sociology)",
+            "Pattern recognition (psychology)",
+            "Machine learning",
+            "Artificial neural network",
+            "Biology"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4406914707",
+        "title": "Comprehensive wheat lodging detection under different UAV heights using machine/deep learning models",
+        "year": 2025,
+        "citations": 9,
+        "doi": "https://doi.org/10.1016/j.compag.2025.109972",
+        "journal": "Computers and Electronics in Agriculture",
+        "authors": [
+            "Jianing Long",
+            "Zhao Zhang",
+            "Qu Zhang",
+            "Xiaohui Zhao",
+            "C. Igathinathane",
+            "Jianfei Xing",
+            "Chayan Kumer Saha",
+            "Wenyi Sheng",
+            "Han Li",
+            "Man Zhang"
+        ],
+        "keywords": [
+            "Artificial intelligence",
+            "Deep learning",
+            "Machine learning",
+            "Computer science",
+            "Engineering",
+            "Agricultural engineering",
+            "Computer vision"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4412459184",
+        "title": "Detection and localization of ripe tomato in greenhouse environment using Keras-based deep learning models",
+        "year": 2025,
+        "citations": 2,
+        "doi": "https://doi.org/10.1016/j.jafr.2025.102182",
+        "journal": "Journal of Agriculture and Food Research",
+        "authors": [
+            "Md. Shahinur Alam",
+            "Md. Rostom Ali",
+            "Anisur Rahman"
+        ],
+        "keywords": [
+            "Greenhouse",
+            "Deep learning",
+            "Artificial intelligence",
+            "Biology",
+            "Horticulture",
+            "Botany",
+            "Computer science"
+        ],
+        "abstract": "The global tomato industry faces increasing pressure to improve productivity and reduce labor costs, particularly in developing countries where manual harvesting remains the norm and is prone to inefficiencies. The development and adoption of automated tomato harvesting systems can significantly reduce reliance on manual labor. In response to the challenges in this field such as accurate detection and localization of ripe tomatoes amidst varying lighting conditions and occlusions, this study focused on developing state-of-the-art deep-learning models for detecting and localizing ripe tomatoes in greenhouses. Five deep-learning models were developed using pre-trained architectures based on MobileNetV2, DenseNet121, Xception, InceptionV3, and ResNet50. The Xception-based model emerged as the best performer, achieving the highest accuracy (96.97%), precision (96.32%), recall (96.99%), and F1-score (96.65%), and demonstrating superior generalization and stability in both detection and localization tasks. The ResNet50, DenseNet121, and InceptionV3-based models also performed well, though exhibited greater variability during testing. The MobileNetV2-based model, while faster in prediction (3.14 ms per image) and location extraction time (33.33 ms per image), showed reduced precision, making it more suitable for speed-critical applications. The findings highlight the potential of deep learning models, particularly Xception, in improving the accuracy and efficiency of precision farming practices in tomato harvesting. • Deep learning models were used to detect and localise ripe tomatoes efficiently. • Transfer learning improves model performances using pre-trained Keras architectures. • Xception-based model provides the highest accuracy for detection and localization. • MobileNetV2-based model is the fastest but shows reduced precision in tasks.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W2902602342",
+        "title": "Sugarcane yield mapping based on vehicle tracking",
+        "year": 2018,
+        "citations": 28,
+        "doi": "https://doi.org/10.1007/s11119-018-9621-2",
+        "journal": "Precision Agriculture",
+        "authors": [
+            "Abdul Momin",
+            "Tony E. Grift",
+            "Domingos Sárvio Magalhães Valente",
+            "Alan C. Hansen"
+        ],
+        "keywords": [
+            "Yield (engineering)",
+            "Tractor",
+            "Truck",
+            "Precision agriculture",
+            "Global Positioning System",
+            "Combine harvester",
+            "Event (particle physics)",
+            "Agricultural engineering",
+            "Tracking (education)",
+            "Field (mathematics)",
+            "Agriculture",
+            "Environmental science",
+            "Computer science",
+            "Engineering",
+            "Mathematics",
+            "Geography",
+            "Automotive engineering",
+            "Telecommunications"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W3204574584",
+        "title": "IFSG: Intelligence agriculture crop-pest detection system using IoT automation system",
+        "year": 2021,
+        "citations": 15,
+        "doi": "https://doi.org/10.11591/ijeecs.v24.i2.pp1091-1099",
+        "journal": "Indonesian Journal of Electrical Engineering and Computer Science",
+        "authors": [
+            "Imrus Salehin",
+            "S. M. Noman",
+            "Baki Ul-Islam",
+            "Israt Jahan Lopa",
+            "Prodipto Bishnu Angon",
+            "Ummya Habiba",
+            "Nazmun Nessa Moon"
+        ],
+        "keywords": [
+            "Automation",
+            "Internet of Things",
+            "Agriculture",
+            "Process (computing)",
+            "Computer science",
+            "Cloud computing",
+            "Agricultural engineering",
+            "Precision agriculture",
+            "Real-time computing",
+            "Embedded system",
+            "Engineering",
+            "Geography"
+        ],
+        "abstract": "The agricultural and technological combination is blessed for modern world life. Internet of things (IoT) is essential for comfort and development to our agriculture side. In our study, we detected the various pest using different types of sensors and this information has automatically sent to the farmer's mobile for the alert. All these sensors had a central database. Those sensors collect all the data and display the results compared to the central data. The High-image sensor will be able to detect all the rays emitted from the plant and another one is the gas sensor which is able to detect all the gases coming from the diseased plant. We mainly use sound sensor, MQ138, CMOSOV-7670, AMG-8833 for a better automation system. We test it with real-time environment conditions (40°C≤TA≤14°C). Crop pest detection automatic process is more efficient than the other detection process according to testing output. As a result, far-reaching changes in the agricultural sector are possible. To reduce extra cost and increasing more farming ability we need to IoT and Agriculture combinations more.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W3206220821",
+        "title": "Paddy seed variety identification using T20-HOG and Haralick textural features",
+        "year": 2021,
+        "citations": 13,
+        "doi": "https://doi.org/10.1007/s40747-021-00545-0",
+        "journal": "Complex & Intelligent Systems",
+        "authors": [
+            "Machbah Uddin",
+            "Mohammad Aminul Islam",
+            "Md Shajalal",
+            "Mohammad Afzal Hossain",
+            "Md. Sayeed Iftekhar Yousuf"
+        ],
+        "keywords": [
+            "Artificial intelligence",
+            "Histogram",
+            "Feature selection",
+            "Pattern recognition (psychology)",
+            "Computer science",
+            "Artificial neural network",
+            "Feature (linguistics)",
+            "Variety (cybernetics)",
+            "Image (mathematics)"
+        ],
+        "abstract": "Abstract The seed is an inevitable element for agricultural and industrial production. The non-destructive paddy seed variety identification is essential to assure paddy purity and quality. This research is aimed at developing a computer vision-based system to identify paddy varieties using multiple heterogeneous features, exploiting textural, external, and physical properties. We captured the paddy seed images without any fixed setup to make the system user friendly at both industry and farmer levels, which can lead to illumination problems in the images. To overcome this problem, we introduced a modified histogram oriented gradient (T20-HOG) feature that can describe the illumination, scale, and rotational variations of a paddy image. We also utilized the existing Haralick and traditional features and the dimensionality of the features is reduced by the Lasso feature selection technique. The selected features are used to train the feed-forward neural network (FNN) to predict the paddy variety. The experiments conducted on two different datasets: BDRICE, and VNRICE. Results of our method are shown in terms of four standard evaluation metrics, namely, accuracy, precision, recall, and F_1 score, and achieved 99.28%, 98.64%, 98.48%, and 98.56% score, respectively. We also compared our system efficiency with existing studies. The experimental results demonstrate that our proposed features are effective to identify paddy variety and achieved a new state-of-the-art performance. And we also observed that our newly proposed T20-HOG features have a major impact on overall system performance.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4396791296",
+        "title": "Remotely controlled smart monitoring system of hermetic paddy storage to reduce postharvest losses in Bangladesh",
+        "year": 2024,
+        "citations": 4,
+        "doi": "https://doi.org/10.1016/j.atech.2024.100468",
+        "journal": "Smart Agricultural Technology",
+        "authors": [
+            "Md. Shariful Islam",
+            "Sanjida Sadmani",
+            "Md. Rostom Ali",
+            "Nafis Sadique Sayem",
+            "Md. Hamidul Islam",
+            "Md. Abu Hanif",
+            "Md. Monjurul Alam"
+        ],
+        "keywords": [
+            "Postharvest",
+            "Environmental science",
+            "Agricultural engineering",
+            "Business",
+            "Engineering",
+            "Horticulture",
+            "Biology"
+        ],
+        "abstract": "In Bangladesh, where agriculture forms the backbone of the economy, efficient grain storage is crucial, particularly for paddy storage. Traditional methods like gunny bags and plastic containers are common, but the recent introduction of hermetic storage technologies, such as GrainPro bags and hermetic cocoons, have significantly reduced postharvest losses paddy. However, most research focuses on oxygen (O2) and carbon dioxide (CO2) levels in those open storage systems. This study introduces an innovative, cost-effective remote monitoring system for hermetically sealed grain storage, designed using locally sourced components, including a Digital Hygrometer, WiFi Mini IP Camera, and a Remote Controller unit. Tested over a 125-day period at Advanced Storage Lab, Bangladesh Agricultural University, the system effectively monitored the internal environment of the storage units. Key findings show that the internal temperature of the storage bags varied between 16.7°C and 29.2°C, demonstrating lesser fluctuation compared to the ambient temperature range of 16.1°C to 33.5°C. The relative humidity inside the storage units remained stable between 45% and 54%, in contrast to the external humidity range of 45% to 81.2%. Additionally, using the Steffe and Singh equation, an increase of 0.512% in Equilibrium Moisture Content (EMC) of paddy was recorded. Notably, there was no evidence of insect or mold growth after 125 days of storage. This study's remote monitoring system not only marks a significant advancement in hermetic grain storage technology but also contributes to sustainable agricultural practices. It provides a practical, real-time solution to monitor and manage key environmental parameters, ensuring the preservation of grain quality over time.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4403843580",
+        "title": "Design, Assembly and Test of a Low-Cost Vacuum Based Apple Harvesting Robot",
+        "year": 2024,
+        "citations": 2,
+        "doi": "https://doi.org/10.1007/978-981-97-7778-5_2",
+        "journal": "Smart agriculture",
+        "authors": [
+            "Wanjia Hua",
+            "Wenqiang Zhang",
+            "Zhao Zhang",
+            "Xiaohang Liu",
+            "Chayan Kumer Saha",
+            "Can Hu",
+            "Xufeng Wang"
+        ],
+        "keywords": [
+            "Test (biology)",
+            "Robot",
+            "Computer science",
+            "Horticulture",
+            "Engineering",
+            "Mechanical engineering",
+            "Artificial intelligence",
+            "Biology",
+            "Botany"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4412156320",
+        "title": "Development of automated real-time mango grader using machine vision technique",
+        "year": 2025,
+        "citations": 1,
+        "doi": "https://doi.org/10.1007/s44279-025-00281-w",
+        "journal": "Discover Agriculture",
+        "authors": [
+            "Abdullah Al Masum",
+            "Md. Mahedi Hasan Himel",
+            "M. Mirazus Salehin",
+            "Kazi Shakibur Rahman",
+            "Sahabuddin Ahamed",
+            "M. A. Kabir",
+            "Md Golam Kibria Bhuiyan",
+            "Anisur Rahman"
+        ],
+        "keywords": [
+            "Computer science",
+            "Computer vision",
+            "Artificial intelligence",
+            "Machine vision",
+            "Computer graphics (images)"
+        ],
+        "abstract": "Grading of agricultural produce, especially mango, is a significant factor in Bangladesh, crucial for maintaining quality standards in domestic and international markets. This study aims to construct an automated conveyor system with a machine vision system to acquire moving mango images. An image processing algorithm was developed to extract the area feature from the captured moving mango images and optimized an ejection system for real-time mango grading based on the extracted area feature of the mango. The images were acquired using image acquisition, and a size-based algorithm developed using MATLAB-GUI, which was both simple and successful in categorizing mangoes into three sizes based on area, achieving accuracy for Large (83.7%), Medium (85.5%), and Small (79.7%). The ejection accuracy was achieved for Small-Medium (83.9%), Small-Large (82.8%), and Large-Medium (90.1%). Finally, when all the mango samples were together, the ejection system achieved an accuracy of 89.1%. The automated system demonstrated its potential, achieving accuracy in the grading of mangoes. The prototype’s have shown the feasibility and potential benefits of future mechanization in mango grading processes in Bangladesh.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4414900883",
+        "title": "Enhanced IoT-based smart agro-farm security system through multi-sensor fusion and field validation",
+        "year": 2025,
+        "citations": 1,
+        "doi": "https://doi.org/10.1016/j.atech.2025.101512",
+        "journal": "Smart Agricultural Technology",
+        "authors": [
+            "Sagor Chowdhury",
+            "Nafis Sadique Sayem",
+            "Md. Rostom Ali",
+            "A. H. M. Osama Haque",
+            "Md. Shahinur Alam",
+            "Chayan Kumer Saha",
+            "Kazi Rahman"
+        ],
+        "keywords": [
+            "Arduino",
+            "Motion detection",
+            "Reliability (semiconductor)",
+            "Sensor fusion",
+            "Precision agriculture",
+            "Wireless",
+            "Hazard"
+        ],
+        "abstract": "• IoT-based smart agro-farm security and monitoring system • Real-time alert and hazard prevention technology for farm safety • Field-validated system ensuring high reliability and low false alarms • Cost-effective and farmer-friendly smart farming security solution • Sustainable smart farming by improving security and protecting farm assets The security and safety of agro-farm facilities are crucial for sustainable agricultural production. This study focuses on the modification of the existing IoT-based agro-farm security system by incorporating multiple advanced sensors, including an upgraded laser sensor, vibration sensor, PIR motion sensor, pyroelectric motion sensor, MQ-2 gas sensor, and a flame sensor. The system architecture consists of a sender station using Arduino Mega and a receiver station using Arduino Uno, with wireless communication facilitated by HC-12 transceiver modules and emergency notifications delivered via GSM. Laboratory evaluation was conducted in an Advanced Storage Lab, while field validation was carried out in the machinery shed and dairy farm sheds. The results showed that the laser sensor achieved 100% detection efficiency under all conditions. PIR and pyroelectric motion sensors achieved up to 90.5% efficiency at night-time, with better performance compared to day-time. Vibration sensors successfully detected varying disturbance intensities. Flame and gas sensors demonstrated reliable responses to fire and smoke incidents. Overall, the system achieved average detection efficiencies of 92.5% during daytime and 94.38% during nighttime, maintaining low false alarm rates. The integration of multiple sensors enhanced the system’s accuracy, reliability, and responsiveness to both security threats and fire hazards. This study validates the system’s potential as a practical solution for improving agro-farm security and advancing smart farming practices in Bangladesh. The developed system can contribute significantly to minimizing farm losses, safeguarding resources, and ensuring sustainable farm management.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4318334676",
+        "title": "Hybrid Convolution Neural Network with Transfer Learning Approach for Agro-Crop Leaf Disease Identification",
+        "year": 2023,
+        "citations": 5,
+        "doi": "https://doi.org/10.1007/978-3-031-24475-9_18",
+        "journal": "Lecture notes on data engineering and communications technologies",
+        "authors": [
+            "Md. Shamiul Islam",
+            "Ummya Habiba",
+            "Md Abu Baten",
+            "Nazrul Amin",
+            "Imrus Salehin",
+            "Tasmia Tahmida Jidney"
+        ],
+        "keywords": [
+            "Convolutional neural network",
+            "Computer science",
+            "Transfer of learning",
+            "Pattern recognition (psychology)",
+            "Artificial intelligence",
+            "Convolution (computer science)",
+            "Feature (linguistics)",
+            "Artificial neural network",
+            "Deep learning",
+            "Layer (electronics)",
+            "Identification (biology)",
+            "Contextual image classification",
+            "Novelty",
+            "Machine learning",
+            "Image (mathematics)"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4391132894",
+        "title": "BAU-Insectv2: An agricultural plant insect dataset for deep learning and biomedical image analysis",
+        "year": 2024,
+        "citations": 5,
+        "doi": "https://doi.org/10.1016/j.dib.2024.110083",
+        "journal": "Data in Brief",
+        "authors": [
+            "Imrus Salehin",
+            "Mahbubur Rahman Khan",
+            "Ummya Habiba",
+            "Nazmul Huda Badhon",
+            "Nazmun Nessa Moon"
+        ],
+        "keywords": [
+            "Convolutional neural network",
+            "Computer science",
+            "Deep learning",
+            "Scope (computer science)",
+            "Artificial intelligence",
+            "Agriculture",
+            "Agricultural pest",
+            "Data science",
+            "Machine learning",
+            "Ecology",
+            "Agricultural engineering",
+            "Biology",
+            "Engineering"
+        ],
+        "abstract": "\"BAU-Insectv2\" represents a novel agricultural dataset tailored for deep learning applications and biomedical image analysis focused on plant-insect interactions. This dataset encompasses a diverse collection of high-resolution images capturing intricate details of plant-insect interactions across various agricultural settings. Leveraging deep learning methodologies, this study aims to employ convolutional neural networks (CNN) and advanced image analysis techniques for precise insect detection, classification, and understanding of insect-related patterns within agricultural ecosystems. We mainly focus on addressing insect-related issues in South Asian crop cultivation. The dataset's extensive scope and high-quality imagery provide a robust foundation for developing and validating models capable of accurately identifying and analyzing diverse plant insects. The dataset's utility extends to biomedical image analysis, fostering interdisciplinary research avenues across agriculture and biomedical sciences. This dataset holds significant promise for advancing research in agricultural pest management, ecosystem dynamics, and biomedical image analysis techniques.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4403843569",
+        "title": "Research Progress on Key Technology of Apple Harvesting Robots in Structured Orchards",
+        "year": 2024,
+        "citations": 1,
+        "doi": "https://doi.org/10.1007/978-981-97-7778-5_1",
+        "journal": "Smart agriculture",
+        "authors": [
+            "Wanjia Hua",
+            "Wenqiang Zhang",
+            "Zhao Zhang",
+            "Xiaohang Liu",
+            "Chayan Kumer Saha",
+            "N. S. Mustafa",
+            "Dina Saber Salama"
+        ],
+        "keywords": [
+            "Key (lock)",
+            "Robot",
+            "Computer science",
+            "Engineering",
+            "Agricultural engineering",
+            "Artificial intelligence",
+            "Operating system"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W2274393364",
+        "title": "Automatic recognition of pulse crops using image processing",
+        "year": 2015,
+        "citations": 1,
+        "doi": "https://doi.org/10.3329/ralf.v2i2.25001",
+        "journal": "Research in Agriculture Livestock and Fisheries",
+        "authors": [
+            "Muhammad Mustagis Billah",
+            "Muhammad Ashik E Rabbani",
+            "Bu Tayeb Muhammad Alimuzzaman"
+        ],
+        "keywords": [
+            "RGB color model",
+            "Artificial intelligence",
+            "Pattern recognition (psychology)",
+            "Nut",
+            "Image processing",
+            "Classifier (UML)",
+            "Computer science",
+            "Mathematics",
+            "Computer vision",
+            "Image (mathematics)",
+            "Engineering"
+        ],
+        "abstract": "The present study was explored the feasibility of implementing fast and reliable computer-based systems for the automatic recognition of pulse crops from color and gray intensity images. Pulse crops size, shape, color and texture characteristics are obtained by standard image-processing techniques and their discriminating power as classification features was assessed. These investigations were performed on a database containing 102 images of most common four pulse crops that were Lentil, Ground Nut, Chick-pea and Split-pea. Each image contains approximately 15-20 pulses of same and mix varieties together and considers the implementation of a simple RGB and gray color model for recognition. The results indicate that classifier based on an adequately selected set of classification features has an excellent performance. The success rates of Lentil, Ground Nut, Chick-pea and Split-pea were 90.02%, 90.33%, 91.96% and 83.58%, respectively. In addition, the recognition gave highest percentages using distinct characteristics as classification features.Res. Agric., Livest. Fish.2(2): 215-220, August 2015",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4388511596",
+        "title": "Deep Learning Models for Real-Time Identification of Agro Plant Insects with Image Augmentation Effect Analysis on a Small Custom Dataset",
+        "year": 2023,
+        "citations": 1,
+        "doi": "https://doi.org/10.2139/ssrn.4619643",
+        "journal": "SSRN Electronic Journal",
+        "authors": [
+            "Imrus Salehin",
+            "Nazrul Amin",
+            "Md Abu Baten",
+            "Md. Shamiul Islam",
+            "Prodipto Bishnu Angon",
+            "Nazmun Nessa Moon"
+        ],
+        "keywords": [
+            "Identification (biology)",
+            "Artificial intelligence",
+            "Image (mathematics)",
+            "Machine learning",
+            "Computer science",
+            "Pattern recognition (psychology)",
+            "Biology",
+            "Botany"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W2089344376",
+        "title": "Computer Based Tools to Locate and Measure the Disease Infected Area of Rice Leaves",
+        "year": 2014,
+        "citations": 0,
+        "doi": "https://doi.org/10.3329/pa.v18i2.18210",
+        "journal": "Progressive Agriculture",
+        "authors": [
+            "MM Billah",
+            "MM Bhuiyan",
+            "MA Ashraf"
+        ],
+        "keywords": [
+            "Pixel",
+            "Software",
+            "Computer science",
+            "Image processing",
+            "Field (mathematics)",
+            "Measure (data warehouse)",
+            "Metre",
+            "Computer vision",
+            "Artificial intelligence",
+            "Image (mathematics)",
+            "Data mining",
+            "Mathematics"
+        ],
+        "abstract": "Computer based image processing system has been developed to automatically calculate the damaged area and also to identify the location of disease infected area of rice leaves. The developed image processing system separates the infected regions on leaf by pixel-wise processing. The color intensities associated with image pixels are used as inputs, which are taken by the software and produce the desired output. Experimental results show that the proposed system can produce accurate results in every case whereas conventional eye-estimation technique is not accurate. The amount of damaged area, as identified by proposed software system, can potentially be used in many decision making processes, like determination of the amount of pesticides need to be sprayed in a field. Moreover, an automated machine can be combined with this software to eliminate the requirement of human operators. Also this system may eliminate the requirement of costly Leaf Area Meter.DOI: http://dx.doi.org/10.3329/pa.v18i2.18210 Progress. Agric. 18(2): 209 - 213, 2007",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W2953903228",
+        "title": "Performance evaluation of a manual and a motor-operated maize seeder",
+        "year": 2019,
+        "citations": 0,
+        "doi": "https://doi.org/10.3329/jbau.v17i2.41990",
+        "journal": "Journal of the Bangladesh Agricultural University",
+        "authors": [
+            "Md. Samiul Basir",
+            "Muhammad Mustagis Billah",
+            "Muhammad Ashik-E- Rabbani"
+        ],
+        "keywords": [
+            "Seeder",
+            "Mathematics",
+            "Animal science",
+            "Seeding",
+            "Agronomy",
+            "Biology"
+        ],
+        "abstract": "A motor-operated maize seeder was designed and fabricated. The performance of the seeder was tested in laboratory and compared with a manual-operated seeder. Hybrid maize seed variety, Sunshine NK40 by Syngenta, was used for the performance test of the seeder during January to April/2017. The two seeders, manual-operated and motor-operated, provided an average seed spacing of 22.48 cm and 20.94 cm, respectively, while the standard seed spacing for maize is 20 cm. The seed spacing of the motor-operated seeder varied from the standard value because of the trapping of seed between the seed hopper and metering device. The missing rate of the manual seeder was 13.2% while the motor-operated seeder provided a missing rate of 5.9%. Due to constant forward speed, the motor-operated seeder resulted in 2.3 times lesser missing rate than the manual seeder. The seed rate of the manual- and motor-operated seeder was found to be 30 kg/ha and 25.7 kg/ha, respectively, although both the seeders were calibrated to maintain a constant seed rate of 25 kg/ha. The field capacity and field efficiency of the existing manual seeder was found 0.128 ha/h and 76.65%, respectively, whereas the field capacity and field efficiency of the motor-operated seeder was found 0.135ha/h and 74.76%, respectively. The motor-operated seeder has a limitation of time loss during turning and the required time loss resulted in low field capacity and field efficiency. Break-even analysis shows that at the yearly use of 0.23 hectares, the operation cost of manual seeder and hand application method were the same. Therefore, manual seeder will be beneficial to the farmers when the annual use exceeds 0.23 hectares of land. Compared to manually-operated seeder, the motor-operated seeder can reduce seed requirement by reducing missing rate and save labor and time of operation if the time loss during turning can be minimized. J. Bangladesh Agril. Univ. 17(2): 251–257, June 2019",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4320736766",
+        "title": "Improve CNN Model Agro-Crop Leaf Disease Identification Based on Transfer Learning",
+        "year": 2023,
+        "citations": 0,
+        "doi": "https://doi.org/10.1007/978-3-031-25088-0_22",
+        "journal": "Communications in computer and information science",
+        "authors": [
+            "Md. Shamiul Islam",
+            "Ummya Habiba",
+            "Md Abu Baten",
+            "Nazrul Amin",
+            "Imrus Salehin",
+            "Tasmia Tahmida Jidney"
+        ],
+        "keywords": [
+            "Convolutional neural network",
+            "Computer science",
+            "Transfer of learning",
+            "Residual neural network",
+            "Convolution (computer science)",
+            "Pattern recognition (psychology)",
+            "Identification (biology)",
+            "Artificial intelligence",
+            "Layer (electronics)",
+            "Deep learning",
+            "Artificial neural network",
+            "Algorithm",
+            "Chemistry",
+            "Botany"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4405125757",
+        "title": "MATLAB Based Rice Leaf Disease Detection Using Texture Analysis of Digital Image Processing",
+        "year": 2024,
+        "citations": 0,
+        "doi": "https://doi.org/10.70729/se241003220340",
+        "journal": "International Journal of Scientific Engineering and Research",
+        "authors": [
+            "Firoz Sarkar"
+        ],
+        "keywords": [
+            "MATLAB",
+            "Computer science",
+            "Texture (cosmology)",
+            "Image processing",
+            "Artificial intelligence",
+            "Digital image processing",
+            "Computer vision",
+            "Digital image",
+            "Digital image analysis",
+            "Image texture",
+            "Image (mathematics)",
+            "Image analysis",
+            "Pattern recognition (psychology)",
+            "Computer graphics (images)"
+        ],
+        "abstract": "Every day, our society becomes more and more reliant on technology.However, agriculture is essential to our continued existence.One of the main food grains by agriculture production is rice.Approximately half of the global populace depends on it for food, and it creates a significant number of jobs.Therefore, it is crucial to mitigate rice plant diseases properly.Three rice leaf diseasesbacterial leaf blight, brown spot, and leaf smut are proposed to be detected using the model developed in this study. Texture analysis of digital image processing has been used in this paper. In MATLAB statistical features of texture analysis has been calculated for diseases affected and healthy leaf of rice. Calculated values have been compared for detection and classification. The precision level of the results has been very satisfactory (bacterial leaf blight-71%, brown spot-87% & leaf smut-73%).",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4406015440",
+        "title": "Soil Wetness Classification in Agriculture Using Machine Learning Models",
+        "year": 2024,
+        "citations": 0,
+        "doi": "https://doi.org/10.9734/ajsspn/2024/v10i4451",
+        "journal": "Asian Journal of Soil Science and Plant Nutrition",
+        "authors": [
+            "S M Abdullah Al Shuaeb",
+            "Md. Rakib Hassan",
+            "Machbah Uddin"
+        ],
+        "keywords": [
+            "Agriculture",
+            "Agricultural engineering",
+            "Agroforestry",
+            "Environmental science",
+            "Soil science",
+            "Computer science",
+            "Machine learning",
+            "Geography",
+            "Engineering",
+            "Archaeology"
+        ],
+        "abstract": "Soil wetness is the most important factor for a plant to survive. If the soil is completely dry for a long time, the plants will perish. Many plants will also die if the soil is submerged in the water for a long period of time. Without water, plants will not be able to take nutrients from the soil. Besides, different plants have different soil wetness or moisture requirements. To ensure proper plant growth, soil wetness levels should be monitored and maintained continuously. But most of the time, it is not possible to continuously monitor the water level manually. Therefore, in this work, we have proposed an image-based soil wetness classifier using different machine learning algorithms. We have classified the soil in six different wetness levels and have used five machine learning algorithms for classifying the soil wetness levels as an artificial neural network, convolutional neural network, decision tree, k-nearest neighbor, and support vector machine. We have compared these algorithms and found that the convolutional neural network achieves the highest accuracy which is 97.7%. Our proposed method can be used by the stakeholders to increase crop production by ensuring proper soil water levels for continuous plant growth.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4406334637",
+        "title": "Ground straw mulching level classification based on a terral grid system and deep learning",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.1016/j.compag.2024.109893",
+        "journal": "Computers and Electronics in Agriculture",
+        "authors": [
+            "Shan Jiang",
+            "Hongwen Li",
+            "Zhao Zhang",
+            "Kaidong Liu",
+            "Caiyun Lu",
+            "Chao Wang",
+            "Chayan Kumer Saha",
+            "Rongrong Li",
+            "Zhengyang Wu",
+            "Zongfu Yang",
+            "Dong He"
+        ],
+        "keywords": [
+            "Straw",
+            "Mulch",
+            "Grid",
+            "Environmental science",
+            "Computer science",
+            "Artificial intelligence",
+            "Agricultural engineering",
+            "Machine learning",
+            "Engineering",
+            "Mathematics",
+            "Agronomy"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4410007333",
+        "title": "Multimodal Fusion Approach for Robust Apple Detection in Smart Farming",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.2139/ssrn.5230377",
+        "journal": "SSRN Electronic Journal",
+        "authors": [
+            "Afshin Azizi",
+            "Zhao Zhang",
+            "C. Igathinathane",
+            "Xu Li",
+            "Chayan Kumer Saha"
+        ],
+        "keywords": [
+            "Fusion",
+            "Agriculture",
+            "Computer science",
+            "Artificial intelligence",
+            "Sensor fusion",
+            "Information fusion",
+            "Biology",
+            "Linguistics",
+            "Philosophy"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4411097624",
+        "title": "Tomato stem scar detection using C3Ghost-based improved YOLOv5 model",
+        "year": 2024,
+        "citations": 0,
+        "doi": "https://doi.org/10.1145/3723178.3723300",
+        "journal": "",
+        "authors": [
+            "S.M. Jahidul Islam",
+            "Machbah Uddin",
+            "Md. Rakib Hassan",
+            "Muhammad Mustagis Billah"
+        ],
+        "keywords": [
+            "Computer science"
+        ],
+        "abstract": "The tomato is an important vegetable worldwide due to its increasing demand, which includes household cooking, industries, and restaurants.A specific structure is followed for arranging tomatoes in food industries, where the tomatoes are usually placed in packets with the stem scar on top.A stem scar is an area on the top of a tomato fruit whose shape, smoothness, and diameter determine tomato freshness.As a result, it is considered a reliable indicator of tomato quality.So, identifying the stem scar from different angles is a challenging task due to texture disturbance, partial occlusion, etc. Different studies mentioned that the above challenges can be overcome by applying deep learning approaches.Therefore, this research proposes a modified YOLOv5 algorithm to identify the stem scar of tomatoes by adapting a C3Ghost module in the backbone part to reduce computational costs.To enhance the overall detection rate, two activation layers of leaky ReLU with a negative slope of 0.1, a non-maximum suppression, and an extra convolution module with padding are added to the neck region.A self-generated dataset is prepared and used to test and compare the proposed modified YOLOv5 method with the existing YOLOv5 algorithm.In the case of performance evaluation, the mean average precision (mAP) of the model is 98% which is 4.6% better than the existing model.Hence, it can be used for industrial tomato grading at a low cost.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4412847978",
+        "title": "Multimodal Fusion Approach for Robust Apple Detection in Smart Agricultural Systems",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.2139/ssrn.5375987",
+        "journal": "SSRN Electronic Journal",
+        "authors": [
+            "Afshin Azizi",
+            "Zhao Zhang",
+            "C. Igathinathane",
+            "Chayan Kumer Saha"
+        ],
+        "keywords": [
+            "Fusion",
+            "Agriculture",
+            "Computer science",
+            "Information fusion",
+            "Artificial intelligence",
+            "Linguistics",
+            "Biology",
+            "Philosophy",
+            "Ecology"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4415310902",
+        "title": "Climate-Resilient Technologies for Smart Agriculture",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.1007/978-3-032-00190-0_17",
+        "journal": "Advances in global change research",
+        "authors": [
+            "Mohammad Abdul Kader",
+            "Arif Jewel",
+            "Anand Mishra",
+            "M. A. Mojid"
+        ],
+        "keywords": [
+            "Agriculture",
+            "Food security",
+            "Precision agriculture",
+            "Agricultural productivity",
+            "Climate change",
+            "Resilience (materials science)",
+            "Sustainable agriculture",
+            "Climate resilience",
+            "Sustainability"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W4417471118",
+        "title": "Affordable and Scalable IoT Sensor Nodes for Sustainable Smart Farming",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.1109/isemantic67418.2025.11291687",
+        "journal": "",
+        "authors": [
+            "Md Shahriar Kabir",
+            "Khokan Kumer Sarker",
+            "Khalid Mahmud Niloy",
+            "Md. Ismail Hossain Mofazzol",
+            "M. G. Mostofa Amin",
+            "Chaity Sarker"
+        ],
+        "keywords": [
+            "Scalability",
+            "Internet of Things",
+            "Precision agriculture",
+            "Resource (disambiguation)",
+            "Soil moisture sensor",
+            "Field (mathematics)",
+            "Agriculture",
+            "Intelligent sensor"
+        ],
+        "abstract": "Smart agriculture (SA) technologies based on the Internet of Things (IoT) have the potential to improve resource efficiency and sustainability; however, their adoption in Bangladesh and South Asia remains limited due to high costs and limited availability of sensor devices. To address these challenges, an affordable design is developed to enable broader adoption of smart agriculture practices. The system’s cost was reduced by using locally available components, a custom-designed PCB, and in-house waterproof enclosures, avoiding imported parts. To ensure suitability for harsh outdoor environments, commercially available non-weatherproof sensor circuit boards were housed in custom 3D-designed enclosures. Performance was optimized through field testing to ensure the system’s reliability. Optimization of temperature, light, and humidity sensors achieved correlations of 0.99, 0.90, and 0.90, respectively, against calibrated handheld instruments used for lab and field validation. Soil moisture and electrical conductivity sensors, stabilized by duty-cycled sensing via a switching circuit, showed correlations of 0.80 and 0.90, respectively, with the same reference. The final cost to build the sensor-based system was $113, considering all possible expenses, which is even lower than the cost of an imported sensor probe (the TEROS-12 costs $450). The developed design can help local manufacturers and stakeholders develop cost-effective solutions that are affordable for small- and medium-scale farmers.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7117477563",
+        "title": "Accessible AI-powered poultry disease diagnostics: development, validation, and web deployment of a farmer-friendly MobileNet-based system for coccidiosis and salmonella detection in resource-constrained settings",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.1016/j.psj.2025.106338",
+        "journal": "Poultry Science",
+        "authors": [
+            "Al Momen Pranta"
+        ],
+        "keywords": [
+            "Software deployment",
+            "Benchmark (surveying)",
+            "Pipeline (software)",
+            "Poultry farming",
+            "Convolutional neural network",
+            "Inference",
+            "Transfer of learning",
+            "Support vector machine",
+            "Random forest"
+        ],
+        "abstract": "Automated detection of diseases in the poultry farming industry is seriously challenged in resource-limited farming environments where computational resources and technical expertise are scarce. This work fills this gap, via systematic evaluation of lightweight transfer learning architectures for practicalpro deployment. Two state-of-the-art pre-trained Convolutional Neural Network (CNN) models, MobileNetV2 and MobileNetV3Small, were tested along with three traditional Machine Learning Models (Support Vector Machine (SVM), Logistic Regression (LR) and K-Nearest Neighbours (KNN)) by using a balanced dataset containing 6436 images of faecal samples from three classes: Coccidiosis, Salmonella and Healthy. MobileNetV2-SVM showed better performance with 96.17% test accuracy (96% precision, recall, and F1-score), which was much better than other pipelines based on MobileNetV3Small (maximum 83.94% accuracy). The optimized pipeline achieves real-time inference at 61 milliseconds per image, enabling deployment on standard hardware. A publicly accessible web-based application was developed, allowing farmers and veterinary practitioners to perform smartphone-based disease classification without specialized expertise, democratizing AI-powered diagnostics for resource- limited agricultural settings. This research establishes a systematic benchmark for lightweight feature extraction architectures combined with traditional machine learning classifiers in poultry disease detection and demonstrates that practical, farmer-accessible AI diagnostics can achieve clinical-grade accuracy even in resource constrained environments.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7125155101",
+        "title": "An Intelligent Image-Based Approach for Classification of Bangladeshi Pineapple Varieties",
+        "year": 2026,
+        "citations": 0,
+        "doi": "https://doi.org/10.9734/ajrcos/2026/v19i1815",
+        "journal": "Asian Journal of Research in Computer Science",
+        "authors": [
+            "Juwel Das Asish",
+            "Mahbubun Nahar",
+            "S M Abdullah Al Shuaeb",
+            "Md. Mizanur Rahman"
+        ],
+        "keywords": [
+            "Decision tree",
+            "Variety (cybernetics)",
+            "Feature (linguistics)",
+            "Pattern recognition (psychology)",
+            "Tree (set theory)",
+            "Field (mathematics)",
+            "Quality (philosophy)",
+            "Identification (biology)",
+            "Feature extraction"
+        ],
+        "abstract": "In Bangladesh, pineapple variety identification is still largely dependent on experience and eye-tracking. As a result, there is a possibility of misclassification in marketing, grading, pricing, and agricultural supply chain management. This study proposes a feature-based machine learning approach to automatically identify varieties from pineapple images. In the proposed approach, noise reduction, contrast adjustment, and fruit region (ROI) separation will be performed through image preprocessing. Then, three classes of features—color, texture, and shape—will be extracted to create a composite feature vector, where RGB/HSV-based statistical features will be used for color features, LBP/GLCM-based descriptors for texture features, and contour-based metrics (such as area, perimeter, circularity, and aspect ratio) will be used for shape features. The collected dataset will be divided into training and testing parts, and the varieties will be classified using Decision Tree and k-Nearest Neighbors (KNN) algorithms. Accuracy, precision, recall, and F1-score will be used to measure the effectiveness of the models. The research presents a solution that can be implemented at low computational cost, which can provide effective support for rapid variety identification, quality control, and agricultural decision-making at the field level. The dataset consists of three pineapple varieties with a total of 1410 images after augmentation, divided into 80% training and 20% testing sets. Decision Tree and K-Nearest Neighbor classifiers were employed for classification, where texture-based feature combinations showed the best performance. The proposed low-cost and interpretable framework can support farmers, traders, and agricultural stakeholders in variety identification, quality control, and supply chain decision-making.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7125412938",
+        "title": "Machine Learning-based Automatic Grading of Mangoes",
+        "year": 2026,
+        "citations": 0,
+        "doi": "https://doi.org/10.9734/ajpas/2026/v28i1855",
+        "journal": "Asian Journal of Probability and Statistics",
+        "authors": [
+            "Juwel Das Asish",
+            "Md. Rakib Hassan",
+            "S M Abdullah Al Shuaeb",
+            "Md. Mizanur Rahman"
+        ],
+        "keywords": [
+            "Grading (engineering)",
+            "Convolutional neural network",
+            "Support vector machine",
+            "Decision tree",
+            "Artificial neural network"
+        ],
+        "abstract": "Automation in agriculture can improve product quality and consistency while reducing labor and time costs. Manual mango grading is often slow, subjective, and error-prone; therefore, an automated grading approach is desirable. In this study, we propose an image-based mango grading framework that classifies mangoes into four grades (green, semi-ripe, ripe, and rotten) using five models: Artificial Neural Network (ANN), Decision Tree (DT), k-Nearest Neighbors (KNN), Support Vector Machine (SVM), and Convolutional Neural Network (CNN). We collected 4,207 mango images from multiple markets and locations and used a 70%/30% train–test split. Performance was evaluated using Accuracy, Precision, Recall, and F1-score across five repeated runs. CNN achieved the best overall performance (mean accuracy ≈ 0.99) and consistently outperformed the classical machine-learning baselines, indicating that deep learning can provide a reliable solution for automated mango grading and can be extended to other agricultural products.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7129318998",
+        "title": "Deep Learning for Advancing Weed Management",
+        "year": 2026,
+        "citations": 0,
+        "doi": "https://doi.org/10.1079/9781836991120.0014",
+        "journal": "CABI biotechnology series.",
+        "authors": [
+            "Shreedevi Jinnur",
+            "Charan Babu Ankela",
+            "D.J. Kotresh",
+            "Chappali Harendra",
+            "Jhonson Raju Sankati",
+            "T.M. Tanjina Tarannum",
+            "Subrata Goswami",
+            "Maksud Hasan Shah",
+            "Santanu Kundu",
+            "Md Mazharul Islam"
+        ],
+        "keywords": [
+            "Weed",
+            "Deep learning",
+            "Weed control",
+            "Control (management)"
+        ],
+        "abstract": "Traditional methods of weed management often lead to herbicide overuse, environmental harm, and the emergence of herbicide-resistant weed species. To address these challenges, smart spraying systems equipped with sensor technology and advanced AI models have emerged, offering sustainable, site-specific weed control solutions, which are collectively referred to as deep learning (DL). Despite the similarities between crops and weeds, DL techniques show promising results in extracting and distinguishing traits. This chapter emphasizes DL-driven weed management, highlighting the possibility of real-time weed detection, high-accuracy classification, and control of weeds.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7150907276",
+        "title": "An enhanced you only look once model for multi-class apple detection in natural orchard environments",
+        "year": 2026,
+        "citations": 0,
+        "doi": "https://doi.org/10.1016/j.engappai.2026.114733",
+        "journal": "Engineering Applications of Artificial Intelligence",
+        "authors": [
+            "Xiaohang Liu",
+            "Zhao Zhang",
+            "Jiangfan Yu",
+            "Wanjia Hua",
+            "Xu Li",
+            "Han Li",
+            "Man Zhang",
+            "Chayan Kumer Saha"
+        ],
+        "keywords": [
+            "Orchard",
+            "Natural (archaeology)",
+            "Greenhouse",
+            "Simulation modeling"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7153248208",
+        "title": "Mapping recent trends in artificial intelligence research for sustainable agriculture: a bibliometric and systematic review",
+        "year": 2026,
+        "citations": 0,
+        "doi": "https://doi.org/10.1007/s44163-026-01024-6",
+        "journal": "Discover Artificial Intelligence",
+        "authors": [
+            "A K M Kanak Pervez",
+            "Md. Shahriar Kabir",
+            "Foyez Ahmed Prodhan",
+            "M. Hammadur Rahman",
+            "Abhijit Roy",
+            "Md Mahedi"
+        ],
+        "keywords": [
+            "Sustainability",
+            "Transformative learning",
+            "Scopus",
+            "Agriculture",
+            "Generalizability theory",
+            "Sustainable agriculture",
+            "Bibliometrics",
+            "Big data"
+        ],
+        "abstract": "This work presents a bibliometric analysis and systematic literature review of artificial intelligence (AI) for sustainable agriculture (SA) using 645 documents in the Scopus database (2010–2025). The upward trend in AI publications is apparent in our analysis, which shows a yearly growth rate of 12.69%. Output is expected to rise in 2024. The largest contributors: India: 120 papers, China: 60 papers. AI research on sustainable agriculture has a strong interest in Machine learning (especially, deep learning), precision agriculture, and the IoT. They are applied for resource optimization, plant monitoring, climate change adaptation and the increase of efficiency. Nevertheless, there is an underrepresentation from Africa and South America in the literature, indicating a requirement for locally tailored AI solutions that account for different agroecological conditions. A major finding is an upward trend of interdisciplinary cooperation, and journals like Sustainability or Lecture Notes in Networks and Systems play a great role in this aspect. Yet, various challenges remain, including lack of data problems, lack of model generalizability difficulties, as well as ethical concerns like algorithmic bias and job displacement. Moreover, high costs of infrastructure and resistance from smallholder farmers are real challenges. Despite these naysayers, advances in AI have transformative promise. Solutions that combine systems, such as blockchain and CRISPR/CAS9, present routes to discoveries, but more research is required. Findings highlight the need for transparency, explainable AI frameworks, and strong international collaboration to advance smart technologies for sustainable agriculture, ensuring equitable, efficient, and context-specific innovation globally.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7153894590",
+        "title": "MFDP-LeafNet: A few-shot learning method for plant species classification using multi-feature and historical dynamic prototypical network",
+        "year": 2026,
+        "citations": 0,
+        "doi": "https://doi.org/10.1007/s11042-026-21554-6",
+        "journal": "Multimedia Tools and Applications",
+        "authors": [
+            "Md Ismail Hossen",
+            "Mohammad Awrangjeb",
+            "Shirui Pan",
+            "Mohammad Aminul Islam",
+            "Abdullah Al Mamun"
+        ],
+        "keywords": [
+            "Discriminative model",
+            "Robustness (evolution)",
+            "Adaptability",
+            "Inference",
+            "Autoencoder",
+            "Feature (linguistics)",
+            "Benchmark (surveying)",
+            "Redundancy (engineering)"
+        ],
+        "abstract": "This paper proposes MFDP-LeafNet, a novel framework designed to address the challenges associated with leaf classification using few-shot learning (FSL) with limited labelled data. Existing FSL models often struggle with insufficient training data, rely on additional learning strategies, suffer from limited feature diversity, and lack adaptability during inference. These issues limit the generalisation capability, particularly when dealing with variations in leaf shape, texture, and lighting conditions. To overcome these challenges, MFDP-LeafNet introduces a multi-backbone feature integration (MFI) module and a novel historical dynamic prototypical network (HDPN) module. Firstly, the MFI module leverages multiple pre-trained models to capture diverse feature representations, improving the model’s generalisation across diverse leaf categories. To address the computational overhead of this approach, a sparse autoencoder is incorporated with the MFI module, which selects the most discriminative features, thereby optimising computational efficiency. Secondly, the HDPN module enables adaptive learning during inference without the need for additional training. To validate the robustness of MFDP-LeafNet, we have conducted experiments across a diverse set of datasets, including three plant leaf datasets (Swedish Leaf, Flavia Leaf, Egyptian Plant Leaf), two widely used FSL benchmark datasets (MiniImageNet and FC100), and one plant disease dataset (PlantVillage). The experimental results across all datasets demonstrate that MFDP-LeafNet achieves competitive or improved performance compared with state-of-the-art models. The code is available at the following link: https://github.com/ismailmmu/MFDP-LeafNet .",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7160449092",
+        "title": "MedLeafNet: A Novel CNN Framework for Interpretable Multi-Species Medicinal Leaf Disease Classification Using SHAP and LIME",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.1109/iccit68739.2025.11491517",
+        "journal": "",
+        "authors": [
+            "Sheikh Akid Bari Rafee",
+            "Md Asif Shahriar Arpon",
+            "Md. Moinul Islam",
+            "Farzana Anjum Oishy",
+            "Shah Rubayet Ahmed",
+            "Pulak Deb Nath"
+        ],
+        "keywords": [
+            "Pattern recognition (psychology)",
+            "Lime",
+            "Feature (linguistics)",
+            "Feature extraction",
+            "Identification (biology)"
+        ],
+        "abstract": "Medical plants are considered a very important source of therapeutic compounds. Still, they are also prone to foliar diseases that can greatly impact the quality and production of these compounds. Timely and accurate disease identification is therefore essential to preserve their medicinal value. This paper presents MedLeafNet, a convolutional neural network (CNN) that performs disease classification in four medicinal species, namely Cinnamomum camphora, Terminalia chebula, Moringa oleifera, and Azadirachta indica. The model features residual connections, Swish activation, Dropout, and Batch Normalization of a trained backbone of Xception that helps in improving feature extractability and learning stability. MedLeafNet was compared to DenseNet201, VGG19, Xception, InceptionV3 and MobileNetV2. Findings demonstrate that MedLeafNet has a high classification accuracy, precision, recall, and F1-scores of between 0.96 and 0.99. Consistency was verified by the use of ROC curves, confusion matrices, and learning curves, and SHAP and LIME were used to verify that the model concentrates on disease-relevant parts of the leaf. Overall, the work offers a practical and decipherable framework that can be used to develop automated disease detection in medicinal plants, which is an underexplored field relative to food and commercial crops.",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7161404912",
+        "title": "Differentiated pruning point localization and pose estimation method for tomato lateral branch pruning robots under various occlusion scenarios",
+        "year": 2026,
+        "citations": 0,
+        "doi": "https://doi.org/10.1016/j.eswa.2026.132888",
+        "journal": "Expert Systems with Applications",
+        "authors": [
+            "Dezhi Wang",
+            "Y. T. Zhang",
+            "X E Wang",
+            "Yinyan Shi",
+            "Yanyu CHEN",
+            "Xi Zhang",
+            "Qingyu Wang",
+            "Zhen Xu",
+            "Huixing Huang",
+            "Anjuman Akter"
+        ],
+        "keywords": [
+            "Pruning",
+            "Point cloud",
+            "Pose",
+            "Feature (linguistics)",
+            "Pattern recognition (psychology)",
+            "Point (geometry)"
+        ],
+        "abstract": "",
+        "topic_slug": "smart_agri"
+    },
+    {
+        "id": "https://openalex.org/W7162529790",
+        "title": "Lightweight and Explainable CNN for Accurate Multi-Species Medicinal Leaf Disease Detection",
+        "year": 2025,
+        "citations": 0,
+        "doi": "https://doi.org/10.1109/wiecon-ece69386.2025.11525927",
+        "journal": "",
+        "authors": [
+            "Jannatul Ferdous Riva",
+            "Bibi Aysha Raha",
+            "Md Asif Shahriar Arpon",
+            "Foujia Afrose Tanha",
+            "Farzana Anjum Oishy"
+        ],
+        "keywords": [
+            "Pattern recognition (psychology)",
+            "Feature (linguistics)",
+            "Feature extraction",
+            "Identification (biology)",
+            "Disease"
+        ],
+        "abstract": "Medicinal plants are very important in terms of therapeutic uses, and their yield is often at risk due to diseases. These diseases are hard to identify accurately and automatically because they have subtle differences in the textures, colors, and shapes of leaves. This study presents Light-MedLeafNet, a lightweight CNN with only 0.07 M parameters, developed from scratch for multi-species medicinal leaf disease classification. The model was trained and tested on the publicly available AIMedLeafX dataset, which included four species (Cinnamomum camphora, Terminalia chebula, Moringa oleifera, and Azadirachta indica) with 13 classes. Light-MedLeafNet reached 96-97% accuracy, matching that of DenseNet201 using much less computing power. Initial tests using confusion matrices showed correct predictions on a class-wise basis with few misclassifications, even between similar disease classes. Also, SHAP and LIME analysis revealed that the model was based on disease-related areas, which offered quality interpretability and transparency. In general, Light-MedLeafNet provides a computationally efficient, robust, and understandable way to detect diseases in medicinal plants, showing that lightweight architectures can be both highly accurate and also without impacting performance or reliability.",
+        "topic_slug": "smart_agri"
+    }
+]

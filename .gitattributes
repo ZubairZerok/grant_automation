@@ -1,3 +1,7 @@
 *.db filter=lfs diff=lfs merge=lfs -text
 *.bak filter=lfs diff=lfs merge=lfs -text
 *.sqlite filter=lfs diff=lfs merge=lfs -text
+data/raw/institutes/bari_raw.json filter=lfs diff=lfs merge=lfs -text
+data/raw/institutes/bsmrau_raw.json filter=lfs diff=lfs merge=lfs -text
+data/raw/institutes/sher_e_bangla_raw.json filter=lfs diff=lfs merge=lfs -text
+data/raw/institutes/sylhet_agri_raw.json filter=lfs diff=lfs merge=lfs -text

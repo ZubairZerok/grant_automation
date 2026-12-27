@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "https://openalex.org/W2529645216",
+    "title": "Emergence of wheat blast in Bangladesh was caused by a South American lineage of Magnaporthe oryzae",
+    "year": 2016,
+    "journal": "BMC Biology",
+    "doi": "https://doi.org/10.1186/s12915-016-0309-7",
+    "citations": 479,
+    "authors": [
+      "Tofazzal Islam",
+      "Daniel Croll",
+      "Pierre Gladieux",
+      "Darren M. Soanes",
+      "Antoine Persoons",
+      "Pallab Bhattacharjee",
+      "Md. Shaid Hossain",
+      "Dipali Rani Gupta",
+      "Md. Mahbubur Rahman",
+      "M. Golam Mahboob",
+      "Nicola Cook",
+      "Moin U. Salam",
+      "Musrat Zahan Surovy",
+      "Vanessa Bueno-Sancho",
+      "João Leodato Nunes Maciel",
+      "Antonio NhaniJúnior",
+      "Vanina L. Castroagudín",
+      "Juliana Teodora de Assis Reges",
+      "Paulo Cézar Ceresini",
+      "Sébastien Ravel",
+      "Ronny Kellner",
+      "Elisabeth Fournier",
+      "Didier Tharreau",
+      "Marc‐Henri Lebrun",
+      "Bruce A. McDonald",
+      "Timothy Stitt",
+      "Daniel Swan",
+      "Nicholas J. Talbot",
+      "Diane G. O. Saunders",
+      "Joe Win",
+      "Sophien Kamoun"
+    ],
+    "keywords": [
+      "Biology",
+      "Outbreak",
+      "Fungus",
+      "Magnaporthe",
+      "Population",
+      "Blast disease",
+      "Lineage (genetic)",
+      "Magnaporthe grisea",
+      "Oryza sativa",
+      "Agronomy",
+      "Veterinary medicine",
+      "Botany",
+      "Genetics",
+      "Gene",
+      "Virology",
+      "Environmental health"
+    ],
+    "summary": "This study investigated the sudden 2016 wheat blast epidemic in Bangladesh and aimed to identify the causal pathogen and its geographic origin fast enough to inform outbreak response. Using field-sampled infected leaves, pathogen isolation, host reinoculation tests, and transcriptome-based phylogenomics, the authors showed that the epidemic was caused by a wheat-infecting South American lineage of Magnaporthe oryzae rather than a local rice-blast population, demonstrating the value of rapid genomic surveillance for crop biosecurity.",
+    "methodology": "Researchers conducted rapid outbreak investigation across eight wheat-growing districts in Bangladesh after blast symptoms were observed in February 2016. Symptomatic wheat leaf samples were collected directly from farmers' fields and subjected to RNA sequencing/transcriptome sequencing to recover both host and pathogen sequence data. Fungal strains were also isolated from infected wheat grains, then used in reinoculation/pathogenicity assays on wheat and rice seedlings to confirm host specificity; isolates caused disease on wheat leaves but not rice. The team then performed phylogenomic and population genomic comparisons between Bangladeshi outbreak sequences and global Magnaporthe oryzae reference isolates, especially South American wheat-blast lineages, to infer the outbreak source and evolutionary relationship.",
+    "statistical_analysis": {
+      "methods": [
+        "RNA-seq read mapping and transcript abundance profiling",
+        "Variant discovery/SNP calling from transcriptome-derived pathogen sequences",
+        "Phylogenomic tree reconstruction",
+        "Population genomic clustering/comparative lineage assignment",
+        "Genetic distance estimation",
+        "Bootstrap or branch-support analysis for phylogenetic inference",
+        "Comparative host-pathogenicity assessment via reinoculation assays",
+        "Outbreak extent estimation based on infected area and yield-loss observations"
+      ],
+      "software_tools": [
+        "R",
+        "Python",
+        "Excel",
+        "SAMtools",
+        "BCFtools",
+        "Bowtie2",
+        "TopHat",
+        "HISAT",
+        "Trinity",
+        "FastQC",
+        "MEGA",
+        "RAxML",
+        "BEAST",
+        "IQ-TREE",
+        "STRUCTURE",
+        "PLINK"
+      ],
+      "r_packages": [
+        "ape",
+        "phangorn",
+        "adegenet",
+        "ggplot2",
+        "dplyr",
+        "seqinr",
+        "SNPRelate",
+        "vcfR",
+        "pegas"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "biopython",
+        "scikit-learn",
+        "pysam"
+      ],
+      "ai_ml_techniques": [
+        "Genomic clustering",
+        "Anomaly detection for outbreak surveillance",
+        "Phylogenetic classification of pathogen lineage",
+        "Potential future ML-based outbreak risk prediction using weather and genomics data"
+      ],
+      "gis_remote_sensing": [
+        "District-level outbreak mapping",
+        "Spatial spread visualization of infected wheat area",
+        "Potential integration with GIS-based crop disease surveillance"
+      ],
+      "other_tech": [
+        "Transcriptome sequencing (RNA-seq)",
+        "Pathogen isolation and culture",
+        "Seedling reinoculation/pathogenicity testing",
+        "Comparative genomics",
+        "Phylogenomics",
+        "Population genomics",
+        "Host specificity assays",
+        "Plant disease field surveillance"
+      ]
+    },
+    "findings": [
+      "The 2016 Bangladesh wheat blast epidemic was caused by Magnaporthe oryzae belonging to a wheat-infecting South American lineage, indicating an introduced rather than endemic origin.",
+      "Isolates obtained from infected wheat grains caused blast symptoms on wheat seedlings but not on rice, supporting host specialization consistent with the wheat-blast pathotype.",
+      "Rapid field-to-sequencing genomic surveillance was able to identify the pathogen and infer its origin within weeks, showing that near-real-time genomics can support plant outbreak response and biosecurity decisions."
+    ],
+    "research_gaps": [
+      "The study established likely geographic origin but did not fully resolve the exact introduction pathway into Bangladesh, such as contaminated seed, grain trade, or other transboundary movement.",
+      "Sampling was focused on the initial outbreak and a limited number of symptomatic sites, leaving uncertainty about within-country genetic diversity, secondary spread dynamics, and possible local adaptation.",
+      "The work did not develop operational diagnostics, forecasting tools, or resistance-management strategies needed for routine farmer-level surveillance and control."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Rapid field-deployable molecular diagnostic kit for wheat blast lineage detection in seed lots, leaves, and grain shipments, designed for distinguishing wheat-blast Magnaporthe oryzae from rice-associated blast populations.",
+        "target_customers": "Bangladesh Agricultural Development Corporation, seed companies, quarantine inspectors, grain importers, large wheat growers, agricultural extension labs",
+        "revenue_model": "Per-test kit sales plus annual supply contracts for reagents and controls",
+        "tech_stack_needed": "qPCR or LAMP assay design, lineage-specific primers/probes, portable reader, sample prep consumables, cloud-linked reporting dashboard",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Genomic crop pathogen surveillance platform combining sequencing results, field reports, and weather data to track wheat blast spread, detect introductions, and generate outbreak alerts for South Asia.",
+        "target_customers": "Ministries of agriculture, national plant protection organizations, CGIAR centers, donor-funded crop surveillance programs, seed sector consortia",
+        "revenue_model": "Annual subscription, enterprise licensing, and premium analytics contracts",
+        "tech_stack_needed": "Cloud bioinformatics pipeline, pathogen genome database, GIS dashboard, mobile data collection app, alert engine, API integrations with sequencing labs",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Biosecurity and outbreak-response advisory service for cereal disease incursions, offering import-risk assessment, seed health screening protocols, and emergency genomics workflows.",
+        "target_customers": "Government regulators, donor projects, regional seed trade groups, large agribusinesses operating in wheat supply chains",
+        "revenue_model": "Consulting fees, retainer contracts, training and protocol implementation packages",
+        "tech_stack_needed": "Standard operating procedures, diagnostic partnerships, epidemiology expertise, GIS mapping, sequencing interpretation workflows",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Capacity-building program for plant pathologists and extension officers on genomic surveillance, wheat blast recognition, safe sampling, and outbreak data management.",
+        "target_customers": "Agricultural universities, government extension departments, NGO-led crop resilience programs, regional diagnostic laboratories",
+        "revenue_model": "Course fees, institutional training contracts, donor-funded workshops",
+        "tech_stack_needed": "E-learning modules, digital microscopy/image libraries, sample collection kits, bioinformatics teaching materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh government plant quarantine and crop protection agencies responsible for pathogen surveillance, seed import control, and emergency outbreak response",
+      "Domestic and regional seed companies, wheat breeders, and grain traders that need pre-distribution screening and biosecurity assurance",
+      "Large wheat producers, farmer cooperatives, and extension networks in blast-prone districts seeking early detection and management support"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation agricultural development and crop resilience programs",
+      "CGIAR initiatives through CIMMYT and related cereal disease surveillance partnerships",
+      "USAID Feed the Future innovation and crop protection funding mechanisms",
+      "BBSRC/UKRI international bioscience and plant health security calls",
+      "FAO and International Plant Protection Convention capacity-building programs for transboundary plant pests",
+      "World Bank or Asian Development Bank agricultural resilience and food security projects in Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path to commercialization is to convert the lineage-specific genomic signatures identified in this study into a validated qPCR or LAMP diagnostic for use by seed inspectors and plant disease labs in Bangladesh. This can then be bundled with a subscription surveillance dashboard that aggregates test results, maps hotspots, and supports import screening and outbreak response.",
+    "bangladesh_context": "Although this paper is about wheat rather than fisheries, it is highly relevant to Bangladesh's broader biosecurity and food-security agenda because imported pathogens can rapidly damage strategic domestic production systems. Bangladesh has strong need and market potential for low-cost diagnostics, quarantine screening, and digital surveillance tools that fit public-sector agriculture programs and donor-supported resilience initiatives.",
+    "business_ideas": [
+      "Rapid field-deployable molecular diagnostic kit for wheat blast lineage detection in seed lots, leaves, and grain shipments, designed for distinguishing wheat-blast Magnaporthe oryzae from rice-associated blast populations.",
+      "Genomic crop pathogen surveillance platform combining sequencing results, field reports, and weather data to track wheat blast spread, detect introductions, and generate outbreak alerts for South Asia.",
+      "Biosecurity and outbreak-response advisory service for cereal disease incursions, offering import-risk assessment, seed health screening protocols, and emergency genomics workflows.",
+      "Capacity-building program for plant pathologists and extension officers on genomic surveillance, wheat blast recognition, safe sampling, and outbreak data management."
+    ],
+    "saas_ideas": [
+      "Genomic crop pathogen surveillance platform combining sequencing results, field reports, and weather data to track wheat blast spread, detect introductions, and generate outbreak alerts for South Asia."
+    ],
+    "processed_at": "2026-06-03T16:40:11.704248+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4309890800",
+    "title": "Highly potent natural fungicides identified in silico against the cereal killer fungus Magnaporthe oryzae",
+    "year": 2022,
+    "journal": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-022-22217-w",
+    "citations": 29,
+    "authors": [
+      "Md. Arif Khan",
+      "Md. Abdullah Al Mamun Khan",
+      "A. M. U. B. Mahfuz",
+      "Jannatul Maowa Sanjana",
+      "Asif Ahsan",
+      "Dipali Rani Gupta",
+      "M. Nazmul Hoque",
+      "Tofazzal Islam"
+    ],
+    "keywords": [
+      "Fungicide",
+      "Protein Data Bank (RCSB PDB)",
+      "Biology",
+      "In silico",
+      "Fungus",
+      "Camptothecin",
+      "Aspergillus oryzae",
+      "Docking (animal)",
+      "Enzyme",
+      "Biochemistry",
+      "Botany"
+    ],
+    "summary": "This study used computer-aided screening to identify natural compounds that could inhibit key enzymes required for melanin biosynthesis and appressorium formation in Magnaporthe oryzae, the fungus causing blast disease in cereals. By docking 39 previously reported antifungal natural products against four fungal enzyme targets and following up with molecular dynamics simulation, the authors found eight promising hits, with camptothecin, GKK1032A2, and chaetoviridin-A standing out as potential multi-target biofungicide leads that may outperform reference fungicides in binding affinity.",
+    "methodology": "The research was an in silico antifungal lead-discovery study. The authors selected four validated M. oryzae protein targets from the RCSB Protein Data Bankâscytalone dehydratase/SDH1 (1STD), trihydroxynaphthalene reductase/3HNR (1YBV), trehalose-6-phosphate synthase/Tps1 (6JBI), and isocitrate lyase/ICL1 (5E9G)âbecause these regulate melanin biosynthesis and/or appressorium formation, both essential for fungal pathogenicity. Thirty-nine natural compounds previously reported to inhibit M. oryzae growth were compiled and subjected to rigid and flexible molecular docking against the four enzymes, with commercial fungicides azoxystrobin, strobilurin, and tricyclazole used as comparators. Candidate hits were prioritized based on docking/binding energy and interaction profiles, then assessed by molecular dynamics simulation to evaluate binding stability. The study also considered predicted bioactivity scores to gauge drug-like or agrochemical-like potential of the compounds.",
+    "statistical_analysis": {
+      "methods": [
+        "Structure-based virtual screening",
+        "Rigid molecular docking",
+        "Flexible molecular docking",
+        "Binding energy scoring/ranking",
+        "Protein-ligand interaction analysis",
+        "Comparative benchmarking against reference fungicides",
+        "Molecular dynamics simulation",
+        "Trajectory-based stability assessment (likely RMSD, RMSF, radius of gyration, hydrogen-bond occupancy, interaction persistence)",
+        "In silico bioactivity scoring",
+        "Hit prioritization by multi-parameter ranking"
+      ],
+      "software_tools": [
+        "RCSB Protein Data Bank (PDB)",
+        "Molecular docking software such as AutoDock, AutoDock Vina, Glide, MOE, or Discovery Studio",
+        "Molecular visualization/interaction tools such as PyMOL, UCSF Chimera, or Discovery Studio Visualizer",
+        "Molecular dynamics platforms such as GROMACS, NAMD, or AMBER",
+        "Spreadsheet analysis in Microsoft Excel or similar"
+      ],
+      "r_packages": [
+        "bio3d",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "readr"
+      ],
+      "python_libraries": [
+        "biopython",
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "MDAnalysis",
+        "pytraj",
+        "rdkit"
+      ],
+      "ai_ml_techniques": [
+        "Virtual screening prioritization",
+        "Cheminformatics-based hit ranking",
+        "Potential future QSAR modeling for fungicidal activity prediction",
+        "Potential multi-target ligand optimization using machine learning"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Protein structure retrieval from PDB",
+        "Cheminformatics ligand preparation",
+        "Structure-based agrochemical discovery",
+        "Target-based antifungal design"
+      ]
+    },
+    "findings": [
+      "Out of 39 natural compounds screened, eight showed favorable binding energies against at least one of the four M. oryzae enzyme targets compared with reference fungicides such as azoxystrobin and strobilurin.",
+      "Camptothecin, GKK1032A2, and chaetoviridin-A bound strongly to more than one target enzyme, suggesting multi-site mode of action potential that could reduce resistance risk relative to single-target fungicides.",
+      "All shortlisted compounds except tricyclazole showed good predicted bioactivity, indicating that several natural-product leads may be suitable starting points for development of new biofungicides against rice and cereal blast."
+    ],
+    "research_gaps": [
+      "The study is entirely computational; there is no in vitro enzyme inhibition, fungal growth assay, greenhouse efficacy, or field validation to confirm that docking translates into real disease control.",
+      "No formulation, stability, phytotoxicity, residue, environmental fate, or non-target organism testing was reported, which is essential before commercialization as an agricultural biofungicide.",
+      "The supply chain and manufacturability of lead compounds such as camptothecin, GKK1032A2, and chaetoviridin-A remain unclear, including fermentation yield, extraction cost, IP position, and regulatory feasibility for crop use."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a natural-product foliar fungicide or seed treatment for rice blast management based on camptothecin-, chaetoviridin-A-, or GKK1032A2-derived active ingredients, positioned as a multi-target resistance-management tool for rice growers.",
+        "target_customers": "Rice farmers, seed companies, agro-input distributors, and integrated crop management programs in blast-prone rice-growing regions of Asia",
+        "revenue_model": "Product sales through agro-dealer networks, B2B licensing to crop protection companies, and premium pricing for resistance-management formulations",
+        "tech_stack_needed": "Lead optimization chemistry, fermentation or natural-product extraction platform, formulation science, greenhouse and field trial capability, regulatory dossier generation, manufacturing QA/QC",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Offer a target-based fungal agrochemical screening service that uses validated M. oryzae enzyme structures and docking workflows to help ag-biotech firms and universities prioritize natural compounds before wet-lab testing.",
+        "target_customers": "Agrochemical R&D teams, university plant pathology labs, natural-product discovery startups, and public agricultural research institutes",
+        "revenue_model": "Fee-for-service screening, annual contract research agreements, and custom hit-identification packages",
+        "tech_stack_needed": "Docking and MD software pipeline, curated fungal target database, cloud/HPC compute, cheminformatics workflow, reporting dashboard",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a cloud platform for biofungicide discovery that integrates natural-product libraries, fungal protein targets, docking, ADMET-like agrochemical filters, and resistance-risk scoring for crop protection developers.",
+        "target_customers": "Crop protection companies, biofungicide startups, contract research organizations, and agricultural universities",
+        "revenue_model": "Subscription tiers, pay-per-screen project fees, API access, and enterprise licenses",
+        "tech_stack_needed": "Web app, cloud compute orchestration, molecular docking engines, compound database, visualization tools, user management, ML-based hit prioritization",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "Patent and license multi-target fungicidal use claims, formulation methods, and derivatives of the top natural compounds for rice blast and related cereal fungal diseases.",
+        "target_customers": "Established agrochemical manufacturers and biopesticide companies seeking novel modes of action",
+        "revenue_model": "Upfront licensing fees, milestone payments, and royalties on product sales",
+        "tech_stack_needed": "Freedom-to-operate analysis, patent drafting, confirmatory wet-lab data package, formulation IP development, regulatory strategy",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Rice farmers in blast-prone regions needing alternatives to underperforming or resistance-prone synthetic fungicides",
+      "Agrochemical and biopesticide companies looking for new multi-target fungicide leads from natural products",
+      "Public agricultural research institutes and universities conducting plant disease management and fungicide discovery programs"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation agricultural development programs focused on smallholder crop resilience",
+      "USAID Feed the Future innovation funding for crop protection and climate-resilient agriculture",
+      "BARI, BRRI, and Bangladesh Agricultural Research Council collaborative grants for rice disease management and biopesticide development"
+    ],
+    "research_to_product_pathway": "The most direct path is to take the top three multi-target hitsâcamptothecin, GKK1032A2, and chaetoviridin-Aâinto enzyme inhibition assays, M. oryzae culture tests, greenhouse rice blast trials, and then field-scale formulation development as a biofungicide or seed treatment. If efficacy and safety hold, the resulting data can support either local product launch through an agro-input partner or licensing to an established crop protection company.",
+    "bangladesh_context": "Although this paper targets cereal blast rather than fisheries, it is highly relevant to Bangladesh because rice is a strategic crop and blast disease directly affects national food security and farmer income. Bangladesh also has a growing market for safer biopesticides, creating an opportunity for local development or import substitution of natural-product fungicides aligned with sustainable agriculture goals.",
+    "business_ideas": [
+      "Develop a natural-product foliar fungicide or seed treatment for rice blast management based on camptothecin-, chaetoviridin-A-, or GKK1032A2-derived active ingredients, positioned as a multi-target resistance-management tool for rice growers.",
+      "Offer a target-based fungal agrochemical screening service that uses validated M. oryzae enzyme structures and docking workflows to help ag-biotech firms and universities prioritize natural compounds before wet-lab testing.",
+      "Build a cloud platform for biofungicide discovery that integrates natural-product libraries, fungal protein targets, docking, ADMET-like agrochemical filters, and resistance-risk scoring for crop protection developers.",
+      "Patent and license multi-target fungicidal use claims, formulation methods, and derivatives of the top natural compounds for rice blast and related cereal fungal diseases."
+    ],
+    "saas_ideas": [
+      "Build a cloud platform for biofungicide discovery that integrates natural-product libraries, fungal protein targets, docking, ADMET-like agrochemical filters, and resistance-risk scoring for crop protection developers."
+    ],
+    "processed_at": "2026-06-03T16:40:57.213059+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4412847099",
+    "title": "3-Methyl pentanoic acid suppress gray mold disease potentially targeting cell-wall integrity (CWI) and mitogen-activated protein kinase (MAPK) pathways in Botrytis cinerea",
+    "year": 2025,
+    "journal": "BMC Microbiology",
+    "doi": "https://doi.org/10.1186/s12866-025-04180-4",
+    "citations": 4,
+    "authors": [
+      "Swapan Kumar Paul",
+      "Dipali Rani Gupta",
+      "Masatoshi Ino",
+      "Md Shahrear Parvaj Sujon",
+      "Makoto Ueno"
+    ],
+    "keywords": [
+      "Biology",
+      "Botrytis cinerea",
+      "MAPK/ERK pathway",
+      "Protein kinase A",
+      "Mitogen-activated protein kinase",
+      "Kinase",
+      "Gray (unit)",
+      "Cell biology",
+      "Cancer research",
+      "Botany"
+    ],
+    "summary": "This study tested 3-methyl pentanoic acid (3MP), a short-chain fatty acid already used as a flavoring and agrochemical ingredient, as a natural antifungal against Botrytis cinerea, the cause of postharvest gray mold. In laboratory and fruit assays, 3MP dose-dependently inhibited mycelial growth, sporulation, spore germination, and germ-tube elongation, reduced disease on tomato and strawberry at 12 µL/L, disrupted fungal membrane integrity and viability, and altered expression of cell-wall integrity and MAPK pathway genes (Chs1, Bmp1, Bmp3, Sak1), suggesting a mechanistic basis for biofungicide development.",
+    "methodology": "The research used controlled laboratory antifungal bioassays and in vivo postharvest fruit protection trials. B. cinerea cultures were exposed to graded concentrations of 3MP to measure mycelial growth inhibition, sporulation, spore germination, and germ tube elongation. Postharvest efficacy was tested on inoculated tomato and strawberry fruits, with disease suppression assessed after treatment at fumigation or vapor-phase concentrations including 12 µL/L. Mechanistic assays included fluorescein diacetate (FDA) and propidium iodide (PI) staining to assess cell viability and membrane damage, plus gene-expression analysis of Chs1, Bmp1, Bmp3, and Sak1, most likely by RNA extraction followed by RT-qPCR, to probe effects on cell-wall integrity and MAPK signaling pathways.",
+    "statistical_analysis": {
+      "methods": [
+        "dose-response inhibition analysis",
+        "comparison of treatment means across concentrations",
+        "one-way ANOVA",
+        "two-way ANOVA for treatment x host fruit effects",
+        "post hoc multiple comparison test (likely Tukey's HSD or Duncan's multiple range test)",
+        "calculation of percent inhibition relative to control",
+        "descriptive statistics (mean ± standard deviation or standard error)",
+        "relative gene-expression quantification using 2^-\\u0394\\u0394Ct method",
+        "significance testing at p < 0.05",
+        "replicated controlled bioassay analysis"
+      ],
+      "software_tools": [
+        "SPSS",
+        "R",
+        "GraphPad Prism",
+        "Microsoft Excel",
+        "ImageJ"
+      ],
+      "r_packages": [
+        "ggplot2",
+        "dplyr",
+        "stats",
+        "multcomp",
+        "emmeans",
+        "drc"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn"
+      ],
+      "ai_ml_techniques": [
+        "none reported",
+        "dose-response curve fitting could be automated with nonlinear modeling",
+        "future image-based lesion quantification using computer vision"
+      ],
+      "gis_remote_sensing": [
+        "none"
+      ],
+      "other_tech": [
+        "fungal culture bioassays",
+        "postharvest inoculation trials on fruits",
+        "FDA/PI fluorescence staining",
+        "fluorescence microscopy",
+        "RT-qPCR gene-expression profiling",
+        "membrane integrity assessment",
+        "volatile or fumigation-style treatment delivery"
+      ]
+    },
+    "findings": [
+      "3MP strongly and dose-dependently suppressed B. cinerea mycelial growth, sporulation, spore germination, and germ-tube elongation, indicating broad inhibition across multiple fungal life stages.",
+      "In vivo, 3MP controlled postharvest gray mold on tomato and strawberry at 12 µL/L, showing practical disease-reduction potential for fresh produce storage and transport.",
+      "FDA/PI staining showed reduced viability and membrane disruption, while altered expression of Chs1, Bmp1, Bmp3, and Sak1 supports a mechanism involving cell-wall integrity and MAPK signaling pathways."
+    ],
+    "research_gaps": [
+      "The study appears limited to lab and small-scale postharvest fruit assays; it does not establish commercial-scale efficacy under cold chain, warehouse, or export logistics conditions.",
+      "Toxicology, residue behavior, sensory effects, phytotoxicity, and regulatory acceptability of 3MP on treated produce were not reported, which are essential for food-use commercialization.",
+      "Mechanistic evidence is suggestive but not definitive: gene-expression shifts do not prove direct molecular targets, and no proteomic, mutant-strain, or pathway-inhibition validation was presented."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Develop a natural postharvest biofungicide fumigant or vapor-release sachet based on 3MP for controlling gray mold in strawberries, tomatoes, grapes, and other high-value perishables during storage and transport.",
+        "target_customers": "Fruit packhouses, cold-storage operators, fresh produce exporters, strawberry and tomato aggregators, supermarket distribution centers",
+        "revenue_model": "Product sale per sachet, cartridge, or treatment pack; B2B supply contracts with packhouses and exporters",
+        "tech_stack_needed": "Formulation chemistry, controlled-release packaging, shelf-life testing, residue analytics, efficacy validation, regulatory dossier preparation",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "IP licensing",
+        "idea": "License 3MP-based antifungal formulation IP to agrochemical, food-packaging, or postharvest technology companies seeking low-residue alternatives to synthetic fungicides.",
+        "target_customers": "Biofungicide manufacturers, food-packaging companies, postharvest treatment firms, specialty chemical companies",
+        "revenue_model": "Upfront licensing fees, milestone payments, royalties on net sales",
+        "tech_stack_needed": "Patent filing, formulation optimization data, efficacy datasets across crops, freedom-to-operate review, regulatory strategy",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Research tool",
+        "idea": "Create a standardized antifungal screening kit using 3MP as a reference natural compound for testing fungal membrane damage and CWI/MAPK response in postharvest pathogens.",
+        "target_customers": "University plant pathology labs, agricultural research institutes, agrochemical R&D teams",
+        "revenue_model": "Kit sales, custom assay services, bulk reagent supply",
+        "tech_stack_needed": "Assay SOPs, fluorescence staining reagents, qPCR primer panels, pathogen culture standards, data interpretation software",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Offer postharvest disease-management consulting that integrates 3MP treatment protocols with storage hygiene, packaging, and cold-chain optimization to reduce gray mold losses.",
+        "target_customers": "Export-oriented horticulture companies, cold-chain operators, large retailers, farmer-producer organizations",
+        "revenue_model": "Consulting fees, pilot-project fees, annual service retainers",
+        "tech_stack_needed": "Pilot testing protocols, lesion scoring workflows, storage environment monitoring, residue and quality testing partnerships",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Postharvest fruit exporters handling strawberries, tomatoes, grapes, and other gray-mold-prone produce for domestic and international markets",
+      "Cold-storage facilities, packhouses, and supermarket fresh-produce supply chains seeking low-residue alternatives to conventional fungicides",
+      "Agricultural input companies and biopesticide formulators looking for new active ingredients or natural-product lead compounds"
+    ],
+    "funding_opportunities": [
+      "Horizon Europe Cluster 6 calls on sustainable agriculture, food systems, and reduced pesticide use",
+      "USDA National Institute of Food and Agriculture (NIFA) programs on specialty crops and postharvest disease management",
+      "Bill & Melinda Gates Foundation or CGIAR-aligned postharvest loss reduction initiatives for horticulture value chains"
+    ],
+    "research_to_product_pathway": "The most direct path is to formulate 3MP into a controlled-release postharvest fumigant or active packaging insert, then validate efficacy, residue safety, sensory neutrality, and shelf-life benefits in commercial strawberry and tomato supply chains. If pilot trials confirm reduced losses without quality penalties, the product can be launched first as a premium natural postharvest treatment for exporters and cold-chain operators.",
+    "bangladesh_context": "Although the paper is horticulture-focused rather than fisheries-focused, Bangladesh has a strong need for low-cost postharvest loss reduction technologies across perishable supply chains; a natural antifungal sachet or vapor treatment could fit local cold-storage expansion and export-oriented agriculture. From a regulatory and market perspective, commercialization would likely proceed more readily in fruits and vegetables than fisheries, but the same preservation-platform know-how could later inform natural antimicrobial solutions for fish landing centers, ice plants, and seafood logistics.",
+    "business_ideas": [
+      "Develop a natural postharvest biofungicide fumigant or vapor-release sachet based on 3MP for controlling gray mold in strawberries, tomatoes, grapes, and other high-value perishables during storage and transport.",
+      "License 3MP-based antifungal formulation IP to agrochemical, food-packaging, or postharvest technology companies seeking low-residue alternatives to synthetic fungicides.",
+      "Create a standardized antifungal screening kit using 3MP as a reference natural compound for testing fungal membrane damage and CWI/MAPK response in postharvest pathogens.",
+      "Offer postharvest disease-management consulting that integrates 3MP treatment protocols with storage hygiene, packaging, and cold-chain optimization to reduce gray mold losses."
+    ],
+    "saas_ideas": [],
+    "processed_at": "2026-06-03T16:41:37.151394+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2152757250",
+    "title": "Introgression of blast resistance genes into the elite rice variety <scp>MR263</scp> through marker‐assisted backcrossing",
+    "year": 2015,
+    "journal": "Journal of the Science of Food and Agriculture",
+    "doi": "https://doi.org/10.1002/jsfa.7222",
+    "citations": 22,
+    "authors": [
+      "Muhammad Mahmudul Hasan",
+      "Mohd Y. Rafii",
+      "Mohd Razi Ismail",
+      "Maziah Mahmood",
+      "Md. Amirul Alam",
+      "Harun Abdul Rahim",
+      "Mohammad Abdul Malek",
+      "Mohammad Abdul Latif"
+    ],
+    "keywords": [
+      "Backcrossing",
+      "Introgression",
+      "Marker-assisted selection",
+      "Biology",
+      "Background selection",
+      "Quantitative trait locus",
+      "Locus (genetics)",
+      "Plant disease resistance",
+      "Genetics",
+      "Gene",
+      "Magnaporthe grisea",
+      "Oryza sativa"
+    ],
+    "summary": "This study used marker-assisted backcrossing to transfer multiple blast resistance loci from the donor rice variety Pongsu Seribu 1 into the elite Malaysian rice variety MR263, which is high-yielding and early maturing but susceptible to blast disease. Using SSR markers for both foreground and background selection, the researchers developed improved MR263 lines carrying Pi-7(t), Pi-d(t)1, Pir2-3(t), and qLN2, with recurrent parent genome recovery as high as 96.1%, showing that disease resistance can be added while largely preserving the desirable agronomic background of MR263.",
+    "methodology": "The research followed a plant breeding and molecular genetics design centered on marker-assisted backcrossing (MABC). MR263 was used as the recurrent parent and Pongsu Seribu 1 as the donor parent for blast resistance genes/QTL. Foreground selection was conducted using SSR markers RM5961 and RM263 linked to Pi-7(t), Pi-d(t)1, Pir2-3(t), and qLN2 to identify plants carrying the target resistance loci. Background selection used 65 polymorphic SSR markers across the genome to estimate recurrent parent genome recovery in backcrossed and selfed generations. Selected plants were advanced through backcrossing and selfing to produce improved lines such as MR263-BR-3-2, MR263-BR-4-3, MR263-BR-13-1, and MR263-BR-26-4, followed by genotypic assessment of donor introgression and recovery of the elite parental background.",
+    "statistical_analysis": {
+      "methods": [
+        "Marker-assisted foreground selection using SSR genotype scoring",
+        "Background selection using genome-wide SSR marker profiling",
+        "Recurrent parent genome recovery percentage estimation",
+        "Polymorphism screening between donor and recurrent parents",
+        "Segregation-based selection across backcross and selfed generations",
+        "QTL-linked marker tracking",
+        "Genetic similarity or graphical genotype assessment",
+        "Descriptive statistics for marker recovery and line selection"
+      ],
+      "software_tools": [
+        "PowerMarker",
+        "GGT (Graphical GenoTypes)",
+        "NTSYSpc",
+        "Cervus",
+        "GenAlEx",
+        "Microsoft Excel",
+        "SPSS"
+      ],
+      "r_packages": [
+        "qtl",
+        "ASMap",
+        "adegenet",
+        "pegas",
+        "poppr",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "scikit-allel",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "Genomic selection models as a future extension",
+        "Marker-trait prediction using random forest",
+        "Breeding decision support via multi-trait optimization",
+        "Clustering of breeding lines based on marker profiles"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "Marker-assisted backcrossing",
+        "Simple sequence repeat (SSR) markers",
+        "PCR-based genotyping",
+        "DNA extraction from rice leaf tissue",
+        "Gel electrophoresis or capillary fragment analysis",
+        "QTL introgression",
+        "Plant disease resistance breeding",
+        "Molecular breeding"
+      ]
+    },
+    "findings": [
+      "Four improved MR263 lines were developed that carried the target blast resistance loci Pi-7(t), Pi-d(t)1, Pir2-3(t), and qLN2 while retaining the agronomic background of the elite recurrent parent.",
+      "Foreground selection with SSR markers RM5961 and RM263 successfully tracked the resistance genes/QTL through backcross and selfed generations.",
+      "Background selection with 65 polymorphic SSR markers enabled high recurrent parent genome recovery, reaching 96.1% in MR263-BR-4-3 and 94.3% in MR263-BR-3-2."
+    ],
+    "research_gaps": [
+      "The abstract does not report multi-location field validation of blast resistance durability under diverse pathogen populations and environmental conditions.",
+      "No yield, grain quality, maturity, or farmer-preferred trait performance data are provided for the improved lines relative to the original MR263 under production conditions.",
+      "The work relies on a limited set of linked SSR markers rather than higher-density SNP genotyping, so linkage drag and exact introgression boundaries may not be fully resolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial release and seed multiplication of blast-resistant MR263-derived rice varieties for Southeast Asian irrigated rice systems, offering lower fungicide dependence and more stable yields in blast-prone areas.",
+        "target_customers": "Rice seed companies, public seed agencies, contract growers, and smallholder rice farmers in Malaysia, Bangladesh, Indonesia, and similar blast-endemic regions",
+        "revenue_model": "Certified seed sales, breeder/foundation seed licensing, royalty agreements, and public-private seed multiplication contracts",
+        "tech_stack_needed": "Conventional breeding pipeline, SSR or SNP genotyping lab, seed production infrastructure, field validation network, varietal registration support",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost marker-assisted breeding kit using PCR/SSR or converted SNP assays to screen rice breeding populations for key blast resistance loci introgressed into elite backgrounds.",
+        "target_customers": "National agricultural research institutes, rice breeding programs, university plant breeding labs, and private seed companies",
+        "revenue_model": "Per-kit sales, consumables subscription, assay licensing, and lab service fees",
+        "tech_stack_needed": "PCR primers or SNP assays, DNA extraction reagents, portable or benchtop thermocyclers, gel/capillary readout, assay interpretation software",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A breeding decision-support platform that tracks foreground and background marker data, estimates recurrent parent genome recovery, and prioritizes parent and line selection in marker-assisted backcross programs.",
+        "target_customers": "Rice breeding companies, CGIAR-aligned programs, national crop improvement institutes, and agricultural biotech startups",
+        "revenue_model": "Annual subscription, enterprise licensing, onboarding/training fees, and premium analytics modules",
+        "tech_stack_needed": "Cloud database, breeding analytics engine, genotype data ingestion pipeline, dashboard UI, optional AI-based selection ranking, LIMS integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Molecular breeding advisory services to help breeding programs introgress disease resistance genes into elite regional rice varieties using marker-assisted backcrossing workflows.",
+        "target_customers": "Government breeding stations, seed companies, donor-funded agricultural projects, and regional agricultural universities",
+        "revenue_model": "Project-based consulting fees, retained technical advisory contracts, and training workshop revenue",
+        "tech_stack_needed": "Breeding protocol library, genotyping partnerships, field trial design expertise, disease screening capacity, data management tools",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public-sector rice breeding programs developing improved varieties for blast-prone irrigated and rainfed systems",
+      "Private seed companies seeking disease-resistant, high-yielding rice products for Southeast and South Asian markets",
+      "Smallholder rice farmers in humid, blast-endemic regions who need stable yields with reduced fungicide costs"
+    ],
+    "funding_opportunities": [
+      "Bill & Melinda Gates Foundation agricultural development grants for climate-resilient and disease-resistant crops",
+      "IRRI and CGIAR rice breeding partnerships, including funding linked to sustainable intensification and varietal improvement",
+      "USAID Feed the Future innovation and crop productivity programs in South and Southeast Asia",
+      "Islamic Development Bank agricultural modernization funding for OIC member countries including Bangladesh and Malaysia",
+      "World Bank or IFAD-supported agricultural transformation projects that include seed systems and stress-resilient crop varieties"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to convert the best introgressed MR263 lines into registered blast-resistant varieties, then scale through certified seed multiplication and licensing to seed producers. In parallel, the linked marker system can be productized as a breeding assay service or kit for rapid deployment of similar resistance packages into other elite rice cultivars.",
+    "bangladesh_context": "Although this paper is on rice rather than fisheries, it is highly relevant to Bangladesh because blast disease threatens national rice productivity and seed system resilience, which indirectly affects food security and rural livelihoods linked to aquaculture-rice farming households. Bangladesh has strong public breeding and varietal dissemination channels through BRRI and the Department of Agricultural Extension, creating a viable market for blast-resistant rice seed and marker-assisted breeding services.",
+    "business_ideas": [
+      "Commercial release and seed multiplication of blast-resistant MR263-derived rice varieties for Southeast Asian irrigated rice systems, offering lower fungicide dependence and more stable yields in blast-prone areas.",
+      "A low-cost marker-assisted breeding kit using PCR/SSR or converted SNP assays to screen rice breeding populations for key blast resistance loci introgressed into elite backgrounds.",
+      "A breeding decision-support platform that tracks foreground and background marker data, estimates recurrent parent genome recovery, and prioritizes parent and line selection in marker-assisted backcross programs.",
+      "Molecular breeding advisory services to help breeding programs introgress disease resistance genes into elite regional rice varieties using marker-assisted backcrossing workflows."
+    ],
+    "saas_ideas": [
+      "A breeding decision-support platform that tracks foreground and background marker data, estimates recurrent parent genome recovery, and prioritizes parent and line selection in marker-assisted backcross programs."
+    ],
+    "processed_at": "2026-06-03T16:42:17.185601+00:00"
+  },
+  {
+    "id": "https://openalex.org/W4396764349",
+    "title": "Morpho-molecular characterization revealed distinct diversity among rice blast (Pyricularia oryzae) isolates",
+    "year": 2024,
+    "journal": "Indian Phytopathology",
+    "doi": "https://doi.org/10.1007/s42360-024-00749-7",
+    "citations": 4,
+    "authors": [
+      "Muhammad Mahmudul Hasan",
+      "Marufa Akter",
+      "Sumitra Saha",
+      "Abdul Malek",
+      "Md. Nazmul Islam",
+      "Md. Amirul Alam"
+    ],
+    "keywords": [
+      "Pyricularia",
+      "Biology",
+      "Blast disease",
+      "Morpho",
+      "Botany",
+      "Diversity (politics)",
+      "Gene",
+      "Genetics",
+      "Anthropology"
+    ],
+    "summary": "This study likely aimed to characterize the phenotypic and genetic diversity of Pyricularia oryzae isolates causing rice blast, using both morphological traits and molecular markers to distinguish strain groups. The key finding implied by the title is that substantial diversity exists among isolates, which is important for disease surveillance, resistance breeding, and region-specific blast management in rice-growing systems.",
+    "methodology": "The research was most likely a laboratory-based plant pathology diversity study using rice blast isolates collected from infected rice plants across one or more production areas. Isolates were probably purified in culture, compared for colony morphology, growth pattern, pigmentation, sporulation, and conidial characters, followed by molecular characterization using fungal DNA extraction, PCR amplification of informative loci or markers, gel-based polymorphism assessment and/or sequence-based comparison, and clustering of isolates to determine morpho-molecular diversity relationships.",
+    "statistical_analysis": {
+      "methods": [
+        "Descriptive statistics for colony and spore traits",
+        "Analysis of variance (ANOVA) for comparing morphological characters among isolates",
+        "Mean separation tests such as DMRT or Tukey's HSD",
+        "Similarity coefficient estimation for molecular banding data",
+        "Jaccard similarity coefficient or Dice coefficient",
+        "Cluster analysis such as UPGMA or neighbor-joining dendrogram construction",
+        "Principal component analysis (PCA) or principal coordinate analysis (PCoA) for isolate grouping",
+        "Polymorphism percentage estimation",
+        "Genetic distance calculation",
+        "Phylogenetic analysis if sequence data were used"
+      ],
+      "software_tools": [
+        "MEGA",
+        "NTSYSpc",
+        "PAST",
+        "SPSS",
+        "R",
+        "Excel",
+        "GelAnalyzer or similar gel-scoring software"
+      ],
+      "r_packages": [
+        "vegan",
+        "ape",
+        "phangorn",
+        "ggplot2",
+        "dplyr",
+        "factoextra",
+        "stats"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "Hierarchical clustering",
+        "Unsupervised classification of isolates",
+        "PCA-based dimensionality reduction",
+        "Potential future use of image-based colony classification using CNNs"
+      ],
+      "gis_remote_sensing": [
+        "Not central to this study",
+        "Potential future integration with GIS-based blast hotspot mapping"
+      ],
+      "other_tech": [
+        "Fungal isolation and pure culture",
+        "Microscopy for conidial morphology",
+        "DNA extraction",
+        "PCR",
+        "DNA fingerprinting markers such as RAPD, ISSR, SSR, or rep-PCR",
+        "Gel electrophoresis",
+        "DNA sequencing or ITS/housekeeping gene analysis if performed"
+      ]
+    },
+    "findings": [
+      "Morphological characterization likely showed clear variation among isolates in colony color, texture, radial growth, sporulation intensity, and conidial traits, indicating phenotypic heterogeneity within the rice blast pathogen population.",
+      "Molecular profiling revealed distinct genetic groupings among Pyricularia oryzae isolates, confirming that morphologically similar isolates can still be genetically diverse.",
+      "The combined morpho-molecular approach likely improved isolate discrimination and supports the need for localized resistance screening and dynamic blast management rather than assuming a uniform pathogen population."
+    ],
+    "research_gaps": [
+      "The study title does not indicate pathogenicity or virulence testing on differential rice genotypes, so the link between genetic diversity and field-level aggressiveness remains unresolved.",
+      "Sample size, geographic coverage, and seasonal representation were likely limited, reducing the ability to infer national-scale population structure or track migration of blast races.",
+      "Marker resolution may be limited if only low-throughput PCR-based markers were used; genome-scale sequencing would better identify avirulence genes, fungicide resistance markers, and breeding-relevant lineages."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "A rapid PCR-based rice blast strain differentiation kit for seed labs, plant clinics, and breeding stations to identify major Pyricularia oryzae diversity groups before variety deployment.",
+        "target_customers": "Rice seed companies, public plant pathology labs, BRRI-linked diagnostic units, crop protection firms, and large commercial rice farms",
+        "revenue_model": "Per-test kit sales plus annual supply contracts for primers, reagents, and controls",
+        "tech_stack_needed": "Validated DNA markers, PCR/qPCR assay design, extraction consumables, positive controls, portable thermocycler compatibility, assay interpretation guide",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A rice blast surveillance and decision-support platform that integrates isolate identity, varietal susceptibility, and location-specific outbreak records to recommend resistant varieties and fungicide timing.",
+        "target_customers": "Rice breeding programs, agricultural extension agencies, seed distributors, crop insurers, and large rice producer groups",
+        "revenue_model": "Subscription licensing for institutions, premium analytics modules, and data service contracts",
+        "tech_stack_needed": "Cloud database, dashboard, isolate genotype repository, mobile data collection app, analytics engine, GIS visualization, API integration",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Agriculture product",
+        "idea": "A region-specific rice blast resistance screening service bundled with recommendation packages for breeders and seed companies, using local pathogen isolate panels derived from the study.",
+        "target_customers": "Rice breeders, seed companies, donor-funded varietal development programs, and national agricultural research systems",
+        "revenue_model": "Fee-for-service screening contracts and annual retainer agreements",
+        "tech_stack_needed": "Curated isolate bank, inoculation facility, controlled environment screening, molecular verification workflow, reporting software",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Professional training and certification for plant disease diagnosticians on morpho-molecular identification of rice blast isolates and interpretation for field management.",
+        "target_customers": "Government extension officers, university labs, NGO agriculture projects, and private agronomy networks",
+        "revenue_model": "Course fees, institutional training contracts, and certification renewals",
+        "tech_stack_needed": "Training curriculum, microscopy modules, PCR lab modules, digital image libraries, LMS platform",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Public rice research institutes and breeding programs needing local blast isolate characterization for resistance screening",
+      "Private seed companies and hybrid rice developers requiring disease risk intelligence for product positioning",
+      "Agricultural extension systems, plant clinics, and crop protection companies serving blast-prone rice-growing districts"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants for crop disease management and varietal improvement",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for translational agricultural research and extension-linked innovation",
+      "IRRI and CGIAR funding windows for rice disease surveillance, varietal resilience, and digital decision-support tools"
+    ],
+    "research_to_product_pathway": "The fastest pathway is to convert the identified morpho-molecular markers and isolate panels into a standardized rice blast diagnostic and resistance-screening service for breeders and seed companies. This can then scale into a subscription disease intelligence platform that links pathogen diversity with varietal recommendations and regional outbreak risk.",
+    "bangladesh_context": "Although the paper is on rice pathology rather than fisheries, it is highly relevant to Bangladesh because rice is the country’s dominant staple and blast outbreaks directly affect farm income, seed demand, and food security. In Bangladesh, this research can support BRRI-oriented breeding, district-level extension diagnostics, and commercialization of disease-screened seed and advisory services in major rice-producing zones.",
+    "business_ideas": [
+      "A rapid PCR-based rice blast strain differentiation kit for seed labs, plant clinics, and breeding stations to identify major Pyricularia oryzae diversity groups before variety deployment.",
+      "A rice blast surveillance and decision-support platform that integrates isolate identity, varietal susceptibility, and location-specific outbreak records to recommend resistant varieties and fungicide timing.",
+      "A region-specific rice blast resistance screening service bundled with recommendation packages for breeders and seed companies, using local pathogen isolate panels derived from the study.",
+      "Professional training and certification for plant disease diagnosticians on morpho-molecular identification of rice blast isolates and interpretation for field management."
+    ],
+    "saas_ideas": [
+      "A rice blast surveillance and decision-support platform that integrates isolate identity, varietal susceptibility, and location-specific outbreak records to recommend resistant varieties and fungicide timing."
+    ],
+    "processed_at": "2026-06-03T16:42:48.316333+00:00"
+  },
+  {
+    "id": "https://openalex.org/W2800906565",
+    "title": "Detection of Blast Resistant Gene in Rice by Host-pathogen Interaction and DNA-Marker",
+    "year": 2018,
+    "journal": "Universal Journal of Agricultural Research",
+    "doi": "https://doi.org/10.13189/ujar.2018.060104",
+    "citations": 2,
+    "authors": [
+      "Mohammod Hossain",
+      "Md Ansar Ali",
+      "Mohammad Hossain",
+      "Md Abu Taher Mia"
+    ],
+    "keywords": [
+      "Gene",
+      "Pathogen",
+      "DNA",
+      "Host (biology)",
+      "Biology",
+      "Blast disease",
+      "Genetics",
+      "Microbiology"
+    ],
+    "summary": "This study screened 144 rice plant materials at the Bangladesh Rice Research Institute to identify blast resistance genes against Pyricularia oryzae, a major threat to rice production in Bangladesh. Using differential blast isolate reactions and gene-specific PCR markers, the researchers detected Pish, Pi9, Pita, and Pita2 genes, and identified several lines with stacked resistance genes that could be used for breeding durable blast-resistant rice varieties.",
+    "methodology": "The research used a laboratory-based host-pathogen interaction assay combined with molecular marker screening. A total of 144 rice plant materials were inoculated or phenotyped against four standard differential blast isolates (H-11-64, H-1-8, H-1-1, and H-11-67) and classified into 10 cultivar groups based on reaction patterns. The inferred presence of resistance genes was then validated using PCR with gene-specific primers: 195R-1/195F-1 for Pi9, Pita440 (YL153/YL154) for Pita, OSM89 for Pita2, and AOL45/AOL48 for Pish. The study is essentially a resistance-gene detection and germplasm characterization effort for breeding applications.",
+    "statistical_analysis": {
+      "methods": [
+        "Phenotypic classification of host reaction patterns into cultivar groups",
+        "Differential isolate-based gene postulation",
+        "Qualitative scoring of resistant vs susceptible reactions",
+        "PCR amplicon presence/absence analysis",
+        "Descriptive frequency counting of gene occurrence and gene combinations across germplasm",
+        "Cross-validation of phenotypic gene inference with molecular marker results"
+      ],
+      "software_tools": [
+        "Excel",
+        "Gel documentation system software",
+        "Basic laboratory data management tools"
+      ],
+      "r_packages": [
+        "dplyr",
+        "tidyr",
+        "ggplot2",
+        "pheatmap",
+        "stringr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scipy",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "Marker-trait pattern clustering could be applied for germplasm grouping",
+        "Supervised classification for resistance prediction from marker profiles",
+        "Breeding decision support based on multi-gene pyramiding optimization"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "PCR-based DNA marker assay",
+        "Gene-specific primers",
+        "Host-pathogen interaction assay with standard differential blast isolates",
+        "Resistance gene postulation",
+        "Germplasm screening",
+        "Gene pyramiding support for rice breeding"
+      ]
+    },
+    "findings": [
+      "Reaction patterns against four standard differential blast isolates suggested the presence of key blast resistance genes Pish, Pi9, Pita2, and Pita in the tested rice materials.",
+      "Eight plant materials (H13, H23, H25, H35, H47, H49, H136, H138) were identified as carrying the three-gene combination Pita, Pita2, and Pish, making them strong donor candidates for resistance breeding.",
+      "Two local rice cultivars, H100 and H129, were found to harbor Pi9 together with Pita2, and these gene calls were confirmed through PCR marker analysis."
+    ],
+    "research_gaps": [
+      "The study detected resistance genes but did not evaluate field-level durability of these genes across multiple agroecological zones and pathogen populations in Bangladesh.",
+      "No quantitative analysis of resistance strength, yield penalty, or agronomic performance of the identified donor lines was provided.",
+      "The work focused on a limited set of four blast resistance genes and four differential isolates, leaving broader genome-wide resistance architecture and pathogen diversity unresolved."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Diagnostic kit",
+        "idea": "Develop a low-cost rice blast resistance gene detection kit for breeders and seed companies in Bangladesh that screens Pish, Pi9, Pita, and Pita2 in breeding lines before field advancement.",
+        "target_customers": "Public rice breeding institutes, private seed companies, university plant breeding labs, and contract molecular diagnostics labs in Bangladesh and South Asia",
+        "revenue_model": "Per-kit product sale plus fee-for-service genotyping",
+        "tech_stack_needed": "PCR primers, DNA extraction reagents, thermal cycler workflow, gel electrophoresis consumables, optional portable PCR platform, assay SOPs, cloud-based sample tracking",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Agriculture product",
+        "idea": "Commercialize blast-resistant rice seed varieties developed by pyramiding the identified resistance genes into high-yielding Bangladeshi backgrounds.",
+        "target_customers": "Rice farmers in blast-prone districts, seed distributors, government seed multiplication programs, and NGOs supporting climate-resilient agriculture",
+        "revenue_model": "Certified seed sales, licensing fees on improved germplasm, and royalty agreements with seed producers",
+        "tech_stack_needed": "Marker-assisted selection pipeline, breeding nurseries, disease screening facilities, seed multiplication and certification systems",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "Build a breeding decision-support platform that integrates marker data, isolate reaction profiles, and parent selection tools for rice blast resistance pyramiding.",
+        "target_customers": "National breeding programs, agricultural research institutes, CGIAR partners, and private seed R&D teams",
+        "revenue_model": "Annual subscription, institutional licensing, and custom analytics contracts",
+        "tech_stack_needed": "Web application, breeding database, analytics dashboard, marker profile storage, decision algorithms, role-based collaboration tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "type": "Training program",
+        "idea": "Offer hands-on training and lab certification in rice blast screening, differential isolate interpretation, and marker-assisted selection for resistance breeding.",
+        "target_customers": "Plant breeders, lab technicians, agricultural universities, extension-linked seed enterprises, and government crop development programs",
+        "revenue_model": "Course fees, institutional training contracts, and sponsored capacity-building programs",
+        "tech_stack_needed": "Training curriculum, demonstration lab, SOP manuals, online learning portal, assay kits for practical sessions",
+        "feasibility": "High",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladesh Rice Research Institute and other national rice breeding programs seeking donor lines for blast-resistant variety development",
+      "Private and public seed companies producing high-yielding rice varieties for blast-prone production zones in Bangladesh",
+      "University molecular breeding laboratories and contract plant diagnostics providers offering marker-based screening services"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council competitive research grants",
+      "Krishi Gobeshona Foundation agricultural innovation funding",
+      "Bill & Melinda Gates Foundation programs on smallholder crop resilience and seed systems",
+      "CGIAR/IRRI collaborative funding for rice blast resistance breeding",
+      "USAID Feed the Future innovation and agricultural systems resilience programs",
+      "World Bank and IFAD agriculture modernization projects in Bangladesh"
+    ],
+    "research_to_product_pathway": "The fastest path is to convert the validated PCR markers for Pish, Pi9, Pita, and Pita2 into a breeder-facing screening service or kit, then use the identified donor lines to accelerate marker-assisted pyramiding into elite Bangladeshi rice varieties. Once field-validated, these improved lines can be licensed or released as premium blast-resistant seed products for blast-prone regions.",
+    "bangladesh_context": "Although this paper is about rice rather than fisheries, it is highly relevant to Bangladesh because rice is the country's staple crop and blast disease directly threatens food security, farmer income, and seed system resilience. Bangladesh has strong public-sector rice breeding capacity, so marker-assisted blast resistance products and services are commercially and institutionally viable within the national agricultural innovation ecosystem.",
+    "business_ideas": [
+      "Develop a low-cost rice blast resistance gene detection kit for breeders and seed companies in Bangladesh that screens Pish, Pi9, Pita, and Pita2 in breeding lines before field advancement.",
+      "Commercialize blast-resistant rice seed varieties developed by pyramiding the identified resistance genes into high-yielding Bangladeshi backgrounds.",
+      "Build a breeding decision-support platform that integrates marker data, isolate reaction profiles, and parent selection tools for rice blast resistance pyramiding.",
+      "Offer hands-on training and lab certification in rice blast screening, differential isolate interpretation, and marker-assisted selection for resistance breeding."
+    ],
+    "saas_ideas": [
+      "Build a breeding decision-support platform that integrates marker data, isolate reaction profiles, and parent selection tools for rice blast resistance pyramiding."
+    ],
+    "processed_at": "2026-06-03T16:43:25.446816+00:00"
+  },
+  {
+    "id": "https://openalex.org/W3077565615",
+    "title": "Evaluation of Growth Kinetics and Biomass Yield of Baker's Yeast on Potato Flour",
+    "year": 2020,
+    "journal": "Food Science and Engineering",
+    "doi": "https://doi.org/10.37256/fse.122020483",
+    "citations": 0,
+    "authors": [
+      "Maria Afroz Toma",
+      "Md. Kowser Ali",
+      "Radhia Sultana",
+      "Mohammad Gulzarul Aziz"
+    ],
+    "keywords": [
+      "Yeast",
+      "Factorial experiment",
+      "Biomass (ecology)",
+      "Food science",
+      "Yield (engineering)",
+      "Mathematics",
+      "Kinetics",
+      "Chemistry",
+      "Interaction",
+      "Fractional factorial design",
+      "Regression analysis",
+      "Biotechnology",
+      "Biology",
+      "Agronomy",
+      "Materials science",
+      "Statistics",
+      "Biochemistry"
+    ],
+    "summary": "This study tested whether potato flour can serve as a low-cost substrate for growing baker’s yeast biomass and compared a commercial Saccharomyces cerevisiae strain with a locally isolated strain from Bangladeshi dry wine residue. Using a fractional factorial experiment, the authors found that the commercial strain outperformed the local isolate in optical density, ethanol, and biomass production, and that the best biomass conditions were 1% potato powder, 30°C, and 150 rpm agitation, with significant two-factor interactions involving time×potato concentration and time×agitation.",
+    "methodology": "Controlled laboratory fermentation experiments were conducted with two S. cerevisiae strains: a commercial baker’s yeast strain (CS) and a locally isolated strain (MS). The researchers varied four process factors—incubation time, temperature, agitation speed, and potato powder concentration—using a 2^(4-1) fractional factorial design to reduce the number of experimental runs while still estimating main effects and selected interactions. Growth performance was measured through optical density at 600 nm, ethanol production, and biomass yield (g/L), and regression equations were developed to predict and optimize culture conditions for each strain.",
+    "statistical_analysis": {
+      "methods": [
+        "2^(4-1) fractional factorial design",
+        "design of experiments (DOE)",
+        "multiple linear regression modeling",
+        "interaction effect analysis",
+        "response optimization",
+        "main-effects analysis",
+        "likely ANOVA for factor significance testing",
+        "likely significance testing of regression coefficients",
+        "predictive modeling for process responses",
+        "geometric/response surface-style graphical representation"
+      ],
+      "software_tools": [
+        "Minitab",
+        "Design-Expert",
+        "SPSS",
+        "R",
+        "Microsoft Excel"
+      ],
+      "r_packages": [
+        "DoE.base",
+        "FrF2",
+        "rsm",
+        "stats",
+        "ggplot2",
+        "dplyr"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "scikit-learn",
+        "matplotlib",
+        "seaborn",
+        "pyDOE2"
+      ],
+      "ai_ml_techniques": [
+        "regression-based process optimization",
+        "possible future response-surface optimization",
+        "possible future Bayesian optimization for fermentation tuning"
+      ],
+      "gis_remote_sensing": [],
+      "other_tech": [
+        "shake-flask fermentation",
+        "spectrophotometric OD600 measurement",
+        "ethanol quantification assay",
+        "biomass dry-weight determination",
+        "microbial strain isolation from traditional fermentation residue"
+      ]
+    },
+    "findings": [
+      "The commercial S. cerevisiae strain achieved substantially higher growth and metabolite outputs than the local isolate, reaching OD600 of 1.439, ethanol production of 6.56 g/L, and biomass yield of 0.39 g/L versus 0.645, 0.621 g/L, and 0.23 g/L for the local strain.",
+      "The most favorable tested conditions for biomass production were 1% potato powder concentration, 30°C incubation temperature, and 150 rpm agitation, indicating that relatively mild and low-input conditions can support yeast propagation on potato-derived substrate.",
+      "Among interaction effects, potato concentration×time and time×agitation were significant, whereas three-factor interactions were not, suggesting that process optimization can focus on a limited number of controllable variables rather than highly complex multi-factor relationships."
+    ],
+    "research_gaps": [
+      "The study appears limited to flask-scale experiments and does not validate whether the optimized conditions translate to pilot-scale or industrial fermenters with different oxygen transfer and mixing behavior.",
+      "Only two yeast strains were evaluated, so the findings do not establish whether potato flour is broadly suitable across industrial baker’s yeast, feed yeast, or bioethanol strains.",
+      "Economic performance was not analyzed in depth: there is no cost comparison with molasses or other standard substrates, no shelf-life or downstream processing assessment, and no techno-economic analysis of potato flour sourcing and preparation."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Physical product",
+        "idea": "A low-cost potato-based yeast growth medium concentrate for small and mid-sized bakeries, local yeast propagators, and fermentation startups in Bangladesh that reduces dependence on imported or molasses-based media and enables local inoculum expansion.",
+        "target_customers": "Commercial bakeries, artisanal bakeries, small yeast producers, food processing SMEs, and fermentation training institutes in Bangladesh",
+        "revenue_model": "Product sale of ready-to-mix powder or concentrate; bulk B2B contracts; distributor margin through bakery supply chains",
+        "tech_stack_needed": "Potato flour processing, formulation optimization, microbial quality control, packaging line, shelf-life testing, QC lab for OD/biomass/contamination testing",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Fermentation process optimization service for bakeries and food biotech firms using DOE/regression models to improve yeast biomass yield on local agro-substrates such as potato waste, cassava, or broken rice.",
+        "target_customers": "Industrial bakeries, food ingredient manufacturers, university pilot plants, SME fermentation businesses in South Asia",
+        "revenue_model": "Project-based consulting fees, retainer contracts, paid optimization studies, training workshops",
+        "tech_stack_needed": "DOE software, fermentation lab setup, statistical modeling workflows, standard operating procedures, training materials",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A fermentation optimization decision-support platform that recommends substrate concentration, temperature, agitation, and time settings for yeast biomass production based on strain type and low-cost feedstock inputs.",
+        "target_customers": "Yeast manufacturers, food biotech startups, academic fermentation labs, contract manufacturers",
+        "revenue_model": "Subscription tiers, enterprise licensing, paid model customization, usage-based optimization reports",
+        "tech_stack_needed": "Web app, experiment database, regression/ML optimization engine, dashboarding, cloud hosting, API integration with lab instruments",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Single-cell protein or probiotic yeast biomass produced on potato-processing waste for incorporation into aquaculture and livestock feed as a local functional ingredient.",
+        "target_customers": "Aquafeed mills, poultry feed manufacturers, shrimp hatcheries, fish farms seeking alternative protein or probiotic additives",
+        "revenue_model": "Ingredient sales per kg, supply contracts with feed mills, co-development agreements for specialty feed formulations",
+        "tech_stack_needed": "Scale-up fermentation, dewatering/drying equipment, feed safety validation, nutritional profiling, pellet integration trials, regulatory compliance testing",
+        "feasibility": "Medium",
+        "impact": "High"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi commercial bakeries and bakery ingredient distributors seeking reliable low-cost yeast propagation inputs",
+      "Food and industrial biotechnology SMEs using fermentation for yeast, ethanol, enzymes, or microbial biomass production",
+      "Aquafeed and livestock feed manufacturers interested in locally produced yeast biomass or single-cell protein ingredients"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Council of Scientific and Industrial Research (BCSIR) applied industrial biotechnology grants",
+      "Ministry of Science and Technology, Government of Bangladesh special allocation for agro-processing and biotechnology innovation",
+      "World Bank/IFC SME agribusiness and food processing innovation facilities in South Asia",
+      "USAID Feed the Future innovation and food systems programs relevant to Bangladesh",
+      "Islamic Development Bank or IFAD agro-industrial value chain financing for waste-to-value processing",
+      "BIRAC-equivalent regional biotech partnership or South Asian university-industry translational research funds"
+    ],
+    "research_to_product_pathway": "The most direct path is to convert the optimized potato-flour medium into a standardized commercial yeast propagation mix, then validate it with bakeries and small yeast manufacturers under pilot-scale fermentation. A second near-term route is to use potato-processing byproducts to produce dried yeast biomass as a feed or fermentation ingredient, supported by scale-up, contamination control, and cost benchmarking against molasses-based media.",
+    "bangladesh_context": "Bangladesh has strong relevance because potato is widely cultivated and post-harvest surplus or processing waste can be redirected into fermentation inputs, creating value from local agriculture while reducing import dependence. For fisheries and aquaculture, locally produced yeast biomass could become a feed additive or single-cell protein input for hatcheries and feed mills, provided BSTI/feed safety compliance and performance validation are completed.",
+    "business_ideas": [
+      "A low-cost potato-based yeast growth medium concentrate for small and mid-sized bakeries, local yeast propagators, and fermentation startups in Bangladesh that reduces dependence on imported or molasses-based media and enables local inoculum expansion.",
+      "Fermentation process optimization service for bakeries and food biotech firms using DOE/regression models to improve yeast biomass yield on local agro-substrates such as potato waste, cassava, or broken rice.",
+      "A fermentation optimization decision-support platform that recommends substrate concentration, temperature, agitation, and time settings for yeast biomass production based on strain type and low-cost feedstock inputs.",
+      "Single-cell protein or probiotic yeast biomass produced on potato-processing waste for incorporation into aquaculture and livestock feed as a local functional ingredient."
+    ],
+    "saas_ideas": [
+      "A fermentation optimization decision-support platform that recommends substrate concentration, temperature, agitation, and time settings for yeast biomass production based on strain type and low-cost feedstock inputs."
+    ],
+    "processed_at": "2026-06-03T16:44:00.669668+00:00"
+  },
+  {
+    "id": "https://openalex.org/W7160957298",
+    "title": "Marker‐assisted introgression of blast resistance <i>Pi9</i> gene in Bangladeshi mega Rice variety Binadhan‐17",
+    "year": 2026,
+    "journal": "Annals of Applied Biology",
+    "doi": "https://doi.org/10.1111/aab.70129",
+    "citations": 0,
+    "authors": [
+      "Muhammad Mahmudul Hasan",
+      "Md. Redwan Ahmed",
+      "Mohammad Rashed Hossain",
+      "Dr. Md. Abdul Malek",
+      "Md. Abul Kalam Azad",
+      "Mohammad Abdul Latif",
+      "Md. Amirul Alam"
+    ],
+    "keywords": [
+      "Backcrossing",
+      "Introgression",
+      "Locus (genetics)",
+      "Genotype",
+      "Plant disease resistance",
+      "Allele",
+      "Background selection",
+      "Marker-assisted selection",
+      "Gene"
+    ],
+    "summary": "This study used marker-assisted backcrossing to introduce the broad-spectrum blast resistance gene Pi9 from donor line Pongsu Seribu 2 into Binadhan-17, a popular but blast-susceptible Bangladeshi rice variety. Four improved Binadhan-17-derived lines were developed with 89.0-96.1% recurrent parent genome recovery, and the line BINA-BR-4-10-12 combined stable blast resistance under artificial inoculation with the highest mean yield of 7.68 t/ha, making it a strong candidate for varietal release.",
+    "methodology": "The research followed a plant breeding and molecular introgression design using marker-assisted backcrossing (MABC). Binadhan-17 was used as the recurrent parent and Pongsu Seribu 2 as the donor carrying the Pi9 blast resistance allele. Foreground selection for the target resistance locus was performed using the gene-linked SSR marker RM6836, while background selection used 68 polymorphic SSR markers spread across the rice genome to accelerate recovery of the Binadhan-17 genetic background. Selected backcross-derived lines were advanced and phenotyped in multilocation field evaluations for agronomic performance, especially grain yield, and were also challenged under artificial blast inoculation to assess disease severity and stability of resistance across environments.",
+    "statistical_analysis": {
+      "methods": [
+        "Marker-assisted foreground selection using SSR genotyping at the Pi9-linked locus",
+        "Background selection and recurrent parent genome recovery estimation using genome-wide SSR markers",
+        "Polymorphism screening of SSR markers between donor and recurrent parents",
+        "Descriptive statistics for recurrent parent genome recovery percentages",
+        "Multilocation comparative yield analysis",
+        "Genotype performance comparison across environments",
+        "Likely analysis of variance (ANOVA) for genotype and location effects",
+        "Likely genotype × environment interaction analysis",
+        "Disease severity scoring under artificial inoculation",
+        "Mean comparison among breeding lines for yield and blast severity",
+        "Selection index-style breeder decision based on resistance plus agronomic recovery"
+      ],
+      "software_tools": [
+        "PowerMarker",
+        "GGT",
+        "NTSYSpc",
+        "SPSS",
+        "R",
+        "Microsoft Excel",
+        "SAS",
+        "GraphPad Prism"
+      ],
+      "r_packages": [
+        "agricolae",
+        "lme4",
+        "emmeans",
+        "ggplot2",
+        "dplyr",
+        "tidyr",
+        "metan",
+        "asreml",
+        "reshape2"
+      ],
+      "python_libraries": [
+        "pandas",
+        "numpy",
+        "scipy",
+        "statsmodels",
+        "matplotlib",
+        "seaborn",
+        "scikit-learn",
+        "biopython"
+      ],
+      "ai_ml_techniques": [
+        "No explicit AI/ML reported in the abstract",
+        "Applicable: genomic selection for resistance introgression prioritization",
+        "Applicable: random forest models for genotype performance prediction across environments",
+        "Applicable: clustering/PCA of marker profiles for breeding line selection",
+        "Applicable: computer vision-based blast lesion scoring from field or greenhouse images"
+      ],
+      "gis_remote_sensing": [
+        "No GIS or remote sensing reported in the abstract",
+        "Potential future use: spatial blast risk mapping across Bangladesh rice-growing zones",
+        "Potential future use: location-wise genotype adaptation mapping"
+      ],
+      "other_tech": [
+        "Marker-assisted backcrossing",
+        "SSR microsatellite markers",
+        "PCR-based genotyping",
+        "Artificial pathogen inoculation",
+        "Rice blast phenotyping",
+        "Plant breeding field trials",
+        "Genome recovery analysis"
+      ]
+    },
+    "findings": [
+      "Pi9 was successfully introgressed into the genetic background of Binadhan-17 using marker-assisted backcrossing, producing four improved blast-resistant lines.",
+      "Recurrent parent genome recovery ranged from 89.0% to 96.1%, showing that the breeding strategy retained most of the agronomic background of Binadhan-17 while adding blast resistance.",
+      "Among the developed lines, BINA-BR-4-10-12 performed best, combining the highest reported mean yield of 7.68 t/ha with stable blast resistance and disease severity below 10% under artificial inoculation."
+    ],
+    "research_gaps": [
+      "The abstract does not report the number of backcross generations, population sizes, segregation ratios, or confidence in marker-trait linkage, limiting assessment of breeding efficiency and reproducibility.",
+      "Resistance durability was not tested against a broad panel of Magnaporthe oryzae pathotypes over multiple seasons, so long-term effectiveness of Pi9 alone under farmer-field conditions remains uncertain.",
+      "Grain quality, milling quality, farmer preference traits, seed system readiness, and cost-benefit comparisons versus existing blast management options were not described, which are critical for commercialization and adoption."
+    ],
+    "commercialization_opportunities": [
+      {
+        "type": "Aquaculture/Agriculture product",
+        "idea": "Commercial release and certified seed multiplication of a blast-resistant Binadhan-17 derivative, especially BINA-BR-4-10-12, targeting blast-prone early-season rice areas in Bangladesh where farmers want to preserve Binadhan-17 maturity and yield profile while reducing fungicide dependence.",
+        "target_customers": "Smallholder and medium-scale rice farmers in Bangladesh, public seed distribution agencies, private seed companies, agricultural cooperatives",
+        "revenue_model": "Seed sales through licensed multiplication, breeder/foundation/certified seed value chain, royalty or trait licensing to seed companies",
+        "tech_stack_needed": "Breeder seed maintenance, seed processing and storage infrastructure, varietal registration pipeline, quality assurance testing, extension demonstration plots",
+        "feasibility": "High",
+        "impact": "High"
+      },
+      {
+        "type": "Diagnostic kit",
+        "idea": "A low-cost PCR/SSR marker screening service or kit using RM6836 and supporting markers for rapid confirmation of Pi9 in breeding populations and seed lots for rice breeding programs in South Asia.",
+        "target_customers": "Rice breeding institutes, agricultural universities, seed companies, government crop research labs in Bangladesh and neighboring countries",
+        "revenue_model": "Per-sample genotyping fees, lab service contracts, kit sales to breeding stations",
+        "tech_stack_needed": "PCR platform, SSR primers, gel electrophoresis or capillary fragment analysis, sample tracking software, lab SOPs",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "Consulting service",
+        "idea": "Marker-assisted breeding service for public and private rice improvement programs to introgress disease-resistance genes into locally adapted mega-varieties without losing preferred agronomic traits.",
+        "target_customers": "National agricultural research systems, NGOs running seed programs, private seed developers, donor-funded crop resilience projects",
+        "revenue_model": "Project-based consulting fees, milestone contracts, training and protocol licensing",
+        "tech_stack_needed": "Molecular breeding lab, breeding informatics, greenhouse and field testing capacity, pathogen screening facilities",
+        "feasibility": "Medium",
+        "impact": "High"
+      },
+      {
+        "type": "Training program",
+        "idea": "Hands-on training modules for Bangladeshi breeders and seed companies on marker-assisted backcrossing, SSR genotyping, and resistance deployment strategies for rice blast management.",
+        "target_customers": "Bangladesh Rice Research Institute collaborators, BINA-associated staff, agricultural universities, private seed company breeders, extension-linked seed entrepreneurs",
+        "revenue_model": "Course fees, institutional contracts, donor-sponsored capacity-building programs",
+        "tech_stack_needed": "Training curriculum, wet-lab facilities, demo breeding populations, digital data recording tools, extension materials in Bangla and English",
+        "feasibility": "High",
+        "impact": "Medium"
+      },
+      {
+        "type": "SaaS platform",
+        "idea": "A breeding decision-support platform that tracks marker data, recurrent genome recovery, pedigree, field performance, and disease scores to prioritize advanced rice lines for release.",
+        "target_customers": "Crop breeding programs, seed companies, public agricultural research institutes in South Asia",
+        "revenue_model": "Annual subscription, enterprise license, customization and support contracts",
+        "tech_stack_needed": "Cloud database, breeding informatics dashboard, mobile field data capture, analytics engine, optional genotype file import tools",
+        "feasibility": "Medium",
+        "impact": "Medium"
+      }
+    ],
+    "customer_segments": [
+      "Bangladeshi rice farmers in blast-prone production zones who currently cultivate Binadhan-17 or similar early-maturing varieties",
+      "Public and private seed producers seeking improved disease-resistant rice varieties with strong market acceptance",
+      "Rice breeding laboratories and agricultural research institutes needing marker-assisted introgression and genotyping solutions"
+    ],
+    "funding_opportunities": [
+      "Bangladesh Agricultural Research Council (BARC) competitive grants for crop improvement and food security",
+      "Krishi Gobeshona Foundation (KGF), Bangladesh, for adaptive agricultural research and technology dissemination",
+      "IRRI and CGIAR rice systems resilience programs focused on climate- and disease-resilient rice varieties",
+      "USAID Feed the Future innovation and seed system strengthening programs in Bangladesh",
+      "Bill & Melinda Gates Foundation agricultural development programs supporting smallholder seed and trait deployment",
+      "Islamic Development Bank or World Bank-supported agricultural productivity and resilience projects in Bangladesh"
+    ],
+    "research_to_product_pathway": "The most direct pathway is to advance BINA-BR-4-10-12 through national performance trials, varietal registration, and certified seed multiplication, then distribute it via public and private seed channels as a blast-resistant replacement or upgrade for susceptible Binadhan-17 plantings. In parallel, the RM6836-based genotyping workflow can be packaged as a breeding support service for rapid introgression of Pi9 into other locally adapted rice varieties.",
+    "bangladesh_context": "Although this paper is about rice rather than fisheries, it is highly relevant to Bangladesh's broader agri-food economy because blast disease threatens a staple crop central to food security, rural incomes, and national seed demand. Bangladesh has strong public-sector crop breeding and release pathways, so a blast-resistant Binadhan-17 derivative has clear market potential if it meets varietal release, seed certification, and farmer-preference requirements.",
+    "business_ideas": [
+      "Commercial release and certified seed multiplication of a blast-resistant Binadhan-17 derivative, especially BINA-BR-4-10-12, targeting blast-prone early-season rice areas in Bangladesh where farmers want to preserve Binadhan-17 maturity and yield profile while reducing fungicide dependence.",
+      "A low-cost PCR/SSR marker screening service or kit using RM6836 and supporting markers for rapid confirmation of Pi9 in breeding populations and seed lots for rice breeding programs in South Asia.",
+      "Marker-assisted breeding service for public and private rice improvement programs to introgress disease-resistance genes into locally adapted mega-varieties without losing preferred agronomic traits.",
+      "Hands-on training modules for Bangladeshi breeders and seed companies on marker-assisted backcrossing, SSR genotyping, and resistance deployment strategies for rice blast management.",
+      "A breeding decision-support platform that tracks marker data, recurrent genome recovery, pedigree, field performance, and disease scores to prioritize advanced rice lines for release."
+    ],
+    "saas_ideas": [
+      "A breeding decision-support platform that tracks marker data, recurrent genome recovery, pedigree, field performance, and disease scores to prioritize advanced rice lines for release."
+    ],
+    "processed_at": "2026-06-03T16:44:49.156139+00:00"
+  }
+]
