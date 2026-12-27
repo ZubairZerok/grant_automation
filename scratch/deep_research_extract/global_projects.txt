@@ -1,0 +1,2283 @@
+=== Untitled document.pdf | 49 pages | 639.6 KB ===
+
+
+--- PAGE 1 ---
+# Global and Bangladesh Blue-Economy Competitive Landscape: Verified Implementation, 
+Failure, and Open-Source Audit (2015–2026) 
+As of December 27, 2026, this competitive intelligence audit maps retrieved commercial, 
+acquired, field-piloted, university-prototype, open-source, retail-benchmark, and failed blue-
+economy systems against bau-research-engine (AquaBreeder, AquaPatho, ChitoPure, 
+SynbioFeed, NutriFish) and the W-01–W-20 SDG 14 venture slate. Under strict zero-fabrication 
+rules—reporting only entries verified in retrieved live sources rather than padding toward the 
+requested targets of 120+ projects, 20+ Bangladesh entries, or 25+ open-source links—this 
+report catalogs **58 distinct global company, product-line, and open-source entries** (counting 
+12 ROV models across 8 manufacturers and 6 Fishtek Marine product lines, while grouping 
+China OEM strobe-LED suppliers as 1 cluster), plus **6 substantive Bangladesh ([BD]) 
+organizations and portals** and **2 supplementary [BD] retail/judicial reference signals** (**64 
+distinct entries total**, excluding the 2 supplementary signals), alongside **12 documented 
+failure, discontinuation, or market-friction cases**, **3 open-source hardware/software 
+blueprints**, and **1 patent-family portfolio profile**. Every category, price, license, freedom-to-
+operate (FTO) area, and prize-winner archive lacking retrieved evidence is flagged DATA_GAP 
+rather than filled from memory. 
+Across the verified 2024–2026 record, three market signals stand out for an emerging-market 
+blue-tech pitch. First, aquaculture venture hardware underwent a sharp governance and unit-
+economics reckoning: Indonesia's **eFishery** collapsed in 2025 after an FTI Consulting probe 
+estimated nearly US600 million in inflated revenue over nine months of 2024 and resulted in 
+criminal prison sentences in 2026[span_0](start_span)[span_0](end_span)[span_2](start_span)
+[span_2](end_span)[span_4](start_span)[span_4](end_span), whereas **Aquabyte** scaled to 
+US16.3 million in annual revenue (per GetLatka citing a December 2025 Norwegian filing) prior 
+to private-equity acquisition by Vitruvian Partners, and **Observe Technologies** sold to AKVA 
+group for up to GBP 20.5 million. Second, institutional capital favored **circular biopolymers and 
+input-bundled aquaculture platforms**: US crab-shell chitosan producer **Tidal Vision** closed a 
+US140 million Series B (February 2025) plus a US19 million follow-on (July 2026), while India's 
+**Aquaconnect** (FY25 revenue ₹313.8 crore+, per Inc42) invested US4.5 million in farm-care 
+biologicals[span_23](start_span)[span_23](end_span)[span_24](start_span)[span_24]
+(end_span) and **AquaExchange** raised US8 million (March 2026). Third, **Bangladesh 
+shows visible commercial activity in inland aquaculture telemetry, hatcheries, and PCR labs**—
+anchored by **Fishtech (BD) Limited** and **Aqualink Bangladesh**—but **no local commercial 
+entrants were retrieved** in marine turtle/cetacean bycatch deterrence, traceable dockside net 
+recycling, or crustacean chitosan manufacturing. 
+Two caveats govern how you should use these findings in Hult Prize due diligence. First, 
+private-market funding and valuation aggregators (Tracxn, Caplight, Multiples, ZoomInfo, Fundz, 
+Signalbase, Wellfound) contradict one another repeatedly on equity-versus-debt totals, 
+headcounts, valuations, and round dates; those discrepancies are documented side by side 
+rather than reconciled arbitrarily. Second, **six categories (04, 05, 13, 14, 15, 17)** plus **most 
+open-source ML datasets, NutriFish/seaweed/IUU verticals, non-chitosan patent claims, 
+Bangladeshi university/NGO project records, and Hult/XPRIZE/Earthshot winner archives** 
+returned zero retrieved primary evidence and require a focused Sprint 2 sweep before locking 
+final hardware bets or claiming nationwide exclusivity. 
+
+
+--- PAGE 2 ---
+## 1. Global and Bangladesh Executive Landscape Matrix 
+Because internal bau-research-engine prototype and bulk bills of materials (BOMs) in USD were 
+not provided, Our BOM USD and X-Factor Cost Advantage record DATA_GAP rather than 
+hypothetical estimates. Currency conversions without a retrieved exchange rate are likewise 
+omitted (UNVERIFIED_FX). **Global Crowdedness (1–10; 10 = saturated)** and **BD White-
+Space (1–10; 10 = wide open)** are provisional analyst judgments derived strictly from the 
+retrieved sample; scores tagged (E) rest on multi-source category evidence, (P) denote 
+provisional partial-sample readings, and PENDING marks categories with no usable sample. 
+| Cat # | Category | Repo / Hult Codes | Global Entries Retrieved (excl. BD) | BD Entries 
+Retrieved | Lowest Verified Commercial Price (Native) | Our BOM USD | Empirical Price 
+Anchor / Spread | Global Crowdedness (1–10) | BD White-Space (1–10) | Coverage Status | 
+Best-Fit Hult Pick | 
+|---|---|---|---|---|---|---|---|---|---|---|---| 
+| **01** | Smart Pond & Water-Quality IoT Buoys | W-01, water_quality, AquaPatho | 17 (11 
+profiled + 3 named-only + 3 OSS) | 2 | UNDISCLOSED (Aquabyte ~US$100K/yr early ACV est.) 
+| DATA_GAP | High-tier Western SaaS prices out smallholders | 9 (E) | 6 (E) | STRONG | 
+Offline-first pond telemetry + AquaPatho | 
+| **02** | Acoustic / AI Vision Smart Fish Feeders | W-02, aqua_nutrition | 6 (incl. eFishery 
+failed) | 1 cross-ref (+1 retail tag) | €50 (pendulum); €190–€250 (12V feeder); €210–€230 (belt) | 
+DATA_GAP | €190–€690 EU feeders vs enterprise AQ1/Eruvaka | 7 (E) | 8 (E) | STRONG | 
+Audit-proof low-CapEx feeder + SynbioFeed | 
+| **03** | Biofloc, RAS, O2 Backup & C:N Controllers | W-03, aquaponics, AquaPatho | 1 new 
+(AKVA/Laxey) + 3 cross-refs (AQ1 WAC40, ReelData, Atarraya) | 1 cross-ref (Fishtech CoE) | 
+UNDISCLOSED | DATA_GAP | DATA_GAP | 6 (P) | 7 (E) | PARTIAL | Solar nano-bubble/DO 
+failover kit | 
+| **04** | Automated Coastal Salinity / Sluice Gates | W-04, coastal_wetland, irrigation_water | 0 
+| 0 | DATA_GAP | DATA_GAP | DATA_GAP | PENDING | PENDING | DATA_GAP | Requires 
+BWDB/Deltares/Mekong sweep | 
+| **05** | Pond/Seabed Bottom Gas, H2S & Sludge | W-05, water_quality_and_pollution_as | 0 | 
+0 | DATA_GAP | DATA_GAP | DATA_GAP | PENDING | PENDING | DATA_GAP | Requires 
+benthic/sludge-vacuum sweep | 
+| **06** | Tethered Mini ROVs & Net Inspectors | W-06, fisheries_aquaculture, marine_fisheries | 
+12 models (8 vendors; incl. 1 defunct) | 1 (BRACU Duburi) | ~US$6,500 avg (BlueROV2) | 
+DATA_GAP | ~US6,500 to ~US138,000+ (~21× spread) | 8 (E) | 9 (E) | STRONG | B2B turbid-
+water inspection service (not hobby ROV) | 
+| **07** | Bathymetry USVs, Sonars & Fish-Finders | W-07, water_resources, fish_biology | 1 
+line cross-ref (EdgeTech, 5 sonar models) | 0 | UNDISCLOSED | DATA_GAP | DATA_GAP | 
+PENDING | PENDING | DATA_GAP | Requires Sofar/ArduPilot/INCOIS sweep | 
+| **08** | Fisher Storm Warning, LoRa Mesh & SOS | W-08, marine_fisheries | 1 (iSiFish sat 
+buoys) | 1 (BMD portal) | UNDISCLOSED | DATA_GAP | DATA_GAP | PENDING | 8 (P) | 
+PARTIAL | Needs EPIRB/ABALOBI/LoRa sweep | 
+| **09** | Bycatch: Turtle LEDs & Dolphin Pingers | W-09, fish_ecology, marine_fisheries | 7 lines 
+(6 Fishtek + China OEM LED cluster) | 1 (+1 tank-LED mismatch) | US$0.65–$2.50 (China OEM 
+
+
+--- PAGE 3 ---
+LED); 1,435 NOK (pinger) | DATA_GAP | BDT 177–235 local attracting LED vs €190 pinger | 4 
+(E) | 10 (E) | STRONG | Verified turtle-spectrum LED + potted micro-pinger | 
+| **10** | AI Fish Grading, Hilsa/Jatka & QR Traceability | W-10, fish_biology, AquaBreeder | 1 
+standalone (Legit Fish) + 2 CV cross-refs | 0 | UNDISCLOSED | DATA_GAP | DATA_GAP | 7 
+(P) | 9 (P) | PARTIAL | Requires EM/BioSort/Fishcoin/YOLO sweep | 
+| **11** | Autonomous River/Harbor Trash Boats | W-11, microplastics_and_plastic_poll | 2 
+(Interceptor, Seabin) | 0 (1 AUV cross-ref) | Reported as USD$700,00 (read as >US$700,000, 
+unconfirmed) | DATA_GAP | High municipal CapEx ceiling | 6 (P) | 9 (P) | PARTIAL | Modular 
+low-CapEx trap (avoid megastructures) | 
+| **12** | Ghost Gear (ALDFG), Ropeless & Recycling | W-12, microplastics_and_plastic_poll | 3 
+(EdgeTech 5112, RISER, Bureo NetPlus) | 0 | UNDISCLOSED | DATA_GAP | Upstream 
+dockside vs offshore recovery economics | 5 (E) | 10 (E) | STRONG | Bureo-adapted dockside 
+buy-back network | 
+| **13** | Portable Microplastic Detection / Nile Red | W-13, microplastics_and_plastic_poll | 0 | 0 
+| DATA_GAP | DATA_GAP | DATA_GAP | PENDING | PENDING | DATA_GAP | Requires 
+OpenFlexure/Nile Red/Roboflow sweep | 
+| **14** | Mangrove Trash Booms & Blue-Carbon IoT | W-14, coastal_wetland, 
+aquatic_ecosystems | 0 | 0 | DATA_GAP | DATA_GAP | DATA_GAP | PENDING | PENDING | 
+DATA_GAP | Requires Sundarbans/Bubble Barrier sweep | 
+| **15** | Oil-Spill Skimmers & Hydrophobic Sorbents | W-15, water_quality_and_pollution_as | 0 
+| 0 | DATA_GAP | DATA_GAP | DATA_GAP | PENDING | PENDING | DATA_GAP | Requires 
+Elastec/Lamor/sorbent sweep | 
+| **16** | Freshness E-Nose, Gill AI & Formalin Sensors | W-16, fisheries_aquaculture | 0 | 1 lab 
+fee (+1 truncated press ref) | BDT 25,000 (BCSIR lab fee; not handheld) | DATA_GAP | Lab 
+assay only, no portable scanner retrieved | PENDING | 9 (P) | DATA_GAP | Requires 
+Torrymeter/E-nose/HCHO sweep | 
+| **17** | Solar Shutki Dryers & IoT Kilns | W-17, fisheries_aquaculture | 0 | 0 (140°C lab dry-
+time fee only) | DATA_GAP | DATA_GAP | DATA_GAP | PENDING | PENDING | DATA_GAP | 
+Requires FAO FTT/ICAR-CIFT/BD dryer sweep | 
+| **18** | Shrimp-Shell Chitosan & Bio-Waste Reactors | W-18, ChitoPure, wastewater | 6 (Tidal 
+Vision, CuanTec, 4 incumbents/peers) | 0 (BCSIR test fee only) | UNDISCLOSED (pharma 3–
+10× industrial) | DATA_GAP | US$2.87B–$6.30B market; ~12.4% CAGR | 5 (E) | 10 (E) | 
+STRONG | **ChitoPure traceable shrimp-shell biorefinery** | 
+| **19** | Smart Hatchery, Larval CV & SPF/PCR | W-19, AquaBreeder, AquaPatho | 2 
+(XpertSea, Forte Biotech) | 1 cross-ref (Fishtech Hatchery/Lab) | UNDISCLOSED | DATA_GAP | 
+Rapid PCR/SPF supports survival premium | 6 (E) | 7 (E) | STRONG | **AquaPatho pond-side + 
+AquaBreeder** | 
+| **20** | PCM Cold Boxes, Solar Rooms & Cold IoT | W-20, fisheries_aquaculture | 0 | 1 cross-
+ref (AquaSense IoT) | UNDISCLOSED | DATA_GAP | Monitoring exists; PCM boxes missing | 
+PENDING | 8 (P) | DATA_GAP | Requires ColdHubs/Ecozen/Koolboks sweep | 
+| **21** | Cross-Cutting Blue-Tech (Diagnostics/Feed/MRV) | AquaPatho, SynbioFeed, NutriFish, 
+marine_bivalve | 3 cross-refs (Aquaconnect bio, BSF/fungal chitosan, Forte) | 1 cross-ref 
+(Fishtech probiotics) | UNDISCLOSED | DATA_GAP | Fungal chitosan +20–30% extraction cost 
+| 5 (P) | 9 (P) | PARTIAL | **SynbioFeed + AquaPatho bundle** | 
+
+
+--- PAGE 4 ---
+| **22** | Patents, Pricing, Datasets & Prize Winners | ALL W-01–W-20 | 1 patent portfolio (Tidal 
+Vision) | 0 | N/A | N/A | 7 patent families / 5 granted (AU-2025254358-A1) | N/A | N/A | PARTIAL 
+| FTO + Hult/XPRIZE/Earthshot sweep pending | 
+*Count note:* The global column sums to 58 distinct entries excluding cross-references (17 in 
+Cat 01 + 6 in Cat 02 + 1 new in Cat 03 + 12 ROV models in Cat 06 + 1 in Cat 08 + 7 lines in Cat 
+09 + 1 in Cat 10 + 2 in Cat 11 + 3 in Cat 12 + 6 in Cat 18 + 2 in Cat 19 = 58; EdgeTech's sonar 
+line in Cat 07 is cross-referenced from EdgeTech in Cat 12). Cross-referenced Bangladesh 
+entries are deduplicated to 6 organizations/entities in Section 3. 
+## 2. Deep Category-by-Category Catalog (Categories 01–22) 
+Every performance or financial figure below is attributed to its source type and tagged [SELF-
+REPORTED] (vendor website, press release, or founder statement), 
+[INDEPENDENTLY_VERIFIED] (court ruling, forensic investigation summarized across multiple 
+outlets, official government portal, or regulatory-filing figure), or [DATA_GAP] (missing, 
+truncated, or unverified). Secondary market aggregators and teaching cases are labeled 
+explicitly rather than treated as independent trials. 
+### Category 01: Smart Pond and Aquaculture Water-Quality Buoys and IoT 
+Global commercial aquaculture IoT splits into three tiers: capital-intensive Western/Norwegian 
+salmon platforms (cameras plus SaaS), certified industrial multi-ion sensor hardware, and 
+emerging-market "phygital" platforms bundling advisory with feed, biologicals, and seafood off-
+take. Within the retrieved evidence, the fastest-scaling emerging-market challengers 
+(**Aquaconnect**, **AquaExchange**, and **Jala**) monetize inputs, biologicals, logistics, or 
+export trade alongside data rather than standalone water sensors. 
+| Project / Company | Country (per source) | Status / TRL | Active Years | Tech & Sensor Stack | 
+Pricing / Funding / Model | Claimed Impact & Tag | Direct URL | Key Weakness / Aggregator 
+Caveat | 
+|---|---|---|---|---|---|---|---|---| 
+| **Aquabyte** | US / Norway (San Francisco & Bergen) | ACQUIRED (Vitruvian Partners) / TRL 
+9 | 2017–2026 | Underwater cameras, CV/ML for biomass, sea lice, welfare, appetite | Raised 
+US48.4M (Tracxn, 5 rounds) / US48.5M (GetLatka, 4 rounds); early ACV est. ~US$100K/yr 
+(2019); SaaS | Rev US7M (Dec 2023) → US8.1M (Dec 2024) → US$16.3M (Dec 2025) per 
+GetLatka citing NOK filings [INDEPENDENTLY_VERIFIED] (secondary filing report) | 
+getlatka.com/companies/aquabyte | High salmon ACV limits smallholder fit; staff counts conflict 
+wildly across trackers (**18** AS entity, **67** LinkedIn Oct 2024 down from 79, **125** 
+Signalbase); Signalbase dates a US$25M Series B to Mar 2026 vs Jul–Sep 2022 elsewhere | 
+| **Aquaconnect** (FarmMOJO, AquaPartners) | India (Chennai) | DEPLOYED_COMMERCIAL / 
+TRL 9 | 2017–2026 | AI, satellite remote sensing, FarmMOJO app, omnichannel logistics | 
+US24.1M–$24.13M excl. debt (Tracxn/Caplight header) vs **US$32.1M** sum of Caplight rows 
+(4+15+8+4+1.1) and **US31.62M+ (Inc42); val US$46.7M (Jan 2024); FY25 rev ₹313.8 Cr+ 
+(+24.39%) per Inc42 | 500+ AquaPartners serving 90,000+ farmers across 6 states (Dec 2022) 
+[SELF-REPORTED] | caplight.com/company/aquaconnect | Hardware specs/BOM undisclosed; 
+relies heavily on human AquaPartner last-mile network | 
+| **AquaExchange** | India | DEPLOYED_COMMERCIAL / TRL 8–9 | 2020s–2026 | Aquaculture 
+platform (88% Caplight similarity to Aquaconnect) | **US$8M round (Mar 11, 2026)**; active in 
+Ecuador, Saudi Arabia, Madagascar; SE Asia planned | Truncated snippet cites "55–60%" 
+
+
+--- PAGE 5 ---
+industry benchmark without naming metric [DATA_GAP] | techinasia.com/...aquaexchange... | 
+Product specs & pricing undisclosed; same article notes industry concerns over a 2021 NFDB/
+OICL insurance pilot excluding disease | 
+| **Jala** | Indonesia (Yogyakarta) | DEPLOYED_COMMERCIAL / TRL 8–9 | 2015–2026 | IoT 
+water-quality monitoring for shrimp farms | Raised **US$19.1M** (500 Global, Intudo Ventures + 
+9) | [DATA_GAP] | tracxn.com/...aquabyte | Pricing, probe maintenance burden, and churn not in 
+retrieved dataset | 
+| **Libelium Smart Water / Ions PRO** | Global (case studies in Spain, Malta) | 
+DEPLOYED_COMMERCIAL / TRL 9 | Pre-2020–2026 | Waspmote Plug & Sense! / OEM; quad-
+band cellular (850/900/1900/2100 MHz); CE/FCC/IC; pH, DO, ORP, EC, salinity, temp, NH4, 
+NO3⁻, NO2⁻, turbidity, Ca⁺/Mg²⁺ | UNDISCLOSED; B2B CapEx hardware | "Can provide remote 
+monitoring for years" [SELF-REPORTED] | libelium.com/...smart-water-ions | Single and Double 
+Smart Water Ions variants **discontinued June 2020** (PRO only) | 
+| **ReelData AI** | Canada (Halifax / Dartmouth) | DEPLOYED_COMMERCIAL / TRL 8 | 2018–
+2026 | AI/CV software for land-based aquaculture | US9M (Wellfound) / US10M (Tracxn); US8M 
+(C10.6M) Series A Jan 2023 | [DATA_GAP] | reeldata.ai/...8m-usd-series-a | Designed for land-
+based tanks, not earthen smallholder ponds | 
+| **Tidepool** | South Korea (Busan) | PILOT_ACTIVE / TRL 5–7 | 2022–2026 | AI & computer 
+vision for aquaculture | Raised US$1.02M (Seed; BonAngels, FuturePlay) | [DATA_GAP] | 
+tracxn.com/...aquabyte | Early stage; pricing and field specs undisclosed | 
+| **Atarraya** | United States (Lakeland) | DEPLOYED_COMMERCIAL / TRL 7–8 | 2017–2026 | 
+Autonomous shrimp-farming systems | Raised US$5M (Animo) | [DATA_GAP] | 
+tracxn.com/...aquabyte | Turnkey autonomous model; unit economics undisclosed | 
+| **Meu Pescado** | Brazil (Florianópolis) | DEPLOYED_COMMERCIAL / TRL 7–8 | 2021–2026 
+| Software for fish and shrimp farms | Raised US$367K (Seed) | [DATA_GAP] | 
+tracxn.com/...aquabyte | Software-only; no hardware sensing layer retrieved | 
+| **InnovaSea** | United States (Bainbridge Island) | DEPLOYED_COMMER[span_91]
+(start_span)[span_91](end_span)CIAL / TRL 9 | 2015–2026 | Aquaculture containment 
+infrastructure | Raised US$15.2M (Europa, Cuna del Mar + 1) | [DATA_GAP] | 
+tracxn.com/...aquabyte | Named competitor profile only; no pricing retrieved | 
+| **Steinsvik** | Norway (Rundhaug) | ACQUIRED / TRL 9 | 1966–2026  | Fish-farming 
+operations management platform | UNDISCLOSED | [DATA_GAP] | tracxn.com/...aquabyte | 
+Named competitor profile only; acquirer/terms absent | 
+| **OpenCTD** | Global | OPEN_SOURCE / TRL 5–6 | Active | Low-cost oceanographic CTD + 
+bench-test business-card PCB | DIY; price UNDISCLOSED | [DATA_GAP] | 
+hackster.io/...openctd | Bench-board design files were not publicly uploaded at article publication 
+| 
+| **OceanPulse-Public** | Global | OPEN_SOURCE / TRL 3–4 | Active | UML HW/SW 
+architecture wrapping OpenCTD (i2c, 1-Wire, SMA) | Open GitHub repo | [DATA_GAP] | 
+github.com/triccyx/OceanPulse-Public | License, field validation, and deployment count 
+undisclosed | 
+| **Cave Pearl Project** | Global | OPEN_SOURCE / TRL 5–6 | Active | DIY underwater data 
+logger; GPS PPS→D3 & RTC SQW→D2 drift-check code | DIY; price UNDISCLOSED | 
+
+
+--- PAGE 6 ---
+[DATA_GAP] | thecavepearlproject.org/read-the-blog | Requires maker assembly & 
+waterproofing discipline | 
+| **Aqualink Bangladesh** (Sensometer / AquaTech) | [BD] Bangladesh (Dhaka-1208) | 
+DEPLOYED_COMMERCIAL / TRL 7–8 | Active (Orange Corners Jan 2025) | IoT sensor 
+networks, telemetry, cloud dashboards, pond water readings, peripheral/aeration control | 
+UNDISCLOSED; 90+ clients across verticals (targeting 1,500+ retail & 5,000 farmers) | 30%+ 
+energy saving potential (retail energy vertical, *not* ponds) [SELF-REPORTED] | 
+aqualinkbangladesh.com | Unreliable rural internet, conservative farmer skepticism, HW/SW 
+funding constraints, heavy education burden | 
+| **Fishtech (BD) Limited** (Telemetry) | [BD] Bangladesh | DEPLOYED_COMMERCIAL / TRL 
+8–9 | Active 2026 | Real-time water telemetry bundled with advisory, labs & inputs | 
+UNDISCLOSED; integrated services/inputs | 10,000+ fish & shrimp farmers [SELF-REPORTED] 
+| fishtechbd.net | Sensor specs, unit prices, and third-party trials undisclosed | 
+*Named-only platforms lacking retrieved specs:* **Pond Patrol** (India), **Farmonaut** (India), 
+and **Aquapulse** appeared solely as competitor tags in secondary profiles. **Bangladesh 
+spotlight:** Fishtech (BD) integrates telemetry into hatcheries, PCR diagnostics, and aqua-
+medicine distribution, whereas Aqualink Bangladesh cross-subsidizes agricultural/pond IoT 
+through commercial retail-energy deployments. **Data gap:** Umitron, In-Situ, Xylem/YSI, 
+Conservify FieldKit, and BAU/BUET ESP32 pond buoys returned zero retrieved records. 
+### Category 02: Acoustic / Hydrophone and AI Vision Smart Fish Feeders 
+Acoustic shrimp feeding and behavioral optimization target the largest farm operating cost, yet 
+**eFishery's 2025 collapse** illustrates the governance hazard of burying hardware economics 
+inside bundled feed-and-credit revenue. 
+| Project / Company | Country (per source) | Status / TRL | Active Years | Tech & Sensor Stack | 
+Pricing / Funding / Model | Claimed Impact & Tag | Direct URL | Key Weakness / Failure Note | 
+|---|---|---|---|---|---|---|---|---| 
+| **AQ1 Systems** (SF200, SD100, TF160, Enviro Station, WAC40) | Global (HQ not stated in 
+record) | DEPLOYED_COMMERCIAL / TRL 9 | Active 2026 | Passive hydrophones, sound 
+filtering, behavioral feeding algo (SF200 AC/DC); SD100 (150/300 kg hopper, floated/fixed, 0.5–
+5 mm pellets); SM1 AC/Solar; ODO/temp probe; WAC40 aerator controller; API | 
+UNDISCLOSED; B2B CapEx hardware + AQ1 Analytics | Up to 700 m² throw, 9 t biomass/
+SD100, 16 feeders/TF160 [SELF-REPORTED] | aq1systems.com/sonic-feeding-system | 
+Industrial build grade implies high CapEx without public low-cost price sheet | 
+| **Eruvaka Technologies** (Pondlogs) | India | DEPLOYED_COMMERCIAL / TRL 8–9 | Active | 
+Acoustic automatic feeder + free Pondlogs monitoring service | UNDISCLOSED; min 3-yr 
+device lifespan | US$2,000–3,500 savings/acre vs up to US20,000 total acre expenditure (90–
+120 d shrimp crop; ~10%–17.5% of peak cost) [SELF-REPORTED] (teaching case) | 
+emerald.com/...eemcs-04-2023-0125 | Teaching-case figure varies by pond condition; not an 
+independent RCT | 
+| **Observe Technologies** | United Kingdom (acquired by AKVA group) | ACQUIRED / TRL 8–9 
+| Pre-2021–2026 | AI aquaculture digital/feeding software | Completed 100% ownership Jul 
+2024 (held 33.7% since 2021) for up to **GBP 20.5M** max incl. earn-outs | [DATA_GAP] | 
+weareaquaculture.com/...akva-group... | Acquired into industrial RAS/salmon equipment 
+channel; article text repeats 33.7% anomaly | 
+
+
+--- PAGE 7 ---
+| **CageEye** | Norway (Oslo) | DEPLOYED_COMMERCIAL / TRL 7–8 | Pre-2017–2026 | 
+Behavioral analysis of salmon for feed optimization; AI/ML/IoT | VC/grant backed (Series B Dec 
+2021 undisclosed; 2017 VC US362K; 2018 grant US510K) | [DATA_GAP] | pitchbook.com/
+profiles/company/461851-66 | Salmon focus; sensor specs and prices undisclosed in retrieved 
+record | 
+| **aquaculture-com.net Feeders** (UF-3/5, 12V, GF-7, DF-5, pendulum) | Europe (ex-works 
+EUR) | DEPLOYED_COMMERCIAL / TRL 9 | Active | Clockwork belt, pendulum, 12V battery/
+solar, 230V 0.5 kW blower, spindle (180 L) | **Ex-works EUR (excl. VAT):** pendulum €50; 12V 
+€190–€250 (+solar €240); UF-3 €210, UF-5 €230; 230V blower €490–€540; DF-5 €640–€690 
+(+solar €190) | 200–1,000 g/min delivery (12V models) [SELF-REPORTED] | aquaculture-
+com.net/Feeders.htm | Mechanical/timer-only—no acoustic or AI appetite feedback | 
+| **eFishery Feeder** | Indonesia | FAILED_SHUTDOWN / TRL 8 (collapsed) | 2013–2025 | 
+Automatic fish/shrimp feeder + feed marketplace + credit | ~US315M raised (US1.4B peak val); 
+shut down 2025; <10¢/$ est. recovery | Claimed 400,000 vs 24,000 facilities or 6,300 feeders 
+operational [INDEPENDENTLY_VERIFIED] (forensic probe summary) | 
+businesstimes.com.sg/...efishery... | Double bookkeeping, shell-company round-tripping, ~90% 
+layoffs, 2026 convictions (Section 4) | 
+| **Fishtech (BD) Acoustic Feeding** | [BD] Bangladesh | DEPLOYED_COMMERCIAL / TRL 7–
+8 | Active 2026 | Automated acoustic feeding (bundled w/ telemetry) | UNDISCLOSED | Part of 
+10,000+ farmer platform [SELF-REPORTED] | fishtechbd.net | No standalone BOM, 
+hydrophone spec, or independent FCR trial retrieved | 
+**Bangladesh spotlight & gap:** Beyond Fishtech (BD), Bangladeshi e-commerce (Daraz BD) 
+displays only a tag page for hobby aquarium automatic feeders—no pond-scale acoustic units. 
+Umitron Cell pricing and open-source TinyML acoustic-feeder GitHub repos were not retrieved. 
+### Category 03: Biofloc, RAS Automation, Oxygen Backup, and C:N Controllers 
+Verified coverage is **partial**. **Bangladesh spotlight:** **Fishtech (BD) Limited** markets **In-
+Pond Raceway Systems (IPRS)**, **Recirculating Aquaculture Systems (RAS)**, **zero-waste 
+Biofloc/RAS**, and **nano-bubble aeration engineering** at three Centres of Excellence in 
+**Mymensingh, Patuakhali, and Cox's Bazar** ([SELF-REPORTED], pricing undisclosed). 
+Globally, **AKVA group** signed a contract with **Laxey** (Westman Islands, Iceland) to 
+develop a commercial RAS facility (PLANNED_FUNDED / contracted, 
+weareaquaculture.com/...akva-group...), while **AQ1 Systems** links its ODO probe and 
+**WAC40 Wireless Aerator Controller** to cut unnecessary aerator energy use and motor wear. 
+**ReelData AI** and **Atarraya** operate in adjacent land-based/autonomous intensive culture. 
+**Data gap:** Ammonia/TAN soft-sensors, C:N biofloc controllers, and Indian/Indonesian/open-
+source biofloc IoT builds were not retrieved. 
+### Category 04: Automated Coastal Salinity, Tidal, and Sluice-Gate Controllers 
+**DATA_GAP — Not Retrieved in Current Sweep.** Zero verifiable global or **Bangladesh 
+([BD])** records covering automated polder gates, dual-EC barriers, Dutch Delta/Mekong smart 
+gates, BWDB pilots, or paddy-shrimp salinity controllers were retrieved. This category requires a 
+targeted sweep of site:gov.bd, Deltares, and Mekong Delta academic literature before scoring 
+W-04. 
+### Category 05: Pond/Seabed Bottom Gas, H2S, Sludge, and Ebullition Sniffers 
+
+
+--- PAGE 8 ---
+**DATA_GAP — Not Retrieved in Current Sweep.** Zero verifiable global or **Bangladesh 
+([BD])** benthic CH4/H2S/NH3 loggers, inverted-funnel flux traps, or automated pond-bottom 
+sludge-suction robots were retrieved. Category 05 remains unscored pending a dedicated 
+hardware and IEEE/Elsevier sensor sweep. 
+### Category 06: Low-Cost Tethered Mini Underwater ROVs and Cage-Net Inspectors 
+Published commercial ROV prices span roughly **21×** (US6,500[span_16](start_span)
+[span_16](end_span) average to US138,000+). **Sofar Ocean** discontinued its consumer-
+facing **OpenROV Trident** drone and ended support on December 31, 2020, though the 
+retrieved EOL notice does not disclose the commercial or engineering reason for ending the 
+product. 
+| Project / Model | Vendor (HQ per source) | Status / TRL | Active Years | Stack / Tier Notes | 
+Verified Price (USD) | Direct URL | Limitation / Discrepancy Note | 
+|---|---|---|---|---|---|---|---| 
+| **BlueROV2** | Blue Robotics (HQ not stated) | DEPLOYED_COMMERCIAL / TRL 9 | Active | 
+User-accessible, customizable low-tier ROV | **~US$6,500 avg** | bluerobotics.com/how-much-
+does-an-rov-cost | High CapEx relative to smallholder BD pond/cage economics | 
+| **Deep Trekker Photon** | Deep Trekker (HQ not stated) | DEPLOYED_COMMERCIAL / TRL 
+9 | Active | Mid-range inspection ROV | **~US$12,000 avg** | bluerobotics.com/how-much-
+does-an-rov-cost | Industrial CapEx tier | 
+| **Deep Trekker Pivot** | Deep Trekker (HQ not stated) | DEPLOYED_COMMERCIAL / TRL 9 | 
+Active | Mid-range inspection ROV | **US$17,000** | bluerobotics.com/how-much-does-an-rov-
+cost | Industrial CapEx tier | 
+| **Outland ROV-500** | Outland Technology (HQ not stated) | DEPLOYED_COMMERCIAL / 
+TRL 9 | Active | Listed in both low- and mid-range lists in source | **US$24,000** | 
+bluerobotics.com/how-much-does-an-rov-cost | Source tiering inconsistency | 
+| **Oceanbotics SRV-8** | Oceanbotics (HQ not stated) | DEPLOYED_COMMERCIAL / TRL 9 | 
+Active | Mid-range ROV | **US$40,000** | bluerobotics.com/how-much-does-an-rov-cost | 
+Enterprise/port inspection tier | 
+| **JM Robotics HD1 / HD3** | JM Robotics (HQ not stated) | DEPLOYED_COMMERCIAL / TRL 
+9 | Active | Mid/high-end ROVs (HD3 also listed in low bullet list in source) | **US47,[span_246]
+(start_span)[span_246](end_span)000 (HD1) / US78,000 (HD3)** | bluerobotics.com/how-much-
+does-an-rov-cost | Source bullet-list inconsistency on HD3 | 
+| **Outland ROV-3000** | Outland Technology (HQ not stated) | DEPLOYED_COMMERCIAL / 
+TRL 9 | Active | High-end ROV | **US$70,000** | bluerobotics.com/how-much-does-an-rov-cost 
+| Deep/industrial tier | 
+| **VideoRay Pro5 / Defender** | VideoRay (HQ not stated) | DEPLOYED_COMMERCIAL / TRL 
+9 | Active | High-end inspection/work ROVs | **~US75[span_252](start_span)[span_252]
+(end_span),000 (Pro5, 2022) / ~US126,000+ (Defender)** | bluerobotics.com/how-much-does-
+an-rov-cost | Offshore/defense pricing | 
+| **Saab Seaeye Falcon** | Saab Seaeye (HQ not stated) | DEPLOYED_COMMERCIAL / TRL 9 
+| Active | High-end compact work ROV | **~US$138,000+** | bluerobotics.com/how-much-does-
+an-rov-cost | Enterprise/offshore pricing | 
+| **OpenROV Trident** | Sofar Ocean (HQ not stated) | FAILED_SHUTDOWN (discontinued) / 
+TRL 8 | Ended Dec 31, 2020 | Tethered consumer underwater drone | Discontinued | 
+
+
+--- PAGE 9 ---
+sofarocean.com/sf-pages/sf-f62h22 | Production halted & support ended Dec 31, 2020; cause 
+not stated in EOL notice | 
+| **BRAC University Duburi** | [BD] BRAC University, Bangladesh | RESEARCH_PROTO / TRL 
+3–4 | 2025 (TDR Jul 2025) | Submersible w/ bottom camera & grabber for trash retrieval | 
+Student competition build (cost UNDISCLOSED) | robonation.org/...RS25_TDR_BRAC-
+University-Duburi...pdf | RoboSub competition prototype; no commercial cage-inspection pilot 
+retrieved | 
+**Bangladesh spotlight & gap:** **BRAC University Duburi** provides the sole retrieved [BD] 
+underwater-vehicle build; no BUET/KUET/Navy ROVs, Chasing/QYSEA Fifish consumer ROVs, 
+or automated net-cleaner robots were retrieved. Note also that high turbidity in earthen ponds 
+limits optical inspection rigs unless paired with sonar. 
+### Category 07: Portable Bathymetry USV Boats, Low-Cost Sonars, and Fish-Finders 
+**PARTIAL / DATA_GAP.** Only **EdgeTech**'s industrial sonar portfolio (2050 side-scan/sub-
+bottom, 2205 AUV/UUV/ROV/ASV/USV sonar, 3400-OTS pole-mount sub-bottom profiler, 4205 
+tri-frequency side-scan, eBOSS buried-object sonar) appeared tangentially alongside its 
+ropeless fishing product line, with no prices or portable bathymetry specs. **Bangladesh 
+spotlight:** Zero [BD] river-siltation or bathymetry-USV builds were retrieved. Sofar Spotter, 
+Deeper/Garmin/Lowrance castable sonars, ArduPilot USVs, OpenEcho, and INCOIS PFZ apps 
+all returned DATA_GAP. 
+### Category 08: Artisanal Fisher Storm-Warning, LoRa Mesh, and Low-Cost SOS Beacons 
+**PARTIAL.** **Bangladesh spotlight:** The **Bangladesh Meteorological Department (BMD) 
+Marine Warning Portal** ([BD], public service, TRL 9, bmd.gov.bd/p/Marine-Warning) publishes 
+live marine warnings, nationwide weather updates, and radar imagery, though web-only 
+distribution does not solve offshore zero-connectivity gaps. Globally, **iSiFish** (isifish.fr, 
+isifish.fr/en/all-product) lists satellite buoys for locating fixed or drifting fishing gear (pricing and 
+specs undisclosed). **Data gap:** EPIRB/PLB, AIS Class-B, Garmin inReach, FisherFriend, 
+ABALOBI, LoRa ocean mesh buoys, and BTRC/Coast Guard/UNDP trawler-tracking pilots were 
+not retrieved. 
+### Category 09: Bycatch Mitigation — Turtle LED Net Lights and Dolphin Acoustic Pingers 
+This category reveals the **widest verified pricing gap and clearest Bangladesh whitespace** in 
+the retrieved dataset. **Fishtek Marine** supplies specialized acoustic pingers and net lights, 
+whereas Bangladeshi e-commerce carries only multicolor **fish-attracting** LEDs and pet-
+aquarium turtle lamps. 
+| Project / Product | Origin / Domain (per source) | Status / TRL | Tech & Specs | Verified Price / 
+OpEx | Claimed Performance & Tag | Direct URL | Key Limitation / Contradiction | 
+|---|---|---|---|---|---|---|---| 
+| **Fishtek Marine Banana Pinger** | Global (EU/Norway retail; HQ not stated) | 
+DEPLOYED_COMMERCIAL / TRL 9 | 50–120 kHz (cetacean/river dolphin), 10 kHz (US), 3–20 
+kHz (baleen); 145 dB ± 3 dB @ 1 m; randomized pings w/ harmonics; LR14 C-cell; 1,000 m 
+rated (tested >1,400 m); 37 g in water; 185×52×42 mm; 24-mo warranty | **1,435.00 NOK** 
+retail (froystad.no); ~**€4.50/km net/yr** OpEx claimed | >4,000 hrs continual (~6 mo) / 12 mo 
+@ 50% immersion; >5 yr projected life [SELF-REPORTED] | fishtekmarine.com/product/
+banana-pinger | High unit retail cost for artisanal gillnet fishers without pooling or compliance 
+subsidies | 
+
+
+--- PAGE 10 ---
+| **Fishtek Dolphin Anti-Depredation Pinger** | Global (EU/Greece retail) | 
+DEPLOYED_COMMERCIAL / TRL 9 | 40 kHz, up to **175 dB ± 3 dB @ 1 m**; 4–12 s (±1.0) 
+interval, 300 ms (±15) burst; 1,000 m rated; 37 g in water; 185×52×42 mm; O-ring capsule | 
+**€190.00** retail (tsourosmarine.gr) | 175 hrs immersion autonomy; deters dolphin depredation 
+[SELF-REPORTED] | tsourosmarine.gr/...anti-depredation-pinger | Vendor warns **habituation 
+can occur** (avoid continuous low-season use); O-ring sand/dryness seal risk; 175-hr runtime | 
+| **Fishtek Marine NetLight** | Global | DEPLOYED_COMMERCIAL / TRL 9 | Green/white LED; 
+auto immersion switch; modular rubber housing; 12 mm hole; 153 g (25 g in water); 165×47×37 
+mm; 1,200 m depth; 12-mo warranty | UNDISCLOSED | 500 hrs constant / 1,500 hrs flashing 
+*(lower spec block contradicts w/ ">4000 hrs")* [SELF-REPORTED] | fishtekmarine.com/
+product/netlight | Apparent datasheet copy-paste contradiction on battery life; no price or 
+independent trial retrieved | 
+| **Fishtek Marine PotLight** | Global (zindhu.lk retail) | DEPLOYED_COMMERCIAL / TRL 9 | 
+2×AA alkaline; auto immersion switch; 105×40×22 mm; 105 g (34 g in water); 1,200 m; 5.5 mm 
+hole; polycarbonate; green/white/blue/disco | UNDISCLOSED | 500 hrs constant / 800+ hrs 
+flashing [SELF-REPORTED] | zindhu.lk/fishtek-marine | Pot/trap form factor rather than gillnet | 
+| **Fishtek SharkGuard Pelagic & HookPod** | Global | DEPLOYED_COMMERCIAL / TRL 8–9 | 
+Named bycatch-mitigation lines (specs not retrieved) | UNDISCLOSED | [DATA_GAP] | 
+fishtekmarine.com/products | Specs and pricing absent | 
+| **China OEM Underwater LED Net Strobes** (Sinolamp, Suleho, Ningbo Brilliant Dragon, 
+Slinya, Yunxing) | China (Zhejiang, Jiangsu, Guangdong, Fujian) | DEPLOYED_COMMERCIAL / 
+TRL 9 | Torpedo / strobe warning LEDs (unverified spectrum & pressure rating) | **US$0.65–
+$2.50/pc** (MOQ 1–500 pcs; e.g., $0.95–$1.01 Sinolamp; $1.30–$1.60 Ningbo warning) | Zero 
+bycatch-reduction evidence [DATA_GAP] | made-in-china.com/...Fishing_Net_Light | 
+Establishes wholesale shell-BOM floor (~US$1–$2), **not** turtle-avoidance spectrum or 1,000 
+m sealing | 
+| **Zannat Engineering Twinkle Torpedo Light** | [BD] Bangladesh (via Othoba) | 
+DEPLOYED_COMMERCIAL / TRL 9 | Multicolor LED **fish-attracting** fishing-net light | **BDT 
+177** (list BDT 235) | Fish attraction—*not* bycatch deterrence | othoba.com/...zannat-
+engineering | Market confusion risk: attracting multicolor LED ≠ deterrent turtle light | 
+**Bangladesh spotlight & gap:** Querying "turtle led light" on Daraz BD surfaces only a **5W 
+USB clip lamp for pet turtle aquariums (BDT 299, 6 sold)**, confirming no marine turtle-bycatch 
+LEDs appeared on mass BD retail. NOAA/WWF/Peruvian/Indonesian/BD peer-reviewed trials 
+and biodegradable hooks returned DATA_GAP. 
+### Category 10: AI Fish Size/Weight Grading, Hilsa/Jatka Compliance, and QR Traceability 
+**PARTIAL.** **Legit Fish** (Boston, United States; founded 2018; 
+DEPLOYED_COMMERCIAL / TRL 7–8; raised **US$1.57 million** from Boston Harbor Capital, 
+SeaAhead, and others; tracxn.com/...aquabyte) provides seafood product traceability and 
+management. Upstream CV/biomass cross-references are **Aquabyte** (salmon biomass/sea 
+lice/welfare) and **Tidepool** (South Korea AI/CV). **Bangladesh spotlight:** Zero [BD] Hilsa/
+Jatka compliance scanners or QR seafood traceability deployments were retrieved. BioSort/
+Cermaq, Fisheye, SmartFish, ABALOBI, Fishcoin, vessel electronic monitoring (EM), and YOLO 
+fish-length repos remain DATA_GAP. 
+### Category 11: Autonomous/Solar River and Harbor Trash-Collecting Boats and Interceptors 
+
+
+--- PAGE 11 ---
+Two global deployments illustrate the gap between centralized municipal interceptors and 
+modular harbor bins. 
+| Project | Country (per source) | Status / TRL | Scale / Deployment Notes | Verified Cost / 
+CapEx | Claimed Impact & Tag | Direct URL | Key Limitation / Data Note | 
+|---|---|---|---|---|---|---|---| 
+| **The Ocean Cleanup Interceptor** | Global (HQ not stated in record) | 
+DEPLOYED_COMMERCIAL / PILOT_ACTIVE / TRL 8 | River plastic interception system | 
+Printed in source as **USD$700,00** *(read in context as >US$700,000; missing zero typo 
+unconfirmed by primary filing)* | 2040 goal: clear 90% of floating river plastic [SELF-
+REPORTED] | thrivabilitymatters.org/interceptors | High unit CapEx limits unsubsidized rollout 
+across secondary urban canals | 
+| **Seabin** | Global (HQ not stated in record) | DEPLOYED_COMMERCIAL / TRL 9 | Tide-
+moving floating filtration bin for ports, marinas, harbors; **>800 units in >50 countries** | 
+UNDISCLOSED | ~**1.4 tonnes waste/unit/year** [SELF-REPORTED] (editorial profile) | 
+dialogue.earth/...plastic-busting | Engineered for marinas/harbors; performance in monsoon-
+surge, silt-heavy rivers is untested in retrieved sources | 
+**Bangladesh spotlight & gap:** No commercial Dhaka/Buriganga trash boats were retrieved; 
+only **BRAC University Duburi** ([BD], RoboSub 2025 TDR) demos underwater camera-plus-
+grabber trash retrieval at student-prototype scale. RanMarine WasteShark, Mr. Trash Wheel, 
+Clear Blue Sea FRED, Ichthion, and RiverCleaning returned DATA_GAP. 
+### Category 12: Ghost Gear (ALDFG) Tracking, Acoustic Releases, Retrieval, and Net 
+Recycling 
+Category 12 surfaces a sharp operational divergence: **Bureo explicitly declines to recover 
+submerged ghost gear**, opting instead to incentivize dockside return of end-of-life nets, while 
+acoustic ropeless gear serves whale-entanglement avoidance with mechanical complexity ill-
+suited to unsubsidized artisanal nets. 
+| Project / System | Origin (per source) | Status / TRL | Tech & Specs | Verified Scale / Metric | 
+Claimed Impact & Tag | Direct URL | Key Limitation | 
+|---|---|---|---|---|---|---|---| 
+| **EdgeTech 5112 Ropeless Fishing System** | Global (HQ not stated) | 
+DEPLOYED_COMMERCIAL / TRL 8–9 | Acoustic release; nickel-aluminum bronze alloy; 
+reusable screw-on link; standard **9V batteries** (1 yr, 3,000 replies, 100 releases); range 
+responder; 22"/48"/XL cages; Trap Tracker app | UNDISCLOSED | Reduces seafloor-to-surface 
+line entanglement risk [SELF-REPORTED] | edgetech.com/...5112-ropeless | Alloy/transducer 
+CapEx targets lobster/trap fisheries | 
+| **Ropeless RISER™** (AT / MTA) | Global (ropeless.us) | DEPLOYED_COMMERCIAL / 
+PILOT_ACTIVE / TRL 7–8 | Compressed-air cylinders + valve + lift bags (500 lb offshore 
+Anchor lift); RISER-AT (receive-only) & RISER-MTA (real-time locating); dunk transducer + 
+tablet | UNDISCLOSED | Replaces buoy + vertical line [SELF-REPORTED] | ropeless.us/
+products | Compressed-air refills and deck resets add operational complexity | 
+| **Bureo® NetPlus®** | Global (11 sourcing countries) | DEPLOYED_COMMERCIAL / TRL 9 | 
+Dockside buy-back of end-of-life nylon nets → audited traceable PCR pellets/yarn; Chile, Peru, 
+Argentina, Ecuador, Mexico, US, Seychelles, Panama, Mauritius, Brazil, Japan | **17,836,092 
+lbs (~8,090.3 metric tonnes)** collected as of **Oct 2026** *(17,836,092 ÷ 2,204.62262)* | LCA 
+
+
+--- PAGE 12 ---
+vs virgin stock: GHG -20%, fossil fuel -67%, energy -68%, water -70% [SELF-REPORTED] | 
+maveraloutdoor.com/pages/bureo-netplus | Does **not** haul lost ocean gear; **zero South 
+Asian sourcing countries** listed; needs brand off-take (e.g., Patagonia, Pertex, Finisterre, 
+Passenger) | 
+*Macro context:* One editorial source estimates **640,000 tons/year** of ghost gear enter the 
+ocean, and a Bureo partner page states abandoned/lost fishing gear accounts for an estimated 
+**10% of marine litter**. **Bangladesh spotlight & gap:** Zero [BD] net-recycling initiatives 
+(including Mohipur or Cox's Bazar hubs requested in scope), GGGI, Healthy Seas, Ghost 
+Diving, Subsea Sonics, or RFID/NFC net tags were retrieved. 
+### Category 13: Portable / Low-Cost Microplastic Detection (Nile Red, Fluorescence, Raman/
+NIR, AI) 
+**DATA_GAP — Not Retrieved in Current Sweep.** Zero global or **Bangladesh ([BD])** 
+records covering Maes Nile-Red protocols, Public Lab, OpenFlexure, smartphone fluorescence 
+microscopes, FlowCam alternatives, or Roboflow/GitHub microplastic datasets were retrieved. 
+### Category 14: Mangrove Trash Booms, Plastic Barriers, and Blue-Carbon / Tidal Telemetry 
+**DATA_GAP — Not Retrieved in Current Sweep.** Zero global or **Bangladesh ([BD])** 
+records covering Bubble Barrier, Bandalong Litter Trap, mangrove MRV sensors, or Sundarbans 
+salinity/forest IoT were retrieved. 
+### Category 15: Autonomous / Roller Oil-Spill Skimmers and Hydrophobic Sorbents 
+**DATA_GAP — Not Retrieved in Current Sweep.** Zero global or **Bangladesh ([BD])** 
+records covering Elastec, Lamor, ClearBot, functionalized kapok/nanocellulose sorbents, drone 
+sheen detection, or Shela River / Chittagong Port cleanup tech were retrieved. 
+### Category 16: Fish Freshness E-Nose, Gill/Eye RGB/Hyperspectral Scanners, and Rapid 
+Formalin Sensors 
+**DATA_GAP (Commercial/Field Hardware).** No Torrymeter, FreshTag, VOC/TMA/NH3 E-
+nose, gill/eye AI app, or handheld optical/amperometric formalin strip was retrieved. 
+**Bangladesh spotlight:** The **BCSIR Dhaka Labs** official testing-fee schedule (December 
+2024) contains a truncated line entry referencing **Formaldehyde, Chitosan ASTM at BDT 
+25,000**—a centralized lab-testing fee, *not* a portable field detector. A truncated Bangla news 
+archive (bdnews24, retrieved via a formalin query) names Justices Salma Masud Chowdhury 
+and Md. Habibul Gani without displaying the case subject or ruling. 
+### Category 17: Solar Hygienic Dried-Fish (Shutki) Dryers, Moisture Graders, and IoT Kilns 
+**DATA_GAP — Not Retrieved in Current Sweep.** Zero global or **Bangladesh ([BD])** 
+records covering FAO FTT-Thiaroye kilns, ICAR-CIFT solar dryers, African/SE Asian tunnel 
+dryers, or Cox's Bazar/Kuakata/BAU/BFRI *shutki* dryer pilots were retrieved. *(BCSIR's 
+December 2024 schedule lists an in-house lab "drying time at 140°C" test at BDT 3,000, which 
+is an analytical test fee rather than a solar dryer.)* 
+### Category 18: Shrimp-Shell Chitin/Chitosan Bio-Reactors, Collagen, and Circular Bio-Waste 
+Category 18 shows the **largest verified 2025–2026 venture-capital commitment** in this 
+dataset. Two commercial market-research firms differ in baseline scope—**Meticulous 
+Research** projects **US2.55 billion (2024) → US2.87 billion (2025) → US$6.51 billion (2032)** 
+(**~2.3×** expansion, **12.4% CAGR**, 2025–2032), whereas **Mordor Intelligence** estimates 
+**US6.30 billion (2026) → US11.30 billion (2031)** (**~1.8×**, **12.38% CAGR**, 2026–2031), 
+noting earlier/broader downstream estimates of US13.00 billion (2023) and US19.15 billion 
+
+
+--- PAGE 13 ---
+(2025). Both align on **~12.4% CAGR** and **Asia-Pacific holding the largest regional share** 
+(49% per Mordor, with **1.5 million t** of shell waste channeled in **Thailand, Vietnam, and 
+India**). By feedstock, Mordor attributes **45.55% of 2025 value to shrimp**, with crabs growing 
+fastest (**13.25% CAGR**); by grade, industrial-grade accounts for **45.53% of 2025 market 
+size** (75–85% deacetylation) per Mordor, while Meticulous notes biomedical/pharma is 
+expected to lead *by application* and Mordor puts **pharma/biomedical pricing at 3–10× 
+industrial equivalents** (12.85% CAGR). 
+| Company | Country (per source) | Status / TRL | Tech / Product Focus | Verified Funding / 
+Valuation / Patents | Scale / Market Note & Tag | Direct URL | Key Risk / Caveat | 
+|---|---|---|---|---|---|---|---| 
+| **Tidal Vision Products Inc.** | United States (Bellingham/Seattle, WA) | 
+DEPLOYED_COMMERCIAL / TRL 9 | Vertically integrated Pacific NW crab-shell chitosan 
+(Tidal-Tec FR, water treatment, ag seed coatings, textiles); Multiples describes a zero-waste 
+enzymatic process; acq. Clear Water Services (Aug 2023) | **US$140M Series B (Feb 2025)** + 
+**US$19M (Jul 2026; classified inconsistently as equity vs debt)**; aggregator totals range 
+**US$159M–$344M***; val **US$90M (Apr 2022)** vs **US$650M (Nov 2022, Multiples)**; **7 
+patent families / 5 granted** | 340–406 staff across trackers; ZoomInfo describes it as sole US 
+commercial-scale producer [SELF-REPORTED] / tracker | prnewswire.com/...tidal-vision-140m | 
+High CapEx + IP moat; crab-focused vs tropical shrimp feedstock | 
+| **CuanTec Ltd.** | United Kingdom | DEPLOYED_COMMERCIAL / TRL 7–8 | Launched 
+**Chrystal** traceable high-spec chitosan range (powders, solutions, granules) in **Sep 2025** | 
+UNDISCLOSED | Noted in Meticulous competitive landscape [SELF-REPORTED] | 
+meticulousresearch.com/...chitosan-6106 | Capacity, price, and funding undisclosed | 
+| **Primex / Heppe Medical Chitosan** | Global (HQ not stated) | 
+DEPLOYED_COMMER[span_385](start_span)[span_385](end_span)CIAL / TRL 9 | 
+Oligopolistic incumbents alongside Chinese DMF holders (industrial & GMP/pharma) | 
+UNDISCLOSED | Price discipline supported by DMF/GMP purity barriers | 
+mordorintelligence.com/...chitosan | High GMP regulatory barrier for biomedical entry | 
+| **KitOzyme / Seagarden** | Global (HQ not stated) | DEPLOYE[span_389](start_span)
+[span_389](end_span)D_COMMERCIAL (comps) | Private peer comps to Tidal Vision (77% / 
+76% similarity per Caplight) | UNDISCLOSED | [DATA_GAP] | caplight.com/company/tidal-vision 
+| Peer labels only; no product/price records retrieved | 
+**Tidal Vision aggregator variance (US$185M spread):* ZoomInfo totals **US$159M** (2025–
+2026 rounds only), Caplight's header shows **US$167.14M** (while its visible rows—
+12+9.3+140+19—sum to **US$180.3M**), Fundz lists **US$260.8M** (including an anomalous 
+US189M Dec 2021 venture entry and a May 2026 round date), and Multiples lists **US344M 
+(including a US189M May 2024 row)[span_424](start_span)[span_424](end_span)[span_425]
+(start_span)[span_425](end_span)[span_426](start_span)[span_426](end_span)[span_427]
+(start_span)[span_427](end_span). Only the **US140M Series B (Feb 2025) and **US$19M 
+follow-on (Jul 2026)** appear consistently across independent press/multiple trackers. 
+**Bangladesh spotlight:** No commercial Bangladeshi chitosan manufacturers (and no BAU/Dr. 
+Nowsad startup filings) were retrieved—only the BCSIR Dhaka Labs ASTM-referenced testing-
+fee entry. **Emergent risk:** Fungal chitosan carries a **20–30% extraction-cost penalty**, while 
+
+
+--- PAGE 14 ---
+El Niño and disease outbreaks introduce shrimp-shell supply volatility—encouraging multi-
+feedstock designs (e.g., crustacean + black soldier fly exoskeletons). 
+### Category 19: Smart Hatchery Egg Incubators, Larval Counting, Micro-Bubble Aerators, and 
+SPF/Genetics 
+This category maps directly to AquaBreeder and AquaPatho. **Bangladesh's Fishtech (BD)** 
+already markets commercial Real-Time PCR screening and SPF post-larvae. 
+| Project / Company | Country (per source) | Status / TRL | Tech & Capabilities | Funding / 
+Revenue / Model | Claimed Impact & Tag | Direct URL | Key Limitation | 
+|---|---|---|---|---|---|---|---| 
+| **XpertSea** | Canada | DEPLOYED_COMMERCIAL / TRL 8–9 | SaaS, embedded hardware 
+and software for aquaculture *(larval-counting specs not present in retrieved snippets)* | 
+**US$28M** (CB Insights; incl. US20M Series B Aug 2021) / **US29.6M est. (GetLatka); rev est. 
+**US$5.7M**, 41 staff, ~1K customers | [DATA_GAP] (secondary aggregator ests.) | 
+cbinsights.com/company/xpertsea/financials | Product pricing and exact hardware/AI specs 
+absent; Wellfound data stale (2018) | 
+| **Forte Biotech** | Singapore | DEPLOYED_COMMERCIAL / PILOT_ACTIVE / TRL 6–8 | 
+Rapid aquaculture diagnostics system (investors: sopoong, Touchstone) | UNDISCLOSED | 
+[DATA_GAP] | tracxn.com/...aquabyte | Target pathogens (WSSV/EHP/Vibrio) & per-test price 
+not retrieved | 
+| **Fishtech (BD) Hatchery, Golda, SPF Monodon & Pathology Lab** | [BD] Bangladesh | 
+DEPLOYED_COMMERCIAL / TRL 8–9 | ISO-standard pathology lab (molecular **Real-Time 
+PCR**, claimed same-day; bacterial culture; water/soil; plankton/algal bloom); **SPF *Penaeus 
+monodon* (Bagda)** PL; **all-male *Macrobrachium rosenbergii* (Golda)** PL; tilapia nano-
+bubble aeration | UNDISCLOSED; B2B seed sales + lab diagnostics + inputs | Export-grade 
+survival claim [SELF-REPORTED] | fishtechbd.net | Centralized lab PCR requires sample 
+transport; no per-test BDT fee disclosed | 
+**Data gap:** Shrimplify, AquaManager, automated *Artemia* hatchers, PIT-tag broodstock 
+platforms, and LAMP assay unit pricing returned zero retrieved records. 
+### Category 20: Phase-Change Material (PCM) Off-Grid Cold Boxes, Solar Cold Rooms, and 
+Cold-Chain IoT 
+**PARTIAL / DATA_GAP.** **Bangladesh spotlight:** Only **Aqualink Bangladesh's AquaSense 
+Cold Storage** ([BD], DEPLOYED_COMMERCIAL / TRL 7–8, aqualinkbangladesh.com) was 
+retrieved—providing **environment monitoring, alerts, and reporting for existing cold-storage 
+chambers**, *not* off-grid PCM boxes or solar refrigeration hardware. Promethean Power, 
+ColdHubs, Ecozen, SokoFresh, Koolboks, eutectic PCM packs, and NFC/RFID time-
+temperature indicators returned DATA_GAP. 
+### Category 21: Cross-Cutting Adjacent Blue-Tech (Diagnostics, Feed, Nutrition, Seaweed/
+Bivalve, IUU, MRV) 
+Retrieved cross-cutting signals support the bau-research-engine thesis of pairing data with 
+biologicals and bio-materials: **Aquaconnect invested US$4.5 million in Gujarat, India (March 
+24, 2025) for farm-care biologicals**, **Fishtech (BD)** sells probiotics, minerals, and growth 
+promoters alongside PCR labs and hatcheries, and **Forte Biotech** confirms investor backing 
+for rapid aquaculture diagnostics (AquaPatho analog). In circular feedstocks, Mordor 
+Intelligence notes Asian government incentives backing **pilot-scale black soldier fly (BSF) 
+
+
+--- PAGE 15 ---
+chitosan plants** using food waste—linking ChitoPure conceptually with SynbioFeed—though 
+fungal chitosan remains 20–30% more expensive to extract. **Bangladesh spotlight:** Fishtech 
+(BD) is the sole retrieved [BD] entrant distributing aquaculture probiotics/biosecurity inputs. 
+**Data gap:** NutriFish (Mola/SIS powders), seaweed/bivalve robotics, coral/dynamite-fishing 
+acoustic AI, Global Fishing Watch/AIS dark-vessel tracking, and blue-carbon/plastic-credit MRV 
+platforms returned zero retrieved records. 
+### Category 22: Hardware Pricing, Supply-Chain, Open Datasets, and Patent Minefields 
+Key verified benchmarks include: (1) **Tidal Vision's patent estate** (**7 patent families, 5 
+granted**, recent publication **AU-2025254358-A1**) plus active patents on chitosan–collagen 
+composites and nano-gel drug carriers; (2) **source-specific food clearances**—**US GRAS 
+notices** and **EU authorizations** apply to *fungal* chitosan extracts in specified food 
+categories; (3) **hardware price anchors**—China OEM net strobes **US$0.65–$2.50**, EU 
+pendulum feeder **€50** and powered 12V/belt feeders **€190–€250** (230V blowers **€490–
+€540**, 180 L spindle **€640–€690**), Fishtek Banana Pinger **1,435 NOK** and Anti-
+Depredation Pinger **€190.00**, BlueROV2 **~US$6,500**, and Ocean Cleanup Interceptor 
+printed as **USD$700,00** (>US700K context)[span_444](start_span)[span_444](end_span)
+[span_445](start_span)[span_445](end_span)[span_446](start_span)[span_446](end_span)
+[span_447](start_span)[span_447](end_span)[span_448](start_span)[span_448](end_span)
+[span_449](start_span)[span_449](end_span); and (4) **aggregator integrity hazards** 
+(Signalbase dating discrepancy on Aquabyte[span_450](start_span)[span_450](end_span)
+[span_451](start_span)[span_451](end_span), US185M Tidal Vision spread, NetLight datasheet 
+contradiction). **Bangladesh spotlight & gap:** No [BD] patents, Roboflow/Edge Impulse/
+Zenodo ML datasets, Thingiverse CAD files, or Hult/XPRIZE/Earthshot/MIT Solve winner 
+records were retrieved. 
+## 3. Dedicated Bangladesh Ecosystem Audit ([BD] Only) 
+The table below consolidates every verifiable Bangladeshi organization, government portal, 
+testing schedule, student robot, and retail/judicial signal retrieved in this sweep (**6 distinct 
+entities + 2 supplementary signals**). 
+| # | Entity / Initiative ([BD]) | Type | Location (per source) | Mapped Codes | Status / TRL | 
+Verified Capabilities / Pricing | Key Gap / Barrier | Direct URL | 
+|---|---|---|---|---|---|---|---|---| 
+| 1 | **Fishtech (BD) Limited** | Commercial Aquaculture Group | CoEs: Mymensingh, 
+Patuakhali, Cox's Bazar | W-01, W-02, W-03, W-19, AquaPatho, AquaBreeder, SynbioFeed | 
+Active (DEPLOYED_COMMERCIAL, TRL 8–9) | Claims 10,000+ farmers [SELF[span_309]
+(start_span)[span_309](end_span)-REPORTED]; water telemetry; acoustic feeding; IPRS/RAS/
+biofloc CoEs; nano-bubble tilapia; ISO pathology lab w/ Real-Time PCR (same-day claimed); 
+SPF *P. monodon* & all-male Golda PL; probiotics/aqua medicine | No public pricing, sensor 
+specs, or independent trials; centralized PCR needs sample shipping | fishtechbd.net | 
+| 2 | **Aqualink Bangladesh Limited** (Sensometer, AquaTech, AquaSense) | Commercial 
+Startup (Orange Corners Cohort 3, Jan 2025) | 212 Tejgaon Industrial Area, Dhaka-1208 | 
+W-01, W-20, water_quality | Active / Scaling (DEPLOYED_COMMERCIAL, TRL 7–8) | 90+ 
+clients; targets 1,500+ retail & 5,000 farmers; founder Sayed Rizban Hussain; pond telemetry/
+aeration & cold-room monitoring; 30%+ retail energy saving claim | Rural internet outages, 
+
+
+--- PAGE 16 ---
+conservative farmer skepticism, HW/SW funding constraints, heavy education cost | 
+aqualinkbangladesh.com | 
+| 3 | **BRAC University Duburi** | University Robotics Team | Dhaka | W-06, W-11 | Student 
+Prototype (RESEARCH_PROTO, TRL 3–4) | RoboSub 2025 TDR (Jul 2025): submerges, 
+locates & collects underwater trash using bottom camera & grabber | Competition build only; no 
+pond/river commercial pilot or BOM spec retrieved | robonation.org/...Duburi...pdf | 
+| 4 | **BCSIR Dhaka Labs** (Fee Schedule) | Govt Research Lab | Dhaka | W-16, W-17, W-18, 
+ChitoPure | Active Public Lab Service (Dec 2024 schedule) | Fee list entries: Formaldehyde, 
+Chitosan ASTM (**BDT 25,000**; truncated table formatting) & drying time at 140°C (**BDT 
+3,000**) | Centralized analytical test fees—*not* a portable scanner, dryer, or chitosan reactor | 
+bcsir Dec 2024 PDF | 
+| 5 | **BMD Marine Warning Portal** | Govt Agency Portal | National / Marine | W-[span_373]
+(start_span)[span_373](end_span)08, marine_fisheries | Active Public Service 
+(DEPLOYED_COMMERCIAL, TRL 9) | Live weather updates, Dhaka/nationwide conditions, 
+marine warnings, radar images | Web portal only—unreachable offshore without cellular signal | 
+bmd.gov.bd/p/Marine-Warning | 
+| 6 | **Zannat Engineering** (via Othoba) | Commercial Retail | National e-commerce | W-09 
+(counter-benchmark) | Active Retail (DEPLOYED_COMMERCIAL, TRL 9) | Multicolor LED 
+twinkle torpedo *fish-attracting* net light (**BDT 177**, list BDT 235) | Attracts fish—*not* a sea-
+turtle deterrent; flags retail confusion risk | othoba.com/...zannat-engineering | 
+| *Ref A* | **Daraz BD Hobby Tags** *(Aquarium Feeders & Turtle Lamp)* | Retail Gap Signal | 
+Dhaka / National | W-02, W-09 | Retail Signal | 5W USB full-spectrum aquarium lamp for pet 
+turtle tanks (**BDT 299**, 6 sold); aquarium auto-feeders tag | Signals absence of commercial 
+marine deterrent LEDs & pond acoustic feeders on mass BD retail | daraz.com.bd/tag/turtle-led-
+light | 
+| *Ref B* | **bdnews24 High Court Ref** | Judicial Archive | Dhaka | W-16 | Truncated Archive | 
+Retrieved via formalin search; Bangla snippet names Justices Salma Masud Chowdhury & Md. 
+Habibul Gani without ruling text | Incomplete excerpt—cannot cite case subject or outcome | 
+bangla.bdnews24.com/bangladesh/article824749.bdnews | 
+**Mandatory BD Coverage-Gap Notice:** Zero verifiable records were retrieved in this sweep for 
+**BAU, BUET, DU, SUST, KU, RU, CU, BSMRAU, PSTU, NSTU, IUT, NSU, AIUB, KUET, RUET, 
+CUET**, **iFarmer, Chaldal, eAqua**, **WorldFish, BRAC, UNDP BD, Practical Action, 
+Friendship**, **BFRI, DoF, KGF, UIHP, iDEA, MoST**, coastal hubs targeted in scope (e.g., 
+Khulna, Satkhira, Mohipur, Kuakata), or past **Hult Prize Bangladesh** finalists. Do **not** cite 
+non-retrieval as absence—run a dedicated Sprint 2 sweep across site:ac.bd, site:gov.bd, *The 
+Daily Star*, *TBS News*, and *Future Startup* before making exclusivity claims. 
+## 4. Failure Post-Mortem and Why Ocean and Aquaculture Tech Dies 
+### Flagship Case Study: The eFishery Collapse (Indonesia, 2013–2026) 
+Founded in 2013 by Gibran Huzaifah and Chrisna Aditya, PT Multidaya Teknologi Nusantara 
+(**eFishery**) scaled from smart feeders into Indonesia's first aquatech unicorn—raising roughly 
+**US$315 million** and reaching a **US$1.4 billion valuation** after a **US$200 million round in 
+2023** backed by SoftBank Vision Fund 2, Temasek, G42/42XFund, Northstar Group, and 
+Aqua-Spark. In **December 2024**, whistleblower allegations prompted an internal forensic 
+probe led by **FTI Consulting**. Investigators reported **double bookkeeping** (alleged by a 
+
+
+--- PAGE 17 ---
+secondary Medium analysis to trace back to 2018) and fake invoices/contracts linked to 
+founder-controlled shell companies presented as legitimate customers. 
+Over the first nine months of 2024, management allegedly **inflated revenue by almost US$600 
+million**—**more than 75% of reported sales**—reporting a **US16 million profit while actually 
+losing US35.4 million** (loss-making since 2021). Secondary summaries of the forensic audit 
+also exposed severe operational inflation: **400,000 claimed feeding facilities/feeders** 
+contracted to **24,000 operational feeding facilities** in Tradekins' account and **6,300 actual 
+feeders** in Startup Graveyard's post-mortem—meaning only **1.6% to 6.0%** *(6,300 ÷ 
+400,000 = 1.575%; 24,000 ÷ 400,000 = 6.0%)* of the claimed footprint was corroborated 
+(wording differs between "facilities" and "feeders"). In **February 2025**, eFishery cut **over 
+1,000 jobs (~90% of its ~2,600 staff)**, FTI wrote the business was not commercially viable in its 
+current form, and preferred investors faced **under 10 cents on the dollar** recovery. Malaysia's 
+pension fund **KWAP** published a clarification on its eFishery investment noting deliberate 
+financial manipulation and misrepresentation. On **April 29, 2026**, the Bandung District Court 
+sentenced Gibran Huzaifah to **nine years** for embezzlement and money laundering; **on 
+appeal in July 2026, the term was reduced to six years**. **Hult Prize takeaway:** Post-eFishery 
+judges and investors expect raw device-heartbeat verification, cash-flow tracing directly to bank/
+mobile-money settlements, and finance controls independent of founders. 
+### Master Hall of Lessons (12 Documented Failures, Discontinuations, and Friction Cases) 
+| # | Case / Organization | Failure Class | Period | Verified Issue / Limitation | Direct URL | 
+Design / Pitch Mandate | 
+|---|---|---|---|---|---|---| 
+| 1 | **eFishery** (Indonesia) | Fraud, Governance, Unit Economics | 2018–2026 | Double books, 
+shell invoices (~US600M inflated in 9M 2024), 1.6%–6.0% corroborated hardware footprint, 
+~90% layoffs, <10¢/ recovery, 6-yr appeal sentence | businesstimes.com.sg/... | Expose raw 
+telemetry logs, third-party payment trails, and standalone feeder EBITDA | 
+| 2 | **Sofar Ocean / OpenROV Trident** | Hardware Discontinuation | Ended Dec 31, 2020 | 
+Production halted and **all support ended**; commercial/technical cause *not* disclosed in EOL 
+notice | sofarocean.com/sf-pages/sf-f62h22 | Avoid assuming hobby-ROV sustainability; favor 
+B2B inspection-service contracts | 
+| 3 | **Libelium Smart Water Ions Single/Double** | SKU Discontinuation | June 2020 | Single 
+and Double Ions lines discontinued; consolidated into PRO variant only | libelium.com/...smart-
+water-ions | Minimize SKU count early to control calibration and inventory burden | 
+| 4 | **NFDB / OICL Aquaculture Insurance Pilot** (India) | Coverage / Risk Exclusion | 2021 | 
+Pilot **excluded disease coverage**, leaving farmers exposed to infectious mortality | 
+techinasia.com/...aquaexchange... | Pair AquaPatho diagnostics with biosecurity verification so 
+insurers can price disease | 
+| 5 | **Aqualink Bangladesh Field Rollout** ([BD]) | Last-Mile Adoption Friction | Active 
+(pre-2025–2026) | Conservative farmer resistance, unreliable rural internet, HW/SW funding 
+drought, high fair/word-of-mouth education burden | yy.ventures/...aqualinks-journey | Build 
+**offline-first** edge logging + Bangla SMS/voice alerts + partner w/ trusted input dealers | 
+| 6 | **Bureo Ghost-Gear Recovery Exclusion** | Retrieval Cost Wall | Ongoing | Deliberately 
+**avoids** hauling submerged ghost gear as "significantly more difficult and costly" than 
+
+
+--- PAGE 18 ---
+dockside collection | outdoorswimmer.com/...netplus | Monetize **dockside** end-of-life net buy-
+back first; treat offshore hauling as grant-funded | 
+| 7 | **Fishtek Anti-Depredation Pinger** | Habituation, Seal & Runtime Limit | Ongoing | 
+Continuous use risks **dolphin habituation**; sand/grit or dry O-rings threaten seal; **175-hr** 
+immersion runtime | tsourosmarine.gr/...anti-depredation-pinger | Design potted (O-ring-free) 
+shallow housings with seasonal duty cycling | 
+| 8 | **Aquabyte Capital Intensity** | Smallholder Lock-Out / Burn | 2017–2025 | US48.5M raised 
+over ~8 yrs to reach US16.3M rev; ~US$100K/yr early ACV; headcount dropped 79→67 
+(LinkedIn Oct 2024) | getlatka.com/companies/aquabyte | Do not copy clear-water salmon 
+camera rigs into turbid smallholder ponds | 
+| 9 | **The Ocean Cleanup Interceptor** | High Municipal CapEx | Ongoing | Printed as 
+USD$700,00 (>US$700K context) production cost per unit | thrivabilitymatters.org/interceptors | 
+Build modular, locally fabricated passive traps instead of megastructures | 
+| 10 | **Chitosan Feedstock & Fungal Penalty** | Supply Shock / Cost Penalty | 2025–2026 | El 
+Niño/disease shrinks shrimp harvests; fungal chitosan costs **20–30% more** to extract | 
+mordorintelligence.com/...chitosan | Engineer dual-feedstock flexibility (crustacean + BSF 
+waste) to hedge seasonal shortages | 
+| 11 | **BD Retail "Turtle Light" Misalignment** ([BD]) | Market / Spec Misapplication | Active 
+2026 | Only fish-**attracting** torpedo lights (BDT 177–235) and pet turtle-tank lamps (BDT 299) 
+surfaced on BD retail | othoba.com/...zannat-engineering | Distinct color-coded enclosures & 
+fisher training so deterrent LEDs aren't confused w/ attractants | 
+| 12 | **Secondary Aggregator Data Corruption** | Due-Diligence Error | 2025–2026 | Signalbase 
+dates Aquabyte 2022 Series B to Mar 2026; Tidal Vision totals vary **US$159M–$344M**; 
+NetLight spec contradicts table (500/1,500 vs >4,000 hrs) | trysignalbase.com/...aquabyte | 
+Verify funding, specs, and runtime directly from filings, datasheets, and bench tests | 
+--- 
+## 5. Open-Source Hardware, Firmware, CAD, and AI Dataset Vault 
+Only **3 verified open-source blueprints** surfaced with live URLs in this sweep—far below the 
+25–40 vault goal—and **none of the retrieved excerpts displayed explicit license strings** (MIT / 
+Apache-2.0 / GPL / CERN-OHL). Inspect each repository's LICENSE file directly before forking. 
+| # | Project / Repo Name | Verified URL | Hardware / Code Details Retrieved | License Status | 
+Direct W-xx Fork Fit | 
+|---|---|---|---|---|---| 
+| 1 | **OpenCTD** *(bench-test board & ecosystem)* | hackster.io/...openctd-components | 
+Oceanographic CTD workshop ecosystem (Hackaday.io & GitHub); bench-test board for 
+OpenCTD components *(design files not public at article publication)* | DATA_GAP (check 
+GitHub) | W-01 (water quality), W-04 (salinity/EC) | 
+| 2 | **OceanPulse-Public** | github.com/triccyx/OceanPulse-Public | UML HW/SW architecture 
+wrapping **OpenCTD** (i2c, 1-Wire, SMA) | DATA_GAP (check GitHub) | W-01, W-04 bus/
+firmware reference | 
+| 3 | **Cave Pearl Project** | thecavepearlproject.org/read-the-blog | DIY underwater logger blog 
+& GitHub drift-check code (GPS PPS → D3, RTC SQW → D2) | DATA_GAP (check GitHub) | 
+W-01, W-05, W-08 (offline time-synced logging) | 
+
+
+--- PAGE 19 ---
+*Adjacent non-open-source engineering references:* **BlueROV2** (bluerobotics.com/how-
+much-does-an-rov-cost) offers a customizable modular baseline, and **BRAC University 
+Duburi's TDR** (robonation.org/...Duburi...pdf) outlines local student AUV trash-grabber framing. 
+**Missing-Vault Checklist (NOT Retrieved — Queue for Sprint 2):** 
+ * BlueRobotics GitHub/ArduSub, OpenROV legacy files, OpenEcho sonar, and Thingiverse/
+Printables potted enclosures. 
+ * Conservify FieldK[span_10](start_span)[span_10](end_span)it, OpenFlexure microscope, 
+Public Lab Nile-Red fluorescence chambers, and ESP32/LoRa solar pond-buoy repos. 
+ * **Roboflow Universe** (fish size/species/gill freshness/marine litter/microplastics), **Edge 
+Impulse** public audio/aquaculture models, and Zenodo hydrophone feeding datasets. 
+## 6. Patent and Freedom-to-Operate Quick-Scan and Prize Benchmarks 
+### Patent, Regulatory, and IP Signals Retrieved 
+| Domain / Mapped Code | Verified Signal | Jurisdiction | Freedom-to-Operate (FTO) Implication | 
+Source | 
+|---|---|---|---|---| 
+| **Chitosan Extraction & Modification (W-18, ChitoPure)** | **Tidal Vision** holds **7 patent 
+families** (**5 granted**); recent published activity includes **AU-2025254358-A1** (application/
+publication—distinct from confirmed grant count); proprietary Tidal-Tec FR & modified 
+formulations | Australia (AU) + undisclosed jurisdictions | **CAUTION (MEDIUM-HIGH):** Run 
+claim-chart FTO review on AU-2025254358-A1 and modified/enzymatic formulations before 
+exporting water-treatment or FR grades | pitchbook.com/...225864-64 | 
+| **Biomedical / Drug-Carrier Chitosan (ChitoPure)** | Market brief reports drug-carrier patents 
+covering **chitosan–collagen composites** and **nano-gel matrices**, plus Chinese DMF-
+holder oligopoly | Global / US / EU / China | **HIGH BARRIER** for pharma entry; target 
+industrial/wastewater/ag grades (75–85% DD) first | mordorintelligence.com/...chitosan | 
+| **Fungal Chitosan Food Clearances (ChitoPure)** | **US GRAS** notices & **EU 
+authorization** cover specified *fungal* chitosan food applications | US & EU | **SOURCE-
+SPECIFIC:** Crustacean chitosan cannot rely on fungal GRAS/EU food approvals | 
+mordorintelligence.com/...chitosan | 
+| **Bycatch, Ropeless & Acoustic Feeders (W-0[span_132](start_span)[span_132](end_span)2, 
+W-09, W-12)** | Active proprietary lines: **Fishtek** Banana Pinger / NetLight, **EdgeTech 
+5112**, **Ropeless RISER™**, **AQ1 SF200/SD100** | Global | **UNVERIFIED FTO:** Zero 
+patent numbers retrieved; run Google Patents/Espacenet/WIPO checks before copying 
+immersion switches, acoustic randomization, or lift-bag actuators |  | 
+### Hult Prize, XPRIZE, Earthshot, and MIT Solve Benchmarks 
+**DATA_GAP — Not Retrieved in Current Sweep.** No verified records of past Hult Prize 
+Global/Bangladesh SDG 14 winners, XPRIZE Ocean/Water winners, Earthshot Prize winners, 
+or MIT Solve ocean/food fellows were returned. Conduct a targeted prize-archive search before 
+finalizing pitch benchmarking. 
+## 7. Competitive Verdict and Strategic Ranking for Hult Prize Global 
+Ranking the retrieved evidence across market validation, price asymmetry, operational risk, and 
+Bangladesh white space highlights **five strongest candidate combo ventures**—while 
+recognizing that **unretrieved categories cannot yet be scored** and warrant Sprint 2 
+verification. 
+
+
+--- PAGE 20 ---
+### Top 5 Combo Ventures Most Likely to Compete for Hult Prize Global ($1M) from 
+Bangladesh 
+ 1. **ChitoPure + W-18 (Traceable Shrimp-Shell Chitosan Bio-Refinery)** — *Strongest Capital 
+Validation & 10/10 Retrieved BD White Space.* Global chitosan sits at **US2.87 billion (2025) to 
+US6.30 billion (2026)**, compounding at **~12.4% CAGR**, with **shrimp shells contributing 
+45.55% of 2025 value** (Mordor). **#1 Global Competitors:** **Tidal Vision** (US140M Series B 
+Feb 2025 + US19M Jul 2026; US crab shells; 7 patent families) and UK **CuanTec** (Chrystal, 
+Sep 2025). **Bangladesh Moat:** No commercial BD chitosan producers were retrieved, and 
+**BCSIR Dhaka Labs** already lists an ASTM-referenced chitosan/formaldehyde testing fee 
+(BDT 25,000). Start in **industrial/water-treatment/ag grades (75–85% DD)** to stay clear of 
+pharma GMP/drug-carrier patent walls, and test **dual-feedstock (shrimp + BSF insect 
+exoskeletons)** to buffer El Niño/disease shocks while undercutting fungal chitosan's **20–30% 
+extraction-cost penalty**. 
+ 2. **W-09 (Low-Cost Turtle-Spectrum LED Net Lights + Potted Micro-Pingers)** — *Widest 
+Verified Price Asymmetry & 10/10 Retrieved BD White Space.* **#1 Global Competitor:** 
+**Fishtek Marine** (Banana Pinger **1,435 NOK**; Anti-Depredation Pinger **€190.00**). 
+**Bangladesh Moat:** Retrieved BD retail offers only **fish-attracting** LEDs (BDT 177–235) 
+and pet turtle-tank lamps (BDT 299), while China OEM strobe shells show a **US$0.65–$2.50 
+wholesale floor**. Design a potted (O-ring-free for shallow artisanal nets), seasonal duty-cycled 
+deterrent to address **Fishtek's documented habituation, O-ring, and 175-hr runtime 
+limitations**. *(Mandatory gate: run an independent peer-reviewed Bay of Bengal trial before 
+claiming % bycatch reduction.)* 
+ 3. **AquaPatho + W-01 / W-03 (Offline-First Pond Telemetry + Pond-Side Diagnostics + 
+Disease-Insurance Unlock)** — *Solves Smallholder Risk Without Pure-Hardware Burn.* **#1 
+Competitors:** **Aquaconnect** (US$24M–32M raised; ₹313.8 Cr+ FY25 rev, India), **Jala** 
+(US19.1M, Indonesia), **Forte Biotech** (Singapore rapid diagnostics), and locally **Fishtech 
+(BD)** / **Aqualink**. **Bangladesh Moat:** Fishtech relies on centralized lab PCR and Aqualink 
+cites rural internet outages plus skeptical farmers. Build a **minimal-SKU** (Libelium lesson), 
+**offline-first** Bangla SMS/voice node coupled to rapid pond-side diagnostics—specifically 
+designed to make disease risk verifiable for insurers (addressing the exclusion seen in India's 
+**2021 NFDB/OICL pilot**). 
+ 4. **W-12 (Dockside Buy-Back and Traceable End-of-Life Net Recycling, Bureo-Adapted)** — 
+*Asset-Light Circularity with Unserved South Asian Sourcing.* **#1 Global Competitor:** 
+**Bureo® NetPlus®** (**17.8 million lbs / ~8,090.3 metric tonnes** collected across 11 
+countries, **none in South Asia**). **Bangladesh Moat:** No [BD] commercial equivalent was 
+retrieved; avoid Bureo's *rejected* high-cost submerged ghost-gear hauling by paying fishers 
+**dockside** in coastal hubs (targets in scope such as Cox's Bazar, Mohipur, Kuakata) and 
+qualifying local textile/export-brand yarn off-take *(off-take demand hypothesis—unverified in 
+retrieved dataset)*. 
+ 5. **W-02 + SynbioFeed (Audit-Proof Low-CapEx Smart Feeder + Biologicals Bundle)** — 
+*Targets the Post-eFishery Trust Deficit.* **#1 Competitors:** **AQ1 Systems** (industrial 
+hydrophone hardware), **Eruvaka** (US$2,000–3,500/acre case-study savings), and collapsed 
+**eFishery**[span_514](start_span)[span_514](end_span)[span_515](start_span)[span_515]
+(end_span)[span_516](start_span)[span_516](end_span). **Bangladesh Moat:** EU dumb 12V/
+
+
+--- PAGE 21 ---
+belt feeders retail at **€190–€250** ex-works, leaving room for a sub-€150 solar smart feeder 
+monetized alongside **biologicals/probiotics** (mirroring **Aquaconnect's US4.5M biologicals 
+bet and **Fishtech's input model**). Differentiate in Hult Q&A via an **anti-eFishery 
+transparency stack**: cryptographic hourly device heartbeats, direct mobile-money settlements, 
+and audited unit EBITDA per feeder. 
+### Crowded Traps vs. Unscored Sprint 2 Wildcards 
+| Strategic Bucket | Concepts / Categories | Evidence-Backed Rationale | 
+|---|---|---| 
+| **Crowded / High-CapEx Traps** | Clear-water underwater AI fish cameras (W-10 salmon tier) | 
+Competing head-on with **Aquabyte** (US48.5M, ~US100K/yr early ACV), **ReelData** 
+(US$9M–$10M), and **Observe/AKVA** (GBP 20.5M) requires clear water and enterprise ACVs 
+| 
+| **Crowded / High-CapEx Traps** | Megastructure river plastic interceptors (W-11) | **Ocean 
+Cleanup Interceptors** (source-printed USD$700,00, >US$700K context) depend on donor/
+sovereign budgets | 
+| **Crowded / High-CapEx Traps** | Consumer/hobby tethered ROVs (W-06) | **Sofar/
+OpenROV Trident** discontinued in 2020; commercial floor sits near **~US$6,500 
+(BlueROV2)**; turbid ponds favor B2B service models | 
+| **Crowded / Low-WTP Trap** | Standalone pond-dashboard SaaS / generic IoT (W-01 pure 
+software) | Crowded globally (Aquaconnect, Jala, Meu Pescado) and stalled locally by rural 
+internet gaps & farmer skepticism; pair with biologicals, diagnostics, or insurance unlock | 
+| **Unscored Wildcards (Sprint 2)** | W-04, W-05, W-07, W-10 (Hilsa/EM), W-13, W-14, W-15, 
+W-16, W-17, W-20, NutriFish | Insufficient retrieved primary data—do not promote or kill until 
+targeted scraping completes | 
+## 8. Structured JSON Export Block 
+The JSON array below contains **40 atomic, verified records** as of December 27, 2026, 
+formatted for direct ingestion into bau_research.db. Fields without retrieved data use 
+"UNDISCLOSED", "DATA_GAP", or "UNVERIFIED_FX" rather than estimates. 
+```json 
+[ 
+  { 
+    "project_id": "GLB-001", 
+    "name": "eFishery (PT Multidaya Teknologi Nusantara)", 
+    "organization_or_company": "eFishery", 
+    "country": "Indonesia", 
+    "is_bangladesh": false, 
+    "category_n[span_113](start_span)[span_113](end_span)um": 2, 
+    "mapped_hult_codes": ["W-01", "W-02"], 
+    "mapped_repo_products": ["SynbioFeed"], 
+    "topic_slug": "aqua_nutrition", 
+[span_337](start_span)[span_337](end_span)    "status": "FAILED_SHUTDOWN", 
+    "trl_level": 8, 
+    "years_active": "2013-2025", 
+
+
+--- PAGE 22 ---
+    "hardware_and_ai_stack": ["Automatic fish/shrimp feeder", "Feed marketplace", "Farmer 
+credit platform"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx":[span_214](start_span)[span_214](end_span) "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "315000000", 
+    "business_model": "Hardware deployment bundled with feed supply chain and farmer 
+financing", 
+    "claimed_impact_metric": "Forensic summaries report 400,000 claimed vs 24,000 facilities or 
+6,300 feeders operational; ~US$600M inflated revenue in 9M 2024 (>75% fake); reported $16M 
+profit vs $35.4M actual loss", 
+    "claim_verification": "INDEPENDENTLY_VERIFIED", 
+    "open_source_license_if_any": "None", 
+    "ur[span_176](start_span)[span_176](end_span)l_or_doi": "https://
+www.businesstimes.com.sg/start[span_34](start_span)[span_34](end_span)ups-tech/startups/
+tech-in-asia/fraud-hit-efishery-slashes-over-100[span_268](start_span)[span_268](end_span)0-
+jobs-company-weighs-liquidation", 
+    "key_strength": "Demonstrated investor and smallholder interest in reducing feed waste", 
+    "key_weakness_or_fa[span_259](start_span)[span_259](end_span)ilure_reason": "Double 
+bookkeeping, shell-company invoices, ~90% layoffs Feb 2025, <10 cents/$ est. recovery, 
+Bandung court sentence 9 yrs Apr 2026 cut to 6 yrs Jul 2026 on appeal", 
+    "how_our_bd_solution_beats_it": "Cryptographic hourly device-heartbeat logs, direct third-
+party mobile-money payments, independent finance control, transparent feeder-level EBITDA", 
+    "white_space_fit_score_10": 8.0 
+  }, 
+  { 
+    "project_id": "GLB-002", 
+    "name": "Aquaconnect (FarmMOJO / AquaPartners)", 
+    "organization_or_company": "Aquaconnect", 
+    "country": "India", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-03"], 
+    "mapped_repo_products": ["AquaPatho", "SynbioFeed"], 
+    "topic_slug": "water_quality", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_ac[span_64](start_span)[span_64](end_span)tive": "2017-2026", 
+    "hardware_and_ai_stack": ["AI predictive advisory", "Satellite remote sensing", "FarmMOJO 
+mobile app", "Biologicals logistics"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "24100000 excl. debt / 31620000-32100000 incl. debt ($46.7M val 
+Jan 2024)", 
+
+
+--- PAGE 23 ---
+    "business_model": "Omnichannel input/biologicals marketplace, phygital AquaPartner 
+network, export seafood linkage", 
+    "claimed_impact_metric": "500+ AquaPartners serving 90,000+ farmers across 6 states (Dec 
+2022); FY25 rev INR 313.8 Cr+ (+24.39%) per Inc42; $4.5M Gujarat biologicals investment (Mar 
+2025)", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.caplight.com/company/aquaconnect", 
+    "key_strength": "Monetizes full pre- and post-harvest value chain and biologicals beyond 
+hardware", 
+    "key_weakness_or_failure_reason": "Heavy reliance on human last-mile AquaPartners; 
+hardware sensor BOM undisclosed", 
+    "how_our_bd_solution_beats_it": "Localized Bangla offline-first sensing paired with rapid 
+pond-side disease diagnostics and BD export hatchery links", 
+    "white_space_fit_score_10": 6.5 
+  }, 
+  { 
+    "project_id": "GLB-003", 
+    "name": "AquaExchange", 
+    "organization_or_company": "AquaExchange", 
+    "country": "India", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-02"], 
+    "mapped_repo_products": ["AquaPatho"], 
+    "topic_slug": "water_quality", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 8, 
+    "years_active": "2020s-2026", 
+    "hardware_and_ai_stack": ["Aquaculture platform (88% similarity to Aquaconnect per 
+Caplight)"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "8000000 (Mar 11, 2026 round)", 
+    "business_model": "Scalable multi-country platform (Ecuador, Saudi Arabia, Madagascar; SE 
+Asia planned)", 
+    "claimed_impact_metric": "Truncated snippet references 55-60% industry benchmark without 
+metric label", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.techinasia.com/news/indian-aquaculture-startup-aquaexchange-
+raises-8m-funding", 
+    "key_strength": "International emerging-market expansion without proportional fixed CapEx", 
+    "key_weakness_or_failure_reason": "Specs and pricing undisclosed in retrieved record", 
+
+
+--- PAGE 24 ---
+    "how_our_bd_solution_beats_it": "Embeds AquaPatho diagnostics to address disease-
+coverage exclusions like the 2021 NFDB/OICL pilot", 
+    "white_space_fit_score_10": 6.5 
+  }, 
+  { 
+    "project_id": "GLB-004", 
+    "name": "Jala Shrimp Water-Quality IoT", 
+    "organization_or_company": "Jala", 
+    "country": "Indonesia", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01"], 
+    "mapped_repo_products": ["AquaPatho"], 
+    "topic_slug": "water_quality", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 8, 
+    "years_active": "2015-2026", 
+    "hardware_and_ai_stack": ["IoT water-quality monitoring", "Shrimp farm SaaS"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "19100000", 
+    "business_model": "IoT and shrimp-farm platform", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://tracxn.com/d/companies/aquabyte/
+__h8HqM0Pi1mlrmHifQ1sy1Cx_CoMnBx4oEOCqs7PvrUw", 
+    "key_strength": "Backed by 500 Global and Intudo Ventures; tropical shrimp focus", 
+    "key_weakness_or_failure_reason": "Pricing, probe drift, and churn not in retrieved dataset", 
+    "how_our_bd_solution_beats_it": "Minimal-SKU offline-first BD design integrated directly with 
+local hatcheries and diagnostic strips", 
+    "white_space_fit_score_10": 6.0 
+  }, 
+  { 
+    "project_id": "GLB-005", 
+    "name": "Aquabyte Camera Monitoring Platform", 
+    "organization_or_company": "Aquabyte (Vitruvian Partners)", 
+    "country": "United States / Norway", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-10"], 
+    "mapped_repo_products": ["AquaBreeder"], 
+    "topic_slug": "water_quality", 
+    "status": "ACQUIRED", 
+
+
+--- PAGE 25 ---
+    "trl_level": 9, 
+    "years_active": "2017-2026", 
+    "hardware_and_ai_stack": ["Underwater cameras", "Computer vision", "ML biomass/sea lice/
+welfare/appetite"], 
+    "price_usd": "~100000/yr ACV (2019 early trial est.)", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "48400000-48500000 (acquired by Vitruvian Partners)", 
+    "business_model": "Enterprise B2B hardware + SaaS subscription", 
+    "claimed_impact_metric": "Annual revenue $7M (2023), $8.1M (2024), $16.3M (Dec 2025) 
+per GetLatka citing NOK regulatory filings (raw filing not directly inspected)", 
+    "claim_verification": "INDEPENDENTLY_VERIFIED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://getlatka.com/companies/aquabyte", 
+    "key_strength": "Scaled to $16.3M annual revenue and PE buyout in clear-water salmon", 
+    "key_weakness_or_failure_reason": "Capital intensive; headcount varies across trackers (18 
+AS / 67 LinkedIn down from 79 / 125 Signalbase); Signalbase misdates Series B to Mar 2026", 
+    "how_our_bd_solution_beats_it": "Skip expensive clear-water underwater cameras for turbid 
+BD ponds; use acoustic/water-param edge proxies", 
+    "white_space_fit_score_10": 4.0 
+  }, 
+  { 
+    "project_id": "GLB-006", 
+    "name": "Libelium Smart Water / Ions PRO", 
+    "organization_or_company": "Libelium", 
+    "country": "Global (Spain/Malta case studies; HQ not stated)", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "water_quality", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Pre-2020-2026", 
+    "hardware_and_ai_stack": ["Waspmote Plug & Sense! / OEM", "Quad-band cellular 
+850/900/1900/2100 MHz", "pH", "DO", "ORP", "EC", "NH4", "NO3-", "NO2-", "Turbidity", "Ca+/
+Mg2+"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "B2B certified industrial IoT hardware sales", 
+    "claimed_impact_metric": "Can provide remote monitoring for years (vendor claim)", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+
+
+--- PAGE 26 ---
+    "url_or_doi": "https://www.libelium.com/libeliumworld/smart-water-ions-sensors-calcium-
+fluoride-chloride-nitrate-iodide-lead-bromide-cupric-silver/", 
+    "key_strength": "CE/FCC/IC certified rugged multi-ion platform", 
+    "key_weakness_or_failure_reason": "Single and Double Smart Water Ions variants 
+discontinued June 2020 (PRO only)", 
+    "how_our_bd_solution_beats_it": "Minimal-SKU ruggedized sensor node built for local 
+replacement probes and SMS fallback", 
+    "white_space_fit_score_10": 5.5 
+  }, 
+  { 
+    "project_id": "GLB-007", 
+    "name": "ReelData AI", 
+    "organization_or_company": "ReelData AI", 
+    "country": "Canada", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-03"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "water_quality", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 8, 
+    "years_active": "2018-2026", 
+    "hardware_and_ai_stack": ["AI/CV monitoring for land-based aquaculture"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "9000000-10000000 (Series A $8M USD / C$10.6M Jan 2023)", 
+    "business_model": "B2B AI software/hardware for land-based aquaculture", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.reeldata.ai/news/reeldata-ai-announces-8m-usd-series-a-round", 
+    "key_strength": "Backed by S2G Investments and Buoyant Ventures", 
+    "key_weakness_or_failure_reason": "Built for land-based tank facilities, not earthen 
+smallholder ponds", 
+    "how_our_bd_solution_beats_it": "Targets tropical earthen ponds and biofloc units with 
+minimal compute/power", 
+    "white_space_fit_score_10": 5.0 
+  }, 
+  { 
+    "project_id": "GLB-008", 
+    "name": "Atarraya Autonomous Shrimp Farms", 
+    "organization_or_company": "Atarraya", 
+    "country": "United States", 
+    "is_bangladesh": false, 
+
+
+--- PAGE 27 ---
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-03"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "aquaponics", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 7, 
+    "years_active": "2017-2026", 
+    "hardware_and_ai_stack": ["Autonomous shrimp-farming systems"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "5000000", 
+    "business_model": "Autonomous shrimp-farm operator", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://tracxn.com/d/companies/aquabyte/
+__h8HqM0Pi1mlrmHifQ1sy1Cx_CoMnBx4oEOCqs7PvrUw", 
+    "key_strength": "End-to-end automated intensive shrimp farming", 
+    "key_weakness_or_failure_reason": "Unit economics and power requirements undisclosed", 
+    "how_our_bd_solution_beats_it": "Retrofits existing BD ponds with solar-ready low-power 
+add-ons instead of replacing farms", 
+    "white_space_fit_score_10": 6.0 
+  }, 
+  { 
+    "project_id": "GLB-009", 
+    "name": "Tidepool", 
+    "organization_or_company": "Tidepool", 
+    "country": "South Korea", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-10"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "water_quality", 
+    "status": "PILOT_ACTIVE", 
+    "trl_level": 5, 
+    "years_active": "2022-2026", 
+    "hardware_and_ai_stack": ["AI and computer vision"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "1020000", 
+    "business_model": "AI/CV aquaculture platform", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+
+
+--- PAGE 28 ---
+    "url_or_doi": "https://tracxn.com/d/companies/aquabyte/
+__h8HqM0Pi1mlrmHifQ1sy1Cx_CoMnBx4oEOCqs7PvrUw", 
+    "key_strength": "Seed-funded East Asian CV challenger", 
+    "key_weakness_or_failure_reason": "Early stage; no field validation or pricing disclosed", 
+    "how_our_bd_solution_beats_it": "Non-optical resilience in turbid ponds and lower local cost 
+base", 
+    "white_space_fit_score_10": 6.5 
+  }, 
+  { 
+    "project_id": "GLB-010", 
+    "name": "Meu Pescado", 
+    "organization_or_company": "Meu Pescado", 
+    "country": "Brazil", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "water_quality", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 7, 
+    "years_active": "2021-2026", 
+    "hardware_and_ai_stack": ["Farm management SaaS software"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "367000", 
+    "business_model": "Software for fish and shrimp farms", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://tracxn.com/d/companies/aquabyte/
+__h8HqM0Pi1mlrmHifQ1sy1Cx_CoMnBx4oEOCqs7PvrUw", 
+    "key_strength": "Capital-light LATAM software footprint", 
+    "key_weakness_or_failure_reason": "Software-only lacks physical sensor automation and 
+biosecurity diagnostics", 
+    "how_our_bd_solution_beats_it": "Hardware + diagnostic strips + Bangla voice advisory tied 
+to feed/seed ROI", 
+    "white_space_fit_score_10": 7.0 
+  }, 
+  { 
+    "project_id": "GLB-011", 
+    "name": "OpenCTD (Bench Board & Ecosystem)", 
+    "organization_or_company": "OpenCTD / Hackaday Community", 
+    "country": "Global", 
+    "is_bangladesh": false, 
+
+
+--- PAGE 29 ---
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-04"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "water_quality", 
+    "status": "OPEN_SOURCE", 
+    "trl_level": 5, 
+    "years_active": "Active", 
+    "hardware_and_ai_stack": ["OpenCTD sensor electronics", "Bench-test PCB"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Open-source workshop / DIY oceanographic tool", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "DATA_GAP", 
+    "url_or_doi": "https://www.hackster.io/news/this-oceanographic-business-card-offers-a-clever-
+way-to-test-openctd-components-063d593acb92", 
+    "key_strength": "Community-oriented oceanographic test platform", 
+    "key_weakness_or_failure_reason": "Bench-board design files were not publicly uploaded at 
+article publication", 
+    "how_our_bd_solution_beats_it": "Packages DIY CTD architecture into solar-powered, 
+farmer-ready Bangla pond hardware", 
+    "white_space_fit_score_10": 7.5 
+  }, 
+  { 
+    "project_id": "GLB-012", 
+    "name": "OceanPulse-Public", 
+    "organization_or_company": "triccyx (GitHub)", 
+    "country": "Global", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-04"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "water_quality", 
+    "status": "OPEN_SOURCE", 
+    "trl_level": 3, 
+    "years_active": "Active", 
+    "hardware_and_ai_stack": ["OpenCTD architecture", "I2C", "1-Wire", "SMA", "UML HW/SW"], 
+    "price_usd": "0", 
+    "price_bdt_approx": "0", 
+    "funding_or_grant_usd": "0", 
+    "business_model": "Open-source repository", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+
+
+--- PAGE 30 ---
+    "open_source_license_if_any": "DATA_GAP", 
+    "url_or_doi": "https://github.com/triccyx/OceanPulse-Public", 
+    "key_strength": "Reusable I2C/1-Wire/SMA bus architecture wrapping OpenCTD", 
+    "key_weakness_or_failure_reason": "No field validation or explicit license retrieved", 
+    "how_our_bd_solution_beats_it": "Verify license and adapt bus design with waterproofing and 
+offline SMS telemetry", 
+    "white_space_fit_score_10": 7.5 
+  }, 
+  { 
+    "project_id": "GLB-013", 
+    "name": "Cave Pearl Project", 
+    "organization_or_company": "The Cave Pearl Project", 
+    "country": "Global", 
+    "is_bangladesh": false, 
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-05", "W-08"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "water_quality", 
+    "status": "OPEN_SOURCE", 
+    "trl_level": 5, 
+    "years_active": "Active", 
+    "hardware_and_ai_stack": ["DIY underwater data logger", "GPS PPS (D3)", "RTC SQW (D2) 
+drift-check code"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Open-source maker logger", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "DATA_GAP", 
+    "url_or_doi": "https://thecavepearlproject.org/read-the-blog/", 
+    "key_strength": "Underwater clock-drift testing workflow for offline logging", 
+    "key_weakness_or_failure_reason": "Maker assembly required; no turnkey commercial 
+support", 
+    "how_our_bd_solution_beats_it": "Packages drift-corrected offline logging inside rugged BD-
+serviced enclosures", 
+    "white_space_fit_score_10": 7.5 
+  }, 
+  { 
+    "project_id": "GLB-014", 
+    "name": "Aqualink Sensometer / AquaTech / AquaSense", 
+    "organization_or_company": "Aqualink Bangladesh Limited", 
+    "country": "Bangladesh", 
+    "is_bangladesh": true, 
+
+
+--- PAGE 31 ---
+    "category_num": 1, 
+    "mapped_hult_codes": ["W-01", "W-20"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "water_quality", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 7, 
+    "years_active": "Active-2026 (Orange Corners Jan 2025)", 
+    "hardware_and_ai_stack": ["IoT telemetry sensors", "Cloud dashboards", "Mobile pond/cold-
+room alerts", "Peripheral/aeration control"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Multi-vertical IoT solutions (retail energy, industrial, ag, aquaculture, cold 
+chain)", 
+    "claimed_impact_metric": "90+ clients total; targets 1,500+ retail & 5,000 farmers; 30%+ 
+energy saving potential (retail energy vertical)", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://aqualinkbangladesh.com/", 
+    "key_strength": "Cross-subsidizes aquaculture IoT via commercial energy clients from Dhaka 
+base", 
+    "key_weakness_or_failure_reason": "Conservative farmer skepticism, unreliable rural 
+internet, HW/SW funding gap, high education burden", 
+    "how_our_bd_solution_beats_it": "Differentiates via rapid pond-side diagnostics (AquaPatho) 
+and zero-internet edge SMS operation", 
+    "white_space_fit_score_10": 6.5 
+  }, 
+  { 
+    "project_id": "GLB-015", 
+    "name": "Fishtech (BD) Integrated Aquaculture Suite", 
+    "organization_or_company": "Fishtech (BD) Limited", 
+    "country": "Bangladesh", 
+    "is_bangladesh": true, 
+    "category_num": 19, 
+    "mapped_hult_codes": ["W-01", "W-02", "W-03", "W-19"], 
+    "mapped_repo_products": ["AquaPatho", "AquaBreeder", "SynbioFeed"], 
+    "topic_slug": "fisheries_aquaculture", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 8, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Real-time water sensors", "Acoustic auto-feeders", "Nano-bubble 
+aeration", "IPRS/RAS/Biofloc", "Real-Time PCR lab", "SPF P. monodon & all-male Golda 
+hatcheries"], 
+    "price_usd": "UNDISCLOSED", 
+
+
+--- PAGE 32 ---
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Bundled hatcheries, PCR lab, probiotics/aqua-medicine inputs, CoEs in 
+Mymensingh/Patuakhali/Cox's Bazar", 
+    "claimed_impact_metric": "10,000+ fish and shrimp farmers empowered; same-day PCR 
+screening", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://fishtechbd.net/", 
+    "key_strength": "Deepest retrieved BD commercial aquaculture tech and biosecurity 
+distribution footprint", 
+    "key_weakness_or_failure_reason": "No public pricing, sensor specs, or independent trials; 
+centralized PCR needs sample shipping", 
+    "how_our_bd_solution_beats_it": "Target ultra-low-cost pond-side strips, marine bycatch/net-
+recycling white space, or partner with Fishtech's channel", 
+    "white_space_fit_score_10": 6.0 
+  }, 
+  { 
+    "project_id": "GLB-016", 
+    "name": "AQ1 SF200 / SD100 / TF160 / WAC40", 
+    "organization_or_company": "AQ1 Systems", 
+    "country": "Global (HQ not stated in record)", 
+    "is_bangladesh": false, 
+    "category_num": 2, 
+    "mapped_hult_codes": ["W-02", "W-03"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "aqua_nutrition", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Passive hydrophones", "Sound-filtering algorithms", "SD100 
+150/300 kg hopper", "SM1-Solar/AC", "ODO/Temp probe", "WAC40 wireless aerator controller"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "B2B industrial hardware + AQ1 Analytics API", 
+    "claimed_impact_metric": "700 m2 feed throw, up to 9 t biomass per SD100, 16 feeders per 
+TF160", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://aq1systems.com/sonic-feeding-system", 
+    "key_strength": "Well-established passive acoustic shrimp-feeding hardware (salinity/UV/rain 
+resilience)", 
+
+
+--- PAGE 33 ---
+    "key_weakness_or_failure_reason": "Industrial-grade CapEx and lack of transparent low-cost 
+pricing block smallholders", 
+    "how_our_bd_solution_beats_it": "Minimalist solar sub-EUR-150 smart feeder sized for 
+smallholder BD ponds", 
+    "white_space_fit_score_10": 8.0 
+  }, 
+  { 
+    "project_id": "GLB-017", 
+    "name": "Eruvaka Acoustic Feeder & Pondlogs", 
+    "organization_or_company": "Eruvaka Technologies Pvt. Ltd.", 
+    "country": "India", 
+    "is_bangladesh": false, 
+    "category_num": 2, 
+    "mapped_hult_codes": ["W-02", "W-01"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "aqua_nutrition", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 8, 
+    "years_active": "Active", 
+    "hardware_and_ai_stack": ["Acoustic automatic feeder", "Pondlogs free software"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Device sales (min 3-yr lifespan) + free Pondlogs analytics", 
+    "claimed_impact_metric": "US$2,000-3,500/acre savings on 90-120 d shrimp crop vs up to 
+US$20,000 total acre expenditure (teaching case)", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.emerald.com/insight/content/doi/10.1108/eemcs-04-2023-0125/full/
+pdf?title=eruvaka-time-to-step-up-in-entrepreneurial-life-cycle", 
+    "key_strength": "South Asian shrimp-pond ROI case study (10%-17.5% of peak cost)", 
+    "key_weakness_or_failure_reason": "Case-study figures vary by pond conditions; not an 
+independent multi-site RCT", 
+    "how_our_bd_solution_beats_it": "Adapts to lower-expenditure semi-intensive BD carp/tilapia/
+Bagda ponds", 
+    "white_space_fit_score_10": 7.5 
+  }, 
+  { 
+    "project_id": "GLB-018", 
+    "name": "Observe Technologies (AKVA group)", 
+    "organization_or_company": "Observe Technologies Ltd. / AKVA group", 
+    "country": "United Kingdom (acquired by AKVA group)", 
+    "is_bangladesh": false, 
+    "category_num": 2, 
+
+
+--- PAGE 34 ---
+    "mapped_hult_codes": ["W-02"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "aqua_nutrition", 
+    "status": "ACQUIRED", 
+    "trl_level": 8, 
+    "years_active": "Pre-2021-2026", 
+    "hardware_and_ai_stack": ["AI aquaculture digital/feeding software"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "Up to GBP 20.5M max total purchase price incl. earn-outs (Jul 
+2024)", 
+    "business_model": "B2B digital feeding SaaS integrated into AKVA group equipment", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://weareaquaculture.com/news/finance/akva-group-acquires-ai-
+aquaculture-technology-company", 
+    "key_strength": "Strategic exit benchmark validating AI feeding software M&A value", 
+    "key_weakness_or_failure_reason": "Industrial equipment channel rather than smallholder 
+market", 
+    "how_our_bd_solution_beats_it": "Low-CapEx smallholder hardware + SynbioFeed 
+biologicals channel", 
+    "white_space_fit_score_10": 5.5 
+  }, 
+  { 
+    "project_id": "GLB-019", 
+    "name": "CageEye", 
+    "organization_or_company": "CageEye AS", 
+    "country": "Norway", 
+    "is_bangladesh": false, 
+    "category_num": 2, 
+    "mapped_hult_codes": ["W-02"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "aqua_nutrition", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 7, 
+    "years_active": "Pre-2017-2026", 
+    "hardware_and_ai_stack": ["Behavioral analysis of salmon", "AI/ML", "IoT"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "Series B Dec 2021 (undisclosed); 2017 VC $362K; 2018 grant 
+$510K", 
+    "business_model": "VC-backed feed optimization hardware/software", 
+    "claimed_impact_metric": "DATA_GAP", 
+
+
+--- PAGE 35 ---
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://pitchbook.com/profiles/company/461851-66", 
+    "key_strength": "Aqua-Spark backed behavioral salmon monitoring", 
+    "key_weakness_or_failure_reason": "Norwegian salmon cost structure; pricing undisclosed", 
+    "how_our_bd_solution_beats_it": "Built for warm-water tropical ponds without deep sea-cage 
+infrastructure", 
+    "white_space_fit_score_10": 6.5 
+  }, 
+  { 
+    "project_id": "GLB-020", 
+    "name": "Commercial Fish Feeders (Pendulum, UF-3/5, 12V, GF-7, DF-5)", 
+    "organization_or_company": "aquaculture-com.net", 
+    "country": "Europe (ex-works EUR)", 
+    "is_bangladesh": false, 
+    "category_num": 2, 
+    "mapped_hult_codes": ["W-02"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "aqua_nutrition", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active", 
+    "hardware_and_ai_stack": ["Pendulum", "Clockwork belt", "12V battery/solar", "230V 0.5 kW 
+blower", "Spindle 180 L"], 
+    "price_usd": "UNDISCLOSED (EUR 50 pendulum; EUR 190-690 ex-works; solar +EUR 
+190-240)", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Direct B2B equipment sales", 
+    "claimed_impact_metric": "200-1,000 g/min feed delivery (12V models)", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "http://www.aquaculture-com.net/Feeders.htm", 
+    "key_strength": "Transparent published hardware pricing anchor", 
+    "key_weakness_or_failure_reason": "Zero acoustic/AI feedback; timer/mechanical only", 
+    "how_our_bd_solution_beats_it": "Sub-EUR-150 local manufacture adding acoustic appetite 
+cut-off + solar", 
+    "white_space_fit_score_10": 8.0 
+  }, 
+  { 
+    "project_id": "GLB-021", 
+    "name": "BlueROV2", 
+    "organization_or_company": "Blue Robotics", 
+    "country": "Global (HQ not stated in record)", 
+
+
+--- PAGE 36 ---
+    "is_bangladesh": false, 
+    "category_num": 6, 
+    "mapped_hult_codes": ["W-06"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "marine_fisheries", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active", 
+    "hardware_and_ai_stack": ["Modular tethered underwater ROV", "Customizable payload"], 
+    "price_usd": "~6500 avg", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Direct modular hardware sales", 
+    "claimed_impact_metric": "Benchmark low-price customizable ROV vs $12K-$138K+ peers", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "DATA_GAP", 
+    "url_or_doi": "https://bluerobotics.com/how-much-does-an-rov-cost/", 
+    "key_strength": "User-accessible, customizable low-tier industry reference", 
+    "key_weakness_or_failure_reason": "High CapEx relative to smallholder BD cage/pond 
+operators", 
+    "how_our_bd_solution_beats_it": "Offers B2B inspection-as-a-service rental with turbid-water 
+tether rig", 
+    "white_space_fit_score_10": 7.5 
+  }, 
+  { 
+    "project_id": "GLB-022", 
+    "name": "Sofar Ocean / OpenROV Trident", 
+    "organization_or_company": "Sofar Ocean", 
+    "country": "Global (HQ not stated in record)", 
+    "is_bangladesh": false, 
+    "category_num": 6, 
+    "mapped_hult_codes": ["W-06"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "marine_fisheries", 
+    "status": "FAILED_SHUTDOWN", 
+    "trl_level": 8, 
+    "years_active": "Ended 2020-12-31", 
+    "hardware_and_ai_stack": ["Consumer tethered underwater drone"], 
+    "price_usd": "Discontinued", 
+    "price_bdt_approx": "N/A", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Consumer underwater drone sales", 
+    "claimed_impact_metric": "Production ceased; support ended Dec 31, 2020", 
+    "claim_verification": "INDEPENDENTLY_VERIFIED", 
+
+
+--- PAGE 37 ---
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.sofarocean.com/sf-pages/sf-f62h22", 
+    "key_strength": "Pioneered consumer underwater drone form factor", 
+    "key_weakness_or_failure_reason": "Discontinued line and sunsetted support; vendor EOL 
+notice does not disclose reason", 
+    "how_our_bd_solution_beats_it": "Avoid retail consumer ROV sales; monetize recurring B2B 
+port/cage inspection service", 
+    "white_space_fit_score_10": 7.0 
+  }, 
+  { 
+    "project_id": "GLB-023", 
+    "name": "BRAC University Duburi", 
+    "organization_or_company": "BRAC University", 
+    "country": "Bangladesh", 
+    "is_bangladesh": true, 
+    "category_num": 6, 
+    "mapped_hult_codes": ["W-06", "W-11"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "marine_fisheries", 
+    "status": "RESEARCH_PROTO", 
+    "trl_level": 4, 
+    "years_active": "2025", 
+    "hardware_and_ai_stack": ["Submersible AUV/ROV", "Bottom camera", "Underwater 
+grabber"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "University competition robotics prototype (RoboSub 2025)", 
+    "claimed_impact_metric": "Submerge, locate & retrieve trash sample (TDR task spec)", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "DATA_GAP", 
+    "url_or_doi": "https://robonation.org/app/uploads/sites/4/2025/07/RS25_TDR_BRAC-
+University-Duburi_compressed.pdf", 
+    "key_strength": "Local BD underwater robotics talent base demonstrating grabber/vision 
+tasks", 
+    "key_weakness_or_failure_reason": "Competition prototype; no commercial pond/river pilot 
+retrieved", 
+    "how_our_bd_solution_beats_it": "Recruit BD university robotics talent for commercial dock/
+cage inspection MVP", 
+    "white_space_fit_score_10": 8.5 
+  }, 
+  { 
+    "project_id": "GLB-024", 
+    "name": "BMD Marine Warning Portal", 
+
+
+--- PAGE 38 ---
+    "organization_or_company": "Bangladesh Meteorological Department", 
+    "country": "Bangladesh", 
+    "is_bangladesh": true, 
+    "category_num": 8, 
+    "mapped_hult_codes": ["W-08"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "marine_fisheries", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Government radar & marine warning web portal"], 
+    "price_usd": "0", 
+    "price_bdt_approx": "0", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Public meteorological service", 
+    "claimed_impact_metric": "Live nationwide & marine radar alerts", 
+    "claim_verification": "INDEPENDENTLY_VERIFIED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.bmd.gov.bd/p/Marine-Warning", 
+    "key_strength": "Official Bay of Bengal marine warning backbone", 
+    "key_weakness_or_failure_reason": "Web portal unreachable offshore without cellular 
+coverage", 
+    "how_our_bd_solution_beats_it": "Push BMD alerts offshore via boat-to-boat LoRa mesh + 
+SOS beacon", 
+    "white_space_fit_score_10": 8.5 
+  }, 
+  { 
+    "project_id": "GLB-025", 
+    "name": "Fishtek Marine Banana Pinger", 
+    "organization_or_company": "Fishtek Marine", 
+    "country": "Global (EU/Norway retail; HQ not stated)", 
+    "is_bangladesh": false, 
+    "category_num": 9, 
+    "mapped_hult_codes": ["W-09"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "fish_ecology", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["50-120 kHz / 10 kHz / 3-20 kHz acoustic transducer", "145 dB @ 
+1m", "Randomized harmonics", "LR14 C-cell", "Rubber/PC 1,000 m housing"], 
+    "price_usd": "UNDISCLOSED (NOK 1,435 retail; ~EUR 4.50/km net/yr claimed OpEx)", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+
+
+--- PAGE 39 ---
+    "business_model": "B2B/NGO regulatory-compliance hardware sales", 
+    "claimed_impact_metric": ">4,000 hrs continual (~6 mo) / 12 mo @ 50% immersion; >5 yr 
+projected life", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.fishtekmarine.com/product/banana-pinger/", 
+    "key_strength": "1,000 m ruggedized housing (tested >1,400 m) + randomized harmonics", 
+    "key_weakness_or_failure_reason": "Unit retail cost high for unsubsidized BD artisanal gillnet 
+fishers", 
+    "how_our_bd_solution_beats_it": "Shallow-depth potted housing built for Bay of Bengal nets 
+at lower BOM", 
+    "white_space_fit_score_10": 9.5 
+  }, 
+  { 
+    "project_id": "GLB-026", 
+    "name": "Fishtek Dolphin Anti-Depredation Pinger", 
+    "organization_or_company": "Fishtek Marine", 
+    "country": "Global (EU/Greece retail)", 
+    "is_bangladesh": false, 
+    "category_num": 9, 
+    "mapped_hult_codes": ["W-09"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "fish_ecology", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["40 kHz", "175 dB +/- 3 dB @ 1m", "4-12s randomized 300 ms 
+bursts", "1,000 m depth", "O-ring modular capsule"], 
+    "price_usd": "UNDISCLOSED (EUR 190.00 retail)", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Direct retail/commercial marine hardware", 
+    "claimed_impact_metric": "175 hrs immersion autonomy; deters dolphin depredation", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.tsourosmarine.gr/en/long-line-fishing-wire-baitfish-traps-cast-nets/
+14752-fishtek-marine-dolphin-anti-depredation-pinger.html", 
+    "key_strength": "High 175 dB deterrent output with auto immersion off-switch", 
+    "key_weakness_or_failure_reason": "Habituation risk if continuous; short 175-hr runtime; O-
+ring grit/dryness seal risk", 
+    "how_our_bd_solution_beats_it": "Potted no-user-O-ring build with seasonal duty cycling and 
+compliance co-financing", 
+    "white_space_fit_score_10": 9.5 
+  }, 
+
+
+--- PAGE 40 ---
+  { 
+    "project_id": "GLB-027", 
+    "name": "Fishtek Marine NetLight", 
+    "organization_or_company": "Fishtek Marine", 
+    "country": "Global", 
+    "is_bangladesh": false, 
+    "category_num": 9, 
+    "mapped_hult_codes": ["W-09"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "fish_ecology", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Green/white LED", "Auto immersion switch", "Modular rubber 
+housing", "1,200 m rating"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "B2B/NGO bycatch compliance hardware", 
+    "claimed_impact_metric": "500 hrs constant / 1,500 hrs flashing (contradicted by >4,000 hrs in 
+spec block)", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.fishtekmarine.com/product/netlight/", 
+    "key_strength": "Purpose-built modular LED for gillnets/trawls", 
+    "key_weakness_or_failure_reason": "Apparent datasheet copy-paste contradiction on battery 
+hours; no price transparency", 
+    "how_our_bd_solution_beats_it": "Peer-reviewed turtle-spectrum LED informed by US$0.65-
+$2.50 China OEM shell floor", 
+    "white_space_fit_score_10": 10.0 
+  }, 
+  { 
+    "project_id": "GLB-028", 
+    "name": "Zannat Engineering Twinkle Torpedo Net Light", 
+    "organization_or_company": "Zannat Engineering (via Othoba)", 
+    "country": "Bangladesh", 
+    "is_bangladesh": true, 
+    "category_num": 9, 
+    "mapped_hult_codes": ["W-09"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "fish_ecology", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+
+
+--- PAGE 41 ---
+    "hardware_and_ai_stack": ["Multicolor attracting LED torpedo"], 
+    "price_usd": "UNVERIFIED_FX", 
+    "price_bdt_approx": "BDT 177 (list BDT 235)", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Mass e-commerce retail", 
+    "claimed_impact_metric": "Fish-attracting signal light (NOT bycatch mitigation)", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://othoba.com/fishing-signal-light-led-twinkle-torpedo-fishing-net-light-
+attracting-fishing-light-multicolor-zannat-engineering-1048125", 
+    "key_strength": "Establishes local BD consumer LED retail price point (BDT 177-235)", 
+    "key_weakness_or_failure_reason": "Attracts fish rather than deterring sea turtles; unverified 
+spectrum/depth rating", 
+    "how_our_bd_solution_beats_it": "Distinct color-coded housing with verified deterrent 
+wavelength + fisher education", 
+    "white_space_fit_score_10": 10.0 
+  }, 
+  { 
+    "project_id": "GLB-029", 
+    "name": "China OEM Underwater LED Net Strobes (Cluster)", 
+    "organization_or_company": "Jiaxing Sinolamp, Nanjing Suleho, Ningbo Brilliant Dragon, et 
+al.", 
+    "country": "China", 
+    "is_bangladesh": false, 
+    "category_num": 9, 
+    "mapped_hult_codes": ["W-09"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "fish_ecology", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Underwater LED torpedo/strobe beacons"], 
+    "price_usd": "0.65-2.50/pc (MOQ 1-500)", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "B2B wholesale export manufacturing", 
+    "claimed_impact_metric": "No bycatch-reduction evidence", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.made-in-china.com/products-search/hot-china-products/
+Fishing_Net_Light.html", 
+    "key_strength": "Establishes ultra-low wholesale shell/electronics BOM floor", 
+    "key_weakness_or_failure_reason": "Unverified deterrent wavelength and depth-seal 
+reliability", 
+
+
+--- PAGE 42 ---
+    "how_our_bd_solution_beats_it": "Qualifies verified turtle-deterrent spectrum and coastal 
+durability tests", 
+    "white_space_fit_score_10": 9.0 
+  }, 
+  { 
+    "project_id": "GLB-030", 
+    "name": "Legit Fish", 
+    "organization_or_company": "Legit Fish", 
+    "country": "United States", 
+    "is_bangladesh": false, 
+    "category_num": 10, 
+    "mapped_hult_codes": ["W-10"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "fish_biology", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 7, 
+    "years_active": "2018-2026", 
+    "hardware_and_ai_stack": ["Seafood traceability & management software"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "1570000", 
+    "business_model": "B2B seafood traceability platform", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://tracxn.com/d/companies/aquabyte/
+__h8HqM0Pi1mlrmHifQ1sy1Cx_CoMnBx4oEOCqs7PvrUw", 
+    "key_strength": "Backed by Boston Harbor Capital and SeaAhead", 
+    "key_weakness_or_failure_reason": "US market focus; no Hilsa/Jatka edge compliance 
+verification", 
+    "how_our_bd_solution_beats_it": "QR traceability coupled to landing-center grading for BD 
+export shrimp and Hilsa compliance", 
+    "white_space_fit_score_10": 8.5 
+  }, 
+  { 
+    "project_id": "GLB-031", 
+    "name": "The Ocean Cleanup Interceptor", 
+    "organization_or_company": "The Ocean Cleanup", 
+    "country": "Global (HQ not stated in record)", 
+    "is_bangladesh": false, 
+    "category_num": 11, 
+    "mapped_hult_codes": ["W-11"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "microplastics_and_plastic_poll", 
+
+
+--- PAGE 43 ---
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 8, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Large autonomous river plastic interceptor"], 
+    "price_usd": "UNDISCLOSED (raw text typo 'USD$700,00', read as >700,000, unconfirmed)", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Donor/municipal river deployments", 
+    "claimed_impact_metric": "Goal: clear 90% of floating river plastic by 2040", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://thrivabilitymatters.org/interceptors-river-cleaning-systems/", 
+    "key_strength": "Global visibility and large-river interception engineering", 
+    "key_weakness_or_failure_reason": "High unit production cost restricts unsubsidized 
+adoption in secondary canals", 
+    "how_our_bd_solution_beats_it": "Modular, locally fabricated passive traps tied to waste-
+collector income", 
+    "white_space_fit_score_10": 8.5 
+  }, 
+  { 
+    "project_id": "GLB-032", 
+    "name": "Seabin", 
+    "organization_or_company": "Seabin", 
+    "country": "Global (HQ not stated in record)", 
+    "is_bangladesh": false, 
+    "category_num": 11, 
+    "mapped_hult_codes": ["W-11"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "microplastics_and_plastic_poll", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Tide-moving floating filtration garbage bin"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Harbor/marina deployments (>800 units, >50 countries)", 
+    "claimed_impact_metric": "1.4 tonnes waste captured per unit/year", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://dialogue.earth/en/ocean/17153-twenty-plastic-busting-inventions-to-
+clean-our-rivers-and-seas/", 
+    "key_strength": "Simple, globally replicated marina unit", 
+
+
+--- PAGE 44 ---
+    "key_weakness_or_failure_reason": "Designed for calm harbors/marinas rather than high-silt 
+monsoon rivers", 
+    "how_our_bd_solution_beats_it": "High-debris passive trap engineered for silt and organic-
+debris clogging", 
+    "white_space_fit_score_10": 8.0 
+  }, 
+  { 
+    "project_id": "GLB-033", 
+    "name": "EdgeTech 5112 Ropeless Fishing System", 
+    "organization_or_company": "EdgeTech", 
+    "country": "Global (HQ not stated in record)", 
+    "is_bangladesh": false, 
+    "category_num": 12, 
+    "mapped_hult_codes": ["W-12"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "microplastics_and_plastic_poll", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 8, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Acoustic release", "Nickel-aluminum bronze alloy", "9V batteries 
+(1 yr / 3,000 replies / 100 releases)", "Range responder", "Trap Tracker App"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "B2B commercial trap-fishery hardware", 
+    "claimed_impact_metric": "Eliminates persistent vertical buoy lines for whale safety", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.edgetech.com/product/5112-ropeless-fishing-system/", 
+    "key_strength": "Standard 9V batteries and fisherman-buildable release cages", 
+    "key_weakness_or_failure_reason": "Heavy alloy & acoustic stack exceeds artisanal gear 
+budgets", 
+    "how_our_bd_solution_beats_it": "Focus upstream on dockside net buy-back and circular 
+recycling", 
+    "white_space_fit_score_10": 7.0 
+  }, 
+  { 
+    "project_id": "GLB-034", 
+    "name": "Ropeless RISER (AT / MTA)", 
+    "organization_or_company": "Ropeless RISER", 
+    "country": "Global (ropeless.us; HQ not stated)", 
+    "is_bangladesh": false, 
+    "category_num": 12, 
+    "mapped_hult_codes": ["W-12"], 
+
+
+--- PAGE 45 ---
+    "mapped_repo_products": [], 
+    "topic_slug": "microplastics_and_plastic_poll", 
+    "status": "PILOT_ACTIVE", 
+    "trl_level": 7, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Acoustic actuator (AT/MTA)", "Compressed-air cylinders", "EFB 
+lift bags up to 500 lb", "Dunk transducer & tablet"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Modular trap-recovery hardware sales", 
+    "claimed_impact_metric": "Replaces persistent buoy and vertical line", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.ropeless.us/products", 
+    "key_strength": "Configurable inshore-to-offshore lift bag modularity", 
+    "key_weakness_or_failure_reason": "Compressed-air refills and deck reset complexity", 
+    "how_our_bd_solution_beats_it": "Dockside end-of-life net recycling avoids offshore 
+pneumatic hardware", 
+    "white_space_fit_score_10": 6.5 
+  }, 
+  { 
+    "project_id": "GLB-035", 
+    "name": "Bureo NetPlus Recycled Fishing Net Program", 
+    "organization_or_company": "Bureo", 
+    "country": "Global (11 sourcing countries; HQ not stated)", 
+    "is_bangladesh": false, 
+    "category_num": 12, 
+    "mapped_hult_codes": ["W-12"], 
+    "mapped_repo_products": [], 
+    "topic_slug": "microplastics_and_plastic_poll", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "Active-2026", 
+    "hardware_and_ai_stack": ["Dockside collection network", "Audited tag traceability", "PCR 
+nylon pellet extrusion"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Incentivized dockside buy-back -> traceable recycled nylon for apparel 
+brands", 
+    "claimed_impact_metric": "17,836,092 lbs (~8,090.3 metric tonnes) collected as of Oct 2026; 
+LCA -20% GHG, -67% fossil fuel, -68% energy, -70% water", 
+    "claim_verification": "SELF_REPORTED", 
+
+
+--- PAGE 46 ---
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://maveraloutdoor.com/pages/bureo-netplus", 
+    "key_strength": "Commercialized dockside net collection backed by Patagonia/Pertex/
+Finisterre", 
+    "key_weakness_or_failure_reason": "Does not recover submerged ghost gear; zero South 
+Asian sourcing countries listed", 
+    "how_our_bd_solution_beats_it": "Establishes South Asian dockside collection hub in coastal 
+BD", 
+    "white_space_fit_score_10": 10.0 
+  }, 
+  { 
+    "project_id": "GLB-036", 
+    "name": "BCSIR Dhaka Labs Analytical Schedule (Chitosan/Formaldehyde/Drying)", 
+    "organization_or_company": "BCSIR Dhaka Labs", 
+    "country": "Bangladesh", 
+    "is_bangladesh": true, 
+    "category_num": 16, 
+    "mapped_hult_codes": ["W-16", "W-17", "W-18"], 
+    "mapped_repo_products": ["ChitoPure"], 
+    "topic_slug": "wastewater", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "2024-2026 (Dec 2024 fee PDF)", 
+    "hardware_and_ai_stack": ["Centralized ASTM analytical lab testing"], 
+    "price_usd": "UNVERIFIED_FX", 
+    "price_bdt_approx": "BDT 25,000 (Formaldehyde/Chitosan ASTM); BDT 3,000 (140C drying 
+time)", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "Public analytical laboratory fee-for-service", 
+    "claimed_impact_metric": "Official fee entries (truncated PDF formatting)", 
+    "claim_verification": "INDEPENDENTLY_VERIFIED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/
+V2Ministry/o/office-dhakalabs-bcsir/2024/12/8f000845265649ea94813a33be396d83.pdf", 
+    "key_strength": "Accessible domestic testing baseline for ChitoPure QA", 
+    "key_weakness_or_failure_reason": "Lab testing only—not a portable field scanner, dryer, or 
+chitosan reactor", 
+    "how_our_bd_solution_beats_it": "Uses BCSIR for batch certification while deploying local 
+pilot production / handheld kits", 
+    "white_space_fit_score_10": 9.0 
+  }, 
+  { 
+    "project_id": "GLB-037", 
+    "name": "Tidal Vision Chitosan Platform", 
+
+
+--- PAGE 47 ---
+    "organization_or_company": "Tidal Vision Products Inc.", 
+    "country": "United States", 
+    "is_bangladesh": false, 
+    "category_num": 18, 
+    "mapped_hult_codes": ["W-18"], 
+    "mapped_repo_products": ["ChitoPure"], 
+    "topic_slug": "wastewater", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 9, 
+    "years_active": "2014-2026", 
+    "hardware_and_ai_stack": ["Pacific NW crab-shell extraction (enzymatic per Multiples)", 
+"Polymer modification", "Tidal-Tec FR", "Water/ag/textile formulations"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "140M Series B (Feb 2025) + 19M (Jul 2026, equity vs debt conflict); 
+aggregators range 159M-344M", 
+    "business_model": "Vertically integrated B2B chitosan biomolecule sales", 
+    "claimed_impact_metric": "7 patent families (5 granted; pub. AU-2025254358-A1); 340-406 
+staff across trackers", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.prnewswire.com/news-releases/tidal-vision-completes-140m-
+series-b-to-scale-chitosan-technologies-globally-302369307.html", 
+    "key_strength": "Major verified 2025-2026 financing ($159M+) and patent portfolio", 
+    "key_weakness_or_failure_reason": "Crab-shell feedstock concentration; high-CapEx US 
+production base", 
+    "how_our_bd_solution_beats_it": "Tropical shrimp-shell waste (45.55% global value) + dual 
+BSF feedstock targeting industrial/wastewater grades", 
+    "white_space_fit_score_10": 10.0 
+  }, 
+  { 
+    "project_id": "GLB-038", 
+    "name": "CuanTec Chrystal Chitosan Range", 
+    "organization_or_company": "CuanTec Ltd.", 
+    "country": "United Kingdom", 
+    "is_bangladesh": false, 
+    "category_num": 18, 
+    "mapped_hult_codes": ["W-18"], 
+    "mapped_repo_products": ["ChitoPure"], 
+    "topic_slug": "wastewater", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 7, 
+    "years_active": "Active (Chrystal launch Sep 2025)", 
+    "hardware_and_ai_stack": ["Traceable high-spec chitosan powders, solutions, granules"], 
+
+
+--- PAGE 48 ---
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "B2B traceable specialty biopolymer sales", 
+    "claimed_impact_metric": "Launched Chrystal chitosan line Sep 2025", 
+    "claim_verification": "SELF_REPORTED", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.meticulousresearch.com/product/chitosan-market-6106", 
+    "key_strength": "High-traceability European branding", 
+    "key_weakness_or_failure_reason": "Pricing, funding, and volume undisclosed", 
+    "how_our_bd_solution_beats_it": "Tropical BD shrimp-shell waste supply targeting domestic 
+industrial demand before export", 
+    "white_space_fit_score_10": 9.5 
+  }, 
+  { 
+    "project_id": "GLB-039", 
+    "name": "XpertSea", 
+    "organization_or_company": "XpertSea", 
+    "country": "Canada", 
+    "is_bangladesh": false, 
+    "category_num": 19, 
+    "mapped_hult_codes": ["W-19"], 
+    "mapped_repo_products": ["AquaBreeder"], 
+    "topic_slug": "fisheries_aquaculture", 
+    "status": "DEPLOYED_COMMERCIAL", 
+    "trl_level": 8, 
+    "years_active": "2009-2026", 
+    "hardware_and_ai_stack": ["SaaS", "Embedded hardware and software for aquaculture"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "28000000 (CB Insights) / 29600000 (GetLatka)", 
+    "business_model": "B2B embedded hardware and SaaS", 
+    "claimed_impact_metric": "Est. $5.7M rev, 41 staff, ~1K customers (GetLatka secondary 
+tracker)", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://www.cbinsights.com/company/xpertsea/financials", 
+    "key_strength": "Backed by Aqua-Spark, QED Investors, Investissement Quebec, Real 
+Ventures", 
+    "key_weakness_or_failure_reason": "Hardware pricing and product-level specs absent from 
+retrieved records", 
+    "how_our_bd_solution_beats_it": "Localized BD hatchery breeding and seed traceability 
+paired with AquaPatho", 
+    "white_space_fit_score_10": 7.5 
+
+
+--- PAGE 49 ---
+  }, 
+  { 
+    "project_id": "GLB-040", 
+    "name": "Forte Biotech", 
+    "organization_or_company": "Forte Biotech", 
+    "country": "Singapore", 
+    "is_bangladesh": false, 
+    "category_num": 19, 
+    "mapped_hult_codes": ["W-19"], 
+    "mapped_repo_products": ["AquaPatho"], 
+    "topic_slug": "fisheries_aquaculture", 
+    "status": "PILOT_ACTIVE", 
+    "trl_level": 6, 
+    "years_active": "2021-2026", 
+    "hardware_and_ai_stack": ["Rapid aquaculture diagnostics system"], 
+    "price_usd": "UNDISCLOSED", 
+    "price_bdt_approx": "UNVERIFIED_FX", 
+    "funding_or_grant_usd": "UNDISCLOSED", 
+    "business_model": "B2B rapid aquaculture diagnostic kits", 
+    "claimed_impact_metric": "DATA_GAP", 
+    "claim_verification": "DATA_GAP", 
+    "open_source_license_if_any": "None", 
+    "url_or_doi": "https://tracxn.com/d/companies/aquabyte/
+__h8HqM0Pi1mlrmHifQ1sy1Cx_CoMnBx4oEOCqs7PvrUw", 
+    "key_strength": "Validates Southeast Asian investor appetite (sopoong, Touchstone) for rapid 
+diagnostics", 
+    "key_weakness_or_failure_reason": "Target pathogens and per-test pricing not retrieved", 
+    "how_our_bd_solution_beats_it": "Ultra-low-cost pond-side BD AquaPatho strips unlocking 
+disease-inclusive insurance", 
+    "white_space_fit_score_10": 8.0 
+  } 
+] 
+ 
+``` 
+ 
